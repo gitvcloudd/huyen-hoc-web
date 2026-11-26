@@ -40,6 +40,55 @@
 .tk-d .tv-submit:hover { background: #7ad6e1; }
 .tk-d .tv-error { color: var(--sig); flex-basis: 100%; font-size: 12.5px; }
 
+/* ── Dễ đọc hơn ở mọi kích thước ──────────────────────────────────────────
+   Astro-lens gốc dùng chữ 8.5–10px cho độ sáng sao, tạp diệu, ba vòng, tuổi trên vòng đại vận.
+   Nâng sàn lên 11px và làm chữ xám phụ sáng hơn một bậc (vẫn đạt AA trên nền --n1). */
+.tk-d { --tx3: #93a3be; --tx4: #8592ab; }
+.tk-d .pal { min-height: 190px; }
+.tk-d .pal-b { padding: 10px 11px; gap: 6px; }
+.tk-d .maj .nm { font-size: 15px; }
+.tk-d .maj .br { font-size: 11px; }
+.tk-d .maj .mut, .tk-d .mut { font-size: 11px; }
+.tk-d .minors span { font-size: 12.5px; opacity: 1; }
+.tk-d .adjs span { font-size: 11.5px; color: var(--tx3); }
+.tk-d .empty { font-size: 12.5px; }
+.tk-d .borrow { font-size: 11.5px; }
+.tk-d .pal-f { padding: 7px 10px; }
+.tk-d .pal-f .lf, .tk-d .pal-f .rt { font-size: 11px; }
+.tk-d .pal-f .ct .pn { font-size: 14px; }
+.tk-d .pal-f .ct .dr { font-size: 11.5px; }
+.tk-d .pal-f .ct .than { font-size: 10.5px; }
+.tk-d .tt-mark { font-size: 11px; }
+.tk-d .rel-tag { font-size: 10px; }
+/* Ô có Tuần/Triệt: nhãn XUNG / TAM HỢP lùi sang trái để không đè lên nhãn Tuần Triệt */
+.tk-d .pal:has(.tt-mark) .rel-tag { right: 62px; }
+.tk-d .dial text { font-size: 11px; }
+.tk-d .centre .core .sub { font-size: 12px; }
+.tk-d .centre .core .now { font-size: 12px; }
+.tk-d .legend { font-size: 12.5px; }
+.tk-d .metaline { font-size: 13px; }
+.tk-d .tabs button { font-size: 14px; }
+.tk-d .kv .k, .tk-d .hl .k, .tk-d .dcol h5 { font-size: 11.5px; }
+.tk-d .kv .v, .tk-d .hl .v { font-size: 14.5px; }
+.tk-d .dcol .li { font-size: 14px; }
+.tk-d .tl .sts { font-size: 13px; }
+.tk-d .tl .br, .tk-d .tl .yrs { font-size: 12px; }
+.tk-d .msg { font-size: 14px; }
+.tk-d .prose-interpretation p { font-size: 16px; }
+.tk-d .prose-interpretation h2 { font-size: 19px; }
+.tk-d .prose-interpretation blockquote { font-size: 14.5px; }
+.tk-d .drawer-rules .rule p { font-size: 14px; }
+.tk-d .drawer-rules .src { font-size: 11.5px; }
+
+/* ── Màn hình lớn: phóng cả giao diện theo độ rộng ────────────────────────
+   Khung nội dung của astro-lens dừng ở 1180px; trên màn 1920–2560px nó chỉ chiếm nửa màn hình
+   và chữ nhỏ lại so với khoảng cách nhìn. `zoom` giữ nguyên bố cục và tỉ lệ, chỉ phóng lên.
+   (rel-overlay.ts đã chia lại hệ số phóng khi vẽ đường tam hợp, xung chiếu.) */
+@media (min-width: 1600px) { .tk-d { zoom: 1.15; } }
+@media (min-width: 1900px) { .tk-d { zoom: 1.3; } }
+@media (min-width: 2300px) { .tk-d { zoom: 1.5; } }
+@media (min-width: 2900px) { .tk-d { zoom: 1.8; } }
+
 @media print {
   .tk-d .appbar, .tk-d .tabs, .tk-d .fab, .tk-d .paper-bar, .tk-d .foot-bar { display: none; }
 }

@@ -19,9 +19,13 @@ function mk(tag: string, attrs: Record<string, string | number>, cls?: string) {
   return n;
 }
 
+// Bản D phóng giao diện bằng CSS `zoom` trên màn hình lớn: getBoundingClientRect trả số đã phóng,
+// còn SVG bên trong lại bị phóng thêm lần nữa. Chia cho hệ số phóng để đưa về đơn vị CSS của lá số.
+let scale = 1;
+
 function centreOf(el: Element, base: DOMRect): Point {
   const r = el.getBoundingClientRect();
-  return { x: r.left - base.left + r.width / 2, y: r.top - base.top + r.height / 2 };
+  return { x: (r.left - base.left + r.width / 2) / scale, y: (r.top - base.top + r.height / 2) / scale };
 }
 
 export function clearOverlay(ov: SVGSVGElement) {
@@ -47,9 +51,11 @@ export function drawRelationships(
 
   // size the overlay to the grid as it is laid out right now
   const base = chart.getBoundingClientRect();
-  ov.setAttribute('width', String(base.width));
-  ov.setAttribute('height', String(base.height));
-  ov.setAttribute('viewBox', `0 0 ${base.width} ${base.height}`);
+  scale = chart.offsetWidth ? base.width / chart.offsetWidth : 1;
+  const w = chart.offsetWidth, h = chart.offsetHeight;
+  ov.setAttribute('width', String(w));
+  ov.setAttribute('height', String(h));
+  ov.setAttribute('viewBox', `0 0 ${w} ${h}`);
 
   const self = centreOf(selfCell, base);
 

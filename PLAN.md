@@ -52,6 +52,10 @@ Trí nhớ chung của dự án. Ai làm xong việc gì thì cập nhật tệp
   - xuất ảnh, PDF chỉ gọi lệnh in của trình duyệt, không thêm `html2canvas-pro`, `jspdf`;
   - không có trang chủ và luồng định giờ sinh của astro-lens; nút "Lập lá số mới" mở form dùng chung.
 - Trên điện thoại giữ nguyên cách của astro-lens: lá số cuộn ngang.
+- Dễ đọc hơn trên màn lớn (theo góp ý người dùng):
+  - `d.css` phóng cả trang bằng CSS `zoom`: 1,15 từ 1600 px, 1,3 từ 1900 px, 1,5 từ 2300 px, 1,8 từ 2900 px;
+  - nâng chữ nhỏ nhất từ 8,5–10 px lên 11 px trở lên, chữ xám phụ sáng hơn một bậc;
+  - `al/rel-overlay.ts` chia lại hệ số phóng khi vẽ đường tam hợp, xung chiếu; đã kiểm ở 1440, 1920, 2560 px, lệch không quá 1 px.
 
 Chạy thử: `cd web`, `npm install`, `npm run dev`, mở http://localhost:3000.
 
