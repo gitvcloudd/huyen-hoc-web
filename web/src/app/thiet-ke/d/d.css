@@ -1,0 +1,45 @@
+/* Bổ sung cho bản D: những phần astro-lens gốc không có (Tuần Triệt, luật khớp, form dùng chung). Giữ đúng token Thiên Văn Đài. */
+.tk-d { flex: 1; min-height: 100vh; display: flex; flex-direction: column; font-family: var(--font-plex-sans), system-ui, sans-serif; }
+.tk-d .app { flex: 1; }
+.tk-d .mono { font-family: var(--font-plex-mono), ui-monospace, monospace; }
+
+/* Tuần, Triệt: nhãn nét đứt màu tín hiệu ở góc trên phải ô cung */
+.tk-d .pal { position: relative; }
+.tk-d .tt-mark {
+  position: absolute; top: 6px; right: 6px; z-index: 2;
+  font-family: var(--font-plex-mono), ui-monospace, monospace; font-size: 10px; line-height: 1.5;
+  color: var(--sig); border: 1px dashed rgba(224, 106, 92, .55); border-radius: var(--r); padding: 0 5px;
+  background: var(--n1);
+}
+
+/* Các luật khớp trong ngăn kéo chi tiết */
+.tk-d .drawer-rules { border-top: 1px solid var(--line); padding: 14px 18px 16px; }
+.tk-d .drawer-rules h5 { font-size: 11px; font-weight: 500; color: var(--tx3); margin-bottom: 10px; letter-spacing: .02em; }
+.tk-d .drawer-rules h5 .note { color: var(--tx4); margin-left: 6px; font-weight: 400; }
+.tk-d .drawer-rules .rule { padding: 9px 12px; border-left: 2px solid var(--cyan-d); background: var(--n2); border-radius: 0 var(--r) var(--r) 0; margin-bottom: 8px; }
+.tk-d .drawer-rules .rule p { font-size: 13px; color: var(--tx2); line-height: 1.6; }
+.tk-d .drawer-rules .src { display: block; margin-top: 4px; font-family: var(--font-plex-mono), monospace; font-size: 10.5px; color: var(--tx4); }
+.tk-d .drawer-rules .lv { color: var(--cyan); border: 1px solid var(--cyan-d); border-radius: var(--r); padding: 0 4px; margin-right: 4px; }
+
+/* Form nhập dùng chung, khoác token Thiên Văn Đài */
+.tk-d .d-form { max-width: 1180px; margin: 18px auto 0; padding: 0 22px; }
+.tk-d .tv-form { display: flex; flex-wrap: wrap; gap: 14px 22px; align-items: flex-end; }
+.tk-d .tv-form legend, .tk-d .tv-date label span { font-family: var(--font-plex-mono), monospace; font-size: 10.5px; color: var(--tx3); margin-bottom: 4px; }
+.tk-d .tv-form input, .tk-d .tv-form select {
+  font: inherit; font-size: 13.5px; color: var(--tx); background: var(--n1);
+  border: 1px solid var(--line2); border-radius: var(--r); padding: 8px 10px;
+}
+.tk-d .tv-form select option { background: var(--n2); }
+.tk-d .tv-seg { border: 1px solid var(--line2); border-radius: var(--r); overflow: hidden; }
+.tk-d .tv-seg button { background: transparent; border: 0; color: var(--tx3); padding: 7px 12px; font-size: 12.5px; }
+.tk-d .tv-seg button + button { border-left: 1px solid var(--line2); }
+.tk-d .tv-seg button[aria-checked="true"] { color: var(--cyan); background: rgba(94, 201, 214, .08); }
+.tk-d .tv-seg-sm { margin-bottom: 6px; }
+.tk-d .tv-hint { font-family: var(--font-plex-mono), monospace; font-size: 10.5px; color: var(--tx4); margin-top: 4px; }
+.tk-d .tv-submit { font: inherit; font-size: 13px; font-weight: 600; color: var(--n0); background: var(--cyan); border: 0; border-radius: var(--r); padding: 9px 18px; cursor: pointer; }
+.tk-d .tv-submit:hover { background: #7ad6e1; }
+.tk-d .tv-error { color: var(--sig); flex-basis: 100%; font-size: 12.5px; }
+
+@media print {
+  .tk-d .appbar, .tk-d .tabs, .tk-d .fab, .tk-d .paper-bar, .tk-d .foot-bar { display: none; }
+}

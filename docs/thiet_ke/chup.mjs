@@ -31,7 +31,24 @@ async function shot(name, url, mobile, act, full = false) {
 const pickLife = async (p) => p.locator(".tv-cell[data-life]").click();
 const pickLifeMobile = async (p) => p.locator(".tv-prow[data-life]").click();
 
+// Bản D (nguyên mẫu astro-lens): tab nằm trên URL, ô cung là .pal, lá số mẫu truyền qua query.
+const Q = "l=duong&d=1990-9-19&gio=20:00&g=nam";
+async function shotD() {
+  const pickMenh = async (p) => { await p.locator(".pal.menh").click(); await p.waitForTimeout(500); };
+  await shot("d_may_tinh", `${BASE}/d?${Q}`, false);
+  await shot("d_may_tinh_la_so", `${BASE}/d?${Q}&tab=chart`, false);
+  await shot("d_may_tinh_chon_cung", `${BASE}/d?${Q}&tab=chart`, false, pickMenh, true);
+  await shot("d_dai_van_may_tinh", `${BASE}/d?${Q}&tab=daivan`, false);
+  await shot("d_bai_luan_may_tinh", `${BASE}/d?${Q}&tab=interpretation`, false, null, true);
+  await shot("d_van_han_may_tinh", `${BASE}/d?${Q}&tab=horoscope`, false);
+  await shot("d_nhap_lieu_may_tinh", `${BASE}/d`, false);
+  await shot("d_dien_thoai", `${BASE}/d?${Q}&tab=chart`, true);
+  await shot("d_dien_thoai_chi_tiet", `${BASE}/d?${Q}&tab=chart`, true, pickMenh, true);
+  await shot("d_bai_luan_dien_thoai", `${BASE}/d?${Q}&tab=interpretation`, true);
+}
+
 for (const d of which) {
+  if (d === "d") { await shotD(); continue; }
   await shot(`${d}_may_tinh`, `${BASE}/${d}`, false);
   await shot(`${d}_may_tinh_chon_cung`, `${BASE}/${d}`, false, pickLife, true);
   await shot(`${d}_bai_luan_may_tinh`, `${BASE}/${d}/bai-luan`, false, null, true);

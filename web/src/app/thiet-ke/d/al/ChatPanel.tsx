@@ -1,0 +1,147 @@
+'use client';
+
+import { useState, useRef, useEffect } from 'react';
+import type { ChartData } from './types';
+import { useI18n } from './i18n';
+import { renderMarkdown } from './markdown';
+
+interface ChatMessage {
+  role: 'user' | 'ai';
+  content: string;
+  /** Cung + sao behind the answer — D1. The route peels it off the reply's
+   *  trailing `>` line; absent when the model did not cite. */
+  cite?: string;
+}
+
+interface ChatPanelProps {
+  chart: ChartData;
+  name?: string;
+  /** `inline` sits in the vận hạn column; `floating` is the FAB panel. */
+  variant?: 'inline' | 'floating';
+  onClose?: () => void;
+}
+
+export default function ChatPanel({ chart, name, variant = 'floating', onClose }: ChatPanelProps) {
+  const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [input, setInput] = useState('');
+  const [loading, setLoading] = useState(false);
+  const endRef = useRef<HTMLDivElement>(null);
+  const inputRef = useRef<HTMLTextAreaElement>(null);
+  const { t } = useI18n();
+
+  useEffect(() => {
+    if (variant === 'floating') inputRef.current?.focus();
+  }, [variant]);
+
+  useEffect(() => {
+    endRef.current?.scrollIntoView({ behavior: 'smooth' });
+  }, [messages, loading]);
+
+  const sendMessage = async (text: string) => {
+    if (!text.trim() || loading) return;
+    setMessages((prev) => [...prev, { role: 'user', content: text.trim() }]);
+    setInput('');
+    if (inputRef.current) inputRef.current.style.height = '40px';
+    setLoading(true);
+
+    // Bản thiết kế D: chưa nối AI. Astro-lens gốc gọi /api/chat (Gemini) ở chỗ này.
+    await new Promise((r) => setTimeout(r, 500));
+    setMessages((prev) => [...prev, {
+      role: 'ai',
+      content: 'Chat chưa nối AI. Khi nối, câu hỏi sẽ được gửi kèm lá số (an theo Nhật Nguyệt) và các luật khớp.',
+      cite: 'Mệnh · ' + (chart.palaces.find((p) => p.name === 'Mệnh')?.majorStars.map((s) => s.name).join(', ') || 'vô chính diệu'),
+    }]);
+    setLoading(false);
+  };
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    sendMessage(input);
+  };
+
+  const panel = (
+    <div className="chat" style={variant === 'floating' ? { maxWidth: '100%', height: '100%' } : undefined}>
+      <div className="chat-h">
+        <span className="mk" aria-hidden="true">✦</span>
+        <span>
+          <span className="t">{t.chat.title}</span><br />
+          <span className="s">{t.chat.subPre} {chart.palaces.length} {t.chat.subPost}</span>
+        </span>
+        {onClose && (
+          <button type="button" className="x" onClick={onClose} aria-label={t.chat.close}>✕</button>
+        )}
+      </div>
+
+      <div className="chat-b">
+        {messages.length === 0 && (
+          <div className="msg a">
+            {t.chat.emptyPre}{name ? ` ${t.chat.emptyOf} ${name}` : ''} {t.chat.emptyPost}
+          </div>
+        )}
+
+        {messages.map((m, i) => (
+          m.role === 'user' ? (
+            <div className="msg u" key={i}>{m.content}</div>
+          ) : (
+            <div className="msg a" key={i}>
+              <div className="mbody" dangerouslySetInnerHTML={{ __html: renderMarkdown(m.content, 'bubble') }} />
+              {m.cite && <span className="cite">↳ {m.cite}</span>}
+            </div>
+          )
+        ))}
+
+        {loading && (
+          <div className="typing" aria-label={t.chat.typing}>
+            <i /><i /><i />
+          </div>
+        )}
+        <div ref={endRef} />
+      </div>
+
+      {messages.length === 0 && (
+        <div className="sugg">
+          {t.chat.suggestions.map((q) => (
+            <button type="button" key={q} onClick={() => sendMessage(q)}>{q}</button>
+          ))}
+        </div>
+      )}
+
+      <form className="chat-f" onSubmit={handleSubmit}>
+        <textarea
+          ref={inputRef}
+          rows={1}
+          className="inp"
+          value={input}
+          onChange={(e) => {
+            setInput(e.target.value);
+            e.target.style.height = 'auto';
+            e.target.style.height = `${Math.min(e.target.scrollHeight, 80)}px`;
+          }}
+          onKeyDown={(e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+              e.preventDefault();
+              handleSubmit(e as unknown as React.FormEvent);
+            }
+          }}
+          placeholder={t.chat.placeholder}
+          disabled={loading}
+          style={{ minHeight: 40, maxHeight: 80 }}
+          aria-label={t.chat.inputAria}
+        />
+        <button type="submit" className="btn pri" disabled={loading || !input.trim()} aria-label={t.chat.sendAria}>↑</button>
+      </form>
+      <div className="chat-note">{t.chat.note}</div>
+    </div>
+  );
+
+  if (variant === 'inline') return panel;
+
+  return (
+    <div
+      className="fixed z-50 flex flex-col"
+      style={{ bottom: 0, right: 0, width: 'min(100%, 440px)', height: 'min(100dvh, 620px)', padding: 16 }}
+    >
+      {panel}
+    </div>
+  );
+}
