@@ -1,0 +1,83 @@
+# -*- coding: utf-8 -*-
+"""Bước sau NỀN: mô hình chọn dụng, hỉ, kỵ (theo hành); script tính lại các mục phụ thuộc hỉ kỵ,
+để mọi miền dùng chung một lựa chọn (tài liệu 06, 08, 09, 11).
+Dùng: python kiem_nen.py "Mậu Dần - Đinh Tỵ - Đinh Sửu - Bính Ngọ" --dung Thổ --hi Kim --ky Mộc,Thủy"""
+import sys, os, argparse, json
+H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
+from dac_trung import CAN, CHI, HANH_CAN, TANG, SINH, KHAC, tinh, parse
+from quan_he_chuan import quan_he
+from to_cong import tt_can
+VI = ['năm', 'tháng', 'ngày', 'giờ']
+MAU = {h: [x for x in SINH if SINH[x] == h][0] for h in SINH}
+KHAC_BOI = {h: [x for x in KHAC if KHAC[x] == h][0] for h in KHAC}
+hc = lambda c: HANH_CAN[CAN.index(c)]
+hz = lambda z: hc(TANG[z][0])
+
+def o(tru):
+    """8 ô: (vị trí, loại, chữ, hành). Ô ngày-can là nhật chủ."""
+    r = []
+    for i, (c, z) in enumerate(tru):
+        r.append((i, 'can', c, hc(c))); r.append((i, 'chi', z, hz(z)))
+    return r
+
+def ke(a, b):
+    """Hai ô kề nhau: cùng trụ (can trên chi), hoặc cùng hàng ở hai trụ liền."""
+    return (a[0] == b[0] and a[1] != b[1]) or (a[1] == b[1] and abs(a[0] - b[0]) == 1)
+
+def kiem(tru, dung, hi, ky):
+    f = tinh(tru); tl = f['tl']; O = o(tru); nc_o = (2, 'can', tru[2][0], hc(tru[2][0]))
+    res = {'T': [], 'K': [], 'CH': [], 'SK': [], 'F13': None, 'chu_gay_ra': {}}
+    lk = max((tl[h] for h in ky), default=0)
+    # T1: chính thần thất thế, tà khí cầm quyền
+    ky_lenh = hz(tru[1][1]) in ky
+    ky_ke = [x for x in O if x[3] in ky and ke(x, nc_o)]
+    if tl[dung] < 0.5 * lk and ky_lenh and ky_ke:
+        res['T'].append('T1'); res['chu_gay_ra']['T1'] = [f'{x[2]} ({VI[x[0]]})' for x in ky_ke] + (['nguyệt lệnh ' + tru[1][1]] if ky_lenh else [])
+    # T2: đề cương bị tổn, hoặc dụng thần chỉ ở trụ năm
+    hai_lenh = [f'{tru[i][1]} ({VI[i]}): {",".join(r)}' for i in (0, 2, 3) for r in [[x for x in quan_he(tru[1][1], tru[i][1]) if x in ('xung', 'hình', 'hại', 'phá')]] if r]
+    dung_o = [x for x in O if x[3] == dung and x != nc_o]
+    bi_xung = any('xung' in h for h in hai_lenh)
+    if bi_xung or len(hai_lenh) >= 2 or (dung_o and all(x[0] == 0 for x in dung_o)):
+        res['T'].append('T2'); res['chu_gay_ra']['T2'] = hai_lenh or ['dụng thần chỉ ở trụ năm']
+    # T3: dụng bị chữ kỵ kề khắc
+    chan = [f'{y[2]} ({VI[y[0]]}) khắc {x[2]} ({VI[x[0]]})' for x in dung_o for y in O
+            if y != nc_o and y[3] in ky and KHAC[y[3]] == dung and ke(x, y) and tl[y[3]] > tl[dung]]
+    if chan: res['T'].append('T3'); res['chu_gay_ra']['T3'] = chan
+    # T4: Thất Sát có lực mà không chế không hóa
+    nc = tru[2][0]; sat = [x for x in O if x != nc_o and tt_can(nc, x[2] if x[1] == 'can' else TANG[x[2]][0]) == 'Sát']
+    co_tt = any(tt_can(nc, x[2] if x[1] == 'can' else TANG[x[2]][0]) == 'Thực' for x in O if x != nc_o)
+    co_an = any(tt_can(nc, x[2] if x[1] == 'can' else TANG[x[2]][0]) == 'Ấn' for x in O if x != nc_o)
+    if sat and tl[KHAC_BOI[hc(nc)]] >= 0.15 and not co_tt and not co_an:
+        res['T'].append('T4'); res['chu_gay_ra']['T4'] = [f'{x[2]} ({VI[x[0]]})' for x in sat]
+    # T5, T6
+    am = sum(CAN.index(c) % 2 for c, z in tru) + sum(CHI.index(z) % 2 for c, z in tru)
+    if am in (0, 8): res['T'].append('T5')
+    if (tl['Hỏa'] < 0.05 and tl['Thủy'] >= 0.35) or (tl['Thủy'] < 0.05 and tl['Hỏa'] >= 0.40): res['T'].append('T6')
+    # K1: dụng vô căn, không được sinh
+    sinh_ke = [y for x in dung_o for y in O if y[3] == MAU[dung] and ke(x, y)]
+    if tl[dung] < 0.08 and not sinh_ke: res['K'].append('K1')
+    # F13: dụng thần nhiều (TT-17)
+    if len(set([dung] + list(hi))) >= 4 or len(dung_o) >= 5: res['F13'] = 'TT-17 ứng viên (hỉ dụng trải từ bốn hành hoặc dụng thần ở từ năm ô)'
+    # CH: so lực phe hỉ dụng với phe kỵ; luôn xếp được một mức
+    phe_hi = tl[dung] + sum(tl[h] for h in hi if h != dung); phe_ky = sum(tl[h] for h in ky)
+    r = phe_hi / phe_ky if phe_ky else 9
+    hi_ke = [y for x in dung_o for y in O if y[3] in hi and ke(x, y)]
+    res['ty_le_hi_ky'] = round(r, 2)
+    if r >= 0.8 and (hi_ke or tl[dung] >= 0.15): res['CH'].append('CH-01')
+    elif r <= 0.35 and f['xung']: res['CH'].append('CH-02')
+    else: res['CH'].append('CH-03')
+    # SK-03: hành vượng khắc ngược hành đáng lẽ khắc nó; SK-04: kỵ tàng ở chi khắc hành khác
+    for h in tl:
+        if tl[h] >= 0.40 and tl[KHAC_BOI[h]] < 0.10: res['SK'].append(f'SK-03: {h} vượng, {KHAC_BOI[h]} yếu (vùng của {KHAC_BOI[h]})')
+    for x in O:
+        if x[1] == 'chi' and x[3] in ky and tl[KHAC[x[3]]] < 0.15: res['SK'].append(f'SK-04: kỵ {x[3]} ở {x[2]} ({VI[x[0]]}) khắc {KHAC[x[3]]} yếu (vùng của {KHAC[x[3]]})')
+    res['SK'] = sorted(set(res['SK']))
+    n = len(res['T']) + len(res['K'])
+    res['TT02'] = 'TT-02 có hiệu lực (từ hai mục)' if n >= 2 else ('một điểm nghẽn' if n == 1 else 'không')
+    return res
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser(); ap.add_argument('tru'); ap.add_argument('--dung', required=True)
+    ap.add_argument('--hi', default=''); ap.add_argument('--ky', default='')
+    a = ap.parse_args(); sp = lambda s: [x.strip() for x in s.split(',') if x.strip()]
+    print(json.dumps(kiem(parse(a.tru), a.dung, sp(a.hi), sp(a.ky)), ensure_ascii=False, indent=1))

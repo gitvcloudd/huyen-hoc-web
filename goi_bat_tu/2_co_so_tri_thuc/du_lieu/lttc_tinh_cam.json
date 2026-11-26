@@ -1,0 +1,492 @@
+{
+ "nguon": "Lục thân cao cấp diện thụ, Chương 1 Lễ 1 (kết hôn ứng kỳ; luyến ái, ở chung). Nhãn đọc tay từ lời sách; chỉ giữ sự kiện trung tính (gặp người yêu, chia tay, sống chung, đính hôn, kết hôn, ly hôn).",
+ "ca": [
+  {
+   "id": "VD1",
+   "gioi": "nữ",
+   "tru": "Ất Mão - Đinh Hợi - Tân Mùi - Canh Dần",
+   "su_kien": [
+    [
+     "Nhâm Ngọ",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 6,
+   "dai_van": [
+    "Bính Tuất",
+    "Ất Dậu",
+    "Giáp Thân"
+   ]
+  },
+  {
+   "id": "VD1b",
+   "gioi": "nam",
+   "tru": "Nhâm Tý - Quý Mão - Nhâm Tuất - Đinh Mùi",
+   "su_kien": [
+    [
+     "Nhâm Ngọ",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 1,
+   "dai_van": [
+    "Giáp Thìn",
+    "Ất Tỵ",
+    "Bính Ngọ",
+    "Đinh Mùi"
+   ]
+  },
+  {
+   "id": "VD2",
+   "gioi": "nữ",
+   "tru": "Canh Tuất - Ất Dậu - Quý Tỵ - Canh Thân",
+   "su_kien": [
+    [
+     "Ất Hợi",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 1,
+   "dai_van": [
+    "Giáp Thân",
+    "Quý Mùi",
+    "Nhâm Ngọ",
+    "Tân Tỵ"
+   ]
+  },
+  {
+   "id": "VD3",
+   "gioi": "nữ",
+   "tru": "Quý Mão - Bính Thìn - Giáp Thân - Mậu Thìn",
+   "su_kien": [
+    [
+     "Kỷ Tỵ",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 8,
+   "dai_van": [
+    "Đinh Tỵ",
+    "Mậu Ngọ",
+    "Kỷ Mùi",
+    "Canh Thân",
+    "Tân Dậu",
+    "Nhâm Tuất"
+   ]
+  },
+  {
+   "id": "VD4",
+   "gioi": "nữ",
+   "tru": "Nhâm Dần - Canh Tuất - Bính Ngọ - Tân Mão",
+   "su_kien": [
+    [
+     "Bính Dần",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 8,
+   "dai_van": [
+    "Kỷ Dậu",
+    "Mậu Thân",
+    "Đinh Mùi",
+    "Bính Ngọ",
+    "Ất Tỵ"
+   ]
+  },
+  {
+   "id": "VD5",
+   "gioi": "nam",
+   "tru": "Giáp Thìn - Đinh Sửu - Bính Dần - Kỷ Hợi",
+   "su_kien": [
+    [
+     "Giáp Tý",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 8,
+   "dai_van": [
+    "Mậu Dần",
+    "Kỷ Mão",
+    "Canh Thìn",
+    "Tân Tỵ"
+   ]
+  },
+  {
+   "id": "VD6",
+   "gioi": "nữ",
+   "tru": "Bính Ngọ - Mậu Tuất - Tân Hợi - Nhâm Thìn",
+   "su_kien": [
+    [
+     "Đinh Mão",
+     "dinh_hon"
+    ],
+    [
+     "Mậu Thìn",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 4,
+   "dai_van": [
+    "Đinh Dậu",
+    "Bính Thân",
+    "Ất Mùi",
+    "Giáp Ngọ"
+   ]
+  },
+  {
+   "id": "VD7",
+   "gioi": "nữ",
+   "tru": "Quý Mão - Canh Thân - Ất Mùi - Giáp Thân",
+   "su_kien": [
+    [
+     "Ất Sửu",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 6,
+   "dai_van": [
+    "Tân Dậu",
+    "Nhâm Tuất",
+    "Quý Hợi",
+    "Giáp Tý",
+    "Ất Sửu"
+   ]
+  },
+  {
+   "id": "VD8",
+   "gioi": "nữ",
+   "tru": "Tân Hợi - Kỷ Hợi - Nhâm Tuất - Ất Tỵ",
+   "su_kien": [
+    [
+     "Giáp Tuất",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 2,
+   "dai_van": [
+    "Canh Tý",
+    "Tân Sửu",
+    "Nhâm Dần",
+    "Quý Mão"
+   ]
+  },
+  {
+   "id": "VD9",
+   "gioi": "nữ",
+   "tru": "Bính Ngọ - Mậu Tuất - Bính Ngọ - Kỷ Hợi",
+   "su_kien": [
+    [
+     "Canh Ngọ",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 2,
+   "dai_van": [
+    "Đinh Dậu",
+    "Bính Thân",
+    "Ất Mùi",
+    "Giáp Ngọ"
+   ]
+  },
+  {
+   "id": "VD10",
+   "gioi": "nữ",
+   "tru": "Quý Mão - Đinh Tỵ - Kỷ Tỵ - Quý Dậu",
+   "su_kien": [
+    [
+     "Đinh Mão",
+     "ket_hon"
+    ],
+    [
+     "Quý Dậu",
+     "ly_hon"
+    ]
+   ],
+   "khoi_van": 4,
+   "dai_van": [
+    "Mậu Ngọ",
+    "Kỷ Mùi",
+    "Canh Thân",
+    "Tân Dậu",
+    "Nhâm Tuất"
+   ]
+  },
+  {
+   "id": "VD11",
+   "gioi": "nữ",
+   "tru": "Đinh Mùi - Nhâm Dần - Mậu Thân - Quý Sửu",
+   "su_kien": [
+    [
+     "Canh Ngọ",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 7,
+   "dai_van": [
+    "Quý Mão",
+    "Giáp Thìn",
+    "Ất Tỵ",
+    "Bính Ngọ"
+   ]
+  },
+  {
+   "id": "VD12",
+   "gioi": "nữ",
+   "tru": "Tân Dậu - Quý Tỵ - Kỷ Dậu - Giáp Tuất",
+   "su_kien": [
+    [
+     "Bính Tuất",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 2,
+   "dai_van": [
+    "Giáp Ngọ",
+    "Ất Mùi",
+    "Bính Thân",
+    "Đinh Dậu",
+    "Mậu Tuất"
+   ]
+  },
+  {
+   "id": "TQ1",
+   "gioi": "nữ",
+   "tru": "Quý Sửu - Giáp Dần - Giáp Thân - Giáp Tuất",
+   "su_kien": [
+    [
+     "Đinh Sửu",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 6,
+   "dai_van": [
+    "Ất Mão",
+    "Bính Thìn",
+    "Đinh Tỵ",
+    "Mậu Ngọ"
+   ]
+  },
+  {
+   "id": "VD14",
+   "gioi": "nữ",
+   "tru": "Giáp Dần - Ất Hợi - Mậu Ngọ - Kỷ Mùi",
+   "su_kien": [
+    [
+     "Nhâm Ngọ",
+     "ly_hon"
+    ],
+    [
+     "Ất Dậu",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 8,
+   "dai_van": [
+    "Giáp Tuất",
+    "Quý Dậu",
+    "Nhâm Thân",
+    "Tân Mùi",
+    "Canh Ngọ"
+   ]
+  },
+  {
+   "id": "VD15",
+   "gioi": "nữ",
+   "tru": "Kỷ Mùi - Đinh Mão - Kỷ Mão - Tân Mùi",
+   "su_kien": [
+    [
+     "Giáp Thân",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 8,
+   "dai_van": [
+    "Mậu Thìn",
+    "Kỷ Tỵ",
+    "Canh Ngọ",
+    "Tân Mùi"
+   ]
+  },
+  {
+   "id": "VD16",
+   "gioi": "nữ",
+   "tru": "Ất Mão - Giáp Thân - Đinh Hợi - Tân Hợi",
+   "su_kien": [
+    [
+     "Giáp Thân",
+     "ket_hon"
+    ]
+   ],
+   "khoi_van": 10,
+   "dai_van": [
+    "Ất Dậu",
+    "Bính Tuất",
+    "Đinh Hợi",
+    "Mậu Tý"
+   ]
+  },
+  {
+   "id": "OC1",
+   "gioi": "nam",
+   "tru": "Bính Ngọ - Quý Tỵ - Kỷ Tỵ - Ất Hợi",
+   "su_kien": [
+    [
+     "Mậu Thìn",
+     "gap_nguoi_yeu"
+    ],
+    [
+     "Giáp Tuất",
+     "chia_tay"
+    ],
+    [
+     "Ất Hợi",
+     "gap_nguoi_yeu"
+    ]
+   ],
+   "khoi_van": 9,
+   "dai_van": [
+    "Giáp Ngọ",
+    "Ất Mùi",
+    "Bính Thân",
+    "Đinh Dậu",
+    "Mậu Tuất"
+   ]
+  },
+  {
+   "id": "OC2",
+   "gioi": "nữ",
+   "tru": "Quý Tỵ - Đinh Tỵ - Đinh Hợi - Nhâm Dần",
+   "su_kien": [
+    [
+     "Canh Thân",
+     "ket_hon"
+    ],
+    [
+     "Bính Dần",
+     "chia_tay"
+    ],
+    [
+     "Kỷ Tỵ",
+     "ly_hon"
+    ]
+   ],
+   "khoi_van": 1,
+   "dai_van": [
+    "Mậu Ngọ",
+    "Kỷ Mùi",
+    "Canh Thân",
+    "Tân Dậu"
+   ]
+  },
+  {
+   "id": "OC3",
+   "gioi": "nữ",
+   "tru": "Quý Mão - Quý Hợi - Kỷ Tỵ - Ất Sửu",
+   "su_kien": [
+    [
+     "Quý Hợi",
+     "chia_tay"
+    ],
+    [
+     "Giáp Tý",
+     "gap_nguoi_yeu"
+    ]
+   ],
+   "khoi_van": 5,
+   "dai_van": [
+    "Giáp Tý",
+    "Ất Sửu",
+    "Bính Dần",
+    "Đinh Mão"
+   ]
+  },
+  {
+   "id": "OC4",
+   "gioi": "nữ",
+   "tru": "Nhâm Tuất - Tân Hợi - Kỷ Dậu - Kỷ Tỵ",
+   "su_kien": [
+    [
+     "Nhâm Ngọ",
+     "gap_nguoi_yeu"
+    ],
+    [
+     "Bính Tuất",
+     "chia_tay"
+    ],
+    [
+     "Đinh Hợi",
+     "gap_nguoi_yeu"
+    ]
+   ],
+   "khoi_van": 5,
+   "dai_van": [
+    "Canh Tuất",
+    "Kỷ Dậu",
+    "Mậu Thân",
+    "Đinh Mùi"
+   ]
+  },
+  {
+   "id": "OC5",
+   "gioi": "nữ",
+   "tru": "Tân Mão - Bính Thân - Kỷ Hợi - Kỷ Tỵ",
+   "su_kien": [
+    [
+     "Canh Tuất",
+     "song_chung"
+    ]
+   ],
+   "khoi_van": 4,
+   "dai_van": [
+    "Đinh Dậu",
+    "Mậu Tuất",
+    "Kỷ Hợi",
+    "Canh Tý",
+    "Tân Sửu"
+   ]
+  },
+  {
+   "id": "OC6",
+   "gioi": "nữ",
+   "tru": "Canh Tuất - Tân Tỵ - Kỷ Hợi - Ất Hợi",
+   "su_kien": [
+    [
+     "Ất Sửu",
+     "song_chung"
+    ]
+   ],
+   "khoi_van": 9,
+   "dai_van": [
+    "Canh Thìn",
+    "Kỷ Mão",
+    "Mậu Dần"
+   ]
+  },
+  {
+   "id": "OC7",
+   "gioi": "nữ",
+   "tru": "Nhâm Tuất - Quý Mão - Nhâm Tý - Canh Tuất",
+   "su_kien": [
+    [
+     "Tân Tỵ",
+     "gap_nguoi_yeu"
+    ],
+    [
+     "Giáp Thân",
+     "gap_nguoi_yeu"
+    ],
+    [
+     "Bính Tuất",
+     "gap_nguoi_yeu"
+    ]
+   ],
+   "khoi_van": 8,
+   "dai_van": [
+    "Nhâm Dần",
+    "Tân Sửu",
+    "Canh Tý",
+    "Kỷ Hợi"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+rule_id,than_sat,source_group,source_members,result_branch,source_status,source_note
+TS-DM-001,Dịch Mã,Dần-Ngọ-Tuất,Dần;Ngọ;Tuất,Thân,VERIFIED_RULE,"REF-08-005; Tam Mệnh Thông Hội quyển 3, Luận Dịch Mã"
+TS-DM-002,Dịch Mã,Hợi-Mão-Mùi,Hợi;Mão;Mùi,Tỵ,VERIFIED_RULE,"REF-08-005; Tam Mệnh Thông Hội quyển 3, Luận Dịch Mã"
+TS-DM-003,Dịch Mã,Thân-Tý-Thìn,Thân;Tý;Thìn,Dần,VERIFIED_RULE,"REF-08-005; Tam Mệnh Thông Hội quyển 3, Luận Dịch Mã"
+TS-DM-004,Dịch Mã,Tỵ-Dậu-Sửu,Tỵ;Dậu;Sửu,Hợi,VERIFIED_RULE,"REF-08-005; Tam Mệnh Thông Hội quyển 3, Luận Dịch Mã"

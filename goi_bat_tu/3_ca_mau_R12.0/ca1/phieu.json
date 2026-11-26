@@ -1,0 +1,1599 @@
+{
+ "dau_vao": {
+  "gio_dia_phuong": "30/05/1998 11:30",
+  "gioi_tinh": "nam",
+  "mui_gio": "UTC+7",
+  "ghi_chu_mui_gio": "giờ dân sự Việt Nam",
+  "quy_uoc_doi_ngay": "00:00",
+  "gio_UTC": "30/05/1998 04:30"
+ },
+ "am_lich": {
+  "ngay": 5,
+  "thang": 5,
+  "nam": 1998,
+  "nhuan": false,
+  "chuoi": "05/05/1998 (Mậu Dần)"
+ },
+ "tiet": {
+  "tiet_truoc": "Lập Hạ",
+  "luc_tiet_truoc": "06/05/1998 00:03",
+  "tiet_sau": "Mang Chủng",
+  "luc_tiet_sau": "06/06/1998 04:13",
+  "phut_tu_tiet_truoc": 35247,
+  "phut_den_tiet_sau": 9643,
+  "kinh_do_mat_troi": 68.5841
+ },
+ "tu_tru": [
+  {
+   "tru": "Năm",
+   "can_chi": "Mậu Dần",
+   "can": "Mậu",
+   "chi": "Dần",
+   "hanh_can": "Thổ",
+   "hanh_chi": "Mộc",
+   "thap_than_can": "Thương Quan",
+   "tang_can": [
+    {
+     "can": "Giáp",
+     "thap_than": "Chính Ấn",
+     "vi_tri": "bản khí"
+    },
+    {
+     "can": "Bính",
+     "thap_than": "Kiếp Tài",
+     "vi_tri": "trung khí"
+    },
+    {
+     "can": "Mậu",
+     "thap_than": "Thương Quan",
+     "vi_tri": "dư khí"
+    }
+   ],
+   "truong_sinh_nhat_chu": {
+    "he_duong_thuan_am_nghich": "Tử",
+    "he_ngu_hanh_dong_hanh": "Trường Sinh"
+   }
+  },
+  {
+   "tru": "Tháng",
+   "can_chi": "Đinh Tỵ",
+   "can": "Đinh",
+   "chi": "Tỵ",
+   "hanh_can": "Hỏa",
+   "hanh_chi": "Hỏa",
+   "thap_than_can": "Tỷ Kiên",
+   "tang_can": [
+    {
+     "can": "Bính",
+     "thap_than": "Kiếp Tài",
+     "vi_tri": "bản khí"
+    },
+    {
+     "can": "Mậu",
+     "thap_than": "Thương Quan",
+     "vi_tri": "trung khí"
+    },
+    {
+     "can": "Canh",
+     "thap_than": "Chính Tài",
+     "vi_tri": "dư khí"
+    }
+   ],
+   "truong_sinh_nhat_chu": {
+    "he_duong_thuan_am_nghich": "Đế Vượng",
+    "he_ngu_hanh_dong_hanh": "Lâm Quan"
+   }
+  },
+  {
+   "tru": "Ngày",
+   "can_chi": "Đinh Sửu",
+   "can": "Đinh",
+   "chi": "Sửu",
+   "hanh_can": "Hỏa",
+   "hanh_chi": "Thổ",
+   "thap_than_can": "Nhật chủ",
+   "tang_can": [
+    {
+     "can": "Kỷ",
+     "thap_than": "Thực Thần",
+     "vi_tri": "bản khí"
+    },
+    {
+     "can": "Quý",
+     "thap_than": "Thất Sát",
+     "vi_tri": "trung khí"
+    },
+    {
+     "can": "Tân",
+     "thap_than": "Thiên Tài",
+     "vi_tri": "dư khí"
+    }
+   ],
+   "truong_sinh_nhat_chu": {
+    "he_duong_thuan_am_nghich": "Mộ",
+    "he_ngu_hanh_dong_hanh": "Dưỡng"
+   }
+  },
+  {
+   "tru": "Giờ",
+   "can_chi": "Bính Ngọ",
+   "can": "Bính",
+   "chi": "Ngọ",
+   "hanh_can": "Hỏa",
+   "hanh_chi": "Hỏa",
+   "thap_than_can": "Kiếp Tài",
+   "tang_can": [
+    {
+     "can": "Đinh",
+     "thap_than": "Tỷ Kiên",
+     "vi_tri": "bản khí"
+    },
+    {
+     "can": "Kỷ",
+     "thap_than": "Thực Thần",
+     "vi_tri": "trung khí"
+    }
+   ],
+   "truong_sinh_nhat_chu": {
+    "he_duong_thuan_am_nghich": "Lâm Quan",
+    "he_ngu_hanh_dong_hanh": "Đế Vượng"
+   }
+  }
+ ],
+ "nguyet_lenh": {
+  "chi": "Tỵ",
+  "mua": "đầu hạ",
+  "ban_khi": "Bính",
+  "hanh_ban_khi": "Hỏa"
+ },
+ "nhat_chu": {
+  "can": "Đinh",
+  "hanh": "Hỏa",
+  "am_duong": "âm"
+ },
+ "ranh_gio": {
+  "canh": "giờ Ngọ",
+  "phut_tu_dau_canh": 30,
+  "phut_den_canh_sau": 90,
+  "tru_gio_canh_truoc": "Ất Tỵ",
+  "tru_gio_canh_sau": "Đinh Mùi"
+ },
+ "quan_he_nguyen_cuc": [
+  {
+   "giua": "Năm - Tháng",
+   "quan_he": [
+    "Dần hại Tỵ (lục hại)",
+    "Dần hình Tỵ (thuộc tam hình vô ân)"
+   ]
+  },
+  {
+   "giua": "Năm - Giờ",
+   "quan_he": [
+    "Dần Ngọ bán tam hợp (cục Hỏa)"
+   ]
+  },
+  {
+   "giua": "Tháng - Ngày",
+   "quan_he": [
+    "Tỵ Sửu củng hợp thiếu Dậu (cục Kim)"
+   ]
+  },
+  {
+   "giua": "Ngày - Giờ",
+   "quan_he": [
+    "Sửu hại Ngọ (lục hại)"
+   ]
+  }
+ ],
+ "to_hop_ba_chu": [],
+ "thong_can": [
+  {
+   "can": "Mậu trụ Năm",
+   "goc": [
+    "Mậu ở chi Dần trụ Năm (dư khí)",
+    "Mậu ở chi Tỵ trụ Tháng (trung khí)",
+    "Kỷ ở chi Sửu trụ Ngày (bản khí)",
+    "Kỷ ở chi Ngọ trụ Giờ (trung khí)"
+   ]
+  },
+  {
+   "can": "Đinh trụ Tháng",
+   "goc": [
+    "Bính ở chi Dần trụ Năm (trung khí)",
+    "Bính ở chi Tỵ trụ Tháng (bản khí)",
+    "Đinh ở chi Ngọ trụ Giờ (bản khí)"
+   ]
+  },
+  {
+   "can": "Đinh trụ Ngày",
+   "goc": [
+    "Bính ở chi Dần trụ Năm (trung khí)",
+    "Bính ở chi Tỵ trụ Tháng (bản khí)",
+    "Đinh ở chi Ngọ trụ Giờ (bản khí)"
+   ]
+  },
+  {
+   "can": "Bính trụ Giờ",
+   "goc": [
+    "Bính ở chi Dần trụ Năm (trung khí)",
+    "Bính ở chi Tỵ trụ Tháng (bản khí)",
+    "Đinh ở chi Ngọ trụ Giờ (bản khí)"
+   ]
+  }
+ ],
+ "khong_vong": {
+  "theo_tru_ngay": {
+   "tuan": "Giáp Tuất",
+   "chi": [
+    "Thân",
+    "Dậu"
+   ],
+   "chi_nguyen_cuc_roi_vao": []
+  },
+  "theo_tru_nam": {
+   "tuan": "Giáp Tuất",
+   "chi": [
+    "Thân",
+    "Dậu"
+   ],
+   "chi_nguyen_cuc_roi_vao": []
+  }
+ },
+ "dich_ma": {
+  "theo_chi_nam": "Thân",
+  "theo_chi_ngay": "Hợi",
+  "co_trong_nguyen_cuc": []
+ },
+ "khoi_van": {
+  "chieu": "thuận",
+  "ly_do": "Dương Nam",
+  "tinh_den": "tiết Mang Chủng lúc 06/06/1998 04:13",
+  "so_ngay": 6.6968,
+  "quy_doi": "2 năm 2 tháng 24 ngày",
+  "ngay_khoi_van": "23/08/2000"
+ },
+ "dai_van": [
+  {
+   "thu_tu": 1,
+   "can_chi": "Mậu Ngọ",
+   "tu": "08/2000",
+   "den": "08/2010",
+   "tuoi": "2-12",
+   "thap_than_can": "Thương Quan",
+   "tang_can_chi": [
+    "Đinh (Tỷ Kiên)",
+    "Kỷ (Thực Thần)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Năm: Ngọ Dần bán tam hợp (cục Hỏa)",
+    "với trụ Ngày: Ngọ hại Sửu (lục hại)",
+    "với trụ Giờ: Ngọ tự hình Ngọ"
+   ]
+  },
+  {
+   "thu_tu": 2,
+   "can_chi": "Kỷ Mùi",
+   "tu": "08/2010",
+   "den": "08/2020",
+   "tuoi": "12-22",
+   "thap_than_can": "Thực Thần",
+   "tang_can_chi": [
+    "Kỷ (Thực Thần)",
+    "Đinh (Tỷ Kiên)",
+    "Ất (Thiên Ấn)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Ngày: Mùi xung Sửu (lục xung); chạm Mộc khố và Kim khố, cần xét điều kiện mở khố; Mùi hình Sửu (thuộc tam hình trì thế)",
+    "với trụ Giờ: Mùi hợp Ngọ (lục hợp, hướng Hỏa/Thổ)",
+    "Tam hội Hỏa phương: Tỵ (Tháng), Ngọ (Giờ), Mùi (Đại Vận)"
+   ]
+  },
+  {
+   "thu_tu": 3,
+   "can_chi": "Canh Thân",
+   "tu": "08/2020",
+   "den": "08/2030",
+   "tuoi": "22-32",
+   "thap_than_can": "Chính Tài",
+   "tang_can_chi": [
+    "Canh (Chính Tài)",
+    "Nhâm (Chính Quan)",
+    "Mậu (Thương Quan)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Năm: Thân xung Dần (lục xung); Thân hình Dần (thuộc tam hình vô ân)",
+    "với trụ Tháng: Thân hợp Tỵ (lục hợp, hướng Thủy); Thân phá Tỵ; Thân hình Tỵ (thuộc tam hình vô ân)",
+    "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận)"
+   ]
+  },
+  {
+   "thu_tu": 4,
+   "can_chi": "Tân Dậu",
+   "tu": "08/2030",
+   "den": "08/2040",
+   "tuoi": "32-42",
+   "thap_than_can": "Thiên Tài",
+   "tang_can_chi": [
+    "Tân (Thiên Tài)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Tháng: Dậu Tỵ bán tam hợp (cục Kim)",
+    "với trụ Ngày: Dậu Sửu bán tam hợp (cục Kim)",
+    "với trụ Giờ: Tân hợp Bính (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện)",
+    "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Đại Vận), Sửu (Ngày)"
+   ]
+  },
+  {
+   "thu_tu": 5,
+   "can_chi": "Nhâm Tuất",
+   "tu": "08/2040",
+   "den": "08/2050",
+   "tuoi": "42-52",
+   "thap_than_can": "Chính Quan",
+   "tang_can_chi": [
+    "Mậu (Thương Quan)",
+    "Tân (Thiên Tài)",
+    "Đinh (Tỷ Kiên)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Năm: Tuất Dần củng hợp thiếu Ngọ (cục Hỏa)",
+    "với trụ Tháng: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện)",
+    "với trụ Ngày: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện); Tuất hình Sửu (thuộc tam hình trì thế)",
+    "với trụ Giờ: Nhâm xung Bính (thiên can tương xung); Tuất Ngọ bán tam hợp (cục Hỏa)",
+    "Tam hợp Hỏa cục: Dần (Năm), Ngọ (Giờ), Tuất (Đại Vận)"
+   ]
+  },
+  {
+   "thu_tu": 6,
+   "can_chi": "Quý Hợi",
+   "tu": "08/2050",
+   "den": "08/2060",
+   "tuoi": "52-62",
+   "thap_than_can": "Thất Sát",
+   "tang_can_chi": [
+    "Nhâm (Chính Quan)",
+    "Giáp (Chính Ấn)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Năm: Quý hợp Mậu (ngũ hợp, hướng Hỏa; hóa hay không phải xét điều kiện); Hợi hợp Dần (lục hợp, hướng Mộc); Hợi phá Dần",
+    "với trụ Tháng: Quý xung Đinh (thiên can tương xung); Hợi xung Tỵ (lục xung); phản ngâm (thiên khắc địa xung)",
+    "với trụ Ngày: Quý xung Đinh (thiên can tương xung)"
+   ]
+  },
+  {
+   "thu_tu": 7,
+   "can_chi": "Giáp Tý",
+   "tu": "08/2060",
+   "den": "08/2070",
+   "tuoi": "62-72",
+   "thap_than_can": "Chính Ấn",
+   "tang_can_chi": [
+    "Quý (Thất Sát)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Ngày: Tý hợp Sửu (lục hợp, hướng Thổ)",
+    "với trụ Giờ: Tý xung Ngọ (lục xung)"
+   ]
+  },
+  {
+   "thu_tu": 8,
+   "can_chi": "Ất Sửu",
+   "tu": "08/2070",
+   "den": "08/2080",
+   "tuoi": "72-82",
+   "thap_than_can": "Thiên Ấn",
+   "tang_can_chi": [
+    "Kỷ (Thực Thần)",
+    "Quý (Thất Sát)",
+    "Tân (Thiên Tài)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Tháng: Sửu Tỵ củng hợp thiếu Dậu (cục Kim)",
+    "với trụ Giờ: Sửu hại Ngọ (lục hại)"
+   ]
+  },
+  {
+   "thu_tu": 9,
+   "can_chi": "Bính Dần",
+   "tu": "08/2080",
+   "den": "08/2090",
+   "tuoi": "82-92",
+   "thap_than_can": "Kiếp Tài",
+   "tang_can_chi": [
+    "Giáp (Chính Ấn)",
+    "Bính (Kiếp Tài)",
+    "Mậu (Thương Quan)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Tháng: Dần hại Tỵ (lục hại); Dần hình Tỵ (thuộc tam hình vô ân)",
+    "với trụ Giờ: Dần Ngọ bán tam hợp (cục Hỏa)"
+   ]
+  },
+  {
+   "thu_tu": 10,
+   "can_chi": "Đinh Mão",
+   "tu": "08/2090",
+   "den": "08/2100",
+   "tuoi": "92-102",
+   "thap_than_can": "Tỷ Kiên",
+   "tang_can_chi": [
+    "Ất (Thiên Ấn)"
+   ],
+   "quan_he_voi_nguyen_cuc": [
+    "với trụ Giờ: Mão phá Ngọ"
+   ]
+  }
+ ],
+ "luu_nien": [
+  {
+   "nam": 2026,
+   "can_chi": "Bính Ngọ",
+   "hieu_luc": "04/02/2026 03:02 đến 04/02/2027 08:46",
+   "tuoi_duong_lich": 28,
+   "tuoi_mu": 29,
+   "thap_than_can": "Kiếp Tài",
+   "tang_can_chi": [
+    "Đinh (Tỷ Kiên)",
+    "Kỷ (Thực Thần)"
+   ],
+   "giao_van_trong_nam": [],
+   "theo_dai_van": [
+    {
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Ngọ Dần bán tam hợp (cục Hỏa)",
+      "với trụ Ngày: Ngọ hại Sửu (lục hại)",
+      "với trụ Giờ: Ngọ tự hình Ngọ; phục ngâm (trùng nguyên trụ Bính Ngọ)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận)"
+     ]
+    }
+   ],
+   "ghi_chu": [],
+   "luu_nguyet": [
+    {
+     "thang": 1,
+     "tiet": "Lập Xuân",
+     "can_chi": "Canh Dần",
+     "tu": "04/02/2026 03:02",
+     "den": "05/03/2026 20:58",
+     "thap_than_can": "Chính Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Dần hại Tỵ (lục hại); Dần hình Tỵ (thuộc tam hình vô ân)",
+      "với trụ Giờ: Dần Ngọ bán tam hợp (cục Hỏa)",
+      "với Đại Vận: Dần xung Thân (lục xung); Dần hình Thân (thuộc tam hình vô ân)",
+      "với Lưu Niên: Dần Ngọ bán tam hợp (cục Hỏa)",
+      "Đủ tam hình vô ân: Dần (Năm/Lưu Nguyệt), Tỵ (Tháng), Thân (Đại Vận)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 2,
+     "tiet": "Kinh Trập",
+     "can_chi": "Tân Mão",
+     "tu": "05/03/2026 20:58",
+     "den": "05/04/2026 01:39",
+     "thap_than_can": "Thiên Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Giờ: Tân hợp Bính (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện); Mão phá Ngọ",
+      "với Lưu Niên: Tân hợp Bính (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện); Mão phá Ngọ"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 3,
+     "tiet": "Thanh Minh",
+     "can_chi": "Nhâm Thìn",
+     "tu": "05/04/2026 01:39",
+     "den": "05/05/2026 18:48",
+     "thap_than_can": "Chính Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện)",
+      "với trụ Ngày: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện); Thìn phá Sửu",
+      "với trụ Giờ: Nhâm xung Bính (thiên can tương xung)",
+      "với Đại Vận: Thìn Thân củng hợp thiếu Tý (cục Thủy)",
+      "với Lưu Niên: Nhâm xung Bính (thiên can tương xung)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 4,
+     "tiet": "Lập Hạ",
+     "can_chi": "Quý Tỵ",
+     "tu": "05/05/2026 18:48",
+     "den": "05/06/2026 22:48",
+     "thap_than_can": "Thất Sát",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Quý hợp Mậu (ngũ hợp, hướng Hỏa; hóa hay không phải xét điều kiện); Tỵ hại Dần (lục hại); Tỵ hình Dần (thuộc tam hình vô ân)",
+      "với trụ Tháng: Quý xung Đinh (thiên can tương xung)",
+      "với trụ Ngày: Quý xung Đinh (thiên can tương xung); Tỵ Sửu củng hợp thiếu Dậu (cục Kim)",
+      "với Đại Vận: Tỵ hợp Thân (lục hợp, hướng Thủy); Tỵ phá Thân; Tỵ hình Thân (thuộc tam hình vô ân)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng/Lưu Nguyệt), Thân (Đại Vận)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 5,
+     "tiet": "Mang Chủng",
+     "can_chi": "Giáp Ngọ",
+     "tu": "05/06/2026 22:48",
+     "den": "07/07/2026 08:56",
+     "thap_than_can": "Chính Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Ngọ Dần bán tam hợp (cục Hỏa)",
+      "với trụ Ngày: Ngọ hại Sửu (lục hại)",
+      "với trụ Giờ: Ngọ tự hình Ngọ",
+      "với Đại Vận: Giáp xung Canh (thiên can tương xung)",
+      "với Lưu Niên: Ngọ tự hình Ngọ"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 6,
+     "tiet": "Tiểu Thử",
+     "can_chi": "Ất Mùi",
+     "tu": "07/07/2026 08:56",
+     "den": "07/08/2026 18:42",
+     "thap_than_can": "Thiên Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Mùi xung Sửu (lục xung); chạm Mộc khố và Kim khố, cần xét điều kiện mở khố; Mùi hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Mùi hợp Ngọ (lục hợp, hướng Hỏa/Thổ)",
+      "với Đại Vận: Ất hợp Canh (ngũ hợp, hướng Kim; hóa hay không phải xét điều kiện)",
+      "với Lưu Niên: Mùi hợp Ngọ (lục hợp, hướng Hỏa/Thổ)",
+      "Tam hội Hỏa phương: Tỵ (Tháng), Ngọ (Giờ/Lưu Niên), Mùi (Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 7,
+     "tiet": "Lập Thu",
+     "can_chi": "Bính Thân",
+     "tu": "07/08/2026 18:42",
+     "den": "07/09/2026 21:41",
+     "thap_than_can": "Kiếp Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Thân xung Dần (lục xung); Thân hình Dần (thuộc tam hình vô ân)",
+      "với trụ Tháng: Thân hợp Tỵ (lục hợp, hướng Thủy); Thân phá Tỵ; Thân hình Tỵ (thuộc tam hình vô ân)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận/Lưu Nguyệt)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 8,
+     "tiet": "Bạch Lộ",
+     "can_chi": "Đinh Dậu",
+     "tu": "07/09/2026 21:41",
+     "den": "08/10/2026 13:29",
+     "thap_than_can": "Tỷ Kiên",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Dậu Tỵ bán tam hợp (cục Kim)",
+      "với trụ Ngày: Dậu Sửu bán tam hợp (cục Kim)",
+      "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Lưu Nguyệt), Sửu (Ngày)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 9,
+     "tiet": "Hàn Lộ",
+     "can_chi": "Mậu Tuất",
+     "tu": "08/10/2026 13:29",
+     "den": "07/11/2026 16:51",
+     "thap_than_can": "Thương Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Tuất Dần củng hợp thiếu Ngọ (cục Hỏa)",
+      "với trụ Ngày: Tuất hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Tuất Ngọ bán tam hợp (cục Hỏa)",
+      "với Lưu Niên: Tuất Ngọ bán tam hợp (cục Hỏa)",
+      "Tam hợp Hỏa cục: Dần (Năm), Ngọ (Giờ/Lưu Niên), Tuất (Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 10,
+     "tiet": "Lập Đông",
+     "can_chi": "Kỷ Hợi",
+     "tu": "07/11/2026 16:51",
+     "den": "07/12/2026 09:52",
+     "thap_than_can": "Thực Thần",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Hợi hợp Dần (lục hợp, hướng Mộc); Hợi phá Dần",
+      "với trụ Tháng: Hợi xung Tỵ (lục xung)",
+      "với Đại Vận: Hợi hại Thân (lục hại)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 11,
+     "tiet": "Đại Tuyết",
+     "can_chi": "Canh Tý",
+     "tu": "07/12/2026 09:52",
+     "den": "05/01/2027 21:09",
+     "thap_than_can": "Chính Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Tý hợp Sửu (lục hợp, hướng Thổ)",
+      "với trụ Giờ: Tý xung Ngọ (lục xung); phản ngâm (thiên khắc địa xung)",
+      "với Đại Vận: Tý Thân bán tam hợp (cục Thủy)",
+      "với Lưu Niên: Tý xung Ngọ (lục xung); phản ngâm (thiên khắc địa xung)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 12,
+     "tiet": "Tiểu Hàn",
+     "can_chi": "Tân Sửu",
+     "tu": "05/01/2027 21:09",
+     "den": "04/02/2027 08:46",
+     "thap_than_can": "Thiên Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Sửu Tỵ củng hợp thiếu Dậu (cục Kim)",
+      "với trụ Giờ: Tân hợp Bính (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện); Sửu hại Ngọ (lục hại)",
+      "với Lưu Niên: Tân hợp Bính (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện); Sửu hại Ngọ (lục hại)"
+     ],
+     "ghi_chu": []
+    }
+   ]
+  },
+  {
+   "nam": 2027,
+   "can_chi": "Đinh Mùi",
+   "hieu_luc": "04/02/2027 08:46 đến 04/02/2028 14:31",
+   "tuoi_duong_lich": 29,
+   "tuoi_mu": 30,
+   "thap_than_can": "Tỷ Kiên",
+   "tang_can_chi": [
+    "Kỷ (Thực Thần)",
+    "Đinh (Tỷ Kiên)",
+    "Ất (Thiên Ấn)"
+   ],
+   "giao_van_trong_nam": [],
+   "theo_dai_van": [
+    {
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Mùi xung Sửu (lục xung); chạm Mộc khố và Kim khố, cần xét điều kiện mở khố; Mùi hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Mùi hợp Ngọ (lục hợp, hướng Hỏa/Thổ)",
+      "Tam hội Hỏa phương: Tỵ (Tháng), Ngọ (Giờ), Mùi (Lưu Niên)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận)"
+     ]
+    }
+   ],
+   "ghi_chu": [],
+   "luu_nguyet": [
+    {
+     "thang": 1,
+     "tiet": "Lập Xuân",
+     "can_chi": "Nhâm Dần",
+     "tu": "04/02/2027 08:46",
+     "den": "06/03/2027 02:39",
+     "thap_than_can": "Chính Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện); Dần hại Tỵ (lục hại); Dần hình Tỵ (thuộc tam hình vô ân)",
+      "với trụ Ngày: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện)",
+      "với trụ Giờ: Nhâm xung Bính (thiên can tương xung); Dần Ngọ bán tam hợp (cục Hỏa)",
+      "với Đại Vận: Dần xung Thân (lục xung); Dần hình Thân (thuộc tam hình vô ân)",
+      "với Lưu Niên: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện)",
+      "Đủ tam hình vô ân: Dần (Năm/Lưu Nguyệt), Tỵ (Tháng), Thân (Đại Vận)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 2,
+     "tiet": "Kinh Trập",
+     "can_chi": "Quý Mão",
+     "tu": "06/03/2027 02:39",
+     "den": "05/04/2027 07:17",
+     "thap_than_can": "Thất Sát",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Quý hợp Mậu (ngũ hợp, hướng Hỏa; hóa hay không phải xét điều kiện)",
+      "với trụ Tháng: Quý xung Đinh (thiên can tương xung)",
+      "với trụ Ngày: Quý xung Đinh (thiên can tương xung)",
+      "với trụ Giờ: Mão phá Ngọ",
+      "với Lưu Niên: Quý xung Đinh (thiên can tương xung); Mão Mùi bán tam hợp (cục Mộc)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 3,
+     "tiet": "Thanh Minh",
+     "can_chi": "Giáp Thìn",
+     "tu": "05/04/2027 07:17",
+     "den": "06/05/2027 00:25",
+     "thap_than_can": "Chính Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Thìn phá Sửu",
+      "với Đại Vận: Giáp xung Canh (thiên can tương xung); Thìn Thân củng hợp thiếu Tý (cục Thủy)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 4,
+     "tiet": "Lập Hạ",
+     "can_chi": "Ất Tỵ",
+     "tu": "06/05/2027 00:25",
+     "den": "06/06/2027 04:25",
+     "thap_than_can": "Thiên Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Tỵ hại Dần (lục hại); Tỵ hình Dần (thuộc tam hình vô ân)",
+      "với trụ Ngày: Tỵ Sửu củng hợp thiếu Dậu (cục Kim)",
+      "với Đại Vận: Ất hợp Canh (ngũ hợp, hướng Kim; hóa hay không phải xét điều kiện); Tỵ hợp Thân (lục hợp, hướng Thủy); Tỵ phá Thân; Tỵ hình Thân (thuộc tam hình vô ân)",
+      "Tam hội Hỏa phương: Tỵ (Tháng/Lưu Nguyệt), Ngọ (Giờ), Mùi (Lưu Niên)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng/Lưu Nguyệt), Thân (Đại Vận)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 5,
+     "tiet": "Mang Chủng",
+     "can_chi": "Bính Ngọ",
+     "tu": "06/06/2027 04:25",
+     "den": "07/07/2027 14:36",
+     "thap_than_can": "Kiếp Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Ngọ Dần bán tam hợp (cục Hỏa)",
+      "với trụ Ngày: Ngọ hại Sửu (lục hại)",
+      "với trụ Giờ: Ngọ tự hình Ngọ; phục ngâm (trùng nguyên trụ Bính Ngọ)",
+      "với Lưu Niên: Ngọ hợp Mùi (lục hợp, hướng Hỏa/Thổ)",
+      "Tam hội Hỏa phương: Tỵ (Tháng), Ngọ (Giờ/Lưu Nguyệt), Mùi (Lưu Niên)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 6,
+     "tiet": "Tiểu Thử",
+     "can_chi": "Đinh Mùi",
+     "tu": "07/07/2027 14:36",
+     "den": "08/08/2027 00:26",
+     "thap_than_can": "Tỷ Kiên",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Mùi xung Sửu (lục xung); chạm Mộc khố và Kim khố, cần xét điều kiện mở khố; Mùi hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Mùi hợp Ngọ (lục hợp, hướng Hỏa/Thổ)",
+      "với Lưu Niên: phục ngâm (trùng nguyên trụ Đinh Mùi)",
+      "Tam hội Hỏa phương: Tỵ (Tháng), Ngọ (Giờ), Mùi (Lưu Niên/Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 7,
+     "tiet": "Lập Thu",
+     "can_chi": "Mậu Thân",
+     "tu": "08/08/2027 00:26",
+     "den": "08/09/2027 03:28",
+     "thap_than_can": "Thương Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Thân xung Dần (lục xung); Thân hình Dần (thuộc tam hình vô ân)",
+      "với trụ Tháng: Thân hợp Tỵ (lục hợp, hướng Thủy); Thân phá Tỵ; Thân hình Tỵ (thuộc tam hình vô ân)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận/Lưu Nguyệt)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 8,
+     "tiet": "Bạch Lộ",
+     "can_chi": "Kỷ Dậu",
+     "tu": "08/09/2027 03:28",
+     "den": "08/10/2027 19:16",
+     "thap_than_can": "Thực Thần",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Dậu Tỵ bán tam hợp (cục Kim)",
+      "với trụ Ngày: Dậu Sửu bán tam hợp (cục Kim)",
+      "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Lưu Nguyệt), Sửu (Ngày)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 9,
+     "tiet": "Hàn Lộ",
+     "can_chi": "Canh Tuất",
+     "tu": "08/10/2027 19:16",
+     "den": "07/11/2027 22:38",
+     "thap_than_can": "Chính Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Tuất Dần củng hợp thiếu Ngọ (cục Hỏa)",
+      "với trụ Ngày: Tuất hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Tuất Ngọ bán tam hợp (cục Hỏa)",
+      "với Lưu Niên: Tuất phá Mùi; Tuất hình Mùi (thuộc tam hình trì thế)",
+      "Tam hợp Hỏa cục: Dần (Năm), Ngọ (Giờ), Tuất (Lưu Nguyệt)",
+      "Đủ tam hình trì thế: Sửu (Ngày), Tuất (Lưu Nguyệt), Mùi (Lưu Niên)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 10,
+     "tiet": "Lập Đông",
+     "can_chi": "Tân Hợi",
+     "tu": "07/11/2027 22:38",
+     "den": "07/12/2027 15:37",
+     "thap_than_can": "Thiên Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Hợi hợp Dần (lục hợp, hướng Mộc); Hợi phá Dần",
+      "với trụ Tháng: Hợi xung Tỵ (lục xung); phản ngâm (thiên khắc địa xung)",
+      "với trụ Giờ: Tân hợp Bính (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện)",
+      "với Đại Vận: Hợi hại Thân (lục hại)",
+      "với Lưu Niên: Hợi Mùi củng hợp thiếu Mão (cục Mộc)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 11,
+     "tiet": "Đại Tuyết",
+     "can_chi": "Nhâm Tý",
+     "tu": "07/12/2027 15:37",
+     "den": "06/01/2028 02:54",
+     "thap_than_can": "Chính Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện)",
+      "với trụ Ngày: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện); Tý hợp Sửu (lục hợp, hướng Thổ)",
+      "với trụ Giờ: Nhâm xung Bính (thiên can tương xung); Tý xung Ngọ (lục xung); phản ngâm (thiên khắc địa xung)",
+      "với Đại Vận: Tý Thân bán tam hợp (cục Thủy)",
+      "với Lưu Niên: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện); Tý hại Mùi (lục hại)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 12,
+     "tiet": "Tiểu Hàn",
+     "can_chi": "Quý Sửu",
+     "tu": "06/01/2028 02:54",
+     "den": "04/02/2028 14:31",
+     "thap_than_can": "Thất Sát",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Quý hợp Mậu (ngũ hợp, hướng Hỏa; hóa hay không phải xét điều kiện)",
+      "với trụ Tháng: Quý xung Đinh (thiên can tương xung); Sửu Tỵ củng hợp thiếu Dậu (cục Kim)",
+      "với trụ Ngày: Quý xung Đinh (thiên can tương xung)",
+      "với trụ Giờ: Sửu hại Ngọ (lục hại)",
+      "với Lưu Niên: Quý xung Đinh (thiên can tương xung); Sửu xung Mùi (lục xung); chạm Kim khố và Mộc khố, cần xét điều kiện mở khố; phản ngâm (thiên khắc địa xung); Sửu hình Mùi (thuộc tam hình trì thế)"
+     ],
+     "ghi_chu": []
+    }
+   ]
+  },
+  {
+   "nam": 2028,
+   "can_chi": "Mậu Thân",
+   "hieu_luc": "04/02/2028 14:31 đến 03/02/2029 20:20",
+   "tuoi_duong_lich": 30,
+   "tuoi_mu": 31,
+   "thap_than_can": "Thương Quan",
+   "tang_can_chi": [
+    "Canh (Chính Tài)",
+    "Nhâm (Chính Quan)",
+    "Mậu (Thương Quan)"
+   ],
+   "giao_van_trong_nam": [],
+   "theo_dai_van": [
+    {
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Thân xung Dần (lục xung); Thân hình Dần (thuộc tam hình vô ân)",
+      "với trụ Tháng: Thân hợp Tỵ (lục hợp, hướng Thủy); Thân phá Tỵ; Thân hình Tỵ (thuộc tam hình vô ân)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận/Lưu Niên)"
+     ]
+    }
+   ],
+   "ghi_chu": [
+    "chi năm là Dịch Mã của lá số",
+    "chi năm trùng chi Không Vong theo trụ ngày (chỉ có ý nghĩa nếu nguyên cục có chi lâm Không Vong)"
+   ],
+   "luu_nguyet": [
+    {
+     "thang": 1,
+     "tiet": "Lập Xuân",
+     "can_chi": "Giáp Dần",
+     "tu": "04/02/2028 14:31",
+     "den": "05/03/2028 08:24",
+     "thap_than_can": "Chính Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Dần hại Tỵ (lục hại); Dần hình Tỵ (thuộc tam hình vô ân)",
+      "với trụ Giờ: Dần Ngọ bán tam hợp (cục Hỏa)",
+      "với Đại Vận: Giáp xung Canh (thiên can tương xung); Dần xung Thân (lục xung); phản ngâm (thiên khắc địa xung); Dần hình Thân (thuộc tam hình vô ân)",
+      "với Lưu Niên: Dần xung Thân (lục xung); phản ngâm (thiên khắc địa xung); Dần hình Thân (thuộc tam hình vô ân)",
+      "Đủ tam hình vô ân: Dần (Năm/Lưu Nguyệt), Tỵ (Tháng), Thân (Đại Vận/Lưu Niên)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 2,
+     "tiet": "Kinh Trập",
+     "can_chi": "Ất Mão",
+     "tu": "05/03/2028 08:24",
+     "den": "04/04/2028 13:02",
+     "thap_than_can": "Thiên Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Giờ: Mão phá Ngọ",
+      "với Đại Vận: Ất hợp Canh (ngũ hợp, hướng Kim; hóa hay không phải xét điều kiện)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 3,
+     "tiet": "Thanh Minh",
+     "can_chi": "Bính Thìn",
+     "tu": "04/04/2028 13:02",
+     "den": "05/05/2028 06:12",
+     "thap_than_can": "Kiếp Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Thìn phá Sửu",
+      "với Đại Vận: Thìn Thân củng hợp thiếu Tý (cục Thủy)",
+      "với Lưu Niên: Thìn Thân củng hợp thiếu Tý (cục Thủy)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 4,
+     "tiet": "Lập Hạ",
+     "can_chi": "Đinh Tỵ",
+     "tu": "05/05/2028 06:12",
+     "den": "05/06/2028 10:15",
+     "thap_than_can": "Tỷ Kiên",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Tỵ hại Dần (lục hại); Tỵ hình Dần (thuộc tam hình vô ân)",
+      "với trụ Tháng: phục ngâm (trùng nguyên trụ Đinh Tỵ)",
+      "với trụ Ngày: Tỵ Sửu củng hợp thiếu Dậu (cục Kim)",
+      "với Đại Vận: Tỵ hợp Thân (lục hợp, hướng Thủy); Tỵ phá Thân; Tỵ hình Thân (thuộc tam hình vô ân)",
+      "với Lưu Niên: Tỵ hợp Thân (lục hợp, hướng Thủy); Tỵ phá Thân; Tỵ hình Thân (thuộc tam hình vô ân)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng/Lưu Nguyệt), Thân (Đại Vận/Lưu Niên)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 5,
+     "tiet": "Mang Chủng",
+     "can_chi": "Mậu Ngọ",
+     "tu": "05/06/2028 10:15",
+     "den": "06/07/2028 20:30",
+     "thap_than_can": "Thương Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Ngọ Dần bán tam hợp (cục Hỏa)",
+      "với trụ Ngày: Ngọ hại Sửu (lục hại)",
+      "với trụ Giờ: Ngọ tự hình Ngọ"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 6,
+     "tiet": "Tiểu Thử",
+     "can_chi": "Kỷ Mùi",
+     "tu": "06/07/2028 20:30",
+     "den": "07/08/2028 06:20",
+     "thap_than_can": "Thực Thần",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Mùi xung Sửu (lục xung); chạm Mộc khố và Kim khố, cần xét điều kiện mở khố; Mùi hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Mùi hợp Ngọ (lục hợp, hướng Hỏa/Thổ)",
+      "Tam hội Hỏa phương: Tỵ (Tháng), Ngọ (Giờ), Mùi (Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 7,
+     "tiet": "Lập Thu",
+     "can_chi": "Canh Thân",
+     "tu": "07/08/2028 06:20",
+     "den": "07/09/2028 09:21",
+     "thap_than_can": "Chính Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Thân xung Dần (lục xung); Thân hình Dần (thuộc tam hình vô ân)",
+      "với trụ Tháng: Thân hợp Tỵ (lục hợp, hướng Thủy); Thân phá Tỵ; Thân hình Tỵ (thuộc tam hình vô ân)",
+      "với Đại Vận: phục ngâm (trùng nguyên trụ Canh Thân)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận/Lưu Niên/Lưu Nguyệt)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 8,
+     "tiet": "Bạch Lộ",
+     "can_chi": "Tân Dậu",
+     "tu": "07/09/2028 09:21",
+     "den": "08/10/2028 01:08",
+     "thap_than_can": "Thiên Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Dậu Tỵ bán tam hợp (cục Kim)",
+      "với trụ Ngày: Dậu Sửu bán tam hợp (cục Kim)",
+      "với trụ Giờ: Tân hợp Bính (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện)",
+      "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Lưu Nguyệt), Sửu (Ngày)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 9,
+     "tiet": "Hàn Lộ",
+     "can_chi": "Nhâm Tuất",
+     "tu": "08/10/2028 01:08",
+     "den": "07/11/2028 04:27",
+     "thap_than_can": "Chính Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Tuất Dần củng hợp thiếu Ngọ (cục Hỏa)",
+      "với trụ Tháng: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện)",
+      "với trụ Ngày: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện); Tuất hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Nhâm xung Bính (thiên can tương xung); Tuất Ngọ bán tam hợp (cục Hỏa)",
+      "Tam hợp Hỏa cục: Dần (Năm), Ngọ (Giờ), Tuất (Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 10,
+     "tiet": "Lập Đông",
+     "can_chi": "Quý Hợi",
+     "tu": "07/11/2028 04:27",
+     "den": "06/12/2028 21:24",
+     "thap_than_can": "Thất Sát",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Quý hợp Mậu (ngũ hợp, hướng Hỏa; hóa hay không phải xét điều kiện); Hợi hợp Dần (lục hợp, hướng Mộc); Hợi phá Dần",
+      "với trụ Tháng: Quý xung Đinh (thiên can tương xung); Hợi xung Tỵ (lục xung); phản ngâm (thiên khắc địa xung)",
+      "với trụ Ngày: Quý xung Đinh (thiên can tương xung)",
+      "với Đại Vận: Hợi hại Thân (lục hại)",
+      "với Lưu Niên: Quý hợp Mậu (ngũ hợp, hướng Hỏa; hóa hay không phải xét điều kiện); Hợi hại Thân (lục hại)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 11,
+     "tiet": "Đại Tuyết",
+     "can_chi": "Giáp Tý",
+     "tu": "06/12/2028 21:24",
+     "den": "05/01/2029 08:41",
+     "thap_than_can": "Chính Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Tý hợp Sửu (lục hợp, hướng Thổ)",
+      "với trụ Giờ: Tý xung Ngọ (lục xung)",
+      "với Đại Vận: Giáp xung Canh (thiên can tương xung); Tý Thân bán tam hợp (cục Thủy)",
+      "với Lưu Niên: Tý Thân bán tam hợp (cục Thủy)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 12,
+     "tiet": "Tiểu Hàn",
+     "can_chi": "Ất Sửu",
+     "tu": "05/01/2029 08:41",
+     "den": "03/02/2029 20:20",
+     "thap_than_can": "Thiên Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Sửu Tỵ củng hợp thiếu Dậu (cục Kim)",
+      "với trụ Giờ: Sửu hại Ngọ (lục hại)",
+      "với Đại Vận: Ất hợp Canh (ngũ hợp, hướng Kim; hóa hay không phải xét điều kiện)"
+     ],
+     "ghi_chu": []
+    }
+   ]
+  },
+  {
+   "nam": 2029,
+   "can_chi": "Kỷ Dậu",
+   "hieu_luc": "03/02/2029 20:20 đến 04/02/2030 02:08",
+   "tuoi_duong_lich": 31,
+   "tuoi_mu": 32,
+   "thap_than_can": "Thực Thần",
+   "tang_can_chi": [
+    "Tân (Thiên Tài)"
+   ],
+   "giao_van_trong_nam": [],
+   "theo_dai_van": [
+    {
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Dậu Tỵ bán tam hợp (cục Kim)",
+      "với trụ Ngày: Dậu Sửu bán tam hợp (cục Kim)",
+      "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Lưu Niên), Sửu (Ngày)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận)"
+     ]
+    }
+   ],
+   "ghi_chu": [
+    "chi năm trùng chi Không Vong theo trụ ngày (chỉ có ý nghĩa nếu nguyên cục có chi lâm Không Vong)"
+   ],
+   "luu_nguyet": [
+    {
+     "thang": 1,
+     "tiet": "Lập Xuân",
+     "can_chi": "Bính Dần",
+     "tu": "03/02/2029 20:20",
+     "den": "05/03/2029 14:17",
+     "thap_than_can": "Kiếp Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Dần hại Tỵ (lục hại); Dần hình Tỵ (thuộc tam hình vô ân)",
+      "với trụ Giờ: Dần Ngọ bán tam hợp (cục Hỏa)",
+      "với Đại Vận: Dần xung Thân (lục xung); phản ngâm (thiên khắc địa xung); Dần hình Thân (thuộc tam hình vô ân)",
+      "Đủ tam hình vô ân: Dần (Năm/Lưu Nguyệt), Tỵ (Tháng), Thân (Đại Vận)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 2,
+     "tiet": "Kinh Trập",
+     "can_chi": "Đinh Mão",
+     "tu": "05/03/2029 14:17",
+     "den": "04/04/2029 18:58",
+     "thap_than_can": "Tỷ Kiên",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Giờ: Mão phá Ngọ",
+      "với Lưu Niên: Mão xung Dậu (lục xung)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 3,
+     "tiet": "Thanh Minh",
+     "can_chi": "Mậu Thìn",
+     "tu": "04/04/2029 18:58",
+     "den": "05/05/2029 12:07",
+     "thap_than_can": "Thương Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Thìn phá Sửu",
+      "với Đại Vận: Thìn Thân củng hợp thiếu Tý (cục Thủy)",
+      "với Lưu Niên: Thìn hợp Dậu (lục hợp, hướng Kim)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 4,
+     "tiet": "Lập Hạ",
+     "can_chi": "Kỷ Tỵ",
+     "tu": "05/05/2029 12:07",
+     "den": "05/06/2029 16:09",
+     "thap_than_can": "Thực Thần",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Tỵ hại Dần (lục hại); Tỵ hình Dần (thuộc tam hình vô ân)",
+      "với trụ Ngày: Tỵ Sửu củng hợp thiếu Dậu (cục Kim)",
+      "với Đại Vận: Tỵ hợp Thân (lục hợp, hướng Thủy); Tỵ phá Thân; Tỵ hình Thân (thuộc tam hình vô ân)",
+      "với Lưu Niên: Tỵ Dậu bán tam hợp (cục Kim)",
+      "Tam hợp Kim cục: Tỵ (Tháng/Lưu Nguyệt), Dậu (Lưu Niên), Sửu (Ngày)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng/Lưu Nguyệt), Thân (Đại Vận)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 5,
+     "tiet": "Mang Chủng",
+     "can_chi": "Canh Ngọ",
+     "tu": "05/06/2029 16:09",
+     "den": "07/07/2029 02:22",
+     "thap_than_can": "Chính Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Ngọ Dần bán tam hợp (cục Hỏa)",
+      "với trụ Ngày: Ngọ hại Sửu (lục hại)",
+      "với trụ Giờ: Ngọ tự hình Ngọ"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 6,
+     "tiet": "Tiểu Thử",
+     "can_chi": "Tân Mùi",
+     "tu": "07/07/2029 02:22",
+     "den": "07/08/2029 12:11",
+     "thap_than_can": "Thiên Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Mùi xung Sửu (lục xung); chạm Mộc khố và Kim khố, cần xét điều kiện mở khố; phản ngâm (thiên khắc địa xung); Mùi hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Tân hợp Bính (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện); Mùi hợp Ngọ (lục hợp, hướng Hỏa/Thổ)",
+      "Tam hội Hỏa phương: Tỵ (Tháng), Ngọ (Giờ), Mùi (Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 7,
+     "tiet": "Lập Thu",
+     "can_chi": "Nhâm Thân",
+     "tu": "07/08/2029 12:11",
+     "den": "07/09/2029 15:11",
+     "thap_than_can": "Chính Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Thân xung Dần (lục xung); phản ngâm (thiên khắc địa xung); Thân hình Dần (thuộc tam hình vô ân)",
+      "với trụ Tháng: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện); Thân hợp Tỵ (lục hợp, hướng Thủy); Thân phá Tỵ; Thân hình Tỵ (thuộc tam hình vô ân)",
+      "với trụ Ngày: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện)",
+      "với trụ Giờ: Nhâm xung Bính (thiên can tương xung)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận/Lưu Nguyệt)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 8,
+     "tiet": "Bạch Lộ",
+     "can_chi": "Quý Dậu",
+     "tu": "07/09/2029 15:11",
+     "den": "08/10/2029 06:57",
+     "thap_than_can": "Thất Sát",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Quý hợp Mậu (ngũ hợp, hướng Hỏa; hóa hay không phải xét điều kiện)",
+      "với trụ Tháng: Quý xung Đinh (thiên can tương xung); Dậu Tỵ bán tam hợp (cục Kim)",
+      "với trụ Ngày: Quý xung Đinh (thiên can tương xung); Dậu Sửu bán tam hợp (cục Kim)",
+      "với Lưu Niên: Dậu tự hình Dậu",
+      "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Lưu Niên/Lưu Nguyệt), Sửu (Ngày)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 9,
+     "tiet": "Hàn Lộ",
+     "can_chi": "Giáp Tuất",
+     "tu": "08/10/2029 06:57",
+     "den": "07/11/2029 10:16",
+     "thap_than_can": "Chính Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Tuất Dần củng hợp thiếu Ngọ (cục Hỏa)",
+      "với trụ Ngày: Tuất hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Tuất Ngọ bán tam hợp (cục Hỏa)",
+      "với Đại Vận: Giáp xung Canh (thiên can tương xung)",
+      "với Lưu Niên: Giáp hợp Kỷ (ngũ hợp, hướng Thổ; hóa hay không phải xét điều kiện); Tuất hại Dậu (lục hại)",
+      "Tam hợp Hỏa cục: Dần (Năm), Ngọ (Giờ), Tuất (Lưu Nguyệt)",
+      "Tam hội Kim phương: Thân (Đại Vận), Dậu (Lưu Niên), Tuất (Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 10,
+     "tiet": "Lập Đông",
+     "can_chi": "Ất Hợi",
+     "tu": "07/11/2029 10:16",
+     "den": "07/12/2029 03:13",
+     "thap_than_can": "Thiên Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Hợi hợp Dần (lục hợp, hướng Mộc); Hợi phá Dần",
+      "với trụ Tháng: Hợi xung Tỵ (lục xung)",
+      "với Đại Vận: Ất hợp Canh (ngũ hợp, hướng Kim; hóa hay không phải xét điều kiện); Hợi hại Thân (lục hại)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 11,
+     "tiet": "Đại Tuyết",
+     "can_chi": "Bính Tý",
+     "tu": "07/12/2029 03:13",
+     "den": "05/01/2030 14:30",
+     "thap_than_can": "Kiếp Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Tý hợp Sửu (lục hợp, hướng Thổ)",
+      "với trụ Giờ: Tý xung Ngọ (lục xung)",
+      "với Đại Vận: Tý Thân bán tam hợp (cục Thủy)",
+      "với Lưu Niên: Tý phá Dậu"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 12,
+     "tiet": "Tiểu Hàn",
+     "can_chi": "Đinh Sửu",
+     "tu": "05/01/2030 14:30",
+     "den": "04/02/2030 02:08",
+     "thap_than_can": "Tỷ Kiên",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Tháng: Sửu Tỵ củng hợp thiếu Dậu (cục Kim)",
+      "với trụ Ngày: phục ngâm (trùng nguyên trụ Đinh Sửu)",
+      "với trụ Giờ: Sửu hại Ngọ (lục hại)",
+      "với Lưu Niên: Sửu Dậu bán tam hợp (cục Kim)",
+      "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Lưu Niên), Sửu (Ngày/Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    }
+   ]
+  },
+  {
+   "nam": 2030,
+   "can_chi": "Canh Tuất",
+   "hieu_luc": "04/02/2030 02:08 đến 04/02/2031 07:58",
+   "tuoi_duong_lich": 32,
+   "tuoi_mu": 33,
+   "thap_than_can": "Chính Tài",
+   "tang_can_chi": [
+    "Mậu (Thương Quan)",
+    "Tân (Thiên Tài)",
+    "Đinh (Tỷ Kiên)"
+   ],
+   "giao_van_trong_nam": [
+    "Tân Dậu bắt đầu 08/2030"
+   ],
+   "theo_dai_van": [
+    {
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Tuất Dần củng hợp thiếu Ngọ (cục Hỏa)",
+      "với trụ Ngày: Tuất hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Tuất Ngọ bán tam hợp (cục Hỏa)",
+      "Tam hợp Hỏa cục: Dần (Năm), Ngọ (Giờ), Tuất (Lưu Niên)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận)"
+     ]
+    },
+    {
+     "dai_van": "Tân Dậu",
+     "quan_he": [
+      "với trụ Năm: Tuất Dần củng hợp thiếu Ngọ (cục Hỏa)",
+      "với trụ Ngày: Tuất hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Tuất Ngọ bán tam hợp (cục Hỏa)",
+      "với Đại Vận Tân Dậu: Tuất hại Dậu (lục hại)",
+      "Tam hợp Hỏa cục: Dần (Năm), Ngọ (Giờ), Tuất (Lưu Niên)",
+      "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Đại Vận), Sửu (Ngày)"
+     ]
+    }
+   ],
+   "ghi_chu": [],
+   "luu_nguyet": [
+    {
+     "thang": 1,
+     "tiet": "Lập Xuân",
+     "can_chi": "Mậu Dần",
+     "tu": "04/02/2030 02:08",
+     "den": "05/03/2030 20:03",
+     "thap_than_can": "Thương Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: phục ngâm (trùng nguyên trụ Mậu Dần)",
+      "với trụ Tháng: Dần hại Tỵ (lục hại); Dần hình Tỵ (thuộc tam hình vô ân)",
+      "với trụ Giờ: Dần Ngọ bán tam hợp (cục Hỏa)",
+      "với Đại Vận: Dần xung Thân (lục xung); Dần hình Thân (thuộc tam hình vô ân)",
+      "với Lưu Niên: Dần Tuất củng hợp thiếu Ngọ (cục Hỏa)",
+      "Tam hợp Hỏa cục: Dần (Năm/Lưu Nguyệt), Ngọ (Giờ), Tuất (Lưu Niên)",
+      "Đủ tam hình vô ân: Dần (Năm/Lưu Nguyệt), Tỵ (Tháng), Thân (Đại Vận)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 2,
+     "tiet": "Kinh Trập",
+     "can_chi": "Kỷ Mão",
+     "tu": "05/03/2030 20:03",
+     "den": "05/04/2030 00:40",
+     "thap_than_can": "Thực Thần",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Giờ: Mão phá Ngọ",
+      "với Lưu Niên: Mão hợp Tuất (lục hợp, hướng Hỏa)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 3,
+     "tiet": "Thanh Minh",
+     "can_chi": "Canh Thìn",
+     "tu": "05/04/2030 00:40",
+     "den": "05/05/2030 17:46",
+     "thap_than_can": "Chính Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Ngày: Thìn phá Sửu",
+      "với Đại Vận: Thìn Thân củng hợp thiếu Tý (cục Thủy)",
+      "với Lưu Niên: Thìn xung Tuất (lục xung); chạm Thủy khố và Hỏa khố, cần xét điều kiện mở khố"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 4,
+     "tiet": "Lập Hạ",
+     "can_chi": "Tân Tỵ",
+     "tu": "05/05/2030 17:46",
+     "den": "05/06/2030 21:44",
+     "thap_than_can": "Thiên Tài",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Tỵ hại Dần (lục hại); Tỵ hình Dần (thuộc tam hình vô ân)",
+      "với trụ Ngày: Tỵ Sửu củng hợp thiếu Dậu (cục Kim)",
+      "với trụ Giờ: Tân hợp Bính (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện)",
+      "với Đại Vận: Tỵ hợp Thân (lục hợp, hướng Thủy); Tỵ phá Thân; Tỵ hình Thân (thuộc tam hình vô ân)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng/Lưu Nguyệt), Thân (Đại Vận)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 5,
+     "tiet": "Mang Chủng",
+     "can_chi": "Nhâm Ngọ",
+     "tu": "05/06/2030 21:44",
+     "den": "07/07/2030 07:55",
+     "thap_than_can": "Chính Quan",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Ngọ Dần bán tam hợp (cục Hỏa)",
+      "với trụ Tháng: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện)",
+      "với trụ Ngày: Nhâm hợp Đinh (ngũ hợp, hướng Mộc; hóa hay không phải xét điều kiện); Ngọ hại Sửu (lục hại)",
+      "với trụ Giờ: Nhâm xung Bính (thiên can tương xung); Ngọ tự hình Ngọ",
+      "với Lưu Niên: Ngọ Tuất bán tam hợp (cục Hỏa)",
+      "Tam hợp Hỏa cục: Dần (Năm), Ngọ (Giờ/Lưu Nguyệt), Tuất (Lưu Niên)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 6,
+     "tiet": "Tiểu Thử",
+     "can_chi": "Quý Mùi",
+     "tu": "07/07/2030 07:55",
+     "den": "07/08/2030 17:47",
+     "thap_than_can": "Thất Sát",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Quý hợp Mậu (ngũ hợp, hướng Hỏa; hóa hay không phải xét điều kiện)",
+      "với trụ Tháng: Quý xung Đinh (thiên can tương xung)",
+      "với trụ Ngày: Quý xung Đinh (thiên can tương xung); Mùi xung Sửu (lục xung); chạm Mộc khố và Kim khố, cần xét điều kiện mở khố; phản ngâm (thiên khắc địa xung); Mùi hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Mùi hợp Ngọ (lục hợp, hướng Hỏa/Thổ)",
+      "với Lưu Niên: Mùi phá Tuất; Mùi hình Tuất (thuộc tam hình trì thế)",
+      "Tam hội Hỏa phương: Tỵ (Tháng), Ngọ (Giờ), Mùi (Lưu Nguyệt)",
+      "Đủ tam hình trì thế: Sửu (Ngày), Tuất (Lưu Niên), Mùi (Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 7,
+     "tiet": "Lập Thu",
+     "can_chi": "Giáp Thân",
+     "tu": "07/08/2030 17:47",
+     "den": "07/09/2030 20:52",
+     "thap_than_can": "Chính Ấn",
+     "dai_van": "Canh Thân",
+     "quan_he": [
+      "với trụ Năm: Thân xung Dần (lục xung); phản ngâm (thiên khắc địa xung); Thân hình Dần (thuộc tam hình vô ân)",
+      "với trụ Tháng: Thân hợp Tỵ (lục hợp, hướng Thủy); Thân phá Tỵ; Thân hình Tỵ (thuộc tam hình vô ân)",
+      "với Đại Vận: Giáp xung Canh (thiên can tương xung)",
+      "với Lưu Niên: Giáp xung Canh (thiên can tương xung)",
+      "Đủ tam hình vô ân: Dần (Năm), Tỵ (Tháng), Thân (Đại Vận/Lưu Nguyệt)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 8,
+     "tiet": "Bạch Lộ",
+     "can_chi": "Ất Dậu",
+     "tu": "07/09/2030 20:52",
+     "den": "08/10/2030 12:45",
+     "thap_than_can": "Thiên Ấn",
+     "dai_van": "Tân Dậu",
+     "quan_he": [
+      "với trụ Tháng: Dậu Tỵ bán tam hợp (cục Kim)",
+      "với trụ Ngày: Dậu Sửu bán tam hợp (cục Kim)",
+      "với Đại Vận: Ất xung Tân (thiên can tương xung); Dậu tự hình Dậu",
+      "với Lưu Niên: Ất hợp Canh (ngũ hợp, hướng Kim; hóa hay không phải xét điều kiện); Dậu hại Tuất (lục hại)",
+      "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Đại Vận/Lưu Nguyệt), Sửu (Ngày)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 9,
+     "tiet": "Hàn Lộ",
+     "can_chi": "Bính Tuất",
+     "tu": "08/10/2030 12:45",
+     "den": "07/11/2030 16:08",
+     "thap_than_can": "Kiếp Tài",
+     "dai_van": "Tân Dậu",
+     "quan_he": [
+      "với trụ Năm: Tuất Dần củng hợp thiếu Ngọ (cục Hỏa)",
+      "với trụ Ngày: Tuất hình Sửu (thuộc tam hình trì thế)",
+      "với trụ Giờ: Tuất Ngọ bán tam hợp (cục Hỏa)",
+      "với Đại Vận: Bính hợp Tân (ngũ hợp, hướng Thủy; hóa hay không phải xét điều kiện); Tuất hại Dậu (lục hại)",
+      "Tam hợp Hỏa cục: Dần (Năm), Ngọ (Giờ), Tuất (Lưu Niên/Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 10,
+     "tiet": "Lập Đông",
+     "can_chi": "Đinh Hợi",
+     "tu": "07/11/2030 16:08",
+     "den": "07/12/2030 09:07",
+     "thap_than_can": "Tỷ Kiên",
+     "dai_van": "Tân Dậu",
+     "quan_he": [
+      "với trụ Năm: Hợi hợp Dần (lục hợp, hướng Mộc); Hợi phá Dần",
+      "với trụ Tháng: Hợi xung Tỵ (lục xung)"
+     ],
+     "ghi_chu": [
+      "Dịch Mã"
+     ]
+    },
+    {
+     "thang": 11,
+     "tiet": "Đại Tuyết",
+     "can_chi": "Mậu Tý",
+     "tu": "07/12/2030 09:07",
+     "den": "05/01/2031 20:23",
+     "thap_than_can": "Thương Quan",
+     "dai_van": "Tân Dậu",
+     "quan_he": [
+      "với trụ Ngày: Tý hợp Sửu (lục hợp, hướng Thổ)",
+      "với trụ Giờ: Tý xung Ngọ (lục xung)",
+      "với Đại Vận: Tý phá Dậu"
+     ],
+     "ghi_chu": []
+    },
+    {
+     "thang": 12,
+     "tiet": "Tiểu Hàn",
+     "can_chi": "Kỷ Sửu",
+     "tu": "05/01/2031 20:23",
+     "den": "04/02/2031 07:58",
+     "thap_than_can": "Thực Thần",
+     "dai_van": "Tân Dậu",
+     "quan_he": [
+      "với trụ Tháng: Sửu Tỵ củng hợp thiếu Dậu (cục Kim)",
+      "với trụ Giờ: Sửu hại Ngọ (lục hại)",
+      "với Đại Vận: Sửu Dậu bán tam hợp (cục Kim)",
+      "với Lưu Niên: Sửu hình Tuất (thuộc tam hình trì thế)",
+      "Tam hợp Kim cục: Tỵ (Tháng), Dậu (Đại Vận), Sửu (Ngày/Lưu Nguyệt)"
+     ],
+     "ghi_chu": []
+    }
+   ]
+  }
+ ],
+ "canh_bao": [
+  "Giờ sinh cách mốc đổi canh 30 phút. Nếu giờ sinh đã xác thực thì giữ trụ giờ chính; chỉ xét trụ giờ kế bên khi người xem không chắc phút sinh."
+ ],
+ "dieu_hau": {
+  "id": "DH-040",
+  "day_stem": "Đinh",
+  "month_branch": "Tỵ",
+  "source_heading": "2.4. ĐINH HỎA SINH THÁNG TƯ (THÁNG TỴ - ĐẦU HẠ)",
+  "source_file": "tư liệu gốc chưa nạp kèm",
+  "source_line": "742",
+  "source_grade": "SOURCE_PENDING",
+  "candidate_main": "GIÁP MỘC (nguồn sống độc lập của Đinh), NHÂM THỦY (chế ngự Bính hỏa lấn lướt).",
+  "candidate_favorable": "CANH KIM (phách Giáp, sinh Nhâm).",
+  "candidate_unfavorable": "BÍNH HỎA (cướp đoạt ánh sáng, biến Đinh thành kẻ hầu bàn), MẬU THỔ (chặn thủy trợ hỏa).",
+  "independent_comparison": "",
+  "use_rule": "UNG_VIEN_ONLY; condition-check required; no standalone fortune prediction"
+ },
+ "script": {
+  "phien_ban": "R11-calc 1.2",
+  "sha256": "b0036d781ae4b04d0ae1444fc13720b7b385147e8cdf19325a6d96486eaa2090"
+ }
+}

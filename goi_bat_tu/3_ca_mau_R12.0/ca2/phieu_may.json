@@ -1,0 +1,315 @@
+{
+ "script": "R12-may 1.0",
+ "tu_tru": [
+  "Bính Tý",
+  "Canh Dần",
+  "Đinh Dậu",
+  "Đinh Mùi"
+ ],
+ "gioi": "nữ",
+ "luc_ngu_hanh": {
+  "Mộc": 0.234,
+  "Hỏa": 0.42,
+  "Thổ": 0.109,
+  "Kim": 0.153,
+  "Thủy": 0.085
+ },
+ "the_tinh_cach_may": [
+  "TT-02"
+ ],
+ "f14": -3,
+ "cach_may": {
+  "cach": "Lộc Kiếp",
+  "chu": "Bính",
+  "cach_lay": "thấu",
+  "than": "thân cường",
+  "ung_vien": [
+   "Lộc Kiếp dụng Tài"
+  ],
+  "ma_van": [
+   "LK-2",
+   "LK-3"
+  ],
+  "ban_khi": "Ấn",
+  "ma_van_ban_khi": [
+   "AN-1",
+   "AN-2",
+   "AN-3",
+   "AN-4",
+   "AN-5"
+  ]
+ },
+ "luc_than": {
+  "sao": [
+   "Quan",
+   "Sát"
+  ],
+  "ly_do_sao": "Quan vừa phải: phu tinh là Quan Sát",
+  "cung": "Dậu",
+  "cung_thap_than": "Tài",
+  "sao_vi_tri": [
+   [
+    "năm",
+    "chi",
+    "Tý/Quý"
+   ]
+  ],
+  "goi_y": [
+   "HN-02/04/06 cần xét hỉ kỵ (cung phá trụ năm nơi có sao: cung hỉ sao kỵ thì tốt, cung kỵ hoặc sao hỉ thì xấu)",
+   "TY-06 ứng viên (sao không nối với cung: có yêu đương, chuyển sang gắn bó lâu dài cần thời gian)"
+  ]
+ },
+ "dich_ma": [
+  {
+   "goc": "năm",
+   "vi_tri": "tháng",
+   "chi": "Dần",
+   "bi_hop": []
+  },
+  {
+   "goc": "ngày",
+   "vi_tri": "giờ",
+   "chi": "Mùi",
+   "bi_hop": []
+  }
+ ],
+ "khong_vong": {
+  "khong_vong": [
+   "Thìn",
+   "Tỵ"
+  ],
+  "trong_la_so": []
+ },
+ "dai_van": [
+  {
+   "can_chi": "Kỷ Sửu",
+   "tu": "10/2004",
+   "den": "10/2014",
+   "tuoi": "8-18",
+   "phu_uc": 2,
+   "bang": {
+    "LK-3": {
+     "diem": 2,
+     "chi_tiet": "TH thuận / TH thuận",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Mậu Tý",
+   "tu": "10/2014",
+   "den": "10/2024",
+   "tuoi": "18-28",
+   "phu_uc": 2,
+   "bang": {
+    "LK-3": {
+     "diem": 1,
+     "chi_tiet": "TG thuận / SA không kỵ",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Đinh Hợi",
+   "tu": "10/2024",
+   "den": "10/2034",
+   "tuoi": "28-38",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": -2,
+     "chi_tiet": "TK nghịch / QU nghịch",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Bính Tuất",
+   "tu": "10/2034",
+   "den": "10/2044",
+   "tuoi": "38-48",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": 0,
+     "chi_tiet": "TK nghịch / TG thuận",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Ất Dậu",
+   "tu": "10/2044",
+   "den": "10/2054",
+   "tuoi": "48-58",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": 0,
+     "chi_tiet": "AN nghịch / TA thuận",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Giáp Thân",
+   "tu": "10/2054",
+   "den": "10/2064",
+   "tuoi": "58-68",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": 0,
+     "chi_tiet": "AN nghịch / TA thuận",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Quý Mùi",
+   "tu": "10/2064",
+   "den": "10/2074",
+   "tuoi": "68-78",
+   "phu_uc": 2,
+   "bang": {
+    "LK-3": {
+     "diem": 1,
+     "chi_tiet": "SA không kỵ / TH thuận",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Nhâm Ngọ",
+   "tu": "10/2074",
+   "den": "10/2084",
+   "tuoi": "78-88",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": -2,
+     "chi_tiet": "QU nghịch / TK nghịch",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Tân Tỵ",
+   "tu": "10/2084",
+   "den": "10/2094",
+   "tuoi": "88-98",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": 0,
+     "chi_tiet": "TA thuận / TK nghịch",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Canh Thìn",
+   "tu": "10/2094",
+   "den": "10/2104",
+   "tuoi": "98-108",
+   "phu_uc": 2,
+   "bang": {
+    "LK-3": {
+     "diem": 2,
+     "chi_tiet": "TA thuận / TG thuận",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  }
+ ],
+ "luu_nien": [
+  {
+   "nam": 2026,
+   "can_chi": "Bính Ngọ",
+   "cham_sao": [
+    "năm xung Tý (năm) nơi chứa sao"
+   ],
+   "cham_cung": [],
+   "dich_ma": [
+    "năm"
+   ]
+  },
+  {
+   "nam": 2027,
+   "can_chi": "Đinh Mùi",
+   "cham_sao": [
+    "năm hại Tý (năm) nơi chứa sao"
+   ],
+   "cham_cung": [],
+   "dich_ma": [
+    "ngày"
+   ]
+  },
+  {
+   "nam": 2028,
+   "can_chi": "Mậu Thân",
+   "cham_sao": [
+    "năm bán hợp Tý (năm) nơi chứa sao"
+   ],
+   "cham_cung": [],
+   "dich_ma": []
+  },
+  {
+   "nam": 2029,
+   "can_chi": "Kỷ Dậu",
+   "cham_sao": [
+    "năm phá Tý (năm) nơi chứa sao"
+   ],
+   "cham_cung": [
+    "năm tự hình cung"
+   ],
+   "dich_ma": []
+  },
+  {
+   "nam": 2030,
+   "can_chi": "Canh Tuất",
+   "cham_sao": [],
+   "cham_cung": [
+    "năm hại cung"
+   ],
+   "dich_ma": [
+    "năm"
+   ]
+  }
+ ],
+ "nen": {
+  "cach": "LK-3",
+  "dung": "Kim",
+  "hi": [
+   "Thổ",
+   "Thủy"
+  ],
+  "ky": [
+   "Mộc",
+   "Hỏa"
+  ]
+ },
+ "kiem_nen": {
+  "T": [
+   "T1",
+   "T3"
+  ],
+  "K": [],
+  "CH": [],
+  "SK": [
+   "SK-03: Hỏa vượng, Thủy yếu (vùng của Thủy)",
+   "SK-04: kỵ Mộc ở Dần (tháng) khắc Thổ yếu (vùng của Thổ)"
+  ],
+  "F13": null,
+  "chu_gay_ra": {
+   "T1": [
+    "Đinh (giờ)",
+    "nguyệt lệnh Dần"
+   ],
+   "T3": [
+    "Bính (năm) khắc Canh (tháng)"
+   ]
+  },
+  "TT02": "TT-02 có hiệu lực (từ hai mục)"
+ }
+}

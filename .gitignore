@@ -1,0 +1,35 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+npm-debug.log*
+
+# Môi trường và khóa API
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/secrets/
+**/*api_key*
+**/*apikey*
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Máy
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
+
+# Thư viện clone tạm để so sánh (nghien_cuu/tu_vi/compare.py)
+nghien_cuu/tu_vi/nn/
