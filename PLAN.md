@@ -81,12 +81,46 @@ Trí nhớ chung của dự án. Ai làm xong việc gì thì cập nhật tệp
 - `lib/tuvi.ts`: `Chart` giữ thêm `raw` (đối tượng Nhật Nguyệt), thêm `fourPillars`, `menhChu`, `thanChu` dùng chung.
 - Ảnh: `docs/thiet_ke/e_*.png` (máy tính 1440 px, điện thoại 390 px; trang nhập, lúc mới mở, chọn cung, ba chế độ xem, chọn đại hạn).
 
+**26/11/2026, bản E2 "mực son"; bỏ bản A (Claude Code):**
+- Theo yêu cầu người dùng: hình ảnh mực son trên nền trắng, tương tác của bản D, cấu trúc trang tử vi Việt dày và cuộn dọc.
+- **Bỏ bản A**: xóa `/thiet-ke/a`, ảnh `docs/thiet_ke/a_*`, cùng các thành phần chỉ A dùng (`components/tuvi/ChartGrid`, `PalaceList`, `PalaceDetail`, `Extras`). Còn D, E, E2 để so.
+- **D2 không làm riêng**: phần tương tác của D (vòng đại hạn, đường tam hợp và xung chiếu) đã gộp vào E2.
+- `/thiet-ke/e2` (mã ở `web/src/app/thiet-ke/e2/`; dùng lại `../e/van.ts`, `../e/noi-dung.ts`, `../e/NhapLieu.tsx`, `../e/Term.tsx` và `../d/al/rel-overlay.ts`):
+  - **Màu và chữ:**
+    - nền `#F6F6F4`, khối trắng; mực `#1E1E1E`; son `#A8322A` (đậm `#8E2A20`) cho tên cung, nhãn Mệnh và Thân, Tứ Hóa gốc dạng ô đặc, vạch đầu mục;
+    - sao theo loại: chính tinh `#C2372B`, cát tinh `#2B59C3`, sát tinh `#6B3FA0`, tạp diệu `#2E2E2E`, vòng sao `#1F7A7A`;
+    - can chi, số liệu dùng IBM Plex Mono; tiêu đề Noto Serif; thân bài Be Vietnam Pro 16 px; cỡ chữ nhỏ nhất 12 px (đã đo trên trang, không phần tử nào dưới 12 px).
+  - **Lá số liền khối** (`LaSo.tsx`):
+    - trong ô: can chi viết đủ; chính tinh kèm miếu hãm đủ chữ ở dòng dưới; cát tinh và sát tinh hai cột căn trái; tạp diệu; chân ô có vòng sao, tiểu hạn, tháng;
+    - Tuần, Triệt đặt ở giữa cạnh chung;
+    - ba chế độ xem như E, mặc định Đủ sao;
+    - rê chuột hoặc bấm cung thì vẽ tam hợp, xung chiếu bằng `rel-overlay` của D, các cung khác mờ đi, hai cung giáp được tô.
+  - **Ô giữa son đậm:** Tứ Trụ, Cục, âm dương, Mệnh chủ, Thân chủ, và vòng đại hạn nét ngà kiểu D. Bấm (hoặc Enter) vào vạch là đổi đại hạn.
+  - **Bảng thông tin nhanh:**
+    - bản mệnh, Cục, sinh khắc Mệnh–Cục (Tân Biên điểm 4); âm dương thuận hay nghịch lý (Tân Biên điểm 5);
+    - Mệnh chủ, Thân chủ, Thân cư; Tuần, Triệt; cách cục;
+    - đại hạn hiện tại, lưu niên năm nay;
+    - tầng thời gian, chế độ xem, lọc sao (Chính tinh, Cát và sát tinh, Tạp diệu, Vòng sao).
+    - Hàm tính ở `e2/du-lieu.ts`.
+  - **Dải vận hạn:** 12 thẻ đại hạn, 10 thẻ lưu niên, 12 thẻ lưu nguyệt (cung của từng tháng, lấy từ `yearlyLuck`).
+  - **Phần luận cuộn dọc** (`Luan.tsx`), mục lục dính bên trái, mỗi mục có vạch son:
+    - Tổng luận (câu định giọng, ba thẻ, lục giác, bản gọn);
+    - Luận 12 cung (sao trong cung, luận điểm có nguồn và nhãn độ chắc);
+    - Cách cục (từ `findPatterns`);
+    - Vận hạn (đại hạn đang chạy, năm nay, 12 tháng);
+    - Bảng sao đầy đủ;
+    - Hỏi AI.
+    - Khi cuộn tới phần luận, lá số thu nhỏ hiện ở góc phải dưới, tô cung đang đọc; bấm cung thì nhảy tới mục đó.
+  - **Điện thoại:** bản đồ 4×4 (chạm ô thì tô tam phương tứ chính và hiện thẻ cung có nút đọc luận), bảng thông tin, dải vận hạn cuộn ngang, rồi các mục luận; mục lục thành hàng nút cuộn ngang dính ở đầu.
+  - Không có ghi chú kỹ thuật trên giao diện. Chữ luận vẫn là mẫu (`lib/mau.ts`, `e/noi-dung.ts`).
+- Ảnh: `docs/thiet_ke/e2_*.png`: máy tính 1440 và 1920 px (đầu trang, chọn cung, đổi đại hạn bằng vòng, giữa phần luận có lá số thu nhỏ); điện thoại (đầu trang, chọn cung, phần luận).
+
 Chạy thử: `cd web`, `npm install`, `npm run dev`, mở http://localhost:3000.
 - Lưu ý khi phát triển: chạy `npm run build` trong lúc `npm run dev` đang chạy có lúc làm máy chủ dev giữ mã cũ (lỗi kiểu `raw` rỗng). Gặp thì khởi động lại `npm run dev`.
 
 ## Việc kế tiếp
 
-1. **Người dùng chọn hướng thiết kế** (a, d, e, hoặc ghép), rồi làm bản thật: trang chủ, trang lá số, trang bài luận theo hướng đã chọn. Bỏ các bản không chọn khỏi `/thiet-ke`.
+1. **Người dùng chọn hướng thiết kế** (d, e, e2, hoặc ghép), rồi làm bản thật: trang chủ, trang lá số, trang bài luận theo hướng đã chọn. Bỏ các bản không chọn khỏi `/thiet-ke`.
    - Câu hỏi còn mở từ báo cáo .docx: bảng miếu hãm nào (Việt hay của engine); mệnh chủ theo chi cung Mệnh (đang dùng) hay theo năm sinh; mặc định sáng hay tối; ô thông tin nào hiện sẵn; có ghi hướng phương quanh viền không.
 2. **Bát tự qua hàm Python:** dùng nguyên `engine/bat_tu/scripts/bazi_calc.py` và `phieu_may.py` làm hàm Python trên Vercel (miễn phí), trả JSON lá số và phiếu máy cho trang web. Kiểm bằng ba ca trong `goi_bat_tu/3_ca_mau_R12.0/` (chạy lại bằng R12.2).
 3. **Bộ khớp luật Tử Vi:** chuyển nguyên mẫu `nghien_cuu/tu_vi/tvdsl.py` sang TypeScript chạy trên trình duyệt, khớp trên đối tượng lá số của Nhật Nguyệt; luật đã biên dịch xuất thành JSON tĩnh. Theo bộ từ vựng điều kiện v0 ở `docs/BAO_CAO_BO_LAP_LA_SO_VA_TU_VUNG_DIEU_KIEN.md`. Tách "luật nền", chốt ngưỡng "nhiều sao", lớp phi hóa và vận hạn để riêng.
@@ -94,6 +128,6 @@ Chạy thử: `cd web`, `npm install`, `npm run dev`, mở http://localhost:3000
 
 ## Còn mở (thuộc về người dùng)
 
-- Phong cách giao diện: chọn một trong ba bản A, D, E ở `/thiet-ke` (hoặc ghép).
+- Phong cách giao diện: chọn một trong ba bản D, E, E2 ở `/thiet-ke` (hoặc ghép); A, B, C đã bỏ.
 - Phái Tử Vi: đã nghiêng Nam phái (lối Việt), chuẩn an sao Tân Biên.
 - Cách luận cho phần riêng của website (mục 3b bàn giao chỉ là giới hạn của skill R12).

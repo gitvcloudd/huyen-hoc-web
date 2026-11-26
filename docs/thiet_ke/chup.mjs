@@ -1,10 +1,10 @@
 // Chụp ảnh ba bản thiết kế. Cần trang web đang chạy ở localhost:3000.
-// Chạy: node docs/thiet_ke/chup.mjs <đường-dẫn-module-playwright> [a,d,e]
+// Chạy: node docs/thiet_ke/chup.mjs <đường-dẫn-module-playwright> [d,e,e2]
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
 const { chromium } = await import(pathToFileURL(process.argv[2]).href);
-const which = (process.argv[3] ?? "a,d,e").split(",");
+const which = (process.argv[3] ?? "d,e,e2").split(",");
 const OUT = path.resolve("docs/thiet_ke");
 const BASE = "http://localhost:3000/thiet-ke";
 
@@ -67,9 +67,46 @@ async function shotE() {
   await shot("e_dien_thoai_chon_cung", E, true, async (p) => { await p.locator(".e-map-cell[data-life]").click(); await p.waitForTimeout(400); }, true);
 }
 
+// Bản E2 (mực son): lá số mẫu như bản E; chụp ở 1440 và 1920 px.
+async function shotE2() {
+  const E2 = `${BASE}/e2?${QE}`;
+  const life = async (p) => { await p.locator(".e2-desk .e2-cell:has(b[data-life])").click(); await p.waitForTimeout(900); };
+  const dial = async (p) => { await p.locator('.e2-dial-seg[aria-label^="Đại hạn 32"]').click(); await p.mouse.move(5, 5); await p.waitForTimeout(500); };
+  const read = async (p) => {
+    await p.evaluate(() => document.querySelectorAll(".e2-cung")[3].scrollIntoView({ block: "start" }));
+    await p.waitForTimeout(1200);
+  };
+  for (const w of [1440, 1920]) {
+    const vp = { width: w, height: w === 1440 ? 900 : 1080 };
+    await shotSize(`e2_${w}_dau_trang`, E2, vp);
+    await shotSize(`e2_${w}_chon_cung`, E2, vp, life);
+    await shotSize(`e2_${w}_doi_dai_han`, E2, vp, dial);
+    await shotSize(`e2_${w}_phan_luan`, E2, vp, read);
+  }
+  await shot("e2_dien_thoai_dau_trang", E2, true);
+  await shot("e2_dien_thoai_chon_cung", E2, true, async (p) => { await p.locator(".e2-map > button:has(b[data-life])").click(); await p.waitForTimeout(400); });
+  await shot("e2_dien_thoai_phan_luan", E2, true, async (p) => {
+    await p.evaluate(() => document.getElementById("luan-cung").scrollIntoView({ block: "start" }));
+    await p.waitForTimeout(800);
+  });
+}
+async function shotSize(name, url, viewport, act) {
+  const ctx = await browser.newContext({ viewport, deviceScaleFactor: 1 });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto(url, { waitUntil: "networkidle" });
+  await page.waitForTimeout(700);
+  if (act) await act(page);
+  await page.screenshot({ path: path.join(OUT, `${name}.png`) });
+  console.log(errors.length ? `loi ${name}: ${errors.join(" | ")}` : `ok ${name}`);
+  await ctx.close();
+}
+
 for (const d of which) {
   if (d === "d") { await shotD(); continue; }
   if (d === "e") { await shotE(); continue; }
+  if (d === "e2") { await shotE2(); continue; }
   await shot(`${d}_may_tinh`, `${BASE}/${d}`, false);
   await shot(`${d}_may_tinh_chon_cung`, `${BASE}/${d}`, false, pickLife, true);
   await shot(`${d}_bai_luan_may_tinh`, `${BASE}/${d}/bai-luan`, false, null, true);
