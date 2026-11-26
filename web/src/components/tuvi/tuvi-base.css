@@ -1,0 +1,111 @@
+/* Khung bố cục dùng chung cho lá số và các thành phần tv-*. Màu, chữ, viền do CSS từng bản thiết kế quyết định
+   qua biến: --tv-line, --tv-line-fill, --hoa-loc, --hoa-quyen, --hoa-khoa, --hoa-ky, --tv-dim. */
+
+.tv-chart { position: relative; }
+.tv-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(var(--tv-cell-h, 9.5rem), auto));
+}
+.tv-center { grid-row: 2 / 4; grid-column: 2 / 4; min-width: 0; position: relative; z-index: 3; }
+/* Chữ ô giữa nằm trên đường nối; mỗi bản đặt --tv-halo trùng màu nền để chữ vẫn đọc được. */
+.tv-center * { text-shadow: 0 0 2px var(--tv-halo, transparent), 0 0 4px var(--tv-halo, transparent), 0 0 6px var(--tv-halo, transparent); }
+
+.tv-cell {
+  display: flex; flex-direction: column; align-items: stretch;
+  min-width: 0; position: relative; text-align: left;
+  font: inherit; color: inherit; background: none; border: 0; cursor: pointer;
+  transition: opacity 160ms ease, background-color 160ms ease;
+}
+.tv-cell:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; z-index: 3; }
+.tv-cell-head { display: flex; align-items: baseline; gap: 0.4em; }
+.tv-stembranch { margin-left: auto; white-space: nowrap; }
+.tv-major { display: flex; flex-direction: column; gap: 0.05em; }
+.tv-minor, .tv-misc { display: flex; flex-wrap: wrap; column-gap: 0.55em; }
+.tv-rings { margin-top: auto; display: flex; flex-wrap: wrap; column-gap: 0.6em; }
+.tv-decade { white-space: nowrap; }
+.tv-chart[data-rings="off"] .tv-rings { display: none; }
+.tv-chart[data-misc="off"] .tv-misc { display: none; }
+.tv-chart[data-has-selection="true"] .tv-cell[data-rel=""] { opacity: var(--tv-dim, 0.4); }
+
+.tv-star { white-space: nowrap; }
+.tv-bright { text-decoration: none; font-size: 0.68em; vertical-align: super; margin-left: 0.1em; line-height: 0; }
+.tv-hoa {
+  display: inline-block; margin-left: 0.3em; padding: 0.05em 0.32em 0.1em;
+  font-size: 0.7em; line-height: 1.2; vertical-align: 0.12em; color: #fff; border-radius: 3px;
+}
+.tv-hoa-loc { background: var(--hoa-loc); }
+.tv-hoa-quyen { background: var(--hoa-quyen); }
+.tv-hoa-khoa { background: var(--hoa-khoa); }
+.tv-hoa-ky { background: var(--hoa-ky); }
+.tv-vcd { display: flex; flex-direction: column; font-style: italic; }
+.tv-borrow { font-size: 0.85em; }
+
+.tv-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 2; overflow: visible; }
+.tv-line { stroke: var(--tv-line); stroke-width: 1.5; fill: none; }
+.tv-line-xung { stroke-dasharray: 7 5; }
+.tv-line-tamhop-fill { fill: var(--tv-line-fill, transparent); stroke: none; }
+
+.tv-tt-badge { position: absolute; transform: translate(-50%, -50%); z-index: 4; white-space: nowrap; }
+
+/* Danh sách cung (điện thoại) */
+.tv-plist { display: none; list-style: none; margin: 0; padding: 0; }
+.tv-prow { display: flex; flex-direction: column; width: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+.tv-prow-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5em; }
+.tv-prow .tv-major { flex-direction: row; flex-wrap: wrap; column-gap: 0.8em; }
+.tv-prow .tv-decade { margin-left: auto; }
+
+/* Khung chi tiết */
+.tv-detail-head { position: relative; }
+.tv-close { position: absolute; top: 0; right: 0; }
+.tv-rel-table { width: 100%; border-collapse: collapse; }
+.tv-rel-table th { text-align: left; white-space: nowrap; vertical-align: top; font-weight: inherit; }
+.tv-rel-table .tv-star-major { margin-right: 0.6em; }
+.tv-rules { list-style: none; margin: 0; padding: 0; }
+.tv-chat-log { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.5rem; }
+.tv-chat-log li[data-who="ban"] { align-self: flex-end; }
+.tv-chat-form { display: flex; gap: 0.5rem; }
+.tv-chat-form input { flex: 1; min-width: 0; }
+.tv-chat-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+
+/* Form */
+.tv-form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.tv-date { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: flex-end; }
+.tv-date label { display: flex; flex-direction: column; }
+.tv-date input { width: 4.2rem; }
+.tv-date label:nth-of-type(3) input { width: 5.4rem; }
+.tv-check { flex-direction: row !important; align-items: center; gap: 0.35rem; }
+.tv-time label { display: flex; flex-direction: column; }
+.tv-seg { display: inline-flex; }
+.tv-seg button { font: inherit; cursor: pointer; }
+
+.tv-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; align-items: center; }
+.tv-legend li { display: flex; align-items: center; gap: 0.35rem; }
+.tv-legend .tv-hoa { margin-left: 0; }
+.tv-leg-line { display: inline-block; width: 1.6rem; border-top: 1.5px solid var(--tv-line); }
+.tv-leg-dash { border-top-style: dashed; }
+.tv-facts { display: grid; grid-template-columns: auto 1fr; column-gap: 1em; margin: 0; }
+.tv-facts dd { margin: 0; }
+.tv-decades { width: 100%; border-collapse: collapse; }
+.tv-decades th, .tv-decades td { text-align: left; }
+.tv-decades button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+
+/* Điện thoại: lá số chuyển sang danh sách, khung chi tiết thành tấm trượt từ dưới lên */
+@media (max-width: 760px) {
+  [data-mview="list"] .tv-chart { display: none; }
+  [data-mview="list"] .tv-plist { display: block; }
+  [data-mview="grid"] .tv-grid { --tv-cell-h: 5.6rem; font-size: 0.72rem; }
+  [data-mview="grid"] .tv-minor, [data-mview="grid"] .tv-misc, [data-mview="grid"] .tv-rings, [data-mview="grid"] .tv-borrow { display: none; }
+  [data-mview="grid"] .tv-stembranch { display: none; }
+  .tv-sheet[data-open="true"] {
+    position: fixed; inset: auto 0 0 0; max-height: 86vh; overflow-y: auto; z-index: 50;
+    border-radius: 14px 14px 0 0; box-shadow: 0 -8px 30px rgb(0 0 0 / 0.18);
+  }
+  .tv-sheet[data-open="false"] { display: none; }
+}
+.tv-mtoggle { display: none; }
+@media (max-width: 760px) { .tv-mtoggle { display: inline-flex; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .tv-cell { transition: none; }
+}
