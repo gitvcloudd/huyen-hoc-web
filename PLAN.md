@@ -21,7 +21,7 @@ Trí nhớ chung của dự án. Ai làm xong việc gì thì cập nhật tệp
 **26/11/2026, khảo sát giao diện và ba bản thiết kế (Claude Code):**
 - `docs/KHAO_SAT_GIAO_DIEN.md`: khảo sát iztro.com, ziwei.pub, ouranic.cn, StarAsk, tuvi-mcp, nhatnguyet.org, astro-lens. Với mỗi nơi ghi: cách vẽ lá số, cách bấm cung, bố cục, giao diện điện thoại. Cuối tài liệu có danh sách nên học và nên tránh. Ảnh chụp ở `docs/khao_sat/`, chụp lại bằng `docs/khao_sat/chup.mjs`.
   - ouranic bắt đăng nhập nên không xem được trang kết quả.
-- Ba bản thiết kế chạy được: `/thiet-ke/a` (cổ điển Việt), `/thiet-ke/b` (hiện đại tối giản), `/thiet-ke/c` (lai, bài luận kiểu tạp chí). Mỗi bản có trang `/bai-luan`. Trang `/thiet-ke` là mục lục ba bản.
+- Ba bản thiết kế chạy được: `/thiet-ke/a` (cổ điển Việt), `/thiet-ke/b` (hiện đại tối giản), `/thiet-ke/c` (lai, bài luận kiểu tạp chí). Mỗi bản có trang `/bai-luan`. Trang `/thiet-ke` là mục lục ba bản. (B và C đã bỏ ngày 26/11, xem bên dưới.)
 - Phần dùng chung ở `web/src/lib/tuvi.ts` và `web/src/components/tuvi/`:
   - chuẩn hóa dữ liệu `@nhatnguyet/ziwei` và tự vẽ lá số 12 cung (không dùng `toSvg`);
   - tầng sao: chính tinh kèm miếu hãm, Tứ Hóa màu, cát tinh và sát tinh, tạp diệu, ba vòng gập được;
@@ -57,17 +57,43 @@ Trí nhớ chung của dự án. Ai làm xong việc gì thì cập nhật tệp
   - nâng chữ nhỏ nhất từ 8,5–10 px lên 11 px trở lên, chữ xám phụ sáng hơn một bậc;
   - `al/rel-overlay.ts` chia lại hệ số phóng khi vẽ đường tam hợp, xung chiếu; đã kiểm ở 1440, 1920, 2560 px, lệch không quá 1 px.
 
+**26/11/2026, bản E kiểu Ouranic; bỏ bản B và C (Claude Code):**
+- Làm theo `docs/YEU_CAU_BAN_E_KIEU_OURANIC.md` (Claude ứng dụng chat viết), kèm ảnh `docs/khao_sat/ouranic_*.jpg` và `Báo cáo giao diện lá số Tử Vi.docx`.
+- Đã xóa `/thiet-ke/b`, `/thiet-ke/c`, ảnh `docs/thiet_ke/b_*`, `c_*`, cùng mã chỉ hai bản đó dùng (`AspectRadar`, `aspectScores`). Còn A, D, E; mục lục `/thiet-ke` đã cập nhật.
+- `/thiet-ke/e` (mã ở `web/src/app/thiet-ke/e/`):
+  - **Không có ngày sinh trên URL thì hiện trang nhập kiểu Ouranic** (`NhapLieu.tsx`): chọn năm, tháng, ngày; Dương/Âm lịch, tháng nhuận; giờ và phút kèm con dấu tròn tên giờ theo chi; "Không biết giờ sinh" (lập theo giờ Tý, ghi `kb=1`); tên tùy chọn (`ten=`). "Lá số gần đây" lưu `localStorage` (khóa `tuvi-e-gan-day`).
+  - **Thanh trên:** Quay lại, tên lá số kèm menu chuyển lá số, nút tầng Bản mệnh · Đại hạn · Tiểu hạn · Lưu niên; Lưu nguyệt, Lưu nhật để mờ.
+  - **Lá số** (`BangSo.tsx`): thẻ tách rời như tuvihuyenkhong.
+    - Chính tinh to kèm miếu hãm, sao Hãm xám; cát tinh trái, sát tinh phải.
+    - Chân thẻ: năm tiểu hạn ("N. Mão"), Tràng Sinh, tháng lưu nguyệt, vòng Bác Sĩ và Thái Tuế.
+    - Tuần, Triệt là nhãn trên biên hai cung.
+    - Ba chế độ xem: Đủ sao (có sao lưu "L." khi chọn lưu niên); Chính tinh & Tứ Hóa (ô đặc là Hóa gốc, ô viền có chữ ĐH/TH/LN là Hóa của tầng đang chọn, không vẽ mũi tên phi hóa); Vận hạn (tô cung đại hạn, tiểu hạn, lưu niên, chân cung ghi tên cung theo hạn).
+    - Bấm cung: cung khác mờ, nét đứt tới tam phương tứ chính, tô hai cung giáp, khung phải chuyển sang tab của cung.
+  - **Dưới lá số:** hàng thẻ đại hạn và hàng thẻ lưu niên (mười năm của đại hạn đang chọn), bấm là đổi tầng; công tắc Chính tinh 14 · Phụ tinh, sát tinh · Tạp diệu.
+  - **Khung phải** (`KhungPhai.tsx`): "Phân tích lá số" / "Hỏi AI"; 13 tab theo thứ tự yêu cầu.
+    - Phần trên: chip chính tinh thủ Mệnh, chip cách cục (từ `findPatterns` của Nhật Nguyệt), câu tiêu đề lớn, tóm tắt, lục giác 6 mặt có sao chủ từng đỉnh và chú thích "không phải điểm số", ba thẻ.
+    - Tầng luận: Tổng quan → Lời khuyên → Một câu định giọng → Luận điểm chính (trích 〔sách〕) → Suy luận chính + 〔Từ ngữ〕.
+    - Mục gập: Căn cứ (luật khớp: câu, nguồn, nhãn độ chắc), Cung Thân, Diễn giải lá số, Tam phương tứ chính, Đường đi của Tứ Hóa, Xuất xứ kinh điển (điều kiện và nguyên văn từ Nhật Nguyệt), Lưu ý rủi ro.
+    - Thuật ngữ có giải nghĩa khi rê chuột hoặc chạm (`Term.tsx`, từ điển trong `noi-dung.ts`); trên điện thoại hiện thành thẻ ở đáy màn hình.
+  - **Điện thoại** (`BanDo.tsx`): bản đồ 4×4 thu nhỏ (tên cung, chính tinh viết tắt, dấu Tuần, Triệt); chạm ô thì tô tam phương tứ chính và hiện thẻ chi tiết cung bên dưới; khung phân tích xếp dưới.
+  - **Dữ liệu vận hạn** (`van.ts`) lấy thẳng từ `chart.horoscope({ date })` và `yearlyLuck` của Nhật Nguyệt: đại hạn, tiểu hạn, lưu niên, Tứ Hóa từng tầng, tên cung theo hạn, sao lưu. Lưu ý: `horoscope` nhận `{ date }`; nếu truyền chuỗi, thư viện lặng lẽ dùng ngày hôm nay.
+  - Mặc định là lá số 26/10/1998 13:00 nam đã đối chiếu với Ouranic: tứ trụ, Cục, Mệnh, Thân, Tứ Hóa năm Mậu, đại hạn 22–31 đều khớp.
+- `lib/tuvi.ts`: `Chart` giữ thêm `raw` (đối tượng Nhật Nguyệt), thêm `fourPillars`, `menhChu`, `thanChu` dùng chung.
+- Ảnh: `docs/thiet_ke/e_*.png` (máy tính 1440 px, điện thoại 390 px; trang nhập, lúc mới mở, chọn cung, ba chế độ xem, chọn đại hạn).
+
 Chạy thử: `cd web`, `npm install`, `npm run dev`, mở http://localhost:3000.
+- Lưu ý khi phát triển: chạy `npm run build` trong lúc `npm run dev` đang chạy có lúc làm máy chủ dev giữ mã cũ (lỗi kiểu `raw` rỗng). Gặp thì khởi động lại `npm run dev`.
 
 ## Việc kế tiếp
 
-1. **Người dùng chọn hướng thiết kế** (a, b, c, d, hoặc ghép), rồi làm bản thật: trang chủ, trang lá số, trang bài luận theo hướng đã chọn. Bỏ các bản không chọn khỏi `/thiet-ke`.
+1. **Người dùng chọn hướng thiết kế** (a, d, e, hoặc ghép), rồi làm bản thật: trang chủ, trang lá số, trang bài luận theo hướng đã chọn. Bỏ các bản không chọn khỏi `/thiet-ke`.
+   - Câu hỏi còn mở từ báo cáo .docx: bảng miếu hãm nào (Việt hay của engine); mệnh chủ theo chi cung Mệnh (đang dùng) hay theo năm sinh; mặc định sáng hay tối; ô thông tin nào hiện sẵn; có ghi hướng phương quanh viền không.
 2. **Bát tự qua hàm Python:** dùng nguyên `engine/bat_tu/scripts/bazi_calc.py` và `phieu_may.py` làm hàm Python trên Vercel (miễn phí), trả JSON lá số và phiếu máy cho trang web. Kiểm bằng ba ca trong `goi_bat_tu/3_ca_mau_R12.0/` (chạy lại bằng R12.2).
 3. **Bộ khớp luật Tử Vi:** chuyển nguyên mẫu `nghien_cuu/tu_vi/tvdsl.py` sang TypeScript chạy trên trình duyệt, khớp trên đối tượng lá số của Nhật Nguyệt; luật đã biên dịch xuất thành JSON tĩnh. Theo bộ từ vựng điều kiện v0 ở `docs/BAO_CAO_BO_LAP_LA_SO_VA_TU_VUNG_DIEU_KIEN.md`. Tách "luật nền", chốt ngưỡng "nhiều sao", lớp phi hóa và vận hạn để riêng.
 4. Thiết kế dữ liệu chừa chỗ cho lớp luận máy: lá số → đặc trưng → danh sách thẻ bật (mã, độ chắc, nguồn) → văn bản.
 
 ## Còn mở (thuộc về người dùng)
 
-- Phong cách giao diện: chọn một trong bốn bản ở `/thiet-ke` (hoặc ghép).
+- Phong cách giao diện: chọn một trong ba bản A, D, E ở `/thiet-ke` (hoặc ghép).
 - Phái Tử Vi: đã nghiêng Nam phái (lối Việt), chuẩn an sao Tân Biên.
 - Cách luận cho phần riêng của website (mục 3b bàn giao chỉ là giới hạn của skill R12).

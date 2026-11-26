@@ -50,25 +50,6 @@ export function rulesFor(chart: Chart, p: Palace): RuleSample[] {
   return out.slice(0, 4);
 }
 
-// Các mặt đời sống cho biểu đồ (điểm mẫu, tính tạm từ số cát tinh và sát tinh).
-const MAT = [
-  { key: "Mệnh", label: "Bản thân" },
-  { key: "Quan Lộc", label: "Công việc" },
-  { key: "Tài Bạch", label: "Tiền bạc" },
-  { key: "Phu Thê", label: "Tình cảm" },
-  { key: "Tật Ách", label: "Sức khỏe" },
-  { key: "Nô Bộc", label: "Quan hệ" },
-];
-
-export function aspectScores(chart: Chart) {
-  return MAT.map((m) => {
-    const p = chart.palaces.find((x) => x.name === m.key)!;
-    const bright = p.major.filter((s) => s.brightness && /Miếu|Vượng|Đắc/.test(s.brightness)).length;
-    const raw = 50 + bright * 12 + p.good.length * 6 - p.bad.length * 8 + (p.major.some((s) => s.hoa === "loc") ? 8 : 0) - (p.major.some((s) => s.hoa === "ky") ? 8 : 0);
-    return { ...m, palace: p.index, score: Math.max(15, Math.min(95, raw)) };
-  });
-}
-
 export function headline(chart: Chart): string {
   const m = chart.palaces[chart.lifePalace];
   const star = m.major[0]?.name ?? "cung vô chính diệu";

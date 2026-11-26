@@ -2,46 +2,6 @@
 
 import { HOA_LABEL, type Chart } from "@/lib/tuvi";
 
-// Biểu đồ lục giác các mặt đời sống (điểm mẫu).
-export function AspectRadar({ data, onPick }: { data: { label: string; score: number; palace: number }[]; onPick?: (i: number) => void }) {
-  const R = 80;
-  const pt = (k: number, r: number) => {
-    const a = (Math.PI * 2 * k) / data.length - Math.PI / 2;
-    return [100 + r * Math.cos(a), 100 + r * Math.sin(a)];
-  };
-  const ring = (f: number) => data.map((_, k) => pt(k, R * f).join(",")).join(" ");
-  return (
-    <figure className="tv-radar">
-      <svg viewBox="-30 -10 260 220" role="img" aria-label="Biểu đồ các mặt đời sống, điểm mẫu">
-        {[0.25, 0.5, 0.75, 1].map((f) => <polygon key={f} className="tv-radar-ring" points={ring(f)} />)}
-        {data.map((_, k) => {
-          const [x, y] = pt(k, R);
-          return <line key={k} className="tv-radar-axis" x1={100} y1={100} x2={x} y2={y} />;
-        })}
-        <polygon className="tv-radar-shape" points={data.map((d, k) => pt(k, (R * d.score) / 100).join(",")).join(" ")} />
-        {data.map((d, k) => {
-          const [x, y] = pt(k, R + 16);
-          return (
-            <text
-              key={d.label}
-              className="tv-radar-label"
-              x={x}
-              y={y}
-              textAnchor={x < 95 ? "end" : x > 105 ? "start" : "middle"}
-              dominantBaseline="middle"
-              onClick={() => onPick?.(d.palace)}
-              style={{ cursor: onPick ? "pointer" : undefined }}
-            >
-              {d.label}
-            </text>
-          );
-        })}
-      </svg>
-      <figcaption>Điểm mẫu, chưa phải kết quả luận.</figcaption>
-    </figure>
-  );
-}
-
 export function DecadeTable({ chart, onPick }: { chart: Chart; onPick?: (i: number) => void }) {
   return (
     <table className="tv-decades">

@@ -67,7 +67,26 @@ export interface Chart {
   notes: string[];
   currentDecade?: number; // palaceIndex của đại hạn năm xem
   viewYear: number;
+  raw: ReturnType<typeof castZiWei>; // đối tượng gốc của Nhật Nguyệt (horoscope, findPatterns...)
 }
+
+const CAN = ["Giáp", "Ất", "Bính", "Đinh", "Mậu", "Kỷ", "Canh", "Tân", "Nhâm", "Quý"];
+
+// Tứ trụ theo lối Tử Vi: năm và tháng theo âm lịch, ngày theo can chi ngày dương, giờ theo can ngày.
+export function fourPillars(c: Chart, dayStemIndex: number, dayLabel: string): string[] {
+  const yearStem = CAN.indexOf(c.yearPillar.split(" ")[0]);
+  const monthStem = ((yearStem % 5) * 2 + 2 + (c.lunar.month - 1)) % 10;
+  const monthBranch = (c.lunar.month + 1) % 12;
+  const hourBranch = CHI.indexOf(c.hourName);
+  const hourStem = ((dayStemIndex % 5) * 2 + hourBranch) % 10;
+  return [c.yearPillar, `${CAN[monthStem]} ${CHI[monthBranch]}`, dayLabel, `${CAN[hourStem]} ${CHI[hourBranch]}`];
+}
+
+// Mệnh chủ theo chi cung Mệnh, thân chủ theo chi năm sinh (bảng chuẩn; quy ước mệnh chủ còn để ngỏ).
+const MENH_CHU = ["Tham Lang", "Cự Môn", "Lộc Tồn", "Văn Khúc", "Liêm Trinh", "Vũ Khúc", "Phá Quân", "Vũ Khúc", "Liêm Trinh", "Văn Khúc", "Lộc Tồn", "Cự Môn"];
+const THAN_CHU = ["Hỏa Tinh", "Thiên Tướng", "Thiên Lương", "Thiên Đồng", "Văn Xương", "Thiên Cơ", "Hỏa Tinh", "Thiên Tướng", "Thiên Lương", "Thiên Đồng", "Văn Xương", "Thiên Cơ"];
+export const menhChu = (c: Chart) => MENH_CHU[c.lifePalace];
+export const thanChu = (c: Chart) => THAN_CHU[CHI.indexOf(c.yearPillar.split(" ")[1])];
 
 function hoaOf(t?: string): HoaKind | undefined {
   if (!t) return undefined;
@@ -144,6 +163,7 @@ export function buildChart(input: BirthInput, viewYear = new Date().getFullYear(
     notes: c.notes,
     currentDecade: cur?.palaceIndex,
     viewYear,
+    raw: c,
   };
 }
 

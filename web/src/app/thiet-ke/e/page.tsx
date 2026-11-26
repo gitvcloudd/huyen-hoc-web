@@ -1,10 +1,10 @@
 import { Suspense } from "react";
-import DesignC from "./DesignC";
+import DesignE from "./DesignE";
 
 export default function Page() {
   return (
     <Suspense>
-      <DesignC />
+      <DesignE />
     </Suspense>
   );
 }
