@@ -1,5 +1,22 @@
 # Nghiên cứu giao diện Bát tự cho website (Claude, 27/11/2026)
 
+> **21:30, 27/11:** Đặc tả để làm nay nằm ở `docs/thiet_ke/YEU_CAU_VIEC2.md`; tài liệu này chỉ còn giữ lý do. Có hai điểm đã đổi so với bên dưới:
+> - Đường nối đổi sang **kiểu dây ngoặc**, có chân thẳng đứng tới từng chữ (`anh/duong_noi_ngoac.png`).
+> - **Bát tự giàu màu hơn Tử Vi**: ngũ hành là bảng màu chính, có thêm vòng ngũ hành (mục 7 và 8 của YEU_CAU_VIEC2).
+
+> **Cập nhật tối 27/11, sau góp ý của người dùng:**
+> - Chữ Hán lồng vào ô theo kiểu tuvicac, cỡ vừa.
+> - Lực ngũ hành và thanh vượng/nhược hiện luôn ở khay.
+> - Thêm mục 5b: cân giữa R10.3 và R12.2.
+> - Mục 6 viết lại: không có trạng thái "chưa có bài", chỉ có "đang luận".
+> - Mục 9 đã chốt ba câu.
+>
+> **Cập nhật 21:15:**
+> - Tab căn cứ hai chiều.
+> - Khay co giãn theo màn: `clamp(440px, 38vw, 760px)`.
+> - Đường cong hợp, xung thay bằng làn ngang.
+> - Mục 6 thêm phương án chạy Gemini API chia bước, và hướng bộ luận local.
+
 Nguyên mẫu đi kèm: `docs/thiet_ke/bat_tu/bat_tu_pa4_mau.html`. Mở thẳng bằng trình duyệt, ba theme Ấm, Sáng, Tối.
 - Dữ liệu tứ trụ, quan hệ, đại vận, lưu niên, lưu nguyệt và lực ngũ hành lấy thật từ `bazi_calc.py` và `phieu_may.py`, chạy cho một **lá số giả**: 12/08/1994 07:20, nữ.
 - Chữ luận là chữ mẫu, chỉ để minh họa bố cục.
@@ -61,8 +78,9 @@ Khung chung PA4, từ trên xuống: thanh đầu (‹ Quay lại · tên và ng
 
 | Thành phần | Nguồn dữ liệu | Cách hiện |
 |---|---|---|
-| Bàn tứ trụ | `phieu.json` → `tu_tru` | Bốn thẻ cột Năm, Tháng, Ngày, Giờ (trái sang phải, đúng thứ tự skill viết). Thập thần trên cùng; can và chi chữ to tô màu ngũ hành (Fraunces ở theme Ấm), kèm chữ Hán nhỏ và tên hành; tàng can kèm thập thần; trường sinh; chip Không vong, Dịch Mã. Trụ Ngày là thẻ viền đồng, nhãn "Nhật chủ". Công tắc "Hiện tàng can và trường sinh". |
-| Đường hợp, xung | `quan_he_nguyen_cuc` | Cung nối giữa các cột: quan hệ thiên can vẽ phía trên, địa chi phía dưới. Hợp là nét liền màu đồng, xung là nét đứt màu đỏ. Nhãn bấm được. Đây là bản Bát tự của đường tam phương bên Tử Vi. Chỉ vẽ quan hệ có trong Phiếu lá số. |
+| Bàn tứ trụ | `phieu.json` → `tu_tru` | Bốn thẻ cột Năm, Tháng, Ngày, Giờ (trái sang phải, đúng thứ tự skill viết). Dòng nghĩa cung vị dưới tên trụ (gốc rễ, tổ tiên · cha mẹ, anh em · bản thân, vợ chồng · kết quả, con cái), rồi thập thần. Mỗi can, chi là một ô vuông tô nhạt màu ngũ hành, chữ Hán ở giữa (kiểu tuvicac, khoảng 52 px); dưới ô là tên Việt và âm dương, ngũ hành. Tiếp theo là tàng can kèm thập thần; trường sinh; chip Không vong, Dịch Mã. Trụ Ngày là thẻ viền đồng, nhãn "Nhật chủ". Công tắc "Hiện tàng can và trường sinh". |
+| Đường hợp, xung | `quan_he_nguyen_cuc` | **Mỗi quan hệ một làn ngang song song**, không vẽ đường cong: quan hệ thiên can nằm trên các thẻ, địa chi nằm dưới. Mỗi làn có chấm tròn đặt đúng dưới các cột tham gia. Nhãn nằm trong khoảng giữa hai chấm đầu, nên không đè chấm và không có đường nào cắt nhau. Hợp là nét liền màu đồng, xung là nét đứt màu đỏ. Cùng một quan hệ lặp ở nhiều cặp thì gộp thành một làn nhiều chấm ("Giáp xung hai Canh"). Bình thường hiện nhạt, rê chuột hoặc chọn thì đậm lên. Chỉ vẽ quan hệ có trong Phiếu lá số. |
+| Cỡ khay | | Bề ngang `clamp(440px, 38vw, 760px)`, phần còn lại cho luận. Khay hẹp thì tàng can tự xếp hai dòng (container query). |
 | Lực ngũ hành | `phieu_may` → lực ngũ hành | Một thanh xếp chồng có %, ghi rõ "máy đo". |
 | Nhật chủ và nền | `NC`, `NEN` của phiếu luận | Thanh vượng/nhược 5 nấc và các chip Cách, Dụng, Hỉ, Kỵ. Ghi rõ "do bài luận chốt, không phải máy tự chọn". |
 | Thước vận | `dai_van`, `luu_nien`, `luu_nguyet` | Ba dải nối nhau như Thái Bốc. Đại vận: 10 thẻ, chấm đỏ ở vận đang đi. Lưu niên: các năm của vận đang chọn, có một vạch ghi khoảng năm `T5`. Lưu nguyệt: 12 ô tháng theo tiết, ô có chấm là cửa sổ tháng bài luận nhắc tới. |
@@ -87,24 +105,72 @@ Khung chung PA4, từ trên xuống: thanh đầu (‹ Quay lại · tên và ng
   - Bấm một chữ: đầu khung phải hiện thẻ "Chữ Nhâm ở trụ Tháng · Thủy · Thực Thần", kèm các sợi chỉ có chữ đó và lối đọc tiếp.
   - Bấm một đường nối: hiện sợi chỉ dùng quan hệ đó.
   - Bấm một đại vận hoặc lưu niên: chuyển sang chương Vận trình, đúng năm đó.
-- **Chiều phụ, chỉ ở chế độ "Xem căn cứ": bài → lá số.** Rê chuột hoặc chạm vào một đoạn, một chip căn cứ, một sợi chỉ thì các chữ làm căn cứ sáng lên, phần còn lại mờ đi.
-  - PA4 Tử Vi đã chốt "chỉ một chiều". Chiều phụ này là đề xuất mới, cần người dùng quyết (mục 9).
-  - Lý do đề xuất: với Bát tự, "căn cứ nằm ở đâu trên lá số" chính là câu hỏi của chế độ căn cứ.
+- **Chiều thứ hai, chỉ ở tab "Xem căn cứ": bài → lá số** (người dùng đã chốt 27/11). Rê chuột hoặc chạm vào một đoạn, một chip căn cứ, một sợi chỉ thì các chữ làm căn cứ sáng lên, phần còn lại mờ đi.
+- Khung luận đủ rộng (từ khoảng 1.040 px) thì ô căn cứ tự ra lề phải, không cần bấm ⤢. Dòng văn giữ tối đa khoảng 760 px; thẻ và bảng dùng hết bề ngang.
 
-## 6. Ba trạng thái nội dung
+## 5b. Cân giữa R10.3 và R12.2
 
-1. **Chỉ có lá số** (người lạ, hoặc bạn bè chưa chạy bài): khay đủ như trên. Khung phải hiện phần máy đếm được, ghi rõ "máy đo":
-   - lực ngũ hành;
-   - các quan hệ;
-   - bảng đại vận chỉ ghi can chi, không ghi tốt hay xấu;
-   - các năm chạm sao hoặc cung phối ngẫu;
-   - kèm Hỏi AI.
-   Không hiện chip dụng, hỉ, kỵ, vì nền chưa được chốt.
-2. **Có bài R12 chạy sẵn** (bạn bè): như nguyên mẫu.
-3. **Bài máy tự sinh (R13, sau này):** cùng giao diện, vì cùng mô hình dữ liệu (cơ chế → kết luận K → đoạn văn). Đúng hướng "lá số → đặc trưng → thẻ bật → văn bản" ở mục 5c bàn giao.
+**Hai bản viết khác nhau thế nào.** So trên cùng một lá số (ca nữ Tiền Giang, 01/03/1996, đúng lá số trong ảnh tuvicac):
+- **R10.3** đưa căn cứ mệnh lý ra ngoài.
+  - Có chương 1 "Lập lá số, kiểm chứng lịch pháp" và chương 2 "Định cục và biện công": Nền Tử Bình và Điều Hậu, nút thắt thiên can, trục làm công địa chi theo Manh phái.
+  - Mỗi nhận định kèm lý trong ngoặc, ví dụ "(Bính đoạt Canh)", "Canh Tài tọa trên Dần Ấn".
+  - Bảng lưu niên có hai cột: "tương tác can chi" và "trọng tâm đời sống".
+- **R12.2** cất hết những thứ đó vào phiếu luận, bài chỉ còn lời đời thường.
+
+**Trên web không phải chọn một trong hai.** Hai tab "Đọc bài" và "Xem căn cứ" làm được cả hai:
+- **Đọc bài:** đúng văn R12.2, không chen chữ lý pháp nào.
+- **Xem căn cứ:** giữ nguyên văn R12.2, thêm lớp R10.3 **bên cạnh**, không chen vào câu văn:
+  1. **Lời lý giải ở từng đoạn.** Một, hai câu bằng ngôn ngữ mệnh lý kiểu R10.3, kèm chip chữ căn cứ và nhãn độ chắc. Ở chế độ ⤢, lời này nằm ở lề phải như ghi chú bên lề sách.
+  2. **Mục "Bộ máy lá số" trong Tổng quan.** Chính là chương 2 của R10.3, gồm ba khối: Nền, Nút thắt thiên can, Trục địa chi. Mỗi khối có chip để làm sáng chữ trên lá số.
+  3. **Dòng tương tác can chi** ở từng năm và từng cửa sổ tháng (cột trái của bảng lưu niên R10.3). Dữ liệu này máy đã tính sẵn trong `phieu.json`.
+  4. **Bảng dữ kiện đã khóa** (chương 1 của R10.3) giữ ở cuối Tổng quan.
+- Bàn tứ trụ, lực ngũ hành và thanh vượng/nhược hiện ở cả hai tab, theo ý người dùng.
+
+**Dữ liệu cần thêm:** mỗi kết luận `K` có thêm trường `ly:`, viết một hai câu theo lối R10.3; phiếu luận có thêm khối `MAY` gồm ba ý Nền, Nút thắt, Trục.
+- Phiếu luận R12.2 đã có lời kỹ thuật của từng cơ chế `C`, nên phần thêm không lớn.
+- Việc này làm ở dự án "Bát Tự" (một bản skill cho web), không sửa bản chép ở đây.
+
+## 6. Luồng nhập và thời gian luận
+
+Không có trạng thái "chưa có bài": ai cũng vào qua ô nhập thông tin. Điểm cần tính là **bài R12 chạy mất 13–14 phút**, nên bài chỉ chưa có trong mấy phút đang viết. Lá số thì có ngay.
+
+- **Một hồ sơ cho cả hai môn.**
+  - Ô nhập chung: tên, ngày giờ sinh, nơi sinh, giới. Đã nhập bên Tử Vi thì sang Bát tự chọn "lấy hồ sơ có sẵn".
+  - Công tắc Tử Vi / Bát tự trên thanh đầu đổi môn trên cùng hồ sơ.
+- **Sau khi bấm Lập lá số:**
+  - Bàn tứ trụ, lực ngũ hành, thước vận hiện ngay (hàm Python tính trong vài giây).
+  - Khung phải hiện trạng thái "đang luận", điền dần từng chương khi chương đó qua cổng `kiem_bai.py`.
+  - Người xem đóng trang được, quay lại bằng đường dẫn riêng.
+  - Bài đã viết thì lưu lại, lần sau mở ra ngay.
+- **Chạy ở đâu, miễn phí:**
+  - Hàm của Vercel bản miễn phí chỉ chạy tối đa 5 phút mỗi lần gọi, không đủ cho 13–14 phút.
+  - Đề xuất: chạy skill bằng **GitHub Actions** của chính kho riêng tư. Ô nhập gửi yêu cầu, Actions chạy R12 với khóa Gemini miễn phí, ghi bài vào kho riêng tư, trang đọc bài từ đó.
+  - Gói GitHub Free có 2.000 phút Actions mỗi tháng cho kho riêng tư, tức khoảng 130 bài mỗi tháng nếu mỗi bài 15 phút. Đủ cho dùng cá nhân.
+  - Rủi ro cần thử: hạn mức Gemini miễn phí cho một lần chạy đầy đủ, và tỷ lệ bài phải viết lại vì không qua cổng kiểm.
+- **Chạy thẳng Gemini API, chia bước** (người dùng hỏi 27/11). Không nhất thiết phải dùng GitHub Actions.
+  - 13–14 phút là thời gian Antigravity chạy cả skill như một agent: đọc tài liệu, tự kiểm, sửa lại. Một đường ống gọi API trực tiếp có thể nhanh hơn nhiều, vì các bước tính đã là script:
+    1. lá số và phiếu máy: vài giây;
+    2. phiếu luận: một lần gọi, khoảng 16 nghìn token đầu ra (bản mẫu 65 KB);
+    3. `kiem_phieu`;
+    4. 10 chương gọi **song song**, mỗi chương khoảng 1,5 nghìn token;
+    5. `kiem_bai`, chương nào trượt thì viết lại chương đó.
+  - Ước chừng 3–6 phút, **cần đo thật**.
+  - Mỗi bước là một lần gọi hàm riêng dưới 5 phút, nên vừa giới hạn Vercel bản miễn phí. Trình duyệt điều phối và hiện tiến độ từng chương.
+  - GitHub Actions giữ làm đường dự phòng khi một bước quá dài.
+- **Lưu ý riêng tư với Gemini bản miễn phí.**
+  - Điều khoản ghi dữ liệu gửi qua phần miễn phí được dùng để cải thiện sản phẩm của Google, và người duyệt có thể đọc.
+  - Vì vậy không gửi tên và nơi sinh, chỉ gửi giới tính, tứ trụ, mốc vận.
+  - Muốn chặt hơn thì phải dùng phần trả phí. Việc này người dùng quyết.
+- **Hướng bộ luận local (R13), người dùng muốn tiến tới:**
+  - Phiếu luận làm trục: luật máy chọn nền và bật thẻ, rồi ghép **đoạn diễn giải viết sẵn** theo cơ chế và thẻ, có chỗ điền theo lá số. AI chỉ còn chuốt câu và trả lời hỏi đáp.
+  - Kho đoạn diễn giải nên dựng từ ca công khai trong sách (`du_lieu/`) và lá số giả, không từ lá số bạn bè, đúng nguyên tắc không dùng dữ liệu người thật.
+  - Giai đoạn đầu chạy AI vẫn có ích: mỗi lần chạy sinh ra một cặp (phiếu luận, bài), dùng để soát xem đoạn viết sẵn đã phủ đủ các tình huống chưa.
+  - Phần khó nhất là luật chọn nền: máy hiện chưa hơn đoán bừa. Đây là việc R13 ở dự án "Bát Tự".
+- **Khi R13 xong:** bài hiện ngay, cùng giao diện.
 
 ## 7. Yêu cầu dữ liệu (việc cho dự án "Bát Tự" và cho phần mã)
 
+- **Trường `ly:` cho từng K và khối `MAY`** (mục 5b).
 - **Gắn đoạn văn với mã K.** Hiện `bai_luan.md` không ghi đoạn nào viết từ kết luận nào.
   - Đề xuất: ở bản skill sau, mỗi đoạn trong bài có một chú thích ẩn `<!-- K3.1 -->` (hoặc nhiều mã); `kiem_bai.py` bỏ qua chú thích này và kiểm mã có thật trong phiếu luận.
   - Không có mối nối này thì chế độ "Xem căn cứ" chỉ làm được ở mức chương, không tới từng đoạn.
@@ -123,12 +189,18 @@ Khung chung PA4, từ trên xuống: thanh đầu (‹ Quay lại · tên và ng
 - Thước vận trượt ngang; lưu nguyệt thành lưới 4 cột.
 - Bấm chữ trên tab Lá số thì tự chuyển sang tab Luận giải với thẻ của chữ đó. Bấm chip căn cứ ở tab Luận giải thì chuyển về tab Lá số với chữ đã sáng.
 
-## 9. Cần người dùng quyết
+## 9. Quyết định
 
-1. **Chiều phụ "bài → lá số" ở chế độ căn cứ:** có làm không, hay giữ một chiều như Tử Vi?
-2. **Chữ Hán trên bàn tứ trụ:** giữ chữ nhỏ (như nguyên mẫu) hay bỏ?
-3. **Lực ngũ hành % và thanh vượng/nhược của máy:** hiện ở khay (như nguyên mẫu) hay chỉ hiện ở chế độ căn cứ?
-4. **Trang của người chưa có bài luận:** hiện phần máy đếm được như mục 6, hay chỉ hiện lá số và mời Hỏi AI?
+Đã chốt (27/11):
+- Kiểu hiển thị khay giữ như nguyên mẫu; chữ Hán lồng vào ô kiểu tuvicac, không làm to hơn.
+- Lực ngũ hành và thanh vượng/nhược hiện luôn.
+- Lý pháp theo hướng mục 5b: tab "Xem căn cứ" mang lớp R10.3.
+- Không có trạng thái "chưa có bài"; dùng hồ sơ chung và luồng "đang luận" ở mục 6.
+- Tab căn cứ hai chiều (27/11, 21:11).
+
+Còn mở:
+1. Đo thật đường ống Gemini API chia bước trên một ca (thời gian, hạn mức, tỷ lệ trượt cổng kiểm) để chọn giữa gọi thẳng và GitHub Actions.
+2. Gemini bản miễn phí hay trả phí, vì chuyện riêng tư ở mục 6.
 
 ## 10. Bước tiếp
 

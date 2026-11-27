@@ -46,7 +46,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .sp{flex:1}
 .top select{font:inherit;font-size:14px;padding:7px 10px;border-radius:10px;border:1px solid var(--rule);background:var(--paper);color:var(--ink)}
 /* ---- khung trang ---- */
-.page{display:grid;grid-template-columns:minmax(560px,830px) minmax(0,1fr);gap:0;align-items:start}
+.page{display:grid;grid-template-columns:clamp(440px,38vw,760px) minmax(0,1fr);gap:0;align-items:start}
 .left{padding:16px;position:sticky;top:0;max-height:100vh;overflow:auto}
 .right{padding:16px 24px 60px;border-left:1px solid var(--rule)}
 .page.wide{grid-template-columns:minmax(0,1fr)}.page.wide .left{display:none}.page.wide .right{border:0}
@@ -54,8 +54,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .sec-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin:4px 4px 10px;font-size:13.5px;color:var(--ink3)}
 .sec-h b{color:var(--ink);font-size:15px;white-space:nowrap}
 /* ---- bàn tứ trụ ---- */
-.ban{position:relative;padding:66px 0 92px}
+.ban{position:relative;padding:40px 0 96px}
 .cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;position:relative;z-index:1}
+.ban{container-type:inline-size}
+@container (max-width:620px){.tang span{display:block;text-align:center;line-height:1.25;margin-bottom:4px}.tang i{display:block;font-size:11.5px}.ts{font-size:12px;line-height:1.3}.tru .nghia{font-size:11px}}
 .tru{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 8px 10px;text-align:center;box-shadow:0 1px 2px var(--shadow);transition:opacity .2s}
 .tru.nc{border:1.5px solid var(--acc2);box-shadow:0 0 0 3px var(--acc-s)}
 .tru .lbl{font-size:12.5px;color:var(--ink3);letter-spacing:.02em}
@@ -63,9 +65,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tru.nc .tt{color:var(--acc)}
 .chu{border:0;background:none;width:100%;padding:4px 0;border-radius:10px;display:block}
 .chu:hover{background:var(--soft)}
-.chu .vn{font-family:var(--f-maj);font-weight:600;font-size:30px;line-height:1.05;display:block}
-.chu .han{font-family:var(--f-han);font-size:13px;color:var(--ink3)}
+.chu .tile{width:52px;height:52px;margin:2px auto 5px;border-radius:13px;display:grid;place-items:center;font-family:var(--f-han);font-size:29px;line-height:1;border:1px solid color-mix(in srgb,currentColor 38%,transparent);background:color-mix(in srgb,currentColor 9%,var(--paper));box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 1px 2px var(--shadow)}
+.chu .vn{font-family:var(--f-maj);font-weight:600;font-size:18px;line-height:1.2;display:block;color:var(--ink)}
 .chu .hh{font-size:12px;color:var(--ink3);display:block}
+.tru .nghia{font-size:11.5px;color:var(--ink3);line-height:1.3;min-height:30px;margin-top:1px}
 .hr{height:1px;background:var(--rule);margin:6px 8px}
 .tang{font-size:13px;line-height:1.55;margin-top:4px;text-align:left;padding:0 6px}
 .tang span{display:flex;justify-content:space-between;gap:4px}
@@ -75,8 +78,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .ts{font-size:12.5px;color:var(--ink3);margin-top:4px}
 .Kim{color:var(--kim)}.Thuy{color:var(--thuy)}.Moc{color:var(--moc)}.Hoa{color:var(--hoa)}.Tho{color:var(--tho)}
 .ban svg{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible}
-.ban svg .arc{fill:none;stroke-width:1.6}
-.ban svg .hop{stroke:var(--hop)}.ban svg .xung{stroke:var(--xung);stroke-dasharray:5 4}
+.ban svg .lane{fill:none;stroke-width:1.8;opacity:.95}
+.ban svg .lane.xung{stroke-dasharray:6 4}
+.ban svg .hop{stroke:var(--hop)}.ban svg .xung{stroke:var(--xung);stroke-dasharray:6 4}
+.ban svg .dot{stroke:var(--paper);stroke-width:2}
+.ban svg .arcg:hover .lane,.ban svg .arcg.on .lane{opacity:1;stroke-width:2.2}
 .ban svg .pill{pointer-events:auto;cursor:pointer}
 .ban svg .pill rect{fill:var(--paper);stroke:currentColor;stroke-width:1}
 .ban svg .pill text{font:12px var(--f-ui);fill:var(--ink)}
@@ -118,7 +124,10 @@ button{font:inherit;color:inherit;cursor:pointer}
 .chap{display:flex;gap:4px;flex-wrap:wrap;background:var(--soft);border:1px solid var(--rule);border-radius:14px;padding:4px;margin-bottom:18px}
 .chap button{border:0;background:none;padding:7px 12px;border-radius:10px;font-size:14.5px;color:var(--ink2);min-height:38px}
 .chap button[aria-pressed="true"]{background:var(--paper);color:var(--ink);font-weight:600;box-shadow:0 1px 3px var(--shadow);border-bottom:2px solid var(--acc2)}
-.read{max-width:820px}
+.read{max-width:1180px}
+#luan{container-type:inline-size}
+.lead,.read>p,.p .txt,.read h1{max-width:760px}
+@container (min-width:1040px){.can .p{grid-template-columns:minmax(0,740px) minmax(260px,320px)}.can .p .why{margin-top:4px;align-self:start}.can .p .txt{max-width:none}}
 .page.wide .read{max-width:1140px;margin:0 auto}
 .kick{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
 .kick span{font-size:13.5px;padding:3px 10px;border:1px solid var(--rule);border-radius:999px;color:var(--ink2)}
@@ -135,6 +144,12 @@ h3{font-size:16.5px;margin:22px 0 6px;color:var(--ink);font-weight:600}
 .page.wide .can .p .why{margin-top:4px;align-self:start}
 .can .p .txt{border-left:2px solid var(--line);padding-left:12px}
 .why .lv{font-weight:600;color:var(--ink)}
+.why .ly{margin:5px 0 2px;color:var(--ink);font-size:14px;line-height:1.55}
+.only-can{display:none}.can .only-can{display:block}
+.may{border:1px solid var(--rule);background:var(--paper);border-radius:14px;padding:4px 16px 12px;margin:10px 0}
+.may h4{margin:12px 0 4px;font-size:15px}.may p{margin:0 0 6px;font-size:15px;line-height:1.65}
+.tuongtac{font-size:13.5px;color:var(--ink2);background:var(--soft);border-radius:8px;padding:6px 10px;margin:4px 0 8px}
+.wins li em{display:none;font-style:normal;font-size:13px;color:var(--ink3);grid-column:2}.can .wins li em{display:block}
 .dc{display:inline-block;font-size:12px;padding:0 8px;border-radius:999px;margin-left:6px;border:1px solid}
 .dc.k{color:var(--moc);border-color:var(--moc)}.dc.s{color:var(--acc);border-color:var(--acc2)}.dc.x{color:var(--ink3);border-color:var(--line)}
 .why .src{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}
@@ -188,9 +203,9 @@ td .cc{font-family:var(--f-maj);font-weight:600;white-space:nowrap}
  .page[data-m="laso"] .right{display:none}
  .left{padding:10px}.right{padding:12px 14px 40px}
  .tray{padding:10px;border-radius:16px}.cols{gap:5px}
- .chu .vn{font-size:24px}.tang{font-size:12px;padding:0 2px}
+ .chu .tile{width:40px;height:40px;font-size:22px;border-radius:10px}.chu .vn{font-size:15px}.tru .nghia{font-size:10.5px;min-height:28px}.tang{font-size:12px;padding:0 2px}
  .chap{flex-wrap:nowrap;overflow-x:auto}.chap button{flex:none}
- .d3{grid-template-columns:minmax(0,1fr)}.wins li{grid-template-columns:minmax(0,1fr)}
+ .d3{grid-template-columns:minmax(0,1fr)}.wins li{grid-template-columns:minmax(0,1fr)}.wins li em{grid-column:auto}
  .p .txt{font-size:16.5px}.mon{grid-template-columns:repeat(4,minmax(0,1fr))}
  .icon.wide-b{display:none}
  .rtop>.seg:first-child{display:none}
@@ -219,6 +234,7 @@ td .cc{font-family:var(--f-maj);font-weight:600;white-space:nowrap}
   <div class="tray" id="tray">
    <div class="sec-h"><b>Tứ trụ</b><span>bấm một chữ hoặc một đường nối để xem nó nằm ở đâu trong bài</span></div>
    <div class="ban" id="ban"><div class="cols" id="cols"></div><svg id="arcs" aria-hidden="true"></svg></div>
+   <div class="note-s" style="margin:0 4px 8px">Nét liền: hợp, màu theo hành hợp thành · nét đứt: xung · nét chấm: hình, hại, phá</div>
    <label class="toggle"><input type="checkbox" id="det" checked> Hiện tàng can và trường sinh</label>
    <div class="box">
     <div class="sec-h" style="margin:0"><b>Lực ngũ hành</b><span>máy đo</span></div>
@@ -268,17 +284,17 @@ const HAN={"Giáp":"甲","Nhâm":"壬","Canh":"庚","Tuất":"戌","Thân":"申"
 const H={Kim:"Kim",Thủy:"Thuy",Mộc:"Moc",Hỏa:"Hoa",Thổ:"Tho"};
 /* Dữ liệu tứ trụ: lấy thẳng từ bazi_calc.py (R11-calc 1.2) cho lá số giả 12/08/1994 07:20 nữ */
 const TRU=[
- {id:"nam",ten:"Năm",can:"Giáp",hc:"Mộc",chi:"Tuất",hz:"Thổ",tt:"Thiên Tài",ts:"Suy",tang:[["Mậu","Thiên Ấn","Thổ"],["Tân","Kiếp Tài","Kim"],["Đinh","Chính Quan","Hỏa"]],flags:["Không vong"]},
- {id:"thang",ten:"Tháng",can:"Nhâm",hc:"Thủy",chi:"Thân",hz:"Kim",tt:"Thực Thần",ts:"Lâm Quan",tang:[["Canh","Tỷ Kiên","Kim"],["Nhâm","Thực Thần","Thủy"],["Mậu","Thiên Ấn","Thổ"]],flags:["Dịch Mã","Không vong"]},
- {id:"ngay",ten:"Ngày",can:"Canh",hc:"Kim",chi:"Ngọ",hz:"Hỏa",tt:"Nhật chủ",ts:"Mộc Dục",tang:[["Đinh","Chính Quan","Hỏa"],["Kỷ","Chính Ấn","Thổ"]],flags:[]},
- {id:"gio",ten:"Giờ",can:"Canh",hc:"Kim",chi:"Thìn",hz:"Thổ",tt:"Tỷ Kiên",ts:"Dưỡng",tang:[["Mậu","Thiên Ấn","Thổ"],["Ất","Chính Tài","Mộc"],["Quý","Thương Quan","Thủy"]],flags:[]}];
+ {id:"nam",ten:"Năm",nghia:"gốc rễ, tổ tiên",can:"Giáp",hc:"Mộc",chi:"Tuất",hz:"Thổ",tt:"Thiên Tài",ts:"Suy",tang:[["Mậu","Thiên Ấn","Thổ"],["Tân","Kiếp Tài","Kim"],["Đinh","Chính Quan","Hỏa"]],flags:["Không vong"]},
+ {id:"thang",ten:"Tháng",nghia:"cha mẹ, anh em",can:"Nhâm",hc:"Thủy",chi:"Thân",hz:"Kim",tt:"Thực Thần",ts:"Lâm Quan",tang:[["Canh","Tỷ Kiên","Kim"],["Nhâm","Thực Thần","Thủy"],["Mậu","Thiên Ấn","Thổ"]],flags:["Dịch Mã","Không vong"]},
+ {id:"ngay",ten:"Ngày",nghia:"bản thân, vợ chồng",can:"Canh",hc:"Kim",chi:"Ngọ",hz:"Hỏa",tt:"Nhật chủ",ts:"Mộc Dục",tang:[["Đinh","Chính Quan","Hỏa"],["Kỷ","Chính Ấn","Thổ"]],flags:[]},
+ {id:"gio",ten:"Giờ",nghia:"kết quả, con cái",can:"Canh",hc:"Kim",chi:"Thìn",hz:"Thổ",tt:"Tỷ Kiên",ts:"Dưỡng",tang:[["Mậu","Thiên Ấn","Thổ"],["Ất","Chính Tài","Mộc"],["Quý","Thương Quan","Thủy"]],flags:[]}];
 /* Quan hệ nguyên cục, đúng như Phiếu lá số in */
+/* Mỗi quan hệ một làn ngang; chấm đặt đúng dưới cột tham gia. Hai cặp "Giáp xung Canh" gộp thành một làn ba chấm. */
 const REL=[
- {id:"r1",a:0,b:2,row:"can",kind:"xung",t:"Giáp xung Canh",c:"C2"},
- {id:"r2",a:0,b:3,row:"can",kind:"xung",t:"Giáp xung Canh",c:"C2"},
- {id:"r3",a:0,b:2,row:"chi",kind:"hop",t:"Tuất Ngọ bán hợp Hỏa",c:"C3"},
- {id:"r4",a:0,b:3,row:"chi",kind:"xung",t:"Tuất xung Thìn · phản ngâm",c:"C4"},
- {id:"r5",a:1,b:3,row:"chi",kind:"hop",t:"Thân Thìn củng Thủy",c:"C1"}];
+ {id:"r1",m:[0,2,3],row:"can",kind:"xung",t:"Giáp xung Canh",c:"C2"},
+ {id:"r3",m:[0,2],row:"chi",kind:"hop",hanh:"hoa",t:"Tuất Ngọ hợp Hỏa",c:"C3"},
+ {id:"r5",m:[1,3],row:"chi",kind:"hop",hanh:"thuy",t:"Thân Thìn củng Thủy",c:"C1"},
+ {id:"r4",m:[0,3],row:"chi",kind:"xung",t:"Tuất xung Thìn",c:"C4",tag:"phản ngâm"}];
 const LUC=[["Kim",40],["Thổ",23],["Thủy",19],["Mộc",9],["Hỏa",9]];
 const DV=[["Tân Mùi","1–11"],["Canh Ngọ","11–21"],["Kỷ Tỵ","21–31"],["Mậu Thìn","31–41"],["Đinh Mão","41–51"],["Bính Dần","51–61"],["Ất Sửu","61–71"],["Giáp Tý","71–81"],["Quý Hợi","81–91"],["Nhâm Tuất","91–101"]];
 const LN=[[2026,"Bính Ngọ",32],[2027,"Đinh Mùi",33],[2028,"Mậu Thân",34],[2029,"Kỷ Dậu",35],[2030,"Canh Tuất",36]];
@@ -299,7 +315,7 @@ const P=[
 const CH=[
  ["tongQuan","Tổng quan"],["tinhCach","Tính cách"],["giaDinh","Gia đình"],["suNghiep","Sự nghiệp"],["taiChinh","Tài chính"],["tinhCam","Tình cảm"],["conCai","Con cái, hậu vận"],["sucKhoe","Sức khỏe"],["noiO","Nơi ở"],["nguyenTac","Nguyên tắc"],["vanTrinh","Vận trình"]];
 const dcl={k:["k","đã kiểm ngoài mẫu"],s:["s","theo sách"],x:["x","xu hướng"]};
-const para=(id,muc,dc,src,txt)=>`<div class="p" data-k="${id}"><div class="txt">${txt}</div><div class="why"><span class="lv">${id} · ${muc}</span><span class="dc ${dcl[dc][0]}">${dcl[dc][1]}</span><div class="src">${src.map(([l,h])=>`<button type="button" data-hl="${h}">${esc(l)}</button>`).join("")}</div></div></div>`;
+const para=(id,muc,dc,src,txt,ly="")=>`<div class="p" data-k="${id}"><div class="txt">${txt}</div><div class="why"><span class="lv">${id} · ${muc}</span><span class="dc ${dcl[dc][0]}">${dcl[dc][1]}</span>${ly?`<div class="ly">${ly}</div>`:""}<div class="src">${src.map(([l,h])=>`<button type="button" data-hl="${h}">${esc(l)}</button>`).join("")}</div></div></div>`;
 const PAGES={
  tongQuan:()=>`
   <div class="kick"><span>Nhật chủ Canh Kim</span><span>Lộc Kiếp cách</span><span>Đang ở vận Mậu Thìn, 31 đến 41 tuổi</span></div>
@@ -310,6 +326,12 @@ const PAGES={
   <div class="cards">${P.map(([la,kp])=>`<div class="card"><div class="la">${esc(la)}</div><div class="kp"><b>Không phải:</b> ${esc(kp)}</div></div>`).join("")}</div>
   <h2>Bốn sợi chỉ chạy qua cả bài</h2>
   ${Object.entries(C).map(([k,v],i)=>`<div class="thread" data-c="${k}"><div class="n">${i+1}</div><div>${esc(v.doi)}<div class="k">Lý pháp: ${esc(v.ky)}</div><a class="go" data-go="${v.chu}">Kể kỹ ở chương ${esc(CH.find(c=>c[0]===v.chu)[1])} →</a></div></div>`).join("")}
+  <div class="only-can"><h2>Bộ máy lá số</h2><div class="may">
+   <h4>Nền (Tử Bình và Điều Hậu)</h4><p>Canh Kim sinh tháng Thân, Lâm Quan đắc lệnh, thêm Canh lộ giờ và Thìn Thổ sinh: thân vượng. Kim chiếm 40% lực. Lộc Kiếp cách; dụng Tài Mộc (Giáp năm), hỉ Thủy Thực Thần để tiết Kim sinh Tài; kỵ thêm Kim, Thổ.</p>
+   <h4>Nút thắt trên thiên can</h4><p>Giáp Tài một mình ở trụ năm, bị hai Canh (ngày, giờ) cùng xung. Tài có nhưng mỏng, dễ bị Tỷ Kiếp tranh: tiền đến nhờ tay nghề, đi vì quyết định nhanh.</p>
+   <h4>Trục địa chi</h4><p>Tuất xung Thìn giữa trụ năm và trụ giờ, thành phản ngâm (thiên khắc địa xung): gốc và quả đảo nhau một lần lớn. Thân Thìn củng Thủy thiếu Tý: đường Thực Thần chờ năm Tý mới thành cục.</p>
+   <div class="src" style="display:flex;gap:6px;flex-wrap:wrap"><button type="button" class="btn2" style="min-height:34px;padding:3px 12px;font-size:13px" data-hl="ngay-can,thang-chi,gio-can">thân vượng</button><button type="button" class="btn2" style="min-height:34px;padding:3px 12px;font-size:13px" data-hl="nam-can,ngay-can,gio-can">Giáp bị xung</button><button type="button" class="btn2" style="min-height:34px;padding:3px 12px;font-size:13px" data-hl="nam-chi,gio-chi,nam-can,gio-can">phản ngâm</button></div>
+  </div></div>
   <h2>Dữ kiện đã khóa</h2>
   <table class="stack"><tbody>
    <tr><td>Ngày giờ sinh</td><td>12/08/1994 lúc 07:20, giờ Việt Nam (UTC+7)</td></tr>
@@ -320,18 +342,18 @@ const PAGES={
  suNghiep:()=>`
   <h1>Sự nghiệp, vị thế và cách tạo ra giá trị</h1>
   <h3>Cách tạo ra giá trị và hướng công việc phù hợp</h3>
-  ${para("K3.1","Riêng","k",[["sợi chỉ 1","thang-can,thang-chi,gio-chi"],["Thực Thần tháng","thang-can"],["thẻ TT-09","thang-can"]],"Bạn tạo ra giá trị rõ nhất khi được giao một bài toán có hạn chót và quyền tự chọn cách giải. Ở những dự án gấp, khi nhóm còn đang bàn, bạn thường đã có bản làm thử. Chính bản làm thử đó khiến người khác nhận ra năng lực của bạn, không phải lời trình bày.")}
-  ${para("K3.2","Riêng","s",[["Ngọ Chính Quan","ngay-chi"],["Tuất Ngọ hợp Hỏa","nam-chi,ngay-chi"]],"Môi trường hợp là nơi có luật rõ và người dẫn đầu thật sự giỏi. Ở đó bạn chịu kỷ luật rất tốt. Ở nơi luật lỏng hoặc người quản lý chỉ có chức danh, bạn dễ tự làm theo ý mình rồi va chạm vì \"vượt quyền\".")}
-  ${para("K3.5","Nhóm","x",[["vận Mậu Thìn","gio-chi"],["Thìn xung Tuất","nam-chi,gio-chi"]],"Mười năm từ 2026 đến 2036 đẩy bạn từ vai người làm giỏi sang vai người chịu trách nhiệm trên giấy: ký tên, đứng tên, giữ hồ sơ. Đây là bước chuyển chậm, nặng về thủ tục, và dễ làm bạn sốt ruột trong hai, ba năm đầu.")}
+  ${para("K3.1","Riêng","k",[["sợi chỉ 1","thang-can,thang-chi,gio-chi"],["Thực Thần tháng","thang-can"],["thẻ TT-09","thang-can"]],"Bạn tạo ra giá trị rõ nhất khi được giao một bài toán có hạn chót và quyền tự chọn cách giải. Ở những dự án gấp, khi nhóm còn đang bàn, bạn thường đã có bản làm thử. Chính bản làm thử đó khiến người khác nhận ra năng lực của bạn, không phải lời trình bày.","Nhâm Thực Thần thấu can tháng, thông căn trung khí Thân, lại được Thân Thìn củng Thủy: đầu ra có gốc và có lực. Canh Kim đắc lệnh tháng Thân nên làm được nhanh, ra sản phẩm trước khi bàn.")}
+  ${para("K3.2","Riêng","s",[["Ngọ Chính Quan","ngay-chi"],["Tuất Ngọ hợp Hỏa","nam-chi,ngay-chi"]],"Môi trường hợp là nơi có luật rõ và người dẫn đầu thật sự giỏi. Ở đó bạn chịu kỷ luật rất tốt. Ở nơi luật lỏng hoặc người quản lý chỉ có chức danh, bạn dễ tự làm theo ý mình rồi va chạm vì \"vượt quyền\".","Chính Quan Đinh tàng ở Ngọ, ngay cung ngày, được Tuất Ngọ bán hợp Hỏa nâng lên: khuôn phép đứng sát thân. Thân vượng Tỷ Kiên lộ giờ thì chỉ phục người có thực lực; Quan yếu bên ngoài thì Tỷ Kiếp tự hành.")}
+  ${para("K3.5","Nhóm","x",[["vận Mậu Thìn","gio-chi"],["Thìn xung Tuất","nam-chi,gio-chi"]],"Mười năm từ 2026 đến 2036 đẩy bạn từ vai người làm giỏi sang vai người chịu trách nhiệm trên giấy: ký tên, đứng tên, giữ hồ sơ. Đây là bước chuyển chậm, nặng về thủ tục, và dễ làm bạn sốt ruột trong hai, ba năm đầu.","Vận Mậu Thìn: Thiên Ấn thấu can, chi Thìn xung Tuất trụ năm (phản ngâm), tự hình Thìn trụ giờ. Ấn là giấy tờ, danh nghĩa; xung mở khố là đổi nền, nên chuyển vai chậm và nặng thủ tục.")}
   <h3>Môi trường hợp và khó</h3>
   <div class="d3"><div class="card"><h4>Hợp, có điều kiện</h4><ul><li>nhóm dự án nhỏ có quyền tự quyết</li><li>đơn vị kỹ thuật, kỷ luật cao, người đứng đầu giỏi nghề</li><li>tự làm theo dự án khi đã có khách quen</li></ul></div><div class="card"><h4>Khó</h4><ul><li>bộ máy nhiều tầng duyệt, việc chủ yếu là chờ</li><li>nơi đánh giá bằng quan hệ hơn kết quả</li></ul></div></div>
   <p class="nd"><b>Lá số không trả lời được:</b> tên ngành nghề cụ thể, chức danh hay quy mô nơi bạn làm.</p>`,
  tinhCam:()=>`
   <h1>Tình cảm, bạn đời và gia đình riêng</h1>
   <h3>Đời sống tình cảm, cách yêu và lựa chọn sống độc thân</h3>
-  ${para("K5.1","Riêng","s",[["sợi chỉ 3","ngay-chi,nam-chi"],["cung phối ngẫu Ngọ","ngay-chi"]],"Bạn bị cuốn hút bởi người vững vàng, nói ít làm nhiều, có nguyên tắc rõ. Người quá chiều theo ý bạn lại làm bạn mất hứng nhanh. Khi yêu, bạn chủ động nói rõ mình muốn gì, và chờ người kia cũng rõ ràng như vậy.")}
+  ${para("K5.1","Riêng","s",[["sợi chỉ 3","ngay-chi,nam-chi"],["cung phối ngẫu Ngọ","ngay-chi"]],"Bạn bị cuốn hút bởi người vững vàng, nói ít làm nhiều, có nguyên tắc rõ. Người quá chiều theo ý bạn lại làm bạn mất hứng nhanh. Khi yêu, bạn chủ động nói rõ mình muốn gì, và chờ người kia cũng rõ ràng như vậy.","Nữ mệnh lấy Quan Sát làm sao phối ngẫu; Chính Quan Đinh tàng ngay cung phu Ngọ, sao và cung cùng một chỗ. Thân vượng cần Quan đủ lực mới phục, nên ưa người vững, có nguyên tắc.")}
   <div class="card" style="margin:6px 0 16px"><div class="la"><b>Khoảng năm chuyện tình cảm dễ được đặt lên bàn: 2026 đến 2027.</b> Năm Bính Ngọ và Đinh Mùi đều chạm đúng chữ người yêu và cung phối ngẫu của bạn, trong lúc đại vận mở ra nhiều mối quan hệ có trách nhiệm. Đây là xu hướng, không phải một năm cụ thể.</div></div>
-  ${para("K5.3","Nhóm","x",[["Ngọ tự hình (2026)","ngay-chi"]],"Năm 2026 có lúc hai người cùng cứng, cùng muốn mình đúng. Va chạm chủ yếu nằm ở cách nói, ít khi ở chuyện lớn.")}
+  ${para("K5.3","Nhóm","x",[["Ngọ tự hình (2026)","ngay-chi"]],"Năm 2026 có lúc hai người cùng cứng, cùng muốn mình đúng. Va chạm chủ yếu nằm ở cách nói, ít khi ở chuyện lớn.","Lưu niên Bính Ngọ: chi Ngọ tự hình cung phu Ngọ; can Bính Thất Sát xung Nhâm Thực Thần trụ tháng. Sát gặp Thực là cãi lý, không phải đổ vỡ.")}
   <h3>Kể một mốc thật để lần sau luận chắc hơn</h3>
   <form class="form" id="moc"><select aria-label="Loại mốc"><option>năm gặp người yêu</option><option>năm chia tay</option><option>năm về sống chung</option></select><input aria-label="Năm" inputmode="numeric" placeholder="ví dụ 2019" style="width:140px"><button class="btn2" type="submit">Ghi mốc</button></form>
   <p class="note-s" id="mocOk"></p>`,
@@ -345,28 +367,36 @@ const PAGES={
   <p class="sample">Bảng thật có đủ mười đại vận; bản mẫu chỉ dựng ba dòng quanh tuổi hiện tại.</p>
   <h3>Diễn giải từng năm</h3>
   <div class="year" id="y2026"><h3>Năm 2026, Bính Ngọ, 32 tuổi</h3>
-   ${para("N2026","chủ đề","s",[["Bính Ngọ Thất Sát","ngay-can"],["Ngọ tự hình","ngay-chi"]],"Năm đầu của vận mới mang sức ép từ bên ngoài: một người hoặc một quy định buộc bạn phải làm theo chuẩn của họ. Khác năm 2025, áp lực không đến từ đồng nghiệp mà đến từ cấp trên và giấy tờ.")}
-   <ul class="wins"><li><span>05/06 đến 07/07</span>tháng Giáp Ngọ: cơ hội về tiền đến kèm điều kiện, đọc kỹ trước khi nhận.</li><li><span>07/08 đến 07/09</span>tháng Bính Thân: va chạm với người có quyền, tranh luận dễ nóng.</li><li><span>07/11 đến 07/12</span>tháng Kỷ Hợi: có người đỡ lời, giấy tờ được thông.</li></ul>
+   ${para("N2026","chủ đề","s",[["Bính Ngọ Thất Sát","ngay-can"],["Ngọ tự hình","ngay-chi"]],"Năm đầu của vận mới mang sức ép từ bên ngoài: một người hoặc một quy định buộc bạn phải làm theo chuẩn của họ. Khác năm 2025, áp lực không đến từ đồng nghiệp mà đến từ cấp trên và giấy tờ.","Bính Thất Sát thấu can năm đối diện nhật chủ Canh; Ngọ Chính Quan về chi. Quan Sát cùng đến trong vận Ấn: sức ép từ người có quyền, được Ấn chuyển thành trách nhiệm có giấy tờ.")}
+   <p class="only-can tuongtac">Tương tác: Bính xung Nhâm (trụ tháng) · Ngọ Tuất bán hợp Hỏa (trụ năm) · Ngọ tự hình Ngọ (trụ ngày), trong vận Mậu Thìn.</p>
+   <ul class="wins"><li><span>05/06 đến 07/07</span>tháng Giáp Ngọ: cơ hội về tiền đến kèm điều kiện, đọc kỹ trước khi nhận.<em>Giáp Ngọ: Giáp xung Canh (ngày, giờ); Ngọ Tuất bán hợp Hỏa; Ngọ tự hình.</em></li><li><span>07/08 đến 07/09</span>tháng Bính Thân: va chạm với người có quyền, tranh luận dễ nóng.<em>Bính Thân: Bính xung Nhâm (trụ tháng); Thân Thìn củng Thủy với trụ giờ và đại vận.</em></li><li><span>07/11 đến 07/12</span>tháng Kỷ Hợi: có người đỡ lời, giấy tờ được thông.<em>Kỷ Hợi: Kỷ hợp Giáp (trụ năm, hướng Thổ); Hợi hại Thân (trụ tháng).</em></li></ul>
    <p class="note-s">Nên làm: chốt bằng văn bản mọi thỏa thuận về quyền hạn ngay từ quý đầu.</p></div>`};
 const placeholder=t=>`<h1>${esc(t)}</h1><p class="lead" style="color:var(--ink3)">Bản mẫu chỉ dựng đủ các chương Tổng quan, Sự nghiệp, Tình cảm và Vận trình. Chương này trong bài thật là văn xuôi, cùng khuôn với Sự nghiệp.</p>`;
 /* ---- vẽ lá số ---- */
-const chu=(t,k,ch,h)=>`<button type="button" class="chu" data-id="${t.id}-${k}"><span class="vn ${H[h]}">${ch}</span><span class="han">${HAN[ch]||""}</span><span class="hh">${h}</span></button>`;
-$("#cols").innerHTML=TRU.map(t=>`<div class="tru ${t.id==="ngay"?"nc":""}" data-t="${t.id}"><div class="lbl">${t.ten}</div><div class="tt">${t.tt}</div>${chu(t,"can",t.can,t.hc)}<div class="hr"></div>${chu(t,"chi",t.chi,t.hz)}<div class="hr hr2"></div><div class="tang">${t.tang.map(([c,tt,h])=>`<span><b class="${H[h]}">${c}</b><i>${tt}</i></span>`).join("")}</div><div class="ts">Trường sinh: ${t.ts}</div><div class="flags">${t.flags.map(f=>`<span class="flag">${f}</span>`).join("")}</div></div>`).join("");
+const AD={"Giáp":"Dương","Nhâm":"Dương","Canh":"Dương"};
+const chu=(t,k,ch,h)=>`<button type="button" class="chu" data-id="${t.id}-${k}"><span class="tile ${H[h]}">${HAN[ch]||""}</span><span class="vn">${ch}</span><span class="hh">${k==="can"?(AD[ch]||"Âm")+" ":""}${h}</span></button>`;
+$("#cols").innerHTML=TRU.map(t=>`<div class="tru ${t.id==="ngay"?"nc":""}" data-t="${t.id}"><div class="lbl">${t.ten}</div><div class="nghia">${t.nghia}</div><div class="tt">${t.tt}</div>${chu(t,"can",t.can,t.hc)}<div class="hr"></div>${chu(t,"chi",t.chi,t.hz)}<div class="hr hr2"></div><div class="tang">${t.tang.map(([c,tt,h])=>`<span><b class="${H[h]}">${c}</b><i>${tt}</i></span>`).join("")}</div><div class="ts">Trường sinh: ${t.ts}</div><div class="flags">${t.flags.map(f=>`<span class="flag">${f}</span>`).join("")}</div></div>`).join("");
 const ban=$("#ban"), svg=$("#arcs");
 function drawArcs(){
- const br=ban.getBoundingClientRect(); let paths="",pills="";
- const cx=i=>{const r=$$(".tru")[i].getBoundingClientRect();return r.left-br.left+r.width/2};
- const yC=$$(".tru")[0].getBoundingClientRect().top-br.top, yB=$$(".tru")[0].getBoundingClientRect().bottom-br.top;
- const lv={can:0,chi:0};
+ const br=ban.getBoundingClientRect(), cards=$$(".tru");
+ const cx=k=>{const r=cards[k].getBoundingClientRect();return r.left-br.left+r.width/2};
+ const yC=cards[0].getBoundingClientRect().top-br.top, yB=cards[0].getBoundingClientRect().bottom-br.top;
+ /* chân nối song song: mỗi cột chia khe cho các quan hệ chạm vào nó */
+ const slot={};["can","chi"].forEach(row=>{const by={};REL.filter(r=>r.row===row).forEach(r=>r.m.forEach(k=>(by[k]=by[k]||[]).push(r.id)));for(const k in by)by[k].forEach((id,i,a)=>slot[row+k+id]=(i-(a.length-1)/2)*12)});
+ const n={can:0,chi:0}; const parts=[]; let pill="";
  REL.forEach(r=>{
-  const x1=cx(r.a),x2=cx(r.b),up=r.row==="can";lv[r.row]++;
-  const h=8+lv[r.row]*22, y=up?yC:yB, yy=up?y-h:y+h;
-  const col=r.kind==="hop"?"var(--hop)":"var(--xung)";
-  const tw=r.t.length*7+18, mx=(x1+x2)/2+(up?0:(r.b-r.a)*6-12);
-  paths+=`<g class="arcg" data-rel="${r.id}"><path class="arc ${r.kind}" d="M${x1} ${y} C${x1} ${yy} ${x2} ${yy} ${x2} ${y}"/></g>`;
-  pills+=`<g class="arcg" data-rel="${r.id}"><g class="pill" data-rel="${r.id}" tabindex="0" role="button" aria-label="${esc(r.t)}" style="color:${col}"><rect x="${mx-tw/2}" y="${yy-11+(up?-2:2)}" width="${tw}" height="20" rx="10"/><text x="${mx}" y="${yy+3+(up?-2:2)}" text-anchor="middle">${esc(r.t)}</text></g></g>`;});
- const out=paths+pills;
- svg.innerHTML=out;
+  const up=r.row==="can", lv=n[r.row]++, y=up? yC-22-lv*26 : yB+24+lv*26, y0=up?yC:yB;
+  const xs=r.m.map(k=>cx(k)+slot[r.row+k+r.id]);
+  const x1=Math.min(...xs), x2=Math.max(...xs), R=7, d=up?-1:1;
+  const col=r.kind==="hop"?`var(--${r.hanh})`:"var(--ink2)";
+  let path=`M${x1} ${y0} V${y-d*R} Q${x1} ${y} ${x1+R} ${y} H${x2-R} Q${x2} ${y} ${x2} ${y-d*R} V${y0}`;
+  xs.filter(x=>x!==x1&&x!==x2).forEach(x=>{path+=` M${x} ${y0} V${y}`});
+  parts.push(`<g class="arcg" data-rel="${r.id}"><path d="${path}" fill="none" stroke="var(--tray)" stroke-width="7"/><path class="lane ${r.kind}" d="${path}" style="stroke:${col}"/></g>`);
+  const t=r.t+(r.tag?" · "+r.tag:""), tw=t.length*6.6+18, gx=(xs[0]+xs[1])/2;
+  pill+=`<g class="arcg" data-rel="${r.id}"><g class="pill" data-rel="${r.id}" tabindex="0" role="button" aria-label="${esc(t)}" style="color:${col}"><rect x="${gx-tw/2}" y="${y-10}" width="${tw}" height="20" rx="10"/><text x="${gx}" y="${y+4}" text-anchor="middle">${esc(t)}</text></g></g>`;
+ });
+ /* vẽ từng quan hệ: viền nền rồi nét, để chỗ chân này cắt đường kia có khe hở */
+ svg.innerHTML=parts.join("")+pill;
 }
 const ro=new ResizeObserver(drawArcs); ro.observe(ban);
 $("#det").addEventListener("change",e=>{$("#tray").classList.toggle("detail-off",!e.target.checked);requestAnimationFrame(drawArcs)});

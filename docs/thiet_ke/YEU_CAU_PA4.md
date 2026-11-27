@@ -214,4 +214,6 @@ Làm lần lượt từng giai đoạn. Mỗi giai đoạn xong thì dựng lạ
 
 ## 9. Việc 2 (làm lại PA1 cho website nhiều môn)
 
+> **Đã thay (27/11/2026, tối):** Việc 2 nay theo `docs/thiet_ke/YEU_CAU_VIEC2.md` (website thật trong `web/`, Bát tự hoàn chỉnh). Không làm "2–3 hướng PA1 mới".
+
 Giữ nguyên như mục "Việc 2" trong `GIAO_VIEC_CLAUDE_CODE_PA4_PA1.md`. Chỉ bắt đầu sau khi người dùng duyệt xong PA4.

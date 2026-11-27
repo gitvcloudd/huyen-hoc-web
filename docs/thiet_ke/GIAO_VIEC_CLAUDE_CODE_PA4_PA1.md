@@ -220,6 +220,8 @@ Cách làm:
 
 ## Việc 2. Lên ý tưởng làm lại PA1, cho website nhiều môn
 
+> **Đã thay (27/11/2026, tối):** mục Việc 2 dưới đây không còn hiệu lực. Làm theo `docs/thiet_ke/YEU_CAU_VIEC2.md`.
+
 **Lý do.** Website không chỉ có Tử Vi: Bát tự sắp vào, sau còn Xem hợp lá số, Thư viện sách, và có thể các môn khác. PA1 hiện được thiết kế như một trang lá số Tử Vi đơn lẻ, và giao diện vẫn chưa thật tốt.
 
 **Việc 2 chỉ làm đến bước đề xuất rồi dừng lại cho người dùng chọn.** Không dựng bản hoàn chỉnh.

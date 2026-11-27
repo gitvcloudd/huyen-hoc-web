@@ -222,3 +222,48 @@ Giai đoạn 6. Kiểm tra cuối và báo cáo (mục 8)
 - Người dùng chọn nét đồng đậm `#9C7A3A` cho đường nối và viền tam phương của Ấm, và giữ cách cát trái, sát phải.
 - Sửa chỗ phụ tinh xếp lệch: tạp diệu lấp vào cột ngắn hơn, mỗi cột căn một phía (`anh/v3_so_xep_phu_tinh.png`). Mọi phép kiểm chạy lại đều đạt.
 - Chưa commit, chưa sang Việc 2.
+**27/11/2026 (đêm), Việc 2 theo `docs/thiet_ke/YEU_CAU_VIEC2.md` (Claude Code), đang làm.**
+- Tài liệu này là yêu cầu duy nhất cho Việc 2. Mỗi phiên mới hoặc sau khi nén ngữ cảnh: đọc lại toàn bộ `docs/thiet_ke/YEU_CAU_VIEC2.md` và danh sách dưới đây. Không làm lại ô đã `[x]`, không bỏ sót ô còn `[ ]`.
+- Báo cáo: `docs/thiet_ke/VIEC2_BAO_CAO.md`.
+
+Giai đoạn 0. Chốt PA4
+- [x] V2: Commit toàn bộ PA4 vòng 3 hiện trạng (kèm ảnh, các phép kiểm) và đẩy lên kho riêng tư. Bằng chứng: commit `5ca71c5` (PA4) và commit yêu cầu Việc 2, đã đẩy `main` lên `huyen-hoc-web` (riêng tư).
+
+Giai đoạn 1. Nền ứng dụng
+- [ ] V2: Đọc tài liệu Next.js 16 theo `web/AGENTS.md`. Ghi vào báo cáo những điểm khác ảnh hưởng tới cách làm.
+- [ ] V2: Bộ biến ba theme từ `pa4_theme.css`, kèm bảng ngũ hành ở mục 8. Phông tự chứa. Theme lưu trong trình duyệt.
+- [ ] V2: Khung trang dùng chung: thanh đầu, menu môn, bộ chọn theme, "Lá số đã lập", chân trang.
+- [ ] V2: Mô hình hồ sơ: mã khó đoán, localStorage bọc try/catch, mã hóa URL. Định tuyến theo mục 3.
+
+Giai đoạn 2. Trang chủ và trang nhập
+- [ ] V2: Chuyển trang chủ PA4 sang, đủ bốn tranh (Xem hợp, Thư viện ghi "Sắp có"), giữ hành vi máy tính và điện thoại như PA4.
+- [ ] V2: Trang nhập chung (mục 4): chọn môn, "Dùng hồ sơ đã có", dòng giờ như PA4.
+
+Giai đoạn 3. Trang Tử Vi
+- [ ] V2: Chuyển lá số và khung phân tích PA4 sang thành phần React, có công tắc Tử Vi / Bát tự trên thanh đầu.
+- [ ] V2: So điểm ảnh với `pa4_kieu_ouranic.html` (mục 11). Chạy lại các phép kiểm của PA4.
+
+Giai đoạn 4. Dữ liệu Bát tự
+- [ ] V2: Hàm Python gọi `bazi_calc.py` và `phieu_may.py` (mục 3). Kiểm khớp từng byte trên lá số giả và ba ca mẫu (ba ca chỉ chạy ở máy nhà).
+- [ ] V2: Bộ đổi `phieu_luan.md` và `bai_luan.md` sang JSON, có kiểm thử trên ba ca. Ghi lại các trường thiếu.
+- [ ] V2: Chỉ trỏ căn cứ tới chữ: tra tên can, chi, quan hệ trong `phieu.json` để gắn chip vào ô (`ngay-chi`…); không tra được thì chip vẫn hiện nhưng không sáng chữ nào. Ghi tỉ lệ tra được.
+
+Giai đoạn 5. Giao diện Bát tự trên máy tính
+- [ ] V2: Bàn tứ trụ (mục 6), có container query.
+- [ ] V2: Đường nối kiểu dây ngoặc (mục 7), kèm phép kiểm tự động.
+- [ ] V2: Khối Ngũ hành: vòng ngũ hành, thanh lực, thanh vượng/nhược, chip nền (mục 8).
+- [ ] V2: Thước vận ba tầng: dải hai màu, chấm cửa sổ tháng, vạch khoảng năm tình cảm.
+- [ ] V2: Khung luận: tab chương, Đọc bài / Xem căn cứ, các phần Tổng quan, thân chương, D3, T5, H7, Không đủ căn cứ, Vận trình (mục 10).
+- [ ] V2: Tương tác hai chiều và Esc (mục 9).
+- [ ] V2: ⤢ (lề căn cứ) và ⤓ (tải ảnh khay, in bài).
+- [ ] V2: Trạng thái đang luận và lỗi, kèm hợp đồng API ghi trong báo cáo.
+
+Giai đoạn 6. Điện thoại và ba theme
+- [ ] V2: Điện thoại: ba tab, khay vừa 390 px không cần thu phóng, thước vận trượt ngang, lưu nguyệt lưới 4 cột, chuyển tab theo thao tác (mục 9).
+- [ ] V2: Đủ Sáng, Ấm, Tối cho mọi thành phần Bát tự. `kiem_tuong_phan` đạt cho bảng ngũ hành.
+
+Giai đoạn 7. Kiểm cuối và báo cáo
+- [ ] V2: Chạy đủ phép kiểm ở mục 11.
+- [ ] V2: Bộ ảnh ở mục 11.
+- [ ] V2: `VIEC2_BAO_CAO.md`, cập nhật `PLAN.md`, commit.
+- [ ] V2: Báo người dùng, kèm ảnh chính: Bát tự máy tính (Ấm), Bát tự tab căn cứ, Bát tự điện thoại, trang chủ, trang nhập.
