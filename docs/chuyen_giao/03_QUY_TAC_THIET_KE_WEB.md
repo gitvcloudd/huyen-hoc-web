@@ -47,10 +47,13 @@ Muốn đổi một dòng trong bảng này: viết đề xuất vào `docs/de_x
 - Dòng văn tối đa khoảng 760 px, cỡ khoảng 17 px, dòng thưa (1,7).
 - Mỗi chương mở bằng một câu tóm ý, in đậm hơn, rồi mới vào đoạn.
 - Đoạn ngắn, 3–5 câu. Không gạch đầu dòng trong văn luận, trừ các thẻ riêng (Hợp/Khó, Nên làm).
-- **Nhãn độ chắc** ở tab căn cứ, ba mức dùng chung cho mọi môn:
-  - **Đã kiểm**: có kiểm ngoài mẫu hoặc nhiều sách cùng nói;
-  - **Theo sách**: một nguồn, chưa kiểm;
+- **Nhãn độ chắc** ở tab căn cứ: ba mức dùng chung cho mọi môn, theo đúng ba mức skill Bát tự R12 đã dùng (sửa 27/11, vì không sửa được skill và hai bộ nhãn trên cùng trang sẽ rối):
+  - **Nói thẳng**: nhiều căn cứ cùng chiều, hoặc nhiều sách cùng nói;
+  - **Có điều kiện**: đúng khi kèm một điều kiện, nói rõ điều kiện đó;
   - **Xu hướng**: suy luận, hoặc vùng máy chưa chắc (nghề, thời điểm).
+  - Bài nền Tử Vi đổi sang ba mức này: `so_sach` ≥ 2 và không có CAVEAT thì "Nói thẳng"; có CAVEAT hoặc EXCEPTION đi kèm thì "Có điều kiện"; `do_chac = xu_huong` thì "Xu hướng".
+  - Nguồn gốc (theo mấy sách, đã kiểm ngoài mẫu hay chưa) ghi thành một dòng nhỏ riêng trong ô căn cứ, không gộp vào nhãn.
+  - Nhãn R12 viết "nói kèm điều kiện"; trên giao diện rút thành "Có điều kiện".
 - Bài nền (không AI) và bài AI có **cùng khung chương**, để người đọc đổi qua lại không lạc. Đầu bài ghi nhỏ: "Bài nền, bộ luật bản x.y" hoặc "Bài viết bởi AI từ bài nền và căn cứ".
 - Câu không có căn cứ không được hiện trong bài nền.
 

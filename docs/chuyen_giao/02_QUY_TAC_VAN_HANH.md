@@ -9,7 +9,7 @@
 | **Người dùng** | Quyết phong cách, phái, phạm vi v1, giọng luận, ai được xem. Đọc thử lát mỏng. | Không phải làm tay các bước kỹ thuật. |
 | **Claude (ứng dụng chat)** | Kiến trúc, đặc tả, soát kết quả, viết giao việc. Giữ `docs/chuyen_giao/`. | Không sửa mã đang có chủ. |
 | **Claude Code** | Mã ứng dụng trong `web/` **cho tới khi người dùng nghiệm thu Việc 2**. Làm theo `YEU_CAU_VIEC2.md`, cuối việc viết bản bàn giao theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`. | `tuvi-kb`, `luan/`, `engine/`, `goi_bat_tu/`. |
-| **Antigravity** | `tuvi-kb` (cơ sở tri thức Tử Vi), bộ luận nền (`luan/`, xem mục 2), thư viện lời, soát chữ, bộ ca chuẩn, đường AI Bát tự. **Sau nghiệm thu Việc 2: cả `web/`** (mục 11). | `web/` trong lúc Claude Code còn giữ; skill và tri thức Bát tự. |
+| **Antigravity** | `tuvi-kb` (cơ sở tri thức Tử Vi), bộ luận nền (`luan/`, xem mục 2), thư viện lời, soát chữ, bộ ca chuẩn, đường AI Bát tự. **Sau nghiệm thu Việc 2: cả `web/`** (mục 11). Cả **dự án "Bát Tự"** ở `BAT_TU_WORKSPACE` (sửa skill ở đó, không sửa ở kho này). | `web/` trong lúc Claude Code còn giữ; skill và tri thức Bát tự. |
 
 Trong lúc Claude Code còn giữ `web/`, việc cần cả hai bên (ví dụ đưa dữ liệu luận lên web) chia thế này: Antigravity làm tới **gói dữ liệu đúng định dạng ở `04` mục 8**, kèm tệp mô tả; Claude Code làm phần web đọc gói đó. Không ai sửa phần của bên kia; muốn đổi định dạng thì ghi đề xuất. Sau khi `web/` chuyển sang Antigravity, một bên làm cả hai đầu, nhưng **phép kiểm khớp giữa bản Python và bản TypeScript vẫn giữ nguyên**.
 
@@ -28,7 +28,7 @@ Kho website `D:\AI AGENTS\Antigravity\Huyen hoc cao cap`:
 
 Kho tri thức Tử Vi `D:\AI AGENTS\Daily chat\tuvi-kb`: Antigravity cầm. `Claude.md` ở `D:\AI AGENTS\Daily chat` là báo cáo trạng thái. Đề xuất của Claude nằm ở `DE_XUAT_CLAUDE_<ngày>\` với số thứ tự.
 
-Skill và tri thức Bát tự gốc ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE`: **không sửa từ dự án này**. Muốn đổi gì thì ghi đề xuất cho dự án "Bát Tự".
+Skill và tri thức Bát tự gốc ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE`: **không sửa từ dự án này**. Antigravity giữ cả dự án đó, nhưng hai kho vẫn tách: sửa skill ở `BAT_TU_WORKSPACE`, rồi đưa sang kho này theo quy trình phát hành ở mục 5 của `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`. Đề xuất cho dự án Bát Tự để ở `BAT_TU_WORKSPACE\03_HANDOFF\`, bản chép ở `docs/de_xuat/`.
 
 ## 3. Nguồn sự thật
 

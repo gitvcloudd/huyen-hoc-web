@@ -137,3 +137,29 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 - [ ] Chờ D5. Đo thời gian thật của R12.2 tách bước qua Gemini trên 3 lá số giả.
 - [ ] Bảo đảm không gửi tên, nơi sinh, ngày dương lịch (`02` mục 7).
 - [ ] Đề xuất cách chạy (hàm máy chủ hay GitHub Actions) kèm số đo, hạn mức và chi phí.
+
+---
+
+## WP11. Nhận `web/` từ Claude Code (thêm 27/11, sau nghiệm thu Việc 2)
+
+**Chủ:** Antigravity. **Đọc:** `07_BAN_GIAO_MA_WEB.md`, `docs/thiet_ke/VIEC2_BAO_CAO.md`. Claude chat đã nghiệm thu bản bàn giao: sơ đồ khớp kho, các phép kiểm có lệnh và số đo, phần riêng tư có bằng chứng. Các mục dưới đây là chỗ còn lại, làm trước khi sửa gì khác trong `web/`.
+
+- [ ] Chạy lại toàn bộ Phần 2 và Phần 5 của `07` trên máy mình. Ghi số đo vào báo cáo nhận việc. Lệch chỗ nào thì sửa `07` cho đúng.
+- [ ] Đưa Playwright vào `devDependencies` của `web/` (hiện mượn bản cài ở thư mục `astro-lens` của dự án khác). Bỏ đường dẫn mặc định trỏ sang dự án khác trong `scripts/kiem/chung.mjs`.
+- [ ] `src/lib/bat-tu/chay-py.ts`: gọi `api/bat_tu.py` theo đường dẫn tuyệt đối tính từ gốc `web/`, không theo thư mục đang chạy. Cho chọn lệnh Python qua biến môi trường (mặc định `python` trên Windows, `python3` nơi khác).
+- [ ] Thêm lối "bỏ qua tới nội dung" ở `ThanhDau` và `ThanhKetQua`; thêm vùng `aria-live` đọc tên các chữ căn cứ khi bấm chip (bảng "Còn lại" ở phần rà trợ năng của `VIEC2_BAO_CAO.md`, mục 2 và 5).
+- [ ] Sửa Phần 1 của `07`: so điểm ảnh Tử Vi là "15/18 ca dưới 0,5%, 3 ca lệch do làm tròn ở theme Tối", không phải "dưới 0,05%".
+- [ ] **Trạng thái "chưa có bài"** (`ChuaCo` trong `KhungLuan.tsx`): giữ tạm, vì hiện chưa có đường luận nào cho hồ sơ mới. Khi bài nền Bát tự (WP8) chạy được thì **bỏ hẳn trạng thái này**: hồ sơ nào cũng có bài nền ngay. API `GET /api/bat-tu/bai` khi đó không bao giờ trả `chua` cho hồ sơ lập từ trang nhập. Đây là quyết định của người dùng (không có ai "chưa có bài").
+- [ ] Các mục "Cần người dùng quyết" của `VIEC2_BAO_CAO.md` làm theo câu trả lời ghi ở `00` (bảng quyết định, D8 đến D11).
+
+---
+
+## WP12. Dự án Bát Tự: bản R12.3 cho website (thêm 27/11)
+
+**Chủ:** Antigravity, làm ở `BAT_TU_WORKSPACE` (không làm ở kho website). **Đọc:** `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`.
+
+- [ ] Nhóm A (A1–A10) và C1 theo đề xuất, phát hành R12.3.
+- [ ] Đưa R12.3 sang website theo mục 5 của đề xuất, ghi số đo trước và sau của bốn bộ kiểm.
+- [ ] Nhóm B khi người dùng đã quyết D5.
+
+WP8 (bài nền Bát tự v1) dựa trên hợp đồng dữ liệu C1, nên làm C1 trước WP8.
