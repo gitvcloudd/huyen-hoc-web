@@ -1,0 +1,44 @@
+/* Bảng ngũ hành của trang Bát tự (YEU_CAU_VIEC2.md mục 8). Mỗi hành ba bậc:
+   đậm: chữ, đạt 4,5:1 trên nền giấy và trên bậc nhạt; vừa: nền đặc của thanh, chấm, nút vòng, nét đạt 3:1; nhạt: nền ô.
+   Đo bằng web/scripts/kiem/kiem_tuong_phan.mjs. Tầng 1 là màu gốc, tầng 2 là vai trò theo theme. */
+:root{
+  /* Ấm */
+  --p-nh-am-moc-d:#1F6237; --p-nh-am-moc-v:#3E8A55; --p-nh-am-moc-n:#E3F0E2;
+  --p-nh-am-hoa-d:#A52A1D; --p-nh-am-hoa-v:#C8452F; --p-nh-am-hoa-n:#F8E1DA;
+  --p-nh-am-tho-d:#7A5000; --p-nh-am-tho-v:#B07A1E; --p-nh-am-tho-n:#F5E9CF;
+  --p-nh-am-kim-d:#4E5561; --p-nh-am-kim-v:#7C828C; --p-nh-am-kim-n:#ECEDEF;
+  --p-nh-am-thuy-d:#1F3B60; --p-nh-am-thuy-v:#2F5D8F; --p-nh-am-thuy-n:#E1EAF4;
+  /* Sáng */
+  --p-nh-sa-moc-d:#1F7445; --p-nh-sa-moc-v:#2E9E5B; --p-nh-sa-moc-n:#E6F4EA;
+  --p-nh-sa-hoa-d:#B3312A; --p-nh-sa-hoa-v:#E0533F; --p-nh-sa-hoa-n:#FCE8E4;
+  --p-nh-sa-tho-d:#8A5A00; --p-nh-sa-tho-v:#BA800E; /* khởi điểm #C98A12 chỉ đạt 2,95:1 trên nền trắng; #BA800E đạt 3,1:1 trên nền bàn (--soft) */ --p-nh-sa-tho-n:#FBF0D9;
+  --p-nh-sa-kim-d:#5B616B; --p-nh-sa-kim-v:#868C95; /* khởi điểm #8A9099 chỉ đạt 2,95:1 trên nền bàn */ --p-nh-sa-kim-n:#F0F1F3;
+  --p-nh-sa-thuy-d:#2955B0; --p-nh-sa-thuy-v:#3F74D9; --p-nh-sa-thuy-n:#E6EEFB;
+  /* Tối: bậc đậm là chữ sáng trên nền tối */
+  --p-nh-to-moc-d:#86C3A0; --p-nh-to-moc-v:#4FA373; --p-nh-to-moc-n:#1D2E24;
+  --p-nh-to-hoa-d:#E8968A; --p-nh-to-hoa-v:#D2604F; --p-nh-to-hoa-n:#3A2220;
+  --p-nh-to-tho-d:#D9B26A; --p-nh-to-tho-v:#B8862E; --p-nh-to-tho-n:#33291A;
+  --p-nh-to-kim-d:#C9C6BF; --p-nh-to-kim-v:#8E8B85; --p-nh-to-kim-n:#2A2B2E;
+  --p-nh-to-thuy-d:#93B1E6; --p-nh-to-thuy-v:#4F7CC7; --p-nh-to-thuy-n:#1E2838;
+}
+[data-theme="sang"]{
+  --nh-moc-d:var(--p-nh-sa-moc-d); --nh-moc-v:var(--p-nh-sa-moc-v); --nh-moc-n:var(--p-nh-sa-moc-n);
+  --nh-hoa-d:var(--p-nh-sa-hoa-d); --nh-hoa-v:var(--p-nh-sa-hoa-v); --nh-hoa-n:var(--p-nh-sa-hoa-n);
+  --nh-tho-d:var(--p-nh-sa-tho-d); --nh-tho-v:var(--p-nh-sa-tho-v); --nh-tho-n:var(--p-nh-sa-tho-n);
+  --nh-kim-d:var(--p-nh-sa-kim-d); --nh-kim-v:var(--p-nh-sa-kim-v); --nh-kim-n:var(--p-nh-sa-kim-n);
+  --nh-thuy-d:var(--p-nh-sa-thuy-d); --nh-thuy-v:var(--p-nh-sa-thuy-v); --nh-thuy-n:var(--p-nh-sa-thuy-n);
+}
+html[data-theme="am"]{
+  --nh-moc-d:var(--p-nh-am-moc-d); --nh-moc-v:var(--p-nh-am-moc-v); --nh-moc-n:var(--p-nh-am-moc-n);
+  --nh-hoa-d:var(--p-nh-am-hoa-d); --nh-hoa-v:var(--p-nh-am-hoa-v); --nh-hoa-n:var(--p-nh-am-hoa-n);
+  --nh-tho-d:var(--p-nh-am-tho-d); --nh-tho-v:var(--p-nh-am-tho-v); --nh-tho-n:var(--p-nh-am-tho-n);
+  --nh-kim-d:var(--p-nh-am-kim-d); --nh-kim-v:var(--p-nh-am-kim-v); --nh-kim-n:var(--p-nh-am-kim-n);
+  --nh-thuy-d:var(--p-nh-am-thuy-d); --nh-thuy-v:var(--p-nh-am-thuy-v); --nh-thuy-n:var(--p-nh-am-thuy-n);
+}
+[data-theme="toi"]{
+  --nh-moc-d:var(--p-nh-to-moc-d); --nh-moc-v:var(--p-nh-to-moc-v); --nh-moc-n:var(--p-nh-to-moc-n);
+  --nh-hoa-d:var(--p-nh-to-hoa-d); --nh-hoa-v:var(--p-nh-to-hoa-v); --nh-hoa-n:var(--p-nh-to-hoa-n);
+  --nh-tho-d:var(--p-nh-to-tho-d); --nh-tho-v:var(--p-nh-to-tho-v); --nh-tho-n:var(--p-nh-to-tho-n);
+  --nh-kim-d:var(--p-nh-to-kim-d); --nh-kim-v:var(--p-nh-to-kim-v); --nh-kim-n:var(--p-nh-to-kim-n);
+  --nh-thuy-d:var(--p-nh-to-thuy-d); --nh-thuy-v:var(--p-nh-to-thuy-v); --nh-thuy-n:var(--p-nh-to-thuy-n);
+}

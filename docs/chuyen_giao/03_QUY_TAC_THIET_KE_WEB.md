@@ -1,0 +1,97 @@
+# 03. Quy tắc thiết kế web
+
+Tài liệu này gom các nguyên tắc đã chốt qua PA4 (Tử Vi) và Việc 2 (Bát tự, khung chung) thành một chỗ, để mọi trang mới làm theo cùng một kiểu. **Chi tiết kỹ thuật vẫn nằm ở `docs/thiet_ke/YEU_CAU_VIEC2.md`** (đang thực hiện) và `docs/thiet_ke/YEU_CAU_PA4.md`. Tệp này không thay hai tệp đó, mà nói phần chung và phần lâu dài.
+
+## 1. Tinh thần
+
+- **Lá số là trung tâm, bài luận là thứ người ta đọc lâu nhất.** Lá số phải đẹp, rõ, bấm được; bài phải dễ đọc như sách tốt.
+- **Yên tĩnh, có chiều sâu.** Không hiệu ứng ồn, không màu rực vô nghĩa, không biểu tượng huyền bí kiểu chợ. Cảm giác của một cuốn sách in đẹp.
+- **Tử Vi tiết chế, Bát tự giàu màu.** Tử Vi theo tinh thần Ouranic: mực, giấy, một điểm nhấn. Bát tự dùng năm màu ngũ hành làm bảng màu chính. Cả hai dùng chung theme, phông, khung trang.
+- **Màu luôn có nghĩa.** Mỗi màu trên trang Bát tự là một hành; đỏ chỉ có nghĩa là Hỏa. Không tô màu đoạn văn, nút chính, tab chương. Không tô tốt xấu theo điểm máy.
+- **Không giấu căn cứ, không ép người ta đọc căn cứ.** Tab "Đọc bài" chỉ có văn; tab "Xem căn cứ" có thêm lý pháp bên cạnh, không chen vào câu.
+
+## 2. Đã chốt, không thiết kế lại
+
+| Mảng | Chốt | Nguồn |
+|---|---|---|
+| Theme | Sáng, Ấm "Kem và đồng", Tối; nét đồng `#9C7A3A` ở Ấm | `pa4_theme.css` |
+| Phông | Be Vietnam Pro (chữ), Fraunces (chính tinh, can chi, tiêu đề ở Ấm), IBM Plex Mono (số, ngày theo tiết). Tự chứa, không gọi Google Fonts lúc chạy | PA4 |
+| Khung trang kết quả | Thanh đầu có tầng thời gian; khay lá số trái, khung phân tích phải; ⤢ mở rộng, ⤓ tải và in | PA4 |
+| Điện thoại | Ba tab Lá số / Luận giải / Hỏi AI, mặc định Luận giải | PA4 |
+| Trang chủ | Tranh xếp dọc, mỗi môn một tranh | PA4 |
+| Lá số Tử Vi | Một bản vẽ gốc, thu phóng đều | PA4 |
+| Bát tự | Bàn tứ trụ, ô can chi kiểu tuvicac, đường nối dây ngoặc màu theo hành hợp thành, vòng ngũ hành, thước vận ba tầng | `YEU_CAU_VIEC2.md` mục 5–8 |
+| Căn cứ | Hai tab Đọc bài / Xem căn cứ; tương tác hai chiều | `YEU_CAU_VIEC2.md` mục 9–10 |
+| Hồ sơ | Một hồ sơ chung cho mọi môn, công tắc đổi môn trên thanh đầu | `YEU_CAU_VIEC2.md` mục 4 |
+
+Muốn đổi một dòng trong bảng này: viết đề xuất vào `docs/de_xuat/`, kèm ảnh trước và sau, chờ người dùng duyệt.
+
+## 3. Bộ biến và thành phần
+
+- **Mọi màu, cỡ, khoảng cách lấy từ bộ biến** (`--paper`, `--ink`, `--ink2`, `--accent`, bậc ngũ hành `--moc-dam`…). Không viết mã màu trực tiếp trong thành phần.
+- Tên biến theo ba tầng: gốc (giá trị) → nghĩa (`--chu-phu`, `--nen-khay`) → thành phần (`--o-can-vien`). Thành phần chỉ dùng tầng nghĩa và tầng thành phần.
+- **Một thành phần một việc**, dùng lại cho mọi môn: `ThanhDau`, `KhayLaSo`, `KhungLuan`, `TabChuong`, `DoanLuan`, `OCanCu`, `ChipCanCu`, `TheThoiDiem`, `TrangThaiDangLuan`, `TrangThaiLoi`. Môn mới thì viết phần lá số riêng, còn lại dùng chung.
+- **Kích thước trong khay theo bề ngang khay** (container query), không theo bề ngang màn.
+- Thêm thành phần mới thì ghi vào `docs/thiet_ke/THANH_PHAN.md` (tên, việc, biến dùng, trạng thái).
+
+## 4. Chữ trên giao diện
+
+- **Mọi chữ người đọc thấy theo `05_CHUAN_TIENG_VIET_VA_AUDIT.md`**, kể cả tên tab, nút, thông báo lỗi, chú thích.
+- Nhãn tab cung Tử Vi dùng bảng ở `05` mục 4. Thay "Ra ngoài" và các nhãn dịch máy.
+- Chữ giao diện để trong **một tệp chữ** (`web/src/chu/vi.ts` hoặc tương tự), không rải trong thành phần. Soát chữ là soát tệp đó.
+- Câu ngắn, động từ trước. Nút nói việc sẽ xảy ra: "Lập lá số", "Xem căn cứ", "Tải bài", không phải "OK", "Gửi".
+- Không dùng thuật ngữ khi có lời thường; khi cần thuật ngữ (Hóa Kỵ, Thất Sát, dụng thần) thì có chú giải khi rê chuột hoặc chạm.
+
+## 5. Bài luận trên trang
+
+- Dòng văn tối đa khoảng 760 px, cỡ khoảng 17 px, dòng thưa (1,7).
+- Mỗi chương mở bằng một câu tóm ý, in đậm hơn, rồi mới vào đoạn.
+- Đoạn ngắn, 3–5 câu. Không gạch đầu dòng trong văn luận, trừ các thẻ riêng (Hợp/Khó, Nên làm).
+- **Nhãn độ chắc** ở tab căn cứ, ba mức dùng chung cho mọi môn:
+  - **Đã kiểm**: có kiểm ngoài mẫu hoặc nhiều sách cùng nói;
+  - **Theo sách**: một nguồn, chưa kiểm;
+  - **Xu hướng**: suy luận, hoặc vùng máy chưa chắc (nghề, thời điểm).
+- Bài nền (không AI) và bài AI có **cùng khung chương**, để người đọc đổi qua lại không lạc. Đầu bài ghi nhỏ: "Bài nền, bộ luật bản x.y" hoặc "Bài viết bởi AI từ bài nền và căn cứ".
+- Câu không có căn cứ không được hiện trong bài nền.
+
+## 6. Trạng thái trang
+
+Mọi khung có dữ liệu phải có đủ bốn trạng thái, thiết kế cùng lúc:
+
+| Trạng thái | Cách hiện |
+|---|---|
+| Đang tính / đang luận | Lá số hiện ngay; khung luận hiện danh sách chương kèm tiến độ; chương xong mở được. Không có trang trắng chờ. |
+| Có dữ liệu | Bình thường. |
+| Thiếu một phần | Hiện phần có, ghi một dòng nhạt phần thiếu và lý do ("Chưa có giờ sinh nên chưa lập được trụ Giờ"). |
+| Lỗi | Một câu nói chuyện gì xảy ra bằng lời thường, một nút thử lại. Không hiện mã lỗi cho người đọc (ghi vào nhật ký). |
+
+Không có trạng thái "chưa có bài": người dùng luôn vào từ trang nhập, nên hoặc đang luận, hoặc đã có.
+
+## 7. Trợ năng và khổ màn
+
+- Tương phản chữ 4,5:1, nét và đồ họa 3:1, ở cả ba theme. Kiểm bằng `kiem_tuong_phan`.
+- Dùng được hoàn toàn bằng bàn phím; Esc gỡ từng lớp; vùng chạm từ 44 px.
+- Không dùng màu làm tín hiệu duy nhất: đường xung nét đứt, hình hại phá nét chấm, Dụng vòng đôi.
+- Khổ kiểm bắt buộc: 2048, 1536, 1440, 1280, 1024, 768, 390.
+- Chạy `design:accessibility-review` cho mỗi trang mới.
+
+## 8. Hiệu năng
+
+- Trang kết quả hiện lá số dưới 1 giây trên điện thoại tầm trung với mạng 4G.
+- Gói dữ liệu luận tải theo môn và theo phần, không tải cả kho (xem `04` mục 8). Gói nén cho một môn mục tiêu dưới 3 MB.
+- Không gọi dịch vụ ngoài lúc hiện trang, trừ khi người dùng bấm vào phần AI.
+
+## 9. Riêng tư trên giao diện
+
+- Không có danh sách hồ sơ công khai. "Lá số đã lập" chỉ lưu trong trình duyệt của người lập.
+- Đường dẫn hồ sơ dùng mã khó đoán.
+- Trước khi gửi cho AI: một dòng nói rõ gửi gì ("Gửi lá số, không gửi tên và nơi sinh").
+- Ảnh và bản in không có tên thật nếu người dùng chọn ẩn tên.
+
+## 10. Thêm trang hoặc môn mới
+
+1. Viết yêu cầu theo mẫu `YEU_CAU_VIEC2.md`: mục tiêu, giữ nguyên gì, bố cục, tương tác, kiểm tra, danh sách ô.
+2. Dùng lại thành phần chung trước khi viết mới.
+3. Nguyên mẫu (nếu có) chỉ để tham khảo cách tương tác, không chép mã.
+4. Bộ ảnh bằng chứng ở ba khổ 2048, 1440, 390 và ba theme, dùng lá số giả.
+5. Người dùng duyệt ảnh trước khi đưa vào `main`.

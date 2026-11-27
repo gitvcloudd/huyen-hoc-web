@@ -1,0 +1,289 @@
+"use client";
+/* Trang kết quả Bát tự (YEU_CAU_VIEC2.md mục 5–10).
+   Khay trái: bàn tứ trụ kèm đường nối, công tắc tàng can, khối Ngũ hành, thước vận. Khung phải: luận hai chế độ Đọc bài / Xem căn cứ.
+   Dữ liệu: POST /api/bat-tu (phieu.json, phieu_may.json từ bộ tính thật) và GET /api/bat-tu/bai (bài luận, phiếu luận; hợp đồng trong VIEC2_BAO_CAO.md).
+   Thử trạng thái: ?gia=dang (đang luận, dữ liệu giả lập) hoặc ?gia=loi (lỗi). */
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { createPortal } from "react-dom";
+import { useSearchParams } from "next/navigation";
+import HoiAI from "@/components/khung/HoiAI";
+import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
+import { DS, type HoSo } from "@/lib/ho-so";
+import { CHUONG_TAB, type BaiLuan, type PhieuLuan } from "@/lib/bat-tu/doi";
+import { quanHeNguyenCuc, type Phieu, type PhieuMay, type QuanHe } from "@/lib/bat-tu/phieu";
+import { NAM_XEM, dvHienTai, namDV } from "@/lib/bat-tu/van";
+import BanTuTru, { ChuGiai, type Chon } from "./BanTuTru";
+import KhoiNguHanh, { docNen } from "./KhoiNguHanh";
+import ThuocVan, { type ChonVan } from "./ThuocVan";
+import KhungLuan, { ChuaCo, DangLuan, LoiLuan, type Che, type TrangThaiBai } from "./KhungLuan";
+
+const ICO = {
+  mo: <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
+  thu: <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 6.5h-4v-4M9.5 6.5L14 2M2.5 9.5h4v4M6.5 9.5L2 14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
+  tai: <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5L8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
+};
+const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:760px)").matches;
+const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+type LaSoBT = { p: Phieu; may: PhieuMay; qh: QuanHe[] };
+type Tang = "goc" | "dai" | "nien" | "nguyet";
+
+export default function TrangBatTu({ hs }: { hs: HoSo }) {
+  const gia0 = useSearchParams().get("gia");
+  const [gia, setGia] = useState(gia0);
+  const [ls, setLs] = useState<LaSoBT | { loi: string } | null>(null);
+  const [bai, setBai] = useState<TrangThaiBai>({ trang_thai: "tai" });
+  const [lanTai, setLanTai] = useState(0);
+  const [mtab, setMtab] = useState<MTab>("luan");
+  const [ai, setAi] = useState(false);
+  const [che, setChe] = useState<Che>("doc");
+  const [chuong, setChuong] = useState("tong");
+  const [chon, setChon] = useState<Chon | null>(null);
+  const [ro, setRo] = useState<{ o: string[]; qh: string | null } | null>(null);
+  const [ghim, setGhim] = useState<{ o: string[]; qh: string | null } | null>(null);
+  const [hienTang, setHienTang] = useState(true);
+  const [van, setVan] = useState<ChonVan>({ dv: null, nam: null, thang: null });
+  const [tang, setTang] = useState<Tang>("goc");
+  const [moRong, setMoRong] = useState(false);
+  const [taiMo, setTaiMo] = useState(false);
+  const [xuat, setXuat] = useState<null | "png" | "in">(null);
+  const [hep, setHep] = useState(false);
+  const [dangMo, setDangMo] = useState<number | null>(null);
+  const rc = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null), moB = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => { DS.them(hs); }, [hs]);
+  useEffect(() => {
+    document.title = `${hs.ten || hs.d.split("-").reverse().map(Number).join("/")} · Bát tự`;
+    const mq = matchMedia("(max-width:760px)"); const f = () => setHep(mq.matches); f();
+    mq.addEventListener("change", f); return () => mq.removeEventListener("change", f);
+  }, [hs]);
+
+  // Lá số từ bộ tính thật
+  useEffect(() => {
+    let huy = false;
+    fetch("/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: hs.lich, d: hs.d, gio: hs.gio || null, gt: hs.gt, nhuan: !!hs.nhuan }) })
+      .then((r) => r.json())
+      .then((j) => { if (huy) return; if (j.loi || !j.phieu) { setLs({ loi: j.loi || "Bộ tính không trả kết quả." }); return; } const p = JSON.parse(j.phieu) as Phieu; setLs({ p, may: JSON.parse(j.phieu_may), qh: quanHeNguyenCuc(p) }); })
+      .catch(() => { if (!huy) setLs({ loi: "Không gọi được bộ tính." }); });
+    return () => { huy = true; };
+  }, [hs]);
+  // Bài luận; lúc đang luận thì hỏi lại mỗi 10 giây
+  useEffect(() => {
+    let huy = false, hen: ReturnType<typeof setTimeout> | undefined;
+    const tai = () => fetch(`/api/bat-tu/bai?ma=${hs.ma}${gia ? `&gia=${gia}` : ""}`, { cache: "no-store" })
+      .then((r) => r.json())
+      .then((j: TrangThaiBai) => { if (huy) return; setBai(j.trang_thai ? j : { trang_thai: "loi", loi: "Máy chủ trả dữ liệu lạ." }); if (j.trang_thai === "dang") hen = setTimeout(tai, 10000); })
+      .catch(() => { if (!huy) setBai({ trang_thai: "loi", loi: "Không kết nối được máy chủ." }); });
+    tai();
+    return () => { huy = true; clearTimeout(hen); };
+  }, [hs, gia, lanTai]);
+
+  const la = ls && "p" in ls ? ls : null;
+  const pl: PhieuLuan | null = bai.trang_thai === "xong" || bai.trang_thai === "dang" ? bai.phieu_luan || null : null;
+  const baiL: BaiLuan | null = bai.trang_thai === "xong" ? bai.bai : bai.trang_thai === "dang" ? bai.bai || null : null;
+  const nen = useMemo(() => docNen(pl?.nen), [pl]);
+
+  const datMTab = useCallback((t: MTab) => { setMtab(t); setAi(t === "ai"); window.scrollTo(0, 0); }, []);
+  const veLuan = useCallback(() => {
+    if (laMobile()) { datMTab("luan"); requestAnimationFrame(() => requestAnimationFrame(() => (document.querySelector(".bt-chon") as HTMLElement | null)?.focus({ preventScroll: true }))); }
+    else if (matchMedia("(max-width:1100px)").matches) document.getElementById("rc")?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth" });
+  }, [datMTab]);
+  const onChon = useCallback((c: Chon | null) => { setChon(c); setGhim(null); setRo(null); if (c) { setAi(false); veLuan(); } }, [veLuan]);
+  const onSang = useCallback((o: string[] | null, qh: string | null, g: boolean) => {
+    if (che !== "cancu") return;
+    if (g) { setGhim(o && o.length || qh ? { o: o || [], qh } : null); setRo(null); if (laMobile()) { setMtab("laso"); requestAnimationFrame(() => { const el = document.getElementById("ban"); el?.scrollIntoView({ block: "start" }); el?.querySelector<HTMLElement>(".sang")?.focus({ preventScroll: true }); }); } return; }
+    setRo(o && (o.length || qh) ? { o, qh } : null);
+  }, [che]);
+  const moVan = useCallback((v: ChonVan, t: Tang, id: string) => { setVan(v); setTang(t); setChuong("van"); setAi(false); veLuan(); cuonToi(id); }, [veLuan]);
+  const onChuong = useCallback((k: string) => { setChuong(k); setAi(false); cuonToi("rc"); }, []);
+
+  // Esc gỡ từng lớp: menu tải, chữ đang sáng (đã ghim), ⤢ mở rộng, chữ hoặc đường đang chọn.
+  useEffect(() => {
+    const f = (e: KeyboardEvent) => {
+      if (e.key !== "Escape" || (e.target as Element).closest("input,textarea,select,.thm-m")) return;
+      if (taiMo) { e.preventDefault(); setTaiMo(false); taiB.current?.focus(); return; }
+      if (ghim) { e.preventDefault(); setGhim(null); return; }
+      if (moRong) { e.preventDefault(); setMoRong(false); requestAnimationFrame(() => moB.current?.focus()); return; }
+      if (chon) { e.preventDefault(); setChon(null); }
+    };
+    document.addEventListener("keydown", f); return () => document.removeEventListener("keydown", f);
+  }, [taiMo, ghim, moRong, chon]);
+  useEffect(() => {
+    if (!taiMo) return;
+    (document.querySelector(".tai-m [data-tai]") as HTMLElement | null)?.focus();
+    const f = (e: MouseEvent) => { if (!(e.target as Element).closest(".tai")) setTaiMo(false); };
+    document.addEventListener("click", f); return () => document.removeEventListener("click", f);
+  }, [taiMo]);
+  const datChe = (c: Che) => { setChe(c); if (c === "doc") { setGhim(null); setRo(null); } };
+
+  /* tầng thời gian trên thanh đầu */
+  const dvNow = la ? dvHienTai(la.p) : -1;
+  const chonTang = (t: Tang) => {
+    if (!la) return;
+    if (t === "goc") { setTang("goc"); setVan({ dv: null, nam: null, thang: null }); return; }
+    const dv = van.dv ?? dvNow, nam = van.nam ?? NAM_XEM;
+    if (t === "dai") moVan({ dv, nam: null, thang: null }, "dai", `dv-${dv}`);
+    if (t === "nien") moVan({ dv, nam, thang: null }, "nien", `nam-${nam}`);
+    if (t === "nguyet") {
+      const ln = la.p.luu_nien.find((x) => x.nam === nam) || la.p.luu_nien[0];
+      const th = ln ? thangHomNay(ln.luu_nguyet) : 1;
+      moVan({ dv, nam: ln?.nam ?? nam, thang: th }, "nguyet", `nam-${ln?.nam ?? nam}`);
+    }
+  };
+  const dvTen = la && (van.dv ?? dvNow) >= 0 ? la.p.dai_van[van.dv ?? dvNow] : null;
+  const T: [Tang, string][] = [["goc", "Bản mệnh"], ["dai", dvTen ? `Đại vận ${dvTen.can_chi}` : "Đại vận"], ["nien", `Lưu niên ${van.nam ?? NAM_XEM}`], ["nguyet", `Lưu nguyệt${tang === "nguyet" && van.thang && la ? " " + (la.p.luu_nien.find((x) => x.nam === van.nam)?.luu_nguyet.find((m) => m.thang === van.thang)?.tiet || "") : ""}`]];
+  const tangUI = (cls: string, id: string) => (
+    <div className={cls} id={id} role="group" aria-label="Tầng thời gian">
+      {T.map(([k, t]) => <button key={k} type="button" aria-pressed={tang === k} disabled={!la} onClick={() => chonTang(k)}>{t}</button>)}
+    </div>
+  );
+
+  const sangHien = ro || ghim;
+  const tenFile = `bat-tu-${hs.d.split("-").reverse().join("-")}`;
+  const coTab = bai.trang_thai === "xong" && !!baiL;
+  const tabPhim = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    const it = [...e.currentTarget.querySelectorAll<HTMLButtonElement>("[data-chuong]")], k = it.indexOf(document.activeElement as HTMLButtonElement);
+    if (k < 0 || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
+    e.preventDefault(); const n = it[(k + (e.key === "ArrowRight" ? 1 : it.length - 1)) % it.length]; n.focus(); onChuong(n.dataset.chuong!);
+  };
+  const nc = la ? { p: la.p, may: la.may, qh: la.qh, pl, che, ma: hs.ma, hep, onSang, onChuong, onChon } : null;
+
+  return (
+    <>
+      <ThanhKetQua hs={hs} mon="bat-tu" mtab={mtab} onMTab={datMTab} tang={tangUI("tl", "tl")} />
+      <div className={`sp bt${moRong ? " is-mo" : ""}`} data-mtab={mtab}>
+        <aside className="lcol bt-khay" id="lcol" aria-label="Lá số Bát tự">
+          <h1 className="sr">Lá số Bát tự {hs.d.split("-").reverse().map(Number).join("/")}</h1>
+          <a className="bt-bo" href="#rc">Bỏ qua lá số, tới phần luận</a>
+          {tangUI("tl tl2", "tl2")}
+          <div className="mact"><button type="button" id="taiM" disabled={!la} onClick={() => setXuat("png")}>{ICO.tai}Tải lá số</button></div>
+          {!ls ? <p className="dang-tai">Đang lập lá số…</p> : "loi" in ls ? (
+            <div className="bt-loi" role="alert"><h2>Không lập được lá số</h2><p>{ls.loi}</p><a className="bt-thu" href="/lap-la-so">Sửa ngày sinh</a></div>
+          ) : (
+            <>
+              <BanTuTru id="ban" p={ls.p} qh={ls.qh} hienTang={hienTang} chon={chon} sang={sangHien?.o || null} sangQh={sangHien?.qh || null} onChon={onChon} />
+              <ChuGiai />
+              <label className="bt-sw"><input type="checkbox" checked={hienTang} onChange={(e) => setHienTang(e.target.checked)} /><span>Hiện tàng can và trường sinh</span></label>
+              <KhoiNguHanh may={ls.may} nhatChu={ls.p.nhat_chu.can} nen={nen} thanBai={pl?.nc?.["thân"]} />
+              <ThuocVan p={ls.p} pl={pl} chon={van}
+                onDV={(i) => moVan({ dv: i, nam: null, thang: null }, "dai", `dv-${i}`)}
+                onNam={(y) => moVan({ dv: dvCuaNam(ls.p, y), nam: y, thang: null }, "nien", `nam-${y}`)}
+                onThang={(y, t) => moVan({ dv: dvCuaNam(ls.p, y), nam: y, thang: t }, "nguyet", `cs-${y}-${t}`)} />
+              {ls.p.canh_bao.length ? <p className="bt-cb">{ls.p.canh_bao.join(" ")}</p> : null}
+              <div className="acts"><a href="/lap-la-so">Sửa ngày sinh</a><a href="/lap-la-so">Lập lá số mới</a></div>
+            </>
+          )}
+        </aside>
+        <main className="rcol bt-luan" id="rc" ref={rc}>
+          <div className="rhead">
+            <div className="big" role="group" aria-label="Khung bên phải">
+              <button type="button" aria-pressed={!ai} onClick={() => setAi(false)}>Phân tích lá số</button>
+              <button type="button" aria-pressed={ai} onClick={() => setAi(true)}>Hỏi AI</button>
+            </div>
+            {!ai ? (
+              <div className="bt-che" role="group" aria-label="Cách đọc">
+                <button type="button" data-che="doc" aria-pressed={che === "doc"} onClick={() => datChe("doc")}>Đọc bài</button>
+                <button type="button" data-che="cancu" aria-pressed={che === "cancu"} onClick={() => datChe("cancu")}>Xem căn cứ</button>
+              </div>
+            ) : null}
+            <div className="ic">
+              <button ref={moB} type="button" id="moB" aria-pressed={moRong} title={moRong ? "Thu về, hiện lại lá số (Esc)" : "Mở rộng phần luận"} aria-label={moRong ? "Thu về, hiện lại lá số" : "Mở rộng phần luận"} onClick={() => setMoRong(!moRong)}>{moRong ? ICO.thu : ICO.mo}</button>
+              <div className="tai">
+                <button ref={taiB} type="button" id="taiB" aria-haspopup="menu" aria-expanded={taiMo} title="Tải về" aria-label="Tải về" onClick={(e) => { e.stopPropagation(); setTaiMo(!taiMo); }}>{ICO.tai}</button>
+                <div className="tai-m" role="menu" aria-label="Tải về" hidden={!taiMo} onKeyDown={(e) => {
+                  const it = [...e.currentTarget.querySelectorAll<HTMLElement>("[data-tai]")], k = it.indexOf(document.activeElement as HTMLElement);
+                  if (e.key === "ArrowDown") { e.preventDefault(); it[(k + 1) % it.length].focus(); } if (e.key === "ArrowUp") { e.preventDefault(); it[(k + it.length - 1) % it.length].focus(); }
+                }}>
+                  <button type="button" role="menuitem" data-tai="png" disabled={!la} onClick={() => { setTaiMo(false); setXuat("png"); }}>Ảnh khay lá số (PNG)</button>
+                  <button type="button" role="menuitem" data-tai="in" disabled={!la || !baiL} onClick={() => { setTaiMo(false); setXuat("in"); }}>Bài luận (in hoặc lưu PDF)</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          {ai ? <HoiAI khoa={`${hs.ma}:bat-tu`} goiY={[`Năm ${NAM_XEM} công việc của mình thế nào?`, "Dụng thần của mình là gì, nên làm gì để bổ?", "Đại vận hiện tại nên để ý điều gì?"]} /> : (
+            <>
+              {coTab ? (
+                <div className="tabs" role="tablist" aria-label="Chương" onKeyDown={tabPhim}>
+                  {CHUONG_TAB.map(([k, t]) => <button key={k} type="button" role="tab" id={`tab-${k}`} aria-controls="bt-panel" data-chuong={k} aria-selected={chuong === k} tabIndex={chuong === k ? 0 : -1} onClick={() => onChuong(k)}>{t}</button>)}
+                </div>
+              ) : null}
+              {!nc ? <p className="dang-tai">Đang lập lá số…</p>
+                : bai.trang_thai === "tai" ? <p className="dang-tai">Đang tải bài luận…</p>
+                : bai.trang_thai === "loi" ? <LoiLuan loi={bai.loi} onThuLai={() => { setGia(null); setBai({ trang_thai: "tai" }); setLanTai((n) => n + 1); }} />
+                : bai.trang_thai === "chua" ? <ChuaCo />
+                : bai.trang_thai === "dang" ? (
+                  dangMo != null && baiL ? (
+                    <>
+                      <button type="button" className="bt-lui" onClick={() => setDangMo(null)}>‹ Tiến độ luận</button>
+                      <KhungLuan {...nc} chuong={CHUONG_TAB.find((x) => x[2] === dangMo)?.[0] || "tong"} bai={baiL} van={van} chon={chon} onBoChon={() => setChon(null)} />
+                    </>
+                  ) : <DangLuan td={bai.tien_do} mo={dangMo} onMo={setDangMo} />
+                )
+                : baiL ? <div role="tabpanel" id="bt-panel" aria-labelledby={`tab-${chuong}`}><KhungLuan {...nc} chuong={chuong} bai={baiL} van={van} chon={chon} onBoChon={() => setChon(null)} /></div> : null}
+            </>
+          )}
+        </main>
+      </div>
+      {xuat && la ? <Xuat kieu={xuat} la={la} bai={baiL} nen={nen} pl={pl} hs={hs} tenFile={tenFile} onXong={() => setXuat(null)} /> : null}
+    </>
+  );
+}
+
+/** Cuộn tới một phần của khung luận sau khi React vẽ xong ("rc": đầu khung luận, chỉ khi đã cuộn quá). */
+function cuonToi(id: string) {
+  requestAnimationFrame(() => requestAnimationFrame(() => {
+    const el = document.getElementById(id); if (!el) return;
+    if (id === "rc") { if (el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: "start" }); }
+    else el.scrollIntoView({ block: "center", behavior: reduce() ? "auto" : "smooth" });
+  }));
+}
+/** Tháng theo tiết đang chứa hôm nay (không có thì tháng đầu). */
+function thangHomNay(ds: { thang: number; tu: string; den: string }[]) {
+  const bay = Date.now(), d = (s: string) => { const [dd, mm, yy] = s.slice(0, 10).split("/").map(Number); return Date.UTC(yy, mm - 1, dd); };
+  return (ds.find((m) => d(m.tu) <= bay && bay < d(m.den)) || ds[0])?.thang ?? 1;
+}
+const dvCuaNam = (p: Phieu, y: number) => { const i = p.dai_van.findIndex((d) => { const [a, b] = namDV(d); return a <= y && y < b; }); return i >= 0 ? i : null; };
+
+/** Ảnh khay (bàn tứ trụ và ngũ hành, bề ngang 720, ảnh gấp đôi) hoặc trang in bài luận (Đọc bài, mọi chương). */
+function Xuat({ kieu, la, bai, nen, pl, hs, tenFile, onXong }: { kieu: "png" | "in"; la: LaSoBT; bai: BaiLuan | null; nen: ReturnType<typeof docNen>; pl: PhieuLuan | null; hs: HoSo; tenFile: string; onXong: () => void }) {
+  const goc = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    let huy = false;
+    (async () => {
+      await document.fonts.ready;
+      await new Promise((r) => setTimeout(r, 180));
+      if (huy || !goc.current) return;
+      if (kieu === "png") {
+        try {
+          const { toPng } = await import("html-to-image");
+          const el = goc.current.querySelector(".bt-xk") as HTMLElement;
+          const url = await toPng(el, { pixelRatio: 2, backgroundColor: getComputedStyle(document.body).backgroundColor });
+          (window as unknown as { __hhPNG?: number }).__hhPNG = url.length;
+          const a = document.createElement("a"); a.href = url; a.download = tenFile + ".png"; document.body.appendChild(a); a.click(); a.remove();
+        } finally { onXong(); }
+      } else {
+        const xong = () => { removeEventListener("afterprint", xong); onXong(); };
+        addEventListener("afterprint", xong);
+        window.print();
+        setTimeout(xong, 800); // trình duyệt không báo afterprint thì vẫn dọn trang in
+      }
+    })();
+    return () => { huy = true; };
+  }, [kieu, onXong, tenFile]);
+  const [y, mo, d] = hs.d.split("-");
+  const dau = <div className="in-h"><b>Lá số Bát tự</b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}{hs.gio ? `, ${hs.gio}` : ""}, {hs.gt === "nu" ? "nữ" : "nam"} · {la.p.tu_tru.map((t) => t.can_chi).join(" · ")}</span></div>;
+  const khay = (
+    <div className="bt-xk bt-khay">
+      {dau}
+      <BanTuTru p={la.p} qh={la.qh} hienTang chon={null} sang={null} sangQh={null} />
+      <ChuGiai />
+      <KhoiNguHanh may={la.may} nhatChu={la.p.nhat_chu.can} nen={nen} thanBai={pl?.nc?.["thân"]} />
+    </div>
+  );
+  if (kieu === "png") return createPortal(<div className="xuat" aria-hidden="true" ref={goc}><div style={{ width: 720 }}>{khay}</div></div>, document.body);
+  const nc = { p: la.p, may: la.may, qh: la.qh, pl, che: "doc" as Che, ma: hs.ma, hep: false, onSang: () => {}, onChuong: () => {}, onChon: () => {} };
+  return createPortal(
+    <div id="in" ref={goc}>
+      <div className="in-ls">{khay}</div>
+      {bai ? <div className="in-luan bt-luan">{CHUONG_TAB.map(([k]) => <div key={k} className="bt-in-ch"><KhungLuan {...nc} chuong={k} bai={bai} van={{ dv: null, nam: null, thang: null }} chon={null} onBoChon={() => {}} /></div>)}</div> : null}
+    </div>, document.body);
+}

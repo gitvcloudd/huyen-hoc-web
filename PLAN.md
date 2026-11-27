@@ -230,40 +230,41 @@ Giai đoạn 0. Chốt PA4
 - [x] V2: Commit toàn bộ PA4 vòng 3 hiện trạng (kèm ảnh, các phép kiểm) và đẩy lên kho riêng tư. Bằng chứng: commit `5ca71c5` (PA4) và commit yêu cầu Việc 2, đã đẩy `main` lên `huyen-hoc-web` (riêng tư).
 
 Giai đoạn 1. Nền ứng dụng
-- [ ] V2: Đọc tài liệu Next.js 16 theo `web/AGENTS.md`. Ghi vào báo cáo những điểm khác ảnh hưởng tới cách làm.
-- [ ] V2: Bộ biến ba theme từ `pa4_theme.css`, kèm bảng ngũ hành ở mục 8. Phông tự chứa. Theme lưu trong trình duyệt.
-- [ ] V2: Khung trang dùng chung: thanh đầu, menu môn, bộ chọn theme, "Lá số đã lập", chân trang.
-- [ ] V2: Mô hình hồ sơ: mã khó đoán, localStorage bọc try/catch, mã hóa URL. Định tuyến theo mục 3.
+- [x] V2: Đọc tài liệu Next.js 16 theo `web/AGENTS.md`. Ghi vào báo cáo những điểm khác ảnh hưởng tới cách làm. Bằng chứng: mục "Giai đoạn 1" của `docs/thiet_ke/VIEC2_BAO_CAO.md`.
+- [x] V2: Bộ biến ba theme từ `pa4_theme.css`, kèm bảng ngũ hành ở mục 8. Phông tự chứa. Theme lưu trong trình duyệt. Bằng chứng: `web/src/styles/pa4/*` chép tự động bằng `web/scripts/chep_css_pa4.mjs`; `web/src/styles/ngu-hanh.css`; `web/src/styles/fonts.css` (@fontsource); `web/src/lib/theme.ts` (khóa `hh-theme`, script chạy trước lần vẽ đầu).
+- [x] V2: Khung trang dùng chung: thanh đầu, menu môn, bộ chọn theme, "Lá số đã lập", chân trang. Bằng chứng: `web/src/components/khung/` (ThanhDau, ThanhKetQua, DaLap, ThemeMenu, HoiAI, SapCo).
+- [x] V2: Mô hình hồ sơ: mã khó đoán, localStorage bọc try/catch, mã hóa URL. Định tuyến theo mục 3. Bằng chứng: `web/src/lib/ho-so.ts` (mã 12 ký tự từ crypto.getRandomValues); tuyến `/`, `/lap-la-so`, `/ho-so/[ma]/tu-vi`, `/ho-so/[ma]/bat-tu`, `/phuong-phap`, `/thu-vien`, `/xem-hop`.
 
 Giai đoạn 2. Trang chủ và trang nhập
-- [ ] V2: Chuyển trang chủ PA4 sang, đủ bốn tranh (Xem hợp, Thư viện ghi "Sắp có"), giữ hành vi máy tính và điện thoại như PA4.
-- [ ] V2: Trang nhập chung (mục 4): chọn môn, "Dùng hồ sơ đã có", dòng giờ như PA4.
+- [x] V2: Chuyển trang chủ PA4 sang, đủ bốn tranh (Xem hợp, Thư viện ghi "Sắp có"), giữ hành vi máy tính và điện thoại như PA4. Bằng chứng: `web/src/components/trang-chu/TrangChu.tsx`; `web/scripts/kiem/kiem_tuong_tac_tu_vi.mjs` (ca trang chủ máy tính và điện thoại).
+- [x] V2: Trang nhập chung (mục 4): chọn môn, "Dùng hồ sơ đã có", dòng giờ như PA4. Bằng chứng: `web/src/components/nhap/LapLaSo.tsx`; ca trang nhập trong `kiem_tuong_tac_tu_vi.mjs`.
 
 Giai đoạn 3. Trang Tử Vi
-- [ ] V2: Chuyển lá số và khung phân tích PA4 sang thành phần React, có công tắc Tử Vi / Bát tự trên thanh đầu.
-- [ ] V2: So điểm ảnh với `pa4_kieu_ouranic.html` (mục 11). Chạy lại các phép kiểm của PA4.
+- [x] V2: Chuyển lá số và khung phân tích PA4 sang thành phần React, có công tắc Tử Vi / Bát tự trên thanh đầu. Bằng chứng: `web/src/lib/tuvi/{core,hinh,luan}.ts`, `web/src/components/tuvi/`.
+- [x] V2: So điểm ảnh với `pa4_kieu_ouranic.html` (mục 11). Chạy lại các phép kiểm của PA4. Bằng chứng: `web/scripts/kiem/so_tu_vi.mjs`: 18 ca (2048, 1440, 390 × ba theme × chưa chọn/chọn Mệnh), khác dưới 0,05% điểm ảnh, chỉ ở mép chữ; `kiem_la_so_tu_vi.mjs` (ô cung 7 lá số × 5 khổ × 3 theme, Tuần/Triệt 7 khổ × 3 theme) đạt; `kiem_tuong_tac_tu_vi.mjs` 45/45; `kiem_tuong_phan.mjs` đạt.
 
 Giai đoạn 4. Dữ liệu Bát tự
-- [ ] V2: Hàm Python gọi `bazi_calc.py` và `phieu_may.py` (mục 3). Kiểm khớp từng byte trên lá số giả và ba ca mẫu (ba ca chỉ chạy ở máy nhà).
-- [ ] V2: Bộ đổi `phieu_luan.md` và `bai_luan.md` sang JSON, có kiểm thử trên ba ca. Ghi lại các trường thiếu.
-- [ ] V2: Chỉ trỏ căn cứ tới chữ: tra tên can, chi, quan hệ trong `phieu.json` để gắn chip vào ô (`ngay-chi`…); không tra được thì chip vẫn hiện nhưng không sáng chữ nào. Ghi tỉ lệ tra được.
+- [x] V2: Hàm Python gọi `bazi_calc.py` và `phieu_may.py` (mục 3). Kiểm khớp từng byte trên lá số giả và ba ca mẫu (ba ca chỉ chạy ở máy nhà). Bằng chứng: `web/api/bat_tu.py`, `web/src/app/api/bat-tu/route.ts`; `web/scripts/bat-tu/kiem_khop.mjs`: 4/4 ca (lá số giả và ba ca, ba ca chạy với `BAT_TU_CA_MAU=1`) trùng từng byte cả phieu.json lẫn phieu_may.json.
+- [x] V2: Bộ đổi `phieu_luan.md` và `bai_luan.md` sang JSON, có kiểm thử trên ba ca. Ghi lại các trường thiếu. Bằng chứng: `web/src/lib/bat-tu/doi.ts`; `web/scripts/bat-tu/kiem_doi.mjs` 3/3 ca (số cơ chế, chân dung, kết luận khớp BAO_CAO.md của gói); trường thiếu ghi trong báo cáo.
+- [x] V2: Chỉ trỏ căn cứ tới chữ: tra tên can, chi, quan hệ trong `phieu.json` để gắn chip vào ô (`ngay-chi`…); không tra được thì chip vẫn hiện nhưng không sáng chữ nào. Ghi tỉ lệ tra được. Bằng chứng: `web/src/lib/bat-tu/can-cu.ts`, `phieu.ts`; `web/scripts/bat-tu/kiem_can_cu.mjs`: 367/554 chip tra được (66%), phần không tra được là căn cứ nói về vận hoặc lời chung.
 
 Giai đoạn 5. Giao diện Bát tự trên máy tính
-- [ ] V2: Bàn tứ trụ (mục 6), có container query.
-- [ ] V2: Đường nối kiểu dây ngoặc (mục 7), kèm phép kiểm tự động.
-- [ ] V2: Khối Ngũ hành: vòng ngũ hành, thanh lực, thanh vượng/nhược, chip nền (mục 8).
-- [ ] V2: Thước vận ba tầng: dải hai màu, chấm cửa sổ tháng, vạch khoảng năm tình cảm.
-- [ ] V2: Khung luận: tab chương, Đọc bài / Xem căn cứ, các phần Tổng quan, thân chương, D3, T5, H7, Không đủ căn cứ, Vận trình (mục 10).
-- [ ] V2: Tương tác hai chiều và Esc (mục 9).
-- [ ] V2: ⤢ (lề căn cứ) và ⤓ (tải ảnh khay, in bài).
-- [ ] V2: Trạng thái đang luận và lỗi, kèm hợp đồng API ghi trong báo cáo.
+- [x] V2: Bàn tứ trụ (mục 6), có container query. Bằng chứng: `web/src/components/bat-tu/BanTuTru.tsx`, `web/src/styles/bat-tu.css` (container `khay`, hàng thẻ dùng subgrid).
+- [x] V2: Đường nối kiểu dây ngoặc (mục 7), kèm phép kiểm tự động. Bằng chứng: `web/src/lib/bat-tu/ve-duong.ts`; `web/scripts/kiem/kiem_duong_noi.mjs`: 5 lá số giả × 7 khổ × 3 theme = 105/105 ca đạt (không nhãn đè nhãn, không chân chồng chân, nét ≥ 3:1).
+- [x] V2: Khối Ngũ hành: vòng ngũ hành, thanh lực, thanh vượng/nhược, chip nền (mục 8). Bằng chứng: `web/src/components/bat-tu/KhoiNguHanh.tsx`.
+- [x] V2: Thước vận ba tầng: dải hai màu, chấm cửa sổ tháng, vạch khoảng năm tình cảm. Bằng chứng: `web/src/components/bat-tu/ThuocVan.tsx`, `web/src/lib/bat-tu/van.ts`.
+- [x] V2: Khung luận: tab chương, Đọc bài / Xem căn cứ, các phần Tổng quan, thân chương, D3, T5, H7, Không đủ căn cứ, Vận trình (mục 10). Bằng chứng: `web/src/components/bat-tu/KhungLuan.tsx`.
+- [x] V2: Tương tác hai chiều và Esc (mục 9). Bằng chứng: `web/scripts/kiem/kiem_tuong_tac_bat_tu.mjs` 55/55.
+- [x] V2: ⤢ (lề căn cứ) và ⤓ (tải ảnh khay, in bài). Bằng chứng: ca ⤢, PNG trong `kiem_tuong_tac_bat_tu.mjs`; trang in `#in` (khay rồi 11 chương).
+- [x] V2: Trạng thái đang luận và lỗi, kèm hợp đồng API ghi trong báo cáo. Bằng chứng: `web/src/app/api/bat-tu/bai/route.ts` (`&gia=dang`, `&gia=loi`), mục "Hợp đồng API" của `VIEC2_BAO_CAO.md`.
 
 Giai đoạn 6. Điện thoại và ba theme
-- [ ] V2: Điện thoại: ba tab, khay vừa 390 px không cần thu phóng, thước vận trượt ngang, lưu nguyệt lưới 4 cột, chuyển tab theo thao tác (mục 9).
-- [ ] V2: Đủ Sáng, Ấm, Tối cho mọi thành phần Bát tự. `kiem_tuong_phan` đạt cho bảng ngũ hành.
+- [x] V2: Điện thoại: ba tab, khay vừa 390 px không cần thu phóng, thước vận trượt ngang, lưu nguyệt lưới 4 cột, chuyển tab theo thao tác (mục 9). Bằng chứng: phần "Điện thoại 390" của `kiem_tuong_tac_bat_tu.mjs`; `kiem_tro_nang.mjs`.
+- [x] V2: Đủ Sáng, Ấm, Tối cho mọi thành phần Bát tự. `kiem_tuong_phan` đạt cho bảng ngũ hành. Bằng chứng: `kiem_tuong_phan.mjs dong` (87 cặp tĩnh mỗi theme, 19 trang và trạng thái × 3 theme) đạt; Sáng chỉnh Kim vừa `#868C95`, Thổ vừa `#BA800E`.
 
 Giai đoạn 7. Kiểm cuối và báo cáo
-- [ ] V2: Chạy đủ phép kiểm ở mục 11.
-- [ ] V2: Bộ ảnh ở mục 11.
-- [ ] V2: `VIEC2_BAO_CAO.md`, cập nhật `PLAN.md`, commit.
-- [ ] V2: Báo người dùng, kèm ảnh chính: Bát tự máy tính (Ấm), Bát tự tab căn cứ, Bát tự điện thoại, trang chủ, trang nhập.
+- [x] V2: Chạy đủ phép kiểm ở mục 11. Bằng chứng: bảng ở mục "Giai đoạn 7" của `VIEC2_BAO_CAO.md` và Phần 5 của `07_BAN_GIAO_MA_WEB.md`; rà trợ năng ghi ở cùng mục.
+- [x] V2: Bộ ảnh ở mục 11. Bằng chứng: `docs/thiet_ke/viec2_anh/bo/` (90 ảnh: 10 trạng thái × 2048, 1440, 390 × ba theme, lá số giả).
+- [x] V2: `VIEC2_BAO_CAO.md`, cập nhật `PLAN.md`, commit. Bằng chứng: báo cáo đủ giai đoạn 0–7, "Cần dự án Bát Tự làm", "Cần người dùng quyết"; commit Việc 2 trên `main` (chưa đẩy).
+- [x] V2: Bản bàn giao mã web `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`, kèm cập nhật `web/AGENTS.md` và `web/README.md`. Bằng chứng: `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` (11 phần, mọi lệnh ở Phần 2 đã chạy thật), `docs/thiet_ke/THANH_PHAN.md`.
+- [x] V2: Báo người dùng, kèm ảnh chính: Bát tự máy tính (Ấm), Bát tự tab căn cứ, Bát tự điện thoại, trang chủ, trang nhập.

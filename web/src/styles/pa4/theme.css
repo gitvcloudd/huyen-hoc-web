@@ -1,0 +1,118 @@
+/* Chép tự động từ docs/thiet_ke/phuong_an/nguon/pa4_theme.css bằng web/scripts/chep_css_pa4.mjs. Không sửa tay. */
+/* ===== PA4: biến thiết kế ba tầng, ba theme Sáng, Ấm, Tối =====
+   Tầng 1 (gốc, --p-*): bảng màu thô, không mang nghĩa.
+   Tầng 2 (vai trò): nền, chữ, đường, nhấn. Tên trùng với các biến base.css đọc (--bg, --ink, --line…).
+   Tầng 3 (thành phần, --c-*): viền lá số, ô, nhãn cung, nút… chỉ trỏ vào tầng 2.
+   Ba theme chỉ khác nhau ở tầng 1 và tầng 2. Phần thành phần không viết mã màu cứng.
+   Mọi cặp chữ trên nền được đo bằng nguon/kiem_tuong_phan.mjs. */
+
+/* ---------- Tầng 1: màu gốc ---------- */
+:root{
+  /* xám lạnh (Sáng) */
+  --p-g0:#FFFFFF; --p-g50:#F4F5F7; --p-g100:#ECEEF1; --p-g200:#E1E4E8; --p-g400:#959BA6; --p-g450:#8B9099; --p-g500:#7F8590; --p-g600:#5B616B; --p-g700:#3F444D; --p-g900:#15171C;
+  /* kem (Ấm) */
+  --p-k0:#FFFFFF; --p-k25:#FFFDF8; --p-k50:#FBF8F1; --p-k100:#F3EDE1; --p-k200:#E4DCCD; --p-k400:#9F927D; --p-k500:#8A7D68; --p-k600:#6B645A; --p-k700:#46413A; --p-k900:#1E2420;
+  /* kem và đồng (Ấm): nền kem phẳng, khay kem đậm, thẻ kem sáng; màu ngũ hành tông sậm; đồng cho trang trí và nút chính */
+  --p-kem-bg:#F7F3EA; --p-kem-tray:#F2EBDB; --p-kem-glow:#FAEFCF; --p-kem-paper:#FFFDF7; --p-kem-soft:#F1EADB; --p-kem-raise:#FFFFFF;
+  --p-kem-ink:#18232A; --p-kem-ink2:#3B464E; --p-kem-ink3:#625B4F;
+  --p-kem-rule:#E7DECB; --p-kem-line:#D6C8A8; --p-kem-edge:#C2AD7E;
+  --p-kim:#4E5561; --p-thuy:#1F3B60; --p-moc:#1F6237; --p-hoa:#A52A1D; --p-tho:#7A5000; --p-tu:#6A2F63; --p-triet:#4B4862;
+  --p-hoa-s:#F7E6DF; --p-thuy-s:#E4E8EE; --p-moc-s:#E1EBDF; --p-tu-s:#EFE3EC;
+  --p-dong-ink:#7D5F25; --p-dong:#B8924A; --p-dong-net:#9C7A3A; --p-dong-btn:#86672B; --p-dong-btn2:#6A4F1C; --p-dong-on:#FFF8EA; --p-dong-s:#F5E8C8; --p-dong-s2:#EFDDB2;
+  /* than (Tối) */
+  --p-t900:#17191D; --p-t850:#1C1E23; --p-t800:#212329; --p-t750:#272A30; --p-t700:#30333A; --p-t500:#5E626B; --p-t450:#6E727B; --p-t400:#8A8E97; --p-t300:#A7A39B; --p-t200:#C9C6BF; --p-t100:#E6E4DF;
+  /* son, xanh, tím: bản đậm cho nền sáng, bản dịu cho nền tối */
+  --p-son-d:#B3312A; --p-son-a:#A3302A; --p-son-t:#E8968A; --p-son-ts:#3A2523;
+  --p-blue-d:#2955B0; --p-blue-a:#2B5A94; --p-blue-t:#93B1E6;
+  --p-green-d:#1F7445; --p-green-a:#1D6A4C; --p-green-t:#86C3A0;
+  --p-purple-d:#6E3AA6; --p-purple-a:#6E3A8E; --p-purple-t:#C0A2E3;
+  --p-sat-d:#B0362A; --p-sat-a:#A3302A; --p-sat-t:#EE9C8F;
+  /* nền nhạt của Tứ Hóa, vận, nhãn cung */
+  --p-red-s:#FBE9E7; --p-red-sa:#F7E4DC; --p-blue-s:#E9F0FC; --p-blue-sa:#E6EDF5; --p-green-s:#E5F3EA; --p-green-sa:#E3EFE7; --p-purple-s:#F1E9FA; --p-purple-sa:#EFE6F1;
+  --p-blue-ts:#22304A; --p-green-ts:#1F3328; --p-purple-ts:#30283F;
+}
+
+/* ---------- Tầng 2: vai trò ---------- */
+[data-theme="sang"]{
+  --bg:var(--p-g0); --soft:var(--p-g50); --paper:var(--p-g0); --raise:var(--p-g0);
+  --ink:var(--p-g900); --ink2:var(--p-g700); --ink3:var(--p-g600);
+  --rule:var(--p-g200); --line:var(--p-g400); --edge:var(--p-g500);
+  --son:var(--p-son-d); --son-s:var(--p-red-s);
+  --cat:var(--p-blue-d); --sat:var(--p-sat-d); --tap:var(--p-g700); --maj:var(--p-g900);
+  --blue:var(--p-blue-d); --blue-s:var(--p-blue-s); --green:var(--p-green-d); --green-s:var(--p-green-s); --purple:var(--p-purple-d); --purple-s:var(--p-purple-s);
+  --hoa-loc:var(--p-green-d); --hoa-quyen:var(--p-purple-d); --hoa-khoa:var(--p-blue-d); --hoa-ky:var(--p-son-d); --on-hoa:var(--p-g0);
+  --sel:var(--p-g900); --rel:var(--p-g600);
+  --shadow:rgba(20,24,32,.08); --shadow-2:rgba(20,24,32,.16);
+  --dark-btn:var(--p-g900); --on-dark:var(--p-g0);
+  --flash:rgba(41,85,176,.2); --focus:var(--p-blue-d);
+}
+html[data-theme="am"]{ /* html[...] để thắng :root của trang (đặt --f-read, --f-mono) */
+  --bg:var(--p-kem-bg); --soft:var(--p-kem-soft); --paper:var(--p-kem-paper); --raise:var(--p-kem-raise); --tray:var(--p-kem-tray);
+  --ink:var(--p-kem-ink); --ink2:var(--p-kem-ink2); --ink3:var(--p-kem-ink3);
+  --rule:var(--p-kem-rule); --line:var(--p-kem-line); --edge:var(--p-kem-edge);
+  /* đỏ chỉ cho Mệnh, sao hành Hỏa, Tuần và Hóa Kỵ; nhãn và tiêu đề dùng đồng đậm */
+  --son:var(--p-hoa); --son-s:var(--p-hoa-s);
+  --gold:var(--p-dong); --gold-ink:var(--p-dong-ink); --gold-s:var(--p-dong-s);
+  --kim:var(--p-kim); --thuy:var(--p-thuy); --moc:var(--p-moc); --hoa:var(--p-hoa); --tho:var(--p-tho);
+  --cat:var(--p-moc); --sat:var(--p-hoa); --tap:var(--p-kem-ink2); --maj:var(--p-kem-ink);
+  --blue:var(--p-thuy); --blue-s:var(--p-thuy-s); --green:var(--p-moc); --green-s:var(--p-moc-s); --purple:var(--p-tu); --purple-s:var(--p-tu-s);
+  --hoa-loc:var(--p-moc); --hoa-quyen:var(--p-tu); --hoa-khoa:var(--p-thuy); --hoa-ky:var(--p-hoa); --on-hoa:var(--p-kem-paper);
+  --sel:var(--p-kem-ink); --rel:var(--p-dong-net);
+  --shadow:rgba(90,64,20,.07); --shadow-2:rgba(90,64,20,.16);
+  --dark-btn:var(--p-dong-btn2); --on-dark:var(--p-dong-on);
+  --flash:rgba(184,146,74,.22); --focus:var(--p-dong-ink);
+  /* chữ có chân chỉ cho tiêu đề, chính tinh, can chi, tên cung; thân bài và giao diện không chân; số đơn cách */
+  --f-disp:"Fraunces",Georgia,serif; --f-maj:"Fraunces",Georgia,serif; --f-read:"Be Vietnam Pro",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  /* nét nối và viền tam phương: đồng đậm hơn bảng gốc (3,9:1 trên thẻ) theo lựa chọn của người dùng */
+  --c-rel-edge:var(--p-dong-net); --c-rel-line:var(--p-dong-net); --c-rel-dot:var(--p-dong-ink);
+  --c-radar:var(--p-dong-ink); --c-radar-fill:var(--p-dong); --c-card-ico:var(--p-dong-ink); --c-chip-k:var(--p-dong-ink);
+  --c-seg-track:var(--p-kem-soft); --c-seg-on:var(--p-kem-paper); --c-seg-on-fg:var(--p-kem-ink); --c-seg-edge:var(--p-kem-rule); --c-seg-mark:var(--p-dong);
+  --c-btn-dark:linear-gradient(180deg,var(--p-dong-btn),var(--p-dong-btn2)); --c-btn-dark-fg:var(--p-dong-on);
+  --c-pick-bg:var(--p-dong-s); --c-pick-edge:var(--p-dong); --c-pick-fg:var(--p-dong-ink);
+  --c-accent-ink:var(--p-dong-ink);
+  --c-tt-bg:var(--p-kem-ink); --c-tt-fg:var(--p-kem-paper);
+  --c-tuan-bg:var(--p-hoa); --c-tuan-fg:var(--p-dong-on); --c-triet-bg:var(--p-triet); --c-triet-fg:#F3F0F8;
+  --c-life-bg:var(--p-hoa); --c-life-fg:var(--p-dong-on);
+  --c-orn:var(--p-dong);
+}
+[data-theme="toi"]{
+  --bg:var(--p-t900); --soft:var(--p-t850); --paper:var(--p-t800); --raise:var(--p-t750);
+  --ink:var(--p-t100); --ink2:var(--p-t200); --ink3:var(--p-t300);
+  --rule:var(--p-t700); --line:var(--p-t500); --edge:var(--p-t450);
+  --son:var(--p-son-t); --son-s:var(--p-son-ts);
+  --cat:var(--p-blue-t); --sat:var(--p-sat-t); --tap:var(--p-t200); --maj:var(--p-t100);
+  --blue:var(--p-blue-t); --blue-s:var(--p-blue-ts); --green:var(--p-green-t); --green-s:var(--p-green-ts); --purple:var(--p-purple-t); --purple-s:var(--p-purple-ts);
+  /* Tứ Hóa trên nền tối: ô màu dịu, chữ tối để không chói */
+  --hoa-loc:var(--p-green-t); --hoa-quyen:var(--p-purple-t); --hoa-khoa:var(--p-blue-t); --hoa-ky:var(--p-son-t); --on-hoa:var(--p-t900);
+  --sel:var(--p-t100); --rel:var(--p-t300);
+  --shadow:rgba(0,0,0,.35); --shadow-2:rgba(0,0,0,.5);
+  --dark-btn:var(--p-t100); --on-dark:var(--p-t900);
+  --flash:rgba(147,177,230,.25); --focus:var(--p-blue-t);
+}
+
+/* ---------- Tầng 3: thành phần ---------- */
+/* Sáng và Tối: viền và đường tam phương xám vừa, kiểu Ouranic */
+[data-theme="sang"]{--c-rel-edge:var(--p-g450); --c-rel-line:var(--p-g450); --c-rel-dot:var(--p-g700);}
+[data-theme="toi"]{--c-rel-edge:var(--p-t400); --c-rel-line:var(--p-t400); --c-rel-dot:var(--p-t100);}
+:root{
+  --f-disp:var(--f-ui); --f-maj:var(--f-star);
+  --c-radar:var(--blue); --c-radar-fill:var(--c-radar); --c-card-ico:var(--blue); --c-chip-k:var(--blue);
+  --c-seg-track:var(--soft); --c-seg-on:var(--paper); --c-seg-on-fg:var(--ink); --c-seg-edge:transparent; --c-seg-mark:transparent;
+  --c-tuan-bg:var(--c-tt-bg); --c-tuan-fg:var(--c-tt-fg); --c-triet-bg:var(--c-tt-bg); --c-triet-fg:var(--c-tt-fg); --c-life-fg:var(--c-tag-fg);
+  --c-orn:var(--line); --c-dim:.4;
+  --c-chart-edge:var(--edge); --c-chart-shadow:0 1px 2px var(--shadow),0 6px 22px var(--shadow);
+  --c-cell-bg:var(--paper); --c-cell-line:var(--line); --c-cell-hover:var(--raise);
+  --c-tag-bg:var(--soft); --c-tag-fg:var(--son); --c-life-bg:var(--son-s); --c-life-edge:var(--son);
+  --c-ring1:var(--green); --c-ring:var(--ink3);
+  --c-meta:var(--ink2); --c-cc:var(--ink);
+  --c-van-dai:var(--green); --c-van-nien:var(--blue); --c-van-nguyet:var(--purple);
+  --c-btn-dark:var(--dark-btn); --c-btn-dark-fg:var(--on-dark);
+  --c-card-bg:var(--paper); --c-card-edge:var(--rule);
+  --c-tt-bg:var(--ink); --c-tt-fg:var(--paper);
+  --c-accent-ink:var(--son);
+  /* chữ trên tranh trang chủ: tranh luôn tối nên chữ luôn sáng, ở cả ba theme */
+  --c-art-fg:var(--p-g0); --c-art-veil:rgba(8,10,20,.58); --c-art-veil-2:rgba(8,10,20,.12); --c-art-veil-h:rgba(8,10,20,.7); --c-art-veil-h2:rgba(8,10,20,.24); --c-art-off:rgba(8,10,20,.42); --c-art-shadow:rgba(0,0,0,.5);
+  /* tên biến base.css đọc, trỏ về tầng 3 */
+  --tt-bg:var(--c-tt-bg); --tt-fg:var(--c-tt-fg); --cell-hover:var(--c-cell-hover); --rel-hover:var(--soft); --vt-bg:var(--soft);
+  --l-xung:var(--rel); --l-tamhop:var(--rel); --l-nhihop:var(--rel); --l-giap:var(--rel);
+}

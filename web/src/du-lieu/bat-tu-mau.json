@@ -1,0 +1,1091 @@
+{
+ "nguon": "mau",
+ "phieu_luan": {
+  "nc": {
+   "nhật chủ": "Canh Kim sinh tháng Thân, được lệnh, đắc lộc",
+   "thân": "thân cường",
+   "dòng khí": "Kim vượng sinh Thủy Thực Thần thấu ở tháng, Thủy đi tiếp tới Giáp Tài ở năm nhưng Giáp bị hai Canh xung",
+   "đầu ra": "động, Nhâm Thực Thần thấu và có gốc Thân Thìn",
+   "vướng": "Tài Giáp lộ đơn độc giữa hai Canh, tiền dễ vào rồi dễ bị chia",
+   "hỉ kỵ": "thích Hỏa tôi luyện, Mộc sinh Hỏa và Thủy tiết bớt Kim; ngại thêm Kim, thêm Thổ",
+   "điều hậu": "đầu thu còn hơi nóng, Đinh Hỏa trong Ngọ Tuất đủ dùng, cần Thủy giữ nhuận"
+  },
+  "nen": {
+   "cách": "LK-3",
+   "lấy theo": "thấu",
+   "dụng": "Hỏa",
+   "hỉ": "Mộc, Thủy",
+   "kỵ": "Kim, Thổ",
+   "so máy": "máy chọn LK-3, trùng"
+  },
+  "kn": {
+   "cách": "LK-3",
+   "bảng kiểm": "Tài có, Thực có, Quan có gốc",
+   "tt-02": "đạt",
+   "nền": "thuận vừa",
+   "tt-17": "đạt",
+   "sức khỏe": "Kim vượng, để ý hô hấp và da"
+  },
+  "coChe": [
+   {
+    "ma": "C1",
+    "kyThuat": "Nhâm Thực Thần thấu tháng, gốc Thân, củng Thủy với Thìn: Kim sinh Thủy, đầu ra động",
+    "doiThuong": "nghĩ ra là muốn làm ngay, nói và viết rõ ràng, thích có sản phẩm nhìn thấy được",
+    "chuongChu": 3,
+    "bieuHien": "hay đưa giải pháp trước khi người khác hỏi"
+   },
+   {
+    "ma": "C2",
+    "kyThuat": "Giáp xung Canh hai lần (năm với ngày, năm với giờ): Tỷ Kiếp tranh Tài",
+    "doiThuong": "tiền và cơ hội thường đến cùng lúc với người muốn chia phần",
+    "chuongChu": 4,
+    "bieuHien": "hay chung vốn, chung việc, rồi phải tách bạch lại"
+   },
+   {
+    "ma": "C3",
+    "kyThuat": "Tuất Ngọ bán tam hợp Hỏa, Đinh Quan ẩn trong Ngọ và Tuất tôi luyện Canh",
+    "doiThuong": "có áp lực thì làm tốt hơn, cần một khuôn khổ hay người đòi hỏi cao",
+    "chuongChu": 1,
+    "bieuHien": "chọn việc có hạn chót, có người kiểm tra"
+   },
+   {
+    "ma": "C4",
+    "kyThuat": "Tuất xung Thìn, phản ngâm trụ năm với trụ giờ, chạm cả Hỏa khố và Thủy khố",
+    "doiThuong": "nơi ở và nếp nhà dễ thay đổi theo từng giai đoạn, chuyện cũ hay quay lại",
+    "chuongChu": 8,
+    "bieuHien": "chuyển chỗ ở hoặc sửa nhà vào những năm có Thìn, Tuất"
+   }
+  ],
+  "chanDung": [
+   {
+    "ma": "P1",
+    "net": "Bề ngoài dứt khoát, ít vòng vo, nhưng vẫn lắng nghe khi người kia đưa lý lẽ rõ",
+    "khongPhai": "người cứng đầu chỉ làm theo ý mình",
+    "tu": "NC, C1"
+   },
+   {
+    "ma": "P2",
+    "net": "Làm việc tốt nhất khi có người đặt chuẩn cao và có hạn chót",
+    "khongPhai": "người cần được để yên mới làm được",
+    "tu": "C3, NC"
+   },
+   {
+    "ma": "P3",
+    "net": "Dễ gom người quanh mình, nhưng hay phải tự đứng ra chia phần cho rõ",
+    "khongPhai": "người sống khép kín, làm một mình",
+    "tu": "C2, NC"
+   },
+   {
+    "ma": "P4",
+    "net": "Nói ra là có sản phẩm đi kèm: bản nháp, bảng tính, kế hoạch",
+    "khongPhai": "người chỉ thích bàn ý tưởng",
+    "tu": "C1, C3"
+   },
+   {
+    "ma": "P5",
+    "net": "Mỗi lần đổi chỗ ở hay đổi nhóm làm việc đều kéo theo một lần sắp xếp lại cả nếp sống",
+    "khongPhai": "người ở yên một chỗ suốt đời",
+    "tu": "C4, C2"
+   }
+  ],
+  "soY": [
+   "Kim vượng là nét chính, Hỏa của Ngọ Tuất là chỗ tôi luyện, Thủy của Nhâm và Thân Thìn là đường ra. Chuyện tiền xoay quanh Giáp đơn độc bị hai Canh xung."
+  ],
+  "chuong": [
+   {
+    "so": 1,
+    "k": [
+     {
+      "ma": "K1.1",
+      "chuong": 1,
+      "muc": "Riêng",
+      "loi": "Bạn quyết nhanh và thích đưa ra cách làm cụ thể, nhưng chỉ thật sự dồn sức khi có người đặt chuẩn cao để bạn vượt qua",
+      "canCu": "C3; Canh ngày gặp Đinh trong Ngọ",
+      "canh": "Trong một buổi họp nhóm, mọi người còn bàn, bạn đã mở máy phác ngay một bản kế hoạch rồi xin người phụ trách xem trước",
+      "dieuKien": "Rõ nhất khi việc có hạn chót và có người kiểm tra",
+      "viecNenLam": "Chọn môi trường có tiêu chuẩn rõ, tự đặt hạn chót nếu không có",
+      "doChac": "nói thẳng",
+      "truong": {
+       "lời": "Bạn quyết nhanh và thích đưa ra cách làm cụ thể, nhưng chỉ thật sự dồn sức khi có người đặt chuẩn cao để bạn vượt qua",
+       "căn cứ": "C3; Canh ngày gặp Đinh trong Ngọ",
+       "cảnh": "Trong một buổi họp nhóm, mọi người còn bàn, bạn đã mở máy phác ngay một bản kế hoạch rồi xin người phụ trách xem trước",
+       "điều kiện": "Rõ nhất khi việc có hạn chót và có người kiểm tra",
+       "việc nên làm": "Chọn môi trường có tiêu chuẩn rõ, tự đặt hạn chót nếu không có",
+       "độ chắc": "nói thẳng"
+      }
+     },
+     {
+      "ma": "K1.2",
+      "chuong": 1,
+      "muc": "Riêng",
+      "loi": "Bạn học nhanh nhất khi được làm thử ngay, đọc lý thuyết dài mà không có bài tập thì dễ chán và bỏ dở giữa chừng",
+      "canCu": "C1; Nhâm tháng thấu",
+      "canh": "Khi học một phần mềm mới, bạn bỏ qua sách hướng dẫn, tự làm một dự án nhỏ rồi quay lại tra những chỗ vướng",
+      "dieuKien": "Ít đúng với các môn cần ghi nhớ thuần túy",
+      "viecNenLam": "Học theo dự án, mỗi phần có một sản phẩm nhỏ",
+      "doChac": "nói kèm điều kiện",
+      "truong": {
+       "lời": "Bạn học nhanh nhất khi được làm thử ngay, đọc lý thuyết dài mà không có bài tập thì dễ chán và bỏ dở giữa chừng",
+       "căn cứ": "C1; Nhâm tháng thấu",
+       "cảnh": "Khi học một phần mềm mới, bạn bỏ qua sách hướng dẫn, tự làm một dự án nhỏ rồi quay lại tra những chỗ vướng",
+       "điều kiện": "Ít đúng với các môn cần ghi nhớ thuần túy",
+       "việc nên làm": "Học theo dự án, mỗi phần có một sản phẩm nhỏ",
+       "độ chắc": "nói kèm điều kiện"
+      }
+     },
+     {
+      "ma": "K1.3",
+      "chuong": 1,
+      "muc": "Nhóm",
+      "loi": "Lúc bị dồn ép quá mức, bạn dễ phản ứng gắt rồi mới nghĩ lại, nhất là khi người kia đụng vào phần việc bạn đã nhận",
+      "canCu": "Canh ngày, Canh giờ, Kim vượng",
+      "canh": "Khi đồng nghiệp sửa bản báo cáo của bạn mà không báo trước, bạn trả lời ngay một tin nhắn ngắn và cứng, sáng hôm sau mới gọi lại nói rõ",
+      "dieuKien": "Nhẹ đi khi đã thỏa thuận ai làm phần nào",
+      "viecNenLam": "Chờ một nhịp trước khi trả lời những tin nhắn làm mình nóng",
+      "doChac": "xu hướng",
+      "truong": {
+       "lời": "Lúc bị dồn ép quá mức, bạn dễ phản ứng gắt rồi mới nghĩ lại, nhất là khi người kia đụng vào phần việc bạn đã nhận",
+       "căn cứ": "Canh ngày, Canh giờ, Kim vượng",
+       "cảnh": "Khi đồng nghiệp sửa bản báo cáo của bạn mà không báo trước, bạn trả lời ngay một tin nhắn ngắn và cứng, sáng hôm sau mới gọi lại nói rõ",
+       "điều kiện": "Nhẹ đi khi đã thỏa thuận ai làm phần nào",
+       "việc nên làm": "Chờ một nhịp trước khi trả lời những tin nhắn làm mình nóng",
+       "độ chắc": "xu hướng"
+      }
+     }
+    ],
+    "khongDu": []
+   },
+   {
+    "so": 2,
+    "k": [
+     {
+      "ma": "K2.1",
+      "chuong": 2,
+      "muc": "Riêng",
+      "loi": "Gia đình gốc cho bạn nền tảng giấy tờ và học hành, nhưng chuyện tiền nong trong nhà thường cần bạn đứng ra phân xử khi đã lớn",
+      "canCu": "Mậu Thiên Ấn trong Tuất năm; C2",
+      "canh": "Khi anh chị em bàn chuyện sửa nhà cho cha mẹ, bạn là người lập bảng chia khoản và nhắc từng người góp đúng hạn",
+      "dieuKien": "Rõ hơn sau tuổi ba mươi",
+      "viecNenLam": "Ghi lại mọi khoản góp chung trong nhà",
+      "doChac": "nói kèm điều kiện",
+      "truong": {
+       "lời": "Gia đình gốc cho bạn nền tảng giấy tờ và học hành, nhưng chuyện tiền nong trong nhà thường cần bạn đứng ra phân xử khi đã lớn",
+       "căn cứ": "Mậu Thiên Ấn trong Tuất năm; C2",
+       "cảnh": "Khi anh chị em bàn chuyện sửa nhà cho cha mẹ, bạn là người lập bảng chia khoản và nhắc từng người góp đúng hạn",
+       "điều kiện": "Rõ hơn sau tuổi ba mươi",
+       "việc nên làm": "Ghi lại mọi khoản góp chung trong nhà",
+       "độ chắc": "nói kèm điều kiện"
+      }
+     },
+     {
+      "ma": "K2.2",
+      "chuong": 2,
+      "muc": "Riêng",
+      "loi": "Bạn bè đến với bạn vì bạn làm được việc, nhưng nhóm bạn dễ chia phe khi có chuyện lợi ích chung",
+      "canCu": "C2; Canh giờ",
+      "canh": "Một nhóm bạn rủ nhau mở quán, bạn lo phần sổ sách, đến lúc chia lãi thì phải ngồi giải thích từng con số cho mọi người",
+      "dieuKien": "Ít xảy ra với nhóm bạn không chung tiền",
+      "viecNenLam": "Tách bạn bè với chuyện chung vốn, hoặc làm hợp đồng rõ ràng",
+      "doChac": "xu hướng",
+      "truong": {
+       "lời": "Bạn bè đến với bạn vì bạn làm được việc, nhưng nhóm bạn dễ chia phe khi có chuyện lợi ích chung",
+       "căn cứ": "C2; Canh giờ",
+       "cảnh": "Một nhóm bạn rủ nhau mở quán, bạn lo phần sổ sách, đến lúc chia lãi thì phải ngồi giải thích từng con số cho mọi người",
+       "điều kiện": "Ít xảy ra với nhóm bạn không chung tiền",
+       "việc nên làm": "Tách bạn bè với chuyện chung vốn, hoặc làm hợp đồng rõ ràng",
+       "độ chắc": "xu hướng"
+      }
+     }
+    ],
+    "khongDu": []
+   },
+   {
+    "so": 3,
+    "k": [
+     {
+      "ma": "K3.1",
+      "chuong": 3,
+      "muc": "Riêng",
+      "loi": "Bạn tạo giá trị chủ yếu bằng sản phẩm cụ thể do mình làm ra, hợp các việc như lập kế hoạch, viết nội dung hay giải pháp kỹ thuật",
+      "canCu": "C1; Nhâm tháng; Thân Thìn củng hợp",
+      "canh": "Ở chỗ làm, bạn được giao viết lại quy trình cho cả phòng và tự làm luôn bộ biểu mẫu đi kèm",
+      "dieuKien": "Cần có người duyệt và đặt chuẩn",
+      "viecNenLam": "Giữ một danh mục sản phẩm đã làm để thương lượng vị trí",
+      "doChac": "nói thẳng",
+      "truong": {
+       "lời": "Bạn tạo giá trị chủ yếu bằng sản phẩm cụ thể do mình làm ra, hợp các việc như lập kế hoạch, viết nội dung hay giải pháp kỹ thuật",
+       "căn cứ": "C1; Nhâm tháng; Thân Thìn củng hợp",
+       "cảnh": "Ở chỗ làm, bạn được giao viết lại quy trình cho cả phòng và tự làm luôn bộ biểu mẫu đi kèm",
+       "điều kiện": "Cần có người duyệt và đặt chuẩn",
+       "việc nên làm": "Giữ một danh mục sản phẩm đã làm để thương lượng vị trí",
+       "độ chắc": "nói thẳng"
+      }
+     },
+     {
+      "ma": "K3.2",
+      "chuong": 3,
+      "muc": "Riêng",
+      "loi": "Môi trường hợp nhất là nhóm nhỏ có người dẫn dắt khó tính, còn nơi việc mơ hồ không ai chịu trách nhiệm thì bạn nhanh nản",
+      "canCu": "C3; Đinh trong Ngọ, Tuất",
+      "canh": "Khi chuyển sang một công ty không có ai duyệt việc, sau vài tháng bạn tự tìm một người cố vấn bên ngoài để có người góp ý",
+      "dieuKien": "Nói về cách làm việc, không nói về ngành",
+      "viecNenLam": "Hỏi rõ ai duyệt việc trước khi nhận một vị trí mới",
+      "doChac": "nói kèm điều kiện",
+      "truong": {
+       "lời": "Môi trường hợp nhất là nhóm nhỏ có người dẫn dắt khó tính, còn nơi việc mơ hồ không ai chịu trách nhiệm thì bạn nhanh nản",
+       "căn cứ": "C3; Đinh trong Ngọ, Tuất",
+       "cảnh": "Khi chuyển sang một công ty không có ai duyệt việc, sau vài tháng bạn tự tìm một người cố vấn bên ngoài để có người góp ý",
+       "điều kiện": "Nói về cách làm việc, không nói về ngành",
+       "việc nên làm": "Hỏi rõ ai duyệt việc trước khi nhận một vị trí mới",
+       "độ chắc": "nói kèm điều kiện"
+      }
+     },
+     {
+      "ma": "K3.3",
+      "chuong": 3,
+      "muc": "Nhóm",
+      "loi": "Đại vận Mậu Thìn từ năm 2026 mang thêm Thổ và Thìn xung Tuất, nên những năm đầu dễ đổi chỗ làm hoặc đổi vai trong cùng chỗ",
+      "canCu": "đại vận Mậu Thìn; Tuất xung Thìn",
+      "canh": "Trong năm đầu của đại vận, bạn được đề nghị chuyển sang một nhóm mới cần người dựng lại cách làm từ đầu",
+      "dieuKien": "Mạnh nhất các năm có Thìn, Tuất",
+      "viecNenLam": "Chọn thay đổi có lộ trình học thêm rõ ràng",
+      "moc": "2026–2028",
+      "doChac": "xu hướng",
+      "truong": {
+       "lời": "Đại vận Mậu Thìn từ năm 2026 mang thêm Thổ và Thìn xung Tuất, nên những năm đầu dễ đổi chỗ làm hoặc đổi vai trong cùng chỗ",
+       "căn cứ": "đại vận Mậu Thìn; Tuất xung Thìn",
+       "cảnh": "Trong năm đầu của đại vận, bạn được đề nghị chuyển sang một nhóm mới cần người dựng lại cách làm từ đầu",
+       "điều kiện": "Mạnh nhất các năm có Thìn, Tuất",
+       "việc nên làm": "Chọn thay đổi có lộ trình học thêm rõ ràng",
+       "mốc": "2026–2028",
+       "độ chắc": "xu hướng"
+      }
+     }
+    ],
+    "khongDu": [],
+    "d3": {
+     "trục": "Thực Thần sinh Tài, có Quan làm khuôn",
+     "môi trường hợp": "nhóm nhỏ có chuẩn cao, có người kiểm tra",
+     "môi trường khó": "nơi việc mơ hồ, không ai chịu trách nhiệm",
+     "sản phẩm": "kế hoạch, nội dung, giải pháp kỹ thuật",
+     "không gian": "văn phòng có chỗ làm riêng, có lúc đi gặp khách",
+     "nhịp": "dự án có hạn chót rõ",
+     "quan hệ": "làm cùng một người dẫn dắt khó tính",
+     "tự chủ": "tự chủ cách làm, chịu kiểm tra kết quả",
+     "hình thức": "làm thuê ở vị trí chuyên môn, về sau nhận thêm dự án riêng"
+    }
+   },
+   {
+    "so": 4,
+    "k": [
+     {
+      "ma": "K4.1",
+      "chuong": 4,
+      "muc": "Riêng",
+      "loi": "Thu nhập của bạn đến từ sản phẩm mình làm ra, nhưng tiền làm được và tiền giữ lại thường chênh nhau vì hay phải chia cho người cùng làm",
+      "canCu": "C2; Giáp xung Canh",
+      "canh": "Một dự án làm thêm thành công, bạn chia phần cho hai người bạn giúp việc rồi mới thấy phần mình giữ lại ít hơn dự tính",
+      "dieuKien": "Ít hơn khi làm một mình hoặc có hợp đồng",
+      "viecNenLam": "Thỏa thuận tỷ lệ chia trước khi bắt đầu",
+      "doChac": "nói thẳng",
+      "truong": {
+       "lời": "Thu nhập của bạn đến từ sản phẩm mình làm ra, nhưng tiền làm được và tiền giữ lại thường chênh nhau vì hay phải chia cho người cùng làm",
+       "căn cứ": "C2; Giáp xung Canh",
+       "cảnh": "Một dự án làm thêm thành công, bạn chia phần cho hai người bạn giúp việc rồi mới thấy phần mình giữ lại ít hơn dự tính",
+       "điều kiện": "Ít hơn khi làm một mình hoặc có hợp đồng",
+       "việc nên làm": "Thỏa thuận tỷ lệ chia trước khi bắt đầu",
+       "độ chắc": "nói thẳng"
+      }
+     },
+     {
+      "ma": "K4.2",
+      "chuong": 4,
+      "muc": "Riêng",
+      "loi": "Bạn giữ tiền tốt nhất khi tiền được khóa vào một mục tiêu cụ thể, còn để trong tài khoản chung thì dễ tiêu hoặc dễ cho mượn",
+      "canCu": "Kim vượng, Tài đơn độc; C2",
+      "canh": "Bạn lập một tài khoản riêng cho tiền mua nhà và đặt lệnh chuyển tự động mỗi tháng ngay khi nhận lương",
+      "dieuKien": "Đúng cho tiền tích lũy dài hạn",
+      "viecNenLam": "Tách tài khoản theo mục tiêu",
+      "doChac": "nói kèm điều kiện",
+      "truong": {
+       "lời": "Bạn giữ tiền tốt nhất khi tiền được khóa vào một mục tiêu cụ thể, còn để trong tài khoản chung thì dễ tiêu hoặc dễ cho mượn",
+       "căn cứ": "Kim vượng, Tài đơn độc; C2",
+       "cảnh": "Bạn lập một tài khoản riêng cho tiền mua nhà và đặt lệnh chuyển tự động mỗi tháng ngay khi nhận lương",
+       "điều kiện": "Đúng cho tiền tích lũy dài hạn",
+       "việc nên làm": "Tách tài khoản theo mục tiêu",
+       "độ chắc": "nói kèm điều kiện"
+      }
+     }
+    ],
+    "khongDu": []
+   },
+   {
+    "so": 5,
+    "k": [
+     {
+      "ma": "K5.1",
+      "chuong": 5,
+      "muc": "Riêng",
+      "loi": "Trong tình cảm bạn cần một người có chuẩn mực rõ và dám nói thẳng, người quá chiều bạn thì bạn nhanh chán",
+      "canCu": "Đinh Chính Quan trong Ngọ ngày; C3",
+      "canh": "Bạn quý người nhắc bạn sửa một bản trình bày trước buổi gặp khách hơn là người chỉ khen cho vui",
+      "dieuKien": "Rõ hơn sau tuổi ba mươi",
+      "viecNenLam": "Nói rõ điều mình cần ngay từ đầu",
+      "doChac": "nói kèm điều kiện",
+      "truong": {
+       "lời": "Trong tình cảm bạn cần một người có chuẩn mực rõ và dám nói thẳng, người quá chiều bạn thì bạn nhanh chán",
+       "căn cứ": "Đinh Chính Quan trong Ngọ ngày; C3",
+       "cảnh": "Bạn quý người nhắc bạn sửa một bản trình bày trước buổi gặp khách hơn là người chỉ khen cho vui",
+       "điều kiện": "Rõ hơn sau tuổi ba mươi",
+       "việc nên làm": "Nói rõ điều mình cần ngay từ đầu",
+       "độ chắc": "nói kèm điều kiện"
+      }
+     },
+     {
+      "ma": "K5.2",
+      "chuong": 5,
+      "muc": "Nhóm",
+      "loi": "Những năm 2026 đến 2028 có Hỏa của năm chạm cung phu, là khoảng dễ có mối quan hệ nghiêm túc hoặc bàn chuyện lâu dài",
+      "canCu": "lưu niên Bính Ngọ, Đinh Mùi; Ngọ ngày",
+      "canh": "Một người quen cũ gặp lại trong dịp làm việc chung và hai người bắt đầu nói chuyện về kế hoạch sống",
+      "dieuKien": "Chỉ là khoảng thuận, không phải mốc chắc chắn",
+      "viecNenLam": "Dành thời gian cho những mối quen biết qua công việc",
+      "moc": "2026–2028",
+      "doChac": "xu hướng",
+      "truong": {
+       "lời": "Những năm 2026 đến 2028 có Hỏa của năm chạm cung phu, là khoảng dễ có mối quan hệ nghiêm túc hoặc bàn chuyện lâu dài",
+       "căn cứ": "lưu niên Bính Ngọ, Đinh Mùi; Ngọ ngày",
+       "cảnh": "Một người quen cũ gặp lại trong dịp làm việc chung và hai người bắt đầu nói chuyện về kế hoạch sống",
+       "điều kiện": "Chỉ là khoảng thuận, không phải mốc chắc chắn",
+       "việc nên làm": "Dành thời gian cho những mối quen biết qua công việc",
+       "mốc": "2026–2028",
+       "độ chắc": "xu hướng"
+      }
+     }
+    ],
+    "khongDu": [],
+    "t5": {
+     "khoảng năm": "2026–2028",
+     "chữ người yêu": "Đinh Hỏa trong Ngọ",
+     "vận": "Mậu Thìn",
+     "căn cứ": "Ngọ ngày là cung phu, Đinh Chính Quan; lưu niên Bính Ngọ, Đinh Mùi"
+    }
+   },
+   {
+    "so": 6,
+    "k": [
+     {
+      "ma": "K6.1",
+      "chuong": 6,
+      "muc": "Riêng",
+      "loi": "Bạn dạy con bằng việc làm mẫu và giao việc cụ thể hơn là bằng lời khuyên dài",
+      "canCu": "C1; Nhâm Thực Thần",
+      "canh": "Khi con muốn có tiền tiêu vặt, bạn đặt ra vài việc nhà có giá rõ ràng và cùng con ghi sổ cuối tuần",
+      "dieuKien": "Nói về cách nuôi dạy, không nói số con",
+      "viecNenLam": "Giao việc nhỏ có kết quả nhìn thấy được",
+      "doChac": "nói kèm điều kiện",
+      "truong": {
+       "lời": "Bạn dạy con bằng việc làm mẫu và giao việc cụ thể hơn là bằng lời khuyên dài",
+       "căn cứ": "C1; Nhâm Thực Thần",
+       "cảnh": "Khi con muốn có tiền tiêu vặt, bạn đặt ra vài việc nhà có giá rõ ràng và cùng con ghi sổ cuối tuần",
+       "điều kiện": "Nói về cách nuôi dạy, không nói số con",
+       "việc nên làm": "Giao việc nhỏ có kết quả nhìn thấy được",
+       "độ chắc": "nói kèm điều kiện"
+      }
+     },
+     {
+      "ma": "K6.2",
+      "chuong": 6,
+      "muc": "Nhóm",
+      "loi": "Về sau bạn vẫn thích có việc riêng để làm, hậu vận yên hơn khi đã tách bạch xong chuyện tiền chung",
+      "canCu": "C2; Thìn giờ là trụ con cái và hậu vận",
+      "canh": "Khi đã nghỉ việc chính, bạn nhận làm cố vấn vài buổi mỗi tuần và giữ một khoản riêng không chung với ai",
+      "dieuKien": "Nhẹ đi nếu đã giải quyết các khoản góp chung từ sớm",
+      "viecNenLam": "Dọn dẹp các khoản chung vốn trước tuổi năm mươi",
+      "doChac": "xu hướng",
+      "truong": {
+       "lời": "Về sau bạn vẫn thích có việc riêng để làm, hậu vận yên hơn khi đã tách bạch xong chuyện tiền chung",
+       "căn cứ": "C2; Thìn giờ là trụ con cái và hậu vận",
+       "cảnh": "Khi đã nghỉ việc chính, bạn nhận làm cố vấn vài buổi mỗi tuần và giữ một khoản riêng không chung với ai",
+       "điều kiện": "Nhẹ đi nếu đã giải quyết các khoản góp chung từ sớm",
+       "việc nên làm": "Dọn dẹp các khoản chung vốn trước tuổi năm mươi",
+       "độ chắc": "xu hướng"
+      }
+     }
+    ],
+    "khongDu": [
+     "số con và giới tính của con."
+    ]
+   },
+   {
+    "so": 7,
+    "k": [
+     {
+      "ma": "K7.1",
+      "chuong": 7,
+      "muc": "Riêng",
+      "loi": "Phần cơ thể cần để ý nhất là đường hô hấp và da, nhất là lúc chuyển mùa sang thu khô",
+      "canCu": "Kim vượng; Thân tháng",
+      "canh": "Mỗi khi trời chuyển hanh khô, bạn hay bị khô họng và phải đổi sang uống nước ấm trong phòng máy lạnh",
+      "dieuKien": "Đây là xu hướng theo ngũ hành, không thay cho khám bệnh",
+      "viecNenLam": "Giữ ẩm phòng ngủ, đi khám khi ho kéo dài",
+      "doChac": "xu hướng",
+      "truong": {
+       "lời": "Phần cơ thể cần để ý nhất là đường hô hấp và da, nhất là lúc chuyển mùa sang thu khô",
+       "căn cứ": "Kim vượng; Thân tháng",
+       "cảnh": "Mỗi khi trời chuyển hanh khô, bạn hay bị khô họng và phải đổi sang uống nước ấm trong phòng máy lạnh",
+       "điều kiện": "Đây là xu hướng theo ngũ hành, không thay cho khám bệnh",
+       "việc nên làm": "Giữ ẩm phòng ngủ, đi khám khi ho kéo dài",
+       "độ chắc": "xu hướng"
+      }
+     },
+     {
+      "ma": "K7.2",
+      "chuong": 7,
+      "muc": "Nhóm",
+      "loi": "Lúc căng việc kéo dài, bạn dễ làm quá sức rồi mệt dồn một lần, nên cần nhịp nghỉ cố định",
+      "canCu": "C3; Canh ngày, Canh giờ",
+      "canh": "Sau một đợt chạy dự án ba tuần liền, bạn ngủ bù cả cuối tuần mà vẫn thấy mỏi",
+      "dieuKien": "Rõ hơn khi việc có hạn chót dày",
+      "viecNenLam": "Chặn sẵn ngày nghỉ sau mỗi đợt dự án",
+      "doChac": "xu hướng",
+      "truong": {
+       "lời": "Lúc căng việc kéo dài, bạn dễ làm quá sức rồi mệt dồn một lần, nên cần nhịp nghỉ cố định",
+       "căn cứ": "C3; Canh ngày, Canh giờ",
+       "cảnh": "Sau một đợt chạy dự án ba tuần liền, bạn ngủ bù cả cuối tuần mà vẫn thấy mỏi",
+       "điều kiện": "Rõ hơn khi việc có hạn chót dày",
+       "việc nên làm": "Chặn sẵn ngày nghỉ sau mỗi đợt dự án",
+       "độ chắc": "xu hướng"
+      }
+     }
+    ],
+    "khongDu": [],
+    "h7": {
+     "hướng chính": "Kim quá vượng, cần Hỏa và Thủy điều hòa",
+     "hệ": "hô hấp, da, đại tràng",
+     "thiên lệch": "Kim"
+    }
+   },
+   {
+    "so": 8,
+    "k": [
+     {
+      "ma": "K8.1",
+      "chuong": 8,
+      "muc": "Riêng",
+      "loi": "Nơi ở của bạn hay đổi theo từng chặng đời, và mỗi lần đổi thường đi kèm một lần sắp xếp lại việc làm",
+      "canCu": "C4; Tuất xung Thìn; phản ngâm",
+      "canh": "Năm đổi chỗ làm cũng là năm bạn chuyển nhà sang gần chỗ mới và bán bớt đồ cũ",
+      "dieuKien": "Mạnh nhất các năm có Thìn, Tuất",
+      "viecNenLam": "Chọn chỗ ở thuê linh hoạt trong các năm Thìn, Tuất",
+      "doChac": "nói kèm điều kiện",
+      "truong": {
+       "lời": "Nơi ở của bạn hay đổi theo từng chặng đời, và mỗi lần đổi thường đi kèm một lần sắp xếp lại việc làm",
+       "căn cứ": "C4; Tuất xung Thìn; phản ngâm",
+       "cảnh": "Năm đổi chỗ làm cũng là năm bạn chuyển nhà sang gần chỗ mới và bán bớt đồ cũ",
+       "điều kiện": "Mạnh nhất các năm có Thìn, Tuất",
+       "việc nên làm": "Chọn chỗ ở thuê linh hoạt trong các năm Thìn, Tuất",
+       "độ chắc": "nói kèm điều kiện"
+      }
+     },
+     {
+      "ma": "K8.2",
+      "chuong": 8,
+      "muc": "Nhóm",
+      "loi": "Bạn hợp nhà sáng, thoáng và có chỗ làm việc riêng hơn là nhà rộng mà tối",
+      "canCu": "hỉ Hỏa, Mộc; Kim vượng",
+      "canh": "Khi đi xem nhà, bạn chọn căn nhỏ hơn nhưng có ban công hướng nắng và một góc đặt bàn làm việc",
+      "dieuKien": "Là sở thích theo ngũ hành, không phải phong thủy",
+      "viecNenLam": "Ưu tiên ánh sáng và chỗ làm việc khi chọn nhà",
+      "doChac": "xu hướng",
+      "truong": {
+       "lời": "Bạn hợp nhà sáng, thoáng và có chỗ làm việc riêng hơn là nhà rộng mà tối",
+       "căn cứ": "hỉ Hỏa, Mộc; Kim vượng",
+       "cảnh": "Khi đi xem nhà, bạn chọn căn nhỏ hơn nhưng có ban công hướng nắng và một góc đặt bàn làm việc",
+       "điều kiện": "Là sở thích theo ngũ hành, không phải phong thủy",
+       "việc nên làm": "Ưu tiên ánh sáng và chỗ làm việc khi chọn nhà",
+       "độ chắc": "xu hướng"
+      }
+     }
+    ],
+    "khongDu": [
+     "thành phố hay quốc gia sẽ sống lâu dài."
+    ]
+   },
+   {
+    "so": 9,
+    "k": [
+     {
+      "ma": "K9.1",
+      "chuong": 9,
+      "muc": "Riêng",
+      "loi": "Với giấy tờ và trách nhiệm, bạn làm đến nơi đến chốn, nhưng cần ghi lại mọi thỏa thuận vì hay gặp chuyện người khác nhớ khác",
+      "canCu": "C2; Đinh Chính Quan",
+      "canh": "Bạn gửi lại một email tóm tắt sau mỗi cuộc gọi bàn việc, và lần sau có tranh cãi thì email ấy là bằng chứng",
+      "dieuKien": "Rõ nhất ở việc chung vốn, chung dự án",
+      "viecNenLam": "Viết lại thỏa thuận bằng chữ sau mỗi lần bàn",
+      "doChac": "nói thẳng",
+      "truong": {
+       "lời": "Với giấy tờ và trách nhiệm, bạn làm đến nơi đến chốn, nhưng cần ghi lại mọi thỏa thuận vì hay gặp chuyện người khác nhớ khác",
+       "căn cứ": "C2; Đinh Chính Quan",
+       "cảnh": "Bạn gửi lại một email tóm tắt sau mỗi cuộc gọi bàn việc, và lần sau có tranh cãi thì email ấy là bằng chứng",
+       "điều kiện": "Rõ nhất ở việc chung vốn, chung dự án",
+       "việc nên làm": "Viết lại thỏa thuận bằng chữ sau mỗi lần bàn",
+       "độ chắc": "nói thẳng"
+      }
+     },
+     {
+      "ma": "K9.2",
+      "chuong": 9,
+      "muc": "Nhóm",
+      "loi": "Nguyên tắc giữ cho bạn ổn định là tách rõ phần của mình với phần của người khác, cả trong tiền lẫn trong việc",
+      "canCu": "C2; NC",
+      "canh": "Bạn đề nghị nhóm chia việc theo bảng có tên từng người thay vì làm chung một tài liệu không ai chịu trách nhiệm",
+      "dieuKien": "Không có",
+      "viecNenLam": "Giữ bảng phân công cho mọi việc chung",
+      "doChac": "nói thẳng",
+      "truong": {
+       "lời": "Nguyên tắc giữ cho bạn ổn định là tách rõ phần của mình với phần của người khác, cả trong tiền lẫn trong việc",
+       "căn cứ": "C2; NC",
+       "cảnh": "Bạn đề nghị nhóm chia việc theo bảng có tên từng người thay vì làm chung một tài liệu không ai chịu trách nhiệm",
+       "điều kiện": "Không có",
+       "việc nên làm": "Giữ bảng phân công cho mọi việc chung",
+       "độ chắc": "nói thẳng"
+      }
+     }
+    ],
+    "khongDu": []
+   }
+  ],
+  "nam": [
+   {
+    "nam": 2026,
+    "chuDe": "năm Hỏa mạnh chạm cung phu và khuôn khổ công việc, dễ nhận trách nhiệm mới",
+    "cuaSo": [
+     {
+      "tu": "05/05",
+      "den": "05/06",
+      "y": "Tỵ tháng thêm Hỏa, dễ có đề nghị công việc"
+     },
+     {
+      "tu": "05/06",
+      "den": "07/07",
+      "y": "Ngọ tự hình, để ý va chạm lời nói"
+     },
+     {
+      "tu": "08/10",
+      "den": "07/11",
+      "y": "Tuất tháng chạm Thìn, chuyện nhà cửa"
+     }
+    ],
+    "viecNenLam": "Nhận việc mới có người dẫn dắt rõ, ghi lại thỏa thuận"
+   },
+   {
+    "nam": 2027,
+    "chuDe": "năm Đinh Mùi, Quan lộ rõ, hợp để ổn định vai trò và quan hệ",
+    "cuaSo": [
+     {
+      "tu": "06/06",
+      "den": "07/07",
+      "y": "Ngọ tháng, quan hệ nghiêm túc hơn"
+     },
+     {
+      "tu": "07/07",
+      "den": "08/08",
+      "y": "Mùi hợp Ngọ, dễ chốt kế hoạch chung"
+     }
+    ],
+    "viecNenLam": "Chốt các kế hoạch dài hạn đã bàn"
+   },
+   {
+    "nam": 2028,
+    "chuDe": "năm Mậu Thân thêm Kim Thổ, tiền dễ bị chia, cần giữ phần riêng",
+    "cuaSo": [
+     {
+      "tu": "07/08",
+      "den": "07/09",
+      "y": "Thân tháng, Kim dồn, để ý chi tiêu chung"
+     },
+     {
+      "tu": "06/12",
+      "den": "05/01",
+      "y": "Tý tháng hợp Thân Thìn thành Thủy, có ý tưởng làm thêm"
+     }
+    ],
+    "viecNenLam": "Tách tài khoản riêng trước khi góp vốn"
+   },
+   {
+    "nam": 2029,
+    "chuDe": "năm Kỷ Dậu, Kim Thổ tiếp tục dày, hợp học thêm và củng cố chuyên môn",
+    "cuaSo": [
+     {
+      "tu": "05/03",
+      "den": "04/04",
+      "y": "Mão tháng đưa Mộc về, tiền làm thêm vào"
+     },
+     {
+      "tu": "07/09",
+      "den": "08/10",
+      "y": "Dậu tháng, nhiều việc dồn, giữ nhịp nghỉ"
+     }
+    ],
+    "viecNenLam": "Đăng ký một khóa học có chứng chỉ"
+   },
+   {
+    "nam": 2030,
+    "chuDe": "năm Canh Tuất, Tuất xung Thìn lần nữa, dễ đổi chỗ ở hoặc sửa nhà",
+    "cuaSo": [
+     {
+      "tu": "05/04",
+      "den": "05/05",
+      "y": "Thìn tháng xung Tuất năm, chuyện nhà cửa"
+     },
+     {
+      "tu": "08/10",
+      "den": "07/11",
+      "y": "Tuất tháng, việc cũ quay lại"
+     }
+    ],
+    "viecNenLam": "Lên kế hoạch sửa nhà hoặc chuyển nhà từ đầu năm"
+   }
+  ],
+  "thieu": [
+   "Kết luận chưa có trường lý giải \"ly:\" (giao diện dùng trường \"căn cứ\").",
+   "Phiếu chưa ghi đoạn nào của bài viết từ kết luận nào (giao diện để ô căn cứ ở cuối mỗi chương).",
+   "Chưa có khối \"Bộ máy lá số\" (Nền, Nút thắt thiên can, Trục địa chi); giao diện dùng dòng NỀN và các dòng C."
+  ],
+  "dv": "Đại vận hiện tại Mậu Thìn (2026–2036): thêm Thổ, Thìn xung Tuất, mở cả Hỏa khố và Thủy khố"
+ },
+ "bai": {
+  "tieuDe": "LUẬN BÁT TỰ TỔNG QUAN",
+  "mo": [
+   {
+    "ten": "Dữ kiện đã khóa",
+    "khoi": [
+     {
+      "kieu": "bang",
+      "dau": [
+       "Mục",
+       "Giá trị"
+      ],
+      "hang": [
+       [
+        "Lá số",
+        "Lá số giả, nữ, 12/08/1994 07:20, giờ Việt Nam"
+       ],
+       [
+        "Tứ trụ",
+        "Giáp Tuất · Nhâm Thân · Canh Ngọ · Canh Thìn"
+       ],
+       [
+        "Nhật chủ",
+        "Canh Kim, sinh tháng Thân, thân cường"
+       ],
+       [
+        "Cách",
+        "Lộc Kiếp (LK-3), dụng Hỏa, hỉ Mộc và Thủy, kỵ Kim và Thổ"
+       ],
+       [
+        "Đại vận hiện tại",
+        "Mậu Thìn, từ 01/2026 đến 01/2036"
+       ],
+       [
+        "Ghi chú",
+        "Bài mẫu viết tay để dựng giao diện, không phải bài của skill R12"
+       ]
+      ]
+     }
+    ],
+    "con": []
+   },
+   {
+    "ten": "Tóm tắt tổng quan",
+    "khoi": [
+     {
+      "kieu": "doan",
+      "text": "Bạn là người làm việc bằng sản phẩm cụ thể: nghĩ ra là muốn bắt tay vào làm, và làm tốt nhất khi có người đặt chuẩn cao. Sức của bạn đến từ chỗ Kim rất vượng ở tháng Thân, còn đường ra là Thủy của Nhâm và cặp Thân Thìn."
+     },
+     {
+      "kieu": "doan",
+      "text": "Chỗ cần để ý nhất là tiền: cơ hội và tiền thường đến cùng lúc với người muốn chia phần, nên tách bạch rõ ràng là nguyên tắc giữ cho bạn ổn định. Mười năm từ 2026 là chặng nhiều thay đổi về chỗ làm và chỗ ở."
+     }
+    ],
+    "con": []
+   }
+  ],
+  "chuong": [
+   {
+    "so": 1,
+    "ten": "Bản thể, tính cách và con đường học tập",
+    "khoi": [],
+    "muc": [
+     {
+      "ten": "Tính cách, cách ra quyết định và phản ứng khi gặp áp lực",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Bạn quyết nhanh và hay đưa ra cách làm cụ thể trước khi người khác kịp hỏi. Nhưng bạn chỉ thật sự dồn sức khi có người đặt chuẩn cao, có hạn chót và có người kiểm tra; khi không có những thứ đó, bạn dễ làm qua loa rồi tự trách mình."
+       },
+       {
+        "kieu": "doan",
+        "text": "Lúc bị dồn ép quá mức, bạn dễ phản ứng gắt rồi mới nghĩ lại, nhất là khi người khác đụng vào phần việc bạn đã nhận. Chờ một nhịp trước khi trả lời là thói quen nhỏ nhưng giúp bạn đỡ nhiều chuyện."
+       }
+      ],
+      "con": []
+     },
+     {
+      "ten": "Học tập, thi cử và cách sử dụng kiến thức",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Bạn học nhanh nhất khi được làm thử ngay. Đọc lý thuyết dài mà không có bài tập thì dễ chán; học theo dự án, mỗi phần có một sản phẩm nhỏ, là cách hợp với bạn."
+       }
+      ],
+      "con": []
+     }
+    ]
+   },
+   {
+    "so": 2,
+    "ten": "Gia đình, cha mẹ và các mối quan hệ xã hội",
+    "khoi": [],
+    "muc": [
+     {
+      "ten": "Gia đình, sự hỗ trợ từ cha mẹ và vai trò của bạn theo thời gian",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Gia đình gốc cho bạn nền tảng học hành và giấy tờ. Lớn lên, bạn thường là người lập bảng và nhắc mọi người khi trong nhà có khoản cần góp chung."
+       }
+      ],
+      "con": []
+     },
+     {
+      "ten": "Bạn bè, đồng nghiệp, cộng sự và người nâng đỡ",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Bạn bè đến với bạn vì bạn làm được việc. Nhóm dễ chia phe khi có lợi ích chung, nên chuyện chung vốn với bạn bè cần hợp đồng rõ ràng ngay từ đầu."
+       }
+      ],
+      "con": []
+     }
+    ]
+   },
+   {
+    "so": 3,
+    "ten": "Sự nghiệp, vị thế và cách tạo ra giá trị",
+    "khoi": [],
+    "muc": [
+     {
+      "ten": "Cách tạo ra giá trị và hướng công việc phù hợp",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Bạn tạo giá trị bằng sản phẩm do chính mình làm ra: kế hoạch, nội dung, quy trình, giải pháp kỹ thuật. Giữ một danh mục những gì đã làm là cách tốt nhất để thương lượng vị trí."
+       }
+      ],
+      "con": []
+     },
+     {
+      "ten": "Môi trường làm việc, quyền hạn thực tế và những điểm vướng",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Môi trường hợp nhất là nhóm nhỏ có người dẫn dắt khó tính. Nơi việc mơ hồ, không ai chịu trách nhiệm thì bạn nhanh nản; trước khi nhận việc, hãy hỏi rõ ai là người duyệt."
+       }
+      ],
+      "con": []
+     },
+     {
+      "ten": "Những bước chuyển trong sự nghiệp theo đại vận",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Đại vận Mậu Thìn từ năm 2026 mang thêm Thổ và làm Thìn xung Tuất, nên những năm đầu dễ đổi chỗ làm hoặc đổi vai trong cùng chỗ. Chọn thay đổi nào có lộ trình học thêm rõ ràng."
+       }
+      ],
+      "con": []
+     }
+    ]
+   },
+   {
+    "so": 4,
+    "ten": "Tài chính, thu nhập và tích lũy",
+    "khoi": [],
+    "muc": [
+     {
+      "ten": "Nguồn thu nhập và mức chênh lệch giữa tiền làm ra với tiền giữ lại",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Thu nhập đến từ sản phẩm bạn làm ra, nhưng tiền làm được và tiền giữ lại thường chênh nhau vì hay phải chia cho người cùng làm. Thỏa thuận tỷ lệ trước khi bắt đầu là đủ để thu hẹp khoảng chênh ấy."
+       }
+      ],
+      "con": []
+     },
+     {
+      "ten": "Những khoản dễ hao hụt và nguyên tắc giữ tiền",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Tiền để trong tài khoản chung dễ tiêu hoặc dễ cho mượn. Bạn giữ tiền tốt nhất khi tiền được khóa vào một mục tiêu cụ thể, chuyển tự động ngay khi nhận lương."
+       }
+      ],
+      "con": []
+     }
+    ]
+   },
+   {
+    "so": 5,
+    "ten": "Tình cảm, bạn đời và gia đình riêng",
+    "khoi": [],
+    "muc": [
+     {
+      "ten": "Đời sống tình cảm, cách yêu và lựa chọn sống độc thân",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Bạn cần một người có chuẩn mực rõ và dám nói thẳng; người quá chiều bạn thì bạn nhanh chán. Những năm 2026 đến 2028 là khoảng thuận để có một mối quan hệ nghiêm túc, thường bắt đầu từ những quen biết qua công việc."
+       }
+      ],
+      "con": []
+     },
+     {
+      "ten": "Đời sống chung lâu dài với bạn đời",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Hai người hợp nhau khi mỗi người có phần việc riêng rõ ràng. Chuyện tiền chung nên có quy ước từ đầu để tránh hiểu lầm."
+       }
+      ],
+      "con": []
+     }
+    ]
+   },
+   {
+    "so": 6,
+    "ten": "Con cái, thế hệ sau và hậu vận",
+    "khoi": [],
+    "muc": [
+     {
+      "ten": "Con cái và mối quan hệ với thế hệ sau",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Bạn dạy con bằng việc làm mẫu và giao việc cụ thể hơn là bằng lời khuyên dài."
+       }
+      ],
+      "con": []
+     },
+     {
+      "ten": "Hậu vận và hai mặt của tuổi trung niên, cao niên",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Về sau bạn vẫn thích có việc riêng để làm. Hậu vận yên hơn khi đã dọn xong các khoản chung vốn từ sớm."
+       }
+      ],
+      "con": []
+     }
+    ]
+   },
+   {
+    "so": 7,
+    "ten": "Sức khỏe",
+    "khoi": [
+     {
+      "kieu": "doan",
+      "text": "Kim quá vượng nên phần cơ thể cần để ý là đường hô hấp và da, nhất là lúc trời chuyển hanh khô. Lúc căng việc kéo dài, bạn dễ làm quá sức rồi mệt dồn một lần; chặn sẵn ngày nghỉ sau mỗi đợt dự án."
+     },
+     {
+      "kieu": "doan",
+      "text": "Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ."
+     }
+    ],
+    "muc": []
+   },
+   {
+    "so": 8,
+    "ten": "Di chuyển, nơi ở và tài sản cư trú",
+    "khoi": [
+     {
+      "kieu": "doan",
+      "text": "Nơi ở của bạn hay đổi theo từng chặng đời, và mỗi lần đổi thường đi kèm một lần sắp xếp lại việc làm. Các năm có Thìn, Tuất là lúc chuyện nhà cửa dễ động nhất. Bạn hợp nhà sáng, thoáng, có chỗ làm việc riêng."
+     }
+    ],
+    "muc": []
+   },
+   {
+    "so": 9,
+    "ten": "Nguyên tắc làm việc, giấy tờ và trách nhiệm",
+    "khoi": [
+     {
+      "kieu": "doan",
+      "text": "Bạn làm đến nơi đến chốn, nhưng cần ghi lại mọi thỏa thuận bằng chữ, vì hay gặp chuyện người khác nhớ khác. Nguyên tắc giữ cho bạn ổn định là tách rõ phần của mình với phần của người khác, cả trong tiền lẫn trong việc."
+     }
+    ],
+    "muc": []
+   },
+   {
+    "so": 10,
+    "ten": "Đại vận, lưu niên và tổng kết",
+    "khoi": [],
+    "muc": [
+     {
+      "ten": "Bảng tóm tắt các đại vận",
+      "khoi": [
+       {
+        "kieu": "bang",
+        "dau": [
+         "Đại vận",
+         "Tuổi",
+         "Thời gian",
+         "Ý chính"
+        ],
+        "hang": [
+         [
+          "Tân Mùi",
+          "1–11",
+          "1996–2006",
+          "Tuổi nhỏ, nền nếp gia đình"
+         ],
+         [
+          "Canh Ngọ",
+          "11–21",
+          "2006–2016",
+          "Học hành có áp lực, sớm tự lập"
+         ],
+         [
+          "Kỷ Tỵ",
+          "21–31",
+          "2016–2026",
+          "Vào nghề, học qua việc thật"
+         ],
+         [
+          "Mậu Thìn",
+          "31–41",
+          "2026–2036",
+          "Đổi chỗ làm, chỗ ở; dựng nền tài chính"
+         ],
+         [
+          "Đinh Mão",
+          "41–51",
+          "2036–2046",
+          "Hỏa Mộc về, vai trò dẫn dắt rõ"
+         ],
+         [
+          "Bính Dần",
+          "51–61",
+          "2046–2056",
+          "Thuận cho việc riêng"
+         ],
+         [
+          "Ất Sửu",
+          "61–71",
+          "2056–2066",
+          "Thu về, giữ của"
+         ],
+         [
+          "Giáp Tý",
+          "71–81",
+          "2066–2076",
+          "Tài và Thủy, sống nhẹ nhàng"
+         ],
+         [
+          "Quý Hợi",
+          "81–91",
+          "2076–2086",
+          "Nghỉ ngơi"
+         ],
+         [
+          "Nhâm Tuất",
+          "91–101",
+          "2086–2096",
+          "Nghỉ ngơi"
+         ]
+        ]
+       }
+      ],
+      "con": []
+     },
+     {
+      "ten": "Diễn giải từng năm",
+      "khoi": [],
+      "con": [
+       {
+        "ten": "Năm 2026, Bính Ngọ, 32 tuổi, 33 tuổi mụ",
+        "khoi": [
+         {
+          "kieu": "doan",
+          "text": "Năm Hỏa mạnh chạm cung phu và khuôn khổ công việc, dễ nhận trách nhiệm mới. Đầu tháng Tỵ là lúc dễ có đề nghị công việc; tháng Ngọ để ý va chạm lời nói."
+         }
+        ],
+        "con": []
+       },
+       {
+        "ten": "Năm 2027, Đinh Mùi, 33 tuổi, 34 tuổi mụ",
+        "khoi": [
+         {
+          "kieu": "doan",
+          "text": "Quan lộ rõ, hợp để ổn định vai trò và các mối quan hệ. Mùa hè là lúc chốt các kế hoạch chung."
+         }
+        ],
+        "con": []
+       },
+       {
+        "ten": "Năm 2028, Mậu Thân, 34 tuổi, 35 tuổi mụ",
+        "khoi": [
+         {
+          "kieu": "doan",
+          "text": "Kim Thổ thêm dày, tiền dễ bị chia; giữ phần riêng trước khi góp vốn. Cuối năm có ý tưởng làm thêm."
+         }
+        ],
+        "con": []
+       },
+       {
+        "ten": "Năm 2029, Kỷ Dậu, 35 tuổi, 36 tuổi mụ",
+        "khoi": [
+         {
+          "kieu": "doan",
+          "text": "Hợp học thêm và củng cố chuyên môn. Tháng Dậu việc dồn, cần giữ nhịp nghỉ."
+         }
+        ],
+        "con": []
+       },
+       {
+        "ten": "Năm 2030, Canh Tuất, 36 tuổi, 37 tuổi mụ",
+        "khoi": [
+         {
+          "kieu": "doan",
+          "text": "Tuất xung Thìn lần nữa, dễ đổi chỗ ở hoặc sửa nhà; lên kế hoạch từ đầu năm."
+         }
+        ],
+        "con": []
+       }
+      ]
+     },
+     {
+      "ten": "Tổng kết",
+      "khoi": [
+       {
+        "kieu": "doan",
+        "text": "Ba điều đáng giữ:"
+       },
+       {
+        "kieu": "ds",
+        "so": true,
+        "muc": [
+         "Chọn việc có chuẩn cao và có người duyệt.",
+         "Tách bạch phần của mình trong mọi việc chung tiền.",
+         "Coi các năm Thìn, Tuất là năm sắp xếp lại chỗ làm và chỗ ở."
+        ]
+       }
+      ],
+      "con": []
+     }
+    ]
+   }
+  ]
+ }
+}

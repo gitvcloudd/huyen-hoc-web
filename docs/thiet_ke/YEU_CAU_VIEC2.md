@@ -291,6 +291,7 @@ Dùng skill `frontend-design` và `ui-ux-pro-max` để làm phần này cho ch�
 - [ ] Chạy đủ phép kiểm ở mục 11.
 - [ ] Bộ ảnh ở mục 11.
 - [ ] `VIEC2_BAO_CAO.md`, cập nhật `PLAN.md`, commit.
+- [ ] Bản bàn giao mã web `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md` (thêm 27/11: sau nghiệm thu, `web/` chuyển cho Antigravity), kèm cập nhật `web/AGENTS.md` và `web/README.md`.
 - [ ] Báo người dùng, kèm ảnh chính: Bát tự máy tính (Ấm), Bát tự tab căn cứ, Bát tự điện thoại, trang chủ, trang nhập.
 
 ## 13. Không làm trong Việc 2
