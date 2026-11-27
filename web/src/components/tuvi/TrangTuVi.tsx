@@ -5,7 +5,10 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import { createPortal } from "react-dom";
 import HoiAI from "@/components/khung/HoiAI";
 import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
-import { DS, type HoSo } from "@/lib/ho-so";
+import { DS, datHash, duongDanSua, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
+const MON_TRANG = "tu-vi";
+import { namXemTuVi } from "@/lib/nam-xem";
+import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import { CUNG, giaiThich, lap, mod, namTrongDaiHan, thangTrongNam, van as tinhVan, vanMacDinh, type LaSo as TLaSo, type VanChon } from "@/lib/tuvi/core";
 import { TABS, tabOf } from "@/lib/tuvi/luan";
 import { W0, vuaODo, veLai as veLaiHinh } from "@/lib/tuvi/hinh";
@@ -22,7 +25,7 @@ const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:7
 const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export default function TrangTuVi({ hs }: { hs: HoSo }) {
-  const m = useMemo<TLaSo>(() => lap({ lich: hs.lich, d: hs.d, gio: hs.gio, chi: hs.chi, gt: hs.gt, nhuan: hs.nhuan, ten: hs.ten, nam: 2026 }), [hs]);
+  const m = useMemo<TLaSo>(() => lap({ lich: hs.lich, d: hs.d, gio: hs.gio, chi: hs.chi, gt: hs.gt, nhuan: hs.nhuan, ten: hs.ten, nam: hs.nx ?? namXemTuVi() }), [hs]);
   const [sel, setSel] = useState<number | null>(null);
   const [vc, setVc] = useState<VanChon>(() => vanMacDinh(m));
   const [tab, setTab] = useState("tong");
@@ -39,8 +42,10 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   const van = useMemo(() => tinhVan(m, vc), [m, vc]);
   const rc = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null), moB = useRef<HTMLButtonElement>(null);
   useEffect(() => { DS.them(hs); }, [hs]);
+  // Ghi năm xem lên đường dẫn để mở lại đúng như lúc xem (A1).
+  useEffect(() => { if (!hs.nx) datHash({ nx: m.viewYear }); }, [hs.nx, m.viewYear]);
   useEffect(() => {
-    document.title = `${hs.ten || hs.d.split("-").reverse().map(Number).join("/")} · Tử Vi`;
+    document.title = `${tieuDeHoSo(hs)} · Tử Vi`;
     const mq = matchMedia("(max-width:760px)"); const f = () => { setHep(mq.matches); if (!mq.matches) { setSheet(false); setZoom(false); } }; f();
     mq.addEventListener("change", f); return () => mq.removeEventListener("change", f);
   }, [hs]);
@@ -131,7 +136,8 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               <button key={k} type="button" className={cls || undefined} data-an={k} aria-pressed={!an.has(k)} onClick={() => { const n = new Set(an); if (n.has(k)) n.delete(k); else n.add(k); setAn(n); }}>{t}</button>
             ))}
           </div>
-          <div className="acts"><a href="/lap-la-so">Sửa ngày sinh</a><button type="button" aria-pressed={anNgay} onClick={() => setAnNgay(!anNgay)}>{anNgay ? "Hiện ngày sinh" : "Ẩn ngày sinh"}</button><a href="/lap-la-so">Lập lá số mới</a></div>
+          <p className="pb pb-khay" style={{ order: 99 }}>{DONG_PHIEN_BAN}</p>
+          <div className="acts"><a href={duongDanSua(hs, MON_TRANG)}>Sửa ngày sinh</a><button type="button" aria-pressed={anNgay} onClick={() => setAnNgay(!anNgay)}>{anNgay ? "Hiện ngày sinh" : "Ẩn ngày sinh"}</button><a href="/lap-la-so">Lập lá số mới</a></div>
         </aside>
         <main className="rcol" id="rc" ref={rc}>
           <div className="rhead">
@@ -257,7 +263,7 @@ function Xuat({ kieu, m, van, hs, tab, tenFile, onXong }: { kieu: "png" | "in"; 
       if (kieu === "png") {
         try {
           const { toPng } = await import("html-to-image");
-          const fr = goc.current.querySelector(".frame") as HTMLElement;
+          const fr = goc.current.querySelector(".tv-xk") as HTMLElement;
           const url = await toPng(fr, { pixelRatio: 2, backgroundColor: getComputedStyle(document.body).backgroundColor });
           (window as unknown as { __hhPNG?: number }).__hhPNG = url.length;
           const a = document.createElement("a"); a.href = url; a.download = tenFile + ".png"; document.body.appendChild(a); a.click(); a.remove();
@@ -271,11 +277,12 @@ function Xuat({ kieu, m, van, hs, tab, tenFile, onXong }: { kieu: "png" | "in"; 
     return () => { huy = true; };
   }, [kieu, onXong, tenFile]);
   const [y, mo, d] = m.date.split("-");
-  if (kieu === "png") return createPortal(<div className="xuat" aria-hidden="true" ref={goc}><div style={{ width: W0 }}><LaSo m={m} van={van} sel={null} /></div></div>, document.body);
+  if (kieu === "png") return createPortal(<div className="xuat" aria-hidden="true" ref={goc}><div style={{ width: W0 }} className="tv-xk"><LaSo m={m} van={van} sel={null} /><p className="pb">{DONG_PHIEN_BAN} · năm xem {m.viewYear}</p></div></div>, document.body);
   return createPortal(
     <div id="in" ref={goc}>
-      <div className="in-h"><b>Lá số Tử Vi</b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"}</span></div>
+      <div className="in-h"><b>Lá số Tử Vi</b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"} · năm xem {m.viewYear}</span></div>
       <div className="in-ls"><div style={{ width: IN_W }}><LaSo m={m} van={van} sel={null} /></div></div>
       <div className="in-luan"><BaiLuan m={m} tab={tab} sel={null} moHet /></div>
+      <p className="pb">{DONG_PHIEN_BAN}</p>
     </div>, document.body);
 }

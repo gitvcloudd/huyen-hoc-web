@@ -1,6 +1,7 @@
 /* Thanh đầu dùng chung cho các trang chung (trang nhập, Phương pháp, Sắp có):
    tên trang · menu môn · "Lá số đã lập" · bộ chọn theme. */
 import Link from "next/link";
+import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import DaLap from "./DaLap";
 import ThemeMenu from "./ThemeMenu";
 
@@ -28,6 +29,7 @@ export function ChanTrang() {
     <footer className="ct">
       <nav aria-label="Liên kết"><Link href="/phuong-phap">Phương pháp và nguồn sách</Link><Link href="/xem-hop">Xem hợp lá số</Link><Link href="/thu-vien">Thư viện sách</Link></nav>
       <p>Trang cá nhân, dùng cho bạn bè, không thương mại · Lịch Việt Nam UTC+7 · bộ lập số Nhật Nguyệt</p>
+      <p className="pb">{DONG_PHIEN_BAN}</p>
     </footer>
   );
 }

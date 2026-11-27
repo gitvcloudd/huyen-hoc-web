@@ -5,7 +5,7 @@
 //   node scripts/kiem/kiem_tro_nang.mjs
 // Ngoại lệ có ghi: nhãn đường nối trên bàn tứ trụ cao bằng khoảng cách làn (≥ 24 px, đạt 2.5.8 AA), vì 44 px làm các làn chồng nhau;
 // mỗi quan hệ còn chọn được qua nút chữ ở hai đầu (thẻ chữ liệt kê quan hệ) và bằng bàn phím.
-import { BAT_TU, TU_VI, chromium, den } from "./chung.mjs";
+import { BAT_TU, BAT_TU_GIA, TU_VI, chromium, den } from "./chung.mjs";
 
 const b = await chromium.launch();
 let loi = 0;
@@ -18,7 +18,7 @@ const TRANG = [
   ["Bát tự · Luận giải", BAT_TU, cho(".bt-luan .tabs")], ["Bát tự · tab Lá số", BAT_TU, async (p) => { await cho(".bt-luan .tabs")(p); await LS(p); }],
   ["Bát tự · căn cứ", BAT_TU, async (p) => { await cho(".bt-luan .tabs")(p); await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c5"]').click(); }],
   ["Bát tự · Vận trình", BAT_TU, async (p) => { await cho(".bt-luan .tabs")(p); await p.locator('[data-chuong="van"]').click(); }],
-  ["Bát tự · đang luận", BAT_TU + "&gia=dang", cho(".bt-dang")], ["Bát tự · Hỏi AI", BAT_TU, async (p) => { await cho(".bt-luan .tabs")(p); await p.locator("#mt-ai").click(); }],
+  ["Bát tự · đang luận", BAT_TU_GIA("dang"), cho(".bt-dang")], ["Bát tự · Hỏi AI", BAT_TU, async (p) => { await cho(".bt-luan .tabs")(p); await p.locator("#mt-ai").click(); }],
 ];
 async function quet(p) {
   return p.evaluate(() => {

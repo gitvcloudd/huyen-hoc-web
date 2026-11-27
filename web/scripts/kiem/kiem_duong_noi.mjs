@@ -16,7 +16,7 @@ const b = await chromium.launch();
 let loi = 0, ca = 0;
 for (const [ma, d, gio, g] of LA_SO) for (const w of ws.split(",").map(Number)) for (const t of ts.split(",")) {
   const { ctx, p, mob } = await moTrang(b, w, t);
-  await den(p, `/ho-so/${ma}/bat-tu?l=duong&d=${d}&g=${g}&gio=${gio}`);
+  await den(p, `/ho-so/${ma}/bat-tu#l=duong&d=${d}&g=${g}&gio=${gio}&nx=2026`);
   if (mob) await p.locator("#mt-laso").click();
   await p.waitForSelector("#ban .bt-tru", { timeout: 30000 });
   await p.waitForTimeout(500);

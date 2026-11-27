@@ -160,7 +160,7 @@ function TongQuan({ bai }: { bai: BaiLuan }) {
   const khoa = bai.mo.find((m) => /Dữ kiện/i.test(m.ten));
   const khac = bai.mo.filter((m) => m !== tom && m !== khoa);
   const nc = p.nhat_chu, nen = pl?.nen;
-  const dv = p.dai_van[dvHienTai(p)];
+  const dv = p.dai_van[dvHienTai(p, p.luu_nien[0]?.nam ?? 0)];
   const coChe = pl?.coChe || [];
   return (
     <>
@@ -342,7 +342,7 @@ function VanTrinh({ bai, van }: { bai: BaiLuan; van: ChonVan }) {
   const yChinh = (cc: string) => bang?.hang.find((r) => r[0] === cc)?.[bang.dau.findIndex((h) => /Ý chính/i.test(h))] || "";
   const nam = c10?.muc.find((m) => /từng năm/i.test(m.ten));
   const khac = (c10?.muc || []).filter((m) => !/Bảng/i.test(m.ten) && !/từng năm/i.test(m.ten));
-  const ht = dvHienTai(p);
+  const ht = dvHienTai(p, p.luu_nien[0]?.nam ?? 0);
   const dsNam = [...new Set([...p.luu_nien.map((x) => x.nam), ...(pl?.nam.map((x) => x.nam) || [])])].sort();
   return (
     <div className="bt-van">

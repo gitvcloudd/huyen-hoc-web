@@ -8,11 +8,14 @@ import { createPortal } from "react-dom";
 import { useSearchParams } from "next/navigation";
 import HoiAI from "@/components/khung/HoiAI";
 import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
-import { DS, type HoSo } from "@/lib/ho-so";
+import { DS, datHash, duongDanSua, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
+const MON_TRANG = "bat-tu";
+import { homNayChuoi } from "@/lib/nam-xem";
+import { BO_TINH, DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import { CHUONG_TAB, type BaiLuan, type PhieuLuan } from "@/lib/bat-tu/doi";
 import { quanHeNguyenCuc, type Phieu, type PhieuMay, type QuanHe } from "@/lib/bat-tu/phieu";
-import { NAM_XEM, dvHienTai, namDV } from "@/lib/bat-tu/van";
-import BanTuTru, { ChuGiai, type Chon } from "./BanTuTru";
+import { dvHienTai, namDV } from "@/lib/bat-tu/van";
+import BanTuTru, { ChuGiai, XuongBan, type Chon } from "./BanTuTru";
 import KhoiNguHanh, { docNen } from "./KhoiNguHanh";
 import ThuocVan, { type ChonVan } from "./ThuocVan";
 import KhungLuan, { ChuaCo, DangLuan, LoiLuan, type Che, type TrangThaiBai } from "./KhungLuan";
@@ -52,20 +55,33 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
 
   useEffect(() => { DS.them(hs); }, [hs]);
   useEffect(() => {
-    document.title = `${hs.ten || hs.d.split("-").reverse().map(Number).join("/")} · Bát tự`;
+    document.title = `${tieuDeHoSo(hs)} · Bát tự`;
     const mq = matchMedia("(max-width:760px)"); const f = () => setHep(mq.matches); f();
     mq.addEventListener("change", f); return () => mq.removeEventListener("change", f);
   }, [hs]);
 
-  // Lá số từ bộ tính thật
+  // Lá số từ bộ tính thật. Lưu trong phiên (sessionStorage) theo khóa băm của hồ sơ, năm xem và phiên bản bộ tính (B4):
+  // mở lại trong cùng phiên thì không gọi lại. Chỉ chạy lại khi thông tin sinh hoặc năm xem đổi, không theo tên hay trạng thái đang đọc.
+  const khoaSinh = `${hs.lich}|${hs.d}|${hs.gio || ""}|${hs.chi ?? ""}|${hs.gt}|${hs.nhuan ? 1 : 0}`;
+  const nxDau = hs.nx;
   useEffect(() => {
     let huy = false;
-    fetch("/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: hs.lich, d: hs.d, gio: hs.gio || null, gt: hs.gt, nhuan: !!hs.nhuan }) })
+    const [lich, d, gio, , gt, nh] = khoaSinh.split("|");
+    const dung = (j: { phieu: string; phieu_may: string }) => { const p = JSON.parse(j.phieu) as Phieu; setLs({ p, may: JSON.parse(j.phieu_may), qh: quanHeNguyenCuc(p) }); };
+    const daLuu = nxDau ? docPhien(khoaPhien(khoaSinh, nxDau)) : null;
+    if (daLuu) { dung(daLuu); return; }
+    fetch("/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich, d, gio: gio || null, gt, nhuan: nh === "1", ...(nxDau ? { nam_xem: nxDau } : { hom_nay: homNayChuoi() }) }) })
       .then((r) => r.json())
-      .then((j) => { if (huy) return; if (j.loi || !j.phieu) { setLs({ loi: j.loi || "Bộ tính không trả kết quả." }); return; } const p = JSON.parse(j.phieu) as Phieu; setLs({ p, may: JSON.parse(j.phieu_may), qh: quanHeNguyenCuc(p) }); })
-      .catch(() => { if (!huy) setLs({ loi: "Không gọi được bộ tính." }); });
+      .then((j) => {
+        if (huy) return;
+        if (j.loi || !j.phieu) { setLs({ loi: j.loi || "Bộ tính không trả kết quả." }); return; }
+        dung(j);
+        if (j.nam_xem) ghiPhien(khoaPhien(khoaSinh, j.nam_xem), { phieu: j.phieu, phieu_may: j.phieu_may });
+        if (!nxDau && j.nam_xem) datHash({ nx: j.nam_xem }); // năm xem lên đường dẫn để mở lại đúng như lúc xem (A1)
+      })
+      .catch(() => { if (!huy) setLs({ loi: "Không gọi được bộ tính. Kiểm tra kết nối mạng rồi tải lại trang." }); });
     return () => { huy = true; };
-  }, [hs]);
+  }, [khoaSinh, nxDau]);
   // Bài luận; lúc đang luận thì hỏi lại mỗi 10 giây
   useEffect(() => {
     let huy = false, hen: ReturnType<typeof setTimeout> | undefined;
@@ -75,9 +91,11 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
       .catch(() => { if (!huy) setBai({ trang_thai: "loi", loi: "Không kết nối được máy chủ." }); });
     tai();
     return () => { huy = true; clearTimeout(hen); };
-  }, [hs, gia, lanTai]);
+  }, [hs.ma, gia, lanTai]);
 
   const la = ls && "p" in ls ? ls : null;
+  /** năm xem (năm lưu niên đầu tiên bộ tính trả về) */
+  const namXem = la?.p.luu_nien[0]?.nam ?? hs.nx ?? null;
   const pl: PhieuLuan | null = bai.trang_thai === "xong" || bai.trang_thai === "dang" ? bai.phieu_luan || null : null;
   const baiL: BaiLuan | null = bai.trang_thai === "xong" ? bai.bai : bai.trang_thai === "dang" ? bai.bai || null : null;
   const nen = useMemo(() => docNen(pl?.nen), [pl]);
@@ -116,11 +134,11 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const datChe = (c: Che) => { setChe(c); if (c === "doc") { setGhim(null); setRo(null); } };
 
   /* tầng thời gian trên thanh đầu */
-  const dvNow = la ? dvHienTai(la.p) : -1;
+  const dvNow = la && namXem ? dvHienTai(la.p, namXem) : -1;
   const chonTang = (t: Tang) => {
     if (!la) return;
     if (t === "goc") { setTang("goc"); setVan({ dv: null, nam: null, thang: null }); return; }
-    const dv = van.dv ?? dvNow, nam = van.nam ?? NAM_XEM;
+    const dv = van.dv ?? dvNow, nam = van.nam ?? namXem ?? la.p.luu_nien[0].nam;
     if (t === "dai") moVan({ dv, nam: null, thang: null }, "dai", `dv-${dv}`);
     if (t === "nien") moVan({ dv, nam, thang: null }, "nien", `nam-${nam}`);
     if (t === "nguyet") {
@@ -130,7 +148,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
     }
   };
   const dvTen = la && (van.dv ?? dvNow) >= 0 ? la.p.dai_van[van.dv ?? dvNow] : null;
-  const T: [Tang, string][] = [["goc", "Bản mệnh"], ["dai", dvTen ? `Đại vận ${dvTen.can_chi}` : "Đại vận"], ["nien", `Lưu niên ${van.nam ?? NAM_XEM}`], ["nguyet", `Lưu nguyệt${tang === "nguyet" && van.thang && la ? " " + (la.p.luu_nien.find((x) => x.nam === van.nam)?.luu_nguyet.find((m) => m.thang === van.thang)?.tiet || "") : ""}`]];
+  const T: [Tang, string][] = [["goc", "Bản mệnh"], ["dai", dvTen ? `Đại vận ${dvTen.can_chi}` : "Đại vận"], ["nien", `Lưu niên ${van.nam ?? namXem ?? ""}`], ["nguyet", `Lưu nguyệt${tang === "nguyet" && van.thang && la ? " " + (la.p.luu_nien.find((x) => x.nam === van.nam)?.luu_nguyet.find((m) => m.thang === van.thang)?.tiet || "") : ""}`]];
   const tangUI = (cls: string, id: string) => (
     <div className={cls} id={id} role="group" aria-label="Tầng thời gian">
       {T.map(([k, t]) => <button key={k} type="button" aria-pressed={tang === k} disabled={!la} onClick={() => chonTang(k)}>{t}</button>)}
@@ -156,8 +174,8 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
           <a className="bt-bo" href="#rc">Bỏ qua lá số, tới phần luận</a>
           {tangUI("tl tl2", "tl2")}
           <div className="mact"><button type="button" id="taiM" disabled={!la} onClick={() => setXuat("png")}>{ICO.tai}Tải lá số</button></div>
-          {!ls ? <p className="dang-tai">Đang lập lá số…</p> : "loi" in ls ? (
-            <div className="bt-loi" role="alert"><h2>Không lập được lá số</h2><p>{ls.loi}</p><a className="bt-thu" href="/lap-la-so">Sửa ngày sinh</a></div>
+          {!ls ? <XuongBan /> : "loi" in ls ? (
+            <div className="bt-loi" role="alert"><h2>Không lập được lá số</h2><p>{ls.loi}</p><a className="bt-thu" href={duongDanSua(hs, MON_TRANG)}>Sửa ngày sinh</a></div>
           ) : (
             <>
               <BanTuTru id="ban" p={ls.p} qh={ls.qh} hienTang={hienTang} chon={chon} sang={sangHien?.o || null} sangQh={sangHien?.qh || null} onChon={onChon} />
@@ -169,7 +187,8 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
                 onNam={(y) => moVan({ dv: dvCuaNam(ls.p, y), nam: y, thang: null }, "nien", `nam-${y}`)}
                 onThang={(y, t) => moVan({ dv: dvCuaNam(ls.p, y), nam: y, thang: t }, "nguyet", `cs-${y}-${t}`)} />
               {ls.p.canh_bao.length ? <p className="bt-cb">{ls.p.canh_bao.join(" ")}</p> : null}
-              <div className="acts"><a href="/lap-la-so">Sửa ngày sinh</a><a href="/lap-la-so">Lập lá số mới</a></div>
+              <div className="acts"><a href={duongDanSua(hs, MON_TRANG)}>Sửa ngày sinh</a><a href="/lap-la-so">Lập lá số mới</a></div>
+              <p className="pb pb-khay">{DONG_PHIEN_BAN}</p>
             </>
           )}
         </aside>
@@ -199,7 +218,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
               </div>
             </div>
           </div>
-          {ai ? <HoiAI khoa={`${hs.ma}:bat-tu`} goiY={[`Năm ${NAM_XEM} công việc của mình thế nào?`, "Dụng thần của mình là gì, nên làm gì để bổ?", "Đại vận hiện tại nên để ý điều gì?"]} /> : (
+          {ai ? <HoiAI khoa={`${hs.ma}:bat-tu`} goiY={[`Năm ${namXem ?? "nay"} công việc của mình thế nào?`, "Dụng thần của mình là gì, nên làm gì để bổ?", "Đại vận hiện tại nên để ý điều gì?"]} /> : (
             <>
               {coTab ? (
                 <div className="tabs" role="tablist" aria-label="Chương" onKeyDown={tabPhim}>
@@ -241,6 +260,19 @@ function thangHomNay(ds: { thang: number; tu: string; den: string }[]) {
   const bay = Date.now(), d = (s: string) => { const [dd, mm, yy] = s.slice(0, 10).split("/").map(Number); return Date.UTC(yy, mm - 1, dd); };
   return (ds.find((m) => d(m.tu) <= bay && bay < d(m.den)) || ds[0])?.thang ?? 1;
 }
+/* ---------- lưu kết quả bộ tính trong phiên (B4) ---------- */
+/** Khóa băm (FNV-1a) để sessionStorage không giữ ngày sinh dạng chữ trong tên khóa. */
+function khoaPhien(sinh: string, nam: number) {
+  let h = 0x811c9dc5; const s = `${sinh}|${nam}|${BO_TINH}`;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
+  return `hh-bt:${(h >>> 0).toString(16)}`;
+}
+function docPhien(k: string): { phieu: string; phieu_may: string } | null {
+  try { const v = sessionStorage.getItem(k); return v ? JSON.parse(v) : null; } catch { return null; }
+}
+function ghiPhien(k: string, v: { phieu: string; phieu_may: string }) {
+  try { sessionStorage.setItem(k, JSON.stringify(v)); } catch { /* đầy hoặc bị chặn: lần sau tính lại */ }
+}
 const dvCuaNam = (p: Phieu, y: number) => { const i = p.dai_van.findIndex((d) => { const [a, b] = namDV(d); return a <= y && y < b; }); return i >= 0 ? i : null; };
 
 /** Ảnh khay (bàn tứ trụ và ngũ hành, bề ngang 720, ảnh gấp đôi) hoặc trang in bài luận (Đọc bài, mọi chương). */
@@ -270,13 +302,14 @@ function Xuat({ kieu, la, bai, nen, pl, hs, tenFile, onXong }: { kieu: "png" | "
     return () => { huy = true; };
   }, [kieu, onXong, tenFile]);
   const [y, mo, d] = hs.d.split("-");
-  const dau = <div className="in-h"><b>Lá số Bát tự</b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}{hs.gio ? `, ${hs.gio}` : ""}, {hs.gt === "nu" ? "nữ" : "nam"} · {la.p.tu_tru.map((t) => t.can_chi).join(" · ")}</span></div>;
+  const dau = <div className="in-h"><b>Lá số Bát tự</b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}{hs.gio ? `, ${hs.gio}` : ""}, {hs.gt === "nu" ? "nữ" : "nam"} · {la.p.tu_tru.map((t) => t.can_chi).join(" · ")} · năm xem {la.p.luu_nien[0]?.nam}</span></div>;
   const khay = (
     <div className="bt-xk bt-khay">
       {dau}
       <BanTuTru p={la.p} qh={la.qh} hienTang chon={null} sang={null} sangQh={null} />
       <ChuGiai />
       <KhoiNguHanh may={la.may} nhatChu={la.p.nhat_chu.can} nen={nen} thanBai={pl?.nc?.["thân"]} />
+      <p className="pb">{DONG_PHIEN_BAN}</p>
     </div>
   );
   if (kieu === "png") return createPortal(<div className="xuat" aria-hidden="true" ref={goc}><div style={{ width: 720 }}>{khay}</div></div>, document.body);

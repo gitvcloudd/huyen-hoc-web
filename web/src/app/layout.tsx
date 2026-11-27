@@ -8,9 +8,10 @@ import "@/styles/ngu-hanh.css";
 import "@/styles/site.css";
 import "@/styles/bat-tu.css";
 import { THEME_SCRIPT } from "@/lib/theme";
+import { TEN_TRANG } from "@/chu/vi";
 
 export const metadata: Metadata = {
-  title: { default: "Tử Vi · Bát tự", template: "%s · Tử Vi · Bát tự" },
+  title: { default: TEN_TRANG, template: `%s · ${TEN_TRANG}` },
   description: "Lập lá số Tử Vi, Bát tự và đọc luận giải theo sách. Trang cá nhân, dùng cho bạn bè.",
   robots: { index: false, follow: false },
 };

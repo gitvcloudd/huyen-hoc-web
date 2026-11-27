@@ -57,7 +57,7 @@ for (const t of THEMES) {
 }
 
 if (process.argv[2] === "dong") {
-  const { BAT_TU, TU_VI, chromium, den, moTrang } = await import("./chung.mjs");
+  const { BAT_TU, BAT_TU_GIA, TU_VI, chromium, den, moTrang } = await import("./chung.mjs");
   const DO = () => {
     const rgb = (s) => { const m = s.match(/[\d.]+/g); if (!m) return null; const v = m.map(Number); if (s.startsWith("color(")) return [v[0] * 255, v[1] * 255, v[2] * 255, v[3]]; return v; };
     const grad = (s) => (s && s.includes("gradient") ? (s.match(/rgba?\([^)]*\)|color\([^)]*\)/g) || []).map(rgb) : null);
@@ -96,7 +96,7 @@ if (process.argv[2] === "dong") {
     [1440, "bát tự", BAT_TU, ["!.bt-ban"]], [1440, "bát tự chọn chữ", BAT_TU, ["!.bt-ban", '.bt-o[data-o="ngay-can"]']], [1440, "bát tự căn cứ", BAT_TU, ["!.bt-luan", '[data-che="cancu"]']],
     [1440, "bát tự vận trình", BAT_TU, ["!.bt-luan", '[data-chuong="van"]']], [390, "bát tự lá số", BAT_TU, ["!.bt-luan .tabs", "#mt-laso", "!.bt-ban"]],
     [1440, "bát tự căn cứ chương", BAT_TU, ["!.bt-luan .tabs", '[data-che="cancu"]', '[data-chuong="c5"]']], [1440, "bát tự chọn đường", BAT_TU, ["!.bt-nhan", ".bt-nhan"]],
-    [1440, "bát tự đang luận", BAT_TU + "&gia=dang", ["!.bt-dang"]], [1440, "bát tự lỗi", BAT_TU + "&gia=loi", ["!.bt-loi"]], [390, "bát tự luận", BAT_TU, ["!.bt-luan .tabs"]],
+    [1440, "bát tự đang luận", BAT_TU_GIA("dang"), ["!.bt-dang"]], [1440, "bát tự lỗi", BAT_TU_GIA("loi"), ["!.bt-loi"]], [390, "bát tự luận", BAT_TU, ["!.bt-luan .tabs"]],
   ];
   const b = await chromium.launch();
   for (const t of THEMES) for (const [w, ten, url, clicks] of CA) {

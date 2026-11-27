@@ -4,7 +4,7 @@
 import Link from "next/link";
 import DaLap from "./DaLap";
 import ThemeMenu from "./ThemeMenu";
-import { duongDan, ngayHien, type HoSo, type Mon } from "@/lib/ho-so";
+import { duongDan, duongDanSua, ngayHien, type HoSo, type Mon } from "@/lib/ho-so";
 
 export type MTab = "laso" | "luan" | "ai";
 const MTABS: [MTab, string][] = [["laso", "Lá số"], ["luan", "Luận giải"], ["ai", "Hỏi AI"]];
@@ -16,6 +16,7 @@ export default function ThanhKetQua({ hs, mon, tang, mtab, onMTab }: { hs: HoSo;
     e.preventDefault(); const n = it[(k + (e.key === "ArrowRight" ? 1 : it.length - 1)) % it.length]; n.focus(); onMTab(n.dataset.mt as MTab);
   };
   return (
+    <>
     <header className="top">
       <Link className="back" href="/lap-la-so" aria-label="Quay lại trang nhập">‹<span> Quay lại</span></Link>
       <span className="dt">{ngayHien(hs)}<small>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten : ""}</small></span>
@@ -29,5 +30,12 @@ export default function ThanhKetQua({ hs, mon, tang, mtab, onMTab }: { hs: HoSo;
         {MTABS.map(([k, t]) => <button key={k} type="button" role="tab" id={`mt-${k}`} data-mt={k} aria-controls={k === "laso" ? "lcol" : "rc"} aria-selected={mtab === k} onClick={() => onMTab(k)}>{t}</button>)}
       </div>
     </header>
+    {!hs.gio ? (
+      <p className="gio-ty" id="gio-ty">
+        <span>Lập theo giờ Tý vì chưa rõ giờ sinh. Phần cung Mệnh (Tử Vi) và trụ Giờ (Bát tự) có thể khác.</span>
+        <Link href={duongDanSua(hs, mon)}>Nhập giờ sinh</Link>
+      </p>
+    ) : null}
+    </>
   );
 }

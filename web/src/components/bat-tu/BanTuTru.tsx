@@ -138,6 +138,24 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
   );
 }
 
+/** Khung xương khi chờ bộ tính (B4): bốn thẻ trụ rỗng đúng kích thước, để trang không nhảy khi lá số hiện. */
+export function XuongBan() {
+  return (
+    <div className="bt-ban bt-xuong" role="status" aria-label="Đang lập lá số">
+      <div className="bt-cot" style={{ gridTemplateRows: "repeat(8,auto)" }}>
+        {[0, 1, 2, 3].map((k) => (
+          <div key={k} className="bt-tru" style={{ gridRow: "span 8" }} aria-hidden="true">
+            <i className="x-dong" /><i className="x-dong ngan" /><i className="x-dong ngan" />
+            <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>
+            <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>
+            <i className="x-khoi" /><i className="x-dong ngan" /><i className="x-dong ngan" />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /** Dòng chú giải dưới bàn. */
 export function ChuGiai() {
   return (

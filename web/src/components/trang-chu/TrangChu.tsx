@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import DaLap, { useDanhSach } from "@/components/khung/DaLap";
 import ThemeMenu from "@/components/khung/ThemeMenu";
 import { duongDan, ngayHien } from "@/lib/ho-so";
+import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 
 type Muc = { k: string; t: string; sub: string; r: string; moi: string; go?: string };
 const SP: Muc[] = [
@@ -102,14 +103,14 @@ function MayTinh() {
         <div className="h-right" aria-live="polite"><span>{SP[spi].r}</span><em>0{spi + 1}</em></div>
       </div>
       <footer className="h-foot"><nav aria-label="Liên kết">{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav>
-        <div className="r">Trang cá nhân, dùng cho bạn bè, không thương mại<br />Lịch Việt Nam UTC+7 · bộ lập số Nhật Nguyệt</div></footer>
+        <div className="r">Trang cá nhân, dùng cho bạn bè, không thương mại<br />Lịch Việt Nam UTC+7 · bộ lập số Nhật Nguyệt<br /><span className="pb">{DONG_PHIEN_BAN}</span></div></footer>
     </section>
   );
 }
 
 function DienThoai() {
   const [mo, setMo] = useState(false);
-  const ds = useDanhSach();
+  const { ds } = useDanhSach();
   const sh = useRef<HTMLDivElement>(null), mb = useRef<HTMLButtonElement>(null), list = useRef<HTMLElement>(null);
   useEffect(() => {
     const cards = [...(list.current?.querySelectorAll<HTMLElement>(".hm-card") || [])];
@@ -154,7 +155,7 @@ function DienThoai() {
           </div>
         ))}
       </main>
-      <footer className="hm-foot"><nav aria-label="Liên kết">{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav><p>Trang cá nhân, dùng cho bạn bè, không thương mại. Lịch Việt Nam UTC+7, bộ lập số Nhật Nguyệt.</p></footer>
+      <footer className="hm-foot"><nav aria-label="Liên kết">{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav><p>Trang cá nhân, dùng cho bạn bè, không thương mại. Lịch Việt Nam UTC+7, bộ lập số Nhật Nguyệt.</p><p className="pb">{DONG_PHIEN_BAN}</p></footer>
       <div className="hm-sheet" id="menuS" role="dialog" aria-modal="true" aria-label="Danh sách mục" hidden={!mo} ref={sh} onKeyDown={giu} onClick={(e) => { if (e.target === sh.current) dong(); }}>
         <div className="hm-sh-in">
           <div className="hm-sh-h"><b>Các mục</b><button type="button" className="hm-x" aria-label="Đóng danh sách mục" onClick={dong}>×</button></div>

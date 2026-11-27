@@ -5,7 +5,7 @@
    Không tô đại vận tốt xấu theo điểm máy. */
 import { MA_HANH, hanhCua, type Phieu } from "@/lib/bat-tu/phieu";
 import type { PhieuLuan } from "@/lib/bat-tu/doi";
-import { NAM_XEM, cuaSoTrongThang, dvHienTai, khoangNam, namDV, ngayGon } from "@/lib/bat-tu/van";
+import { cuaSoTrongThang, dvHienTai, khoangNam, namDV, ngayGon } from "@/lib/bat-tu/van";
 
 const mh = (c: string) => MA_HANH[hanhCua(c)] || "";
 function CanChi({ cc }: { cc: string }) {
@@ -18,8 +18,9 @@ export type ChonVan = { dv: number | null; nam: number | null; thang: number | n
 type Props = { p: Phieu; pl: PhieuLuan | null; chon: ChonVan; onDV: (i: number) => void; onNam: (y: number) => void; onThang: (y: number, t: number) => void };
 
 export default function ThuocVan({ p, pl, chon, onDV, onNam, onThang }: Props) {
-  const hienTai = dvHienTai(p);
-  const nam = chon.nam ?? p.luu_nien[0]?.nam ?? NAM_XEM;
+  const namXem = p.luu_nien[0]?.nam ?? 0;
+  const hienTai = dvHienTai(p, namXem);
+  const nam = chon.nam ?? namXem;
   const ln = p.luu_nien.find((x) => x.nam === nam);
   const t5 = khoangNam(pl?.chuong[4]?.t5?.["khoảng năm"]);
   const dsNam = p.luu_nien.map((x) => x.nam);
@@ -44,7 +45,7 @@ export default function ThuocVan({ p, pl, chon, onDV, onNam, onThang }: Props) {
         <p className="bt-tv-h"><b>Lưu niên</b>các năm phiếu đã tính</p>
         <div className="bt-tv-r" role="group" aria-label="Lưu niên" style={{ ["--n" as string]: dsNam.length }}>
           {p.luu_nien.map((y) => (
-            <button key={y.nam} type="button" className={`bt-v${y.nam === NAM_XEM ? " now" : ""}`} aria-pressed={chon.nam === y.nam} data-nam={y.nam}
+            <button key={y.nam} type="button" className={`bt-v${y.nam === namXem ? " now" : ""}`} aria-pressed={chon.nam === y.nam} data-nam={y.nam}
               aria-label={`Năm ${y.nam}, ${y.can_chi}, ${y.tuoi_duong_lich} tuổi`} onClick={() => onNam(y.nam)}>
               <i>{y.tuoi_duong_lich} tuổi</i><CanChi cc={y.can_chi} /><small>{y.nam}</small><Dai cc={y.can_chi} />
             </button>
