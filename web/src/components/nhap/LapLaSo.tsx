@@ -3,6 +3,7 @@
    Một biểu mẫu gồm các trường của hồ sơ; dòng giờ một dòng, một điểm nhấn; chọn môn xem trước; dùng hồ sơ đã có.
    Năm, tháng, ngày, giờ, giới tính để trống và bắt buộc chọn (YEU_CAU_HAU_TRUONG.md A6); lá số mẫu là một lối riêng.
    Sửa hồ sơ (lối "Nhập giờ sinh" ở trang kết quả): /lap-la-so#sua=<mã>&l=…&d=… điền sẵn và giữ mã cũ. */
+import { KHUNG, NHAP as C } from "@/chu/vi";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState, useSyncExternalStore } from "react";
@@ -18,7 +19,7 @@ type O = "y" | "m" | "d" | "h" | "gt" | "mien" | "vung";
 const ngheHash = (f: () => void) => { addEventListener("hashchange", f); return () => removeEventListener("hashchange", f); };
 
 export type MonChon = Mon | "ca-hai";
-const MON_CHON: [MonChon, string][] = [["tu-vi", "Tử Vi"], ["bat-tu", "Bát tự"], ["ca-hai", "Cả hai"]];
+const MON_CHON: [MonChon, string][] = [["tu-vi", KHUNG.monTuVi], ["bat-tu", KHUNG.monBatTu], ["ca-hai", C.caHai]];
 
 export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
   const router = useRouter();
@@ -66,15 +67,15 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
   };
   const gui = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!y) return baoLoi("y", "Chọn năm sinh.");
-    if (!m) return baoLoi("m", "Chọn tháng sinh.");
-    if (!d) return baoLoi("d", "Chọn ngày sinh.");
+    if (!y) return baoLoi("y", C.loi.nam);
+    if (!m) return baoLoi("m", C.loi.thang);
+    if (!d) return baoLoi("d", C.loi.ngay);
     const sai = loiNgay(lich, +y, +m, +d, lich === "am" && nhuan);
     if (sai) return baoLoi("d", sai);
-    if (!kbg && h === "") return baoLoi("h", "Chọn giờ sinh, hoặc đánh dấu Không biết giờ sinh.");
-    if (!gt) return baoLoi("gt", "Chọn giới tính.");
-    if (hoiMien && !mien) return baoLoi("mien", "Chọn miền nơi sinh: giai đoạn này hai miền dùng giờ khác nhau.");
-    if (nuocNgoai && !vung) return baoLoi("vung", "Chọn múi giờ nơi sinh.");
+    if (!kbg && h === "") return baoLoi("h", C.loi.gio);
+    if (!gt) return baoLoi("gt", C.loi.gioiTinh);
+    if (hoiMien && !mien) return baoLoi("mien", C.loi.mien);
+    if (nuocNgoai && !vung) return baoLoi("vung", C.loi.muiGio);
     setLoi(null);
     const hs: HoSo = {
       ma: maSua || taoMa(), lich, d: `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`, nhuan: lich === "am" && nhuan, gt,
@@ -108,25 +109,25 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
   const loiO = (o: O) => (loi?.o === o ? { "aria-invalid": true, "aria-describedby": "loi-nhap" } : {});
 
   return (
-    <section className="n">
+    <section className="n" id="noi-dung">
       <div className="n-l">
-        <p className="n-eb">01 / LẬP LÁ SỐ</p>
-        <h1>Lập lá số</h1>
-        <p className="sub">Một hồ sơ dùng cho cả Tử Vi và Bát tự. Nhập ngày, tháng, năm và giờ sinh.</p>
+        <p className="n-eb">{C.nhanTren}</p>
+        <h1>{C.tieuDe}</h1>
+        <p className="sub">{C.moTa}</p>
         <hr />
-        <div className="rc-h">Lá số đã lập <span>Lưu trong trình duyệt này</span></div>
+        <div className="rc-h">{C.daLap} <span>{C.luuO}</span></div>
         <DanhSachDaLap mon={monMo} />
       </div>
       <form className="fc" onSubmit={gui} noValidate ref={form}>
-        <div className="fc-t">Nhập ngày giờ sinh</div>
+        <div className="fc-t">{C.tieuDeForm}</div>
         <div className="fc-bar" aria-hidden="true"><i /><i /><i /><i /></div>
-        <span className="l" id="monL">Xem trước</span>
+        <span className="l" id="monL">{C.xemTruoc}</span>
         <div className="mon-chon" role="group" aria-labelledby="monL">
           {MON_CHON.map(([k, t]) => <button key={k} type="button" aria-pressed={mon === k} onClick={() => setMon(k)}>{t}</button>)}
         </div>
         {ds.length ? (
           <>
-            <div className="fc-co"><button type="button" aria-expanded={moDs} onClick={() => setMoDs(!moDs)}>Dùng hồ sơ đã có</button></div>
+            <div className="fc-co"><button type="button" aria-expanded={moDs} onClick={() => setMoDs(!moDs)}>{C.dungHoSo}</button></div>
             {moDs ? (
               <div className="fc-ds"><ul>{ds.map((x) => (
                 <li key={x.ma}><button type="button" onClick={() => router.push(duongDan(x, monMo))}><span>{x.ten || ngayHien(x)}</span><small>{ngayHien(x, true)} · {x.gt === "nu" ? "nữ" : "nam"}</small></button></li>
@@ -134,62 +135,62 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
             ) : null}
           </>
         ) : null}
-        <label className="l" htmlFor="ten">Họ tên (không bắt buộc)</label>
-        <input type="text" id="ten" placeholder="Ví dụ: Minh" autoComplete="off" value={ten} onChange={(e) => setTen(e.target.value)} />
-        <div className="row"><span className="l" id="lichL">Ngày sinh ({lich === "am" ? "âm lịch" : "dương lịch"})</span>
+        <label className="l" htmlFor="ten">{C.ten}</label>
+        <input type="text" id="ten" placeholder={C.tenVd} autoComplete="off" value={ten} onChange={(e) => setTen(e.target.value)} />
+        <div className="row"><span className="l" id="lichL">{C.ngaySinh(lich === "am")}</span>
           <div className="tg" role="group" aria-labelledby="lichL">
-            <button type="button" aria-pressed={lich === "duong"} onClick={() => setLich("duong")}>Dương lịch</button>
-            <button type="button" aria-pressed={lich === "am"} onClick={() => setLich("am")}>Âm lịch</button>
+            <button type="button" aria-pressed={lich === "duong"} onClick={() => setLich("duong")}>{C.duongLich}</button>
+            <button type="button" aria-pressed={lich === "am"} onClick={() => setLich("am")}>{C.amLich}</button>
           </div></div>
         <div className="g3">
-          <select aria-label="Năm sinh" data-o="y" {...loiO("y")} value={y} onChange={(e) => setY(e.target.value)}><option value="">Năm</option>{yrs.map((k) => <option key={k} value={k}>{k}</option>)}</select>
-          <select aria-label="Tháng sinh" data-o="m" {...loiO("m")} value={m} onChange={(e) => setM(e.target.value)}><option value="">Tháng</option>{Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>Tháng {k + 1}</option>)}</select>
-          <select aria-label="Ngày sinh" data-o="d" {...loiO("d")} value={d} onChange={(e) => setD(e.target.value)}><option value="">Ngày</option>{Array.from({ length: 31 }, (_, k) => <option key={k} value={k + 1}>Ngày {k + 1}</option>)}</select>
+          <select aria-label={C.namSinh} data-o="y" {...loiO("y")} value={y} onChange={(e) => setY(e.target.value)}><option value="">{C.nam}</option>{yrs.map((k) => <option key={k} value={k}>{k}</option>)}</select>
+          <select aria-label={C.thangSinh} data-o="m" {...loiO("m")} value={m} onChange={(e) => setM(e.target.value)}><option value="">{C.thang}</option>{Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>{C.thangSo(k + 1)}</option>)}</select>
+          <select aria-label={C.ngaySinhO} data-o="d" {...loiO("d")} value={d} onChange={(e) => setD(e.target.value)}><option value="">{C.ngay}</option>{Array.from({ length: 31 }, (_, k) => <option key={k} value={k + 1}>{C.ngaySo(k + 1)}</option>)}</select>
         </div>
-        {lich === "am" ? <label className="ck"><input type="checkbox" checked={nhuan} onChange={(e) => setNhuan(e.target.checked)} /> Tháng nhuận</label> : null}
-        <span className="l">Giờ sinh (giờ đồng hồ nơi sinh)</span>
+        {lich === "am" ? <label className="ck"><input type="checkbox" checked={nhuan} onChange={(e) => setNhuan(e.target.checked)} /> {C.thangNhuan}</label> : null}
+        <span className="l">{C.gioSinh}</span>
         <div className="tbox"><div className="g2">
-          <select aria-label="Giờ sinh" data-o="h" {...loiO("h")} value={h} disabled={kbg} onChange={(e) => setH(e.target.value)}><option value="">Giờ</option>{Array.from({ length: 24 }, (_, k) => <option key={k} value={k}>{String(k).padStart(2, "0")} giờ</option>)}</select>
-          <select aria-label="Phút" value={mi} disabled={kbg} onChange={(e) => setMi(e.target.value)}>{Array.from({ length: 12 }, (_, k) => <option key={k} value={k * 5}>{String(k * 5).padStart(2, "0")} phút</option>)}</select>
+          <select aria-label={C.gioSinhO} data-o="h" {...loiO("h")} value={h} disabled={kbg} onChange={(e) => setH(e.target.value)}><option value="">{C.gio}</option>{Array.from({ length: 24 }, (_, k) => <option key={k} value={k}>{C.gioSo(k)}</option>)}</select>
+          <select aria-label={C.phut} value={mi} disabled={kbg} onChange={(e) => setMi(e.target.value)}>{Array.from({ length: 12 }, (_, k) => <option key={k} value={k * 5}>{C.phutSo(k * 5)}</option>)}</select>
         </div>
-          <p className="gio-r" aria-live="polite">{kbg ? <>Lập theo <b>giờ {CHI[ci]}</b> ({GIO[ci]})</> : h === "" ? <>Chọn giờ sinh, hoặc đánh dấu Không biết giờ sinh.</> : <>{String(h).padStart(2, "0")}:{String(mi).padStart(2, "0")} thuộc <b>giờ {CHI[ci]}</b> ({GIO[ci]})</>}</p>
+          <p className="gio-r" aria-live="polite">{kbg ? <>{C.lapTheo} <b>giờ {CHI[ci]}</b> ({GIO[ci]})</> : h === "" ? <>{C.chonGio}</> : <>{String(h).padStart(2, "0")}:{String(mi).padStart(2, "0")} {C.thuoc} <b>giờ {CHI[ci]}</b> ({GIO[ci]})</>}</p>
         </div>
-        <p className="gio-chu">Sinh từ 23:00 đến 23:59 tính là giờ Tý, ngày sinh giữ nguyên (đổi ngày lúc 0:00), ở cả Tử Vi và Bát tự.</p>
-        <label className="ck"><input type="checkbox" checked={kbg} onChange={(e) => setKbg(e.target.checked)} /> Không biết giờ sinh, lập theo giờ Tý (23:00–00:59)</label>
-        <label className="ck"><input type="checkbox" checked={nuocNgoai} onChange={(e) => { setNuocNgoai(e.target.checked); setDoiVe7(null); }} /> Sinh ở nước ngoài</label>
+        <p className="gio-chu">{C.gioTy}</p>
+        <label className="ck"><input type="checkbox" checked={kbg} onChange={(e) => setKbg(e.target.checked)} /> {C.khongBietGio}</label>
+        <label className="ck"><input type="checkbox" checked={nuocNgoai} onChange={(e) => { setNuocNgoai(e.target.checked); setDoiVe7(null); }} /> {C.nuocNgoai}</label>
         {nuocNgoai ? (
           <div className="mg">
-            <label className="l" htmlFor="vung">Múi giờ nơi sinh</label>
-            <select id="vung" data-o="vung" {...loiO("vung")} value={vung} onChange={(e) => setVung(e.target.value)}><option value="">Chọn múi giờ</option>{dsVung.map((v) => <option key={v} value={v}>{v.replace(/_/g, " ")}</option>)}</select>
-            {lnn != null ? <p className="mg-r" aria-live="polite">Giờ đồng hồ ở {vung.split("/").pop()?.replace(/_/g, " ")} lúc đó là {utc(lnn)}. Lá số tính theo giờ đồng hồ nơi sinh.</p> : null}
+            <label className="l" htmlFor="vung">{C.muiGio}</label>
+            <select id="vung" data-o="vung" {...loiO("vung")} value={vung} onChange={(e) => setVung(e.target.value)}><option value="">{C.chonMuiGio}</option>{dsVung.map((v) => <option key={v} value={v}>{v.replace(/_/g, " ")}</option>)}</select>
+            {lnn != null ? <p className="mg-r" aria-live="polite">{C.muiGioLucDo(vung.split("/").pop()?.replace(/_/g, " ") || vung, utc(lnn))}</p> : null}
           </div>
         ) : null}
         {hoiMien ? (
           <div className="mg">
-            <span className="l" id="mienL">Nơi sinh thuộc miền nào?</span>
+            <span className="l" id="mienL">{C.hoiMien}</span>
             <div className="sx" role="group" aria-labelledby="mienL" {...(loi?.o === "mien" ? { "aria-describedby": "loi-nhap" } : {})}>
-              <button type="button" data-o="mien" aria-pressed={mien === "bac"} onClick={() => setMien("bac")}>Miền Bắc</button>
-              <button type="button" aria-pressed={mien === "nam"} onClick={() => setMien("nam")}>Miền Nam</button>
+              <button type="button" data-o="mien" aria-pressed={mien === "bac"} onClick={() => setMien("bac")}>{C.mienBac}</button>
+              <button type="button" aria-pressed={mien === "nam"} onClick={() => setMien("nam")}>{C.mienNam}</button>
             </div>
-            <p className="mg-r">Từ 1947 đến 6/1975 hai miền dùng giờ khác nhau (miền Nam tính từ vĩ tuyến 17 trở vào).</p>
+            <p className="mg-r">{C.mienGhiChu}</p>
           </div>
         ) : null}
         {lvn && lvn.lech !== 7 && h !== "" && !kbg ? (
           <p className="mg-canh" role="status">
-            Giai đoạn này đồng hồ ở {lvn.ghiChu} chạy theo {utc(lvn.lech)}. {lich === "duong" ? <>Đổi giờ sinh về UTC+7? <button type="button" onClick={doiGio}>Đổi về UTC+7</button></> : "Nhập theo dương lịch nếu muốn đổi giờ sinh về UTC+7."} Không đổi thì lá số tính theo giờ đồng hồ lúc đó.
+            {C.canhGio(lvn.ghiChu, utc(lvn.lech))} {lich === "duong" ? <>{C.doiGioHoi} <button type="button" onClick={doiGio}>{C.doiGioNut}</button></> : C.doiGioAm} {C.khongDoi}
           </p>
         ) : null}
-        {doiVe7 ? <p className="mg-canh" role="status">Đã đổi giờ sinh về UTC+7 (giờ đồng hồ lúc sinh là {doiVe7.h.padStart(2, "0")}:{doiVe7.mi.padStart(2, "0")} ngày {doiVe7.d}/{doiVe7.m}/{doiVe7.y}). <button type="button" onClick={() => { setY(doiVe7.y); setM(doiVe7.m); setD(doiVe7.d); setH(doiVe7.h); setMi(doiVe7.mi); setDoiVe7(null); }}>Hoàn lại</button></p> : null}
-        <label className="l" htmlFor="noi">Nơi sinh (không bắt buộc)</label>
-        <input type="text" id="noi" placeholder="Ví dụ: Hà Nội" autoComplete="off" value={noi} onChange={(e) => setNoi(e.target.value)} />
-        <span className="l" id="gtL">Giới tính</span>
+        {doiVe7 ? <p className="mg-canh" role="status">{C.daDoi(`${doiVe7.h.padStart(2, "0")}:${doiVe7.mi.padStart(2, "0")}`, `${doiVe7.d}/${doiVe7.m}/${doiVe7.y}`)} <button type="button" onClick={() => { setY(doiVe7.y); setM(doiVe7.m); setD(doiVe7.d); setH(doiVe7.h); setMi(doiVe7.mi); setDoiVe7(null); }}>{C.hoanLai}</button></p> : null}
+        <label className="l" htmlFor="noi">{C.noiSinh}</label>
+        <input type="text" id="noi" placeholder={C.noiSinhVd} autoComplete="off" value={noi} onChange={(e) => setNoi(e.target.value)} />
+        <span className="l" id="gtL">{C.gioiTinh}</span>
         <div className="sx" role="group" aria-labelledby="gtL" {...(loi?.o === "gt" ? { "aria-describedby": "loi-nhap" } : {})}>
-          <button type="button" data-o="gt" aria-pressed={gt === "nam"} onClick={() => setGt("nam")}>Nam</button>
-          <button type="button" aria-pressed={gt === "nu"} onClick={() => setGt("nu")}>Nữ</button>
+          <button type="button" data-o="gt" aria-pressed={gt === "nam"} onClick={() => setGt("nam")}>{C.nam_}</button>
+          <button type="button" aria-pressed={gt === "nu"} onClick={() => setGt("nu")}>{C.nu}</button>
         </div>
-        <button className="go" type="submit">{maSua ? "Lập lại lá số" : "Lập lá số và xem luận giải"}</button>
+        <button className="go" type="submit">{maSua ? C.lapLai : C.lap}</button>
         <p className="err" id="loi-nhap" role="alert" hidden={!loi}>{loi?.t}</p>
-        <p className="fc-mau">Chỉ muốn xem thử? <Link href={duongDan(mau, monMo)}>Xem lá số mẫu</Link> ({ngayHien(mau)}, {mau.gio}, {mau.gt === "nu" ? "nữ" : "nam"}; không phải lá số của bạn).</p>
+        <p className="fc-mau">{C.muonXem} <Link href={duongDan(mau, monMo)}>{C.xemMau}</Link> ({ngayHien(mau)}, {mau.gio}, {mau.gt === "nu" ? "nữ" : "nam"}; {C.khongPhai}).</p>
       </form>
     </section>
   );

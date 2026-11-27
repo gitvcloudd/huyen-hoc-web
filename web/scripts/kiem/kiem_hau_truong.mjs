@@ -1,5 +1,5 @@
 // Kiểm phần hậu trường (docs/thiet_ke/YEU_CAU_HAU_TRUONG.md mục 5, YEU_CAU_VIEC2B.md) trên bản dựng ở cổng 3100.
-//   node scripts/kiem/kiem_hau_truong.mjs [nhóm,...]      nhóm: a1–a7, b1–b4, b6–b9 (mặc định: tất cả)
+//   node scripts/kiem/kiem_hau_truong.mjs [nhóm,...]      nhóm: a1–a7, b1–b4, b6–b9, tn (mặc định: tất cả)
 // Mọi lá số ở đây là lá số giả.
 import os from "node:os";
 import path from "node:path";
@@ -368,6 +368,25 @@ if (lam("b8")) {
   await den(k.p, "/ho-so/maubattugia94/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026"); await k.p.locator("#mt-laso").click(); await cho(k.p, 500);
   ok(await k.p.locator(".ud-note").count() === 0, "trình duyệt thường: không có dòng hướng dẫn");
   await k.ctx.close();
+}
+
+if (lam("tn")) {
+  console.log("== Trợ năng: lối bỏ qua, đọc tên chữ căn cứ");
+  const { ctx, p } = await moTrang(b, 1440, "sang");
+  await den(p, "/lap-la-so");
+  await p.keyboard.press("Tab");
+  const a = await p.evaluate(() => { const e = document.activeElement; const r = e.getBoundingClientRect(); return { t: e.textContent, x: r.left, href: e.getAttribute("href"), dich: !!document.getElementById("noi-dung") }; });
+  ok(a.t === "Bỏ qua, tới nội dung" && a.x >= 0 && a.href === "#noi-dung" && a.dich, "trang nhập: phím Tab đầu tiên tới lối bỏ qua, hiện ra, có đích", JSON.stringify(a));
+  await den(p, "/ho-so/maubattugia94/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026");
+  await p.waitForSelector(".bt-luan .tabs", { timeout: 30000 });
+  await p.keyboard.press("Tab");
+  const k = await p.evaluate(() => [document.activeElement.textContent, document.activeElement.getAttribute("href")]);
+  ok(k[0] === "Tới lá số" && k[1] === "#lcol", "trang kết quả: lối Tới lá số, Tới phần luận", k.join(" "));
+  await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c1"]').click(); await cho(p);
+  await p.locator(".bt-le .bt-chip-c", { hasText: "C3" }).first().click(); await cho(p);
+  const doc = await p.evaluate(() => document.querySelector(".bt-khay .sr[role=status]")?.textContent || "");
+  ok(/^Căn cứ trên lá số: .*trụ (Năm|Tháng|Ngày|Giờ)/.test(doc), "bấm chip căn cứ: vùng aria-live đọc tên các chữ", doc);
+  await ctx.close();
 }
 
 await b.close();

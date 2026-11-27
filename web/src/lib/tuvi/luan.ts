@@ -1,5 +1,6 @@
 /* Bài luận MẪU của PA4 (chuyển từ pa4_luan.js): mỗi đoạn mở bằng một câu in đậm nêu ý chính, sau đó diễn giải.
    Nguồn chữ là từ điển tính chất sao ngắn trong core.ts. Đây vẫn là bản mẫu; bài thật do bộ khớp luật sinh ra. */
+import { TU_VI } from "@/chu/vi";
 import { CHINH, CUNG, HOA_Y, PHU, SANG, allStars, giaiThich, mod, quanHe, van, type ChinhTinh, type Cung, type GiaiThich, type Hoa, type LaSo, type Sao } from "./core";
 
 export const cap = (t: string) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : t);
@@ -9,9 +10,9 @@ const dau = (s?: Sao) => (chinh(s).tot || "").split(",")[0].trim();
 const BRL: Record<string, string> = { "Miếu": "miếu địa, chỗ sáng nhất", "Vượng": "vượng địa, chỗ sáng", "Đắc": "đắc địa, chỗ khá sáng", "Bình": "bình địa, không sáng không tối", "Hãm": "hãm địa, chỗ tối" };
 
 /** Thẻ chủ đề: [mã, tên, cung] */
-export const TABS: [string, string, string][] = [["tong", "Tổng quan", "Mệnh"], ["tai", "Tài lộc", "Tài Bạch"], ["nghiep", "Sự nghiệp", "Quan Lộc"], ["tinh", "Tình cảm", "Phu Thê"], ["tc", "Tính cách", "Mệnh"], ["sk", "Sức khỏe", "Tật Ách"],
-  ["hd", "Anh em", "Huynh Đệ"], ["tt", "Con cái", "Tử Tức"], ["td", "Ra ngoài", "Thiên Di"], ["nb", "Bạn bè", "Nô Bộc"], ["dt", "Nhà cửa", "Điền Trạch"], ["pd", "Phúc đức", "Phúc Đức"], ["pm", "Cha mẹ", "Phụ Mẫu"]];
-const LINH_VUC: Record<string, string> = { "Mệnh": "con người bạn", "Tài Bạch": "chuyện tiền bạc", "Quan Lộc": "công việc", "Phu Thê": "chuyện lứa đôi", "Tật Ách": "sức khỏe", "Huynh Đệ": "quan hệ anh chị em", "Tử Tức": "chuyện con cái", "Thiên Di": "những lúc ra ngoài, đi xa", "Nô Bộc": "quan hệ bạn bè, đồng nghiệp", "Điền Trạch": "nhà cửa, đất đai", "Phúc Đức": "đời sống tinh thần và phúc phần", "Phụ Mẫu": "quan hệ với cha mẹ, bề trên" };
+/** Tab chủ đề (nhãn ở src/chu/vi.ts): [khóa, nhãn, cung Hán Việt]. */
+export const TABS: [string, string, string][] = TU_VI.tab;
+const LINH_VUC: Record<string, string> = { "Mệnh": "con người bạn", "Tài Bạch": "chuyện tiền bạc", "Quan Lộc": "công việc", "Phu Thê": "chuyện lứa đôi", "Tật Ách": "sức khỏe", "Huynh Đệ": "quan hệ anh chị em", "Tử Tức": "chuyện con cái", "Thiên Di": "những lúc đi xa và cách người ngoài nhìn bạn", "Nô Bộc": "quan hệ bạn bè, đồng nghiệp", "Điền Trạch": "nhà cửa, đất đai", "Phúc Đức": "đời sống tinh thần và phúc phần", "Phụ Mẫu": "quan hệ với cha mẹ, bề trên" };
 export const cungCuaThe = (m: LaSo, tab: string) => { const t = TABS.find((x) => x[0] === tab); return m.palaces.find((p) => p.name === (t ? t[2] : "Mệnh")) as Cung; };
 /** Thẻ chủ đề ứng với một cung (không lấy "Tính cách", vì Mệnh đã có "Tổng quan"). */
 export const tabOf = (name: string) => (TABS.find((t) => t[2] === name && t[0] !== "tc") || TABS[0])[0];

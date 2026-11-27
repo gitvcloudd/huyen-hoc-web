@@ -13,9 +13,9 @@
   const allStars = (p) => [...p.major, ...p.good, ...p.bad, ...p.misc];
 
   // Tên thẻ ứng với cung và lĩnh vực viết thành lời thường
-  PA4.TABS = [["tong", "Tổng quan", "Mệnh"], ["tai", "Tài lộc", "Tài Bạch"], ["nghiep", "Sự nghiệp", "Quan Lộc"], ["tinh", "Tình cảm", "Phu Thê"], ["tc", "Tính cách", "Mệnh"], ["sk", "Sức khỏe", "Tật Ách"],
-    ["hd", "Anh em", "Huynh Đệ"], ["tt", "Con cái", "Tử Tức"], ["td", "Ra ngoài", "Thiên Di"], ["nb", "Bạn bè", "Nô Bộc"], ["dt", "Nhà cửa", "Điền Trạch"], ["pd", "Phúc đức", "Phúc Đức"], ["pm", "Cha mẹ", "Phụ Mẫu"]];
-  const LINH_VUC = { "Mệnh": "con người bạn", "Tài Bạch": "chuyện tiền bạc", "Quan Lộc": "công việc", "Phu Thê": "chuyện lứa đôi", "Tật Ách": "sức khỏe", "Huynh Đệ": "quan hệ anh chị em", "Tử Tức": "chuyện con cái", "Thiên Di": "những lúc ra ngoài, đi xa", "Nô Bộc": "quan hệ bạn bè, đồng nghiệp", "Điền Trạch": "nhà cửa, đất đai", "Phúc Đức": "đời sống tinh thần và phúc phần", "Phụ Mẫu": "quan hệ với cha mẹ, bề trên" };
+  PA4.TABS = [["tong", "Tổng quan", "Mệnh"], ["tai", "Tài lộc", "Tài Bạch"], ["nghiep", "Sự nghiệp", "Quan Lộc"], ["tinh", "Tình duyên", "Phu Thê"], ["tc", "Tính cách", "Mệnh"], ["sk", "Sức khỏe", "Tật Ách"],
+    ["hd", "Anh chị em", "Huynh Đệ"], ["tt", "Con cái", "Tử Tức"], ["td", "Đi xa", "Thiên Di"], ["nb", "Bạn bè, cộng sự", "Nô Bộc"], ["dt", "Nhà đất", "Điền Trạch"], ["pd", "Phúc đức", "Phúc Đức"], ["pm", "Cha mẹ", "Phụ Mẫu"]];
+  const LINH_VUC = { "Mệnh": "con người bạn", "Tài Bạch": "chuyện tiền bạc", "Quan Lộc": "công việc", "Phu Thê": "chuyện lứa đôi", "Tật Ách": "sức khỏe", "Huynh Đệ": "quan hệ anh chị em", "Tử Tức": "chuyện con cái", "Thiên Di": "những lúc đi xa và cách người ngoài nhìn bạn", "Nô Bộc": "quan hệ bạn bè, đồng nghiệp", "Điền Trạch": "nhà cửa, đất đai", "Phúc Đức": "đời sống tinh thần và phúc phần", "Phụ Mẫu": "quan hệ với cha mẹ, bề trên" };
   PA4.cungCuaThe = (m, tab) => { const t = PA4.TABS.find((x) => x[0] === tab); return m.palaces.find((p) => p.name === (t ? t[2] : "Mệnh")); };
 
   function nhanXetHoi(g) {

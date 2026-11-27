@@ -1,6 +1,7 @@
 "use client";
 /* Khối Ngũ hành của khay (YEU_CAU_VIEC2.md mục 5 và 8): vòng ngũ hành, thanh lực "máy đo", thanh vượng/nhược 5 nấc,
    các chip Cách, Dụng, Hỉ, Kỵ. Lực lấy từ phieu_may.json; Dụng, Hỉ, Kỵ chỉ lấy từ dòng NỀN của phiếu luận. */
+import { BAT_TU as C } from "@/chu/vi";
 import { HANH, MA_HANH, NAC, hanhCua, nacThan, type Hanh, type PhieuMay } from "@/lib/bat-tu/phieu";
 
 /** Thứ tự tương sinh quanh vòng, Hỏa ở đỉnh, đi theo chiều kim đồng hồ: Hỏa → Thổ → Kim → Thủy → Mộc. */
@@ -29,10 +30,10 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
   // ngôi sao tương khắc: nối mỗi nút với nút cách một
   const sao = pos.map((a, i) => { const b = pos[(i + 2) % 5]; return `M${a.x.toFixed(1)} ${a.y.toFixed(1)}L${b.x.toFixed(1)} ${b.y.toFixed(1)}`; }).join("");
   const nac = nacThan(thanBai || may.cach_may?.than || "");
-  const tomTat = `Lực ngũ hành theo máy đo: ${HANH.map((h) => `${h} ${phanTram(luc[h] || 0)}`).join(", ")}. Nhật chủ ${nhatChu} ${hNC}.` + (nen ? ` Dụng ${nen.dung.join(", ")}; hỉ ${nen.hi.join(", ")}; kỵ ${nen.ky.join(", ")}.` : "");
+  const tomTat = C.tomTatLuc(HANH.map((h) => `${h} ${phanTram(luc[h] || 0)}`).join(", "), nhatChu, hNC) + (nen ? C.tomTatNen(nen.dung.join(", "), nen.hi.join(", "), nen.ky.join(", ")) : "");
   const cachMay = may.cach_may?.cach;
   return (
-    <section className="bt-nh" aria-label="Ngũ hành">
+    <section className="bt-nh" aria-label={C.nguHanh}>
       <div className="bt-nh-vong">
         <svg viewBox="0 0 390 300" role="img" aria-label={tomTat}>
           <defs>
@@ -51,8 +52,8 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
                 {v === "hi" ? <circle className="bt-vo" cx={x} cy={y} r={r + 6} /> : null}
                 {v === "ky" ? <circle className="bt-vo ky" cx={x} cy={y} r={r + 6} /> : null}
                 <circle className="bt-nut" cx={x} cy={y} r={r} />
-                <text className="bt-nh-t" x={lx} y={ly} textAnchor={neo}>{h}{h === hNC ? <tspan className="bt-nh-nc"> · Nhật chủ</tspan> : null}</text>
-                <text className="bt-nh-p" x={lx} y={ly + 16} textAnchor={neo}>{phanTram(luc[h] || 0)}{v ? ` · ${{ dung: "Dụng", hi: "Hỉ", ky: "Kỵ" }[v]}` : ""}</text>
+                <text className="bt-nh-t" x={lx} y={ly} textAnchor={neo}>{h}{h === hNC ? <tspan className="bt-nh-nc">{C.nhatChuNho}</tspan> : null}</text>
+                <text className="bt-nh-p" x={lx} y={ly + 16} textAnchor={neo}>{phanTram(luc[h] || 0)}{v ? ` · ${{ dung: C.dung, hi: C.hi, ky: C.ky }[v]}` : ""}</text>
               </g>
             );
           })}
@@ -60,20 +61,20 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
         <div className="bt-luc" aria-hidden="true">
           {HANH.map((h) => <i key={h} data-h={MA_HANH[h]} style={{ flexGrow: luc[h] || 0 }} title={`${h} ${phanTram(luc[h] || 0)}`} />)}
         </div>
-        <p className="bt-luc-n">máy đo{nen ? "" : " · chưa có bài luận nên chưa đánh dấu Dụng, Hỉ, Kỵ"}</p>
-        {nen ? <p className="bt-vo-cg"><span><i className="d" aria-hidden="true" />vòng đôi: Dụng</span><span><i className="hi" aria-hidden="true" />vòng đơn: Hỉ</span><span><i className="k" aria-hidden="true" />vòng đứt: Kỵ</span></p> : null}
+        <p className="bt-luc-n">{C.mayDo}{nen ? "" : C.chuaDanhDau}</p>
+        {nen ? <p className="bt-vo-cg"><span><i className="d" aria-hidden="true" />{C.vongDoi}</span><span><i className="hi" aria-hidden="true" />{C.vongDon}</span><span><i className="k" aria-hidden="true" />{C.vongDut}</span></p> : null}
       </div>
       <div className="bt-nh-ben">
         <div className="bt-vn" data-h={MA_HANH[hNC]}>
-          <p className="bt-nh-h">Thân vượng hay nhược</p>
-          <ol aria-label={`Nhật chủ ${NAC[nac]}`}>
+          <p className="bt-nh-h">{C.thanVuong}</p>
+          <ol aria-label={C.nhatChuNac(NAC[nac])}>
             {NAC.map((t, i) => <li key={t} className={i === nac ? "on" : undefined} aria-current={i === nac ? "true" : undefined}><i aria-hidden="true" /><span>{t}</span></li>)}
           </ol>
-          <p className="bt-vn-n">{thanBai ? "theo phiếu luận" : "theo máy"}</p>
+          <p className="bt-vn-n">{thanBai ? C.theoPhieu : C.theoMay}</p>
         </div>
         <div className="bt-nen-c">
-          {nen?.cach || cachMay ? <span className="bt-c"><small>Cách</small><b>{cachMay || nen?.cach}</b>{nen?.cach && nen.cach !== cachMay ? <em>{nen.cach}</em> : null}</span> : null}
-          {nen ? ([["Dụng", nen.dung], ["Hỉ", nen.hi], ["Kỵ", nen.ky]] as const).map(([t, ds]) => ds.length ? (
+          {nen?.cach || cachMay ? <span className="bt-c"><small>{C.cach}</small><b>{cachMay || nen?.cach}</b>{nen?.cach && nen.cach !== cachMay ? <em>{nen.cach}</em> : null}</span> : null}
+          {nen ? ([[C.dung, nen.dung], [C.hi, nen.hi], [C.ky, nen.ky]] as const).map(([t, ds]) => ds.length ? (
             <span key={t} className="bt-c"><small>{t}</small>{ds.map((h) => <b key={h} data-h={MA_HANH[h]} className="bt-c-h">{h}</b>)}</span>
           ) : null) : null}
         </div>

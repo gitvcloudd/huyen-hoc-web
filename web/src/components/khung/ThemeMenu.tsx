@@ -1,5 +1,6 @@
 "use client";
 /* Nút chọn giao diện Sáng / Ấm / Tối (giữ đúng cấu trúc và lớp CSS của PA4: .thm, .thm-b, .thm-m). */
+import { KHUNG } from "@/chu/vi";
 import { useEffect, useRef, useState } from "react";
 import { THEMES, datTheme, layTheme, type Theme } from "@/lib/theme";
 
@@ -30,7 +31,7 @@ export default function ThemeMenu({ gon = false }: { gon?: boolean }) {
   return (
     <div className="thm" ref={goc}>
       <button ref={nut} type="button" className="thm-b" aria-haspopup="menu" aria-expanded={mo} onClick={(e) => { e.stopPropagation(); setMo(!mo); }}>
-        {gon ? null : <span className="thm-l">Giao diện: </span>}
+        {gon ? null : <span className="thm-l">{KHUNG.giaoDien}</span>}
         <b suppressHydrationWarning>{THEMES[t]}</b>
         <svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.5" /></svg>
       </button>

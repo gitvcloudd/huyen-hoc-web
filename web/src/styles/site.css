@@ -165,3 +165,7 @@ p.pb{margin:4px 0 0}
 /* trình duyệt trong ứng dụng (B8) */
 .ud-note{margin:6px 4px 4px;font-size:12.5px;line-height:1.5;color:var(--ink2);max-width:260px}
 .mact+.ud-note{max-width:none;margin:0 2px 8px;text-align:right}
+
+/* lối bỏ qua tới nội dung: ẩn, hiện khi có tiêu điểm bàn phím (WCAG 2.4.1) */
+.bo-qua{position:absolute;left:-9999px;top:6px;z-index:100;display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border:2px solid var(--focus);border-radius:999px;background:var(--paper);color:var(--ink);font-size:14px;font-weight:600}
+.bo-qua:focus{left:12px}

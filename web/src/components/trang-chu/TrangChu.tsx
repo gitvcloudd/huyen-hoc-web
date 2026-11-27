@@ -2,6 +2,7 @@
 /* Trang chủ, chuyển từ PA4 (home và homeMobile trong pa4.html).
    Máy tính: cuộn từng tranh có dừng, tranh sáng rõ, mô tả chỉ hiện khi di chuột, có tiêu điểm hoặc chạm lần đầu.
    Điện thoại (≤760px): tranh rộng hết màn xếp dọc, chữ đè chân tranh, menu dạng tấm. Hai bố cục cùng có trong trang, CSS chọn bản hiện. */
+import { KHUNG, TRANG_CHU as C } from "@/chu/vi";
 import { TEN_TRANG } from "@/chu/vi";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -12,12 +13,12 @@ import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 
 type Muc = { k: string; t: string; sub: string; r: string; moi: string; go?: string };
 const SP: Muc[] = [
-  { k: "tuvi", t: "Lá số Tử Vi", sub: "Đẩu số · Nam phái", r: "Luận theo sách, hỏi thêm bằng AI", moi: "Nhập ngày giờ sinh để lập lá số và đọc luận giải theo sách.", go: "/lap-la-so?mon=tu-vi" },
-  { k: "battu", t: "Bát tự", sub: "Tử Bình · Điều hậu", r: "Tứ trụ, ngũ hành, đại vận", moi: "Nhập ngày giờ sinh để lập tứ trụ và đọc bài luận Bát tự.", go: "/lap-la-so?mon=bat-tu" },
-  { k: "hop", t: "Xem hợp lá số", sub: "Hai lá số cạnh nhau", r: "Sắp có", moi: "Sắp có. Đặt hai lá số cạnh nhau để xem chỗ hợp, chỗ vênh." },
-  { k: "thu-vien", t: "Thư viện sách", sub: "Kinh điển đã số hóa", r: "Sắp có", moi: "Sắp có. Đọc các câu sách mà phần luận trích dẫn." },
+  { ...C.muc[0], go: "/lap-la-so?mon=tu-vi" },
+  { ...C.muc[1], go: "/lap-la-so?mon=bat-tu" },
+  { ...C.muc[2] },
+  { ...C.muc[3] },
 ];
-const LK = [{ href: "/phuong-phap", t: "Phương pháp và nguồn sách" }, { href: "/xem-hop", t: "Xem hợp lá số" }, { href: "/thu-vien", t: "Thư viện sách" }];
+const LK = [{ href: "/phuong-phap", t: KHUNG.phuongPhap }, { href: "/xem-hop", t: KHUNG.xemHopDai }, { href: "/thu-vien", t: KHUNG.thuVienDai }];
 const boSapCo = (s: string) => s.replace(/^Sắp có\. /, "");
 const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -72,9 +73,9 @@ function MayTinh() {
   }, []);
   return (
     <section className="h">
-      <div className="h-top"><Link className="wm" href="/"><b>{TEN_TRANG}</b><span>Tử Vi · Bát tự</span></Link><div className="acct"><DaLap /><ThemeMenu /></div></div>
+      <div className="h-top"><Link className="wm" href="/"><b>{TEN_TRANG}</b><span>{C.phuDe}</span></Link><div className="acct"><DaLap /><ThemeMenu /></div></div>
       <div className="h-mid">
-        <nav className="h-nav" aria-label="Các mục">
+        <nav className="h-nav" aria-label={C.cacMuc}>
           <ul>{SP.map((x, k) => <li key={x.k}><button type="button" aria-current={k === spi} onClick={() => toKRef.current(k)}>{x.t}</button></li>)}</ul>
           <div className="sub">{SP[spi].sub}</div>
         </nav>
@@ -93,7 +94,7 @@ function MayTinh() {
                   <div className="h-card is-off" aria-disabled="true" tabIndex={0} role="group" aria-label={`${s.t}, sắp có`}>
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={`/tranh/${s.k}.webp`} alt="" />
-                    <span className="h-txt"><b>{s.t}</b><i>Sắp có</i><span>{boSapCo(s.moi)}</span></span>
+                    <span className="h-txt"><b>{s.t}</b><i>{C.sapCo}</i><span>{boSapCo(s.moi)}</span></span>
                   </div>
                 )}
               </div>
@@ -103,8 +104,8 @@ function MayTinh() {
         </div>
         <div className="h-right" aria-live="polite"><span>{SP[spi].r}</span><em>0{spi + 1}</em></div>
       </div>
-      <footer className="h-foot"><nav aria-label="Liên kết">{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav>
-        <div className="r">{TEN_TRANG} · Trang cá nhân, dùng cho bạn bè, không thương mại<br />Lịch Việt Nam UTC+7 · bộ lập số Nhật Nguyệt<br /><span className="pb">{DONG_PHIEN_BAN}</span></div></footer>
+      <footer className="h-foot"><nav aria-label={KHUNG.lienKet}>{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav>
+        <div className="r">{TEN_TRANG} · {C.chanRieng}<br />{C.chanLich}<br /><span className="pb">{DONG_PHIEN_BAN}</span></div></footer>
     </section>
   );
 }
@@ -136,12 +137,12 @@ function DienThoai() {
     else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
   };
   const txt = (s: Muc, k: number) => (
-    <span className="hm-txt"><i>0{k + 1} / {s.sub}</i><b>{s.t}</b><span>{s.go ? s.moi : boSapCo(s.moi)}</span>{s.go ? null : <em>Sắp có</em>}</span>
+    <span className="hm-txt"><i>0{k + 1} / {s.sub}</i><b>{s.t}</b><span>{s.go ? s.moi : boSapCo(s.moi)}</span>{s.go ? null : <em>{C.sapCo}</em>}</span>
   );
   return (
     <div className="hm">
-      <header className="hm-top"><Link className="wm" href="/"><b>{TEN_TRANG}</b><span>Tử Vi · Bát tự</span></Link>
-        <div className="hm-r"><ThemeMenu gon /><button ref={mb} type="button" className="hm-menu" id="menuB" aria-expanded={mo} aria-controls="menuS" aria-label="Mở danh sách mục" onClick={() => setMo(true)}>
+      <header className="hm-top"><Link className="wm" href="/"><b>{TEN_TRANG}</b><span>{C.phuDe}</span></Link>
+        <div className="hm-r"><ThemeMenu gon /><button ref={mb} type="button" className="hm-menu" id="menuB" aria-expanded={mo} aria-controls="menuS" aria-label={C.moDanhSach} onClick={() => setMo(true)}>
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg></button></div></header>
       <main className="hm-list" ref={list}>
         {SP.map((s, k) => s.go ? (
@@ -156,20 +157,20 @@ function DienThoai() {
           </div>
         ))}
       </main>
-      <footer className="hm-foot"><nav aria-label="Liên kết">{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav><p>{TEN_TRANG}. Trang cá nhân, dùng cho bạn bè, không thương mại. Lịch Việt Nam UTC+7, bộ lập số Nhật Nguyệt.</p><p className="pb">{DONG_PHIEN_BAN}</p></footer>
-      <div className="hm-sheet" id="menuS" role="dialog" aria-modal="true" aria-label="Danh sách mục" hidden={!mo} ref={sh} onKeyDown={giu} onClick={(e) => { if (e.target === sh.current) dong(); }}>
+      <footer className="hm-foot"><nav aria-label={KHUNG.lienKet}>{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav><p>{TEN_TRANG}. {C.chanDienThoai}</p><p className="pb">{DONG_PHIEN_BAN}</p></footer>
+      <div className="hm-sheet" id="menuS" role="dialog" aria-modal="true" aria-label={C.danhSachMuc} hidden={!mo} ref={sh} onKeyDown={giu} onClick={(e) => { if (e.target === sh.current) dong(); }}>
         <div className="hm-sh-in">
-          <div className="hm-sh-h"><b>Các mục</b><button type="button" className="hm-x" aria-label="Đóng danh sách mục" onClick={dong}>×</button></div>
+          <div className="hm-sh-h"><b>{C.cacMuc}</b><button type="button" className="hm-x" aria-label={C.dongDanhSach} onClick={dong}>×</button></div>
           <ul className="hm-sh-l">{SP.map((s, k) => (
             <li key={s.k}><button type="button" data-den={k} onClick={() => { setMo(false); document.getElementById(`hm-${k}`)?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth", block: "start" }); }}>
-              <span>0{k + 1}</span><b>{s.t}</b><small>{s.go ? s.sub : "Sắp có"}</small></button></li>
+              <span>0{k + 1}</span><b>{s.t}</b><small>{s.go ? s.sub : C.sapCo}</small></button></li>
           ))}</ul>
           {ds.length ? (
-            <div className="hm-sh-ds"><b>Lá số đã lập</b><ul>{ds.slice(0, 6).map((h) => (
-              <li key={h.ma}><span>{h.ten || ngayHien(h)}</span><Link href={duongDan(h, "tu-vi")}>Tử Vi</Link><Link href={duongDan(h, "bat-tu")}>Bát tự</Link></li>
+            <div className="hm-sh-ds"><b>{C.daLap}</b><ul>{ds.slice(0, 6).map((h) => (
+              <li key={h.ma}><span>{h.ten || ngayHien(h)}</span><Link href={duongDan(h, "tu-vi")}>{KHUNG.monTuVi}</Link><Link href={duongDan(h, "bat-tu")}>{KHUNG.monBatTu}</Link></li>
             ))}</ul></div>
           ) : null}
-          <nav className="hm-sh-f" aria-label="Liên kết">{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav>
+          <nav className="hm-sh-f" aria-label={KHUNG.lienKet}>{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav>
         </div>
       </div>
     </div>

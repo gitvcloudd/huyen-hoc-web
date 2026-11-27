@@ -300,10 +300,10 @@ Giai đoạn 3. Nên
 Giai đoạn 4. Nợ kỹ thuật, chữ, dọn dẹp
 - [x] V2b: Playwright vào `devDependencies`; bỏ đường dẫn mặc định trỏ sang `astro-lens`. Bằng chứng: `playwright` 1.62.1 trong `web/package.json`; `scripts/kiem/chung.mjs` nạp gói `playwright`, `TRINH_DUYET=webkit` để chạy WebKit.
 - [x] V2b: `chay-py.ts`: đường dẫn tuyệt đối từ gốc `web/`; lệnh Python chọn được qua biến môi trường. Bằng chứng: `chay-py.ts` (`BAT_TU_GOC_DUNG` đặt lúc dựng, `BAT_TU_WEB_GOC`, `BAT_TU_PYTHON`, hạn chờ 30 giây).
-- [ ] V2b: Lối "bỏ qua tới nội dung" ở `ThanhDau`, `ThanhKetQua`; vùng `aria-live` đọc tên chữ căn cứ khi bấm chip.
+- [x] V2b: Lối "bỏ qua tới nội dung" ở `ThanhDau`, `ThanhKetQua`; vùng `aria-live` đọc tên chữ căn cứ khi bấm chip. Bằng chứng: `.bo-qua` trong hai thanh đầu, `DOC_SANG` trong `TrangBatTu.tsx`; `kiem_hau_truong.mjs tn` 3/3.
 - [x] V2b: D9: xóa `src/app/(thiet-ke)/` và các tệp chỉ phục vụ nó. Dựng và lint sạch sau khi xóa. Bằng chứng: đã xóa `(thiet-ke)`, `lib/tuvi.ts`, `lib/mau.ts`, `components/tuvi/{BirthForm,ChatBox,useChart,tuvi-base.css}`; trang website chuyển lên gốc `src/app/` (một layout gốc); dựng và lint sạch.
-- [ ] V2b: Gom chữ giao diện về một tệp; đổi nhãn tab Tử Vi; sửa bộ kiểm và nguồn PA4 cho khớp.
-- [ ] V2b: `ChuaCo`: đổi chữ "Phần luận tự động chưa nối. Trang đang hiện lá số và các phép tính."; ghi trong `07` là phải bỏ khi có bài nền.
+- [x] V2b: Gom chữ giao diện về một tệp; đổi nhãn tab Tử Vi; sửa bộ kiểm và nguồn PA4 cho khớp. Bằng chứng: `web/src/chu/vi.ts` (khung chung, trang chủ, trang nhập, Tử Vi, Bát tự, khung luận); nhãn tab Tình duyên, Anh chị em, Đi xa, Bạn bè cộng sự, Nhà đất, tên cung Hán Việt hiện khi rê chuột; `pa4_luan.js`, `core.js` sửa cùng. Không gom: bài luận mẫu Tử Vi (`luan.ts`, `phan-tich.tsx`) và chữ trong bản vẽ lá số PA4 (`LaSo.tsx`).
+- [x] V2b: `ChuaCo`: đổi chữ "Phần luận tự động chưa nối. Trang đang hiện lá số và các phép tính."; ghi trong `07` là phải bỏ khi có bài nền. Bằng chứng: `LUAN.chua` trong `vi.ts`; ghi ở `07` Phần 8.
 
 Giai đoạn 5. Tên trang, lớp mã vào trang, chuẩn bị triển khai
 - [ ] V2b: Tên "Vấn Thiên Các" ở mọi chỗ; hai phương án biểu tượng kèm ảnh.

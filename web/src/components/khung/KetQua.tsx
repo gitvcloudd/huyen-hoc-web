@@ -2,6 +2,7 @@
 /* Trang kết quả của một hồ sơ: đọc mã trên đường dẫn và thông tin sinh ở phần # (YEU_CAU_HAU_TRUONG.md A2), rồi dựng trang của môn.
    Đường dẫn cũ dạng ?… vẫn mở được: đọc xong thì đổi sang # bằng history.replaceState (bỏ tên, nơi sinh khỏi đường dẫn).
    Tên lấy từ "Lá số đã lập" trong trình duyệt này nếu có. Chỉ dựng trong trình duyệt. */
+import { KHUNG } from "@/chu/vi";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { use, useEffect, useMemo, useSyncExternalStore } from "react";
@@ -39,7 +40,7 @@ export default function KetQua({ mon }: { mon: Mon }) {
   // Chỉ để kiểm trang lỗi (kiem_hau_truong.mjs, A4): ?gia=nem làm trang kết quả ném lỗi.
   if (new URLSearchParams(search).get("gia") === "nem") throw new Error("lỗi giả để kiểm trang lỗi");
   if (!hs) return (
-    <main className="loi-hs"><h1>Không mở được lá số</h1><p>Đường dẫn thiếu ngày giờ sinh hoặc mã hồ sơ không đúng. Lập lại lá số hoặc chọn trong danh sách đã lập.</p><Link href="/lap-la-so">Lập lá số</Link></main>
+    <main className="loi-hs" id="noi-dung"><h1>{KHUNG.khongMo}</h1><p>{KHUNG.khongMoCau}</p><Link href="/lap-la-so">{KHUNG.lapLaSo}</Link></main>
   );
   // Khóa dựng lại: chỉ thông tin sinh (không gồm trạng thái đang đọc ở phần #).
   const khoa = `${hs.ma}|${thamSo({ ...hs, nx: undefined })}`;
