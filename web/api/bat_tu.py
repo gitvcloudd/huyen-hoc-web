@@ -56,6 +56,17 @@ def lenh_lap(hs, phieu, may):
     gioi = "nu" if hs.get("gt") == "nu" else "nam"
     nam = int(hs["nam_xem"])
     a = [sys.executable, os.path.join(ENGINE, "scripts", "bazi_calc.py"), "--ngay", d, "--gio", gio, "--gioi", gioi, "--nam-xem", str(nam), "--json", "--luu", phieu]
+    tz = hs.get("tz")
+    if tz is not None:  # múi giờ đã chốt (sinh ở nước ngoài, hoặc người dùng đã đổi giờ về UTC+7)
+        try:
+            tz = float(tz)
+        except (TypeError, ValueError):
+            raise LoiNhap("Múi giờ không hợp lệ.")
+        if not -12 <= tz <= 14:
+            raise LoiNhap("Múi giờ không hợp lệ.")
+        a += ["--tz", ("%g" % tz)]
+    elif hs.get("mien") in ("bac", "nam"):  # sinh ở Việt Nam 1947-1975: bộ tính tra múi giờ theo miền
+        a += ["--mien", hs["mien"]]
     if hs.get("lich") == "am":
         a.append("--am-lich")
         if hs.get("nhuan"):

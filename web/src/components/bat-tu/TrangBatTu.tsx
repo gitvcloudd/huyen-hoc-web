@@ -3,12 +3,14 @@
    Khay trái: bàn tứ trụ kèm đường nối, công tắc tàng can, khối Ngũ hành, thước vận. Khung phải: luận hai chế độ Đọc bài / Xem căn cứ.
    Dữ liệu: POST /api/bat-tu (phieu.json, phieu_may.json từ bộ tính thật) và GET /api/bat-tu/bai (bài luận, phiếu luận; hợp đồng trong VIEC2_BAO_CAO.md).
    Thử trạng thái: ?gia=dang (đang luận, dữ liệu giả lập) hoặc ?gia=loi (lỗi). */
+import GhiChuUngDung from "@/components/khung/GhiChuUngDung";
+import { TEN_TRANG } from "@/chu/vi";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useSearchParams } from "next/navigation";
 import HoiAI from "@/components/khung/HoiAI";
 import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
-import { DS, datHash, duongDanSua, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
+import { DS, datHash, docHash, duongDanSua, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
 const MON_TRANG = "bat-tu";
 import { homNayChuoi } from "@/lib/nam-xem";
 import { BO_TINH, DONG_PHIEN_BAN } from "@/lib/phien-ban";
@@ -29,6 +31,8 @@ const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:7
 const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 type LaSoBT = { p: Phieu; may: PhieuMay; qh: QuanHe[] };
 type Tang = "goc" | "dai" | "nien" | "nguyet";
+/** Tên chương trên đường dẫn (B3), ví dụ #…&c=tai-chinh&t=can-cu. */
+const SLUG: Record<string, string> = { tong: "tong-quan", c1: "tinh-cach", c2: "gia-dinh", c3: "su-nghiep", c4: "tai-chinh", c5: "tinh-cam", c6: "con-cai", c7: "suc-khoe", c8: "noi-o", c9: "nguyen-tac", van: "van-trinh" };
 
 export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const gia0 = useSearchParams().get("gia");
@@ -38,14 +42,15 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const [lanTai, setLanTai] = useState(0);
   const [mtab, setMtab] = useState<MTab>("luan");
   const [ai, setAi] = useState(false);
-  const [che, setChe] = useState<Che>("doc");
-  const [chuong, setChuong] = useState("tong");
+  // Trạng thái đang đọc lấy từ phần # (B3): c = chương, t = can-cu, tg/dv/ln/lt = tầng thời gian.
+  const [che, setChe] = useState<Che>(() => (docHash().get("t") === "can-cu" ? "cancu" : "doc"));
+  const [chuong, setChuong] = useState(() => { const c = docHash().get("c"); return Object.entries(SLUG).find(([, v]) => v === c)?.[0] || "tong"; });
   const [chon, setChon] = useState<Chon | null>(null);
   const [ro, setRo] = useState<{ o: string[]; qh: string | null } | null>(null);
   const [ghim, setGhim] = useState<{ o: string[]; qh: string | null } | null>(null);
   const [hienTang, setHienTang] = useState(true);
-  const [van, setVan] = useState<ChonVan>({ dv: null, nam: null, thang: null });
-  const [tang, setTang] = useState<Tang>("goc");
+  const [van, setVan] = useState<ChonVan>(() => { const q = docHash(); return { dv: soTrongKhoang(q.get("dv"), 0, 20), nam: soTrongKhoang(q.get("ln"), 1900, 2200), thang: soTrongKhoang(q.get("lt"), 1, 12) }; });
+  const [tang, setTang] = useState<Tang>(() => { const t = docHash().get("tg"); return t === "dai" || t === "nien" || t === "nguyet" ? t : "goc"; });
   const [moRong, setMoRong] = useState(false);
   const [taiMo, setTaiMo] = useState(false);
   const [xuat, setXuat] = useState<null | "png" | "in">(null);
@@ -54,6 +59,10 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const rc = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null), moB = useRef<HTMLButtonElement>(null);
 
   useEffect(() => { DS.them(hs); }, [hs]);
+  // Ghi chỗ đang đọc vào phần # (không tạo mục lịch sử mới) (B3).
+  useEffect(() => {
+    datHash({ c: chuong === "tong" ? null : SLUG[chuong], t: che === "cancu" ? "can-cu" : null, tg: tang === "goc" ? null : tang, dv: tang === "goc" ? null : van.dv, ln: tang === "nien" || tang === "nguyet" ? van.nam : null, lt: tang === "nguyet" ? van.thang : null });
+  }, [chuong, che, tang, van]);
   useEffect(() => {
     document.title = `${tieuDeHoSo(hs)} · Bát tự`;
     const mq = matchMedia("(max-width:760px)"); const f = () => setHep(mq.matches); f();
@@ -62,21 +71,24 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
 
   // Lá số từ bộ tính thật. Lưu trong phiên (sessionStorage) theo khóa băm của hồ sơ, năm xem và phiên bản bộ tính (B4):
   // mở lại trong cùng phiên thì không gọi lại. Chỉ chạy lại khi thông tin sinh hoặc năm xem đổi, không theo tên hay trạng thái đang đọc.
-  const khoaSinh = `${hs.lich}|${hs.d}|${hs.gio || ""}|${hs.chi ?? ""}|${hs.gt}|${hs.nhuan ? 1 : 0}`;
+  const khoaSinh = `${hs.lich}|${hs.d}|${hs.gio || ""}|${hs.chi ?? ""}|${hs.gt}|${hs.nhuan ? 1 : 0}|${hs.mien || ""}|${hs.tz ?? ""}`;
   const nxDau = hs.nx;
   useEffect(() => {
     let huy = false;
-    const [lich, d, gio, , gt, nh] = khoaSinh.split("|");
+    const [lich, d, gio, , gt, nh, mien, tz] = khoaSinh.split("|");
     const dung = (j: { phieu: string; phieu_may: string }) => { const p = JSON.parse(j.phieu) as Phieu; setLs({ p, may: JSON.parse(j.phieu_may), qh: quanHeNguyenCuc(p) }); };
-    const daLuu = nxDau ? docPhien(khoaPhien(khoaSinh, nxDau)) : null;
+    // Chưa có năm xem trên đường dẫn: dùng năm bộ tính đã chọn hôm nay cho hồ sơ này (nếu đã tính trong phiên).
+    const homNay = homNayChuoi().slice(0, 10);
+    const namDaChon = nxDau || Number(docPhienChu(khoaPhien(khoaSinh, 0, homNay))) || 0;
+    const daLuu = namDaChon ? docPhien(khoaPhien(khoaSinh, namDaChon)) : null;
     if (daLuu) { dung(daLuu); return; }
-    fetch("/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich, d, gio: gio || null, gt, nhuan: nh === "1", ...(nxDau ? { nam_xem: nxDau } : { hom_nay: homNayChuoi() }) }) })
+    fetch("/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich, d, gio: gio || null, gt, nhuan: nh === "1", ...(mien ? { mien } : {}), ...(tz ? { tz: +tz } : {}), ...(nxDau ? { nam_xem: nxDau } : { hom_nay: homNayChuoi() }) }) })
       .then((r) => r.json())
       .then((j) => {
         if (huy) return;
         if (j.loi || !j.phieu) { setLs({ loi: j.loi || "Bộ tính không trả kết quả." }); return; }
         dung(j);
-        if (j.nam_xem) ghiPhien(khoaPhien(khoaSinh, j.nam_xem), { phieu: j.phieu, phieu_may: j.phieu_may });
+        if (j.nam_xem) { ghiPhien(khoaPhien(khoaSinh, j.nam_xem), { phieu: j.phieu, phieu_may: j.phieu_may }); if (!nxDau) ghiPhienChu(khoaPhien(khoaSinh, 0, homNay), String(j.nam_xem)); }
         if (!nxDau && j.nam_xem) datHash({ nx: j.nam_xem }); // năm xem lên đường dẫn để mở lại đúng như lúc xem (A1)
       })
       .catch(() => { if (!huy) setLs({ loi: "Không gọi được bộ tính. Kiểm tra kết nối mạng rồi tải lại trang." }); });
@@ -174,6 +186,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
           <a className="bt-bo" href="#rc">Bỏ qua lá số, tới phần luận</a>
           {tangUI("tl tl2", "tl2")}
           <div className="mact"><button type="button" id="taiM" disabled={!la} onClick={() => setXuat("png")}>{ICO.tai}Tải lá số</button></div>
+          <GhiChuUngDung />
           {!ls ? <XuongBan /> : "loi" in ls ? (
             <div className="bt-loi" role="alert"><h2>Không lập được lá số</h2><p>{ls.loi}</p><a className="bt-thu" href={duongDanSua(hs, MON_TRANG)}>Sửa ngày sinh</a></div>
           ) : (
@@ -214,7 +227,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
                 }}>
                   <button type="button" role="menuitem" data-tai="png" disabled={!la} onClick={() => { setTaiMo(false); setXuat("png"); }}>Ảnh khay lá số (PNG)</button>
                   <button type="button" role="menuitem" data-tai="in" disabled={!la || !baiL} onClick={() => { setTaiMo(false); setXuat("in"); }}>Bài luận (in hoặc lưu PDF)</button>
-                </div>
+                <GhiChuUngDung /></div>
               </div>
             </div>
           </div>
@@ -262,14 +275,16 @@ function thangHomNay(ds: { thang: number; tu: string; den: string }[]) {
 }
 /* ---------- lưu kết quả bộ tính trong phiên (B4) ---------- */
 /** Khóa băm (FNV-1a) để sessionStorage không giữ ngày sinh dạng chữ trong tên khóa. */
-function khoaPhien(sinh: string, nam: number) {
-  let h = 0x811c9dc5; const s = `${sinh}|${nam}|${BO_TINH}`;
+function khoaPhien(sinh: string, nam: number, them = "") {
+  let h = 0x811c9dc5; const s = `${sinh}|${nam}|${BO_TINH}|${them}`;
   for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193); }
   return `hh-bt:${(h >>> 0).toString(16)}`;
 }
 function docPhien(k: string): { phieu: string; phieu_may: string } | null {
   try { const v = sessionStorage.getItem(k); return v ? JSON.parse(v) : null; } catch { return null; }
 }
+const docPhienChu = (k: string) => { try { return sessionStorage.getItem(k); } catch { return null; } };
+const ghiPhienChu = (k: string, v: string) => { try { sessionStorage.setItem(k, v); } catch { /* bỏ qua */ } };
 function ghiPhien(k: string, v: { phieu: string; phieu_may: string }) {
   try { sessionStorage.setItem(k, JSON.stringify(v)); } catch { /* đầy hoặc bị chặn: lần sau tính lại */ }
 }
@@ -302,7 +317,7 @@ function Xuat({ kieu, la, bai, nen, pl, hs, tenFile, onXong }: { kieu: "png" | "
     return () => { huy = true; };
   }, [kieu, onXong, tenFile]);
   const [y, mo, d] = hs.d.split("-");
-  const dau = <div className="in-h"><b>Lá số Bát tự</b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}{hs.gio ? `, ${hs.gio}` : ""}, {hs.gt === "nu" ? "nữ" : "nam"} · {la.p.tu_tru.map((t) => t.can_chi).join(" · ")} · năm xem {la.p.luu_nien[0]?.nam}</span></div>;
+  const dau = <div className="in-h"><b>Lá số Bát tự<small>{TEN_TRANG}</small></b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}{hs.gio ? `, ${hs.gio}` : ""}, {hs.gt === "nu" ? "nữ" : "nam"} · {la.p.tu_tru.map((t) => t.can_chi).join(" · ")} · năm xem {la.p.luu_nien[0]?.nam}</span></div>;
   const khay = (
     <div className="bt-xk bt-khay">
       {dau}

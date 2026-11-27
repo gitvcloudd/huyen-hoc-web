@@ -136,3 +136,32 @@ p.pb{margin:4px 0 0}
 .ds-c button:hover{color:var(--ink)}
 .n-l .ds{max-width:440px}
 @media (max-width:760px),(pointer:coarse){.ds-mo a,.ds-c button,.ds-bao button{min-height:44px}.ds-x{width:44px;height:44px}}
+
+/* chia sẻ đường dẫn (YEU_CAU_HAU_TRUONG.md B2) */
+.cs{position:relative}
+.cs-b{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-size:13.5px;color:var(--ink2);white-space:nowrap;cursor:pointer}
+.cs-b:hover{color:var(--ink);border-color:var(--line)}
+.cs-b svg{width:15px;height:15px}
+.cs-m{width:min(320px,calc(100vw - 24px))}
+.cs-nhac{margin:2px 2px 6px;font-size:13.5px;line-height:1.5;color:var(--ink)}
+.cs-ten{margin:0 0 4px}
+.cs-go{width:100%;min-height:44px;margin-top:6px}
+.cs-bao{min-height:1.4em;margin:8px 2px 2px;font-size:13px;line-height:1.45;color:var(--ink2);overflow-wrap:anywhere}
+@media (max-width:760px){.cs-b{min-height:44px}.cs-b span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.cs-b{min-width:44px;justify-content:center;padding:6px 10px}}
+
+/* múi giờ giờ sinh (YEU_CAU_HAU_TRUONG.md B9) */
+.gio-chu{margin:8px 2px 0;font-size:12.5px;line-height:1.5;color:var(--ink2)}
+.mg{margin:6px 0 0}
+.mg-r{margin:6px 2px 0;font-size:13px;line-height:1.5;color:var(--ink2)}
+.mg-canh{margin:10px 0 0;padding:8px 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--soft);font-size:13.5px;line-height:1.55;color:var(--ink)}
+.mg-canh button{min-height:36px;margin:0 2px;padding:2px 10px;border:1px solid var(--ink2);border-radius:999px;background:var(--paper);font-size:13px;font-weight:600;color:var(--ink);cursor:pointer}
+@media (max-width:760px),(pointer:coarse){.mg-canh button{min-height:44px}}
+
+/* tên trang "Vấn Thiên Các" (YEU_CAU_VIEC2B.md mục 3): chữ in hoa bằng CSS, nguồn chữ giữ đúng dấu */
+.wm b{text-transform:uppercase;letter-spacing:.01em;white-space:nowrap}
+.wm span{text-transform:uppercase}
+.in-h b small{display:block;margin-top:2px;font-family:var(--f-ui);font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--ink2)}
+
+/* trình duyệt trong ứng dụng (B8) */
+.ud-note{margin:6px 4px 4px;font-size:12.5px;line-height:1.5;color:var(--ink2);max-width:260px}
+.mact+.ud-note{max-width:none;margin:0 2px 8px;text-align:right}

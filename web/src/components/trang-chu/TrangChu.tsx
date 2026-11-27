@@ -2,6 +2,7 @@
 /* Trang chủ, chuyển từ PA4 (home và homeMobile trong pa4.html).
    Máy tính: cuộn từng tranh có dừng, tranh sáng rõ, mô tả chỉ hiện khi di chuột, có tiêu điểm hoặc chạm lần đầu.
    Điện thoại (≤760px): tranh rộng hết màn xếp dọc, chữ đè chân tranh, menu dạng tấm. Hai bố cục cùng có trong trang, CSS chọn bản hiện. */
+import { TEN_TRANG } from "@/chu/vi";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import DaLap, { useDanhSach } from "@/components/khung/DaLap";
@@ -71,7 +72,7 @@ function MayTinh() {
   }, []);
   return (
     <section className="h">
-      <div className="h-top"><Link className="wm" href="/"><b>TỬ VI</b><span>ĐẨU SỐ · NAM PHÁI</span></Link><div className="acct"><DaLap /><ThemeMenu /></div></div>
+      <div className="h-top"><Link className="wm" href="/"><b>{TEN_TRANG}</b><span>Tử Vi · Bát tự</span></Link><div className="acct"><DaLap /><ThemeMenu /></div></div>
       <div className="h-mid">
         <nav className="h-nav" aria-label="Các mục">
           <ul>{SP.map((x, k) => <li key={x.k}><button type="button" aria-current={k === spi} onClick={() => toKRef.current(k)}>{x.t}</button></li>)}</ul>
@@ -103,7 +104,7 @@ function MayTinh() {
         <div className="h-right" aria-live="polite"><span>{SP[spi].r}</span><em>0{spi + 1}</em></div>
       </div>
       <footer className="h-foot"><nav aria-label="Liên kết">{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav>
-        <div className="r">Trang cá nhân, dùng cho bạn bè, không thương mại<br />Lịch Việt Nam UTC+7 · bộ lập số Nhật Nguyệt<br /><span className="pb">{DONG_PHIEN_BAN}</span></div></footer>
+        <div className="r">{TEN_TRANG} · Trang cá nhân, dùng cho bạn bè, không thương mại<br />Lịch Việt Nam UTC+7 · bộ lập số Nhật Nguyệt<br /><span className="pb">{DONG_PHIEN_BAN}</span></div></footer>
     </section>
   );
 }
@@ -139,7 +140,7 @@ function DienThoai() {
   );
   return (
     <div className="hm">
-      <header className="hm-top"><Link className="wm" href="/"><b>TỬ VI</b><span>ĐẨU SỐ · NAM PHÁI</span></Link>
+      <header className="hm-top"><Link className="wm" href="/"><b>{TEN_TRANG}</b><span>Tử Vi · Bát tự</span></Link>
         <div className="hm-r"><ThemeMenu gon /><button ref={mb} type="button" className="hm-menu" id="menuB" aria-expanded={mo} aria-controls="menuS" aria-label="Mở danh sách mục" onClick={() => setMo(true)}>
           <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg></button></div></header>
       <main className="hm-list" ref={list}>
@@ -155,7 +156,7 @@ function DienThoai() {
           </div>
         ))}
       </main>
-      <footer className="hm-foot"><nav aria-label="Liên kết">{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav><p>Trang cá nhân, dùng cho bạn bè, không thương mại. Lịch Việt Nam UTC+7, bộ lập số Nhật Nguyệt.</p><p className="pb">{DONG_PHIEN_BAN}</p></footer>
+      <footer className="hm-foot"><nav aria-label="Liên kết">{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav><p>{TEN_TRANG}. Trang cá nhân, dùng cho bạn bè, không thương mại. Lịch Việt Nam UTC+7, bộ lập số Nhật Nguyệt.</p><p className="pb">{DONG_PHIEN_BAN}</p></footer>
       <div className="hm-sheet" id="menuS" role="dialog" aria-modal="true" aria-label="Danh sách mục" hidden={!mo} ref={sh} onKeyDown={giu} onClick={(e) => { if (e.target === sh.current) dong(); }}>
         <div className="hm-sh-in">
           <div className="hm-sh-h"><b>Các mục</b><button type="button" className="hm-x" aria-label="Đóng danh sách mục" onClick={dong}>×</button></div>

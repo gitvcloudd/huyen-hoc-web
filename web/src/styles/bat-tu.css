@@ -3,7 +3,7 @@
    Mọi kích thước trong khay theo bề ngang khay (container "khay"); khung luận có container "luan" để đặt ô căn cứ ở lề phải. */
 
 /* ---------- vai trò ---------- */
-:root{--f-han:"Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong","SimSun","Noto Serif SC",serif}
+:root{--f-han:"VTC Han","Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong","SimSun","Noto Serif SC",serif}
 [data-theme="sang"]{--bt-nen:var(--soft);--bt-nhan:var(--ink)}
 html[data-theme="am"]{--bt-nen:var(--tray);--bt-nhan:var(--p-dong-net)}
 [data-theme="toi"]{--bt-nen:var(--soft);--bt-nhan:var(--ink2)}

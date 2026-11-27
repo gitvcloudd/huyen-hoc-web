@@ -1,11 +1,13 @@
 "use client";
 /* Trang kết quả Tử Vi: chuyển nguyên PA4 đã duyệt (pa4.html, phần trang lá số) sang React.
    Tương tác một chiều: bấm cung thì phần luận đổi theo. Esc gỡ từng lớp. Điện thoại: ba tab, tấm chi tiết cung, lá số phóng to. */
+import GhiChuUngDung from "@/components/khung/GhiChuUngDung";
+import { TEN_TRANG } from "@/chu/vi";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import HoiAI from "@/components/khung/HoiAI";
 import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
-import { DS, datHash, duongDanSua, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
+import { DS, datHash, docHash, duongDanSua, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
 const MON_TRANG = "tu-vi";
 import { namXemTuVi } from "@/lib/nam-xem";
 import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
@@ -26,10 +28,15 @@ const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export default function TrangTuVi({ hs }: { hs: HoSo }) {
   const m = useMemo<TLaSo>(() => lap({ lich: hs.lich, d: hs.d, gio: hs.gio, chi: hs.chi, gt: hs.gt, nhuan: hs.nhuan, ten: hs.ten, nam: hs.nx ?? namXemTuVi() }), [hs]);
-  const [sel, setSel] = useState<number | null>(null);
-  const [vc, setVc] = useState<VanChon>(() => vanMacDinh(m));
-  const [tab, setTab] = useState("tong");
-  const [tabL, setTabL] = useState("tong");
+  // Trạng thái đang đọc lấy từ phần # (B3): c = chủ đề, cung = cung đang chọn, tg/dh/ln/lt = tầng thời gian.
+  const [sel, setSel] = useState<number | null>(() => soTrongKhoang(docHash().get("cung"), 0, 11));
+  const [vc, setVc] = useState<VanChon>(() => {
+    const q = docHash(), g = vanMacDinh(m), tg = q.get("tg");
+    if (tg !== "dai" && tg !== "nien" && tg !== "nguyet") return g;
+    return { tang: tg, d: soTrongKhoang(q.get("dh"), 0, m.decades.length - 1) ?? g.d, y: soTrongKhoang(q.get("ln"), 1900, 2200) ?? g.y, mo: soTrongKhoang(q.get("lt"), 1, 12) ?? 1 };
+  });
+  const [tab, setTab] = useState(() => { const c = docHash().get("c"); return c && TABS.some((x) => x[0] === c) ? c : "tong"; });
+  const [tabL, setTabL] = useState(tab);
   const [an, setAn] = useState<Set<string>>(new Set());
   const [moRong, setMoRong] = useState(false);
   const [mtab, setMtab] = useState<MTab>("luan");
@@ -42,6 +49,11 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   const van = useMemo(() => tinhVan(m, vc), [m, vc]);
   const rc = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null), moB = useRef<HTMLButtonElement>(null);
   useEffect(() => { DS.them(hs); }, [hs]);
+  // Ghi chỗ đang đọc vào phần # (không tạo mục lịch sử mới), để tải lại, quay lại, gửi đường dẫn thì mở đúng chỗ (B3).
+  useEffect(() => {
+    const van = vc.tang !== "goc";
+    datHash({ c: tabL === "tong" ? null : tabL, cung: sel, tg: van ? vc.tang : null, dh: van ? vc.d : null, ln: vc.tang === "nien" || vc.tang === "nguyet" ? vc.y : null, lt: vc.tang === "nguyet" ? vc.mo : null });
+  }, [tabL, sel, vc]);
   // Ghi năm xem lên đường dẫn để mở lại đúng như lúc xem (A1).
   useEffect(() => { if (!hs.nx) datHash({ nx: m.viewYear }); }, [hs.nx, m.viewYear]);
   useEffect(() => {
@@ -111,6 +123,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
             <button type="button" id="zoomB" onClick={() => setZoom(true)}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>Phóng to</button>
             <button type="button" id="taiM" onClick={() => setXuat("png")}>{ICO.tai}Tải lá số</button>
           </div>
+          <GhiChuUngDung />
           <ChumMo onMo={() => setZoom(true)}>
             <div className={anNgay ? "an-ngay" : undefined}>
               <LaSo m={m} van={van} sel={sel} an={[...an].join(" ")} onSelect={select} id="ch" frId="fr" dungId={JSON.stringify(vc)} />
@@ -155,7 +168,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
                 }}>
                   <button type="button" role="menuitem" data-tai="png" onClick={() => { setTaiMo(false); setXuat("png"); }}>Ảnh lá số (PNG)</button>
                   <button type="button" role="menuitem" data-tai="in" onClick={() => { setTaiMo(false); setXuat("in"); }}>Bài luận (in hoặc lưu PDF)</button>
-                </div>
+                <GhiChuUngDung /></div>
               </div>
             </div>
           </div>
@@ -277,10 +290,10 @@ function Xuat({ kieu, m, van, hs, tab, tenFile, onXong }: { kieu: "png" | "in"; 
     return () => { huy = true; };
   }, [kieu, onXong, tenFile]);
   const [y, mo, d] = m.date.split("-");
-  if (kieu === "png") return createPortal(<div className="xuat" aria-hidden="true" ref={goc}><div style={{ width: W0 }} className="tv-xk"><LaSo m={m} van={van} sel={null} /><p className="pb">{DONG_PHIEN_BAN} · năm xem {m.viewYear}</p></div></div>, document.body);
+  if (kieu === "png") return createPortal(<div className="xuat" aria-hidden="true" ref={goc}><div style={{ width: W0 }} className="tv-xk"><LaSo m={m} van={van} sel={null} /><p className="pb">{TEN_TRANG} · {DONG_PHIEN_BAN} · năm xem {m.viewYear}</p></div></div>, document.body);
   return createPortal(
     <div id="in" ref={goc}>
-      <div className="in-h"><b>Lá số Tử Vi</b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"} · năm xem {m.viewYear}</span></div>
+      <div className="in-h"><b>Lá số Tử Vi<small>{TEN_TRANG}</small></b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"} · năm xem {m.viewYear}</span></div>
       <div className="in-ls"><div style={{ width: IN_W }}><LaSo m={m} van={van} sel={null} /></div></div>
       <div className="in-luan"><BaiLuan m={m} tab={tab} sel={null} moHet /></div>
       <p className="pb">{DONG_PHIEN_BAN}</p>

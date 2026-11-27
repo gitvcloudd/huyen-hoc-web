@@ -3,6 +3,8 @@
    Tên trang chỉ nằm ở TEN_TRANG: đổi tên về sau thì sửa một dòng. */
 
 export const TEN_TRANG = "Vấn Thiên Các";
+/** Mô tả chung (thẻ meta, Open Graph, manifest): không có dữ liệu người. */
+export const MO_TA_TRANG = "Lập lá số Tử Vi, Bát tự và đọc luận giải theo sách. Trang cá nhân, dùng cho bạn bè.";
 
 /** Trang không tìm thấy, trang lỗi (YEU_CAU_HAU_TRUONG.md A4). */
 export const LOI_TRANG = {
@@ -33,4 +35,20 @@ export const DA_LAP = {
   khongLuuDuoc: "Trình duyệt này không lưu được danh sách. Lá số vẫn mở được qua đường dẫn.",
   ganDay: (n: number, toiDa: number) => `Danh sách đã có ${n}/${toiDa} lá số. Xuất tệp để giữ, rồi xóa bớt.`,
   lapMoi: "Lập lá số mới",
+};
+
+/** Chia sẻ đường dẫn (YEU_CAU_HAU_TRUONG.md B2). */
+export const CHIA_SE = {
+  nut: "Chia sẻ",
+  nhac: "Ai có đường dẫn này đều xem được lá số.",
+  kemTen: "Kèm tên",
+  saoChep: "Sao chép đường dẫn",
+  chiaSe: "Chia sẻ đường dẫn",
+  daChep: "Đã sao chép đường dẫn.",
+  tieuDeChiaSe: "Lá số",
+};
+
+/** Trình duyệt trong ứng dụng (YEU_CAU_HAU_TRUONG.md B8). */
+export const UNG_DUNG = {
+  moTrinhDuyet: "Trong Zalo, Messenger hay Facebook, nút tải ảnh và in có thể không chạy. Bấm dấu ⋯ ở góc rồi chọn Mở bằng trình duyệt (Chrome, Safari).",
 };

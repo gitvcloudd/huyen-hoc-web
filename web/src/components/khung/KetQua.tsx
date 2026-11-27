@@ -19,11 +19,15 @@ export default function KetQua({ mon }: { mon: Mon }) {
   const vt = useSyncExternalStore(nghe, viTri, () => "\u0000");
   const [search, hash] = vt.split("\u0000");
   const doc = useMemo(() => docDuongDan(ma, search, hash), [ma, search, hash]);
+  // Hồ sơ chỉ đổi khi thông tin sinh hoặc năm xem đổi; trạng thái đang đọc ở phần # (chương, cung, tầng…) không làm tính lại lá số.
+  const khoaHs = doc.hs ? `${doc.cu ? 1 : 0}|${thamSo(doc.hs, { ten: true })}` : "";
   const hs = useMemo<HoSo | null>(() => {
+    const d = docDuongDan(ma, search, hash).hs;
     const luu = DS.lay().find((x) => x.ma === ma);
-    if (!doc.hs) return luu || null;
-    return { ...doc.hs, ten: doc.hs.ten || luu?.ten, noi: doc.hs.noi || luu?.noi };
-  }, [doc, ma]);
+    if (!d) return luu || null;
+    return { ...d, ten: d.ten || luu?.ten, noi: d.noi || luu?.noi };
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- chỉ theo khoaHs (xem trên)
+  }, [khoaHs, ma]);
   // Đường dẫn cũ: giữ hồ sơ (kể cả tên) trong danh sách, rồi đổi đường dẫn sang dạng # không có tên.
   useEffect(() => {
     if (!doc.cu || !doc.hs) return;

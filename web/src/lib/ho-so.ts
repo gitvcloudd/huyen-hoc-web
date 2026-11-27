@@ -19,6 +19,12 @@ export type HoSo = {
   chi?: number | null;
   gt: "nam" | "nu";
   noi?: string;
+  /** miền khi sinh ở Việt Nam 1947–1975 (hai miền dùng giờ khác nhau; B9) */
+  mien?: "bac" | "nam";
+  /** độ lệch giờ so với UTC đã chốt cho giờ sinh: người sinh ở nước ngoài, hoặc người đã đổi giờ về UTC+7 (B9) */
+  tz?: number;
+  /** tên múi giờ IANA khi sinh ở nước ngoài, để hiện lại */
+  mg?: string;
   /** năm xem (năm can chi đang xem: Tử Vi theo năm âm lịch, Bát tự theo Lập Xuân); thiếu thì lấy theo hôm nay */
   nx?: number;
   /** lúc lập (ms), chỉ để sắp xếp danh sách */
@@ -42,6 +48,9 @@ export function thamSo(h: HoSo, { ten = false }: { ten?: boolean } = {}) {
   if (h.nhuan) q.set("nh", "1");
   if (h.chi != null && !h.gio) q.set("chi", String(h.chi));
   else q.set("gio", h.gio || "12:00");
+  if (h.mien) q.set("mien", h.mien);
+  if (h.tz != null) q.set("tz", String(h.tz));
+  if (h.mg) q.set("mg", h.mg);
   if (h.nx) q.set("nx", String(h.nx));
   if (ten && h.ten) q.set("ten", h.ten);
   if (ten && h.noi) q.set("noi", h.noi);
@@ -52,12 +61,15 @@ export function docThamSo(ma: string, q: URLSearchParams): HoSo | null {
   const d = q.get("d"), l = q.get("l") || "duong", g = q.get("g") || "nam";
   if (!d || !/^\d{4}-\d{1,2}-\d{1,2}$/.test(d) || !maHopLe(ma)) return null;
   const [y, m, dd] = d.split("-").map(Number);
-  const gio = q.get("gio"), chi = q.get("chi"), nx = q.get("nx");
+  const gio = q.get("gio"), chi = q.get("chi"), nx = q.get("nx"), mien = q.get("mien"), tz = q.get("tz"), mg = q.get("mg");
   return {
     ma, lich: l === "am" ? "am" : "duong", d: `${y}-${String(m).padStart(2, "0")}-${String(dd).padStart(2, "0")}`,
     nhuan: q.get("nh") === "1", gt: g === "nu" ? "nu" : "nam",
     gio: gio && /^\d{1,2}:\d{2}$/.test(gio) ? gio : null, chi: chi != null && !gio ? Math.max(0, Math.min(11, +chi || 0)) : null,
     nx: nx && /^\d{4}$/.test(nx) && +nx >= 1900 && +nx <= 2200 ? +nx : undefined,
+    mien: mien === "bac" || mien === "nam" ? mien : undefined,
+    tz: tz != null && /^-?\d{1,2}(\.\d{1,2})?$/.test(tz) && +tz >= -12 && +tz <= 14 ? +tz : undefined,
+    mg: mg && /^[A-Za-z_]+(\/[A-Za-z_+-]+){0,2}$/.test(mg) ? mg : undefined,
     ten: q.get("ten") || undefined, noi: q.get("noi") || undefined,
   };
 }
@@ -72,6 +84,10 @@ export function docDuongDan(ma: string, search: string, hash: string): { hs: HoS
   const q = docThamSo(ma, new URLSearchParams(search.replace(/^\?/, "")));
   return { hs: q, cu: !!q };
 }
+/** Đọc phần # đang mở (trạng thái đang đọc, B3). Chỉ gọi trong trình duyệt. */
+export const docHash = () => new URLSearchParams(location.hash.replace(/^#/, ""));
+const so = (v: string | null, min: number, max: number) => (v != null && /^\d+$/.test(v) && +v >= min && +v <= max ? +v : null);
+export { so as soTrongKhoang };
 /** Sửa phần # đang mở (không tạo mục lịch sử mới). Giá trị null thì bỏ tham số đó. */
 export function datHash(them: Record<string, string | number | null | undefined>) {
   const q = new URLSearchParams(location.hash.replace(/^#/, ""));

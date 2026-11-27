@@ -92,6 +92,7 @@ console.log("== Máy tính 1440");
   await p.locator("#taiB").click(); await p.locator('[data-tai="png"]').click();
   const f = await dl.catch(() => null);
   ok(!!f && /bat-tu-12-08-1994\.png/.test(f.suggestedFilename()), "Ảnh khay lá số (PNG) tải về", f?.suggestedFilename() || "");
+  await p.waitForSelector(".xuat", { state: "detached", timeout: 15000 }).catch(() => {}); // chờ dọn bản dựng riêng để xuất ảnh
   // bàn phím
   await p.locator('.bt-o[data-o="nam-can"]').focus(); await p.keyboard.press("Enter"); await cho(p); s = await tt(p);
   ok(/Chữ Giáp ở trụ Năm/.test(s.chon), "Enter trên ô chữ có tiêu điểm thì chọn chữ");

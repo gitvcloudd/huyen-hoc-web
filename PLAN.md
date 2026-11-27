@@ -287,15 +287,15 @@ Giai đoạn 2. Chặn: trang, đầu HTTP, danh sách
 - [x] V2b: A5. Danh sách "Lá số đã lập": bỏ giới hạn 20, xóa từng mục, hoàn tác, xuất và nhập tệp, báo khi trình duyệt không lưu được. Bằng chứng: `DaLap.tsx` (`DanhSachDaLap`), `ho-so.ts` (`xuatDanhSach`, `nhapDanhSach`, giới hạn 500); `kiem_hau_truong.mjs a5` 9/9.
 
 Giai đoạn 3. Nên
-- [ ] V2b: B1. Phông chữ Hán tự chứa (tập con).
-- [ ] V2b: B2. Chia sẻ đường dẫn, mặc định không kèm tên.
-- [ ] V2b: B3. Giữ chỗ đang đọc trong phần `#`.
-- [ ] V2b: B4. Lưu kết quả bộ tính Bát tự trong phiên; khung xương khi chờ.
-- [ ] V2b: B5. Phiên bản đọc từ `NGUON.md` và git; hiện ở chân trang, bản in, PNG.
-- [ ] V2b: B6. Lỗi máy chủ: câu cho người đọc, hạn chờ 30 giây, thân tối đa 2 KB, nhật ký không có ngày sinh.
-- [ ] V2b: B7. Biểu tượng riêng, `manifest`, `theme-color` theo theme, Open Graph chung không có dữ liệu người.
-- [ ] V2b: B8. Thêm WebKit vào bộ kiểm cho các trang chính; danh sách kiểm tay Zalo, Messenger cho người dùng.
-- [ ] V2b: B9. Múi giờ (theo mục 3 của yêu cầu).
+- [x] V2b: B1. Phông chữ Hán tự chứa (tập con). Bằng chứng: `web/public/phong/noto-serif-sc-han-500.woff2` (6,6 KB, 34 chữ, OFL), `web/scripts/phong_han.mjs`; `kiem_hau_truong.mjs b1` 3/3. So ảnh Windows với Linux: để cho kiểm tự động trên GitHub (Giai đoạn 7).
+- [x] V2b: B2. Chia sẻ đường dẫn, mặc định không kèm tên. Bằng chứng: `web/src/components/khung/ChiaSe.tsx`; `kiem_hau_truong.mjs b2` 4/4.
+- [x] V2b: B3. Giữ chỗ đang đọc trong phần `#`. Bằng chứng: `TrangTuVi.tsx`, `TrangBatTu.tsx` (`datHash`, `docHash`); `kiem_hau_truong.mjs b3` 5/5.
+- [x] V2b: B4. Lưu kết quả bộ tính Bát tự trong phiên; khung xương khi chờ. Bằng chứng: `TrangBatTu.tsx` (`khoaPhien`, sessionStorage), `XuongBan` trong `BanTuTru.tsx`; `kiem_hau_truong.mjs b4` 3/3. Đo thời gian chờ trên bản xem trước: chưa làm vì D8 hoãn.
+- [x] V2b: B5. Phiên bản đọc từ `NGUON.md` và git; hiện ở chân trang, bản in, PNG. Bằng chứng: `web/next.config.ts` (`NEXT_PUBLIC_BAN_DUNG`, `NEXT_PUBLIC_BO_TINH`), `web/src/lib/phien-ban.ts`, `api/bat_tu.py` `phien_ban()`.
+- [x] V2b: B6. Lỗi máy chủ: câu cho người đọc, hạn chờ 30 giây, thân tối đa 2 KB, nhật ký không có ngày sinh. Bằng chứng: `route.ts`, `chay-py.ts`, `api/bat_tu.py` (`LoiNhap`, `ghi_nhat_ky`); `kiem_hau_truong.mjs b6` 5/5 (giả Python treo bằng `scripts/kiem/gia/py_treo.py`).
+- [x] V2b: B7. Biểu tượng riêng, `manifest`, `theme-color` theo theme, Open Graph chung không có dữ liệu người. Bằng chứng: `web/scripts/bieu_tuong.mjs` (hai phương án), `src/app/{icon.png,apple-icon.png,favicon.ico,manifest.ts}`, `public/og.png`; `kiem_hau_truong.mjs b7` 7/7.
+- [x] V2b: B8. Thêm WebKit vào bộ kiểm cho các trang chính; danh sách kiểm tay Zalo, Messenger cho người dùng. Bằng chứng: `TRINH_DUYET=webkit` cho mọi script kiểm (WebKit: tương tác Bát tự 55/55, Tử Vi 45/45, trợ năng đạt); `GhiChuUngDung.tsx`; `docs/thiet_ke/KIEM_TAY_TRINH_DUYET.md`; `kiem_hau_truong.mjs b8` 2/2.
+- [x] V2b: B9. Múi giờ (theo mục 3 của yêu cầu). Bằng chứng: `web/src/lib/mui-gio.ts` (nguồn: tzdata IANA), hỏi miền 1947–1975, ô "Sinh ở nước ngoài"; sửa lỗi người sinh 1947–1975 không lập được Bát tự; `kiem_hau_truong.mjs b9` 9/9.
 
 Giai đoạn 4. Nợ kỹ thuật, chữ, dọn dẹp
 - [x] V2b: Playwright vào `devDependencies`; bỏ đường dẫn mặc định trỏ sang `astro-lens`. Bằng chứng: `playwright` 1.62.1 trong `web/package.json`; `scripts/kiem/chung.mjs` nạp gói `playwright`, `TRINH_DUYET=webkit` để chạy WebKit.
