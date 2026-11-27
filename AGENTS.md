@@ -8,6 +8,6 @@ Tóm tắt các bất biến (chi tiết ở `02` mục 6):
 - Không ghi khóa API vào tệp. Khóa chỉ ở biến môi trường User của Windows.
 - Kho GitHub để riêng tư. Không đưa dữ liệu người thật vào bản dựng, ảnh, bộ ca chuẩn.
 - Không sửa `engine/`, `goi_bat_tu/`, skill và tri thức Bát tự.
-- Mỗi thư mục một chủ: `web/` là Claude Code, `luan/` và `D:\AI AGENTS\Daily chat\tuvi-kb` là Antigravity.
+- Mỗi thư mục một chủ: `web/` là Claude Code cho tới khi nghiệm thu Việc 2, sau đó là Antigravity (`02` mục 11); `luan/` và `D:\AI AGENTS\Daily chat\tuvi-kb` là Antigravity.
 - Mọi chữ cho người đọc theo `docs/chuyen_giao/05_CHUAN_TIENG_VIET_VA_AUDIT.md`.
 - Trả lời và báo cáo bằng tiếng Việt. Người dùng xưng "mình".

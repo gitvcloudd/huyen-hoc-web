@@ -26,11 +26,12 @@ Người dùng chưa rõ còn thiếu gì để xong v1. Tài liệu `01` trả 
 
 Sau mỗi lần nén ngữ cảnh: đọc lại `00`, `02` và tài liệu của gói việc đang làm, rồi mới làm tiếp.
 
-## Bức tranh hiện tại (27/11/2026, 23:45)
+## Bức tranh hiện tại (28/11/2026, 03:10)
 
 **Website** (kho riêng tư `huyen-hoc-web`, thư mục `D:\AI AGENTS\Antigravity\Huyen hoc cao cap`):
 - Giao diện Tử Vi PA4 đã xong vòng 3, người dùng đã duyệt hướng. Đây vẫn là các file HTML thử nghiệm trong `docs/thiet_ke/phuong_an/`, chưa phải ứng dụng.
-- **Việc 2 đã xong (27/11, 23:30)**: ứng dụng Next.js trong `web/` có khung chung nhiều môn, trang Tử Vi chuyển từ PA4, trang Bát tự đủ giao diện với bộ tính thật. Báo cáo ở `docs/thiet_ke/VIEC2_BAO_CAO.md`, bàn giao mã ở `07`. `web/` chuyển cho Antigravity khi người dùng xác nhận (`02` mục 11); việc nhận là WP11 ở `06`.
+- **Việc 2 đã xong (27/11, 23:30)**: ứng dụng Next.js trong `web/` có khung chung nhiều môn, trang Tử Vi chuyển từ PA4, trang Bát tự đủ giao diện với bộ tính thật. Báo cáo ở `docs/thiet_ke/VIEC2_BAO_CAO.md`, bàn giao mã ở `07`.
+- **Bàn giao `web/` hoãn (28/11):** Claude Code làm thêm **Việc 2b** (`docs/thiet_ke/YEU_CAU_VIEC2B.md`): phần hậu trường, nợ kỹ thuật, lớp mã vào trang, bản xem trước. **`web/` vẫn do Claude Code giữ**; Antigravity không sửa `web/` cho tới khi nghiệm thu Việc 2b. Các gói không đụng `web/` (WP0–WP5, WP10, WP12) vẫn làm bình thường.
 - Phần luận Tử Vi trên web vẫn là **chữ mẫu** do máy ghép từ một từ điển sao ngắn. Chưa có bài luận thật.
 
 **Cơ sở tri thức Tử Vi** (`D:\AI AGENTS\Daily chat\tuvi-kb`, Antigravity đang làm):
@@ -72,4 +73,5 @@ Mỗi mục có đề xuất của Claude. Người dùng chưa trả lời thì
 | D8 | Chạy bộ tính Bát tự (Python) trên Vercel thế nào? | **Đã chốt 27/11, theo đề xuất:** Lúc dựng, chép `engine/bat_tu` vào `web/` bằng một script có kiểm SHA-256 với `engine/bat_tu/NGUON.md`, rồi thử trên một bản xem trước (preview) chỉ có lá số giả, có mã vào trang. Không chạy được thì dùng Vercel Services. Người dùng đã cho phép triển khai thử bản xem trước này. |
 | D9 | Xóa hay giữ các trang cũ `/thiet-ke/*`? | **Đã chốt 27/11, theo đề xuất:** Xóa khỏi `web/` (lịch sử git vẫn giữ, bản HTML PA4 vẫn ở `docs/thiet_ke/phuong_an/`). Bớt mã thừa cho người nhận. |
 | D10 | Nhãn đường nối Bát tự cao 28–32 px thay vì 44 px? | **Đã chốt 27/11, theo đề xuất:** Giữ. Đạt chuẩn AA mới (24 px), và mỗi quan hệ vẫn chọn được qua thẻ chữ và bàn phím. |
-| D11 | Đẩy commit Việc 2 lên kho riêng tư? (chưa trả lời) | Đẩy ngay, trước khi chuyển `web/` cho Antigravity, để có một mốc sạch. |
+| D11 | Đẩy commit Việc 2 lên kho riêng tư? | **Đã chốt 27/11:** người dùng bảo Claude Code đẩy. Đẩy ngay, trước khi chuyển `web/` cho Antigravity, để có một mốc sạch. |
+| D12 | Giờ sinh: có quy về múi giờ lịch sử (miền Nam trước 1975, sinh ở nước ngoài) không, có chỉnh theo giờ Mặt Trời không? | v1 chỉ quy giờ đồng hồ về giờ chuẩn của nơi sinh theo múi giờ lịch sử, có hỏi trước khi đổi; không chỉnh theo giờ Mặt Trời. Cách tính giờ Tý giữ như bộ tính hiện dùng. Chi tiết ở `docs/thiet_ke/YEU_CAU_HAU_TRUONG.md` mục B9. |

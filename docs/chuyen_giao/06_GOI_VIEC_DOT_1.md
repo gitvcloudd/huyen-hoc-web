@@ -142,6 +142,8 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 
 ## WP11. Nhận `web/` từ Claude Code (thêm 27/11, sau nghiệm thu Việc 2)
 
+> **Hoãn, 28/11:** người dùng cho Claude Code làm thêm Việc 2b (`docs/thiet_ke/YEU_CAU_VIEC2B.md`) trước khi bàn giao. Các ô kỹ thuật dưới đây đã chuyển vào Việc 2b. Khi nhận `web/` sau Việc 2b, Antigravity chỉ làm ô đầu (chạy lại Phần 2 và 5 của `07`), rồi đối chiếu các ô còn lại với `VIEC2B_BAO_CAO.md`.
+
 **Chủ:** Antigravity. **Đọc:** `07_BAN_GIAO_MA_WEB.md`, `docs/thiet_ke/VIEC2_BAO_CAO.md`. Claude chat đã nghiệm thu bản bàn giao: sơ đồ khớp kho, các phép kiểm có lệnh và số đo, phần riêng tư có bằng chứng. Các mục dưới đây là chỗ còn lại, làm trước khi sửa gì khác trong `web/`.
 
 - [ ] Chạy lại toàn bộ Phần 2 và Phần 5 của `07` trên máy mình. Ghi số đo vào báo cáo nhận việc. Lệch chỗ nào thì sửa `07` cho đúng.
@@ -163,3 +165,15 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 - [ ] Nhóm B khi người dùng đã quyết D5.
 
 WP8 (bài nền Bát tự v1) dựa trên hợp đồng dữ liệu C1, nên làm C1 trước WP8.
+
+---
+
+## WP13. Phần hậu trường của website (thêm 28/11)
+
+> **Chuyển cho Claude Code, 28/11:** toàn bộ gói này nằm trong Việc 2b. Antigravity không làm, chỉ đọc `VIEC2B_BAO_CAO.md` khi nhận `web/`.
+
+**Chủ:** Antigravity, làm sau WP11. **Đọc:** `docs/thiet_ke/YEU_CAU_HAU_TRUONG.md` (danh sách ô đầy đủ nằm ở đó).
+
+- [ ] Nhóm **Chặn** (A1–A7): xong trước khi bất kỳ ai ngoài người dùng mở trang, kể cả bản xem trước ở D8. Quan trọng nhất là A1 (năm xem đang cố định 2026) và A2 (ngày sinh, tên, nơi sinh nằm trong phần truy vấn của đường dẫn).
+- [ ] Nhóm **Nên** (B1–B9).
+- [ ] `kiem_hau_truong.mjs` và báo cáo `BAO_CAO_WP13.md`.

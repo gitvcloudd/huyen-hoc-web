@@ -8,7 +8,7 @@
 |---|---|---|
 | **Người dùng** | Quyết phong cách, phái, phạm vi v1, giọng luận, ai được xem. Đọc thử lát mỏng. | Không phải làm tay các bước kỹ thuật. |
 | **Claude (ứng dụng chat)** | Kiến trúc, đặc tả, soát kết quả, viết giao việc. Giữ `docs/chuyen_giao/`. | Không sửa mã đang có chủ. |
-| **Claude Code** | Mã ứng dụng trong `web/` **cho tới khi người dùng nghiệm thu Việc 2**. Làm theo `YEU_CAU_VIEC2.md`, cuối việc viết bản bàn giao theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`. | `tuvi-kb`, `luan/`, `engine/`, `goi_bat_tu/`. |
+| **Claude Code** | Mã ứng dụng trong `web/` **cho tới khi người dùng nghiệm thu Việc 2b** (thêm 28/11: hoãn bàn giao để làm `YEU_CAU_VIEC2B.md`). Bản bàn giao theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`, cập nhật sau Việc 2b. | `tuvi-kb`, `luan/`, `engine/`, `goi_bat_tu/`. |
 | **Antigravity** | `tuvi-kb` (cơ sở tri thức Tử Vi), bộ luận nền (`luan/`, xem mục 2), thư viện lời, soát chữ, bộ ca chuẩn, đường AI Bát tự. **Sau nghiệm thu Việc 2: cả `web/`** (mục 11). Cả **dự án "Bát Tự"** ở `BAT_TU_WORKSPACE` (sửa skill ở đó, không sửa ở kho này). | `web/` trong lúc Claude Code còn giữ; skill và tri thức Bát tự. |
 
 Trong lúc Claude Code còn giữ `web/`, việc cần cả hai bên (ví dụ đưa dữ liệu luận lên web) chia thế này: Antigravity làm tới **gói dữ liệu đúng định dạng ở `04` mục 8**, kèm tệp mô tả; Claude Code làm phần web đọc gói đó. Không ai sửa phần của bên kia; muốn đổi định dạng thì ghi đề xuất. Sau khi `web/` chuyển sang Antigravity, một bên làm cả hai đầu, nhưng **phép kiểm khớp giữa bản Python và bản TypeScript vẫn giữ nguyên**.
@@ -117,7 +117,7 @@ Người dùng có thể đổi ý giữa chừng. Khi đó:
 
 Người dùng quyết ngày 27/11: sau khi nghiệm thu Việc 2, phần mã web cũng chuyển cho Antigravity.
 
-1. Claude Code viết `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`, như ô cuối của Giai đoạn 7 trong `YEU_CAU_VIEC2.md`.
+1. Claude Code viết `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md` (đã xong cuối Việc 2), rồi làm Việc 2b và cập nhật `07` (thêm 28/11).
 2. Claude chat nghiệm thu bản bàn giao cùng lúc với Việc 2, theo mục 5 của yêu cầu bàn giao: chạy lại lệnh, đối chiếu sơ đồ với kho, tìm phần làm tạm.
 3. Người dùng xác nhận chuyển. Từ lúc đó:
    - Antigravity giữ `web/`, đọc `07` trước khi sửa;
