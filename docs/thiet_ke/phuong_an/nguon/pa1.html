@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="vi" data-theme="sang">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tử Vi · Phương án 1: Bàn và sổ</title>
+<style>/*FONTS*/</style>
+<style>/*BASE*/</style>
+<style>
+/* ===== Phương án 1: Bàn và sổ =====
+   Lá số và khung giải thích đứng cạnh nhau. Son chỉ dành cho cung đang chọn, nhãn Mệnh và đường xung chiếu. */
+:root{
+  --f-ui:"IBM Plex Sans",system-ui,sans-serif; --f-head:"IBM Plex Serif",Georgia,serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --f-pn:var(--f-head); --f-star:var(--f-ui);
+  --r:3px;
+}
+[data-theme="sang"]{
+  --bg:#F4F4F1; --paper:#FFFFFF; --ink:#1C1B19; --ink2:#4F4C46; --ink3:#857F75; --rule:#DEDBD3;
+  --son:#A8322A; --sel:#1C1B19; --cat:#2E5A8F; --sat:#8A4A24; --tap:#5E5A53; --maj:#1C1B19;
+  --l-xung:#A8322A; --l-tamhop:#2D4E7E; --l-nhihop:#6C7F3A; --l-giap:#B9B2A4;
+  --hoa-loc:#2F7A4C; --hoa-quyen:#7E3B6A; --hoa-khoa:#2D5D99; --hoa-ky:#26231F;
+  --vt-bg:#EFECE6; --cell-hover:#FCFBF9; --center-bg:#FAF9F6; --rel-hover:#F5F3EE; --tt-bg:#1C1B19; --tt-fg:#fff; --flash:rgba(168,50,42,.18);
+}
+[data-theme="toi"]{
+  /* sơn mài: then, cánh gián, son, vàng thếp, bạc */
+  --bg:#120E0C; --paper:#1D1612; --ink:#EEE6D8; --ink2:#C2B6A4; --ink3:#8D8171; --rule:#3A2E26;
+  --son:#D9553F; --sel:#EEE6D8; --cat:#9FBBDD; --sat:#E09A72; --tap:#B0A493; --maj:#F3EBDD;
+  --l-xung:#E2614A; --l-tamhop:#D8B060; --l-nhihop:#A8A39A; --l-giap:#6E5E4E;
+  --hoa-loc:#3E8F5C; --hoa-quyen:#9C4F86; --hoa-khoa:#3F72B5; --hoa-ky:#6E6259;
+  --vt-bg:#2A211B; --cell-hover:#231B16; --center-bg:#17110E; --rel-hover:#251C17; --tt-bg:#D8B060; --tt-fg:#120E0C; --flash:rgba(216,176,96,.35);
+}
+body{font-size:16px}
+.cell[data-rel="goc"]{box-shadow:inset 0 0 0 2.5px var(--sel);background:var(--cell-hover)}
+a{color:inherit}
+
+/* thanh trên */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:20px;padding:10px clamp(16px,2.5vw,40px);background:var(--bg);border-bottom:1px solid var(--rule)}
+.brand{font-family:var(--f-head);font-weight:600;font-size:22px;color:var(--son);text-decoration:none;letter-spacing:-.01em}
+.who{display:flex;align-items:baseline;gap:12px;min-width:0;flex:1}
+.who b{font-family:var(--f-head);font-weight:600;font-size:18px;white-space:nowrap}
+.who span{color:var(--ink2);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tb{padding:7px 14px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);font-size:14px;text-decoration:none;white-space:nowrap}
+.tb:hover{border-color:var(--ink3)}
+
+/* sân khấu: lá số + khung giải thích */
+.stage{display:grid;grid-template-columns:minmax(0,1fr) clamp(380px,28vw,680px);gap:24px;max-width:2480px;margin:0 auto;padding:20px clamp(16px,2.5vw,40px) 28px;align-items:start}
+.board{min-width:0}
+.chart{margin:20px 0 18px;--gap:0;--row-h:min(250px,max(150px,calc((100vh - 250px) / 4)));border:1.5px solid var(--ink);background:var(--rule)}
+.chart .grid{gap:1px}
+.cell{--cell-pad:8px 11px 7px}
+.center{background:var(--center-bg);padding:16px;gap:10px}
+.cn-ten{font-family:var(--f-head);font-size:clamp(20px,1.7vw,30px);font-weight:600;line-height:1.15}
+.cn-ngay{font-size:14px;color:var(--ink2);line-height:1.5}
+.cn-ngay .mono{font-size:13px}
+.cn-cuc{font-size:13.5px;color:var(--ink2)}
+.cn-goi{font-size:12.5px;color:var(--ink3);margin-top:4px}
+.center .tutru{margin-top:2px}
+
+/* thước vận */
+.van{margin-top:4px;display:grid;grid-template-columns:72px minmax(0,1fr);gap:6px 10px;align-items:center}
+.van-l{font-family:var(--f-mono);font-size:11.5px;color:var(--ink3)}
+.ruler{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);overflow:hidden}
+.ruler button{position:relative;border:0;border-left:1px solid var(--rule);background:transparent;padding:6px 2px 5px;text-align:center;line-height:1.2;min-width:0}
+.ruler button:first-child{border-left:0}
+.ruler button b{display:block;font-family:var(--f-mono);font-weight:500;font-size:12.5px}
+.ruler button span{display:block;font-size:11.5px;color:var(--ink3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ruler button:hover{background:var(--cell-hover)}
+.ruler button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.ruler button[aria-pressed="true"] span{color:inherit;opacity:.75}
+.ruler button.is-now::after{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--son)}
+.van-goc{align-self:stretch;padding:5px 10px;border:1px solid var(--rule);border-radius:var(--r);background:var(--paper);font-size:13px}
+.van-goc[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.van-cap{grid-column:2;font-size:13.5px;color:var(--ink2);margin:2px 0 0}
+.van-cap .vt{margin-right:4px}
+
+/* khung giải thích */
+.side{position:sticky;top:66px;max-height:calc(100vh - 82px);overflow:auto;background:var(--paper);border:1px solid var(--rule);border-top:3px solid var(--son);padding:20px 22px 24px;scrollbar-width:thin}
+.ins-title{font-size:28px}
+.hint{margin:18px 0 0;padding:12px 14px;background:var(--vt-bg);border-radius:var(--r);font-size:14.5px;color:var(--ink2)}
+.ov-dong{font-family:var(--f-head);font-size:21px;line-height:1.4;margin:6px 0 18px;font-weight:500}
+.ov h2{margin:0;font-family:var(--f-head);font-size:15px;font-weight:600;color:var(--ink2)}
+.ov-cc{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:6px}
+.ov-cc li{font-size:14.5px}
+.ov-cc .han{font-size:13px}
+
+/* phần luận */
+.read{border-top:1px solid var(--rule);background:var(--paper)}
+.rnav{position:sticky;top:53px;z-index:15;display:flex;gap:4px;justify-content:center;padding:8px 16px;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);overflow-x:auto}
+.rnav a{padding:6px 14px;border-radius:999px;text-decoration:none;font-size:14.5px;color:var(--ink2);white-space:nowrap}
+.rnav a.on{background:var(--ink);color:var(--paper)}
+.rwrap{max-width:1180px;margin:0 auto;padding:12px clamp(16px,3vw,40px) 80px}
+.rsec{padding:44px 0 8px;scroll-margin-top:110px}
+.rsec>h2{font-family:var(--f-head);font-size:34px;font-weight:600;margin:0 0 6px;letter-spacing:-.01em}
+.rsec>.lead{max-width:62ch;color:var(--ink2);margin:0 0 22px}
+.tl-dong{font-family:var(--f-head);font-size:clamp(24px,2.2vw,32px);line-height:1.35;font-weight:500;max-width:30ch;margin:6px 0 26px}
+.tl-bm{max-width:720px}
+.cc-list{display:grid;gap:0;border-top:1px solid var(--rule)}
+.cc-item{display:grid;grid-template-columns:160px minmax(0,1fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.cc-han{font-family:"Noto Serif CJK SC","Songti SC","SimSun","Microsoft YaHei",serif;font-size:30px;line-height:1.15;color:var(--son);writing-mode:horizontal-tb}
+.cc-item h3{margin:0 0 4px;font-family:var(--f-head);font-size:20px;font-weight:600}
+.cc-item p{margin:0 0 6px;max-width:68ch;color:var(--ink2)}
+.cc-dk{font-size:13.5px;color:var(--ink3)}
+.cc-q{font-family:"Noto Serif CJK SC","Songti SC","SimSun",serif;font-size:14px;color:var(--ink3)}
+.cung{display:grid;grid-template-columns:200px minmax(0,62ch) minmax(0,1fr);gap:0 32px;padding:28px 0;border-top:1px solid var(--rule)}
+.cung-h h3{margin:0;font-family:var(--f-head);font-size:24px;font-weight:600}
+.cung-the{margin:10px 0 0;font-size:13px;color:var(--ink2);line-height:1.5}
+.cung-the b{font-family:var(--f-mono);font-weight:500}
+.cung-sao{margin:2px 0 12px;font-size:14px;color:var(--ink3)}
+.cung-sao b{color:var(--ink);font-weight:600}
+.cung:first-of-type .cung-b .kl{font-size:28px}
+.cung-h .mono{display:block;font-size:12.5px;color:var(--ink3);margin-top:2px}
+.cung-h button{margin-top:10px;padding:4px 10px;border:1px solid var(--rule);border-radius:var(--r);background:transparent;font-size:13px;color:var(--ink2)}
+.cung-b .kl{font-family:var(--f-head);font-size:23px;line-height:1.45;margin:0 0 10px;font-weight:500}
+.cung-b p{margin:0 0 8px;color:var(--ink2);line-height:1.65}
+.cung-n{font-size:12.5px;color:var(--ink3);line-height:1.5}
+.cung-n p{margin:0 0 8px;padding-left:10px;border-left:1px solid var(--rule)}
+.cung-n .mono{display:block}
+.vh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:960px}
+.vh-grid h3{margin:0 0 6px;font-family:var(--f-head);font-size:19px}
+.vh-grid p{margin:0 0 6px;color:var(--ink2)}
+.ai{max-width:720px}
+
+/* trang nhập */
+.home{display:grid;grid-template-columns:minmax(320px,440px) minmax(0,1fr);gap:clamp(24px,4vw,72px);max-width:1500px;margin:0 auto;padding:clamp(24px,5vh,64px) clamp(16px,3vw,48px);align-items:start}
+.home h1{font-family:var(--f-head);font-size:clamp(34px,3.4vw,52px);line-height:1.08;margin:0 0 12px;font-weight:600;letter-spacing:-.015em}
+.home .lead{color:var(--ink2);margin:0 0 28px;max-width:40ch}
+.preview{position:relative}
+.preview .chart{--row-h:clamp(120px,15vh,170px);pointer-events:none}
+.preview-cap{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px;font-size:14px;color:var(--ink3)}
+.preview-cap a{color:var(--son)}
+
+@media (max-width:1100px){
+  .stage{grid-template-columns:minmax(0,1fr)}
+  .side{position:static;max-height:none}
+  .cung{grid-template-columns:minmax(0,1fr)}
+  .cung-n{margin-top:6px}
+  .home{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:760px){
+  .top{gap:10px;padding:8px 12px}
+  .who span{display:none}
+  .stage{padding:10px 8px 20px;gap:12px}
+  .chart{--row-h:auto}
+  .cell{--cell-pad:5px 5px 4px;min-height:118px}
+  .c-pn{font-size:12.5px} .maj-n{font-size:12.5px} .cat,.sat{font-size:11px} .c-top{font-size:9.5px}
+  .c-foot,.c-luu{display:none}
+  .center{padding:8px}
+  .center .tutru,.cn-goi{display:none}
+  .cn-ten{font-size:17px} .cn-ngay{font-size:12px}
+  .van{grid-template-columns:minmax(0,1fr)}
+  .van-l{display:none}
+  .ruler{overflow-x:auto;grid-auto-columns:minmax(64px,1fr)}
+  .van-cap{grid-column:1}
+  .side.sheet{position:fixed;max-height:52vh;top:auto;border:0;border-top:3px solid var(--son);padding:14px 16px 28px}
+  .tb{padding:6px 10px;font-size:13px}
+  .brand{font-size:19px}
+  .who b{font-size:15px;overflow:hidden;text-overflow:ellipsis}
+  .maj .br,.c-dh{display:none}
+  .tt-l{transform:translate(4px,-50%)} .tt-r{transform:translate(calc(-100% - 4px),-50%)}
+  .rsec>h2{font-size:27px}
+  .cc-item{grid-template-columns:minmax(0,1fr);gap:4px}
+  .vh-grid{grid-template-columns:minmax(0,1fr)}
+  .rnav{justify-content:flex-start;top:49px}
+}
+</style>
+<script>/*NN*/</script>
+<script>/*CORE*/</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">Tử Vi</a>
+  <div class="who" id="who"></div>
+  <a class="tb" href="#/" id="lapKhac" hidden>Lập lá số khác</a>
+  <button class="tb" id="theme" type="button"></button>
+</header>
+<main id="app"></main>
+<script>
+(function(){
+  const $=(s,r=document)=>r.querySelector(s);
+  TV.theme.init();
+  const tBtn=$("#theme");
+  const tLabel=()=>tBtn.textContent=document.documentElement.dataset.theme==="toi"?"Giao diện sáng":"Giao diện tối";
+  tLabel(); tBtn.onclick=()=>{TV.theme.toggle();tLabel();if(S.m)paintChart();};
+  const S={m:null,sel:null,van:null};
+  const esc=TV.esc;
+  const mobile=()=>matchMedia("(max-width:760px)").matches;
+
+  function route(){
+    const inp=TV.docHash();
+    if(!inp){S.m=null;home();return;}
+    try{S.m=TV.lap({...inp,nam:inp.nam||2026});}catch(e){home("Không lập được lá số với ngày giờ này.");return;}
+    S.sel=null;S.van=TV.vanMacDinh(S.m);
+    page();
+  }
+
+  function home(err){
+    $("#who").innerHTML="";$("#lapKhac").hidden=true;
+    $("#app").innerHTML=`<section class="home">
+      <div><h1>Lập lá số Tử Vi</h1><p class="lead">Nhập ngày giờ sinh. Lá số an theo Tử Vi Việt Nam, Nam phái, lịch Việt Nam giờ UTC+7.</p>${TV.formHTML(TV.docHash()||TV.MAU)}${err?`<p class="f-err">${esc(err)}</p>`:""}</div>
+      <div class="preview"><div class="chart" id="pv"></div><p class="preview-cap"><span>Lá số mẫu, sinh 19/9/1990 lúc 20:00, nam.</span><a href="#/la-so?l=duong&d=1990-09-19&g=nam&gio=20:00&ten=L%C3%A1%20s%E1%BB%91%20m%E1%BA%ABu">Mở lá số mẫu</a></p></div>
+    </section>`;
+    TV.ganForm($("#app"));
+    const m=TV.lap({...TV.MAU,nam:2026});
+    TV.mountChart($("#pv"),m,{sel:null,van:TV.vanMacDinh(m)},{centerHTML:centerHTML,onSelect(){}});
+  }
+
+  function centerHTML(m){
+    const [y,mo,d]=m.date.split("-");
+    return `<div class="cn-ten">${esc(m.ten||"Lá số")}</div>
+      <div class="cn-ngay">${m.gt}, sinh ${+d}/${+mo}/${y} <span class="mono">${esc(m.inp.gio||"")}</span><br>âm lịch ${m.lunar.day}/${m.lunar.month} năm ${esc(m.namCC)}, giờ ${esc(m.gioChi)}</div>
+      ${TV.tuTruHTML(m)}
+      <div class="cn-cuc">${esc(m.cuc)}, mệnh ${esc(m.napAm)}</div>
+      <div class="cn-goi">Bấm vào một cung để xem cung đó</div>`;
+  }
+
+  function page(){
+    const m=S.m,[y,mo,d]=m.date.split("-");
+    $("#who").innerHTML=`<b>${esc(m.ten||"Lá số")}</b><span>${m.gt}, sinh ${+d}/${+mo}/${y} lúc ${esc(m.inp.gio||"")} (giờ ${esc(m.gioChi)}), xem năm ${m.viewYear}</span>`;
+    $("#lapKhac").hidden=false;
+    $("#app").innerHTML=`<section class="stage">
+        <div class="board"><div class="chart" id="ch"></div><div class="van" id="van"></div></div>
+        <aside class="side sheet" id="side" aria-live="polite"></aside>
+      </section>
+      <section class="read" id="read"></section>`;
+    paintChart(); paintVan(); paintSide(); paintRead();
+  }
+
+  function paintChart(){
+    TV.mountChart($("#ch"),S.m,S,{centerHTML,onSelect:select,focus:S._focus});
+    S._focus=null;
+  }
+  function select(i){ S.sel=i; S._focus=i; paintChart(); paintSide(); if(mobile()) $("#side").classList.toggle("is-open",i!=null); }
+
+  function paintSide(){
+    const m=S.m,el=$("#side");
+    const x=`<button class="sheet-x" type="button" data-x>Đóng</button>`;
+    if(S.sel==null){
+      const t=TV.tongLuan(m);
+      el.innerHTML=`${x}<div class="ov"><div class="ins-meta"><span class="mono">tổng quan lá số</span></div>
+        <p class="ov-dong">${esc(t.dong)}</p>
+        ${TV.banMenhHTML(m)}
+        ${m.patterns.length?`<h2 style="margin-top:22px">Cách cục nhận ra</h2><ul class="ov-cc">${m.patterns.map(p=>`<li>${esc(p.name)} <span class="han">${esc(p.nameHan||"")}</span></li>`).join("")}</ul>`:""}
+        <p class="hint">Bấm vào một cung trên lá số. Các đường nối sẽ hiện ra, và khung này giải thích cung đó cùng từng đường nối.</p></div>`;
+    } else {
+      el.innerHTML=x+TV.inspectorHTML(m,S.sel,TV.van(m,S.van));
+      TV.ganHover(el,$("#ch"));
+    }
+    const b=el.querySelector("[data-x]"); if(b) b.onclick=()=>select(null);
+    el.scrollTop=0;
+  }
+
+  function paintVan(){
+    const m=S.m,v=S.van,el=$("#van");
+    const dai=m.decades.map((d,k)=>`<button type="button" data-d="${k}" class="${k===m.curDecade?"is-now":""}" aria-pressed="${v.tang!=="goc"&&v.d===k}"><b>${d.fromAge}–${d.toAge}</b><span>${esc(d.palace)}</span></button>`).join("");
+    let html=`<button class="van-goc" type="button" data-goc aria-pressed="${v.tang==="goc"}">Gốc</button><div class="ruler">${dai}</div>`;
+    if(v.tang!=="goc"){
+      const ys=TV.namTrongDaiHan(m,v.d);
+      html+=`<span class="van-l">Năm</span><div class="ruler">${ys.map(o=>`<button type="button" data-y="${o.y}" class="${o.y===m.viewYear?"is-now":""}" aria-pressed="${(v.tang==="nien"||v.tang==="nguyet")&&v.y===o.y}"><b>${o.y}</b><span title="${esc(o.cc)}">${o.tuoi} tuổi</span></button>`).join("")}</div>`;
+    }
+    if(v.tang==="nien"||v.tang==="nguyet"){
+      const ms=TV.thangTrongNam(m,v.y);
+      html+=`<span class="van-l">Tháng âm</span><div class="ruler">${ms.map(o=>`<button type="button" data-mo="${o.mo}" aria-pressed="${v.tang==="nguyet"&&v.mo===o.mo}"><b>Th.${o.mo}</b><span>${esc(o.cung)}</span></button>`).join("")}</div>`;
+    }
+    const vv=TV.van(m,v);
+    const cap=v.tang==="goc"?"Đang xem lá số gốc. Chọn một đại hạn để xem vận.":
+      `Đang xem ${v.tang==="dai"?`đại hạn ${m.decades[v.d].fromAge}–${m.decades[v.d].toAge} tuổi`:v.tang==="nien"?`năm ${v.y}`:`tháng ${v.mo} âm lịch năm ${v.y}`}. Mỗi ô ghi thêm tên cung theo vận: ${Object.keys(vv.ten).map(k=>`<span class="vt vt-${k}"><i>${TV.TANG_NGAN[k]}</i>${TV.TANG[k].toLowerCase()}</span>`).join("")}; Hóa của vận có viền, Hóa gốc tô đặc.`;
+    html+=`<p class="van-cap">${cap}</p>`;
+    el.innerHTML=html;
+    el.onclick=(e)=>{
+      const b=e.target.closest("button"); if(!b) return;
+      if(b.dataset.goc!=null) S.van={...S.van,tang:"goc"};
+      else if(b.dataset.d!=null){const k=+b.dataset.d; S.van=(S.van.tang==="dai"&&S.van.d===k)?{...S.van,tang:"goc"}:{...S.van,tang:"dai",d:k,y:m.decades[k].fromYear};}
+      else if(b.dataset.y!=null){const y=+b.dataset.y; S.van=(S.van.tang==="nien"&&S.van.y===y)?{...S.van,tang:"dai"}:{...S.van,tang:"nien",y};}
+      else if(b.dataset.mo!=null){const mo=+b.dataset.mo; S.van=(S.van.tang==="nguyet"&&S.van.mo===mo)?{...S.van,tang:"nien"}:{...S.van,tang:"nguyet",mo};}
+      paintVan(); paintChart(); if(S.sel!=null) paintSide();
+    };
+  }
+
+  function paintRead(){
+    const m=S.m,el=$("#read"),t=TV.tongLuan(m);
+    const order=[];for(let k=0;k<12;k++)order.push(m.palaces[TV.mod(m.life-k)]);
+    const cung=order.map(p=>{const L=TV.luanCung(m,p.i),g=TV.giaiThich(m,p.i);return `<article class="cung" id="cung-${p.i}">
+      <div class="cung-h"><h3>Cung ${esc(p.name)}</h3><span class="mono">${esc(p.cc)}${p.dh?`, đại hạn ${p.dh.from}–${p.dh.to}`:""}</span><p class="cung-the">Hội về <b>${g.cat.length}</b> sao tốt, <b>${g.sat.length}</b> sao xấu</p><button type="button" data-xem="${p.i}">Xem trên lá số</button></div>
+      <div class="cung-b"><p class="cung-sao">${p.major.length?p.major.map(s=>`<b>${esc(s.name)}</b> ${esc(s.br||"")}${s.hoa?`, hóa ${s.hoa}`:""}`).join(" và "):`Vô chính diệu, mượn ${esc(g.muon.map(s=>s.name).join(" và "))}`}</p><p class="kl">${esc(L.ketLuan)}</p>${L.cau.map(c=>`<p>${esc(c.t)}</p>`).join("")}</div>
+      <div class="cung-n">${L.cau.map(c=>`<p><span class="mono">${esc(c.n)}</span>${esc(c.muc)}; căn cứ: ${esc(c.can.join(", "))}</p>`).join("")}</div>
+    </article>`;}).join("");
+    const cur=m.decades[m.curDecade]||m.decades[0];
+    const vv=TV.van(m,{tang:"nien",d:Math.max(0,m.curDecade),y:m.viewYear,mo:1});
+    const hoaTxt=(k)=>vv.hoa.filter(h=>h.tang===k).map(h=>`${h.sao} hóa ${h.loai} vào ${m.palaces[h.i].name}`).join("; ");
+    const rows=[];m.palaces.forEach(p=>{[...p.major.map(s=>[s,"Chính tinh"]),...p.good.map(s=>[s,"Cát tinh"]),...p.bad.map(s=>[s,"Sát tinh"]),...p.misc.map(s=>[s,"Tạp diệu"])].forEach(([s,k])=>rows.push(`<tr><td>${esc(s.name)}${s.hoa?TV.hoaHTML(s.hoa):""}</td><td>${k}</td><td class="mono">${esc(s.br||"")}</td><td>${esc(p.name)} <span class="mono">${esc(p.chi)}</span></td></tr>`))});
+    el.innerHTML=`<nav class="rnav" aria-label="Các phần luận"><a href="#tong-luan" data-s="tong-luan">Tổng luận</a><a href="#cach-cuc" data-s="cach-cuc">Cách cục</a><a href="#luan-cung" data-s="luan-cung">Luận 12 cung</a><a href="#van-han" data-s="van-han">Vận hạn</a><a href="#bang-sao" data-s="bang-sao">Bảng sao</a><a href="#hoi-ai" data-s="hoi-ai">Hỏi AI</a></nav>
+    <div class="rwrap">
+      <section class="rsec" id="tong-luan"><h2>Tổng luận</h2><p class="tl-dong">${esc(t.dong)}</p><div class="tl-bm">${TV.banMenhHTML(m)}</div><p class="ins-mau">Bản mẫu: câu tổng luận do máy ghép từ chính tinh cung Mệnh.</p></section>
+      <section class="rsec" id="cach-cuc"><h2>Cách cục</h2><p class="lead">Các bộ sao đặc biệt mà bộ lập số nhận ra, kèm điều kiện và lời sách. Phần này lấy thật từ thư viện Nhật Nguyệt.</p>
+        <div class="cc-list">${m.patterns.map(p=>`<div class="cc-item"><div class="cc-han">${esc(p.nameHan||"")}</div><div><h3>${esc(p.name)}</h3><p>${esc(p.description)}</p><p class="cc-dk">Điều kiện: ${esc(p.condition)}. Ở cung ${esc(p.palace)}.</p>${p.quote?`<p class="cc-q">${esc(p.quote)}</p>`:""}</div></div>`).join("")||"<p>Không nhận ra cách cục nào.</p>"}</div></section>
+      <section class="rsec" id="luan-cung"><h2>Luận 12 cung</h2><p class="lead">Đọc từ cung Mệnh đi một vòng. Cột phải ghi nguồn và căn cứ của từng câu. Nội dung hiện là bản mẫu.</p>${cung}</section>
+      <section class="rsec" id="van-han"><h2>Vận hạn</h2><p class="lead">Năm ${m.viewYear}, ${m.age} tuổi âm.</p>
+        <div class="vh-grid"><div><h3>Đại hạn ${cur.fromAge}–${cur.toAge} tuổi</h3><p>Đại hạn đóng ở cung ${esc(cur.palace)} (${esc(m.palaces[cur.palaceIndex].cc)}), chính tinh ${esc(cur.majorStars.join(", ")||"không có")}.</p><p>Tứ Hóa đại hạn: ${esc(hoaTxt("dai"))}.</p></div>
+        <div><h3>Lưu niên ${m.viewYear}</h3><p>Cung lưu niên ở ${esc(m.palaces[vv.menh.nien].name)}, ${esc(vv.nien.stemBranch)}.</p><p>Tứ Hóa năm: ${esc(hoaTxt("nien"))}.</p><p>Sao lưu: ${esc(vv.luu.map(s=>`${s.name} ở ${m.palaces[s.i].name}`).join("; "))}.</p></div></div></section>
+      <section class="rsec" id="bang-sao"><h2>Bảng sao</h2><p class="lead">Toàn bộ sao theo cung, để tra.</p><div style="overflow:auto"><table class="bang"><thead><tr><th>Sao</th><th>Loại</th><th>Độ sáng</th><th>Cung</th></tr></thead><tbody>${rows.join("")}</tbody></table></div></section>
+      <section class="rsec ai" id="hoi-ai"><h2>Hỏi AI</h2><p class="lead">Hỏi thêm về lá số này. Phần trò chuyện chưa nối, đây là chỗ giữ.</p><div class="ai-goi"><button type="button">Năm nay công việc thế nào?</button><button type="button">Cung Phu Thê nói gì?</button><button type="button">Vì sao Mệnh có Hóa Kỵ?</button></div><div class="ai-o"><input placeholder="Viết câu hỏi về lá số" aria-label="Câu hỏi"><button type="button" disabled>Gửi</button></div><p class="ai-note">Câu trả lời sẽ dựa trên lá số và bài luận ở trên.</p></section>
+    </div>`;
+    el.querySelectorAll("[data-xem]").forEach(b=>b.onclick=()=>{select(+b.dataset.xem);$("#ch").scrollIntoView({behavior:"smooth",block:"start"});});
+    const links=[...el.querySelectorAll(".rnav a")];
+    links.forEach(a=>a.onclick=(e)=>{e.preventDefault();document.getElementById(a.dataset.s).scrollIntoView({behavior:"smooth"});});
+    const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.dataset.s===e.target.id));}})},{rootMargin:"-30% 0px -60% 0px"});
+    el.querySelectorAll(".rsec").forEach(s=>io.observe(s));
+  }
+
+  addEventListener("hashchange",()=>{ if(location.hash.startsWith("#/")||location.hash==="") route(); });
+  route();
+})();
+</script>
+</body>
+</html>

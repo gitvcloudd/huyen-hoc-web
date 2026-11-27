@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi" data-theme="sang">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thử ô cung PA4</title>
+<style>/*FONTS*/</style>
+<style>/*BASE*/</style>
+<style>/*PA4THEME*/</style>
+<style>/*PA4O_CSS*/</style>
+<style>
+/* Trang thử: các lá số "khó" (có cung 12–14 sao) vẽ bằng đúng ô cung và đúng bề ngang cột lá số của PA4. */
+:root{--f-ui:"Be Vietnam Pro",system-ui,sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,monospace}
+body{background:var(--bg);color:var(--ink);padding:20px 0 60px}
+h1{font-size:20px;margin:0 0 4px;padding:0 20px}
+.note{margin:0 0 16px;padding:0 20px;font-size:13.5px;color:var(--ink2)}
+.list{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;padding:0 6px}
+.col{width:clamp(652px,44vw,860px);padding:12px 14px 20px;border:1px dashed var(--rule)}
+@media (max-width:1100px){.col{width:min(100%,988px)}}
+@media (max-width:760px){.col{width:100%;padding:12px 13px 20px}}
+.col h2{font-size:14px;margin:0 0 4px;font-weight:600}
+.col h2 small{font-weight:400;color:var(--ink2)}
+.center{background:var(--c-cell-bg);font-size:13px;color:var(--ink2);text-align:center;padding:10px}
+.center b{display:block;font-size:15px;color:var(--ink)}
+</style>
+<script>/*NN*/</script>
+<script>/*CORE*/</script>
+<script>/*PA4O_JS*/</script>
+</head>
+<body>
+<h1>Thử ô cung PA4: các lá số khó</h1>
+<p class="note">6 lá số lấy từ lượt quét 1.500 lá số ngẫu nhiên (cung đông nhất 12–14 sao, chưa tính ba vòng), và lá số mẫu 19/9/1990 20:00 nam. Mỗi cột rộng đúng như cột lá số của PA4 ở khổ màn hiện tại.</p>
+<div class="list" id="list"></div>
+<script>
+(function(){
+  PA4.theme.init();
+  const t=new URLSearchParams(location.search).get("theme");if(t)document.documentElement.dataset.theme=t;
+  const KHO=[{d:"2015-07-20",gio:"12:30",gt:"nu"},{d:"2021-04-01",gio:"16:30",gt:"nam"},{d:"1964-08-04",gio:"11:30",gt:"nu"},{d:"1967-03-20",gio:"16:30",gt:"nam"},{d:"1964-06-20",gio:"10:30",gt:"nam"},{d:"1946-01-06",gio:"07:30",gt:"nam"},{d:"1990-09-19",gio:"20:00",gt:"nam",mau:1}];
+  const list=document.getElementById("list");
+  const ws=[];
+  KHO.forEach((k,n)=>{
+    const m=TV.lap({lich:"duong",d:k.d,gio:k.gio,chi:null,gt:k.gt,nam:2026});
+    const nhieu=Math.max(...m.palaces.map(p=>p.major.length+p.good.length+p.bad.length+p.misc.length));
+    const col=document.createElement("section");col.className="col";
+    col.innerHTML=`<h2>${k.mau?"Lá số mẫu":"Lá số khó "+(n+1)} <small>${k.d} ${k.gio} ${k.gt}, cung đông nhất ${nhieu} sao</small></h2><div class="fr-c"><div class="frame"><div class="chart" data-nhieu="${nhieu}"></div></div></div>`;
+    list.appendChild(col);
+    const w=col.querySelector(".chart");
+    TV.mountChart(w,m,{sel:null,van:TV.vanMacDinh(m)},{nguong:1,inset:4,r:2.6,cellHTML:PA4.cellHTML,onSelect(){},centerHTML:(m)=>`<b>${m.amDuong}</b>${m.cuc}<br>${m.tuTru.join(" · ")}`});
+    ws.push([w,m]);
+  });
+  const fit=()=>ws.forEach(([w,m])=>{PA4.vuaO(w);PA4.ttTrong(w,m);});
+  fit();document.fonts.ready.then(()=>{fit();document.body.dataset.xong="1";});
+  addEventListener("resize",fit);
+})();
+</script>
+</body>
+</html>

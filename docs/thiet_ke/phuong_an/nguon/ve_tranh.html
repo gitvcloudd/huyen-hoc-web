@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Vẽ tranh trang chủ PA4</title>
+<style>body{margin:0;background:#222;display:flex;flex-wrap:wrap;gap:12px;padding:12px}canvas{width:360px;height:480px}</style></head>
+<body>
+<script>
+/* Tranh trang chủ PA4, vẽ hoàn toàn bằng mã (không dùng ảnh hay tranh của ai):
+   nền vân mực loang (domain-warped fbm trên simplex noise) có gân nhũ vàng, rồi vẽ hình vector lên trên.
+   Chạy bằng nguon/ve_tranh.mjs để xuất assets/tranh/<muc>.webp. */
+const W = 720, H = 960;
+function rng(seed) { let s = seed >>> 0; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+function mkNoise(seed) {
+  const r = rng(seed), perm = [...Array(256).keys()];
+  for (let i = 255; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [perm[i], perm[j]] = [perm[j], perm[i]]; }
+  const p = new Uint8Array(512); for (let i = 0; i < 512; i++) p[i] = perm[i & 255];
+  const g = [[1, 1], [-1, 1], [1, -1], [-1, -1], [1, 0], [-1, 0], [0, 1], [0, -1]];
+  const F2 = .5 * (Math.sqrt(3) - 1), G2 = (3 - Math.sqrt(3)) / 6;
+  return (x, y) => {
+    const s = (x + y) * F2, i = Math.floor(x + s), j = Math.floor(y + s), t = (i + j) * G2;
+    const x0 = x - (i - t), y0 = y - (j - t), i1 = x0 > y0 ? 1 : 0, j1 = 1 - i1;
+    const x1 = x0 - i1 + G2, y1 = y0 - j1 + G2, x2 = x0 - 1 + 2 * G2, y2 = y0 - 1 + 2 * G2, ii = i & 255, jj = j & 255;
+    let n = 0, tt, q;
+    tt = .5 - x0 * x0 - y0 * y0; if (tt > 0) { q = g[p[ii + p[jj]] & 7]; tt *= tt; n += tt * tt * (q[0] * x0 + q[1] * y0); }
+    tt = .5 - x1 * x1 - y1 * y1; if (tt > 0) { q = g[p[ii + i1 + p[jj + j1]] & 7]; tt *= tt; n += tt * tt * (q[0] * x1 + q[1] * y1); }
+    tt = .5 - x2 * x2 - y2 * y2; if (tt > 0) { q = g[p[ii + 1 + p[jj + 1]] & 7]; tt *= tt; n += tt * tt * (q[0] * x2 + q[1] * y2); }
+    return 70 * n;
+  };
+}
+const hex = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
+const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+const clamp = (v) => (v < 0 ? 0 : v > 1 ? 1 : v);
+const ss = (a, b, v) => { const t = clamp((v - a) / (b - a)); return t * t * (3 - 2 * t); };
+
+/* nền vân mực: c0 → c1 → c2 theo f, gân vàng theo đường đồng mức của f, chỉ hiện ở vùng có r cao */
+function marble(ctx, P) {
+  const n = mkNoise(P.seed), fbm = (x, y) => { let v = 0, a = .5; for (let o = 0; o < (P.oct || 4); o++) { v += a * n(x, y); const nx = 1.6 * x + 1.2 * y, ny = -1.2 * x + 1.6 * y; x = nx + 3.1; y = ny + 7.7; a *= (P.per || .45); } return v; };
+  const N = W * H, F = new Float32Array(N), Q = new Float32Array(N), R = new Float32Array(N), sc = P.scale / W;
+  for (let y = 0, k = 0; y < H; y++) for (let x = 0; x < W; x++, k++) {
+    const px = x * sc * (P.sx || 1), py = y * sc;
+    const qx = fbm(px, py), qy = fbm(px + 5.2, py + 1.3);
+    const wq = P.warp || 1.5, rx = fbm(px + wq * qx + 1.7, py + wq * qy + 9.2), ry = fbm(px + wq * qx + 8.3, py + wq * qy + 2.8);
+    F[k] = fbm(px + wq * rx, py + wq * ry); Q[k] = Math.hypot(qx, qy); R[k] = ry;
+  }
+  const nm = (A) => { let lo = 1e9, hi = -1e9; for (let i = 0; i < N; i += 7) { if (A[i] < lo) lo = A[i]; if (A[i] > hi) hi = A[i]; } for (let i = 0; i < N; i++) A[i] = clamp((A[i] - lo) / (hi - lo)); };
+  nm(F); nm(Q); nm(R);
+  const c0 = hex(P.c[0]), c1 = hex(P.c[1]), c2 = hex(P.c[2]), c3 = hex(P.c[3]), gold = hex(P.gold), r = rng(P.seed + 99);
+  const img = ctx.createImageData(W, H), d = img.data;
+  for (let y = 0, k = 0; y < H; y++) for (let x = 0; x < W; x++, k++) {
+    const f = F[k], q = Q[k], rr = R[k];
+    let c = mix(c0, c1, ss(.15, .75, f));
+    c = mix(c, c2, ss(.6, 1, f) * .7);
+    c = mix(c, c3, ss(.55, .95, q) * P.tint);
+    const band = Math.abs(((f * P.lines + rr * 1.3) % 1) - .5);
+    const m = ss(P.vm[0], P.vm[1], rr);
+    const line = (1 - ss(0, .011, band)) * m, glow = (1 - ss(0, .07, band)) * m * .28;
+    c = mix(c, gold, clamp(line * .85 + glow));
+    const vx = (x / W - .5) * 1.1, vy = (y / H - .46), vig = 1 - P.vig * ss(.18, .62, vx * vx + vy * vy);
+    const gr = (r() - .5) * 9;
+    d[k * 4] = c[0] * vig + gr; d[k * 4 + 1] = c[1] * vig + gr; d[k * 4 + 2] = c[2] * vig + gr; d[k * 4 + 3] = 255;
+  }
+  ctx.putImageData(img, 0, 0);
+}
+function dust(ctx, seed, n, gold, area) {
+  const r = rng(seed); ctx.save(); ctx.globalCompositeOperation = "lighter";
+  for (let i = 0; i < n; i++) {
+    const [x, y] = area(r), s = r() < .06 ? 1.6 + r() * 1.6 : .5 + r() * .9, a = .12 + r() * .55;
+    ctx.fillStyle = `rgba(${gold},${a})`; ctx.beginPath(); ctx.arc(x, y, s, 0, 7); ctx.fill();
+  }
+  ctx.restore();
+}
+function star(ctx, x, y, s, gold, spikes) {
+  ctx.save(); ctx.globalCompositeOperation = "lighter";
+  const g = ctx.createRadialGradient(x, y, 0, x, y, s * 7); g.addColorStop(0, `rgba(255,244,210,.95)`); g.addColorStop(.18, `rgba(${gold},.5)`); g.addColorStop(1, `rgba(${gold},0)`);
+  ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, s * 7, 0, 7); ctx.fill();
+  if (spikes) { ctx.strokeStyle = `rgba(255,236,190,.55)`; ctx.lineWidth = 1; for (const [dx, dy] of [[1, 0], [0, 1]]) { ctx.beginPath(); ctx.moveTo(x - dx * s * spikes, y - dy * s * spikes); ctx.lineTo(x + dx * s * spikes, y + dy * s * spikes); ctx.stroke(); } }
+  ctx.fillStyle = "#FFF8E6"; ctx.beginPath(); ctx.arc(x, y, s, 0, 7); ctx.fill(); ctx.restore();
+}
+function ridges(ctx, seed, layers) {
+  const n = mkNoise(seed);
+  layers.forEach(([y0, amp, fr, fill, rim], li) => {
+    ctx.beginPath(); ctx.moveTo(0, H);
+    const pts = [];
+    for (let x = 0; x <= W; x += 4) { const v = n(x * fr / W, li * 3.7) * .7 + n(x * fr * 2.6 / W, li * 5.1 + 2) * .3; pts.push([x, y0 - Math.abs(v) * amp - v * amp * .4]); }
+    pts.forEach(([x, y]) => ctx.lineTo(x, y)); ctx.lineTo(W, H); ctx.closePath();
+    const g = ctx.createLinearGradient(0, y0 - amp, 0, H); g.addColorStop(0, fill[0]); g.addColorStop(1, fill[1]); ctx.fillStyle = g; ctx.fill();
+    { const m = ctx.createLinearGradient(0, y0 - amp, 0, y0 + 40); m.addColorStop(0, 'rgba(120,140,190,0)'); m.addColorStop(1, 'rgba(120,140,190,.10)'); ctx.fillStyle = m; ctx.fill(); }
+    if (rim) { ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.strokeStyle = rim; ctx.lineWidth = 1.1; ctx.beginPath(); pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.stroke(); ctx.restore(); }
+  });
+}
+function mist(ctx, y0, y1, col) { const g = ctx.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, `rgba(${col},0)`); g.addColorStop(1, `rgba(${col},.55)`); ctx.fillStyle = g; ctx.fillRect(0, y0, W, y1 - y0); }
+
+const ART = {
+  /* Tử Vi: trời đêm chàm, vòng mười hai cung bằng nhũ vàng, chòm Bắc Đẩu và sao Tử Vi */
+  tuvi(ctx) {
+    marble(ctx, { seed: 11, scale: .9, oct: 5, c: ["#04060D", "#0B1430", "#1D2A57", "#2F3F7A"], gold: "#D8B45C", tint: .35, lines: 2.5, vm: [.66, .9], vig: .55 });
+    const G = "216,180,92", cx = 360, cy = 372;
+    ctx.save(); ctx.globalCompositeOperation = "lighter";
+    const halo = ctx.createRadialGradient(cx, cy, 40, cx, cy, 300); halo.addColorStop(0, "rgba(216,180,92,.16)"); halo.addColorStop(.6, "rgba(216,180,92,.05)"); halo.addColorStop(1, "rgba(216,180,92,0)");
+    ctx.fillStyle = halo; ctx.fillRect(0, 0, W, H);
+    ctx.shadowColor = "rgba(230,190,100,.7)"; ctx.shadowBlur = 8;
+    const ring = (r, a, w, dash) => { ctx.strokeStyle = `rgba(${G},${a})`; ctx.lineWidth = w; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.arc(cx, cy, r, 0, 7); ctx.stroke(); ctx.setLineDash([]); };
+    ring(252, .75, 1.6); ring(232, .45, 1); ring(292, .28, 1, [2, 7]); ring(120, .3, .8);
+    for (let k = 0; k < 12; k++) {
+      const a = -Math.PI / 2 + k * Math.PI / 6 + Math.PI / 12, c = Math.cos(a), s = Math.sin(a);
+      ctx.strokeStyle = `rgba(${G},.6)`; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(cx + c * 232, cy + s * 232); ctx.lineTo(cx + c * 252, cy + s * 252); ctx.stroke();
+      const b = a + Math.PI / 12; ctx.fillStyle = `rgba(${G},.9)`; ctx.beginPath(); ctx.arc(cx + Math.cos(b) * 242, cy + Math.sin(b) * 242, 2.2, 0, 7); ctx.fill();
+      for (let t = 1; t < 5; t++) { const e = a + t * Math.PI / 30; ctx.strokeStyle = `rgba(${G},.35)`; ctx.beginPath(); ctx.moveTo(cx + Math.cos(e) * 252, cy + Math.sin(e) * 252); ctx.lineTo(cx + Math.cos(e) * 260, cy + Math.sin(e) * 260); ctx.stroke(); }
+    }
+    ctx.shadowBlur = 0; ctx.restore();
+    // Bắc Đẩu: gầu bốn sao và cán ba sao
+    const D = [[0, 0], [.05, .3], [.36, .38], [.40, .12], [.62, .05], [.82, .02], [1, .17]].map(([x, y]) => [178 + x * 330, 300 + y * 300]);
+    ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.strokeStyle = `rgba(${G},.5)`; ctx.lineWidth = 1.2;
+    ctx.beginPath(); [0, 1, 2, 3, 0].forEach((i, k) => (k ? ctx.lineTo(...D[i]) : ctx.moveTo(...D[i]))); ctx.stroke();
+    ctx.beginPath(); [3, 4, 5, 6].forEach((i, k) => (k ? ctx.lineTo(...D[i]) : ctx.moveTo(...D[i]))); ctx.stroke(); ctx.restore();
+    D.forEach(([x, y], i) => star(ctx, x, y, i === 0 ? 2.6 : 2, G, 0));
+    star(ctx, cx + 6, cy - 196, 3.4, G, 9); // sao Tử Vi
+    dust(ctx, 3, 900, G, (r) => { const a = r() * 7, d = 140 + Math.pow(r(), .6) * 260; return [cx + Math.cos(a) * d, cy + Math.sin(a) * d * 1.05]; });
+    dust(ctx, 5, 500, G, (r) => [r() * W, r() * H * .8]);
+    ridges(ctx, 21, [[800, 80, 2.2, ["rgba(40,56,110,.75)", "rgba(10,14,32,.9)"], "rgba(216,180,92,.3)"], [868, 60, 3.4, ["rgba(16,22,48,.92)", "#04060E"], "rgba(216,180,92,.2)"]]);
+    mist(ctx, 760, 960, "10,16,40");
+  },
+  /* Bát tự: bốn trụ sáng trên nền mực nâu, ngũ hành là năm đốm sáng nhỏ */
+  battu(ctx) {
+    marble(ctx, { seed: 7, scale: .9, oct: 5, c: ["#080504", "#24150C", "#4B2D17", "#6A4524"], gold: "#D9A94E", tint: .3, lines: 2.5, vm: [.66, .9], vig: .55 });
+    const G = "217,169,78";
+    ctx.save(); ctx.globalCompositeOperation = "lighter";
+    [150, 290, 430, 570].forEach((x, i) => {
+      const top = 300 - (i % 2) * 22, bot = 860, w = 50;
+      const g = ctx.createLinearGradient(0, top, 0, bot); g.addColorStop(0, `rgba(${G},.30)`); g.addColorStop(.5, `rgba(${G},.10)`); g.addColorStop(1, `rgba(${G},0)`);
+      ctx.fillStyle = g; ctx.fillRect(x - w / 2, top, w, bot - top);
+      ctx.shadowColor = "rgba(230,180,90,.8)"; ctx.shadowBlur = 10; ctx.strokeStyle = `rgba(${G},.7)`; ctx.lineWidth = 1.2;
+      ctx.beginPath(); ctx.moveTo(x - w / 2, bot); ctx.lineTo(x - w / 2, top); ctx.lineTo(x + w / 2, top); ctx.lineTo(x + w / 2, bot); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(x - w / 2 - 8, top - 10); ctx.lineTo(x + w / 2 + 8, top - 10); ctx.stroke();
+      ctx.shadowBlur = 0;
+    });
+    ctx.restore();
+    const NH = [["120,190,140", 220], ["230,110,90", 360], ["225,190,110", 300], ["235,235,225", 330], ["120,160,230", 250]];
+    NH.forEach(([c], k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / 5, x = 360 + Math.cos(a) * 64, y = 180 + Math.sin(a) * 64; star(ctx, x, y, 2.2, c, 0); });
+    ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.strokeStyle = `rgba(${G},.35)`; ctx.beginPath(); ctx.arc(360, 180, 64, 0, 7); ctx.stroke(); ctx.restore();
+    dust(ctx, 9, 900, G, (r) => [r() * W, 120 + r() * 760]);
+    mist(ctx, 700, 960, "30,18,8");
+  },
+  /* Xem hợp lá số: hai vòng nhũ vàng giao nhau trên nền mực hồng tím */
+  hop(ctx) {
+    marble(ctx, { seed: 31, scale: .9, oct: 5, c: ["#12080F", "#4A2238", "#9A6683", "#C9A0B4"], gold: "#E8C27A", tint: .25, lines: 2.5, vm: [.66, .9], vig: .5 });
+    const G = "232,194,122";
+    ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.shadowColor = "rgba(240,200,130,.8)"; ctx.shadowBlur = 10;
+    ctx.save(); ctx.beginPath(); ctx.arc(285, 420, 170, 0, 7); ctx.clip(); ctx.fillStyle = `rgba(${G},.06)`; ctx.beginPath(); ctx.arc(435, 420, 170, 0, 7); ctx.fill(); ctx.restore();
+    for (const [x, a] of [[285, .75], [435, .75]]) { ctx.strokeStyle = `rgba(${G},${a})`; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.arc(x, 420, 170, 0, 7); ctx.stroke(); ctx.strokeStyle = `rgba(${G},.3)`; ctx.lineWidth = 1; ctx.beginPath(); ctx.arc(x, 420, 152, 0, 7); ctx.stroke(); }
+    ctx.restore();
+    star(ctx, 360, 282, 3, G, 8); star(ctx, 360, 558, 3, G, 8);
+    dust(ctx, 13, 1100, G, (r) => { const a = r() * 7, d = 120 + Math.pow(r(), .5) * 240, x0 = r() < .5 ? 285 : 435; return [x0 + Math.cos(a) * d, 420 + Math.sin(a) * d]; });
+    mist(ctx, 720, 960, "40,14,30");
+  },
+  /* Thư viện sách: trăng khuyết và chồng sách trên nền mực ngọc */
+  "thu-vien"(ctx) {
+    marble(ctx, { seed: 47, scale: .9, oct: 5, c: ["#030C0B", "#0C2A27", "#25534A", "#3F7A69"], gold: "#D2AF62", tint: .3, lines: 2.5, vm: [.66, .9], vig: .55 });
+    const G = "210,175,98";
+    ctx.save(); ctx.globalCompositeOperation = "lighter";
+    const mx = 470, my = 240; const mg = ctx.createRadialGradient(mx, my, 50, mx, my, 220); mg.addColorStop(0, "rgba(220,190,110,.2)"); mg.addColorStop(1, "rgba(220,190,110,0)"); ctx.fillStyle = mg; ctx.fillRect(0, 0, W, H);
+    ctx.restore();
+    { const o = document.createElement("canvas"); o.width = W; o.height = H; const c = o.getContext("2d"); c.fillStyle = "rgba(238,214,150,.95)"; c.beginPath(); c.arc(mx, my, 72, 0, 7); c.fill(); c.globalCompositeOperation = "destination-out"; c.beginPath(); c.arc(mx + 34, my - 20, 66, 0, 7); c.fill();
+      ctx.save(); ctx.shadowColor = "rgba(240,210,140,.9)"; ctx.shadowBlur = 26; ctx.drawImage(o, 0, 0); ctx.restore(); }
+    const books = [[360, 860, 420, 30], [372, 828, 380, 28], [350, 798, 400, 26], [366, 770, 330, 26], [356, 742, 360, 24], [370, 716, 300, 22]];
+    books.forEach(([x, y, w, h], i) => {
+      ctx.save(); ctx.translate(x, y - h / 2); ctx.rotate([-.012, .018, -.02, .01, -.015, .022][i]); ctx.translate(-x, -(y - h / 2));
+      ctx.fillStyle = i % 2 ? "#0B201D" : "#0E2824"; ctx.fillRect(x - w / 2, y - h, w, h);
+      ctx.save(); ctx.globalCompositeOperation = "lighter"; ctx.strokeStyle = `rgba(${G},.6)`; ctx.lineWidth = 1; ctx.strokeRect(x - w / 2 + .5, y - h + .5, w - 1, h - 1);
+      ctx.strokeStyle = `rgba(${G},.35)`; for (const fx of [.12, .88]) { ctx.beginPath(); ctx.moveTo(x - w / 2 + w * fx, y - h + 4); ctx.lineTo(x - w / 2 + w * fx, y - 4); ctx.stroke(); } ctx.fillStyle = `rgba(${G},.28)`; ctx.fillRect(x - 26, y - h / 2 - 2, 52, 4); ctx.restore(); ctx.restore();
+    });
+    dust(ctx, 17, 800, G, (r) => [r() * W, r() * H * .85]);
+    mist(ctx, 820, 960, "4,20,18");
+  },
+};
+window.ve = (k) => { const c = document.createElement("canvas"); c.width = W; c.height = H; document.body.appendChild(c); ART[k](c.getContext("2d")); return c.toDataURL("image/webp", .84); };
+window.CAC = Object.keys(ART);
+</script>
+</body></html>

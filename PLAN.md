@@ -131,3 +131,94 @@ Chạy thử: `cd web`, `npm install`, `npm run dev`, mở http://localhost:3000
 - Phong cách giao diện: chọn một trong ba bản D, E, E2 ở `/thiet-ke` (hoặc ghép); A, B, C đã bỏ.
 - Phái Tử Vi: đã nghiêng Nam phái (lối Việt), chuẩn an sao Tân Biên.
 - Cách luận cho phần riêng của website (mục 3b bàn giao chỉ là giới hạn của skill R12).
+
+**26/11/2026, ba phương án thay E2 (Claude chat):**
+
+- E2 bị đánh giá lại là chưa đạt: khối son giữa và vòng tuổi chỉ để trang trí, đường nối trùng màu, chọn vận có ba chỗ, điều hướng có hai, phần luận đều đều. Chi tiết ở `docs/thiet_ke/phuong_an/PHUONG_AN_GIAO_DIEN.md`.
+- Hành vi đã chốt với người dùng: bấm vào cung thì hiện đường nối, và khung bên cạnh giải thích cung đó cùng từng đường nối.
+- Ba phương án là ba file HTML độc lập trong `docs/thiet_ke/phuong_an/` (mở thẳng bằng trình duyệt), mỗi file có giao diện sáng và tối: PA1 Bàn và sổ, PA2 Sổ đọc (3:7), PA3 Lá số dày. Phần lõi dùng chung ở `docs/thiet_ke/phuong_an/nguon/core.js`.
+- Claude Code: **chưa làm gì**, chờ người dùng chọn hoặc ghép. Sau đó chuyển bản đã chọn sang Next.js (lõi chuyển sang TypeScript trong `web/src/lib/`, thành phần trong `web/src/components/tuvi/`), rồi bỏ D, E, E2 khỏi `/thiet-ke`.
+
+**27/11/2026, Việc 1 của `docs/thiet_ke/GIAO_VIEC_CLAUDE_CODE_PA4_PA1.md`: hoàn thiện PA4 (Claude Code), đã xong, chờ người dùng xem trước khi sang Việc 2.**
+
+- **Đã làm** (báo cáo đầy đủ ở `docs/thiet_ke/phuong_an/PA4_BAO_CAO.md`, đánh giá đầu vào ở `PA4_DANH_GIA.md`, kế hoạch ở `docs/superpowers/plans/2026-11-27-pa4-hoan-thien.md`):
+  - trang chủ cuộn từng màn có snap; tranh là nút; bốn tranh SVG mới;
+  - lá số hiện đủ sao, không "+n", không cắt chữ, đã kiểm trên 6 lá số 12–14 sao;
+  - Tuần, Triệt nằm trong khung;
+  - khung và chữ rõ hơn;
+  - bấm cung tinh tế hơn, chỉ một chiều cung → thẻ;
+  - phần luận thành đoạn văn;
+  - Hỏi AI theo bố cục có lịch sử;
+  - ba theme Sáng, Ấm, Tối trên bộ biến ba tầng;
+  - điện thoại có vùng chạm 44 px.
+- **File mới** trong `docs/thiet_ke/phuong_an/`:
+  - nguồn: `nguon/pa4_theme.css`, `nguon/pa4_o.js`, `nguon/pa4_o.css`, `nguon/pa4_luan.js`, `nguon/thu_o_cung.html`;
+  - script kiểm: `nguon/so_sanh_pa123.mjs`, `nguon/kiem_tuong_phan.mjs`, `nguon/do_o_cung.mjs`, `nguon/kiem_tuan_triet.mjs`, `nguon/kiem_tuong_tac.mjs`, `nguon/kiem_tro_nang.mjs`, `nguon/tim_la_so_kho.mjs`, `nguon/chup_pa4.mjs`;
+  - bản dựng: `thu_o_cung.html`;
+  - ảnh: `anh/pa4v2_*.png`, `anh/thu_o_cung_*.png`.
+- **Sửa:**
+  - `nguon/pa4.html` (viết lại);
+  - `nguon/core.js`: thêm tùy chọn `o.cellHTML`, xuất `TV.HOA_Y` và `TV.SANG`;
+  - `nguon/build.mjs`: chỗ giữ riêng PA4, nhúng tranh, cờ `--den`.
+  - Ảnh PA1–PA3 trước và sau trùng từng điểm ảnh.
+- **Còn:**
+  - Việc 2 (lên ý tưởng PA1 mới cho website nhiều môn), chưa làm theo đúng yêu cầu;
+  - năm câu "Cần người dùng quyết" ở cuối báo cáo PA4.
+
+**27/11/2026 (tiếp), vòng 2 PA4 theo góp ý của người dùng (Claude Code), đã xong, vẫn chưa sang Việc 2.**
+- Đường tam phương kiểu Ouranic: chấm giữa cung, nét đứt mảnh. Không làm mờ cung; viền vừa phải.
+- Theme Ấm làm lại: giấy dó, mực, son, con dấu, chữ có chân, khung son hai nét, biểu đồ son.
+- Phần luận trải kín bề ngang, chỉ câu định giọng thụt vào.
+- Bốn tranh trang chủ dựng bằng mã: `nguon/ve_tranh.html`, `nguon/ve_tranh.mjs`, xuất ra `assets/tranh/*.webp`.
+- Người dùng chốt: Tuần, Triệt trong khung; Bát tự chưa bấm được; theme mặc định giữ nguyên.
+- Chi tiết và kết quả kiểm: mục "Vòng 2" trong `docs/thiet_ke/phuong_an/PA4_BAO_CAO.md`.
+- Chưa commit.
+
+**27/11/2026 (tối), vòng 3 PA4 theo `docs/thiet_ke/YEU_CAU_PA4.md` (Claude Code), đã xong giai đoạn 1–6, chờ người dùng duyệt; chưa commit, chưa sang Việc 2.**
+- File yêu cầu thay mọi bản giao việc PA4 trước. Mỗi phiên mới hoặc sau khi nén ngữ cảnh: đọc lại toàn bộ `docs/thiet_ke/YEU_CAU_PA4.md` và danh sách dưới đây trước khi làm tiếp. Không làm lại mục đã `[x]`, không bỏ sót mục còn `[ ]`.
+- Kế hoạch chi tiết: `docs/superpowers/plans/2026-11-27-pa4-vong3.md`.
+
+Giai đoạn 1. Theme Ấm mới (mục 7)
+- [x] Chuyển `xem_thu_am/am_moi.css` vào `pa4_theme.css` (tầng màu gốc và tầng vai trò) và phần trình bày. Xóa các quy tắc Ấm cũ: vân giấy, `--tex-*`, con dấu nghiêng, viền đỏ đôi, chữ có chân cho thân bài và số. Bằng chứng: `anh/pa4v3_2048_am_laso.png`.
+- [x] Gói phông Fraunces (400 đến 700, có bộ chữ tiếng Việt) trong `build.mjs`. Bằng chứng: `build.mjs` (`fraunces` 400–700, có bộ chữ tiếng Việt), `anh/pa4v3_2048_am_laso.png`.
+- [x] Khi chọn cung ở theme Ấm, các cung không liên quan mờ đi như ở theme Sáng. Bằng chứng: `anh/pa4v3_2048_am_menh.png`.
+- [x] Cập nhật `kiem_tuong_phan.mjs` theo bảng màu mục 7 rồi chạy. Mọi cặp chữ trên nền đạt từ 4,5:1. Bằng chứng: 121 cặp tĩnh Ấm đạt phần chữ (7 nét trang trí theo bảng mục 7 ghi nhận, xem báo cáo), phần động ba theme đạt.
+- [x] Chụp ở khổ 2048 và đặt cạnh `xem_thu_am/am_may_tinh.png`, `am_the_van.png`, `am_trang_nhap.png`. Phải trùng tinh thần, sai khác nhỏ thì ghi lý do. Bằng chứng: `anh/v3_so_am_may_tinh.png`, `anh/v3_so_am_the_van.png`, `anh/v3_so_am_trang_nhap.png`.
+
+Giai đoạn 2. Trang nhập và hai nút góc (mục 5, 6)
+- [x] Dòng giờ còn một dòng, một phông, một điểm nhấn. Bỏ con dấu tròn và chữ đơn cách, ở cả ba theme. Bằng chứng: `anh/pa4v3_2048_am_nhap.png`, `nguon/kiem_vong3.mjs` (ca dòng giờ, ba theme).
+- [x] Nút ⤢ chạy được: mở rộng phần luận, bấm lại hoặc nhấn Esc thì thu về. Bằng chứng: `anh/pa4v3_1536_am_morong.png`, `nguon/kiem_vong3.mjs` (bấm lại, Esc, Esc gỡ từng lớp).
+- [x] Nút ⤓ chạy được: tải ảnh lá số (PNG) và in bài luận. Nếu chưa làm được thì ẩn nút, không để nút không có tác dụng. Bằng chứng: `anh/pa4v3_xuat_am.png` (PNG 1662 px), `anh/pa4v3_in_sang.png` (trang in), `nguon/kiem_vong3.mjs`.
+
+Giai đoạn 3. Lá số thu phóng đều (mục 3)
+- [x] Đổi mọi kích thước trong lá số sang đơn vị theo bề ngang khung chứa. Ở khổ 2048, lá số phải giống hệt bản hiện tại: so điểm ảnh, chỉ chấp nhận sai khác do làm tròn. Bằng chứng: `nguon/so_la_so.mjs`: 6/6 ảnh `#fr` ở 2048 (ba theme, chưa chọn và chọn Mệnh) trùng 0 điểm ảnh trước và sau khi đổi đơn vị. Sau đó mới thêm cát tinh trái, sát tinh phải (mục 3.5) và sửa lệch viền của đường nối.
+- [x] Đường nối, chấm, nhãn Tuần/Triệt và các hướng vẽ đúng ở mọi cỡ. Thử ở 2048, 1536, 1440, 1280, 1024, 768 và 390. Bằng chứng: `nguon/kiem_tuan_triet.mjs` ở 2048, 1536, 1440, 1280, 1024, 768, 390, ba theme: đạt (24 vị trí Tuần/Triệt, 12 cung đường nối, 12 hướng).
+- [x] Không còn "+n" và "…" ở mọi cỡ. Kiểm bằng `thu_o_cung.html` với 6 lá số khó. Bằng chứng: `nguon/do_o_cung.mjs` (7 lá số, 7 khổ, ba theme): 0 cắt, 0 tràn, 0 "+n"/"…", bố cục trong lá số trùng nhau ở mọi khổ; ảnh `anh/thu_o_cung_*.png`.
+- [x] Đặt cỡ tối thiểu 0,75 `W0` trên máy tính. Máy tính bảng xếp chồng. Bằng chứng: cột trái `clamp(652px,44vw,860px)`: u = 0,748 ở 1280 và 1440; ≤1100 xếp chồng (u = 1,153 ở 1024, 0,874 ở 768).
+- [x] Trên điện thoại: phóng to (chụm hai ngón và nút "Phóng to"), chạm ô thì hiện tấm chi tiết cung, nút "Tải lá số". Bằng chứng: `anh/pa4v3_390_am_phong.png` (phóng 2×, chữ dựng lại sắc nét), `anh/pa4v3_390_am_menh.png` (tấm chi tiết), nút "Tải lá số" dùng chung hàm xuất PNG đã kiểm ở `kiem_vong3.mjs`.
+- [x] Chụp mô phỏng điện thoại với `deviceScaleFactor: 3` và đặt cạnh `xem_thu_am/am_dien_thoai_3x.png`. Phụ tinh phải đọc được ít nhất bằng ảnh đích. Bằng chứng: `anh/v3_so_am_dien_thoai.png` (lá số rộng 364 px so với khoảng 343 px của ảnh đích, đủ phụ tinh).
+- Không làm được yêu cầu nào trong giai đoạn này thì dừng lại báo người dùng, kèm lý do và cách thay thế. Không tự đổi sang giấu bớt sao.
+
+Giai đoạn 4. Bố cục điện thoại theo Ouranic (mục 4)
+- [x] Trang chủ: thanh đầu có nút menu, tranh rộng hết màn xếp dọc, chữ đè lên tranh, cuộn mượt dừng theo từng tấm, menu mở dạng tấm. Bỏ hàng chip ở đầu trang. Bằng chứng: `anh/pa4v3_390_sang_chu1.png`, `anh/pa4v3_390_sang_menu.png`, `kiem_vong3.mjs` (ca điện thoại).
+- [x] Trang lá số: ba tab Lá số / Luận giải / Hỏi AI ở đầu trang, mặc định mở Luận giải. Bằng chứng: `anh/pa4v3_390_sang_luan.png`, `anh/pa4v3_390_sang_laso.png`, `anh/pa4v3_390_sang_ai.png`.
+- [x] Bỏ bộ ba nút Chính tinh / Tam hợp, đủ sao / Vận hạn ở mọi khổ màn. Bằng chứng: `kiem_vong3.mjs`: không còn nút `data-mode` ở máy tính lẫn điện thoại.
+- [x] Vùng chạm từ 44 × 44 px trở lên. Bằng chứng: `kiem_tro_nang.mjs`: 8 trạng thái điện thoại, 0 vùng chạm nhỏ.
+- [x] Chụp và đặt cạnh ảnh Ouranic điện thoại cho theme Sáng. Bằng chứng: `anh/v3_so_sang_dien_thoai.png`.
+
+Giai đoạn 5. Theme Tối theo kịp
+- [x] Mọi thay đổi bố cục của bản Sáng đều có ở bản Tối, giữ màu hiện tại. Chạy lại kiểm tương phản. Bằng chứng: ``anh/v3_toi_dien_thoai.png``, ``anh/pa4v3_2048_toi_menh.png``; ``kiem_tuong_phan.mjs`` phần tĩnh và động (gồm 5 trạng thái điện thoại) đạt.
+
+Giai đoạn 6. Kiểm tra cuối và báo cáo (mục 8)
+- [x] Bộ ảnh đủ các khổ, các theme, các trạng thái ghi ở mục 8. Bằng chứng: 133 ảnh `anh/pa4v3_*.png` (2048, 1536, 1440, 1280, 390 dpr 3; ba theme; các trạng thái mục 8).
+- [x] `design:accessibility-review`, kiểm bàn phím, so điểm ảnh PA1 đến PA3. Bằng chứng: đã chạy, sửa 3 chỗ quản lý tiêu điểm; `kiem_tuong_tac` 19/19, `kiem_tro_nang` đạt; PA1–PA3 dựng lại trùng từng byte.
+- [x] Viết `PA4_BAO_CAO.md` theo từng giai đoạn: đã làm, ảnh bằng chứng, chỗ lệch so với yêu cầu, mục "Cần người dùng quyết". Bằng chứng: mục "Vòng 3" trong `docs/thiet_ke/phuong_an/PA4_BAO_CAO.md`.
+- [x] Báo người dùng kèm các ảnh so sánh chính: máy tính Ấm, điện thoại Ấm, điện thoại Sáng, trang chủ điện thoại. Bằng chứng: `anh/v3_so_am_may_tinh.png`, `anh/v3_so_am_dien_thoai.png`, `anh/v3_so_sang_dien_thoai.png`, `anh/v3_so_trang_chu_dien_thoai.png`.
+
+**27/11/2026 (đêm), bổ sung vòng 3 theo trả lời của người dùng (Claude Code), đã xong, chưa commit.**
+- Trang chủ máy tính: tranh mặc định sáng rõ; mô tả chỉ hiện khi di chuột, khi có tiêu điểm bàn phím, hoặc khi chạm lần đầu trên máy cảm ứng.
+- Tấm chi tiết cung trên điện thoại: thêm câu mô tả cung, cao tối đa 72% màn.
+- Người dùng chốt: in theo theme đang xem; giữ cát trái, sát phải; giữ làm mờ cung không liên quan.
+- Người dùng chọn nét đồng đậm `#9C7A3A` cho đường nối và viền tam phương của Ấm, và giữ cách cát trái, sát phải.
+- Sửa chỗ phụ tinh xếp lệch: tạp diệu lấp vào cột ngắn hơn, mỗi cột căn một phía (`anh/v3_so_xep_phu_tinh.png`). Mọi phép kiểm chạy lại đều đạt.
+- Chưa commit, chưa sang Việc 2.

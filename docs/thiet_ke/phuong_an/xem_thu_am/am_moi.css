@@ -1,0 +1,104 @@
+/* ===== Bản xem thử theme Ấm mới: "Kem và đồng" =====
+   Nền kem phẳng (không vân giấy), khay lá số kem đậm có quầng vàng nhạt, ô cung là thẻ kem sáng tách rời,
+   chính tinh chữ có chân, mọi sao tô màu ngũ hành tông sậm, nút và nhấn chính màu mực lam, son chỉ cho Mệnh và Hỏa. */
+html[data-theme="am"]{
+  --bg:#F7F3EA; --soft:#F1EADB; --paper:#FFFDF7; --raise:#FFFFFF; --tray:#F2EBDB;
+  --ink:#18232A; --ink2:#3B464E; --ink3:#625B4F;
+  --rule:#E7DECB; --line:#D6C8A8; --edge:#C2AD7E; --gold:#B8924A; --gold-ink:#7D5F25;
+  --son:#A52A1D; --son-s:#F7E6DF; --lam:#1C2F3A; --on-lam:#F5ECD6;
+  --kim:#4E5561; --thuy:#1F3B60; --moc:#1F6237; --hoa:#A52A1D; --tho:#7A5000;
+  --cat:var(--moc); --sat:var(--hoa); --tap:var(--ink2); --maj:var(--ink);
+  --blue:var(--thuy); --green:var(--moc); --purple:#6A2F63;
+  --hoa-loc:var(--moc); --hoa-quyen:#6A2F63; --hoa-khoa:var(--thuy); --hoa-ky:var(--hoa); --on-hoa:#FFFDF7;
+  --sel:var(--lam); --rel:var(--gold);
+  --dark-btn:var(--lam); --on-dark:var(--on-lam); --focus:var(--lam);
+  --f-disp:"Fraunces",Georgia,serif; --f-maj:"Fraunces",Georgia,serif; --f-read:"Be Vietnam Pro",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --c-rel-edge:var(--gold); --c-rel-line:var(--gold); --c-rel-dot:var(--gold-ink);
+  --c-radar:var(--lam); --c-card-ico:var(--gold-ink); --c-chip-k:var(--lam);
+  --c-seg-track:var(--soft); --c-seg-on:var(--lam); --c-seg-on-fg:var(--on-lam); --c-seg-edge:transparent;
+  --c-tt-bg:var(--lam); --c-tt-fg:var(--on-lam);
+  --shadow:rgba(90,64,20,.07); --shadow-2:rgba(90,64,20,.16);
+}
+/* bỏ vân giấy và mọi lớp ảnh nền giả cổ */
+html[data-theme="am"] body,html[data-theme="am"] .top,html[data-theme="am"] .h-foot,html[data-theme="am"] .cell,html[data-theme="am"] .center,
+html[data-theme="am"] .three div,html[data-theme="am"] .acct .av,html[data-theme="am"] .cell.is-life .pf .tag,html[data-theme="am"] .center .cb{background-image:none}
+html[data-theme="am"] body,html[data-theme="am"] .top{background-color:var(--bg)}
+/* khay lá số: kem đậm, quầng vàng nhạt phía trên, viền đồng mảnh, bo tròn */
+html[data-theme="am"] .frame{background:radial-gradient(120% 70% at 50% 0%,#FAEFCF 0%,rgba(250,239,207,0) 60%),var(--tray);border:1px solid var(--edge);border-radius:22px;padding:30px 28px;box-shadow:0 1px 0 #fff inset,0 10px 30px var(--shadow)}
+html[data-theme="am"] .chart{background:transparent;border:0;outline:0;box-shadow:none;border-radius:0}
+html[data-theme="am"] .chart .grid{gap:7px;background:transparent;border-radius:0}
+html[data-theme="am"] .cell{background:var(--paper);border:1px solid var(--line);border-radius:11px;box-shadow:0 1px 2px var(--shadow)}
+html[data-theme="am"] .center{background:rgba(255,253,247,.72);border:1px solid var(--line);border-radius:11px}
+/* chính tinh: chữ có chân, màu ngũ hành, độ sáng đóng khung */
+html[data-theme="am"] .cell .maj-n{font-family:var(--f-maj);font-weight:600;letter-spacing:-.01em}
+html[data-theme="am"] .cell .maj .br{font-family:var(--f-maj);font-style:normal;font-weight:600;font-size:.72em;line-height:1;padding:1px 3px;border:1px solid currentColor;border-radius:3px;color:inherit;opacity:.9}
+html[data-theme="am"] .o-sao .s i{font-style:normal;font-weight:600;font-size:.8em;padding:0 2px;border:1px solid currentColor;border-radius:2px;margin-left:2px}
+html[data-theme="am"] [data-h="Kim"]{color:var(--kim)} html[data-theme="am"] [data-h="Thủy"]{color:var(--thuy)} html[data-theme="am"] [data-h="Mộc"]{color:var(--moc)}
+html[data-theme="am"] [data-h="Hỏa"]{color:var(--hoa)} html[data-theme="am"] [data-h="Thổ"]{color:var(--tho)}
+html[data-theme="am"] .o-sao .s{font-weight:500}
+html[data-theme="am"] .o-sao .s[data-h=""]{color:var(--ink2)}
+/* chân ô */
+html[data-theme="am"] .pf .mcc{font-family:var(--f-maj);font-weight:600;color:var(--ink)}
+html[data-theme="am"] .pf .tag{background:transparent;color:var(--ink);box-shadow:none;font-family:var(--f-maj);font-weight:700;letter-spacing:.02em;padding:1px 0}
+html[data-theme="am"] .cell.is-life .pf .tag{background:var(--son);color:#FFF8EE;box-shadow:none;border-radius:5px;padding:2px 8px}
+html[data-theme="am"] .hoa{border-radius:3px;font-family:var(--f-read);font-weight:600}
+html[data-theme="am"] .tt-tag{font-family:var(--f-read);font-weight:600;border-radius:999px;padding:3px 9px}
+html[data-theme="am"] .tt-tag.tt-tuan{background:var(--son);color:#FFF8EE}
+html[data-theme="am"] .tt-tag.tt-triet{background:#4B4862;color:#F3F0F8}
+/* ô giữa: TỬ VI ngay ngắn, chữ Hán nhỏ màu đồng phía trên */
+html[data-theme="am"] .center .cb{display:block;transform:none;background:transparent;box-shadow:none;padding:0;color:var(--ink);font-family:var(--f-disp);font-size:24px;font-weight:700;letter-spacing:.12em}
+html[data-theme="am"] .center .cb::before{content:"紫 微 斗 數";display:block;font-family:"Noto Serif CJK TC","Songti TC","SimSun",serif;font-size:13px;letter-spacing:.3em;color:var(--gold-ink);font-weight:500;margin-bottom:4px}
+html[data-theme="am"] .center .cs{font-family:var(--f-disp);font-weight:600}
+html[data-theme="am"] .pill{background:var(--paper);border-color:var(--line);border-radius:999px}
+html[data-theme="am"] .dir{font-family:var(--f-disp);font-style:italic;color:var(--gold-ink)}
+/* nút, thẻ, tab */
+html[data-theme="am"] .tl,html[data-theme="am"] .big,html[data-theme="am"] .tg{border-radius:10px}
+html[data-theme="am"] .tl button,html[data-theme="am"] .big button,html[data-theme="am"] .tg button{border-radius:8px}
+html[data-theme="am"] .tabs{background:var(--soft);border-radius:12px;padding:6px;border:0}
+html[data-theme="am"] .tabs button{border-radius:8px}
+html[data-theme="am"] .tabs button[aria-selected="true"]{background:var(--lam);color:var(--on-lam);box-shadow:none}
+html[data-theme="am"] .acct .av{background:var(--lam);color:var(--on-lam);border-radius:50%}
+html[data-theme="am"] .thm-b,html[data-theme="am"] .acts a,html[data-theme="am"] .acts button,html[data-theme="am"] .ic button,html[data-theme="am"] .chips2 span.c,html[data-theme="am"] .ai-goi button{border-radius:999px}
+html[data-theme="am"] .cards button,html[data-theme="am"] .vc,html[data-theme="am"] .fc,html[data-theme="am"] .ai2{border-radius:14px}
+/* phần luận: tiêu đề chữ có chân, thân bài chữ không chân đậm màu */
+html[data-theme="am"] .ttl{font-family:var(--f-disp);font-weight:700;letter-spacing:-.01em}
+html[data-theme="am"] .blk h3{font-family:var(--f-disp);font-weight:600}
+html[data-theme="am"] .blk h3::before{background:var(--gold);transform:rotate(45deg)}
+html[data-theme="am"] .three div{border-radius:14px;border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--paper)}
+html[data-theme="am"] .radar .ax{font-family:var(--f-disp)}
+html[data-theme="am"] .radar .sv{font-style:normal}
+
+/* ===== Vòng 2: bỏ mực lam ở nút và điểm nhấn; dùng nền kem nổi và màu đồng ===== */
+html[data-theme="am"]{
+  --bronze:#7D5F25; --bronze-2:#6A4F1C; --on-bronze:#FFF8EA; --gold-s:#F5E8C8; --gold-s2:#EFDDB2;
+  --dark-btn:var(--bronze); --on-dark:var(--on-bronze); --focus:var(--bronze); --sel:var(--ink);
+  --c-seg-track:var(--soft); --c-seg-on:var(--paper); --c-seg-on-fg:var(--ink); --c-seg-edge:transparent;
+  --c-radar:var(--bronze); --c-chip-k:var(--bronze); --c-card-ico:var(--bronze);
+  --c-tt-bg:var(--ink); --c-tt-fg:var(--paper);
+}
+/* nhóm nút chọn: rãnh kem, mục đang chọn là thẻ kem sáng nổi lên, chữ mực, gạch đồng mảnh */
+html[data-theme="am"] .tl,html[data-theme="am"] .big,html[data-theme="am"] .tg,html[data-theme="am"] .tabs{background:var(--soft);box-shadow:inset 0 0 0 1px var(--rule)}
+html[data-theme="am"] .tl button[aria-pressed="true"],html[data-theme="am"] .big button[aria-pressed="true"],html[data-theme="am"] .tg button[aria-pressed="true"],
+html[data-theme="am"] .tabs button[aria-selected="true"]{background:var(--paper);color:var(--ink);font-weight:600;box-shadow:0 1px 2px var(--shadow-2),inset 0 -2px 0 var(--gold)}
+html[data-theme="am"] .tl button,html[data-theme="am"] .big button,html[data-theme="am"] .tabs button,html[data-theme="am"] .tg button{color:var(--ink2)}
+/* nút chính: màu đồng, chữ kem */
+html[data-theme="am"] .go,html[data-theme="am"] .ai-new,html[data-theme="am"] .ai-o button,html[data-theme="am"] .mc-go{background:linear-gradient(180deg,#86672B,var(--bronze-2));color:var(--on-bronze);border-radius:999px;box-shadow:0 1px 0 rgba(255,255,255,.25) inset,0 4px 14px rgba(110,80,25,.22)}
+/* thẻ vận đang chọn: nền vàng nhạt, viền đồng */
+html[data-theme="am"] .vc-dai button[aria-pressed="true"],html[data-theme="am"] .vc-nien button[aria-pressed="true"],html[data-theme="am"] .vc-ng button[aria-pressed="true"]{background:var(--gold-s);border-color:var(--gold)}
+html[data-theme="am"] .vc-dai button[aria-pressed="true"] b,html[data-theme="am"] .vc-nien button[aria-pressed="true"] b{color:var(--bronze)}
+html[data-theme="am"] .vc-dai .vc-h b,html[data-theme="am"] .vc-nien .vc-h b,html[data-theme="am"] .vc-ng .vc-h b{color:var(--bronze)}
+html[data-theme="am"] .vc{background:var(--paper);border-color:var(--rule)}
+html[data-theme="am"] .cards button{background:var(--paper);border-color:var(--rule)}
+/* ảnh đại diện, nút tròn, chip */
+html[data-theme="am"] .acct .av{background:var(--gold-s2);color:var(--bronze-2)}
+html[data-theme="am"] .ic button,html[data-theme="am"] .thm-b{background:var(--paper);border-color:var(--line)}
+html[data-theme="am"] .chips2 .k{color:var(--bronze)}
+html[data-theme="am"] .chips2 span.c{background:var(--paper)}
+/* biểu đồ lục giác */
+html[data-theme="am"] .radar polygon[fill-opacity]{fill:var(--gold);fill-opacity:.16;stroke:var(--bronze)}
+html[data-theme="am"] .radar circle{fill:var(--bronze)}
+html[data-theme="am"] .fc-t{color:var(--bronze)}
+html[data-theme="am"] .fc-bar i{background:var(--rule)}
+html[data-theme="am"] .sx button[aria-pressed="true"]{background:var(--gold-s);border-color:var(--gold);color:var(--bronze-2)}
+html[data-theme="am"] .fc input[type=text],html[data-theme="am"] .fc select{background:var(--paper);border-color:var(--line)}
+html[data-theme="am"] .tbox{background:var(--soft);border-color:var(--rule)}

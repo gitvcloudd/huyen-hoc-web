@@ -1,0 +1,183 @@
+/* ===== PA4: ô cung đủ sao, trạng thái chọn cung, menu theme =====
+   Chỉ dùng biến (pa4_theme.css), không mã màu cứng. */
+:root{--f-star:"IBM Plex Sans Condensed","Be Vietnam Pro",system-ui,sans-serif}
+/* Một đơn vị của bản vẽ gốc lá số (W0 = 831 px CSS). Mặc định 1px; khung .frame đặt theo bề ngang khung chứa. */
+@property --u{syntax:"<length>";inherits:true;initial-value:1px}
+/* --dp: một điểm ảnh thật của màn hình (px CSS). Viền và nét trong lá số không mỏng hơn mức này. */
+:root{--dp:1px}
+@media (min-resolution:1.5dppx){:root{--dp:.67px}}
+@media (min-resolution:2dppx){:root{--dp:.5px}}
+@media (min-resolution:3dppx){:root{--dp:.34px}}
+
+/* ---------- Lá số: một bản vẽ gốc, thu phóng đều ----------
+   Bản vẽ gốc là lá số ở khổ 2048 px CSS: khung .frame rộng W0 = 831 px. Mọi kích thước bên trong khung viết theo
+   --u = 1/831 bề ngang khung chứa (.fr-c, container query), nên lá số chỉ thu phóng đều, không bao giờ tự xếp lại.
+   Viền và nét không mỏng hơn 1px. Không dùng transform: scale; chữ vẫn sắc ở mọi cỡ. */
+.fr-c{container-type:inline-size;width:100%}
+.fr-c>.frame{--u:calc(100cqi / 831)}
+.frame{position:relative;margin:0 auto;padding:calc(28*var(--u)) calc(26*var(--u))}
+.chart{--row-h:minmax(calc(170*var(--u)),auto);border:max(var(--dp),calc(1.75*var(--u))) solid var(--c-chart-edge);border-radius:calc(12*var(--u));background:var(--c-cell-line);box-shadow:0 calc(1*var(--u)) calc(2*var(--u)) var(--shadow),0 calc(6*var(--u)) calc(22*var(--u)) var(--shadow)}
+.chart .grid{gap:max(var(--dp),calc(1*var(--u)));border-radius:calc(10.5*var(--u));overflow:hidden}
+.cell{--cell-pad:calc(9*var(--u)) calc(10*var(--u)) calc(8*var(--u));--fs-maj:calc(16.5*var(--u));--fs-sao:calc(13.5*var(--u));--fs-br:calc(11.5*var(--u));--fs-foot:calc(12*var(--u));--fs-hoa:calc(11*var(--u));background:var(--c-cell-bg);gap:calc(2*var(--u))}
+.cell:hover{background:var(--c-cell-hover)}
+.cell .c-top,.cell .c-name,.cell .c-foot{display:none}
+.cell .c-van{gap:calc(3*var(--u))}
+.cell .vt{padding:0 calc(4*var(--u));border-radius:calc(2*var(--u))}
+.cell .vt i{margin-right:calc(3*var(--u))}
+
+/* chính tinh */
+.cell .c-major{margin:0;gap:max(.5px,calc(1*var(--u)))}
+.cell .maj{gap:calc(4*var(--u));align-items:baseline;flex-wrap:wrap}
+.cell .maj-n{font-family:var(--f-maj);font-size:var(--fs-maj);font-weight:600;color:var(--maj);overflow:visible;white-space:nowrap;line-height:1.28;letter-spacing:0}
+.cell .maj .br{font-family:var(--f-mono);font-size:var(--fs-br);font-weight:500;color:var(--ink3)}
+.cell .maj .br[data-br="Hãm"]{color:var(--sat)}
+.cell .vcd{font-family:var(--f-star);font-size:calc(13*var(--u));font-style:normal;font-weight:500;color:var(--ink2)}
+.cell .vcd span{font-size:calc(12*var(--u));color:var(--ink3)}
+
+/* phụ tinh, sát tinh, tạp diệu, sao lưu: lưới hai cột, mỗi sao một ô, không gập, không cắt */
+.o-sao{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row dense;gap:0 calc(8*var(--u));margin-top:calc(3*var(--u))}
+.o-sao .s{min-width:0;white-space:nowrap;overflow:hidden;font-family:var(--f-star);font-size:var(--fs-sao);font-weight:500;line-height:1.36}
+.o-sao .s.rong{grid-column:1/-1}
+.o-sao .s.phai{text-align:right}
+.o-sao .s i{font-style:normal;font-family:var(--f-mono);font-size:var(--fs-br);font-weight:500;color:var(--ink3);margin-left:calc(3*var(--u))}
+.o-sao .cat{color:var(--cat)} .o-sao .sat{color:var(--sat)} .o-sao .tap{color:var(--tap)} .o-sao .luu{color:var(--c-van-nien)}
+.cell.o-nho{--fs-sao:calc(11*var(--u));--fs-maj:calc(14*var(--u))}
+.frame .hoa{font-size:var(--fs-hoa,calc(11*var(--u)));font-weight:600;padding:calc(2*var(--u)) calc(3*var(--u)) calc(1*var(--u));margin-left:calc(3*var(--u));border-radius:calc(2*var(--u));vertical-align:calc(2*var(--u))}
+.frame .maj .hoa{margin-left:0}
+.frame .hoa i{margin-right:calc(2*var(--u))}
+.frame .hoa.hoa-van{background:transparent;border-width:max(var(--dp),calc(1*var(--u)))}
+.hoa{color:var(--on-hoa);font-weight:600}
+.hoa.hoa-van{background:transparent}
+
+/* chân ô: ba vòng sao bên trái; đại hạn, can chi, tên cung bên phải */
+.pf{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 calc(6*var(--u));align-items:end;margin-top:auto;padding-top:calc(6*var(--u))}
+.pf .rings{font-family:var(--f-star);font-size:var(--fs-foot);line-height:1.35;min-width:0}
+/* vòng sao không cắt: ở cỡ gốc đã chừa 1 đơn vị; khi thu rất nhỏ, chữ có thể nhô vào khoảng trống 6 đơn vị trước cột can chi */
+.pf .rings span{display:block;color:var(--c-ring);white-space:nowrap;overflow:visible}
+.pf .rings span:first-child{color:var(--c-ring1);font-weight:500}
+.pf .meta{text-align:right;font-family:var(--f-mono);font-size:var(--fs-foot);line-height:1.35;color:var(--c-meta);white-space:nowrap}
+.pf .ma{font-weight:500}
+.pf .mcc{font-weight:600;color:var(--c-cc);font-size:calc(var(--fs-foot) + 1*var(--u))}
+.pf .vn{font-family:var(--f-ui);font-weight:600;font-size:var(--fs-foot)}
+.pf .tag{display:inline-block;margin-top:calc(2*var(--u));padding:calc(2*var(--u)) calc(6*var(--u));border-radius:calc(4*var(--u));background:var(--c-tag-bg);font-family:var(--f-ui);font-weight:700;font-size:calc(12*var(--u));color:var(--c-tag-fg);white-space:nowrap}
+.pf.pf2{grid-template-columns:minmax(0,1fr)}
+.pf.pf2 .rings{display:flex;flex-wrap:wrap;gap:0 calc(8*var(--u))}
+.pf.pf2 .rings span:empty{display:none}
+.pf.pf2 .meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 calc(6*var(--u));text-align:left;white-space:normal;margin-top:calc(2*var(--u))}
+.pf.pf2 .meta br{display:none}
+.pf.pf2 .tag{margin-left:auto}
+.cell.is-life .pf .tag{background:var(--c-life-bg);color:var(--c-life-fg);box-shadow:inset 0 0 0 max(var(--dp),calc(1*var(--u))) var(--c-life-edge)}
+
+/* ---------- Bấm vào cung ---------- */
+/* Theo lối Ouranic: các cung không liên quan mờ đi; cung đang chọn viền đậm, ba cung tam phương tứ chính viền vừa phải,
+   chấm nằm giữa mỗi cung và nét đứt mảnh nối thẳng qua lá số. */
+.cell{transition:box-shadow .18s ease,background-color .18s ease,opacity .18s ease}
+/* làm mờ phần chữ, giữ nền ô đặc (để nền khung lá số không lộ qua thành màu xám) */
+.chart[data-co="1"] .center,.chart[data-co="1"] .cell[data-rel]{opacity:1}
+.chart[data-co="1"] .center>*,.chart[data-co="1"] .cell[data-rel="xa"]>*,.chart[data-co="1"] .cell[data-rel="giap"]>*,.chart[data-co="1"] .cell[data-rel="nhihop"]>*{opacity:var(--c-dim);transition:opacity .18s ease}
+.cell[data-rel]{box-shadow:none}
+.cell[data-rel="goc"]{box-shadow:inset 0 0 0 calc(2*var(--u)) var(--sel)}
+.cell[data-rel="xung"],.cell[data-rel="tamhop"]{box-shadow:inset 0 0 0 calc(1.5*var(--u)) var(--c-rel-edge)}
+svg.lines .ln.nhihop,svg.lines .ln.giap,svg.lines .dot.nhihop{display:none}
+svg.lines .ln{stroke:var(--c-rel-line);stroke-width:var(--lw,1px);stroke-dasharray:var(--da,5px 4px);stroke-linecap:round}
+svg.lines .dot{fill:var(--c-rel-line);stroke:none}
+svg.lines .dot.goc{fill:var(--c-rel-dot)}
+svg.lines .ln,svg.lines .dot{animation:pa4-hien .18s ease both}
+@keyframes pa4-hien{from{opacity:0}to{opacity:1}}
+
+/* ---------- Tuần, Triệt: đè lên biên chung, nằm trong khung lá số ---------- */
+/* ô kề nhãn: chừa chỗ để nhãn nằm trong khung mà không che chữ */
+.cell.tt-dt{padding-top:calc(20*var(--u))}.cell.tt-db{padding-bottom:calc(21*var(--u))}
+.tt-tag.tt-in::after{display:none}
+.tt-tag.tt-tuan{background:var(--c-tuan-bg);color:var(--c-tuan-fg)} .tt-tag.tt-triet{background:var(--c-triet-bg);color:var(--c-triet-fg)}
+.tt-tag.tt-in{font-size:calc(10.5*var(--u));padding:calc(2*var(--u)) calc(4*var(--u));line-height:1;border-radius:calc(2*var(--u));box-shadow:0 0 0 calc(1.5*var(--u)) var(--paper)}
+.tt-it{transform:translate(-50%,calc(2*var(--u)))} .tt-ib{transform:translate(-50%,calc(-100% - 2*var(--u)))}
+.tt-il{transform:translate(calc(2*var(--u)),-50%)} .tt-ir{transform:translate(calc(-100% - 2*var(--u)),-50%)}
+/* chữ gốc của ô và ô giữa: các cỡ tính theo em (độ sáng trong khung của Ấm) dựa vào đây */
+.frame .cell{font-size:calc(15*var(--u))}
+
+/* ---------- Menu theme ---------- */
+.thm{position:relative}
+.thm-b{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-size:13.5px;color:var(--ink2)}
+.thm-b b{font-weight:600;color:var(--ink)}
+.thm-b svg{width:10px;height:6px}
+.thm-m{position:absolute;right:0;top:calc(100% + 6px);z-index:60;min-width:150px;padding:6px;border:1px solid var(--rule);border-radius:12px;background:var(--paper);box-shadow:0 10px 30px var(--shadow-2)}
+.thm-m button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:8px 10px;border:0;border-radius:8px;background:transparent;font-size:14px;color:var(--ink);text-align:left}
+.thm-m button:hover,.thm-m button:focus-visible{background:var(--soft)}
+.thm-m button[aria-checked="true"]{font-weight:700}
+.thm-m button[aria-checked="true"]::after{content:"✓";margin-left:auto;color:var(--ink2)}
+.thm-sw{width:16px;height:16px;border-radius:50%;border:1px solid var(--line)}
+.thm-sang{background:var(--p-g0)} .thm-am{background:var(--p-kem-tray)} .thm-toi{background:var(--p-t800)}
+
+/* ---------- Theme Ấm: "Kem và đồng" ----------
+   Nền kem phẳng. Chiều sâu bằng lớp chồng: nền trang, khay lá số kem đậm có quầng vàng nhạt và viền đồng mảnh,
+   rồi 12 thẻ cung kem sáng tách rời. Đỏ chỉ cho Mệnh, sao hành Hỏa, Tuần, Hóa Kỵ. Đồng cho trang trí, đường nối, chữ Hán.
+   Kích thước trong lá số theo --u (một đơn vị của bản vẽ gốc). */
+html[data-theme="am"] .frame{background:radial-gradient(120% 70% at 50% 0%,var(--p-kem-glow) 0%,color-mix(in srgb,var(--p-kem-glow) 0%,transparent) 60%),var(--tray);border:max(var(--dp),calc(1*var(--u))) solid var(--edge);border-radius:calc(22*var(--u));padding:calc(30*var(--u)) calc(28*var(--u));box-shadow:0 1px 0 var(--raise) inset,0 calc(10*var(--u)) calc(30*var(--u)) var(--shadow)}
+html[data-theme="am"] .chart{background:transparent;border:0;border-radius:0;box-shadow:none}
+html[data-theme="am"] .chart .grid{gap:calc(7*var(--u));border-radius:0;overflow:visible}
+html[data-theme="am"] .cell{background:var(--paper);border:max(var(--dp),calc(1*var(--u))) solid var(--line);border-radius:calc(11*var(--u));box-shadow:0 calc(1*var(--u)) calc(2*var(--u)) var(--shadow)}
+html[data-theme="am"] .cell:hover{background:var(--raise)}
+html[data-theme="am"] .cell[data-rel="goc"]{box-shadow:inset 0 0 0 calc(2*var(--u)) var(--sel),0 calc(1*var(--u)) calc(2*var(--u)) var(--shadow)}
+html[data-theme="am"] .cell[data-rel="xung"],html[data-theme="am"] .cell[data-rel="tamhop"]{border-color:var(--c-rel-edge);box-shadow:inset 0 0 0 calc(.5*var(--u)) var(--c-rel-edge),0 calc(1*var(--u)) calc(2*var(--u)) var(--shadow)}
+html[data-theme="am"] .center{background:color-mix(in srgb,var(--paper) 72%,transparent);border:max(var(--dp),calc(1*var(--u))) solid var(--line);border-radius:calc(11*var(--u))}
+/* chính tinh chữ có chân; độ sáng viết tắt trong khung nhỏ cạnh tên */
+html[data-theme="am"] .cell .maj-n{font-weight:600;letter-spacing:-.01em}
+html[data-theme="am"] .cell .maj .br,html[data-theme="am"] .cell .maj .br[data-br="Hãm"]{font-family:var(--f-maj);font-weight:600;font-size:.72em;line-height:1;padding:calc(1*var(--u)) calc(3*var(--u));border:max(var(--dp),calc(1*var(--u))) solid currentColor;border-radius:calc(3*var(--u));color:var(--ink2)}
+html[data-theme="am"] .o-sao .s i{font-family:var(--f-ui);font-weight:600;font-size:.8em;line-height:1;padding:0 calc(2*var(--u));border:max(var(--dp),calc(1*var(--u))) solid currentColor;border-radius:calc(2*var(--u));margin-left:calc(2*var(--u));color:inherit}
+/* mọi sao tô màu theo ngũ hành, tông sậm; sao chưa xếp hành dùng chữ phụ */
+html[data-theme="am"] [data-h="Kim"]{color:var(--kim)} html[data-theme="am"] [data-h="Thủy"]{color:var(--thuy)} html[data-theme="am"] [data-h="Mộc"]{color:var(--moc)}
+html[data-theme="am"] [data-h="Hỏa"]{color:var(--hoa)} html[data-theme="am"] [data-h="Thổ"]{color:var(--tho)}
+html[data-theme="am"] .o-sao .s[data-h=""]{color:var(--ink2)}
+/* chân ô: can chi và tên cung chữ có chân; Mệnh là nhãn đỏ đặc chữ kem */
+html[data-theme="am"] .pf .mcc{font-family:var(--f-maj);font-weight:600;color:var(--ink)}
+html[data-theme="am"] .pf .tag{background:transparent;color:var(--ink);box-shadow:none;font-family:var(--f-maj);font-weight:700;letter-spacing:.02em;padding:calc(1*var(--u)) 0}
+html[data-theme="am"] .cell.is-life .pf .tag{box-shadow:none;border-radius:calc(5*var(--u));padding:calc(2*var(--u)) calc(8*var(--u))}
+html[data-theme="am"] .frame .hoa,html[data-theme="am"] .hoa{border-radius:calc(3*var(--u));font-family:var(--f-ui);font-weight:600}
+/* Tuần viên tròn đỏ, Triệt viên tròn xám tím */
+html[data-theme="am"] .tt-tag{font-family:var(--f-ui);font-weight:600;border-radius:999px;padding:calc(3*var(--u)) calc(9*var(--u))}
+/* ô giữa: chữ Hán nhỏ màu đồng, dưới là TỬ VI ngay ngắn, không khung */
+html[data-theme="am"] .center .cb{display:block;transform:none;background:transparent;box-shadow:none;padding:0;color:var(--ink);font-family:var(--f-disp);font-size:calc(24*var(--u));font-weight:700;letter-spacing:.12em;line-height:1.2}
+html[data-theme="am"] .center .cb::before{content:"紫 微 斗 數";display:block;font-family:"Noto Serif CJK TC","Source Han Serif TC","Songti TC","SimSun",serif;font-size:calc(13*var(--u));letter-spacing:.3em;color:var(--gold-ink);font-weight:500;margin-bottom:calc(4*var(--u))}
+html[data-theme="am"] .center .cs{font-family:var(--f-disp);font-weight:600}
+html[data-theme="am"] .cn-tt .tutru td{font-family:var(--f-mono)}
+html[data-theme="am"] .pill{background:var(--paper);border-color:var(--line);border-radius:999px}
+html[data-theme="am"] .dir{font-family:var(--f-disp);font-style:italic;color:var(--gold-ink)}
+
+/* nhóm nút chọn và hàng tab: rãnh kem; mục đang chọn là thẻ kem sáng nổi lên, chữ mực, gạch chân đồng 2px */
+html[data-theme="am"] .tabs{background:var(--c-seg-track);box-shadow:inset 0 0 0 1px var(--c-seg-edge)}
+html[data-theme="am"] .tl button,html[data-theme="am"] .big button,html[data-theme="am"] .tabs button,html[data-theme="am"] .tg button{color:var(--ink2)}
+html[data-theme="am"] .tl button[aria-pressed="true"],html[data-theme="am"] .big button[aria-pressed="true"],html[data-theme="am"] .tg button[aria-pressed="true"],
+html[data-theme="am"] .tabs button[aria-selected="true"],html[data-theme="am"] .mtabs button[aria-selected="true"]{background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:600;box-shadow:0 1px 2px var(--shadow-2),inset 0 -2px 0 var(--c-seg-mark)}
+/* nút hành động chính: đồng chuyển nhẹ, chữ kem, bo tròn hẳn */
+html[data-theme="am"] .go,html[data-theme="am"] .ai-new,html[data-theme="am"] .ai-o button:not(:disabled),html[data-theme="am"] .mc-go{border-radius:999px;box-shadow:0 1px 0 color-mix(in srgb,var(--raise) 25%,transparent) inset,0 4px 14px var(--shadow-2)}
+/* mục đang chọn dạng thẻ (đại hạn, lưu niên, lưu nguyệt, giới tính): nền vàng nhạt, viền đồng, chữ đồng đậm */
+html[data-theme="am"] .vc-dai button[aria-pressed="true"],html[data-theme="am"] .vc-nien button[aria-pressed="true"],html[data-theme="am"] .vc-ng button[aria-pressed="true"],
+html[data-theme="am"] .sx button[aria-pressed="true"]{background:var(--c-pick-bg);border-color:var(--c-pick-edge);color:var(--c-pick-fg)}
+html[data-theme="am"] .vc-dai button[aria-pressed="true"] b,html[data-theme="am"] .vc-nien button[aria-pressed="true"] b,html[data-theme="am"] .vc-ng button[aria-pressed="true"] b{color:var(--c-pick-fg)}
+html[data-theme="am"] .vc-dai .vc-h b,html[data-theme="am"] .vc-nien .vc-h b,html[data-theme="am"] .vc-ng .vc-h b{color:var(--gold-ink)}
+html[data-theme="am"] .vc,html[data-theme="am"] .cards button{background:var(--paper);border-color:var(--rule)}
+html[data-theme="am"] .cards button,html[data-theme="am"] .vc,html[data-theme="am"] .fc,html[data-theme="am"] .ai2{border-radius:14px}
+/* ảnh đại diện, nút tròn, chip, thẻ */
+html[data-theme="am"] .acct .av{background:var(--p-dong-s2);color:var(--p-dong-btn2);font-family:var(--f-disp);font-weight:700}
+html[data-theme="am"] .thm-b,html[data-theme="am"] .ic button{background:var(--paper);border-color:var(--line)}
+html[data-theme="am"] .thm-b,html[data-theme="am"] .acts a,html[data-theme="am"] .acts button,html[data-theme="am"] .ic button,html[data-theme="am"] .chips2 span.c,html[data-theme="am"] .ai-goi button{border-radius:999px}
+html[data-theme="am"] .chips2 span.c{background:var(--paper)}
+html[data-theme="am"] .msg.u{background:var(--p-dong-s);color:var(--ink)}
+/* trang nhập: tiêu đề biểu mẫu và nhãn màu đồng đậm, ô nhập kem sáng */
+html[data-theme="am"] .fc-t,html[data-theme="am"] .n-eb,html[data-theme="am"] .rc-h{color:var(--gold-ink)}
+html[data-theme="am"] .fc-bar i{background:var(--rule)}
+html[data-theme="am"] .fc input[type=text],html[data-theme="am"] .fc select{background:var(--paper);border-color:var(--line)}
+html[data-theme="am"] .tbox{background:var(--soft);border-color:var(--rule)}
+html[data-theme="am"] .n-l h1,html[data-theme="am"] .wm b{font-weight:700}
+/* phần luận: tiêu đề chữ có chân, thân bài không chân đậm màu; dấu đầu mục là hình thoi đồng */
+html[data-theme="am"] .ttl{font-weight:700;letter-spacing:-.01em}
+html[data-theme="am"] .blk h3{font-weight:600;display:flex;align-items:center;gap:12px}
+html[data-theme="am"] .blk h3::before{content:"";flex:none;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+html[data-theme="am"] .blk .one{border-left-color:var(--gold)}
+html[data-theme="am"] .three div{border-radius:14px;border:1px solid var(--line);border-top:3px solid var(--gold);background:var(--paper)}
+html[data-theme="am"] .three h4{font-weight:600}
+html[data-theme="am"] details.fold summary{font-family:var(--f-disp);font-weight:600}
+html[data-theme="am"] .radar .ax{font-family:var(--f-disp);font-weight:600}
+html[data-theme="am"] .radar .sv{font-style:normal}
+html[data-theme="am"] .cite{color:var(--gold-ink)}
