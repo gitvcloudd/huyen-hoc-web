@@ -178,3 +178,7 @@ p.pb{margin:4px 0 0}
 .vao-f .go{width:auto;min-height:46px;margin-top:6px}
 .vao-f .err{margin:4px 0 0;color:var(--son);font-size:14px}
 .vao-ghi{margin:4px 0 0!important;font-size:13px!important;color:var(--ink2)!important}
+
+/* ô "Ẩn tên khi in và tải" trong menu Tải về (Giai đoạn 8) */
+.ic .tai-m .tai-an{gap:8px;border-top:1px solid var(--rule);border-radius:0 0 8px 8px}
+.tai-an span{display:inline-block;width:1em;font-weight:700}

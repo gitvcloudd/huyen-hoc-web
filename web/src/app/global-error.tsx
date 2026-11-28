@@ -10,6 +10,7 @@ import "@/styles/pa4/trang.css";
 import "@/styles/ngu-hanh.css";
 import "@/styles/site.css";
 import "@/styles/bat-tu.css";
+import "@/styles/in.css";
 import { LOI_TRANG, TEN_TRANG } from "@/chu/vi";
 import Link from "next/link";
 import { THEME_SCRIPT } from "@/lib/theme";

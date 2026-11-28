@@ -12,6 +12,7 @@ import { DS, datHash, docHash, duongDanSua, soTrongKhoang, tieuDeHoSo, type HoSo
 const MON_TRANG = "tu-vi";
 import { namXemTuVi } from "@/lib/nam-xem";
 import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
+import { chuanBiIn, docAnTen, ghiAnTen, giuIn, sinhIn, tenIn } from "@/lib/in";
 import { CUNG, giaiThich, lap, mod, namTrongDaiHan, thangTrongNam, van as tinhVan, vanMacDinh, type LaSo as TLaSo, type VanChon } from "@/lib/tuvi/core";
 import { TABS, tabOf } from "@/lib/tuvi/luan";
 import { W0, vuaODo, veLai as veLaiHinh } from "@/lib/tuvi/hinh";
@@ -46,6 +47,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   const [taiMo, setTaiMo] = useState(false);
   const [anNgay, setAnNgay] = useState(false);
   const [xuat, setXuat] = useState<null | "png" | "in">(null);
+  const [anTen, setAnTen] = useState(docAnTen);
   const [hep, setHep] = useState(false);
   const van = useMemo(() => tinhVan(m, vc), [m, vc]);
   const rc = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null), moB = useRef<HTMLButtonElement>(null);
@@ -169,6 +171,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
                 }}>
                   <button type="button" role="menuitem" data-tai="png" onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhLaSo}</button>
                   <button type="button" role="menuitem" data-tai="in" onClick={() => { setTaiMo(false); setXuat("in"); }}>{Q.inBai}</button>
+                  {tenIn(hs, false) ? <button type="button" role="menuitemcheckbox" aria-checked={anTen} data-tai="an" className="tai-an" onClick={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}><span aria-hidden="true">{anTen ? "✓" : ""}</span>{Q.anTen}</button> : null}
                 <GhiChuUngDung /></div>
               </div>
             </div>
@@ -180,7 +183,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
       </div>
       <TamChiTiet m={m} sel={sheet ? sel : null} van={van} onDong={() => select(null)} onDoc={() => { setSheet(false); datMTab("luan"); }} />
       {zoom ? <LopPhong m={m} van={van} sel={sel} an={[...an].join(" ")} onSelect={select} onDong={() => { setZoom(false); requestAnimationFrame(() => document.getElementById("zoomB")?.focus()); }} /> : null}
-      {xuat ? <Xuat kieu={xuat} m={m} van={van} hs={hs} tab={tab === "ai" ? "tong" : tab} tenFile={tenFile()} onXong={() => setXuat(null)} /> : null}
+      {xuat ? <Xuat kieu={xuat} m={m} van={van} hs={hs} anTen={anTen} tenFile={tenFile()} onXong={() => setXuat(null)} /> : null}
     </>
   );
 }
@@ -266,7 +269,7 @@ function LopPhong({ m, van, sel, an, onSelect, onDong }: { m: TLaSo; van: Return
 }
 
 /** Dựng riêng một lá số ngoài màn hình để xuất ảnh (bề rộng gốc W0, ảnh gấp đôi) hoặc in (bề rộng IN_W, kèm bài luận). */
-function Xuat({ kieu, m, van, hs, tab, tenFile, onXong }: { kieu: "png" | "in"; m: TLaSo; van: ReturnType<typeof tinhVan>; hs: HoSo; tab: string; tenFile: string; onXong: () => void }) {
+function Xuat({ kieu, m, van, hs, anTen, tenFile, onXong }: { kieu: "png" | "in"; m: TLaSo; van: ReturnType<typeof tinhVan>; hs: HoSo; anTen: boolean; tenFile: string; onXong: () => void }) {
   const goc = useRef<HTMLDivElement>(null);
   useEffect(() => {
     let huy = false;
@@ -283,20 +286,22 @@ function Xuat({ kieu, m, van, hs, tab, tenFile, onXong }: { kieu: "png" | "in"; 
           const a = document.createElement("a"); a.href = url; a.download = tenFile + ".png"; document.body.appendChild(a); a.click(); a.remove();
         } finally { onXong(); }
       } else {
-        const xong = () => { removeEventListener("afterprint", xong); onXong(); };
+        const don = chuanBiIn({ mon: "Tử Vi", sinh: sinhIn(hs, m.inp.gio || "giờ " + m.gioChi), namXem: m.viewYear, phienBan: DONG_PHIEN_BAN });
+        if (giuIn()) return; // bộ kiểm xuất PDF: giữ trang in, không mở hộp thoại
+        const xong = () => { removeEventListener("afterprint", xong); don(); onXong(); };
         addEventListener("afterprint", xong);
         window.print();
       }
     })();
     return () => { huy = true; };
-  }, [kieu, onXong, tenFile]);
+  }, [kieu, onXong, tenFile, hs, m]);
   const [y, mo, d] = m.date.split("-");
   if (kieu === "png") return createPortal(<div className="xuat" aria-hidden="true" ref={goc}><div style={{ width: W0 }} className="tv-xk"><LaSo m={m} van={van} sel={null} /><p className="pb">{TEN_TRANG} · {DONG_PHIEN_BAN} · năm xem {m.viewYear}</p></div></div>, document.body);
   return createPortal(
     <div id="in" ref={goc}>
-      <div className="in-h"><b>{C.inTieuDe}<small>{TEN_TRANG}</small></b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"} · năm xem {m.viewYear}</span></div>
+      <div className="in-h"><b>{C.inTieuDe}<small>{TEN_TRANG}</small></b><span>{tenIn(hs, anTen) ? tenIn(hs, anTen) + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"} · năm xem {m.viewYear}</span></div>
       <div className="in-ls"><div style={{ width: IN_W }}><LaSo m={m} van={van} sel={null} /></div></div>
-      <div className="in-luan"><BaiLuan m={m} tab={tab} sel={null} moHet /></div>
+      <div className="in-luan">{TABS.map(([k]) => <div key={k} className="in-ch"><BaiLuan m={m} tab={k} sel={null} moHet /></div>)}</div>
       <p className="pb">{DONG_PHIEN_BAN}</p>
     </div>, document.body);
 }

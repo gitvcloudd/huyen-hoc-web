@@ -15,6 +15,7 @@ import { DS, datHash, docHash, duongDanSua, soTrongKhoang, tieuDeHoSo, type HoSo
 const MON_TRANG = "bat-tu";
 import { homNayChuoi } from "@/lib/nam-xem";
 import { BO_TINH, DONG_PHIEN_BAN } from "@/lib/phien-ban";
+import { chuanBiIn, docAnTen, ghiAnTen, giuIn, sinhIn, tenIn } from "@/lib/in";
 import { CHUONG_TAB, type BaiLuan, type PhieuLuan } from "@/lib/bat-tu/doi";
 import { TEN_TRU, TRU, quanHeNguyenCuc, type Phieu, type PhieuMay, type QuanHe, type Tru } from "@/lib/bat-tu/phieu";
 import { dvHienTai, namDV } from "@/lib/bat-tu/van";
@@ -55,6 +56,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const [moRong, setMoRong] = useState(false);
   const [taiMo, setTaiMo] = useState(false);
   const [xuat, setXuat] = useState<null | "png" | "in">(null);
+  const [anTen, setAnTen] = useState(docAnTen);
   const [hep, setHep] = useState(false);
   const [dangMo, setDangMo] = useState<number | null>(null);
   const rc = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null), moB = useRef<HTMLButtonElement>(null);
@@ -232,7 +234,8 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
                   if (e.key === "ArrowDown") { e.preventDefault(); it[(k + 1) % it.length].focus(); } if (e.key === "ArrowUp") { e.preventDefault(); it[(k + it.length - 1) % it.length].focus(); }
                 }}>
                   <button type="button" role="menuitem" data-tai="png" disabled={!la} onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhKhay}</button>
-                  <button type="button" role="menuitem" data-tai="in" disabled={!la || !baiL} onClick={() => { setTaiMo(false); setXuat("in"); }}>{Q.inBai}</button>
+                  <button type="button" role="menuitem" data-tai="in" disabled={!la} onClick={() => { setTaiMo(false); setXuat("in"); }}>{baiL ? Q.inBai : Q.inLaSo}</button>
+                  {tenIn(hs, false) ? <button type="button" role="menuitemcheckbox" aria-checked={anTen} data-tai="an" className="tai-an" onClick={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}><span aria-hidden="true">{anTen ? "✓" : ""}</span>{Q.anTen}</button> : null}
                 <GhiChuUngDung /></div>
               </div>
             </div>
@@ -261,7 +264,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
           )}
         </main>
       </div>
-      {xuat && la ? <Xuat kieu={xuat} la={la} bai={baiL} nen={nen} pl={pl} hs={hs} tenFile={tenFile} onXong={() => setXuat(null)} /> : null}
+      {xuat && la ? <Xuat kieu={xuat} la={la} bai={baiL} nen={nen} pl={pl} hs={hs} anTen={anTen} tenFile={tenFile} onXong={() => setXuat(null)} /> : null}
     </>
   );
 }
@@ -297,7 +300,7 @@ function ghiPhien(k: string, v: { phieu: string; phieu_may: string }) {
 const dvCuaNam = (p: Phieu, y: number) => { const i = p.dai_van.findIndex((d) => { const [a, b] = namDV(d); return a <= y && y < b; }); return i >= 0 ? i : null; };
 
 /** Ảnh khay (bàn tứ trụ và ngũ hành, bề ngang 720, ảnh gấp đôi) hoặc trang in bài luận (Đọc bài, mọi chương). */
-function Xuat({ kieu, la, bai, nen, pl, hs, tenFile, onXong }: { kieu: "png" | "in"; la: LaSoBT; bai: BaiLuan | null; nen: ReturnType<typeof docNen>; pl: PhieuLuan | null; hs: HoSo; tenFile: string; onXong: () => void }) {
+function Xuat({ kieu, la, bai, nen, pl, hs, anTen, tenFile, onXong }: { kieu: "png" | "in"; la: LaSoBT; bai: BaiLuan | null; nen: ReturnType<typeof docNen>; pl: PhieuLuan | null; hs: HoSo; anTen: boolean; tenFile: string; onXong: () => void }) {
   const goc = useRef<HTMLDivElement>(null);
   useEffect(() => {
     let huy = false;
@@ -314,16 +317,19 @@ function Xuat({ kieu, la, bai, nen, pl, hs, tenFile, onXong }: { kieu: "png" | "
           const a = document.createElement("a"); a.href = url; a.download = tenFile + ".png"; document.body.appendChild(a); a.click(); a.remove();
         } finally { onXong(); }
       } else {
-        const xong = () => { removeEventListener("afterprint", xong); onXong(); };
+        const don = chuanBiIn({ mon: "Bát tự", sinh: sinhIn(hs, hs.gio ?? undefined), namXem: la.p.luu_nien[0]?.nam ?? "", phienBan: DONG_PHIEN_BAN });
+        if (giuIn()) return; // bộ kiểm xuất PDF: giữ trang in, không mở hộp thoại
+        let daDon = false;
+        const xong = () => { if (daDon) return; daDon = true; removeEventListener("afterprint", xong); don(); onXong(); };
         addEventListener("afterprint", xong);
         window.print();
         setTimeout(xong, 800); // trình duyệt không báo afterprint thì vẫn dọn trang in
       }
     })();
     return () => { huy = true; };
-  }, [kieu, onXong, tenFile]);
+  }, [kieu, onXong, tenFile, hs, la]);
   const [y, mo, d] = hs.d.split("-");
-  const dau = <div className="in-h"><b>{C.laSoBatTu}<small>{TEN_TRANG}</small></b><span>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten + ", " : ""}{+d}/{+mo}/{y}{hs.gio ? `, ${hs.gio}` : ""}, {hs.gt === "nu" ? "nữ" : "nam"} · {la.p.tu_tru.map((t) => t.can_chi).join(" · ")} · {C.namXem(la.p.luu_nien[0]?.nam ?? "")}</span></div>;
+  const dau = <div className="in-h"><b>{C.laSoBatTu}<small>{TEN_TRANG}</small></b><span>{tenIn(hs, anTen) ? tenIn(hs, anTen) + ", " : ""}{+d}/{+mo}/{y}{hs.gio ? `, ${hs.gio}` : ""}, {hs.gt === "nu" ? "nữ" : "nam"} · {la.p.tu_tru.map((t) => t.can_chi).join(" · ")} · {C.namXem(la.p.luu_nien[0]?.nam ?? "")}</span></div>;
   const khay = (
     <div className="bt-xk bt-khay">
       {dau}

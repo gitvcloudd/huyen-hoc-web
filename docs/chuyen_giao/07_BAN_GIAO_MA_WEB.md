@@ -93,9 +93,10 @@ web/
     │   ├── ma-vao.ts       băm mã vào trang, tên cookie
     │   ├── phien-ban.ts    dòng phiên bản
     │   ├── theme.ts        theme, script chạy trước lần vẽ đầu, theme-color
+│   ├── in.ts           trang in: theme Sáng, đầu và chân trang, ẩn tên khi in và tải
     │   ├── tuvi/           core (lập số), hinh (đo vẽ), luan (bài luận mẫu)
     │   └── bat-tu/         phieu, doi, can-cu, ve-duong, van, chay-py
-    └── styles/             fonts (kèm phông chữ Hán), pa4/ (chép), ngu-hanh.css, site.css, bat-tu.css
+    └── styles/             fonts (kèm phông chữ Hán), pa4/ (chép), ngu-hanh.css, site.css, bat-tu.css, in.css (trang in A4)
 ```
 
 **Định tuyến:**
@@ -165,6 +166,7 @@ Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng c�
 | Đường nối | `node scripts/kiem/kiem_duong_noi.mjs` | 5 lá số giả × 7 khổ × 3 theme | 0 ca sai | 105/105 | 105/105, 237 s |
 | Ô cung và Tuần/Triệt Tử Vi | `node scripts/kiem/kiem_la_so_tu_vi.mjs` | chữ không tràn ô, nhãn Tuần/Triệt | 0 chỗ sai | đạt hết | đạt hết, 214 s |
 | So điểm ảnh Tử Vi | `node scripts/kiem/so_tu_vi.mjs` | khung lá số so với PA4, 18 ca | chỉ khác do làm tròn | 15/18 trùng, 3 ca Tối đã giải thích | 13/18 trùng, 72 s. Ba ca Tối như Việc 2; hai ca 390 chọn Mệnh (Ấm, Tối) vượt ngưỡng 0,5% điểm ảnh vì những khối lệch 1–8/255, không phải lỗi trang (`VIEC2B_BAO_CAO.md`, Giai đoạn 6) |
+| In và PDF | `node scripts/kiem/kiem_in.mjs [thư mục lưu PDF]` (Chromium) | hai môn × ba theme: số trang, không trang trắng, lá số gọn trang đầu, đầu và chân, số trang, chữ Việt đúng dấu, chữ Hán, phông nhúng; ô ẩn tên; Bát tự chưa có bài | mọi mục đạt | chưa có | 70 mục đạt, 160 s (Giai đoạn 8) |
 | Bộ ảnh Việc 2b | `node scripts/kiem/chup_2b.mjs ../docs/thiet_ke/viec2b_anh` | 11 trạng thái × 1440, 390 × 3 theme, cộng ảnh hai phương án biểu tượng; báo tràn ngang, lỗi console | không tràn, không lỗi | chưa có | 66 ảnh và ảnh biểu tượng, không tràn, không lỗi (sau khi sửa thanh đầu ở 390), khoảng 3 phút |
 | Bộ ảnh Việc 2 | `node scripts/kiem/chup.mjs <thư mục> [khổ] [theme] [trạng thái]` | bộ ảnh của Việc 2 | không tràn, không lỗi | 90 ảnh, không lỗi | không chạy lại (bộ Việc 2b thay) |
 
@@ -229,7 +231,8 @@ Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việ
 | Chữ chưa gom | bài mẫu Tử Vi, chữ bản vẽ PA4 | đã chốt có lý do | gom khi thay bằng bộ luận nền | Phần 3 |
 | `KhayLaSo`, `TabChuong` chưa tách | viết thẳng trong trang môn | để sau | tách khi làm môn thứ ba | `TrangTuVi.tsx`, `TrangBatTu.tsx` |
 | Trụ vận cạnh tứ trụ | chưa có | để sau | thêm cột vận | `BanTuTru.tsx` |
-| In bài | qua hộp thoại in của trình duyệt | Giai đoạn 8 của Việc 2b | | `Xuat` trong hai trang |
+| In bài | đầu, chân và số trang dùng `@page` margin boxes, chỉ Chrome, Edge có; nơi khác không có số trang | chấp nhận | | `src/styles/in.css`, `src/lib/in.ts` |
+| Chữ Hán trích sách trong bài mẫu Tử Vi | ngoài tập phông chữ Hán, dùng phông hệ thống | để sau | bỏ khi thay bài mẫu bằng bộ luận nền | `lib/tuvi/luan.ts` |
 | Trình đọc màn hình, điện thoại thật | chưa thử | nên sửa | thử tay | |
 
 Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài luận, chú thích đầu `TrangBatTu.tsx` và `KetQua.tsx` (đều đã ghi ở bảng). Không có `TODO`, `FIXME`, `mock`. Dựng và lint không còn cảnh báo.
@@ -264,7 +267,7 @@ Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài
 2. Tab căn cứ và khung luận đọc dữ liệu bài nền, giữ cả nguồn R12; bỏ trạng thái `chua`.
 3. Lớp riêng tư đầy đủ (F8): thay mã vào trang chung bằng quyền theo hồ sơ.
 4. Nối Hỏi AI (sau v1): `components/khung/HoiAI.tsx`; lưu ý riêng tư của ngày giờ sinh.
-5. Phần mở rộng của Việc 2b (kiểm tự động trên GitHub đã có từ Giai đoạn 7; in và PDF, khung bài nền Tử Vi, trang Phương pháp, hiệu năng): xem `VIEC2B_BAO_CAO.md` để biết phần nào đã làm.
+5. Phần mở rộng của Việc 2b: kiểm tự động trên GitHub (Giai đoạn 7) và in, PDF (Giai đoạn 8) đã làm; khung bài nền Tử Vi, trang Phương pháp, hiệu năng hoãn theo điều chỉnh 28/11 (xem `VIEC2B_BAO_CAO.md`).
 
 ## Phần 11. Còn mở
 

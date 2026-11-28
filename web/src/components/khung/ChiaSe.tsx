@@ -1,9 +1,10 @@
 "use client";
 /* Chia sẻ đường dẫn lá số (YEU_CAU_HAU_TRUONG.md B2). Đường dẫn giữ chỗ đang đọc (phần #), mặc định không kèm tên và nơi sinh;
-   ô "Kèm tên" mặc định tắt. Trên máy có bảng chia sẻ (Web Share, thường là điện thoại) thì dùng bảng đó. */
+   ô "Kèm tên" mặc định tắt, lựa chọn được nhớ (cũng là mặc định của "Ẩn tên khi in và tải"). Trên máy có bảng chia sẻ (Web Share, thường là điện thoại) thì dùng bảng đó. */
 import { useEffect, useRef, useState } from "react";
 import { CHIA_SE as C } from "@/chu/vi";
 import type { HoSo } from "@/lib/ho-so";
+import { docKemTen, ghiKemTen } from "@/lib/in";
 
 /** Đường dẫn để gửi: chỗ đang mở, bỏ tên và nơi sinh; kèm tên khi người dùng chọn. */
 export function duongDanChiaSe(hs: HoSo, kemTen: boolean) {
@@ -15,7 +16,7 @@ export function duongDanChiaSe(hs: HoSo, kemTen: boolean) {
 
 export default function ChiaSe({ hs }: { hs: HoSo }) {
   const [mo, setMo] = useState(false);
-  const [kemTen, setKemTen] = useState(false);
+  const [kemTen, setKemTen] = useState(docKemTen);
   const [bao, setBao] = useState("");
   const goc = useRef<HTMLDivElement>(null), nut = useRef<HTMLButtonElement>(null);
   const coBang = typeof navigator !== "undefined" && typeof navigator.share === "function" && matchMedia("(pointer:coarse)").matches;
@@ -47,7 +48,7 @@ export default function ChiaSe({ hs }: { hs: HoSo }) {
       {mo ? (
         <div className="dl-m cs-m" role="dialog" aria-label={C.nut}>
           <p className="cs-nhac">{C.nhac}</p>
-          {hs.ten ? <label className="ck cs-ten"><input type="checkbox" checked={kemTen} onChange={(e) => { setKemTen(e.target.checked); setBao(""); }} /> {C.kemTen}</label> : null}
+          {hs.ten ? <label className="ck cs-ten"><input type="checkbox" checked={kemTen} onChange={(e) => { setKemTen(e.target.checked); ghiKemTen(e.target.checked); setBao(""); }} /> {C.kemTen}</label> : null}
           <button type="button" className="go cs-go" onClick={saoChep}>{coBang ? C.chiaSe : C.saoChep}</button>
           <p className="cs-bao" role="status" aria-live="polite">{bao}</p>
         </div>
