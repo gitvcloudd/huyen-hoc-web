@@ -1,0 +1,116 @@
+# Kiểm tự động cho web/ (YEU_CAU_VIEC2B.md, Giai đoạn 7).
+# Chạy khi đẩy lên mọi nhánh và khi mở pull request. Không cần khóa bí mật nào.
+# Ba ca người thật (goi_bat_tu/3_ca_mau_R12.0) không bao giờ chạy ở đây: không đặt BAT_TU_CA_MAU,
+# và bước đầu tiên thất bại nếu biến đó có giá trị. Mọi phép kiểm dùng lá số giả.
+name: Kiểm web
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+concurrency:
+  group: kiem-web-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  kiem:
+    name: Dựng và kiểm (Ubuntu)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: web
+    env:
+      BASE: http://localhost:3100
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - name: Chặn ba ca người thật
+        working-directory: .
+        run: |
+          if [ -n "${BAT_TU_CA_MAU:-}" ]; then
+            echo "::error::BAT_TU_CA_MAU đang được đặt. Ba ca người thật không được chạy trên máy của GitHub."
+            exit 1
+          fi
+          echo "BAT_TU_CA_MAU không đặt: chỉ chạy lá số giả."
+
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "26"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Python
+        run: python3 --version
+
+      - name: Cài gói
+        run: npm ci
+
+      - name: Phiên bản Playwright
+        id: pw
+        run: echo "v=$(node -p "require('playwright/package.json').version")" >> "$GITHUB_OUTPUT"
+
+      - name: Bộ đệm trình duyệt Playwright
+        id: pw-cache
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ steps.pw.outputs.v }}-chromium-webkit
+
+      - name: Tải trình duyệt (chưa có trong bộ đệm)
+        if: steps.pw-cache.outputs.cache-hit != 'true'
+        run: npx playwright install --with-deps chromium webkit
+
+      - name: Thư viện hệ thống cho trình duyệt (đã có trong bộ đệm)
+        if: steps.pw-cache.outputs.cache-hit == 'true'
+        run: npx playwright install-deps chromium webkit
+
+      - name: Lint
+        run: npx eslint .
+
+      - name: Kiểu
+        run: npx tsc --noEmit -p .
+
+      - name: Dựng (chép bộ tính có kiểm SHA-256, rồi next build)
+        run: npm run build
+
+      - name: Chạy bản dựng ở cổng 3100
+        run: |
+          nohup npx next start -p 3100 > /tmp/next.log 2>&1 &
+          for i in $(seq 1 60); do
+            if curl -sf -o /dev/null http://localhost:3100/robots.txt; then echo "sẵn sàng sau $i lần thử"; exit 0; fi
+            sleep 1
+          done
+          cat /tmp/next.log; exit 1
+
+      - name: Kiểm khớp bộ tính (lá số giả)
+        run: node scripts/bat-tu/kiem_khop.mjs
+
+      - name: Kiểm hậu trường
+        run: node scripts/kiem/kiem_hau_truong.mjs
+
+      - name: Tương tác Tử Vi (Chromium)
+        run: node scripts/kiem/kiem_tuong_tac_tu_vi.mjs
+      - name: Tương tác Bát tự (Chromium)
+        run: node scripts/kiem/kiem_tuong_tac_bat_tu.mjs
+      - name: Trợ năng (Chromium)
+        run: node scripts/kiem/kiem_tro_nang.mjs
+
+      - name: Tương tác Tử Vi (WebKit)
+        run: node scripts/kiem/kiem_tuong_tac_tu_vi.mjs
+        env: { TRINH_DUYET: webkit }
+      - name: Tương tác Bát tự (WebKit)
+        run: node scripts/kiem/kiem_tuong_tac_bat_tu.mjs
+        env: { TRINH_DUYET: webkit }
+      - name: Trợ năng (WebKit)
+        run: node scripts/kiem/kiem_tro_nang.mjs
+        env: { TRINH_DUYET: webkit }
+
+      - name: Nhật ký máy chủ khi có lỗi
+        if: failure()
+        run: tail -n 200 /tmp/next.log || true

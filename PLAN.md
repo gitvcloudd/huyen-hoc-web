@@ -321,7 +321,7 @@ Giai đoạn 6. Kiểm cuối và báo cáo
 - [x] V2b: Báo người dùng kèm ảnh chính và hai phương án biểu tượng (không ghi mã vào trang). Bằng chứng: tin nhắn 28/11 kèm `bieu_tuong_hai_phuong_an.png`, `v2b_1440_am_chu.png`, `v2b_1440_sang_gio_ty.png`, `v2b_390_sang_nhap_loi.png`.
 
 Phần mở rộng (sau Giai đoạn 6, mỗi giai đoạn một nhánh `viec2b-<tên>`)
-- [ ] V2b: Giai đoạn 7. Kiểm tự động trên GitHub Actions (Chromium và WebKit, chặn `BAT_TU_CA_MAU`, bộ đệm, dưới 8 phút; hướng dẫn bảo vệ nhánh).
+- [x] V2b: Giai đoạn 7. Kiểm tự động trên GitHub Actions (Chromium và WebKit, chặn `BAT_TU_CA_MAU`, bộ đệm, dưới 8 phút; hướng dẫn bảo vệ nhánh).. Bằng chứng: `.github/workflows/kiem-web.yml`; lần chạy `46126326969` (7 phút 9 giây) và `46126924133` (7 phút 16 giây) trên nhánh `viec2b-ci` đều đạt; bước chặn `BAT_TU_CA_MAU`; hướng dẫn bảo vệ nhánh ở `VIEC2B_BAO_CAO.md` Giai đoạn 7.
 - [ ] V2b: Giai đoạn 8. In và PDF (trang in A4 hai môn, ẩn tên khi in, kiểm `page.pdf()`).
 - [ ] V2b: Giai đoạn 9. Khung bài nền và tab "Xem căn cứ" cho Tử Vi (`src/lib/luan/`, `luan/goi/DINH_DANG.md`, gói mẫu, kiểm hai chiều).
 - [ ] V2b: Giai đoạn 10. Trang Phương pháp (nháp).

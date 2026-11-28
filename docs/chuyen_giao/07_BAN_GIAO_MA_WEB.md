@@ -170,6 +170,8 @@ Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng c�
 
 Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việc 2b không phép kiểm nào tụt.
 
+**Kiểm tự động trên GitHub** (`.github/workflows/kiem-web.yml`, từ Việc 2b Giai đoạn 7): mỗi lần đẩy lên mọi nhánh và mỗi pull request, trên Ubuntu: lint, kiểu, dựng, kiểm khớp (lá số giả), hậu trường, tương tác Tử Vi, tương tác Bát tự, trợ năng trên Chromium và WebKit; khoảng 7 phút. Bước đầu thất bại nếu `BAT_TU_CA_MAU` được đặt. Các bộ dài (đường nối, ô cung, so điểm ảnh, tương phản, bộ ảnh) vẫn chạy ở máy nhà. Bật bảo vệ nhánh `main`: hướng dẫn ở `VIEC2B_BAO_CAO.md`, Giai đoạn 7. Thêm một bộ kiểm vào máy kiểm: thêm một bước `run:` trong tệp workflow, giữ tổng thời gian dưới 8 phút.
+
 **Ảnh chuẩn so điểm ảnh:** `so_tu_vi.mjs` dựng ảnh từ `docs/thiet_ke/phuong_an/pa4_kieu_ouranic.html` mỗi lần chạy, so với trang Next.js, ảnh lệch ghi vào `docs/thiet_ke/viec2_anh/so_tu_vi/`. Chỉ so khung lá số; hàng tab Tử Vi (đổi nhãn ở Việc 2b) nằm ngoài khung nên không làm lệch. Đổi giao diện Tử Vi có chủ đích thì sửa nguồn PA4 cho khớp.
 
 **Bộ ảnh:** `scripts/kiem/chup.mjs` (bộ Việc 2) và `scripts/kiem/chup_2b.mjs` (bộ Việc 2b); kèm báo tràn ngang và lỗi console.
@@ -196,6 +198,8 @@ Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việ
 - Mã hồ sơ có chữ số `0`, `1` bị từ chối (bảng mã bỏ hai chữ số này); mã thử trong bộ kiểm cũng phải theo luật này.
 - Dựng lại khi `next start` đang chạy làm máy chủ cũ thoát: dừng, dựng, chạy lại.
 - Tệp trong kho có thể bị git đổi xuống dòng sang CRLF; script sửa tệp phải chịu được cả `\r\n`.
+- `engine/bat_tu/**` có `-text` trong `.gitattributes`: git giữ nguyên từng byte để `chep_bo_tinh.mjs` so được với zip gốc trên mọi hệ điều hành. Đừng bỏ dòng này; thay bộ tính mới thì chép đúng byte từ zip.
+- Máy chủ phụ trong bộ kiểm chạy qua shell: trên Linux phải dừng cả nhóm tiến trình (`dungMay` trong `kiem_hau_truong.mjs`).
 
 **Phiên bản khóa:** `next` 16.4.6, `react`/`react-dom` 19.3.0, `eslint-config-next` 16.4.6, `tailwindcss` và `@tailwindcss/turbopack` 4.3.3, `@nhatnguyet/ziwei` 0.4.0, `@nhatnguyet/am-lich` 0.4.0, `playwright` 1.62.1. Không nâng `next`, `react`, hai gói `@nhatnguyet` mà không chạy lại toàn bộ Phần 5.
 
@@ -260,7 +264,7 @@ Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài
 2. Tab căn cứ và khung luận đọc dữ liệu bài nền, giữ cả nguồn R12; bỏ trạng thái `chua`.
 3. Lớp riêng tư đầy đủ (F8): thay mã vào trang chung bằng quyền theo hồ sơ.
 4. Nối Hỏi AI (sau v1): `components/khung/HoiAI.tsx`; lưu ý riêng tư của ngày giờ sinh.
-5. Phần mở rộng của Việc 2b (kiểm tự động trên GitHub, in và PDF, khung bài nền Tử Vi, trang Phương pháp, hiệu năng): xem `VIEC2B_BAO_CAO.md` để biết phần nào đã làm.
+5. Phần mở rộng của Việc 2b (kiểm tự động trên GitHub đã có từ Giai đoạn 7; in và PDF, khung bài nền Tử Vi, trang Phương pháp, hiệu năng): xem `VIEC2B_BAO_CAO.md` để biết phần nào đã làm.
 
 ## Phần 11. Còn mở
 
