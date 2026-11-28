@@ -397,3 +397,15 @@ export const DOC_SANG = {
   chu: (chu: string, tru: string) => `${chu} trụ ${tru}`,
   het: "Đã gỡ chữ đang sáng.",
 };
+
+/** Trang nhập mã vào trang (lớp tạm cho bản xem trước). */
+export const VAO = {
+  tieuDe: "Nhập mã vào trang",
+  moTa: "Trang này đang mở cho bạn bè. Hỏi người gửi đường dẫn để lấy mã.",
+  nhan: "Mã vào trang",
+  nut: "Vào trang",
+  dangKiem: "Đang kiểm mã…",
+  thieu: "Nhập mã trước khi bấm Vào trang.",
+  khongGui: "Không gửi được mã. Kiểm tra kết nối mạng rồi thử lại.",
+  ghiChu: "Mã được nhớ trên trình duyệt này trong 30 ngày.",
+};

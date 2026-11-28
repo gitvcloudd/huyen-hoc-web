@@ -32,7 +32,8 @@ except Exception:
     pass
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ENGINE = os.environ.get("BAT_TU_ENGINE") or os.path.normpath(os.path.join(HERE, "..", "..", "engine", "bat_tu"))
+_CHEP = os.path.normpath(os.path.join(HERE, "..", "bo-tinh", "bat_tu"))  # bản chép lúc dựng (scripts/chep_bo_tinh.mjs)
+ENGINE = os.environ.get("BAT_TU_ENGINE") or (_CHEP if os.path.isfile(os.path.join(_CHEP, "CHEP.json")) else os.path.normpath(os.path.join(HERE, "..", "..", "engine", "bat_tu")))
 VN = timezone(timedelta(hours=7))
 
 
@@ -148,7 +149,8 @@ def phien_ban():
         sha = (re.search(r"\*\*SHA-256:\*\*\s*`?([0-9A-Fa-f]{8})", s) or [None, "?"])[1].lower()
     except OSError:
         goi, sha = "?", "?"
-    return {"goi": goi, "sha256": sha, "calc": "R11-calc", "may": "R12-may"}
+    nguon = "ban-chep" if os.path.normpath(ENGINE) == _CHEP else ("bien-moi-truong" if os.environ.get("BAT_TU_ENGINE") else "engine")
+    return {"goi": goi, "sha256": sha, "calc": "R11-calc", "may": "R12-may", "nguon": nguon}
 
 
 def lap_phieu(hs):
@@ -182,7 +184,7 @@ def doc_bai(ma):
     ca = CA_MAU.get(ma)
     if os.environ.get("BAT_TU_CA_MAU") != "1" or not ca:
         return {"chua": True}
-    goc = os.path.normpath(os.path.join(ENGINE, "..", "..", "goi_bat_tu", "3_ca_mau_R12.0", ca))
+    goc = os.path.normpath(os.path.join(HERE, "..", "..", "goi_bat_tu", "3_ca_mau_R12.0", ca))
     with open(os.path.join(goc, "phieu_luan.md"), encoding="utf-8") as f:
         pl = f.read()
     with open(os.path.join(goc, "bai_luan.md"), encoding="utf-8") as f:

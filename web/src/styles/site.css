@@ -169,3 +169,10 @@ p.pb{margin:4px 0 0}
 /* lối bỏ qua tới nội dung: ẩn, hiện khi có tiêu điểm bàn phím (WCAG 2.4.1) */
 .bo-qua{position:absolute;left:-9999px;top:6px;z-index:100;display:inline-flex;align-items:center;min-height:44px;padding:6px 16px;border:2px solid var(--focus);border-radius:999px;background:var(--paper);color:var(--ink);font-size:14px;font-weight:600}
 .bo-qua:focus{left:12px}
+
+/* trang nhập mã vào trang */
+.vao-f{display:grid;gap:8px;max-width:360px;margin-top:8px}
+.vao-f input{min-height:46px;padding:10px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--soft);font-size:16px;color:var(--ink)}
+.vao-f .go{width:auto;min-height:46px;margin-top:6px}
+.vao-f .err{margin:4px 0 0;color:var(--son);font-size:14px}
+.vao-ghi{margin:4px 0 0!important;font-size:13px!important;color:var(--ink2)!important}

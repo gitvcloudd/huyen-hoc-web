@@ -306,9 +306,9 @@ Giai đoạn 4. Nợ kỹ thuật, chữ, dọn dẹp
 - [x] V2b: `ChuaCo`: đổi chữ "Phần luận tự động chưa nối. Trang đang hiện lá số và các phép tính."; ghi trong `07` là phải bỏ khi có bài nền. Bằng chứng: `LUAN.chua` trong `vi.ts`; ghi ở `07` Phần 8.
 
 Giai đoạn 5. Tên trang, lớp mã vào trang, chuẩn bị triển khai
-- [ ] V2b: Tên "Vấn Thiên Các" ở mọi chỗ; hai phương án biểu tượng kèm ảnh.
-- [ ] V2b: Lớp mã vào trang, có bộ kiểm; chạy được ở máy nhà bằng biến môi trường.
-- [ ] V2b: Script chép `engine/bat_tu` kèm kiểm SHA-256, chạy thử ở máy nhà.
+- [x] V2b: Tên "Vấn Thiên Các" ở mọi chỗ; hai phương án biểu tượng kèm ảnh. Bằng chứng: `TEN_TRANG` (một dòng) trong `web/src/chu/vi.ts`, dùng ở metadata (tiêu đề, mẫu `%s · Vấn Thiên Các`), thanh đầu, chân trang, 404, trang lỗi, trang nhập mã, bản in, PNG, manifest, Open Graph; hai phương án `web/public/bieu-tuong/{a,b}/` (dựng bằng `scripts/bieu_tuong.mjs`, đang dùng a).
+- [x] V2b: Lớp mã vào trang, có bộ kiểm; chạy được ở máy nhà bằng biến môi trường. Bằng chứng: `web/src/proxy.ts`, `web/src/lib/ma-vao.ts`, `/vao`, `POST /api/vao`; `kiem_hau_truong.mjs ma` 12/12 (máy chủ riêng với `MA_VAO_TRANG` sinh ngẫu nhiên lúc kiểm).
+- [x] V2b: Script chép `engine/bat_tu` kèm kiểm SHA-256, chạy thử ở máy nhà. Bằng chứng: `web/scripts/chep_bo_tinh.mjs` (SHA-256 của zip với `NGUON.md`, từng tệp với zip; sửa thử một tệp thì dừng), `prebuild` trong `package.json`, `/bo-tinh/` trong `.gitignore`; `kiem_hau_truong.mjs chep` 1/1 (bản dựng gọi `nguon: ban-chep`).
 - [ ] V2b: Các bước triển khai dự kiến ghi vào `07` Phần 10. Không triển khai.
 
 Giai đoạn 6. Kiểm cuối và báo cáo
