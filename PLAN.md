@@ -317,8 +317,8 @@ Giai đoạn 6. Kiểm cuối và báo cáo
 - [x] V2b: Bộ ảnh rút gọn (1440 và 390, ba theme). Bằng chứng: `web/scripts/kiem/chup_2b.mjs`, 66 ảnh `docs/thiet_ke/viec2b_anh/v2b_*.png` và `bieu_tuong_hai_phuong_an.png`, lá số giả, không tràn, không lỗi console.
 - [x] V2b: `docs/thiet_ke/VIEC2B_BAO_CAO.md`. Bằng chứng: tệp đó, từng giai đoạn 0–6, chỗ lệch, "Cần dự án Bát Tự làm", "Cần người dùng quyết".
 - [x] V2b: Cập nhật `07_BAN_GIAO_MA_WEB.md`, `THANH_PHAN.md`, `PLAN.md`. Bằng chứng: `07` viết lại Phần 1–11 cho Việc 2b; `THANH_PHAN.md` thêm `ChiaSe`, `GhiChuUngDung`, `NhapMa`, `DanhSachDaLap`, `XuongBan`, trang 404 và trang lỗi; `web/README.md`, `web/AGENTS.md` sửa theo.
-- [ ] V2b: Gộp `viec2b` vào `main`, đẩy lên kho riêng tư.
-- [ ] V2b: Báo người dùng kèm ảnh chính và hai phương án biểu tượng (không ghi mã vào trang).
+- [x] V2b: Gộp `viec2b` vào `main`, đẩy lên kho riêng tư. Bằng chứng: commit gộp `a201ccb` trên `main`, đã đẩy `origin/main` và nhánh `viec2b`.
+- [x] V2b: Báo người dùng kèm ảnh chính và hai phương án biểu tượng (không ghi mã vào trang). Bằng chứng: tin nhắn 28/11 kèm `bieu_tuong_hai_phuong_an.png`, `v2b_1440_am_chu.png`, `v2b_1440_sang_gio_ty.png`, `v2b_390_sang_nhap_loi.png`.
 
 Phần mở rộng (sau Giai đoạn 6, mỗi giai đoạn một nhánh `viec2b-<tên>`)
 - [ ] V2b: Giai đoạn 7. Kiểm tự động trên GitHub Actions (Chromium và WebKit, chặn `BAT_TU_CA_MAU`, bộ đệm, dưới 8 phút; hướng dẫn bảo vệ nhánh).
