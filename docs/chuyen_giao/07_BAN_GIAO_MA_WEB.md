@@ -1,6 +1,7 @@
 # 07. Bàn giao mã web (`web/`)
 
 Claude Code viết cuối Việc 2 (27/11/2026), cập nhật cuối Việc 2b (28/11/2026), theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`. Người nhận: Antigravity.
+**Đã chuyển giao:** người dùng xác nhận chuyển `web/` cho Antigravity ngày 28/11/2026, sau Giai đoạn 8 của Việc 2b (`main` tại commit gộp `f4e2a99`, bộ kiểm GitHub đạt). Từ đây Claude Code không sửa `web/`, trừ khi người dùng giao lại (`02_QUY_TAC_VAN_HANH.md` mục 11).
 Đọc cùng: `docs/thiet_ke/YEU_CAU_VIEC2.md`, `docs/thiet_ke/YEU_CAU_VIEC2B.md`, `docs/thiet_ke/YEU_CAU_HAU_TRUONG.md` (yêu cầu); `docs/thiet_ke/VIEC2_BAO_CAO.md`, `docs/thiet_ke/VIEC2B_BAO_CAO.md` (báo cáo); `docs/thiet_ke/THANH_PHAN.md` (bảng thành phần).
 
 Tên trang: **Vấn Thiên Các** (một chỗ duy nhất: `TEN_TRANG` trong `web/src/chu/vi.ts`).
@@ -234,6 +235,9 @@ Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việ
 | In bài | đầu, chân và số trang dùng `@page` margin boxes, chỉ Chrome, Edge có; nơi khác không có số trang | chấp nhận | | `src/styles/in.css`, `src/lib/in.ts` |
 | Chữ Hán trích sách trong bài mẫu Tử Vi | ngoài tập phông chữ Hán, dùng phông hệ thống | để sau | bỏ khi thay bài mẫu bằng bộ luận nền | `lib/tuvi/luan.ts` |
 | Trình đọc màn hình, điện thoại thật | chưa thử | nên sửa | thử tay | |
+| So điểm ảnh Tử Vi đếm cả lệch 1/255 | báo 13/18 "khác" dù mắt không thấy (khối lệch 1–8/255 do ghép lớp, xem `VIEC2B_BAO_CAO.md` Giai đoạn 6) | nên sửa | chỉ đếm điểm lệch trên 8/255 khi tính ngưỡng 0,5% | `scripts/kiem/so_tu_vi.mjs` |
+| Ngày sinh ba ca ghi thẳng trong mã kiểm | `kiem_khop.mjs` ghi ngày giờ sinh ba ca người thật | nên sửa | đọc từ `goi_bat_tu/3_ca_mau_R12.0/BAO_CAO.md` lúc chạy | `scripts/bat-tu/kiem_khop.mjs` |
+| `kiem_in.mjs` chưa chạy trên GitHub | thêm 160 s sẽ vượt mục tiêu 8 phút | để sau | tách thành workflow riêng hoặc chạy khi đổi tệp in | `.github/workflows/kiem-web.yml` |
 
 Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài luận, chú thích đầu `TrangBatTu.tsx` và `KetQua.tsx` (đều đã ghi ở bảng). Không có `TODO`, `FIXME`, `mock`. Dựng và lint không còn cảnh báo.
 
