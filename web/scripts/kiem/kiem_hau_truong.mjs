@@ -4,6 +4,8 @@
 import os from "node:os";
 import path from "node:path";
 import { BASE, chromium, den, moTrang } from "./chung.mjs";
+// Dừng máy chủ phụ cùng các tiến trình con (Windows: taskkill; nơi khác: cả nhóm tiến trình, vì spawn chạy qua shell).
+const dungMay = (spawn, may) => { if (process.platform === "win32") spawn("taskkill", ["/pid", String(may.pid), "/T", "/F"]); else { try { process.kill(-may.pid, "SIGTERM"); } catch { may.kill(); } } };
 
 const chon = (process.argv[2] || "").split(",").filter(Boolean);
 const lam = (n) => !chon.length || chon.includes(n);
@@ -296,14 +298,14 @@ if (lam("b6")) {
   ok(r.status === 400 && !/Traceback|engine|bazi_calc|\\\\/.test(JSON.stringify(j)), "lỗi nhập không lộ đường dẫn máy, tên script", `${r.status} ${j.loi}`);
   // Giả Python treo: chạy thêm một máy chủ ở cổng 3101 với BAT_TU_SCRIPT trỏ tới tệp ngủ 120 giây, hạn chờ 3 giây.
   const { spawn } = await import("node:child_process");
-  const may = spawn("npx next start -p 3101", { cwd: process.cwd(), shell: true, env: { ...process.env, BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" } });
+  const may = spawn("npx next start -p 3101", { cwd: process.cwd(), shell: true, env: { ...process.env, BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" }, detached: process.platform !== "win32" });
   let san = false; may.stdout.on("data", (d) => { if (/ready/i.test(String(d))) san = true; });
   for (let k = 0; k < 80 && !san; k++) await new Promise((x) => setTimeout(x, 250));
   const t0 = Date.now();
   r = await fetch("http://localhost:3101/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
   j = await r.json(); const ms = Date.now() - t0;
   ok(r.status === 504 && /quá lâu/.test(j.loi) && ms < 10000, "Python treo: dừng sau hạn chờ, 504, câu tiếng Việt", `${r.status} ${j.loi} ${ms} ms`);
-  if (process.platform === "win32") spawn("taskkill", ["/pid", String(may.pid), "/T", "/F"]); else may.kill();
+  dungMay(spawn, may);
 }
 
 if (lam("b7")) {
@@ -394,7 +396,7 @@ if (lam("ma")) {
   const { spawn } = await import("node:child_process");
   const { randomBytes } = await import("node:crypto");
   const MA = randomBytes(9).toString("base64url");
-  const may = spawn("npx next start -p 3102", { cwd: process.cwd(), shell: true, env: { ...process.env, MA_VAO_TRANG: MA } });
+  const may = spawn("npx next start -p 3102", { cwd: process.cwd(), shell: true, env: { ...process.env, MA_VAO_TRANG: MA }, detached: process.platform !== "win32" });
   let san = false; may.stdout.on("data", (d) => { if (/ready/i.test(String(d))) san = true; });
   for (let k = 0; k < 80 && !san; k++) await new Promise((x) => setTimeout(x, 250));
   const G = "http://localhost:3102";
@@ -429,7 +431,7 @@ if (lam("ma")) {
   await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }).catch(() => {});
   ok(await p.locator("#ban .bt-tru").count() === 4, "trình duyệt: mã đúng thì vào đúng lá số", p.url().replace(G, ""));
   await ctx.close();
-  if (process.platform === "win32") spawn("taskkill", ["/pid", String(may.pid), "/T", "/F"]); else may.kill();
+  dungMay(spawn, may);
 }
 
 if (lam("chep")) {

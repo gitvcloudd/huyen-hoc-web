@@ -16,6 +16,7 @@ const BASE = process.env.BASE || "http://localhost:3100";
 const PY = process.env.PYTHON || (process.platform === "win32" ? "python" : "python3");
 
 const CA = [{ ten: "lá số giả 12/08/1994 07:20 nữ", hs: { lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 } }];
+if (process.env.BAT_TU_CA_MAU && (process.env.CI || process.env.GITHUB_ACTIONS)) { console.error("BAT_TU_CA_MAU đang đặt trên máy kiểm tự động: ba ca người thật chỉ chạy ở máy nhà."); process.exit(1); }
 if (process.env.BAT_TU_CA_MAU === "1") {
   const nenCua = (ca) => {
     const l = fs.readFileSync(path.join(KHO, "goi_bat_tu", "3_ca_mau_R12.0", ca, "phieu_luan.md"), "utf8").split("\n").find((x) => /^NEN\s*\|/.test(x));
