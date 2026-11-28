@@ -1,0 +1,32 @@
+/* Trang in A4 cho cả hai môn (YEU_CAU_VIEC2B.md Giai đoạn 8). Nạp sau cùng trong layout.tsx và global-error.tsx.
+   Nội dung đầu, chân trang do src/lib/in.ts ghi lúc in (theo hồ sơ); ở đây chỉ có khổ giấy, lề, kiểu chữ, quy tắc ngắt trang.
+   Trang in luôn mang màu theme Sáng (in.ts đổi data-theme trong lúc in). */
+@media print{
+  @page{
+    size:A4;
+    margin:17mm 14mm 17mm;
+    @top-left{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:8.5pt;color:#4a4f57;vertical-align:bottom;padding-bottom:3mm}
+    @bottom-left{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:8pt;color:#4a4f57;vertical-align:top;padding-top:3mm}
+    @bottom-right{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:8pt;color:#4a4f57;vertical-align:top;padding-top:3mm}
+  }
+  html,body{background:#fff!important}
+  #in{width:182mm;max-width:100%;background:#fff;color:var(--ink)}
+  #in .in-ls{break-after:page}
+  #in .in-ls:last-child{break-after:auto}
+  /* lá số vừa một trang: khung lá số co theo bề ngang trang */
+  #in .in-ls>div{max-width:100%}
+  /* khay Bát tự (bàn tứ trụ và ngũ hành) cao khoảng 1.050 px, trang A4 chứa khoảng 990 px: thu còn 82% (lá số dày nhất đã thử cao khoảng 1.100 px) để lá số nằm gọn trang đầu */
+  #in .in-ls .bt-xk>:not(.in-h){zoom:.82}
+  #in .in-h{flex-wrap:wrap;row-gap:2px}
+  #in .in-h b{white-space:nowrap}
+  /* mỗi chương bắt đầu trang mới */
+  #in .in-ch+.in-ch,#in .in-luan .bt-in-ch+.bt-in-ch{break-before:page}
+  /* không cắt đôi đoạn, bảng, thẻ */
+  #in p,#in li,#in blockquote,#in table,#in tr,#in figure,#in .blk,#in details.fold,#in .three div,#in .bt-tru,#in .bt-ban,#in .bt-c,#in .bt-blk,#in .bt-kl,#in .bt-o,#in .vc,#in .bt-v{break-inside:avoid-page}
+  #in p,#in li{orphans:3;widows:3}
+  #in h1,#in h2,#in h3,#in h4,#in summary,#in .ttl{break-after:avoid-page}
+  #in thead{display:table-header-group}
+  #in a{color:inherit;text-decoration:none}
+  /* phần chỉ dùng trên màn hình */
+  #in button[aria-haspopup],#in .bt-chon,#in .bt-moc,#in .bo-qua{display:none!important}
+}

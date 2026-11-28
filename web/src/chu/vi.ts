@@ -191,6 +191,8 @@ export const KET_QUA = {
   taiVe: "Tải về",
   taiLaSo: "Tải lá số",
   inBai: "Bài luận (in hoặc lưu PDF)",
+  inLaSo: "In lá số (hoặc lưu PDF)",
+  anTen: "Ẩn tên khi in và tải",
   suaNgay: "Sửa ngày sinh",
   lapMoi: "Lập lá số mới",
   laSo: "Lá số",
@@ -408,4 +410,11 @@ export const VAO = {
   thieu: "Nhập mã trước khi bấm Vào trang.",
   khongGui: "Không gửi được mã. Kiểm tra kết nối mạng rồi thử lại.",
   ghiChu: "Mã được nhớ trên trình duyệt này trong 30 ngày.",
+};
+
+/** Trang in (YEU_CAU_VIEC2B.md Giai đoạn 8): đầu và chân mỗi trang. */
+export const IN = {
+  dau: (mon: string, sinh: string) => `${TEN_TRANG} · ${mon} · ${sinh}`,
+  chan: (namXem: number | string, phienBan: string) => `Năm xem ${namXem} · ${phienBan}`,
+  trang: "Trang",
 };

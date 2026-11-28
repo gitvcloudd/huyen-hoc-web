@@ -322,7 +322,7 @@ Giai đoạn 6. Kiểm cuối và báo cáo
 
 Phần mở rộng (sau Giai đoạn 6, mỗi giai đoạn một nhánh `viec2b-<tên>`)
 - [x] V2b: Giai đoạn 7. Kiểm tự động trên GitHub Actions (Chromium và WebKit, chặn `BAT_TU_CA_MAU`, bộ đệm, dưới 8 phút; hướng dẫn bảo vệ nhánh).. Bằng chứng: `.github/workflows/kiem-web.yml`; lần chạy `46126326969` (7 phút 9 giây) và `46126924133` (7 phút 16 giây) trên nhánh `viec2b-ci` đều đạt; bước chặn `BAT_TU_CA_MAU`; hướng dẫn bảo vệ nhánh ở `VIEC2B_BAO_CAO.md` Giai đoạn 7.
-- [ ] V2b: Giai đoạn 8. In và PDF (trang in A4 hai môn, ẩn tên khi in, kiểm `page.pdf()`).
-- [ ] V2b: Giai đoạn 9. Khung bài nền và tab "Xem căn cứ" cho Tử Vi (`src/lib/luan/`, `luan/goi/DINH_DANG.md`, gói mẫu, kiểm hai chiều).
-- [ ] V2b: Giai đoạn 10. Trang Phương pháp (nháp).
-- [ ] V2b: Giai đoạn 11. Hiệu năng (đo, sửa, bảng trước và sau).
+- [x] V2b: Giai đoạn 8. In và PDF (bản gọn theo điều chỉnh 28/11). Bằng chứng: `web/src/styles/in.css`, `web/src/lib/in.ts`, ô "Ẩn tên khi in và tải"; `web/scripts/kiem/kiem_in.mjs` đạt hết (hai môn × ba theme, ẩn tên, Bát tự chưa có bài); mục Giai đoạn 8 trong `VIEC2B_BAO_CAO.md`.
+- [-] V2b: Giai đoạn 9. Khung bài nền và tab "Xem căn cứ" cho Tử Vi (`src/lib/luan/`, `luan/goi/DINH_DANG.md`, gói mẫu, kiểm hai chiều). Hoãn, theo điều chỉnh 28/11 trong `YEU_CAU_VIEC2B.md`.
+- [-] V2b: Giai đoạn 10. Trang Phương pháp (nháp). Hoãn, theo điều chỉnh 28/11 trong `YEU_CAU_VIEC2B.md`.
+- [-] V2b: Giai đoạn 11. Hiệu năng (đo, sửa, bảng trước và sau). Hoãn, theo điều chỉnh 28/11 trong `YEU_CAU_VIEC2B.md`.

@@ -163,6 +163,24 @@ Thời gian từng phần ở lần 1: cài gói 14 s, lint 10 s, kiểu 5 s, d�
 6. Muốn mọi thay đổi đi qua pull request thì đánh dấu thêm **Require a pull request before merging** (số người duyệt để 0 nếu chỉ một mình bạn làm). Giữ **Block force pushes**.
 7. Bấm **Create**. Từ đó, gộp vào `main` chỉ được khi workflow đạt.
 
+## Giai đoạn 8: in và PDF (bản gọn, theo điều chỉnh 28/11)
+
+Nhánh `viec2b-in`.
+- **Trang in A4 cho hai môn** (`web/src/styles/in.css`, `web/src/lib/in.ts`):
+  - đầu mỗi trang "Vấn Thiên Các · môn · ngày sinh"; chân mỗi trang có năm xem, dòng phiên bản và "Trang i / n". Đầu, chân trang dùng `@page` margin boxes (Chrome, Edge). Trình duyệt không hỗ trợ thì không có đầu, chân và số trang; bản in vẫn có đầu trang đầu và dòng phiên bản dưới lá số;
+  - lá số ở trang đầu (khay Bát tự thu còn 82% để vừa một trang), rồi bài theo chương, mỗi chương sang trang mới. Tử Vi nay in đủ các chủ đề (trước chỉ in chủ đề đang mở), nên dài khoảng 39 trang;
+  - không cắt đôi đoạn, bảng, thẻ (`break-inside: avoid`, tối thiểu ba dòng đầu và cuối đoạn, tiêu đề không đứng cuối trang);
+  - in luôn bằng màu theme Sáng, nền trắng, dù đang xem theme nào. In đen trắng vẫn đọc được vì độ tương phản (đã kiểm 4,5:1) tính theo độ sáng; đường nối phân biệt bằng nét liền, đứt, chấm. Đã xem ảnh xám của trang đầu hai môn;
+  - Bát tự chưa có bài vẫn in được lá số (trước đó nút in bị tắt).
+- **Ô "Ẩn tên khi in và tải"** trong menu Tải về của hai môn, chỉ hiện khi hồ sơ có tên. Mặc định theo cài đặt chia sẻ (B2): chưa chọn "Kèm tên" khi chia sẻ thì ẩn. Lựa chọn "Kèm tên" nay được nhớ. Ẩn tên áp cho trang in và ảnh PNG Bát tự; tên tệp tải về chưa bao giờ có tên.
+- **Kiểm** `web/scripts/kiem/kiem_in.mjs` (Chromium, vì chỉ Chromium có `page.pdf()`): hai môn × ba theme, xuất PDF rồi đọc lại bằng `pdfjs-dist` (thêm vào `devDependencies`): số trang, không trang trắng, lá số gọn trang đầu, đầu và chân, số trang ở mọi trang, chữ Việt đúng dấu, chữ Hán của bàn tứ trụ đúng, mọi phông nhúng; cộng ba ca ẩn tên mỗi môn và ca Bát tự chưa có bài. 70 mục đạt, 160 s. Chưa đưa vào GitHub Actions vì sẽ vượt 8 phút.
+- **Kiểm lại:** lint, `tsc`, `npm run build` sạch; `kiem_hau_truong b2,b7` 11/11; tương tác Bát tự 55/55, tương tác Tử Vi 45/45 (Chromium).
+- **Lệch:** các câu trích sách chữ Hán trong bài mẫu Tử Vi không có trong tập phông chữ Hán nên trình duyệt lấy phông hệ thống (vẫn nhúng vào PDF). Bài mẫu sẽ được thay bằng bộ luận nền nên chưa mở rộng tập phông.
+
+## Giai đoạn 9, 10, 11: hoãn, theo điều chỉnh 28/11
+
+Giai đoạn 9 chờ Antigravity chốt định dạng gói luận; Giai đoạn 10 chờ Claude chat soạn bản nháp chữ; Giai đoạn 11 cần bản xem trước đã triển khai (D8 hoãn).
+
 ## Chỗ lệch so với yêu cầu
 
 - B1 "ảnh giống nhau giữa Windows và Linux": chưa so; để cho kiểm tự động trên GitHub.

@@ -127,6 +127,14 @@ Làm cho website **an toàn để người khác mở** và **không sai âm th�
 
 ## 5. Phần mở rộng: làm tiếp sau Giai đoạn 6
 
+> **Điều chỉnh 28/11 (chiều), để chạy nhanh và bớt tốn token. Mục này thay thế mọi chỗ khác trong mục 5 nếu có mâu thuẫn.**
+> - **Giai đoạn 7:** đã xong. Nếu nhánh `viec2b-ci` chưa gộp vào `main` thì gộp và đẩy ngay.
+> - **Giai đoạn 8 (in và PDF):** làm bản gọn. Chỉ gồm: kiểu in A4 cho hai môn, đầu trang "Vấn Thiên Các", chân trang có năm xem, phiên bản và số trang, bảng và đoạn không bị cắt đôi, ô "ẩn tên", một phép kiểm `page.pdf()` mỗi môn (số trang, có chữ, không tràn). Không chụp bộ ảnh mới, không làm thêm bản in ra ảnh.
+> - **Giai đoạn 9, 10, 11: bỏ khỏi phiên này.** Giai đoạn 9 chờ Antigravity chốt định dạng gói luận; giai đoạn 10 do Claude chat soạn bản nháp chữ trước, Code chỉ gắn vào trang sau; giai đoạn 11 cần bản xem trước đã triển khai, mà D8 đang hoãn.
+> - **Kiểm sau Giai đoạn 8:** chạy lint, `tsc`, `npm run build`, nhóm kiểm `kiem_hau_truong` liên quan tới in và hai bộ tương tác (Chromium). Không chạy lại toàn bộ Phần 5 của `07`, vì GitHub Actions đã kiểm phần lớn. Chỉ chạy lại bộ nào bản thay đổi chạm tới.
+> - **Báo cáo:** thêm một mục ngắn "Giai đoạn 8" vào `VIEC2B_BAO_CAO.md`, cập nhật `PLAN.md` và `07` đúng chỗ bị đổi. Không viết báo cáo mới. Đánh dấu giai đoạn 9–11 là "hoãn, theo điều chỉnh 28/11".
+> - **Kết thúc:** gộp `viec2b-in` vào `main`, đẩy lên kho, rồi dừng và báo người dùng. Báo cáo cuối không quá một màn hình: những gì xong, chỗ nào lệch, mục "Cần người dùng quyết" giữ nguyên.
+
 Người dùng muốn Claude Code làm hết những gì làm được trước khi bàn giao (28/11, 03:12). Các giai đoạn dưới đây **không chờ** Vercel, Gemini hay bộ luận của Antigravity.
 
 Thứ tự ưu tiên từ trên xuống. Mỗi giai đoạn:
