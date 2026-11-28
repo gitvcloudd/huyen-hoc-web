@@ -128,6 +128,41 @@ Bộ kiểm mới: `web/scripts/kiem/kiem_hau_truong.mjs`, gồm các nhóm a1 �
 
 **Bộ ảnh rút gọn** (`docs/thiet_ke/viec2b_anh/v2b_<khổ>_<theme>_<trạng thái>.png`, khổ 1440 và 390, ba theme): `chu` (trang chủ, tên trang), `nhap_trong`, `nhap_loi`, `khong_co` (404), `trang_loi`, `gio_ty` (dòng "lập theo giờ Tý"), `da_lap` (đã xóa một mục, hiện Hoàn tác), `chia_se`, `vao` (trang nhập mã), `bt_laso`, `ung_dung` (mở trong Zalo); cộng `bieu_tuong_hai_phuong_an.png`.
 
+## Giai đoạn 7: kiểm tự động trên GitHub Actions
+
+Nhánh `viec2b-ci`. Tệp `.github/workflows/kiem-web.yml`, chạy khi đẩy lên mọi nhánh và khi mở pull request, trên Ubuntu. Không cần khóa bí mật nào.
+
+**Các bước:** chặn ba ca người thật → lấy mã → Node 26, bộ đệm npm → `npm ci` → bộ đệm trình duyệt Playwright (khóa theo phiên bản Playwright) → `eslint` → `tsc --noEmit` → `npm run build` (chép bộ tính có kiểm SHA-256, rồi `next build`) → chạy bản dựng ở cổng 3100 → kiểm khớp bộ tính (lá số giả) → `kiem_hau_truong.mjs` → tương tác Tử Vi, tương tác Bát tự, trợ năng trên Chromium rồi WebKit. Có lỗi thì in 200 dòng cuối nhật ký máy chủ.
+
+**Ba ca người thật không chạy ở đây:**
+- workflow không đặt `BAT_TU_CA_MAU`; bước đầu tiên thất bại nếu biến này có giá trị (chẳng hạn ai đó đặt nó thành biến của kho);
+- `kiem_khop.mjs` cũng tự dừng với mã lỗi nếu thấy `BAT_TU_CA_MAU` trên máy kiểm tự động (`CI` hoặc `GITHUB_ACTIONS`);
+- nhật ký lần chạy ghi "1/1 ca khớp từng byte": chỉ lá số giả.
+
+**Sửa để chạy được trên Linux:**
+- Năm tệp CSV trong `engine/bat_tu/rules/nen/` có xuống dòng CRLF trong zip gốc, nhưng git lưu LF. Trên Windows bản làm việc trùng zip nhờ `core.autocrlf`; trên Linux thì khác, bước chép bộ tính sẽ dừng. Thêm `.gitattributes` (`engine/bat_tu/** -text`) và lưu lại năm tệp đúng từng byte như zip (đã kiểm: 75/75 tệp trong git trùng zip). Nội dung bộ tính không đổi.
+- `kiem_hau_truong.mjs` dừng máy chủ phụ cả nhóm tiến trình trên Linux (trước đó chỉ dừng vỏ shell, máy chủ có thể còn chạy).
+
+**Kết quả:**
+
+| Lần chạy | Bộ đệm trình duyệt | Kết quả | Thời gian |
+|---|---|---|---|
+| 1 (`46126326969`) | chưa có, tải Chromium, WebKit và thư viện hệ thống (41 s) | đạt hết | 7 phút 9 giây |
+| 2 (`46126924133`, `actions/cache@v5`) | có: lấy từ bộ đệm 8 s, cài thư viện hệ thống 29 s | đạt hết, không cảnh báo | 7 phút 16 giây |
+
+Thời gian từng phần ở lần 1: cài gói 14 s, lint 10 s, kiểu 5 s, dựng 17 s, kiểm hậu trường 106 s, ba bộ Chromium 87 s, ba bộ WebKit 122 s. Bộ đệm trình duyệt gần như không rút ngắn thời gian (37 s so với 41 s tải mới), vì trên máy mới vẫn phải cài thư viện hệ thống; giữ lại vì nó bớt phụ thuộc vào máy chủ tải của Playwright. Bộ đệm npm do `actions/setup-node` lo (thư mục `~/.npm`, không lưu `node_modules`). Với khoảng 7 phút mỗi lần, hạn mức 2.000 phút mỗi tháng của kho riêng tư bản miễn phí đủ cho khoảng 280 lần đẩy. Nhánh bị đẩy liên tiếp thì lần chạy cũ bị hủy (`concurrency`), không tốn thêm.
+
+**Chưa đưa vào máy kiểm:** đường nối, ô cung, so điểm ảnh với PA4, tương phản, bộ ảnh (mỗi bộ 1–4 phút, sẽ vượt mục tiêu 8 phút; vẫn chạy ở máy nhà theo `07` Phần 5). So ảnh ô can chi giữa Windows và Linux (B1) chưa làm.
+
+**Bảo vệ nhánh `main` (bạn tự bật, mình không đổi cài đặt kho):**
+1. Lưu ý trước: với kho **riêng tư**, GitHub chỉ áp quy tắc bảo vệ nhánh khi tài khoản dùng gói GitHub Pro (hoặc Team) trở lên. Bản miễn phí vẫn cho tạo quy tắc nhưng không bắt buộc được. Nếu không nâng gói, workflow vẫn chạy và báo đỏ hoặc xanh ở mỗi commit, chỉ là không chặn gộp.
+2. Vào trang kho `huyen-hoc-web` → **Settings** → **Rules** → **Rulesets** → **New ruleset** → **New branch ruleset**.
+3. Đặt tên (ví dụ "Bảo vệ main"), **Enforcement status: Active**.
+4. **Target branches** → **Add target** → **Include default branch** (`main`).
+5. Đánh dấu **Require status checks to pass** → **Add checks** → gõ và chọn **Dựng và kiểm (Ubuntu)** (tên việc trong workflow). Nên đánh dấu thêm **Require branches to be up to date before merging**.
+6. Muốn mọi thay đổi đi qua pull request thì đánh dấu thêm **Require a pull request before merging** (số người duyệt để 0 nếu chỉ một mình bạn làm). Giữ **Block force pushes**.
+7. Bấm **Create**. Từ đó, gộp vào `main` chỉ được khi workflow đạt.
+
 ## Chỗ lệch so với yêu cầu
 
 - B1 "ảnh giống nhau giữa Windows và Linux": chưa so; để cho kiểm tự động trên GitHub.
