@@ -1,7 +1,7 @@
 // Rà trợ năng tự động (WCAG 2.1 AA, phần máy kiểm được), chuyển từ nguon/kiem_tro_nang.mjs của PA4, thêm các trang Bát tự:
 //  - vùng chạm ≥ 44×44 trên điện thoại (2.5.5) cho mọi thành phần bấm được;
 //  - ô nhập có nhãn (3.3.2), nút và liên kết có tên (4.1.2), ảnh có alt (1.1.1);
-//  - phóng 200% (khổ 720) không tràn ngang (1.4.10).
+//  - khổ 390 không tràn ngang; phóng 200% (khổ 720) không tràn ngang (1.4.10).
 //   node scripts/kiem/kiem_tro_nang.mjs
 // Ngoại lệ có ghi: nhãn đường nối trên bàn tứ trụ cao bằng khoảng cách làn (≥ 24 px, đạt 2.5.8 AA), vì 44 px làm các làn chồng nhau;
 // mỗi quan hệ còn chọn được qua nút chữ ở hai đầu (thẻ chữ liệt kê quan hệ) và bằng bàn phím.
@@ -12,6 +12,7 @@ let loi = 0;
 const LS = async (p) => p.locator("#mt-laso").click();
 const cho = (sel) => async (p) => p.waitForSelector(sel, { timeout: 30000 });
 const TRANG = [
+  ["trang không tìm thấy", "/khong-co"], ["trang nhập mã", "/vao"],
   ["trang chủ", "/"], ["trang chủ · menu", "/", async (p) => p.locator("#menuB").click()], ["trang nhập", "/lap-la-so"],
   ["Tử Vi · Luận giải", TU_VI], ["Tử Vi · tab Lá số", TU_VI, LS], ["Tử Vi · tấm chi tiết cung", TU_VI, async (p) => { await LS(p); await p.locator("#ch .cell.is-life").click(); }],
   ["Tử Vi · phóng to", TU_VI, async (p) => { await LS(p); await p.locator("#zoomB").click(); }], ["Tử Vi · Hỏi AI", TU_VI, async (p) => p.locator("#mt-ai").click()],
@@ -46,8 +47,9 @@ for (const [ten, url, act] of TRANG) {
   const p = await ctx.newPage(); await den(p, url);
   if (act) { await act(p); await p.waitForTimeout(400); }
   const r = await quet(p);
-  const n = r.nho.length + r.khongTen.length + r.khongNhan.length + r.anh.length; loi += n;
-  console.log(`${n ? "✗" : " "} 390 · ${ten}: vùng chạm nhỏ ${r.nho.length}, thiếu tên ${r.khongTen.length}, ô nhập thiếu nhãn ${r.khongNhan.length}, ảnh thiếu alt ${r.anh.length}`);
+  const tran = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+  const n = r.nho.length + r.khongTen.length + r.khongNhan.length + r.anh.length + (tran > 0 ? 1 : 0); loi += n;
+  console.log(`${n ? "✗" : " "} 390 · ${ten}: vùng chạm nhỏ ${r.nho.length}, thiếu tên ${r.khongTen.length}, ô nhập thiếu nhãn ${r.khongNhan.length}, ảnh thiếu alt ${r.anh.length}, tràn ngang ${tran > 0 ? tran + "px" : 0}`);
   if (n) console.log("    " + [...r.nho, ...r.khongTen, ...r.khongNhan, ...r.anh].slice(0, 30).join("\n    "));
   await ctx.close();
 }

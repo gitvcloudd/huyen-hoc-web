@@ -43,6 +43,7 @@ Bảy mục đầu lấy từ mục "Cần dự án Bát Tự làm" của `docs/
 - [ ] **A8. Ca mẫu chạy lại bằng bộ tính hiện hành.** `phieu_may.json` của ba ca do R12-may 1.0 tạo, còn bộ tính hiện là 1.1. Tạo lại bằng 1.1, hoặc ghi phiên bản bộ tính vào đầu mỗi tệp.
 - [ ] **A9. Một bài R12 thật cho lá số giả** 12/08/1994 07:20, nữ. Website đang dùng bài viết tay để dựng giao diện và chụp ảnh. Một bài chạy thật bằng skill (không phải người thật) cho phép kiểm giao diện với văn thật, và công khai được trong ảnh, trong bộ kiểm.
 - [ ] **A10. Cổng kiểm theo kịp.** `kiem_phieu.py` kiểm A1, A3, A4, A5, A7; `kiem_bai.py` kiểm A2 (mọi mã K trong thẻ ẩn có thật trong phiếu, mỗi K "Riêng" xuất hiện ít nhất một lần).
+- [ ] **A11. Ca tự kiểm và ví dụ không dùng ngày sinh người thật** (thêm 28/11, Việc 2b). Ca tự kiểm cuối `scripts/bazi_calc.py` và ví dụ trong `engine/01_TINH_VA_KHOA_DU_KIEN.md`, `engine/06_KHUNG_BAI_LUAN.md` (có cả nơi sinh), `references/01_LICH_PHAP_LAP_TRU_THUC_HANH.md`, `calendar/HUONG_DAN_TRA_2_BANG.md` đang là ngày giờ sinh, giới tính của ba ca người thật. Website chép nguyên bộ tính vào bản triển khai, nên thay bằng ca giả (giữ được tính chất cần kiểm: Dương Nam thuận, Âm Nữ, ca sát tiết). Mốc lịch "1998-05-30 Đinh Sửu" trong bảng tra thì đổi sang một ngày khác cùng chức năng.
 
 **Đạt khi:**
 - ba ca mẫu và lá số giả chạy R12.3 qua đủ cổng kiểm;
@@ -106,7 +107,7 @@ Mỗi lần có bản mới (R12.3, R13…):
 
 ## 6. Thứ tự đề xuất
 
-1. A1–A10 cùng C1 → phát hành **R12.3** theo mục 5.
+1. A1–A11 cùng C1 → phát hành **R12.3** theo mục 5.
 2. B1–B4, khi người dùng đã quyết D5.
 3. Song song ở website: WP8 (bài nền Bát tự v1) dựa trên C1.
 4. Sau website v1: R13 (C2).

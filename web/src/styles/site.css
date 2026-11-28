@@ -160,6 +160,8 @@ p.pb{margin:4px 0 0}
 /* tên trang "Vấn Thiên Các" (YEU_CAU_VIEC2B.md mục 3): chữ in hoa bằng CSS, nguồn chữ giữ đúng dấu */
 .wm b{text-transform:uppercase;letter-spacing:.01em;white-space:nowrap}
 .wm span{text-transform:uppercase}
+/* điện thoại: tên dài hơn tên tạm, nên thu cỡ chữ ở thanh đầu chung để không đẩy nút Giao diện ra ngoài; máy hẹp hơn 390 px thì tên xuống dòng */
+@media (max-width:560px){.n-top{gap:10px}.n-top .wm{min-width:0}.n-top .wm b{font-size:19px;line-height:1.1;white-space:normal}}
 .in-h b small{display:block;margin-top:2px;font-family:var(--f-ui);font-size:12px;font-weight:600;letter-spacing:.04em;color:var(--ink2)}
 
 /* trình duyệt trong ứng dụng (B8) */

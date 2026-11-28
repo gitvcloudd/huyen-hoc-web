@@ -1,51 +1,53 @@
 # 07. Bàn giao mã web (`web/`)
 
-Claude Code viết cuối Việc 2, ngày 27/11/2026, theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`. Người nhận: Antigravity.
-Đọc cùng: `docs/thiet_ke/YEU_CAU_VIEC2.md` (yêu cầu), `docs/thiet_ke/VIEC2_BAO_CAO.md` (báo cáo từng giai đoạn), `docs/thiet_ke/THANH_PHAN.md` (bảng thành phần).
+Claude Code viết cuối Việc 2 (27/11/2026), cập nhật cuối Việc 2b (28/11/2026), theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`. Người nhận: Antigravity.
+Đọc cùng: `docs/thiet_ke/YEU_CAU_VIEC2.md`, `docs/thiet_ke/YEU_CAU_VIEC2B.md`, `docs/thiet_ke/YEU_CAU_HAU_TRUONG.md` (yêu cầu); `docs/thiet_ke/VIEC2_BAO_CAO.md`, `docs/thiet_ke/VIEC2B_BAO_CAO.md` (báo cáo); `docs/thiet_ke/THANH_PHAN.md` (bảng thành phần).
+
+Tên trang: **Vấn Thiên Các** (một chỗ duy nhất: `TEN_TRANG` trong `web/src/chu/vi.ts`).
 
 ## Phần 1. Hiện trạng trong mười dòng
 
-1. Trang chủ, trang nhập, khung chung (thanh đầu, theme, "Lá số đã lập", Hỏi AI) chạy đủ. Đã kiểm tự động và xem bằng mắt.
-2. Trang Tử Vi chuyển nguyên PA4, so điểm ảnh với bản PA4 khác dưới 0,05%. Đã kiểm tự động.
-3. Trang Bát tự đủ giao diện: bàn tứ trụ, đường nối, ngũ hành, thước vận, khung luận hai chế độ, tương tác hai chiều. Đã kiểm tự động và xem bằng mắt ở ba theme.
-4. Bộ tính Bát tự là script Python thật (`engine/bat_tu`), gọi qua `web/api/bat_tu.py`; kết quả qua web trùng từng byte với chạy tay. Đã kiểm tự động.
-5. Bài luận chỉ có cho lá số giả (bài mẫu viết tay) và ba ca người thật (chỉ ở máy nhà). Hồ sơ khác hiện "chưa có bài luận".
-6. Trạng thái "đang luận" và "lỗi" chạy bằng dữ liệu giả lập (`&gia=dang`, `&gia=loi`). Đường ống luận thật là Việc 3, chưa làm.
-7. Hỏi AI là khung, chưa nối AI. Xem hợp, Thư viện, Phương pháp là trang "Sắp có".
-8. Chưa triển khai Vercel. Hàm Python trên Vercel chưa chạy thử (xem Phần 4, Phần 8).
-9. Chưa có lớp riêng tư (mã vào trang). Chưa xuất PDF thật (chỉ in qua trình duyệt).
-10. Chữ giao diện còn rải trong thành phần, chưa gom về một tệp.
+1. Trang chủ, trang nhập, khung chung (thanh đầu, theme, "Lá số đã lập" có xóa, hoàn tác, xuất, nhập, Hỏi AI, Chia sẻ) chạy đủ. Kiểm tự động trên Chromium và WebKit, đã xem bằng mắt.
+2. Trang Tử Vi chuyển nguyên PA4. So điểm ảnh khung lá số với PA4: 15/18 ca trùng (khác dưới 0,5% điểm ảnh), 3 ca lệch do làm tròn ở theme Tối. Nhãn tab đã đổi theo `05` mục 4.
+3. Trang Bát tự đủ giao diện (bàn tứ trụ, đường nối, ngũ hành, thước vận, khung luận hai chế độ, tương tác hai chiều). Kiểm tự động, đã xem bằng mắt ở ba theme.
+4. Bộ tính Bát tự là script Python thật; lúc dựng chép vào `web/bo-tinh/bat_tu` sau khi kiểm SHA-256 với bản gốc. Kết quả qua web trùng từng byte với chạy tay.
+5. Năm xem theo ngày hiện tại (giờ Việt Nam), ranh năm do bộ tính quyết. Thông tin sinh nằm ở phần `#` của đường dẫn, không lên máy chủ.
+6. Bài luận chỉ có cho lá số giả (bài mẫu viết tay) và ba ca người thật (chỉ ở máy nhà). Hồ sơ khác hiện "Phần luận tự động chưa nối".
+7. "Đang luận" và "lỗi" chạy bằng dữ liệu giả lập (`?gia=dang`, `?gia=loi`). Đường ống luận thật là Việc 3.
+8. Có lớp mã vào trang tối thiểu (`MA_VAO_TRANG`). Chưa có lớp riêng tư đầy đủ (F8).
+9. Chưa triển khai Vercel (D8 hoãn); các bước dự kiến ở Phần 10. Hỏi AI chưa nối. Xem hợp, Thư viện, Phương pháp là trang "Sắp có".
+10. Chữ giao diện gom ở `web/src/chu/vi.ts`, trừ bài luận mẫu Tử Vi và chữ trong bản vẽ lá số PA4.
 
 ## Phần 2. Cách chạy
 
 **Môi trường đã dùng** (Windows 11, Git Bash và PowerShell):
-- Node 26.8.2, npm 11.19.1. Node chạy thẳng `.ts` trong các script kiểm (type stripping), nên cần Node ≥ 23.6.
-- Python 3.15.1, gọi bằng `python` trên Windows, `python3` trên máy khác (`web/src/lib/bat-tu/chay-py.ts`). Script bộ tính chỉ dùng thư viện chuẩn.
-- Đường dẫn kho có dấu cách (`D:\AI AGENTS\...`): luôn đặt trong ngoặc kép. Mọi lệnh dưới đây chạy trong thư mục `web/`.
-- Playwright cho các script kiểm: mặc định mượn bản cài ở `D:/AI AGENTS/Daily chat/astro-lens/node_modules/playwright/index.mjs`. Máy khác đặt biến `PW` trỏ tới `playwright/index.mjs` của mình (cần trình duyệt Chromium của Playwright).
+- Node 26.8.2, npm 11.19.1. Node chạy thẳng `.ts` trong các script kiểm (type stripping), cần Node ≥ 23.6.
+- Python 3.15.1, gọi bằng `python` trên Windows, `python3` nơi khác; đổi bằng biến `BAT_TU_PYTHON`. Script bộ tính chỉ dùng thư viện chuẩn.
+- Đường dẫn kho có dấu cách: luôn đặt trong ngoặc kép. Mọi lệnh dưới đây chạy trong thư mục `web/`.
+- Playwright 1.62.1 nằm trong `devDependencies`. Lần đầu cần tải trình duyệt: `npx playwright install chromium webkit`.
 
-**Lệnh** (thời gian đo trên máy làm việc, phiên viết bản này):
+**Lệnh** (thời gian đo trên máy làm việc, phiên Việc 2b):
 
 | Việc | Lệnh | Thời gian | Kết quả mong đợi |
 |---|---|---|---|
-| Cài | `npm ci` | 22 s | "found 0 vulnerabilities". Phải dừng mọi `next dev`/`next start` của thư mục này trước, nếu không Windows khóa tệp `.node` và lệnh hỏng giữa chừng (EPERM) |
-| Chạy máy nhà (phát triển) | `npm run dev` | khoảng 1 s tới khi sẵn | trang ở `http://localhost:3000` |
-| Dựng | `npx next build` | 11 s (sau khi xóa `.next`) | "Compiled successfully", không cảnh báo. Sau `npm ci` phải xóa `.next` trước, nếu không Turbopack báo "Cannot find module '@tailwindcss/turbopack'" |
+| Cài | `npm ci` | 22 s | "found 0 vulnerabilities". Dừng mọi `next dev`/`next start` của thư mục này trước (Windows khóa tệp `.node`, lệnh hỏng giữa chừng) |
+| Trình duyệt cho kiểm | `npx playwright install chromium webkit` | khoảng 1 phút lần đầu | tải Chromium, WebKit |
+| Chạy máy nhà | `npm run dev` | khoảng 1 s | trang ở `http://localhost:3000` |
+| Dựng | `npm run build` | 7–12 s | chạy `scripts/chep_bo_tinh.mjs` trước ("76 tệp, bộ tính R12.2 (d59ea815)…"), rồi `next build` không cảnh báo. Sau `npm ci` xóa `.next` trước |
 | Chạy bản dựng | `npx next start -p 3100` | dưới 1 s | các script kiểm dùng cổng 3100 |
 | Lint | `npx eslint .` | 9 s | 0 lỗi, 0 cảnh báo |
 | Kiểu | `npx tsc --noEmit -p .` | 4 s | không in gì |
-| Kiểm khớp bộ tính | `node scripts/bat-tu/kiem_khop.mjs` | 5 s | "4/4 ca khớp từng byte" khi bật ba ca; không bật thì chỉ lá số giả |
-| Bộ đổi bài luận | `node scripts/bat-tu/kiem_doi.mjs` | 1 s | "3/3 ca đổi đúng" (cần thư mục `goi_bat_tu/`) |
-| Căn cứ → chữ | `node scripts/bat-tu/kiem_can_cu.mjs` | dưới 1 s | "367/554 chip tra được (66%)" |
-| Dựng lại bài mẫu | `node scripts/bat-tu/dung_mau.mjs` | dưới 1 s | ghi `src/du-lieu/bat-tu-mau.json` |
-| Các bộ kiểm giao diện | xem Phần 5 | | cần bản dựng chạy ở cổng 3100 |
+| Bộ kiểm | xem Phần 5 | | cần bản dựng ở cổng 3100 |
 
-Cảnh báo `MODULE_TYPELESS_PACKAGE_JSON` khi Node chạy `.ts` là vô hại (gói `web` không khai `"type": "module"`).
+Cảnh báo `MODULE_TYPELESS_PACKAGE_JSON` khi Node chạy `.ts` là vô hại.
 
 **Biến môi trường** (không ghi giá trị):
-- `BAT_TU_CA_MAU`: bằng `1` thì `GET /api/bat-tu/bai` đọc bài của ba ca người thật trong `goi_bat_tu/3_ca_mau_R12.0/` (mã hồ sơ cố định trong `web/api/bat_tu.py`). **Mặc định tắt.** Chỉ bật ở máy nhà.
-- `BAT_TU_ENGINE`: thư mục bộ tính; mặc định `<kho>/engine/bat_tu`.
-- `PW`, `BASE`: đường dẫn Playwright và địa chỉ trang cho script kiểm (mặc định cổng 3100).
+- `MA_VAO_TRANG`: mã vào trang. Có giá trị thì mọi trang và `/api/*` bị chặn tới khi nhập đúng mã. Trống (máy nhà) thì không chặn. **Không ghi mã vào kho hay tài liệu.**
+- `BAT_TU_CA_MAU`: bằng `1` thì `GET /api/bat-tu/bai` đọc bài của ba ca người thật trong `goi_bat_tu/3_ca_mau_R12.0/`. **Mặc định tắt. Chỉ bật ở máy nhà.**
+- `BAT_TU_ENGINE`: thư mục bộ tính; mặc định `web/bo-tinh/bat_tu` (bản chép lúc dựng), không có thì `<kho>/engine/bat_tu`.
+- `BAT_TU_PYTHON`: lệnh Python. `BAT_TU_WEB_GOC`: thư mục gốc `web/` khi chạy ở chỗ khác chỗ dựng.
+- Chỉ để kiểm: `BAT_TU_SCRIPT` (tệp Python thay cho `api/bat_tu.py`), `BAT_TU_HAN_CHO_MS` (hạn chờ, mặc định 30000).
+- Script kiểm: `BASE` (địa chỉ trang, mặc định cổng 3100), `TRINH_DUYET=webkit` (chạy WebKit thay Chromium).
 
 ## Phần 3. Sơ đồ mã
 
@@ -53,185 +55,213 @@ Cảnh báo `MODULE_TYPELESS_PACKAGE_JSON` khi Node chạy `.ts` là vô hại (
 web/
 ├── AGENTS.md               ghi chú Next.js 16 (giữ nguyên) và lối vào bản bàn giao này
 ├── README.md               cách chạy ngắn
-├── api/bat_tu.py           hàm Python: hồ sơ → phieu.json, phieu_may.json (Vercel handler và CLI stdin)
-├── next.config.ts          cacheComponents, partialPrefetching, Tailwind qua Turbopack
-├── public/tranh/           tranh trang chủ (.webp)
+├── api/bat_tu.py           hàm Python: hồ sơ → phieu.json, phieu_may.json, năm xem (Vercel handler và CLI stdin)
+├── bo-tinh/                (không vào git) bản chép engine/bat_tu, tạo lúc dựng
+├── next.config.ts          cacheComponents, đầu HTTP bảo vệ, dòng phiên bản, Tailwind qua Turbopack
+├── public/
+│   ├── phong/              tập con phông chữ Hán (Noto Serif SC, OFL) và giấy phép
+│   ├── bieu-tuong/         hai phương án biểu tượng (a, b) và icon-192/512 đang dùng
+│   ├── og.png              ảnh xem trước chung (không có dữ liệu người)
+│   └── tranh/              tranh trang chủ (.webp)
 ├── scripts/
+│   ├── chep_bo_tinh.mjs    kiểm SHA-256 và chép engine/bat_tu vào bo-tinh/ (prebuild)
 │   ├── chep_css_pa4.mjs    chép CSS PA4 vào src/styles/pa4 (không sửa tay các tệp đó)
+│   ├── phong_han.mjs       tạo lại tập con phông chữ Hán
+│   ├── bieu_tuong.mjs      dựng hai phương án biểu tượng, favicon, ảnh Open Graph
 │   ├── bat-tu/             kiểm khớp bộ tính, bộ đổi, căn cứ; dựng bài mẫu
-│   └── kiem/               kiểm giao diện (Playwright) và chụp ảnh; chung.mjs là phần dùng chung
+│   └── kiem/               kiểm giao diện (Playwright), chụp ảnh; chung.mjs dùng chung; gia/ tệp giả để kiểm
 └── src/
+    ├── proxy.ts            lớp mã vào trang (Next 16 gọi middleware là proxy)
     ├── app/
-    │   ├── (site)/         website thật: layout gốc, trang chủ, lap-la-so, ho-so/[ma]/{tu-vi,bat-tu}, thu-vien, xem-hop, phuong-phap
-    │   ├── (thiet-ke)/     các bản thiết kế cũ /thiet-ke/* (giữ, không có lối từ menu)
-    │   └── api/bat-tu/     route POST lá số và GET bài luận
+    │   ├── layout.tsx, page.tsx, not-found.tsx, error.tsx, global-error.tsx, robots.ts, manifest.ts, icon.png, apple-icon.png, favicon.ico
+    │   ├── lap-la-so/, ho-so/[ma]/{tu-vi,bat-tu}/, vao/, thu-vien/, xem-hop/, phuong-phap/
+    │   └── api/            bat-tu/ (POST lá số), bat-tu/bai/ (GET bài luận), vao/ (POST mã vào trang)
+    ├── chu/vi.ts           mọi chữ giao diện tiếng Việt và tên trang
     ├── components/
-    │   ├── khung/          thanh đầu, thanh kết quả, theme, Lá số đã lập, Hỏi AI, Sắp có, KetQua
+    │   ├── khung/          ThanhDau, ThanhKetQua, ChiaSe, DaLap (DanhSachDaLap), ThemeMenu, HoiAI, SapCo, KetQua, GhiChuUngDung
     │   ├── trang-chu/      trang chủ
     │   ├── nhap/           trang nhập chung
-    │   ├── tuvi/           lá số và trang Tử Vi (LaSo, TrangTuVi, phan-tich); vài tệp cũ của thiet-ke
-    │   └── bat-tu/         BanTuTru, KhoiNguHanh, ThuocVan, KhungLuan, TrangBatTu
+    │   ├── vao/            ô nhập mã vào trang
+    │   ├── tuvi/           LaSo, TrangTuVi, phan-tich
+    │   └── bat-tu/         BanTuTru (XuongBan), KhoiNguHanh, ThuocVan, KhungLuan, TrangBatTu
     ├── du-lieu/            bài mẫu của lá số giả (md và json)
     ├── lib/
-    │   ├── ho-so.ts        hồ sơ, mã, URL, localStorage
-    │   ├── theme.ts        theme và script chạy trước lần vẽ đầu
+    │   ├── ho-so.ts        hồ sơ, mã, đường dẫn #, danh sách, xuất và nhập tệp
+    │   ├── nam-xem.ts      năm xem theo hôm nay (giờ Việt Nam)
+    │   ├── mui-gio.ts      múi giờ lịch sử Việt Nam, múi giờ nước ngoài
+    │   ├── kiem-ngay.ts    kiểm ngày có thật (dương, âm lịch)
+    │   ├── ma-vao.ts       băm mã vào trang, tên cookie
+    │   ├── phien-ban.ts    dòng phiên bản
+    │   ├── theme.ts        theme, script chạy trước lần vẽ đầu, theme-color
     │   ├── tuvi/           core (lập số), hinh (đo vẽ), luan (bài luận mẫu)
     │   └── bat-tu/         phieu, doi, can-cu, ve-duong, van, chay-py
-    └── styles/             fonts, pa4/ (chép), ngu-hanh.css, site.css, bat-tu.css
+    └── styles/             fonts (kèm phông chữ Hán), pa4/ (chép), ngu-hanh.css, site.css, bat-tu.css
 ```
-`src/lib/tuvi.ts`, `src/lib/mau.ts`, `src/components/tuvi/{BirthForm,ChatBox,useChart}` chỉ phục vụ `/thiet-ke/*`.
 
 **Định tuyến:**
 
 | Đường dẫn | Tệp | Dữ liệu đọc |
 |---|---|---|
-| `/` | `src/app/(site)/page.tsx` → `components/trang-chu/TrangChu.tsx` | không |
-| `/lap-la-so?mon=` | `src/app/(site)/lap-la-so/page.tsx` → `components/nhap/LapLaSo.tsx` | localStorage `hh-ho-so` |
-| `/ho-so/[ma]/tu-vi` | `src/app/(site)/ho-so/[ma]/tu-vi/page.tsx` → `KetQua` → `TrangTuVi` | tham số URL hoặc `hh-ho-so`; `@nhatnguyet/ziwei` |
-| `/ho-so/[ma]/bat-tu` | `src/app/(site)/ho-so/[ma]/bat-tu/page.tsx` → `KetQua` → `TrangBatTu` | tham số URL; `POST /api/bat-tu`; `GET /api/bat-tu/bai` |
-| `/thu-vien`, `/xem-hop`, `/phuong-phap` | `src/app/(site)/*/page.tsx` → `SapCo` | không |
+| `/` | `src/app/page.tsx` → `TrangChu` | localStorage `hh-ho-so` |
+| `/lap-la-so?mon=` (`#sua=<mã>&…` để sửa) | `src/app/lap-la-so/page.tsx` → `LapLaSo` | localStorage `hh-ho-so`, phần `#` |
+| `/ho-so/[ma]/tu-vi#…` | `src/app/ho-so/[ma]/tu-vi/page.tsx` → `KetQua` → `TrangTuVi` | phần `#` (hoặc `?` cũ), `hh-ho-so`; `@nhatnguyet/ziwei` |
+| `/ho-so/[ma]/bat-tu#…` | `src/app/ho-so/[ma]/bat-tu/page.tsx` → `KetQua` → `TrangBatTu` | phần `#`; `POST /api/bat-tu`; `GET /api/bat-tu/bai`; sessionStorage |
+| `/vao?tiep=` | `src/app/vao/page.tsx` → `NhapMa` | `POST /api/vao` |
+| `/thu-vien`, `/xem-hop`, `/phuong-phap` | `src/app/*/page.tsx` → `SapCo` | không |
+| `/robots.txt`, `/manifest.webmanifest` | `src/app/robots.ts`, `manifest.ts` | không |
 | `POST /api/bat-tu` | `src/app/api/bat-tu/route.ts` | chạy `api/bat_tu.py` |
 | `GET /api/bat-tu/bai` | `src/app/api/bat-tu/bai/route.ts` | `src/du-lieu/bat-tu-mau.json`; ba ca qua `api/bat_tu.py` khi bật biến |
-| `/thiet-ke/*` | `src/app/(thiet-ke)/` | bản thiết kế cũ |
+| `POST /api/vao` | `src/app/api/vao/route.ts` | biến `MA_VAO_TRANG` |
 
-**Thành phần dùng chung:** bảng đầy đủ ở `docs/thiet_ke/THANH_PHAN.md`. Dùng lại được cho môn mới: `ThanhDau`, `ThanhKetQua` (truyền nút tầng của môn qua `tang`), `DaLap`, `ThemeMenu`, `HoiAI`, `SapCo`, `KetQua` (thêm nhánh môn), `LapLaSo`, chip căn cứ và ba trạng thái trong `KhungLuan.tsx`.
+**Thành phần dùng chung:** bảng đầy đủ ở `docs/thiet_ke/THANH_PHAN.md`.
 
-**Bộ biến theme:**
-- `src/styles/pa4/theme.css` (chép từ PA4, không sửa tay): tầng 1 màu gốc `--p-*`, tầng 2 vai trò theo `[data-theme]` (`--bg`, `--paper`, `--ink`…), tầng 3 thành phần `--c-*`.
-- `src/styles/ngu-hanh.css`: bảng ngũ hành, tầng gốc `--p-nh-<theme>-<hành>-<bậc>`, tầng vai trò `--nh-<hành>-{d,v,n}` theo theme.
-- `src/styles/bat-tu.css`: vai trò riêng Bát tự `--bt-nen`, `--bt-nhan`; `[data-h="<hành>"]` gán `--hd/--hv/--hn` cho mọi phần tử.
-- Thêm một màu: thêm biến gốc ở tầng 1, gán vai trò ở từng khối `[data-theme]`, rồi thêm cặp đo vào `scripts/kiem/kiem_tuong_phan.mjs`. Màu PA4 thì sửa ở `docs/thiet_ke/phuong_an/nguon/pa4_theme.css` rồi chạy `node scripts/chep_css_pa4.mjs`.
-- Thêm một theme: thêm khối `[data-theme="mới"]` ở `theme.css` (qua nguồn PA4) và `ngu-hanh.css`, thêm tên vào `THEMES` ở `src/lib/theme.ts` và `scripts/kiem/chung.mjs`.
+**Bộ biến theme:** như Việc 2 (`src/styles/pa4/theme.css` chép từ PA4; `ngu-hanh.css`; `bat-tu.css` với `--bt-nen`, `--bt-nhan`, `[data-h]`). Màu thanh trình duyệt theo theme ở `MAU_THANH` (`src/lib/theme.ts`). Thêm một màu: biến gốc, vai trò theo `[data-theme]`, cặp đo ở `scripts/kiem/kiem_tuong_phan.mjs`. Thêm một theme: khối `[data-theme]` ở `theme.css` (qua nguồn PA4) và `ngu-hanh.css`, tên ở `THEMES` và `MAU_THANH` (`theme.ts`) và `scripts/kiem/chung.mjs`.
 
-**Chữ giao diện:** chưa gom về một tệp (`03` mục 4). Chữ đang rải ở: `components/khung/*.tsx`, `components/trang-chu/TrangChu.tsx`, `components/nhap/LapLaSo.tsx`, `components/tuvi/TrangTuVi.tsx`, `lib/tuvi/luan.ts` (tab và bài mẫu Tử Vi), `components/bat-tu/*.tsx`, `lib/bat-tu/doi.ts` (`CHUONG_TAB`), `lib/bat-tu/phieu.ts` (`CUNG_VI`, `NAC`).
+**Chữ giao diện:** `src/chu/vi.ts`, chia khối: `TEN_TRANG`, `MO_TA_TRANG`, `KHUNG`, `HOI_AI`, `TRANG_CHU`, `NHAP`, `DA_LAP`, `CHIA_SE`, `UNG_DUNG`, `LOI_TRANG`, `VAO`, `KET_QUA`, `TU_VI` (kèm nhãn tab), `BAT_TU`, `LUAN`, `CHUONG_BAT_TU`, `DOC_SANG`. Không gom: bài luận mẫu Tử Vi (`lib/tuvi/luan.ts`, `components/tuvi/phan-tich.tsx`) và chữ trong bản vẽ lá số (`components/tuvi/LaSo.tsx`, từ điển sao trong `lib/tuvi/core.ts`), vì bài mẫu sẽ thay bằng bộ luận nền và bản vẽ phải khớp nguồn PA4. Tên trường của phiếu luận ("thân", "dụng"…) là dữ liệu, giữ trong mã.
 
 ## Phần 4. Luồng dữ liệu
 
 **Hồ sơ** (`src/lib/ho-so.ts`):
-- mã 12 ký tự từ `crypto.getRandomValues`, bảng 32 ký tự `a–z` bỏ `l`, `o` và `2–9` (`taoMa`); mã hợp lệ `^[a-z2-9]{8,24}$`;
-- URL: `/ho-so/<mã>/<môn>?l=duong|am&d=YYYY-MM-DD&g=nam|nu&gio=HH:MM` (hoặc `chi=` khi chỉ biết giờ chi), `nh=1` tháng nhuận, `ten=`, `noi=`;
-- localStorage `hh-ho-so` (danh sách), `hh-theme`, `hh-chat` (Hỏi AI), `hh-moc:<mã>` (mốc tình cảm). Mọi lần đọc ghi bọc try/catch; hỏng hoặc bị chặn thì coi như trống, trang vẫn chạy theo URL.
+- mã 12 ký tự từ `crypto.getRandomValues`, bảng 32 ký tự `a–z` bỏ `l`, `o` và `2–9`; mã hợp lệ `^[a-z2-9]{8,24}$`;
+- đường dẫn: `/ho-so/<mã>/<môn>#l=duong|am&d=YYYY-MM-DD&g=nam|nu&gio=HH:MM` (hoặc `chi=`), `nh=1` tháng nhuận, `mien=bac|nam`, `tz=<độ lệch>`, `mg=<múi giờ IANA>`, `nx=<năm xem>`; trạng thái đang đọc `c`, `t`, `tg`, `dv`, `ln`, `lt`, `cung` (B3). `ten`, `noi` chỉ có khi người dùng chọn "Kèm tên" lúc chia sẻ;
+- đường dẫn cũ dạng `?…` vẫn đọc được, đổi sang `#` bằng `history.replaceState`;
+- localStorage `hh-ho-so` (tối đa 500 hồ sơ), `hh-theme`, `hh-chat`, `hh-moc:<mã>`; sessionStorage `hh-bt:<băm>` (kết quả bộ tính). Mọi lần đọc ghi bọc try/catch; bị chặn thì giao diện báo và trang vẫn chạy theo đường dẫn. Xuất, nhập tệp: `xuatDanhSach`, `nhapDanhSach` (gộp, trùng mã giữ bản `sua` mới hơn).
 
-**Tử Vi:** `@nhatnguyet/ziwei` 0.4.0 và `@nhatnguyet/am-lich` 0.4.0 → `src/lib/tuvi/core.ts` (`lap`, `van`…) → `hinh.ts` (đo và vẽ đường, Tuần Triệt) → `components/tuvi/LaSo.tsx`, `TrangTuVi.tsx`. Bài luận Tử Vi là bản mẫu ghép từ tính chất sao (`luan.ts`).
+**Năm xem:** Tử Vi `namXemTuVi()` (năm âm lịch của hôm nay); Bát tự gửi `hom_nay` cho Python, `chon_nam_xem` chạy bộ tính rồi lùi một năm nếu hôm nay trước lưu niên đầu (Lập Xuân). Trang ghi `nx` lên đường dẫn.
+
+**Tử Vi:** `@nhatnguyet/ziwei` 0.4.0, `@nhatnguyet/am-lich` 0.4.0 → `lib/tuvi/core.ts` → `hinh.ts` → `LaSo.tsx`, `TrangTuVi.tsx`. Giờ đồng hồ dùng nguyên (không đổi múi giờ). Bài luận là bản mẫu (`luan.ts`).
 
 **Bát tự:**
-- hàm Python `web/api/bat_tu.py`: máy nhà, route `POST /api/bat-tu` chạy `python -X utf8 api/bat_tu.py` (đường dẫn tương đối, nên máy chủ phải chạy trong `web/`), gửi hồ sơ qua stdin, nhận JSON ở stdout. Trên Vercel, lớp `handler` nhận POST cùng thân JSON (chưa chạy thử);
-- vào: `{lich, d, gio, gt, nhuan, nam_xem?, nen?}`; ra: `{phieu, phieu_may, phien_ban}` dạng chuỗi nguyên văn;
-- kiểm khớp: `scripts/bat-tu/kiem_khop.mjs` so qua web với chạy thẳng `bazi_calc.py` và `phieu_may.py`: 4/4 ca trùng từng byte (lá số giả và ba ca).
+- máy nhà: `POST /api/bat-tu` (thân tối đa 2 KB) → `chay-py.ts` chạy `python -X utf8 api/bat_tu.py` trong thư mục gốc `web/`, hạn chờ 30 giây → JSON;
+- vào: `{lich, d, gio, gt, nhuan, mien?, tz?, nam_xem? | hom_nay?}`; ra: `{phieu, phieu_may, nam_xem, phien_ban: {goi, sha256, calc, may, nguon}}`; lỗi nhập: mã thoát 2, câu cho người đọc, HTTP 400; lỗi bộ tính: mã 1, HTTP 500, câu chung; quá hạn 504;
+- `mien` gửi thành `--mien`, `tz` thành `--tz` của `bazi_calc.py` (múi giờ lịch sử Việt Nam do bộ tính tra);
+- trang lưu kết quả trong sessionStorage theo băm (hồ sơ, năm xem, phiên bản bộ tính);
+- kiểm khớp: `scripts/bat-tu/kiem_khop.mjs`, 4/4 ca trùng từng byte.
 
-**Bài R12:** `src/lib/bat-tu/doi.ts`, `doiPhieuLuan` và `doiBaiLuan`. Ví dụ rút gọn từ lá số giả:
-```json
-{"nen": {"cách": "LK-3", "lấy theo": "thấu", "dụng": "Hỏa", "hỉ": "Mộc, Thủy", "kỵ": "Kim, Thổ"},
- "chanDung": [{"ma": "P2", "net": "Làm việc tốt nhất khi có người đặt chuẩn cao và có hạn chót", "khongPhai": "người cần được để yên mới làm được", "tu": "C3, NC"}],
- "chuong": [{"so": 1, "khongDu": [], "k": [{"ma": "K1.1", "muc": "Riêng", "loi": "Bạn quyết nhanh…", "canCu": "C3; Canh ngày gặp Đinh trong Ngọ", "doChac": "nói thẳng"}]}],
- "nam": [{"nam": 2026, "chuDe": "năm Hỏa mạnh…", "cuaSo": [{"tu": "05/05", "den": "05/06", "y": "Tỵ tháng thêm Hỏa…"}], "viecNenLam": "…"}],
- "thieu": ["Kết luận chưa có trường lý giải \"ly:\"…"]}
-```
-Trường còn thiếu: `ly:` của kết luận; mối nối đoạn bài → kết luận; khối "Bộ máy lá số".
+**Bài R12, căn cứ → chữ, hợp đồng API "đang luận":** như Việc 2 (xem `VIEC2_BAO_CAO.md`, Giai đoạn 4, 5). `GET /api/bat-tu/bai?ma=` trả `trang_thai` `xong` | `dang` (kèm `tien_do`, chương đã xong) | `chua` | `loi`.
 
-**Căn cứ → chữ:** `src/lib/bat-tu/can-cu.ts` tách trường "căn cứ" theo dấu `;`, tra cơ chế C# qua lời kỹ thuật, NC → nhật chủ, quan hệ → đường nối, tên chữ (kèm trụ nếu có) → ô `nam-can`, `ngay-chi`, `gio-tang-1`… Tra được 367/554 chip (66%).
+**Trạng thái `chua`** ("Phần luận tự động chưa nối. Trang đang hiện lá số và các phép tính."): **phải bỏ khi có bài nền Bát tự** (WP8): hồ sơ nào cũng có bài nền ngay, API không còn trả `chua` cho hồ sơ lập từ trang nhập.
 
-**Hợp đồng API "đang luận":** chép ở mục "Hợp đồng API" của `docs/thiet_ke/VIEC2_BAO_CAO.md` (Giai đoạn 5), có ví dụ. Tóm tắt: `GET /api/bat-tu/bai?ma=` trả `trang_thai` là `xong` | `dang` (kèm `tien_do` và các chương đã xong) | `chua` | `loi` (kèm `loi`).
-
-**Chỗ cắm gói dữ liệu luận** (`04` mục 8): chưa có. Đề xuất:
-- đặt gói ở `web/src/du-lieu/goi-luan/` (hoặc nạp qua route `GET /api/luan/goi`), bộ khớp, chọn, ghép viết ở `web/src/lib/luan/` (thuần TypeScript, chạy được cả trình duyệt và script kiểm như `doi.ts`);
-- đầu ra của bộ ghép đổi sang đúng hai kiểu `PhieuLuan` và `BaiLuan` của `doi.ts`, rồi trả qua `GET /api/bat-tu/bai` với `nguon: "nen"`. `KhungLuan` không phải sửa;
-- ô căn cứ đọc thêm trường mới (ví dụ mã ý luận, nguồn sách) nếu gói có: thêm vào `KetLuan.truong` và hiện trong `OCanCu`.
+**Chỗ cắm gói dữ liệu luận** (`04` mục 8): chưa có. Đề xuất như Việc 2: gói ở `web/src/du-lieu/goi-luan/` hoặc `GET /api/luan/goi`; bộ ghép ở `web/src/lib/luan/`; đầu ra đổi sang `PhieuLuan`, `BaiLuan` của `doi.ts`, trả qua `GET /api/bat-tu/bai` với `nguon: "nen"`.
 
 ## Phần 5. Kiểm tra
 
-Cần bản dựng chạy ở cổng 3100 (`npx next build`, rồi `npx next start -p 3100`).
+Cần bản dựng chạy ở cổng 3100 (`npm run build`, rồi `npx next start -p 3100`). Mọi bộ kiểm giao diện chạy được bằng WebKit với `TRINH_DUYET=webkit`. Chạy lần lượt, không chạy song song với bộ ảnh: máy bận làm các phép so điểm ảnh và chờ dễ sai.
 
-| Phép kiểm | Lệnh | Kiểm gì | Ngưỡng | Lần chạy cuối |
-|---|---|---|---|---|
-| Kiểm khớp bộ tính | `BAT_TU_CA_MAU=1 node scripts/bat-tu/kiem_khop.mjs` | phieu.json, phieu_may.json qua web so với chạy thẳng script | trùng từng byte | 4/4 ca, 5 s |
-| Bộ đổi bài luận | `node scripts/bat-tu/kiem_doi.mjs` | đổi phiếu luận và bài của ba ca | số cơ chế, chân dung, kết luận khớp `BAO_CAO.md` của gói | 3/3 ca, 1 s |
-| Căn cứ → chữ | `node scripts/bat-tu/kiem_can_cu.mjs` | tỉ lệ chip tra được ô | ghi số, không có ngưỡng | 367/554 (66%), dưới 1 s |
-| Tương phản | `node scripts/kiem/kiem_tuong_phan.mjs dong` | 87 cặp biến mỗi theme (có bảng ngũ hành) và chữ thật trên nền thật ở 19 trang/trạng thái × 3 theme | chữ 4,5:1 (lớn 3:1), nét 3:1 | đạt hết, 100 s |
-| Trợ năng | `node scripts/kiem/kiem_tro_nang.mjs` | vùng chạm 44 px (390), tên nút, nhãn ô nhập, alt ảnh, phóng 200% | 0 chỗ sai | đạt hết, 32 s |
-| Tương tác Bát tự | `node scripts/kiem/kiem_tuong_tac_bat_tu.mjs` | hai chiều, Esc, ⤢, ⤓ PNG, bàn phím, mốc tình cảm, đang luận, lỗi, điện thoại | mọi mục đạt | 55/55, 25 s |
-| Tương tác Tử Vi và khung chung | `node scripts/kiem/kiem_tuong_tac_tu_vi.mjs` | chọn cung, Esc, ⤢, tải, trang chủ, trang nhập, theme | mọi mục đạt | 45/45, 20 s |
-| Đường nối | `node scripts/kiem/kiem_duong_noi.mjs` | 5 lá số giả × 7 khổ × 3 theme: nhãn không đè, chân không chồng, nhãn trong bàn, nét 3:1 | 0 ca sai | 105/105, 229 s |
-| Ô cung và Tuần/Triệt Tử Vi | `node scripts/kiem/kiem_la_so_tu_vi.mjs` | chữ không tràn ô (7 lá số × 5 khổ × 3 theme), nhãn Tuần/Triệt | 0 chỗ sai | đạt hết, 209 s |
-| So điểm ảnh Tử Vi | `node scripts/kiem/so_tu_vi.mjs` | khung lá số so với PA4, 18 ca | chỉ khác do làm tròn | 15/18 trùng; 3 ca lệch ở Tối (nét chữ "l" lẻ điểm ảnh con, nét đứt ở 390), đã giải thích ở báo cáo giai đoạn 3, 70 s |
-| Bộ ảnh | `node scripts/kiem/chup.mjs ../docs/thiet_ke/viec2_anh/bo 2048,1440,390 sang,am,toi <trạng thái>` | chụp và báo tràn ngang, lỗi console | không tràn, không lỗi | 90 ảnh, không lỗi, khoảng 4 phút |
+Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng của nhánh `viec2b`. Cột "Việc 2" là số lần chạy cuối Việc 2 để so.
 
-**Ảnh chuẩn so điểm ảnh:** `so_tu_vi.mjs` dựng ảnh từ `docs/thiet_ke/phuong_an/pa4_kieu_ouranic.html` mỗi lần chạy và so với trang Next.js; ảnh lệch ghi vào `docs/thiet_ke/viec2_anh/so_tu_vi/`. Không có ảnh chuẩn cố định để cập nhật: đổi giao diện Tử Vi có chủ đích thì phép so này sẽ lệch, khi đó ghi lý do vào báo cáo hoặc sửa nguồn PA4 cho khớp.
+| Phép kiểm | Lệnh | Kiểm gì | Ngưỡng | Việc 2 | Việc 2b |
+|---|---|---|---|---|---|
+| Lint, kiểu | `npx eslint .`, `npx tsc --noEmit -p .` | | 0 lỗi, 0 cảnh báo | đạt | đạt, 21 s và 6 s |
+| Hậu trường | `node scripts/kiem/kiem_hau_truong.mjs [nhóm]` | A1–A7, B1–B9 của `YEU_CAU_HAU_TRUONG.md`, trợ năng (lối bỏ qua, đọc tên chữ căn cứ), mã vào trang (máy chủ riêng ở cổng 3102, mã sinh ngẫu nhiên), bản chép bộ tính | mọi mục đạt | chưa có | 109/109, 100 s |
+| Kiểm khớp bộ tính | `BAT_TU_CA_MAU=1 node scripts/bat-tu/kiem_khop.mjs` (máy chủ chạy không có biến này thì chỉ chạy lá số giả) | phieu.json, phieu_may.json qua web so với chạy thẳng script | trùng từng byte | 4/4, 5 s | 4/4, 6 s |
+| Bộ đổi bài luận | `node scripts/bat-tu/kiem_doi.mjs` | đổi phiếu luận và bài của ba ca | khớp `BAO_CAO.md` của gói | 3/3 | 3/3, dưới 1 s |
+| Căn cứ → chữ | `node scripts/bat-tu/kiem_can_cu.mjs` | tỉ lệ chip tra được ô | ghi số | 367/554 (66%) | 367/554 (66%) |
+| Tương phản | `node scripts/kiem/kiem_tuong_phan.mjs dong` | 87 cặp biến mỗi theme và chữ thật trên nền thật, 19 trang/trạng thái × 3 theme | chữ 4,5:1 (lớn 3:1), nét 3:1 | đạt hết | đạt hết, 102 s |
+| Trợ năng | `node scripts/kiem/kiem_tro_nang.mjs` | vùng chạm 44 px, tên nút, nhãn ô nhập, alt ảnh ở khổ 390; **mới:** không tràn ngang ở khổ 390, thêm trang 404 và trang nhập mã; phóng 200% | 0 chỗ sai | đạt hết | đạt hết, 37 s |
+| Trợ năng, WebKit | `TRINH_DUYET=webkit node scripts/kiem/kiem_tro_nang.mjs` | như trên | 0 chỗ sai | chưa có | đạt hết, 49 s |
+| Tương tác Bát tự | `node scripts/kiem/kiem_tuong_tac_bat_tu.mjs` | hai chiều, Esc, ⤢, ⤓ PNG, bàn phím, mốc tình cảm, đang luận, lỗi, điện thoại | mọi mục đạt | 55/55 | 55/55, 24 s; WebKit 55/55, 35 s |
+| Tương tác Tử Vi và khung chung | `node scripts/kiem/kiem_tuong_tac_tu_vi.mjs` | chọn cung, Esc, ⤢, tải, trang chủ, trang nhập (để trống, chọn đủ), theme | mọi mục đạt | 45/45 | 45/45, 22 s; WebKit 45/45, 32 s |
+| Đường nối | `node scripts/kiem/kiem_duong_noi.mjs` | 5 lá số giả × 7 khổ × 3 theme | 0 ca sai | 105/105 | 105/105, 237 s |
+| Ô cung và Tuần/Triệt Tử Vi | `node scripts/kiem/kiem_la_so_tu_vi.mjs` | chữ không tràn ô, nhãn Tuần/Triệt | 0 chỗ sai | đạt hết | đạt hết, 214 s |
+| So điểm ảnh Tử Vi | `node scripts/kiem/so_tu_vi.mjs` | khung lá số so với PA4, 18 ca | chỉ khác do làm tròn | 15/18 trùng, 3 ca Tối đã giải thích | 13/18 trùng, 72 s. Ba ca Tối như Việc 2; hai ca 390 chọn Mệnh (Ấm, Tối) vượt ngưỡng 0,5% điểm ảnh vì những khối lệch 1–8/255, không phải lỗi trang (`VIEC2B_BAO_CAO.md`, Giai đoạn 6) |
+| Bộ ảnh Việc 2b | `node scripts/kiem/chup_2b.mjs ../docs/thiet_ke/viec2b_anh` | 11 trạng thái × 1440, 390 × 3 theme, cộng ảnh hai phương án biểu tượng; báo tràn ngang, lỗi console | không tràn, không lỗi | chưa có | 66 ảnh và ảnh biểu tượng, không tràn, không lỗi (sau khi sửa thanh đầu ở 390), khoảng 3 phút |
+| Bộ ảnh Việc 2 | `node scripts/kiem/chup.mjs <thư mục> [khổ] [theme] [trạng thái]` | bộ ảnh của Việc 2 | không tràn, không lỗi | 90 ảnh, không lỗi | không chạy lại (bộ Việc 2b thay) |
 
-**Bộ ảnh báo cáo:** `node scripts/kiem/chup.mjs <thư mục> [khổ,...] [theme,...] [trạng thái,...]`; kèm báo tràn ngang và lỗi console.
+Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việc 2b không phép kiểm nào tụt.
 
-**Phải xem bằng mắt:** thẩm mỹ của đường nối ở lá số dày (chạy `kiem_duong_noi.mjs` chỉ bảo đảm không chồng); trang in (⤓ "Bài luận"), mở hộp thoại in của trình duyệt; đọc bằng trình đọc màn hình (NVDA, VoiceOver) chưa thử.
+**Ảnh chuẩn so điểm ảnh:** `so_tu_vi.mjs` dựng ảnh từ `docs/thiet_ke/phuong_an/pa4_kieu_ouranic.html` mỗi lần chạy, so với trang Next.js, ảnh lệch ghi vào `docs/thiet_ke/viec2_anh/so_tu_vi/`. Chỉ so khung lá số; hàng tab Tử Vi (đổi nhãn ở Việc 2b) nằm ngoài khung nên không làm lệch. Đổi giao diện Tử Vi có chủ đích thì sửa nguồn PA4 cho khớp.
+
+**Bộ ảnh:** `scripts/kiem/chup.mjs` (bộ Việc 2) và `scripts/kiem/chup_2b.mjs` (bộ Việc 2b); kèm báo tràn ngang và lỗi console.
+
+**Phải xem bằng mắt hoặc làm tay:** thẩm mỹ đường nối ở lá số dày; hộp thoại in; trình đọc màn hình (NVDA, VoiceOver) chưa thử; Zalo, Messenger, Safari trên điện thoại thật theo `docs/thiet_ke/KIEM_TAY_TRINH_DUYET.md`; ảnh ô can chi Windows so với Linux (B1) chưa so.
 
 ## Phần 6. Next.js 16 và thư viện
 
-**Điểm khác mà mã dựa vào** (đã đọc trong `node_modules/next/dist/docs/`: app router, route groups, `cacheComponents`, dynamic APIs; chi tiết ở mục "Giai đoạn 1" của báo cáo):
-- nhiều layout gốc qua route group `(site)` và `(thiet-ke)`, mỗi nhóm có `<html>` riêng;
-- `cacheComponents: true`: mọi chỗ đọc dữ liệu động (searchParams, params) phải nằm trong `<Suspense>`; trang chỉ dựng ở trình duyệt dùng `use(browser(...))` của React 19.3 trong Suspense (`KetQua.tsx`);
-- `searchParams` là Promise, đọc trong thành phần server bọc Suspense (`lap-la-so/page.tsx`);
-- ESLint 9 với luật React Compiler: không tạo thành phần trong lúc vẽ, không `setState` đồng bộ trong effect, không gọi `Date.now()` hay đọc ref khi vẽ;
-- Tailwind 4 nạp qua `@tailwindcss/turbopack`, nhưng trang website không dùng lớp Tailwind; kiểu nằm trong `src/styles/`.
+**Điểm khác mà mã dựa vào** (đọc trong `node_modules/next/dist/docs/`: app router, `cacheComponents`, dynamic APIs, `not-found`, `error`, `proxy`):
+- một layout gốc `src/app/layout.tsx` (Việc 2 có hai nhóm `(site)`, `(thiet-ke)`; sau khi xóa `/thiet-ke/*` chỉ còn một, nên `not-found.tsx` ở gốc bắt được mọi đường không có);
+- `cacheComponents: true`: chỗ đọc dữ liệu động nằm trong `<Suspense>`; trang chỉ dựng ở trình duyệt dùng `use(browser(...))` (`KetQua.tsx`); không được đọc đồng hồ (`Date.now()`) khi dựng sẵn, nên năm hiện tại đọc qua `useSyncExternalStore` (`useNamHienTai`);
+- `error.tsx` nhận `retry` (ổn định từ 16.3), `global-error.tsx` tự có `<html>`, `<body>` và tự nạp CSS;
+- middleware đổi tên thành **proxy** (`src/proxy.ts`, hàm `proxy`, `config.matcher` là hằng);
+- ESLint 9 với luật React Compiler (không `setState` đồng bộ trong effect, không đọc ref hay gọi hàm không thuần khi vẽ);
+- Tailwind 4 qua `@tailwindcss/turbopack`, trang website không dùng lớp Tailwind.
 
 **Bẫy đã gặp:**
-- `spawn` với tham số tính động làm Turbopack dò cả dự án (cảnh báo "Dynamic filesystem access"). Cách chạy: lệnh và tham số là hằng (`chay-py.ts`).
-- Đọc `location` trong effect của trang nhập vướng luật `setState` trong effect; chuyển sang đọc `searchParams` ở server rồi truyền prop.
-- Đặt test hook trước khi khai báo hàm nó dùng làm dựng hỏng ("used before declaration").
-- Hàm tiện ích dùng ref (`rc.current`) truyền qua nhiều tầng callback bị React Compiler báo "Cannot access refs during render"; đổi sang `document.getElementById`.
-- Kiểu `.next` cũ sau khi đổi cấu trúc thư mục làm `tsc` báo lỗi giả; sau `npm ci`, bộ nhớ đệm Turbopack trong `.next` làm dựng hỏng ("Cannot find module '@tailwindcss/turbopack'"). Cách chữa cho cả hai: xóa `.next` rồi dựng lại.
-- `npm ci` khi `next dev` của thư mục này còn chạy thì hỏng giữa chừng vì Windows khóa `lightningcss.win32-x64-msvc.node` (EPERM), để lại `node_modules` dở dang. Dừng máy chủ rồi chạy lại.
-- PowerShell: `[ma]` trong đường dẫn là ký tự đại diện, dùng `-LiteralPath`.
-- Mã hồ sơ có chữ số `0` hoặc `1` bị từ chối (bảng mã bỏ hai chữ số này); lá số giả Bát tự từng mang mã sai.
-- Dựng lại (`next build`) khi `next start` đang chạy làm máy chủ cũ thoát: dừng máy chủ, dựng, rồi chạy lại.
+- `spawn` với tham số tính động làm Turbopack dò cả dự án ("Dynamic filesystem access"). Cách chạy: tham số là hằng hoặc tên tệp từ biến môi trường, đánh dấu `/* turbopackIgnore: true */` ở lệnh (`chay-py.ts`).
+- `global-error.tsx` nạp thiếu một tệp CSS làm Next xếp lại thứ tự CSS chung: luật điện thoại trong `trang.css` bị luật gốc trong `o.css` đè (thấy ở WebKit). Nó phải nạp đúng các tệp và đúng thứ tự như `layout.tsx`.
+- Next 16 theo dõi `history.replaceState` và vẽ lại; đối tượng hồ sơ phải ổn định theo khóa (thông tin sinh), nếu không mỗi lần ghi chỗ đang đọc vào `#` lại tính lại lá số hoặc gọi lại bộ tính (`KetQua.tsx`, `khoaSinh` trong `TrangBatTu.tsx`).
+- `Date.now()` trong thành phần trang dựng sẵn làm dựng hỏng ("unstable value Date.now()").
+- Kiểu `.next` cũ sau khi đổi cấu trúc thư mục, và bộ nhớ đệm Turbopack sau `npm ci`: xóa `.next` rồi dựng lại.
+- `npm ci` khi máy chủ còn chạy: Windows khóa `lightningcss.win32-x64-msvc.node` (EPERM). Dừng máy chủ trước.
+- Mã hồ sơ có chữ số `0`, `1` bị từ chối (bảng mã bỏ hai chữ số này); mã thử trong bộ kiểm cũng phải theo luật này.
+- Dựng lại khi `next start` đang chạy làm máy chủ cũ thoát: dừng, dựng, chạy lại.
+- Tệp trong kho có thể bị git đổi xuống dòng sang CRLF; script sửa tệp phải chịu được cả `\r\n`.
 
-**Phiên bản khóa:** `next` 16.4.6, `react`/`react-dom` 19.3.0, `eslint-config-next` 16.4.6, `tailwindcss` và `@tailwindcss/turbopack` 4.3.3, `@nhatnguyet/ziwei` 0.4.0, `@nhatnguyet/am-lich` 0.4.0. Không nâng `next`, `react` và hai gói `@nhatnguyet` mà không chạy lại toàn bộ Phần 5: Tử Vi so điểm ảnh với PA4, lá số đổi theo thư viện.
+**Phiên bản khóa:** `next` 16.4.6, `react`/`react-dom` 19.3.0, `eslint-config-next` 16.4.6, `tailwindcss` và `@tailwindcss/turbopack` 4.3.3, `@nhatnguyet/ziwei` 0.4.0, `@nhatnguyet/am-lich` 0.4.0, `playwright` 1.62.1. Không nâng `next`, `react`, hai gói `@nhatnguyet` mà không chạy lại toàn bộ Phần 5.
 
 ## Phần 7. Quyết định kỹ thuật
 
-- **Chuyển PA4 sang React:** CSS PA4 chép nguyên bằng script (`chep_css_pa4.mjs`), không viết lại; logic `core.js`, `pa4_o.js`, `pa4_luan.js` chuyển thành `lib/tuvi/*.ts` giữ tên hàm. Nhờ vậy so điểm ảnh được với PA4. Bỏ cách viết lại bằng Tailwind vì sẽ lệch PA4.
-- **Đường nối dây ngoặc:** tách phần xếp (`ve-duong.ts`, thuần tính toán) khỏi phần vẽ. Mỗi quan hệ một làn riêng nên nhãn ở hai làn khác nhau không thể chồng; khe chân theo vai trò (đường đi trái, giữa, phải) và độ xa của làn; nét nền 7 px tạo khe ở chỗ cắt. Bỏ đường cong và làn có chấm (người dùng đã loại).
-- **Container query:** khay là container `khay`, khung luận là container `luan`; cỡ ô, chữ, cách xếp tàng can, số cột thước vận theo bề ngang khay, lề căn cứ theo bề ngang khung luận. Bỏ media query theo màn vì khay đổi bề ngang khi ⤢ hay khi xếp chồng.
-- **Gọi Python:** giữ một nguồn bộ tính, chạy script đúng như chạy tay rồi trả nguyên văn tệp. Bỏ viết lại bằng TypeScript (yêu cầu cấm) và bỏ chạy Python trong trình duyệt (Pyodide nặng, không kiểm khớp từng byte được).
-- **Lưu hồ sơ:** URL mang đủ ngày giờ sinh để gửi được đường dẫn; localStorage chỉ là danh sách tiện tay. Chưa có cơ sở dữ liệu.
-- **Ba theme:** `data-theme` trên `<html>`, đặt bằng script chèn đầu `<head>` trước lần vẽ đầu (không nháy). Mọi màu qua biến; bảng ngũ hành có ba bậc mỗi theme, đo bằng `kiem_tuong_phan.mjs`.
+- **Chuyển PA4 sang React:** CSS chép nguyên bằng script, logic giữ tên hàm. So điểm ảnh được với PA4.
+- **Đường nối dây ngoặc:** phần xếp thuần tính toán (`ve-duong.ts`) tách khỏi phần vẽ; mỗi quan hệ một làn; khe chân theo vai trò và độ xa làn; nét nền tạo khe ở chỗ cắt.
+- **Container query:** khay là container `khay`, khung luận là container `luan`.
+- **Gọi Python:** một nguồn bộ tính; chạy script như chạy tay. Bản triển khai mang theo bản chép đã kiểm SHA-256 (`chep_bo_tinh.mjs`), không viết lại.
+- **Thông tin sinh ở phần `#`:** trang kết quả dựng hoàn toàn ở trình duyệt nên máy chủ không cần thông tin sinh; phần `#` không vào nhật ký máy chủ và máy làm ô xem trước. Chỉ `POST /api/bat-tu` mang ngày giờ trong thân yêu cầu.
+- **Năm xem do bộ tính quyết:** trang không tự tính Lập Xuân hay Tết, để không lệch với bộ tính.
+- **Lưu hồ sơ:** đường dẫn mang đủ thông tin sinh; localStorage là danh sách tiện tay, có xuất, nhập tệp.
+- **Mã vào trang:** cookie chứa băm SHA-256 của mã (kèm chuỗi riêng), không chứa mã; so ở `proxy.ts` theo thời gian không đổi.
+- **Ba theme:** `data-theme` đặt trước lần vẽ đầu, kèm `theme-color`.
 
 ## Phần 8. Lệch yêu cầu, nợ kỹ thuật, lỗi đã biết
 
 | Mục | Mô tả | Mức | Cách sửa đề xuất | Tệp |
 |---|---|---|---|---|
-| Ô căn cứ theo đoạn | Ô căn cứ ở cuối chương, không theo đoạn; rê đoạn văn chưa làm sáng chữ | để sau | khi phiếu có mối nối đoạn → K, đặt `OCanCu` cạnh đoạn | `KhungLuan.tsx` (`Chuong`) |
-| Nhãn độ chắc | hiện nhãn R12, không phải ba nhãn của yêu cầu | để sau | chờ dự án Bát Tự chốt nhãn | `KhungLuan.tsx` (`OCanCu`) |
-| Vùng chạm nhãn đường nối | 28–32 px, dưới 44 px | để sau | có lối khác qua thẻ chữ; nếu cần, giãn làn trên thiết bị cảm ứng | `bat-tu.css`, `BanTuTru.tsx` |
-| Dữ liệu giả lập | `&gia=dang`, `&gia=loi` trong route bài luận; bài mẫu viết tay | nên sửa ở Việc 3 | thay bằng đường ống thật, giữ đúng hợp đồng API | `src/app/api/bat-tu/bai/route.ts`, `src/du-lieu/bat-tu-mau/` |
-| Hàm Python trên Vercel | chưa chạy thử; `engine/` nằm ngoài `web/` | chặn khi triển khai | xem "Cần người dùng quyết" của báo cáo | `api/bat_tu.py` |
-| Đường dẫn tương đối của Python | `chay-py.ts` gọi `api/bat_tu.py` theo thư mục làm việc | nên sửa | dùng `process.cwd()` cố định hoặc biến môi trường | `src/lib/bat-tu/chay-py.ts` |
-| Chữ giao diện rải rác | chưa gom về một tệp | nên sửa (WP3) | gom vào `src/chu/vi.ts` | Phần 3 |
-| `KhayLaSo`, `TabChuong` chưa tách | khay và tab viết thẳng trong trang môn | để sau | tách khi làm môn thứ ba | `TrangTuVi.tsx`, `TrangBatTu.tsx` |
-| Tầng thời gian Bát tự | chưa vẽ trụ vận cạnh tứ trụ | để sau | thêm cột vận vào `BanTuTru` | `BanTuTru.tsx` |
-| In bài | dựa vào hộp thoại in của trình duyệt, chưa có PDF thật | để sau | việc 5 ở Phần 10 | `TrangBatTu.tsx` (`Xuat`) |
-| Trang `/thiet-ke/*` | mã cũ, còn chữ tiếng Anh trong chú thích | để sau | hỏi người dùng xóa hay giữ | `src/app/(thiet-ke)/` |
-| Trình đọc màn hình | chưa thử bằng NVDA, VoiceOver | nên sửa | thử tay trước khi công khai | |
+| Trạng thái "chưa có bài" | phải bỏ khi có bài nền Bát tự | nên sửa ở WP8 | API không trả `chua` cho hồ sơ lập từ trang nhập; bỏ `ChuaCo` | `KhungLuan.tsx`, `api/bat-tu/bai/route.ts` |
+| Ô căn cứ theo đoạn | ở cuối chương, không theo đoạn | để sau | khi phiếu nối đoạn → K | `KhungLuan.tsx` |
+| Nhãn độ chắc | nhãn R12, không phải ba nhãn của yêu cầu | để sau | chờ dự án Bát Tự | `KhungLuan.tsx` |
+| Vùng chạm nhãn đường nối | 28–32 px (người dùng chốt giữ, D10) | đã chốt | giữ | `bat-tu.css` |
+| Dữ liệu giả lập | `?gia=dang`, `?gia=loi`, `?gia=nem` (ném lỗi để kiểm trang lỗi); bài mẫu viết tay | nên sửa ở Việc 3 | thay bằng đường ống thật | `api/bat-tu/bai/route.ts`, `KetQua.tsx`, `du-lieu/bat-tu-mau/` |
+| Hàm Python trên Vercel | chưa chạy thử | chặn khi triển khai | Phần 10 | `api/bat_tu.py` |
+| Can trụ giờ 23:00–23:59 | Bát tự lấy can theo ngày hôm sau (Nhâm Tý), ô giữa lá số Tử Vi ghi Canh Tý; ngày giống nhau | chờ người dùng (D12) | thống nhất một cách nếu người dùng chọn | `lib/tuvi/core.ts`, bộ tính |
+| Chữ chưa gom | bài mẫu Tử Vi, chữ bản vẽ PA4 | đã chốt có lý do | gom khi thay bằng bộ luận nền | Phần 3 |
+| `KhayLaSo`, `TabChuong` chưa tách | viết thẳng trong trang môn | để sau | tách khi làm môn thứ ba | `TrangTuVi.tsx`, `TrangBatTu.tsx` |
+| Trụ vận cạnh tứ trụ | chưa có | để sau | thêm cột vận | `BanTuTru.tsx` |
+| In bài | qua hộp thoại in của trình duyệt | Giai đoạn 8 của Việc 2b | | `Xuat` trong hai trang |
+| Trình đọc màn hình, điện thoại thật | chưa thử | nên sửa | thử tay | |
 
-Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: hai chỗ "giả lập" (route bài luận và chú thích đầu `TrangBatTu.tsx`, đều là dữ liệu giả lập đã ghi ở bảng trên); ba chỗ "mockup" trong chú thích của `/thiet-ke/d` (mã cũ). Không có `TODO`, `FIXME`. Dựng và lint không còn cảnh báo.
+Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài luận, chú thích đầu `TrangBatTu.tsx` và `KetQua.tsx` (đều đã ghi ở bảng). Không có `TODO`, `FIXME`, `mock`. Dựng và lint không còn cảnh báo.
 
 ## Phần 9. Riêng tư và an toàn trong mã
 
-- **Chạm tới hồ sơ:** `lib/ho-so.ts` (URL, localStorage), `KetQua.tsx`, `LapLaSo.tsx`, `DaLap.tsx`, `TrangBatTu.tsx` (gửi ngày giờ sinh tới `POST /api/bat-tu` của chính trang), `KhungLuan.tsx` (mốc tình cảm trong localStorage).
-- **Ba ca người thật:** chỉ đọc trong `api/bat_tu.py` (`doc_bai`), từ `goi_bat_tu/3_ca_mau_R12.0/` ngoài thư mục `web/`, khi `BAT_TU_CA_MAU=1`. Mặc định tắt. Bằng chứng không lọt vào bản dựng: sau `npx next build`, tìm trong `web/.next` câu đầu phần tóm tắt bài luận của từng ca, chuỗi `3_ca_mau` và mã hồ sơ cố định của ba ca: **0 tệp** cho mỗi chuỗi; đối chứng, câu của bài mẫu lá số giả có ở 2 tệp. Lệnh (chạy ở gốc kho, không in nội dung ca):
-  ```bash
-  for c in ca1 ca2 ca3; do f=$(awk '/^## Tóm tắt/{x=1;next} x&&NF{print;exit}' goi_bat_tu/3_ca_mau_R12.0/$c/bai_luan.md | cut -c1-40); echo "$c: $(grep -rlF "$f" web/.next | wc -l)"; done
-  grep -rl 3_ca_mau web/.next | wc -l
-  ```
-- **Dịch vụ ngoài lúc chạy:** không. Phông tự chứa (`@fontsource`), không gọi Google Fonts, không đo lượt xem.
-- **`.gitignore`:** `web/.gitignore` chặn `node_modules`, `.next`, `out`, `build`, `.env*`, `.vercel`, `*.pem`, `*.tsbuildinfo`; `.gitignore` gốc chặn thêm `next-env.d.ts`. Kho GitHub để riêng tư.
+- **Chạm tới hồ sơ:** `lib/ho-so.ts`, `KetQua.tsx`, `LapLaSo.tsx`, `DaLap.tsx`, `ChiaSe.tsx`, `TrangBatTu.tsx` (gửi ngày giờ tới `POST /api/bat-tu`, lưu kết quả trong sessionStorage), `KhungLuan.tsx` (mốc tình cảm).
+- **Thông tin sinh không lên máy chủ qua đường dẫn:** kiểm `kiem_hau_truong.mjs a2`. Nhật ký máy chủ không ghi thân yêu cầu; nhật ký của Python thay ngày giờ bằng `<…>`.
+- **Ba ca người thật:** chỉ đọc trong `api/bat_tu.py` (`doc_bai`) từ `goi_bat_tu/3_ca_mau_R12.0/` khi `BAT_TU_CA_MAU=1`. `chep_bo_tinh.mjs` chỉ chép `engine/bat_tu`. Kiểm sau `npm run build` (28/11): tìm tên thư mục `3_ca_mau`, một đoạn bài luận của mỗi ca và ngày sinh của ba ca (hai cách viết) trong `web/.next` và `web/bo-tinh`.
+  - `.next`: không thấy gì (0 tệp với mọi mẫu).
+  - `bo-tinh` (bản chép bộ tính, chỉ chạy phía máy chủ, không phục vụ ra trình duyệt): không có bài, tên hay phiếu của ba ca, nhưng **có ngày giờ sinh, giới tính và một nơi sinh của ba ca** ở ca tự kiểm cuối `scripts/bazi_calc.py` và ví dụ trong `engine/01_TINH_VA_KHOA_DU_KIEN.md`, `engine/06_KHUNG_BAI_LUAN.md`, `references/01_LICH_PHAP_LAP_TRU_THUC_HANH.md`, `calendar/HUONG_DAN_TRA_2_BANG.md`. Đó là nội dung của bộ tính gốc (`engine/bat_tu`, không được sửa ở đây), nên đã ghi cho dự án Bát Tự thay bằng ca giả. Trước khi triển khai: hoặc dự án Bát Tự thay xong, hoặc người dùng chấp nhận.
+  - Lệnh kiểm lại (chạy trong `web/`, chỉ in số tệp): `grep -rl "3_ca_mau" .next bo-tinh | wc -l`, và `grep -rlF "<ngày sinh>" .next bo-tinh | wc -l` với từng ngày sinh đọc từ tên tệp trong `goi_bat_tu/3_ca_mau_R12.0/`.
+  - Mã kiểm `scripts/bat-tu/kiem_khop.mjs` cũng ghi ngày giờ sinh ba ca (chỉ dùng khi `BAT_TU_CA_MAU=1`, không vào bản dựng). Kho phải giữ riêng tư.
+- **Mã vào trang:** chỉ trong biến môi trường; cookie chứa băm; bộ kiểm sinh mã ngẫu nhiên mỗi lần chạy.
+- **Dịch vụ ngoài lúc chạy:** không. Phông tự chứa; `phong_han.mjs` gọi Google Fonts chỉ lúc làm, gửi danh sách chữ Hán.
+- **Đầu HTTP:** `Referrer-Policy: no-referrer`, `X-Robots-Tag: noindex, nofollow`, `X-Content-Type-Options: nosniff`, `Content-Security-Policy: frame-ancestors 'none'`, `Permissions-Policy`; `robots.txt` chặn tất cả.
+- **`.gitignore`:** `web/.gitignore` chặn `node_modules`, `.next`, `out`, `build`, `.env*`, `.vercel`, `*.pem`, `*.tsbuildinfo`, `/bo-tinh/`.
 
 ## Phần 10. Việc kế tiếp cho bên nhận
 
-1. **Bộ khớp, chọn, ghép bằng TypeScript** (`04` mục 8): điểm cắm `web/src/lib/luan/` mới; đọc gói dữ liệu, chạy ra đúng y bản Python trên `kiem/vector.json` (viết script kiểm như `kiem_doi.mjs`). Khối lượng lớn (vài ngày). Rủi ro: lệch số thực và thứ tự sắp xếp giữa Python và JS.
-2. **Áp chữ đã soát** (WP3, `05` mục 4): gom chữ về `src/chu/vi.ts`, đổi nhãn tab. Khoảng nửa ngày. Rủi ro: các script kiểm tìm theo chữ (`hasText`) phải sửa theo.
-3. **Tab căn cứ và khung luận đọc dữ liệu bài nền**, giữ cả nguồn R12: thêm `nguon` vào `GET /api/bat-tu/bai`, đổi đầu ra bài nền sang `PhieuLuan`/`BaiLuan`. Một ngày. Rủi ro: thiếu trường mà `KhungLuan` cần (câu định giọng, D3, T5, H7).
-4. **Lớp riêng tư và Vercel:** mã vào trang hoặc đường dẫn khó đoán cho trang bài luận; giải quyết hàm Python (Services beta hoặc chuyển `engine` vào `web/`). Hỏi người dùng trước khi đưa lên. Một hai ngày. Rủi ro: giới hạn kích thước hàm, đường dẫn tới `engine/`.
-5. **Xuất PDF:** thay trang in bằng PDF dựng sẵn (ví dụ in bằng trình duyệt không giao diện ở máy chủ). Một ngày. Rủi ro: phông tiếng Việt và chữ Hán trong PDF.
-6. **Nối Hỏi AI** (sau v1): điểm cắm `components/khung/HoiAI.tsx`. Rủi ro: riêng tư của ngày giờ sinh khi gửi cho dịch vụ AI.
+**Các bước triển khai dự kiến (D8 hoãn; chưa chạy `vercel`, chưa tạo dự án):**
+1. Người dùng duyệt triển khai bản xem trước. Kho GitHub riêng tư nối với một dự án Vercel; thư mục gốc dự án là `web/`.
+2. Lệnh dựng: `npm run build` (chạy `chep_bo_tinh.mjs` trước). Vercel dựng từ kho nên có `engine/` và zip gốc ở thư mục cha: cần đặt "Root Directory" là `web` và bật lấy tệp ngoài thư mục gốc, hoặc chạy bước chép trước khi đẩy lên. Kiểm dòng "76 tệp, bộ tính R12.2" trong nhật ký dựng.
+3. **Hàm Python, cách chính:** theo cách Next.js đang dùng: `web/api/bat_tu.py` là một hàm Python của Vercel (lớp `handler`), route Next.js `POST /api/bat-tu` hiện gọi Python bằng tiến trình con nên **không chạy được trên Vercel**; trên Vercel cần cho `POST /api/bat-tu` trỏ tới hàm Python (rewrite trong `vercel.json`) hoặc gọi hàm Python qua HTTP từ route. Hàm Python đọc `bo-tinh/bat_tu` (đưa vào hàm bằng `includeFiles` của hàm Python, hoặc `outputFileTracingIncludes` nếu vẫn gọi từ Next).
+4. **Cách dự phòng:** Vercel Services (đang beta): một service Next.js, một service Python, `rewrites` chuyển `/api/bat-tu` sang service Python.
+5. Biến môi trường trên Vercel: `MA_VAO_TRANG` (người dùng đặt, gửi cho bạn bè qua kênh riêng). **Không đặt** `BAT_TU_CA_MAU`. Không cần khóa bí mật nào khác.
+6. Phép kiểm chạy lại trên bản triển khai: `kiem_khop.mjs` (lá số giả) với `BASE` trỏ tới bản triển khai; ba ca không có trong bản dựng (lệnh ở Phần 9, chạy trên thư mục kết quả dựng); `kiem_hau_truong.mjs a2,a3,ma` (đầu HTTP, không lộ thông tin sinh, mã vào trang); đo thời gian chờ bộ tính lần đầu (B4).
+7. Sau đó gắn tên miền (chưa làm, ngoài phạm vi).
+
+**Việc khác:**
+1. Bộ khớp, chọn, ghép bằng TypeScript khi có bản Python của Antigravity (`04` mục 8).
+2. Tab căn cứ và khung luận đọc dữ liệu bài nền, giữ cả nguồn R12; bỏ trạng thái `chua`.
+3. Lớp riêng tư đầy đủ (F8): thay mã vào trang chung bằng quyền theo hồ sơ.
+4. Nối Hỏi AI (sau v1): `components/khung/HoiAI.tsx`; lưu ý riêng tư của ngày giờ sinh.
+5. Phần mở rộng của Việc 2b (kiểm tự động trên GitHub, in và PDF, khung bài nền Tử Vi, trang Phương pháp, hiệu năng): xem `VIEC2B_BAO_CAO.md` để biết phần nào đã làm.
 
 ## Phần 11. Còn mở
 
-Xem mục "Cần dự án Bát Tự làm" và "Cần người dùng quyết" ở cuối `docs/thiet_ke/VIEC2_BAO_CAO.md`.
+Xem "Cần người dùng quyết" ở cuối `docs/thiet_ke/VIEC2B_BAO_CAO.md` và `docs/thiet_ke/VIEC2_BAO_CAO.md`, cùng "Cần dự án Bát Tự làm" ở cả hai.

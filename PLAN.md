@@ -309,14 +309,14 @@ Giai đoạn 5. Tên trang, lớp mã vào trang, chuẩn bị triển khai
 - [x] V2b: Tên "Vấn Thiên Các" ở mọi chỗ; hai phương án biểu tượng kèm ảnh. Bằng chứng: `TEN_TRANG` (một dòng) trong `web/src/chu/vi.ts`, dùng ở metadata (tiêu đề, mẫu `%s · Vấn Thiên Các`), thanh đầu, chân trang, 404, trang lỗi, trang nhập mã, bản in, PNG, manifest, Open Graph; hai phương án `web/public/bieu-tuong/{a,b}/` (dựng bằng `scripts/bieu_tuong.mjs`, đang dùng a).
 - [x] V2b: Lớp mã vào trang, có bộ kiểm; chạy được ở máy nhà bằng biến môi trường. Bằng chứng: `web/src/proxy.ts`, `web/src/lib/ma-vao.ts`, `/vao`, `POST /api/vao`; `kiem_hau_truong.mjs ma` 12/12 (máy chủ riêng với `MA_VAO_TRANG` sinh ngẫu nhiên lúc kiểm).
 - [x] V2b: Script chép `engine/bat_tu` kèm kiểm SHA-256, chạy thử ở máy nhà. Bằng chứng: `web/scripts/chep_bo_tinh.mjs` (SHA-256 của zip với `NGUON.md`, từng tệp với zip; sửa thử một tệp thì dừng), `prebuild` trong `package.json`, `/bo-tinh/` trong `.gitignore`; `kiem_hau_truong.mjs chep` 1/1 (bản dựng gọi `nguon: ban-chep`).
-- [ ] V2b: Các bước triển khai dự kiến ghi vào `07` Phần 10. Không triển khai.
+- [x] V2b: Các bước triển khai dự kiến ghi vào `07` Phần 10. Không triển khai. Bằng chứng: `07` Phần 10 (hàm Python, Vercel Services dự phòng, biến môi trường, phép kiểm chạy lại); chưa chạy `vercel`, chưa tạo dự án.
 
 Giai đoạn 6. Kiểm cuối và báo cáo
-- [ ] V2b: `scripts/kiem/kiem_hau_truong.mjs`.
-- [ ] V2b: Chạy lại toàn bộ Phần 5 của `07`; không phép kiểm nào tụt.
-- [ ] V2b: Bộ ảnh rút gọn (1440 và 390, ba theme).
-- [ ] V2b: `docs/thiet_ke/VIEC2B_BAO_CAO.md`.
-- [ ] V2b: Cập nhật `07_BAN_GIAO_MA_WEB.md`, `THANH_PHAN.md`, `PLAN.md`.
+- [x] V2b: `scripts/kiem/kiem_hau_truong.mjs`. Bằng chứng: `web/scripts/kiem/kiem_hau_truong.mjs`, 109/109 đạt (28/11, bản dựng ở cổng 3100), gồm lớp mã vào trang và bản chép bộ tính.
+- [x] V2b: Chạy lại toàn bộ Phần 5 của `07`; không phép kiểm nào tụt. Bằng chứng: bảng `07` Phần 5 (28/11): mọi bộ đạt như Việc 2, thêm WebKit; so điểm ảnh 13/18, hai ca 390 chọn Mệnh lệch 1–8/255 do ghép lớp, không phải lỗi trang (giải thích và ảnh ở `VIEC2B_BAO_CAO.md` Giai đoạn 6). Bộ ảnh bắt được tràn ngang 67 px ở thanh đầu khổ 390, đã sửa, bộ trợ năng nay kiểm tràn ở 390.
+- [x] V2b: Bộ ảnh rút gọn (1440 và 390, ba theme). Bằng chứng: `web/scripts/kiem/chup_2b.mjs`, 66 ảnh `docs/thiet_ke/viec2b_anh/v2b_*.png` và `bieu_tuong_hai_phuong_an.png`, lá số giả, không tràn, không lỗi console.
+- [x] V2b: `docs/thiet_ke/VIEC2B_BAO_CAO.md`. Bằng chứng: tệp đó, từng giai đoạn 0–6, chỗ lệch, "Cần dự án Bát Tự làm", "Cần người dùng quyết".
+- [x] V2b: Cập nhật `07_BAN_GIAO_MA_WEB.md`, `THANH_PHAN.md`, `PLAN.md`. Bằng chứng: `07` viết lại Phần 1–11 cho Việc 2b; `THANH_PHAN.md` thêm `ChiaSe`, `GhiChuUngDung`, `NhapMa`, `DanhSachDaLap`, `XuongBan`, trang 404 và trang lỗi; `web/README.md`, `web/AGENTS.md` sửa theo.
 - [ ] V2b: Gộp `viec2b` vào `main`, đẩy lên kho riêng tư.
 - [ ] V2b: Báo người dùng kèm ảnh chính và hai phương án biểu tượng (không ghi mã vào trang).
 
