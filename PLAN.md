@@ -268,3 +268,61 @@ Giai đoạn 7. Kiểm cuối và báo cáo
 - [x] V2: `VIEC2_BAO_CAO.md`, cập nhật `PLAN.md`, commit. Bằng chứng: báo cáo đủ giai đoạn 0–7, "Cần dự án Bát Tự làm", "Cần người dùng quyết"; commit Việc 2 trên `main` (chưa đẩy).
 - [x] V2: Bản bàn giao mã web `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`, kèm cập nhật `web/AGENTS.md` và `web/README.md`. Bằng chứng: `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` (11 phần, mọi lệnh ở Phần 2 đã chạy thật), `docs/thiet_ke/THANH_PHAN.md`.
 - [x] V2: Báo người dùng, kèm ảnh chính: Bát tự máy tính (Ấm), Bát tự tab căn cứ, Bát tự điện thoại, trang chủ, trang nhập.
+
+## Việc 2b (theo docs/thiet_ke/YEU_CAU_VIEC2B.md, chép 28/11/2026)
+
+Giai đoạn 0. Mốc sạch
+- [x] V2b: `git status` sạch, `main` đã đẩy lên kho riêng tư. Tài liệu chưa vào git đã commit riêng một lần trước. Bằng chứng: commit `9ab3098` (yêu cầu Việc 2b, yêu cầu hậu trường, bộ chuyển giao) đã đẩy `main` lên `huyen-hoc-web`; `git status` sạch.
+- [x] V2b: Làm Việc 2b trên nhánh `viec2b`, gộp vào `main` ở Giai đoạn 6. Bằng chứng: nhánh `viec2b` tách từ `9ab3098`.
+
+Giai đoạn 1. Chặn: dữ liệu và độ đúng
+- [x] V2b: A1. Năm xem theo ngày hiện tại, có `nx=` trên đường dẫn, kiểm quanh Lập Xuân và Tết 2027. Bằng chứng: `web/src/lib/nam-xem.ts` (Tử Vi theo năm âm lịch qua `am-lich`), `web/api/bat_tu.py` `chon_nam_xem` (mốc Lập Xuân đọc từ phiếu); `kiem_hau_truong.mjs a1` 8/8 (03/02, 05/02, 10/02/2027, `nx` trên đường dẫn, năm ở trang nhập).
+- [x] V2b: A2. Thông tin sinh chuyển sang phần `#`; đường dẫn cũ vẫn mở được; không có `ten`, `noi` trong đường dẫn chia sẻ; bộ kiểm yêu cầu mạng. Bằng chứng: `web/src/lib/ho-so.ts` (`duongDan`, `docDuongDan`, `datHash`), `KetQua.tsx`; `kiem_hau_truong.mjs a2` 9/9.
+- [x] V2b: A6. Trang nhập để trống, bắt buộc chọn, lối "Xem lá số mẫu", báo lỗi ngày không có thật cho cả hai lịch. Bằng chứng: `LapLaSo.tsx`, `web/src/lib/kiem-ngay.ts`; `kiem_hau_truong.mjs a6` 10/10.
+- [x] V2b: A7. Dòng nhắc "lập theo giờ Tý" trên thanh kết quả của cả hai môn, kèm lối nhập giờ. Bằng chứng: `ThanhKetQua.tsx` (`#gio-ty`), `duongDanSua`; `kiem_hau_truong.mjs a7` 9/9.
+
+Giai đoạn 2. Chặn: trang, đầu HTTP, danh sách
+- [x] V2b: A3. Đầu HTTP bảo vệ và `robots.txt`. Bằng chứng: `web/next.config.ts` (`headers()`), `web/src/app/robots.ts`; `kiem_hau_truong.mjs a3` 5/5.
+- [x] V2b: A4. `not-found.tsx`, `error.tsx`, `global-error.tsx` tiếng Việt. Bằng chứng: `web/src/app/{not-found,error,global-error}.tsx`; `kiem_hau_truong.mjs a4` 6/6 (ba theme).
+- [x] V2b: A5. Danh sách "Lá số đã lập": bỏ giới hạn 20, xóa từng mục, hoàn tác, xuất và nhập tệp, báo khi trình duyệt không lưu được. Bằng chứng: `DaLap.tsx` (`DanhSachDaLap`), `ho-so.ts` (`xuatDanhSach`, `nhapDanhSach`, giới hạn 500); `kiem_hau_truong.mjs a5` 9/9.
+
+Giai đoạn 3. Nên
+- [x] V2b: B1. Phông chữ Hán tự chứa (tập con). Bằng chứng: `web/public/phong/noto-serif-sc-han-500.woff2` (6,6 KB, 34 chữ, OFL), `web/scripts/phong_han.mjs`; `kiem_hau_truong.mjs b1` 3/3. So ảnh Windows với Linux: để cho kiểm tự động trên GitHub (Giai đoạn 7).
+- [x] V2b: B2. Chia sẻ đường dẫn, mặc định không kèm tên. Bằng chứng: `web/src/components/khung/ChiaSe.tsx`; `kiem_hau_truong.mjs b2` 4/4.
+- [x] V2b: B3. Giữ chỗ đang đọc trong phần `#`. Bằng chứng: `TrangTuVi.tsx`, `TrangBatTu.tsx` (`datHash`, `docHash`); `kiem_hau_truong.mjs b3` 5/5.
+- [x] V2b: B4. Lưu kết quả bộ tính Bát tự trong phiên; khung xương khi chờ. Bằng chứng: `TrangBatTu.tsx` (`khoaPhien`, sessionStorage), `XuongBan` trong `BanTuTru.tsx`; `kiem_hau_truong.mjs b4` 3/3. Đo thời gian chờ trên bản xem trước: chưa làm vì D8 hoãn.
+- [x] V2b: B5. Phiên bản đọc từ `NGUON.md` và git; hiện ở chân trang, bản in, PNG. Bằng chứng: `web/next.config.ts` (`NEXT_PUBLIC_BAN_DUNG`, `NEXT_PUBLIC_BO_TINH`), `web/src/lib/phien-ban.ts`, `api/bat_tu.py` `phien_ban()`.
+- [x] V2b: B6. Lỗi máy chủ: câu cho người đọc, hạn chờ 30 giây, thân tối đa 2 KB, nhật ký không có ngày sinh. Bằng chứng: `route.ts`, `chay-py.ts`, `api/bat_tu.py` (`LoiNhap`, `ghi_nhat_ky`); `kiem_hau_truong.mjs b6` 5/5 (giả Python treo bằng `scripts/kiem/gia/py_treo.py`).
+- [x] V2b: B7. Biểu tượng riêng, `manifest`, `theme-color` theo theme, Open Graph chung không có dữ liệu người. Bằng chứng: `web/scripts/bieu_tuong.mjs` (hai phương án), `src/app/{icon.png,apple-icon.png,favicon.ico,manifest.ts}`, `public/og.png`; `kiem_hau_truong.mjs b7` 7/7.
+- [x] V2b: B8. Thêm WebKit vào bộ kiểm cho các trang chính; danh sách kiểm tay Zalo, Messenger cho người dùng. Bằng chứng: `TRINH_DUYET=webkit` cho mọi script kiểm (WebKit: tương tác Bát tự 55/55, Tử Vi 45/45, trợ năng đạt); `GhiChuUngDung.tsx`; `docs/thiet_ke/KIEM_TAY_TRINH_DUYET.md`; `kiem_hau_truong.mjs b8` 2/2.
+- [x] V2b: B9. Múi giờ (theo mục 3 của yêu cầu). Bằng chứng: `web/src/lib/mui-gio.ts` (nguồn: tzdata IANA), hỏi miền 1947–1975, ô "Sinh ở nước ngoài"; sửa lỗi người sinh 1947–1975 không lập được Bát tự; `kiem_hau_truong.mjs b9` 9/9.
+
+Giai đoạn 4. Nợ kỹ thuật, chữ, dọn dẹp
+- [x] V2b: Playwright vào `devDependencies`; bỏ đường dẫn mặc định trỏ sang `astro-lens`. Bằng chứng: `playwright` 1.62.1 trong `web/package.json`; `scripts/kiem/chung.mjs` nạp gói `playwright`, `TRINH_DUYET=webkit` để chạy WebKit.
+- [x] V2b: `chay-py.ts`: đường dẫn tuyệt đối từ gốc `web/`; lệnh Python chọn được qua biến môi trường. Bằng chứng: `chay-py.ts` (`BAT_TU_GOC_DUNG` đặt lúc dựng, `BAT_TU_WEB_GOC`, `BAT_TU_PYTHON`, hạn chờ 30 giây).
+- [x] V2b: Lối "bỏ qua tới nội dung" ở `ThanhDau`, `ThanhKetQua`; vùng `aria-live` đọc tên chữ căn cứ khi bấm chip. Bằng chứng: `.bo-qua` trong hai thanh đầu, `DOC_SANG` trong `TrangBatTu.tsx`; `kiem_hau_truong.mjs tn` 3/3.
+- [x] V2b: D9: xóa `src/app/(thiet-ke)/` và các tệp chỉ phục vụ nó. Dựng và lint sạch sau khi xóa. Bằng chứng: đã xóa `(thiet-ke)`, `lib/tuvi.ts`, `lib/mau.ts`, `components/tuvi/{BirthForm,ChatBox,useChart,tuvi-base.css}`; trang website chuyển lên gốc `src/app/` (một layout gốc); dựng và lint sạch.
+- [x] V2b: Gom chữ giao diện về một tệp; đổi nhãn tab Tử Vi; sửa bộ kiểm và nguồn PA4 cho khớp. Bằng chứng: `web/src/chu/vi.ts` (khung chung, trang chủ, trang nhập, Tử Vi, Bát tự, khung luận); nhãn tab Tình duyên, Anh chị em, Đi xa, Bạn bè cộng sự, Nhà đất, tên cung Hán Việt hiện khi rê chuột; `pa4_luan.js`, `core.js` sửa cùng. Không gom: bài luận mẫu Tử Vi (`luan.ts`, `phan-tich.tsx`) và chữ trong bản vẽ lá số PA4 (`LaSo.tsx`).
+- [x] V2b: `ChuaCo`: đổi chữ "Phần luận tự động chưa nối. Trang đang hiện lá số và các phép tính."; ghi trong `07` là phải bỏ khi có bài nền. Bằng chứng: `LUAN.chua` trong `vi.ts`; ghi ở `07` Phần 8.
+
+Giai đoạn 5. Tên trang, lớp mã vào trang, chuẩn bị triển khai
+- [x] V2b: Tên "Vấn Thiên Các" ở mọi chỗ; hai phương án biểu tượng kèm ảnh. Bằng chứng: `TEN_TRANG` (một dòng) trong `web/src/chu/vi.ts`, dùng ở metadata (tiêu đề, mẫu `%s · Vấn Thiên Các`), thanh đầu, chân trang, 404, trang lỗi, trang nhập mã, bản in, PNG, manifest, Open Graph; hai phương án `web/public/bieu-tuong/{a,b}/` (dựng bằng `scripts/bieu_tuong.mjs`, đang dùng a).
+- [x] V2b: Lớp mã vào trang, có bộ kiểm; chạy được ở máy nhà bằng biến môi trường. Bằng chứng: `web/src/proxy.ts`, `web/src/lib/ma-vao.ts`, `/vao`, `POST /api/vao`; `kiem_hau_truong.mjs ma` 12/12 (máy chủ riêng với `MA_VAO_TRANG` sinh ngẫu nhiên lúc kiểm).
+- [x] V2b: Script chép `engine/bat_tu` kèm kiểm SHA-256, chạy thử ở máy nhà. Bằng chứng: `web/scripts/chep_bo_tinh.mjs` (SHA-256 của zip với `NGUON.md`, từng tệp với zip; sửa thử một tệp thì dừng), `prebuild` trong `package.json`, `/bo-tinh/` trong `.gitignore`; `kiem_hau_truong.mjs chep` 1/1 (bản dựng gọi `nguon: ban-chep`).
+- [x] V2b: Các bước triển khai dự kiến ghi vào `07` Phần 10. Không triển khai. Bằng chứng: `07` Phần 10 (hàm Python, Vercel Services dự phòng, biến môi trường, phép kiểm chạy lại); chưa chạy `vercel`, chưa tạo dự án.
+
+Giai đoạn 6. Kiểm cuối và báo cáo
+- [x] V2b: `scripts/kiem/kiem_hau_truong.mjs`. Bằng chứng: `web/scripts/kiem/kiem_hau_truong.mjs`, 109/109 đạt (28/11, bản dựng ở cổng 3100), gồm lớp mã vào trang và bản chép bộ tính.
+- [x] V2b: Chạy lại toàn bộ Phần 5 của `07`; không phép kiểm nào tụt. Bằng chứng: bảng `07` Phần 5 (28/11): mọi bộ đạt như Việc 2, thêm WebKit; so điểm ảnh 13/18, hai ca 390 chọn Mệnh lệch 1–8/255 do ghép lớp, không phải lỗi trang (giải thích và ảnh ở `VIEC2B_BAO_CAO.md` Giai đoạn 6). Bộ ảnh bắt được tràn ngang 67 px ở thanh đầu khổ 390, đã sửa, bộ trợ năng nay kiểm tràn ở 390.
+- [x] V2b: Bộ ảnh rút gọn (1440 và 390, ba theme). Bằng chứng: `web/scripts/kiem/chup_2b.mjs`, 66 ảnh `docs/thiet_ke/viec2b_anh/v2b_*.png` và `bieu_tuong_hai_phuong_an.png`, lá số giả, không tràn, không lỗi console.
+- [x] V2b: `docs/thiet_ke/VIEC2B_BAO_CAO.md`. Bằng chứng: tệp đó, từng giai đoạn 0–6, chỗ lệch, "Cần dự án Bát Tự làm", "Cần người dùng quyết".
+- [x] V2b: Cập nhật `07_BAN_GIAO_MA_WEB.md`, `THANH_PHAN.md`, `PLAN.md`. Bằng chứng: `07` viết lại Phần 1–11 cho Việc 2b; `THANH_PHAN.md` thêm `ChiaSe`, `GhiChuUngDung`, `NhapMa`, `DanhSachDaLap`, `XuongBan`, trang 404 và trang lỗi; `web/README.md`, `web/AGENTS.md` sửa theo.
+- [ ] V2b: Gộp `viec2b` vào `main`, đẩy lên kho riêng tư.
+- [ ] V2b: Báo người dùng kèm ảnh chính và hai phương án biểu tượng (không ghi mã vào trang).
+
+Phần mở rộng (sau Giai đoạn 6, mỗi giai đoạn một nhánh `viec2b-<tên>`)
+- [ ] V2b: Giai đoạn 7. Kiểm tự động trên GitHub Actions (Chromium và WebKit, chặn `BAT_TU_CA_MAU`, bộ đệm, dưới 8 phút; hướng dẫn bảo vệ nhánh).
+- [ ] V2b: Giai đoạn 8. In và PDF (trang in A4 hai môn, ẩn tên khi in, kiểm `page.pdf()`).
+- [ ] V2b: Giai đoạn 9. Khung bài nền và tab "Xem căn cứ" cho Tử Vi (`src/lib/luan/`, `luan/goi/DINH_DANG.md`, gói mẫu, kiểm hai chiều).
+- [ ] V2b: Giai đoạn 10. Trang Phương pháp (nháp).
+- [ ] V2b: Giai đoạn 11. Hiệu năng (đo, sửa, bảng trước và sau).

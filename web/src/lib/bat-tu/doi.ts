@@ -3,6 +3,8 @@
    - bai_luan.md: chương → mục → đoạn (bảng Markdown giữ thành hàng, cột).
    Không phụ thuộc mô-đun nào khác, để chạy được cả trong trình duyệt, trên máy chủ và trong script kiểm (Node chạy thẳng .ts). */
 
+import { CHUONG_BAT_TU } from "../../chu/vi.ts";
+
 export type Truong = Record<string, string>;
 export type KetLuan = {
   ma: string; chuong: number; muc: string; loi: string; canCu: string; canh: string; dieuKien: string;
@@ -150,7 +152,4 @@ export function doiBaiLuan(txt: string): BaiLuan {
 }
 
 /** Tên tab chương của trang Bát tự ứng với chương R12. */
-export const CHUONG_TAB: [string, string, number | null][] = [
-  ["tong", "Tổng quan", null], ["c1", "Tính cách", 1], ["c2", "Gia đình", 2], ["c3", "Sự nghiệp", 3], ["c4", "Tài chính", 4], ["c5", "Tình cảm", 5],
-  ["c6", "Con cái, hậu vận", 6], ["c7", "Sức khỏe", 7], ["c8", "Nơi ở", 8], ["c9", "Nguyên tắc", 9], ["van", "Vận trình", 10],
-];
+export const CHUONG_TAB: [string, string, number | null][] = CHUONG_BAT_TU;

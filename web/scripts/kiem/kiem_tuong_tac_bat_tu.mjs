@@ -2,7 +2,7 @@
 //   node scripts/kiem/kiem_tuong_tac_bat_tu.mjs
 // Gồm: lá số → bài (chữ, đường nối, đại vận, lưu niên, lưu nguyệt), bài → lá số ở tab căn cứ (rê, chạm, ghim),
 // Esc gỡ từng lớp, ⤢ và lề căn cứ, ⤓ ảnh khay, bàn phím, mốc tình cảm, trạng thái đang luận và lỗi, điện thoại.
-import { BAT_TU, chromium, den, moTrang } from "./chung.mjs";
+import { BAT_TU, BAT_TU_GIA, chromium, den, moTrang } from "./chung.mjs";
 
 const b = await chromium.launch();
 let truot = 0, dat = 0;
@@ -92,6 +92,7 @@ console.log("== Máy tính 1440");
   await p.locator("#taiB").click(); await p.locator('[data-tai="png"]').click();
   const f = await dl.catch(() => null);
   ok(!!f && /bat-tu-12-08-1994\.png/.test(f.suggestedFilename()), "Ảnh khay lá số (PNG) tải về", f?.suggestedFilename() || "");
+  await p.waitForSelector(".xuat", { state: "detached", timeout: 15000 }).catch(() => {}); // chờ dọn bản dựng riêng để xuất ảnh
   // bàn phím
   await p.locator('.bt-o[data-o="nam-can"]').focus(); await p.keyboard.press("Enter"); await cho(p); s = await tt(p);
   ok(/Chữ Giáp ở trụ Năm/.test(s.chon), "Enter trên ô chữ có tiêu điểm thì chọn chữ");
@@ -118,7 +119,7 @@ console.log("== Máy tính 1440");
 console.log("== Trạng thái đang luận và lỗi");
 {
   const { ctx, p } = await moTrang(b, 1440, "sang");
-  await vao(p, BAT_TU + "&gia=dang");
+  await vao(p, BAT_TU_GIA("dang"));
   await p.waitForSelector(".bt-dang");
   ok(await p.locator("#ban .bt-tru").count() === 4, "đang luận: lá số hiện ngay");
   ok(await p.locator(".bt-dang-ds li").count() === 10 && await p.locator(".bt-dang-ds button").count() === 4, "danh sách 10 chương, bốn chương xong mở được");
@@ -126,7 +127,7 @@ console.log("== Trạng thái đang luận và lỗi");
   ok(await p.locator(".bt-ch-t").innerText().then((t) => /Sự nghiệp/.test(t)), "mở chương xong (chương 3) đọc được");
   await p.locator(".bt-lui").click(); await cho(p);
   ok(await p.locator(".bt-dang").count() === 1, "‹ Tiến độ luận quay lại danh sách");
-  await vao(p, BAT_TU + "&gia=loi");
+  await vao(p, BAT_TU_GIA("loi"));
   await p.waitForSelector(".bt-loi");
   ok(await p.locator(".bt-loi .bt-thu").count() === 1 && await p.locator("#ban .bt-tru").count() === 4, "lỗi: báo lỗi kèm nút Thử lại, lá số vẫn hiện");
   await p.locator(".bt-loi .bt-thu").click(); await p.waitForSelector(".tabs", { timeout: 15000 }).catch(() => {});

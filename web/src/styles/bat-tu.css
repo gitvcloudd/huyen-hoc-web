@@ -3,7 +3,7 @@
    Mọi kích thước trong khay theo bề ngang khay (container "khay"); khung luận có container "luan" để đặt ô căn cứ ở lề phải. */
 
 /* ---------- vai trò ---------- */
-:root{--f-han:"Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong","SimSun","Noto Serif SC",serif}
+:root{--f-han:"VTC Han","Noto Serif CJK SC","Source Han Serif SC","Songti SC","STSong","SimSun","Noto Serif SC",serif}
 [data-theme="sang"]{--bt-nen:var(--soft);--bt-nhan:var(--ink)}
 html[data-theme="am"]{--bt-nen:var(--tray);--bt-nhan:var(--p-dong-net)}
 [data-theme="toi"]{--bt-nen:var(--soft);--bt-nhan:var(--ink2)}
@@ -313,3 +313,13 @@ html[data-theme="am"] .bt-ban{border-color:var(--edge);box-shadow:0 1px 0 var(--
   .bt-cs li small{grid-column:1}
   .bt-tv-dai .bt-v{min-width:76px}
 }
+
+/* khung xương khi chờ bộ tính (YEU_CAU_HAU_TRUONG.md B4) */
+.bt-xuong{padding-top:66px;padding-bottom:96px}
+.bt-xuong i{display:block;border-radius:6px;background:var(--rule)}
+.bt-xuong .x-dong{width:80%;height:12px;margin:3px auto}
+.bt-xuong .x-dong.ngan{width:55%}
+.bt-xuong .x-o{width:clamp(44px,11.5cqi,52px);height:clamp(44px,11.5cqi,52px);margin:0 auto 4px;border-radius:10px}
+.bt-xuong .x-khoi{width:70%;height:64px;margin:6px auto}
+@media (prefers-reduced-motion:no-preference){ .bt-xuong i{animation:bt-nhip 1.6s ease-in-out infinite} }
+.pb-khay{margin:10px 0 0;text-align:center}

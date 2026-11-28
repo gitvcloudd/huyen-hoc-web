@@ -2,6 +2,7 @@
 /* Bàn tứ trụ (YEU_CAU_VIEC2.md mục 6) kèm đường nối hợp xung kiểu dây ngoặc (mục 7).
    Bốn thẻ Năm, Tháng, Ngày, Giờ; mỗi chữ là một nút. Chỉ hiện dữ kiện có trong phieu.json.
    Kích thước theo bề ngang khay (container query trong styles/bat-tu.css); đường nối đo vị trí thẻ rồi vẽ SVG. */
+import { BAT_TU as C } from "@/chu/vi";
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { CUNG_VI, MA_HANH, TEN_TRU, TRU, amDuong, hanChu, hanhCua, maO, type Phieu, type QuanHe, type Tru } from "@/lib/bat-tu/phieu";
 import { giuTrongKhung, soLan, xepDuong, type DuongVe } from "@/lib/bat-tu/ve-duong";
@@ -69,7 +70,7 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
     <button type="button" className={`${cls}${sangO.has(o) ? " sang" : ""}`} data-o={o} data-h={mh(chu)} aria-pressed={oChon === o} aria-label={nhan}
       onClick={() => onChon?.(oChon === o ? null : { kieu: "o", o })}>{noiDung}</button>
   );
-  const kv = (t: string) => [...(p.khong_vong.theo_tru_ngay?.chi_nguyen_cuc_roi_vao || []).includes(t) ? ["Không vong"] : [], ...(p.khong_vong.theo_tru_nam?.chi_nguyen_cuc_roi_vao || []).includes(t) ? ["Không vong (năm)"] : []];
+  const kv = (t: string) => [...(p.khong_vong.theo_tru_ngay?.chi_nguyen_cuc_roi_vao || []).includes(t) ? [C.khongVong] : [], ...(p.khong_vong.theo_tru_nam?.chi_nguyen_cuc_roi_vao || []).includes(t) ? [C.khongVongNam] : []];
 
   return (
     <div className={`bt-ban${coSang ? " is-sang" : ""}${noi.size ? " is-noi" : ""}`} ref={ban} id={id} data-tang={hienTang ? "1" : "0"}
@@ -78,28 +79,28 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
         {TRU.map((t: Tru, i) => {
           const x = p.tu_tru[i], ngay = t === "ngay";
           const ts = x.truong_sinh_nhat_chu;
-          const chip = [...kv(TEN_TRU[t]), ...((p.dich_ma.co_trong_nguyen_cuc || []).includes(TEN_TRU[t]) ? ["Dịch Mã"] : [])];
+          const chip = [...kv(TEN_TRU[t]), ...((p.dich_ma.co_trong_nguyen_cuc || []).includes(TEN_TRU[t]) ? [C.dichMa] : [])];
           return (
-            <section key={t} className={`bt-tru${ngay ? " is-ngay" : ""}`} data-tru={t} data-h={mh(x.can)} aria-label={`Trụ ${TEN_TRU[t]}: ${x.can_chi}`}
+            <section key={t} className={`bt-tru${ngay ? " is-ngay" : ""}`} data-tru={t} data-h={mh(x.can)} aria-label={C.tru(TEN_TRU[t], x.can_chi)}
               style={{ gridRow: `span ${hienTang ? 8 : 6}` }}>
               <header className="bt-th"><b>{TEN_TRU[t]}</b><small>{CUNG_VI[t]}</small></header>
-              <div className="bt-tt">{ngay ? "Nhật chủ" : x.thap_than_can}</div>
+              <div className="bt-tt">{ngay ? C.nhatChu : x.thap_than_can}</div>
               <div className="bt-oc">
-                {nut(maO(t, "can"), x.can, `${x.can}, can trụ ${TEN_TRU[t]}, ${amDuong(x.can)} ${x.hanh_can}, ${ngay ? "nhật chủ" : x.thap_than_can}`, <span lang="zh">{hanChu(x.can)}</span>, "bt-o")}
+                {nut(maO(t, "can"), x.can, C.nutCan(x.can, TEN_TRU[t], amDuong(x.can), x.hanh_can, ngay ? C.nhatChu.toLowerCase() : x.thap_than_can), <span lang="zh">{hanChu(x.can)}</span>, "bt-o")}
                 <span className="bt-ten">{x.can}</span><small>{amDuong(x.can)} {x.hanh_can}</small>
               </div>
               <div className="bt-oc">
-                {nut(maO(t, "chi"), x.chi, `${x.chi}, chi trụ ${TEN_TRU[t]}, ${amDuong(x.chi)} ${x.hanh_chi}`, <span lang="zh">{hanChu(x.chi)}</span>, "bt-o")}
+                {nut(maO(t, "chi"), x.chi, C.nutChi(x.chi, TEN_TRU[t], amDuong(x.chi), x.hanh_chi), <span lang="zh">{hanChu(x.chi)}</span>, "bt-o")}
                 <span className="bt-ten">{x.chi}</span><small>{amDuong(x.chi)} {x.hanh_chi}</small>
               </div>
               {hienTang ? (
                 <>
-                  <ul className="bt-tc" aria-label={`Tàng can trong ${x.chi}`}>
+                  <ul className="bt-tc" aria-label={C.tangCanTrong(x.chi)}>
                     {x.tang_can.map((h, k) => (
-                      <li key={k}>{nut(`${t}-tang-${k}`, h.can, `${h.can}, tàng can ${h.vi_tri} trong ${x.chi} trụ ${TEN_TRU[t]}, ${hanhCua(h.can)}, ${h.thap_than}`, <><b>{h.can}</b><small>{h.thap_than}</small></>, "bt-tg")}</li>
+                      <li key={k}>{nut(`${t}-tang-${k}`, h.can, C.nutTang(h.can, h.vi_tri, x.chi, TEN_TRU[t], hanhCua(h.can), h.thap_than), <><b>{h.can}</b><small>{h.thap_than}</small></>, "bt-tg")}</li>
                     ))}
                   </ul>
-                  <div className="bt-ts"><small>Trường sinh</small><b>{ts.he_duong_thuan_am_nghich}</b>{ts.he_ngu_hanh_dong_hanh !== ts.he_duong_thuan_am_nghich ? <small>đồng hành: {ts.he_ngu_hanh_dong_hanh}</small> : null}</div>
+                  <div className="bt-ts"><small>{C.truongSinh}</small><b>{ts.he_duong_thuan_am_nghich}</b>{ts.he_ngu_hanh_dong_hanh !== ts.he_duong_thuan_am_nghich ? <small>{C.dongHanh(ts.he_ngu_hanh_dong_hanh)}</small> : null}</div>
                 </>
               ) : null}
               <div className="bt-chip">{chip.map((c) => <span key={c}>{c}</span>)}</div>
@@ -107,7 +108,7 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
           );
         })}
       </div>
-      <div className="bt-dn" role="group" aria-label="Quan hệ hợp xung trong nguyên cục">
+      <div className="bt-dn" role="group" aria-label={C.quanHe}>
         <svg aria-hidden="true" width={kt?.w || 0} height="100%">
           {duong.map((d) => {
             const q = qh.find((x) => x.id === d.id)!;
@@ -138,13 +139,31 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
   );
 }
 
+/** Khung xương khi chờ bộ tính (B4): bốn thẻ trụ rỗng đúng kích thước, để trang không nhảy khi lá số hiện. */
+export function XuongBan() {
+  return (
+    <div className="bt-ban bt-xuong" role="status" aria-label={C.dangLapNhan}>
+      <div className="bt-cot" style={{ gridTemplateRows: "repeat(8,auto)" }}>
+        {[0, 1, 2, 3].map((k) => (
+          <div key={k} className="bt-tru" style={{ gridRow: "span 8" }} aria-hidden="true">
+            <i className="x-dong" /><i className="x-dong ngan" /><i className="x-dong ngan" />
+            <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>
+            <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>
+            <i className="x-khoi" /><i className="x-dong ngan" /><i className="x-dong ngan" />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 /** Dòng chú giải dưới bàn. */
 export function ChuGiai() {
   return (
     <p className="bt-cg">
-      <span><i className="l" aria-hidden="true" />Nét liền: hợp, màu theo hành hợp thành</span>
-      <span><i className="x" aria-hidden="true" />nét đứt: xung</span>
-      <span><i className="c" aria-hidden="true" />nét chấm: hình, hại, phá</span>
+      <span><i className="l" aria-hidden="true" />{C.chuGiaiLien}</span>
+      <span><i className="x" aria-hidden="true" />{C.chuGiaiDut}</span>
+      <span><i className="c" aria-hidden="true" />{C.chuGiaiCham}</span>
     </p>
   );
 }

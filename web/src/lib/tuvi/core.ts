@@ -25,7 +25,7 @@ export const CUNG: Record<string, string> = {
   "Điền Trạch": "nhà cửa, đất đai, nơi mình ở",
   "Quan Lộc": "công việc, sự nghiệp, cách mình làm việc",
   "Nô Bộc": "bạn bè, đồng nghiệp, người dưới quyền",
-  "Thiên Di": "lúc ra ngoài, đi xa, và cách xã hội nhìn mình",
+  "Thiên Di": "lúc đi xa, và cách xã hội nhìn mình",
   "Tật Ách": "sức khỏe và những lúc gặp nạn",
   "Tài Bạch": "tiền bạc và cách kiếm tiền",
   "Tử Tức": "con cái và những gì mình tạo ra",

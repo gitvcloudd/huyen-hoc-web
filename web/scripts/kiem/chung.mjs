@@ -1,14 +1,19 @@
-// Phần dùng chung cho các script kiểm và chụp của web (Việc 2).
-// PW: đường dẫn playwright (mặc định mượn của astro-lens), BASE: địa chỉ trang (mặc định bản dựng ở cổng 3100).
+// Phần dùng chung cho các script kiểm và chụp của web.
+// Playwright nằm trong devDependencies của web/ (npx playwright install chromium webkit để tải trình duyệt).
+// BASE: địa chỉ trang (mặc định bản dựng ở cổng 3100). TRINH_DUYET=webkit: chạy bằng WebKit thay cho Chromium.
 import path from "node:path";
-import { pathToFileURL } from "node:url";
+import pw from "playwright";
 
-export const PW = process.env.PW || "D:/AI AGENTS/Daily chat/astro-lens/node_modules/playwright/index.mjs";
 export const BASE = process.env.BASE || "http://localhost:3100";
-export const { chromium } = await import(pathToFileURL(PW).href);
+export const { webkit } = pw;
+/** Trình duyệt mặc định của các script: Chromium, hoặc WebKit khi đặt TRINH_DUYET=webkit. */
+export const chromium = process.env.TRINH_DUYET === "webkit" ? pw.webkit : pw.chromium;
 // Lá số giả (không phải người thật), dùng cho ảnh báo cáo và kiểm thử.
-export const TU_VI = "/ho-so/mauphuongan4x/tu-vi?l=duong&d=1990-09-19&g=nam&gio=20:00&ten=L%C3%A1+s%E1%BB%91+m%E1%BA%ABu";
-export const BAT_TU = "/ho-so/maubattugia94/bat-tu?l=duong&d=1994-08-12&g=nu&gio=07:20&ten=L%C3%A1+s%E1%BB%91+gi%E1%BA%A3";
+// Thông tin sinh ở phần # (YEU_CAU_HAU_TRUONG.md A2); năm xem cố định 2026 để ảnh và phép so điểm ảnh ổn định.
+export const TU_VI = "/ho-so/mauphuongan4x/tu-vi#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026&ten=L%C3%A1+s%E1%BB%91+m%E1%BA%ABu";
+export const BAT_TU = "/ho-so/maubattugia94/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026&ten=L%C3%A1+s%E1%BB%91+gi%E1%BA%A3";
+/** Trang Bát tự với trạng thái giả lập của bài luận (dang, loi): tham số ?gia= nằm trước phần #. */
+export const BAT_TU_GIA = (g) => BAT_TU.replace("/bat-tu#", `/bat-tu?gia=${g}#`);
 export const VP = { 390: [390, 844], 768: [768, 1024], 1024: [1024, 768], 1280: [1280, 800], 1440: [1440, 900], 1536: [1536, 864], 2048: [2048, 1100] };
 export const THEMES = ["sang", "am", "toi"];
 

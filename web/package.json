@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/chep_bo_tinh.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
@@ -29,6 +30,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "playwright": "1.62.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }

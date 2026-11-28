@@ -1,7 +1,7 @@
 // Chụp bộ ảnh Việc 2 (lá số giả) ở nhiều khổ, ba theme, các trạng thái.
 //   node scripts/kiem/chup.mjs <thư mục ảnh> [khổ,...] [theme,...] [trạng thái,...]
 // Ảnh: v2_<khổ>_<theme>_<trạng thái>.png. Báo lỗi trang, lỗi console và tràn ngang.
-import { BAT_TU, TU_VI, chromium, den, moTrang } from "./chung.mjs";
+import { BAT_TU, BAT_TU_GIA, TU_VI, chromium, den, moTrang } from "./chung.mjs";
 import path from "node:path";
 import fs from "node:fs";
 
@@ -23,7 +23,7 @@ const S = {
   bt_cancu: { url: BAT_TU, act: async (p) => { await p.waitForSelector(".bt-luan", { timeout: 20000 }); await p.locator('[data-che="cancu"]').first().click(); await p.waitForTimeout(400); } },
   bt_morong: { url: BAT_TU, act: async (p, mob) => { await p.waitForSelector(".bt-luan .tabs", { timeout: 20000 }); await p.locator('[data-che="cancu"]').first().click(); if (!mob) await p.locator("#moB").click(); await p.locator('[data-chuong="c1"]').click(); await p.waitForTimeout(400); } },
   bt_van: { url: BAT_TU, act: async (p) => { await p.waitForSelector(".bt-luan", { timeout: 20000 }); await p.locator('[data-chuong="van"]').click(); await p.waitForTimeout(400); } },
-  bt_dang: { url: BAT_TU + "&gia=dang", act: async (p) => { await p.waitForSelector(".bt-dang", { timeout: 20000 }); await p.waitForTimeout(1500); } },
+  bt_dang: { url: BAT_TU_GIA("dang"), act: async (p) => { await p.waitForSelector(".bt-dang", { timeout: 20000 }); await p.waitForTimeout(1500); } },
 };
 const b = await chromium.launch();
 let loi = 0;

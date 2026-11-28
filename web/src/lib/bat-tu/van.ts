@@ -3,10 +3,9 @@
 import type { CuaSo, PhieuLuan } from "./doi.ts";
 import type { DaiVan, Phieu, ThangLuu } from "./phieu.ts";
 
-export const NAM_XEM = 2026;
 const ngay = (s: string, namGoc?: number) => {
   const m = s.match(/^(\d{1,2})\/(\d{1,2})(?:\/(\d{4}))?/); if (!m) return NaN;
-  return Date.UTC(m[3] ? +m[3] : namGoc || NAM_XEM, +m[2] - 1, +m[1]);
+  return Date.UTC(m[3] ? +m[3] : namGoc || 2000, +m[2] - 1, +m[1]);
 };
 /** Khoảng [đầu, cuối] của một cửa sổ, theo mili giây. */
 export function khoangCuaSo(c: CuaSo, nam: number): [number, number] {
@@ -32,7 +31,7 @@ export function cuaSoTrongThang(pl: PhieuLuan | null, p: Phieu, nam: number, t: 
   return n.cuaSo.filter((c) => thangCuaCuaSo(p, nam, c)?.thang === t.thang);
 }
 export const namDV = (d: DaiVan) => [+(d.tu.split("/")[1] || 0), +(d.den.split("/")[1] || 0)];
-export const dvHienTai = (p: Phieu, nam = NAM_XEM) => p.dai_van.findIndex((d) => { const [a, b] = namDV(d); return a <= nam && nam < b; });
+export const dvHienTai = (p: Phieu, nam: number) => p.dai_van.findIndex((d) => { const [a, b] = namDV(d); return a <= nam && nam < b; });
 /** "2026–2028" → [2026, 2028]. */
 export function khoangNam(s?: string): [number, number] | null {
   const m = (s || "").match(/(\d{4})\s*[–-]\s*(\d{4})/); if (m) return [+m[1], +m[2]];

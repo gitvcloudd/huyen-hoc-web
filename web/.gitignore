@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# bản chép bộ tính Bát tự, tạo lúc dựng bằng scripts/chep_bo_tinh.mjs (nguồn: engine/bat_tu)
+/bo-tinh/

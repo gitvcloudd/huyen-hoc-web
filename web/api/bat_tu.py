@@ -10,7 +10,10 @@ Hai cách chạy:
 - Máy nhà: `python api/bat_tu.py` đọc JSON hồ sơ từ stdin, in JSON kết quả ra stdout (route Next.js /api/bat-tu gọi cách này).
 
 Hồ sơ: {"lich": "duong"|"am", "d": "YYYY-MM-DD", "nhuan": bool, "gio": "HH:MM"|null, "gt": "nam"|"nu",
-        "nam_xem": 2026, "nen": "cach=...;dung=...;hi=...;ky=..." (không bắt buộc, bước 2 của phieu_may)}.
+        "nam_xem": 2027 (không bắt buộc), "hom_nay": "YYYY-MM-DDTHH:MM" giờ Việt Nam (không bắt buộc),
+        "nen": "cach=...;dung=...;hi=...;ky=..." (không bắt buộc, bước 2 của phieu_may)}.
+Năm xem: có "nam_xem" thì dùng; không có thì lấy năm của "hom_nay" (thiếu thì đồng hồ máy chủ, giờ Việt Nam),
+chạy bộ tính, rồi lùi một năm nếu hôm nay còn trước lúc lưu niên đầu tiên bắt đầu (Lập Xuân, đọc từ chính phiếu).
 Thư mục bộ tính: biến môi trường BAT_TU_ENGINE, mặc định <kho>/engine/bat_tu.
 """
 import json
@@ -19,6 +22,7 @@ import re
 import subprocess
 import sys
 import tempfile
+from datetime import datetime, timedelta, timezone
 from http.server import BaseHTTPRequestHandler
 
 try:
@@ -28,21 +32,42 @@ except Exception:
     pass
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ENGINE = os.environ.get("BAT_TU_ENGINE") or os.path.normpath(os.path.join(HERE, "..", "..", "engine", "bat_tu"))
-NAM_XEM = 2026
+_CHEP = os.path.normpath(os.path.join(HERE, "..", "bo-tinh", "bat_tu"))  # bản chép lúc dựng (scripts/chep_bo_tinh.mjs)
+ENGINE = os.environ.get("BAT_TU_ENGINE") or (_CHEP if os.path.isfile(os.path.join(_CHEP, "CHEP.json")) else os.path.normpath(os.path.join(HERE, "..", "..", "engine", "bat_tu")))
+VN = timezone(timedelta(hours=7))
+
+
+class LoiNhap(ValueError):
+    """Hồ sơ gửi lên sai; câu báo dành cho người đọc."""
 
 
 def lenh_lap(hs, phieu, may):
     """Dòng lệnh đúng như chạy tay (dùng chung cho kiểm khớp)."""
     d = hs.get("d", "")
-    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
-        raise ValueError("ngày sinh phải dạng YYYY-MM-DD")
+    if not isinstance(d, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+        raise LoiNhap("Ngày sinh không hợp lệ.")
+    try:
+        datetime.strptime(d, "%Y-%m-%d")
+    except ValueError:
+        if hs.get("lich") != "am" or not (1 <= int(d[5:7]) <= 12 and 1 <= int(d[8:10]) <= 30):
+            raise LoiNhap("Ngày sinh không có trong lịch.")
     gio = hs.get("gio") or "00:30"  # không biết giờ: lập theo giờ Tý, như trang Tử Vi
-    if not re.fullmatch(r"\d{1,2}:\d{2}", gio):
-        raise ValueError("giờ sinh phải dạng HH:MM")
+    if not isinstance(gio, str) or not re.fullmatch(r"\d{1,2}:\d{2}", gio) or int(gio.split(":")[0]) > 23 or int(gio.split(":")[1]) > 59:
+        raise LoiNhap("Giờ sinh không hợp lệ.")
     gioi = "nu" if hs.get("gt") == "nu" else "nam"
-    nam = int(hs.get("nam_xem") or NAM_XEM)
+    nam = int(hs["nam_xem"])
     a = [sys.executable, os.path.join(ENGINE, "scripts", "bazi_calc.py"), "--ngay", d, "--gio", gio, "--gioi", gioi, "--nam-xem", str(nam), "--json", "--luu", phieu]
+    tz = hs.get("tz")
+    if tz is not None:  # múi giờ đã chốt (sinh ở nước ngoài, hoặc người dùng đã đổi giờ về UTC+7)
+        try:
+            tz = float(tz)
+        except (TypeError, ValueError):
+            raise LoiNhap("Múi giờ không hợp lệ.")
+        if not -12 <= tz <= 14:
+            raise LoiNhap("Múi giờ không hợp lệ.")
+        a += ["--tz", ("%g" % tz)]
+    elif hs.get("mien") in ("bac", "nam"):  # sinh ở Việt Nam 1947-1975: bộ tính tra múi giờ theo miền
+        a += ["--mien", hs["mien"]]
     if hs.get("lich") == "am":
         a.append("--am-lich")
         if hs.get("nhuan"):
@@ -51,25 +76,102 @@ def lenh_lap(hs, phieu, may):
     nen = hs.get("nen")
     if nen:
         if not re.fullmatch(r"[\wÀ-ỹĐđ=;,\- ]{3,120}", nen):
-            raise ValueError("NỀN không hợp lệ")
+            raise LoiNhap("Dòng nền không hợp lệ.")
         b += ["--nen", nen]
     return a, b
 
 
-def lap_phieu(hs):
+def _hom_nay(hs):
+    t = hs.get("hom_nay") or ""
+    try:
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}", t):
+            return datetime.strptime(t, "%Y-%m-%dT%H:%M")
+    except ValueError:
+        pass
+    return datetime.now(VN).replace(tzinfo=None)
+
+
+def _chay(hs, nam):
     with tempfile.TemporaryDirectory() as tmp:
         phieu, may = os.path.join(tmp, "phieu.json"), os.path.join(tmp, "phieu_may.json")
-        a, b = lenh_lap(hs, phieu, may)
+        a, b = lenh_lap(dict(hs, nam_xem=nam), phieu, may)
         env = dict(os.environ, PYTHONIOENCODING="utf-8")
         for cmd in (a, b):
             r = subprocess.run(cmd, cwd=tmp, env=env, capture_output=True, timeout=60)
             if r.returncode != 0:
-                raise RuntimeError(r.stderr.decode("utf-8", "replace").strip()[-400:] or "script lỗi")
+                raise LoiBoTinh(r.stderr.decode("utf-8", "replace").strip()[-400:] or "script lỗi")
         with open(phieu, "rb") as f:
             p = f.read().decode("utf-8")
         with open(may, "rb") as f:
             m = f.read().decode("utf-8")
-    return {"phieu": p, "phieu_may": m, "phien_ban": {"calc": "R11-calc", "may": "R12-may"}}
+    return p, m
+
+
+def _bat_dau_luu_nien(p):
+    """Lúc lưu niên đầu tiên của phiếu bắt đầu ("04/02/2027 09:46 đến ..."), giờ Việt Nam."""
+    try:
+        s = json.loads(p)["luu_nien"][0]["hieu_luc"].split(" đến ")[0].strip()
+        return datetime.strptime(s, "%d/%m/%Y %H:%M")
+    except Exception:
+        return None
+
+
+def chon_nam_xem(hs):
+    """Năm xem và kết quả bộ tính. Ranh đổi năm do bộ tính quyết (Lập Xuân trong phiếu), không tự tính."""
+    if hs.get("nam_xem"):
+        try:
+            n = int(hs["nam_xem"])
+        except (TypeError, ValueError):
+            raise LoiNhap("Năm xem không hợp lệ.")
+        if not 1900 <= n <= 2200:
+            raise LoiNhap("Năm xem không hợp lệ.")
+        return (n,) + _chay(hs, n)
+    hn = _hom_nay(hs)
+    n = hn.year
+    p, m = _chay(hs, n)
+    bd = _bat_dau_luu_nien(p)
+    if bd and hn < bd:
+        n -= 1
+        p, m = _chay(hs, n)
+    return n, p, m
+
+
+class LoiBoTinh(RuntimeError):
+    """Script bộ tính báo lỗi; chi tiết chỉ vào nhật ký máy chủ."""
+
+
+def phien_ban():
+    """Phiên bản gói và 8 ký tự đầu SHA-256, đọc từ NGUON.md của thư mục bộ tính (B5)."""
+    try:
+        with open(os.path.join(ENGINE, "NGUON.md"), encoding="utf-8") as f:
+            s = f.read()
+        goi = (re.search(r"\*\*Phiên bản gói:\*\*\s*([^\s(]+)", s) or [None, "?"])[1]
+        sha = (re.search(r"\*\*SHA-256:\*\*\s*`?([0-9A-Fa-f]{8})", s) or [None, "?"])[1].lower()
+    except OSError:
+        goi, sha = "?", "?"
+    nguon = "ban-chep" if os.path.normpath(ENGINE) == _CHEP else ("bien-moi-truong" if os.environ.get("BAT_TU_ENGINE") else "engine")
+    return {"goi": goi, "sha256": sha, "calc": "R11-calc", "may": "R12-may", "nguon": nguon}
+
+
+def lap_phieu(hs):
+    if not isinstance(hs, dict):
+        raise LoiNhap("Yêu cầu không hợp lệ.")
+    if hs.get("lich", "duong") not in ("duong", "am") or hs.get("gt", "nam") not in ("nam", "nu"):
+        raise LoiNhap("Hồ sơ không hợp lệ.")
+    n, p, m = chon_nam_xem(hs)
+    return {"phieu": p, "phieu_may": m, "nam_xem": n, "phien_ban": phien_ban()}
+
+
+_NGAY = re.compile(r"\d{4}-\d{1,2}-\d{1,2}|\d{1,2}/\d{1,2}/\d{2,4}|\d{1,2}:\d{2}")
+
+
+def ghi_nhat_ky(e):
+    """Nhật ký máy chủ (stderr): loại lỗi và lời đã bỏ ngày, giờ; không ghi hồ sơ."""
+    loi = _NGAY.sub("<…>", str(e)).replace(ENGINE, "<engine>")[:300]
+    print(f"[bat_tu] {type(e).__name__}: {loi}", file=sys.stderr)
+
+
+CAU_LOI = "Bộ tính Bát tự gặp lỗi khi lập lá số này. Thử lại sau."
 
 
 # Ba ca mẫu trong goi_bat_tu/3_ca_mau_R12.0 là người thật: chỉ đọc khi chạy máy nhà và bật BAT_TU_CA_MAU=1.
@@ -82,7 +184,7 @@ def doc_bai(ma):
     ca = CA_MAU.get(ma)
     if os.environ.get("BAT_TU_CA_MAU") != "1" or not ca:
         return {"chua": True}
-    goc = os.path.normpath(os.path.join(ENGINE, "..", "..", "goi_bat_tu", "3_ca_mau_R12.0", ca))
+    goc = os.path.normpath(os.path.join(HERE, "..", "..", "goi_bat_tu", "3_ca_mau_R12.0", ca))
     with open(os.path.join(goc, "phieu_luan.md"), encoding="utf-8") as f:
         pl = f.read()
     with open(os.path.join(goc, "bai_luan.md"), encoding="utf-8") as f:
@@ -94,10 +196,17 @@ class handler(BaseHTTPRequestHandler):
     def do_POST(self):
         try:
             n = int(self.headers.get("content-length") or 0)
+            if n > 2048:
+                raise LoiNhap("Yêu cầu quá lớn.")
             hs = json.loads(self.rfile.read(n).decode("utf-8") or "{}")
             body, code = json.dumps(lap_phieu(hs), ensure_ascii=False), 200
-        except Exception as e:  # lỗi nhập hoặc lỗi script: trả lý do, không lộ đường dẫn máy
-            body, code = json.dumps({"loi": str(e).replace(ENGINE, "<engine>")}, ensure_ascii=False), 400
+        except LoiNhap as e:
+            body, code = json.dumps({"loi": str(e)}, ensure_ascii=False), 413 if "quá lớn" in str(e) else 400
+        except json.JSONDecodeError:
+            body, code = json.dumps({"loi": "Yêu cầu không hợp lệ."}, ensure_ascii=False), 400
+        except Exception as e:  # lỗi bộ tính: chi tiết vào nhật ký, trình duyệt chỉ nhận câu cho người đọc
+            ghi_nhat_ky(e)
+            body, code = json.dumps({"loi": CAU_LOI}, ensure_ascii=False), 500
         out = body.encode("utf-8")
         self.send_response(code)
         self.send_header("content-type", "application/json; charset=utf-8")
@@ -110,7 +219,14 @@ class handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     try:
         vao = json.loads(sys.stdin.read() or "{}")
-        print(json.dumps(doc_bai(vao["bai"]) if "bai" in vao else lap_phieu(vao), ensure_ascii=False))
-    except Exception as e:
+        print(json.dumps(doc_bai(vao["bai"]) if isinstance(vao, dict) and "bai" in vao else lap_phieu(vao), ensure_ascii=False))
+    except LoiNhap as e:  # mã 2: lỗi nhập, câu báo đưa thẳng cho người đọc
         print(json.dumps({"loi": str(e)}, ensure_ascii=False))
+        sys.exit(2)
+    except json.JSONDecodeError:
+        print(json.dumps({"loi": "Yêu cầu không hợp lệ."}, ensure_ascii=False))
+        sys.exit(2)
+    except Exception as e:  # mã 1: lỗi bộ tính, chi tiết chỉ vào nhật ký
+        ghi_nhat_ky(e)
+        print(json.dumps({"loi": CAU_LOI}, ensure_ascii=False))
         sys.exit(1)
