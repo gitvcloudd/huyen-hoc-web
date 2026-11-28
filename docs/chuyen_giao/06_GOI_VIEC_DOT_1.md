@@ -62,14 +62,14 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 
 ## WP3. Soát chữ giao diện
 
-**Chủ:** Antigravity soát và đề xuất; **Claude Code** áp vào `web/`. Antigravity **không sửa** `web/` hay các tệp `phuong_an/nguon/*.js`.
+**Chủ:** Antigravity soát, đề xuất, và từ 28/11 tự áp vào `web/` (sau khi người dùng duyệt). Chữ giao diện nằm ở `web/src/chu/vi.ts`. Không sửa các tệp `phuong_an/nguon/*.js` trừ khi để giữ khớp với phép so điểm ảnh (`07` Phần 5).
 
 - [ ] Gom mọi chữ người đọc thấy trong `docs/thiet_ke/phuong_an/nguon/` (PA4) và `web/` hiện có: nhãn, nút, thông báo, mẫu câu luận trong `pa4_luan.js`.
 - [ ] Chạy `lint_chu.py` trên toàn bộ.
 - [ ] Viết `luan/chung/SOAT_CHU_GIAO_DIEN.md`: bảng (vị trí, chữ hiện tại, chữ đề xuất, lý do, mức: chặn/cảnh báo). Có bảng nhãn tab ở `05` mục 4.
 - [ ] Các mẫu câu luận trong `pa4_luan.js`: không viết lại từng mẫu. Ghi rõ cả khối này **sẽ được thay** bằng bộ luận nền (WP5–WP7); chỉ đề xuất chữ tạm cho những câu sai nặng nhất (điểm 1–2).
 - [ ] Gửi danh sách 20 sửa đổi đáng nhất cho người dùng duyệt (gộp vào báo cáo).
-- [ ] Sau khi người dùng duyệt: ghi giao việc cho Claude Code ở `docs/thiet_ke/YEU_CAU_SOAT_CHU.md` (danh sách ô, chỉ chữ, không đổi bố cục).
+- [ ] Sau khi người dùng duyệt: áp vào `web/src/chu/vi.ts` (danh sách ô ghi ở `docs/thiet_ke/YEU_CAU_SOAT_CHU.md`, chỉ chữ, không đổi bố cục), chạy lại các bộ kiểm tìm theo chữ.
 
 ---
 
@@ -126,7 +126,7 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 
 ### WP7. Gói dữ liệu cho web
 - [ ] Xuất gói theo `04` mục 8, kèm `mo_ta.json` và `kiem/vector.json` (≥ 50 lá số).
-- [ ] Viết giao việc cho Claude Code: `docs/thiet_ke/YEU_CAU_VIEC_BO_LUAN.md` (bản TypeScript của khớp, chọn, viết; kiểm khớp với vector; đưa vào khung luận và tab căn cứ).
+- [ ] Viết yêu cầu (Antigravity tự làm, Claude chat soát): `docs/thiet_ke/YEU_CAU_VIEC_BO_LUAN.md` (bản TypeScript của khớp, chọn, viết; kiểm khớp với vector; đưa vào khung luận và tab căn cứ).
 
 ### WP8. Bát tự nền v1
 - [ ] Đặc trưng đọc từ `phieu.json`, `phieu_may.json` (`04` mục 5).
@@ -142,17 +142,17 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 
 ## WP11. Nhận `web/` từ Claude Code (thêm 27/11, sau nghiệm thu Việc 2)
 
-> **Hoãn, 28/11:** người dùng cho Claude Code làm thêm Việc 2b (`docs/thiet_ke/YEU_CAU_VIEC2B.md`) trước khi bàn giao. Các ô kỹ thuật dưới đây đã chuyển vào Việc 2b. Khi nhận `web/` sau Việc 2b, Antigravity chỉ làm ô đầu (chạy lại Phần 2 và 5 của `07`), rồi đối chiếu các ô còn lại với `VIEC2B_BAO_CAO.md`.
+> **Cập nhật 28/11, cuối ngày:** Việc 2b đã làm các ô kỹ thuật dưới đây (đánh dấu "đã làm ở Việc 2b") và `web/` đã chuyển cho Antigravity. Antigravity làm ô đầu (chạy lại Phần 2 và 5 của `07`), rồi xem bảng nợ ở `07` Phần 8.
 
 **Chủ:** Antigravity. **Đọc:** `07_BAN_GIAO_MA_WEB.md`, `docs/thiet_ke/VIEC2_BAO_CAO.md`. Claude chat đã nghiệm thu bản bàn giao: sơ đồ khớp kho, các phép kiểm có lệnh và số đo, phần riêng tư có bằng chứng. Các mục dưới đây là chỗ còn lại, làm trước khi sửa gì khác trong `web/`.
 
 - [ ] Chạy lại toàn bộ Phần 2 và Phần 5 của `07` trên máy mình. Ghi số đo vào báo cáo nhận việc. Lệch chỗ nào thì sửa `07` cho đúng.
-- [ ] Đưa Playwright vào `devDependencies` của `web/` (hiện mượn bản cài ở thư mục `astro-lens` của dự án khác). Bỏ đường dẫn mặc định trỏ sang dự án khác trong `scripts/kiem/chung.mjs`.
-- [ ] `src/lib/bat-tu/chay-py.ts`: gọi `api/bat_tu.py` theo đường dẫn tuyệt đối tính từ gốc `web/`, không theo thư mục đang chạy. Cho chọn lệnh Python qua biến môi trường (mặc định `python` trên Windows, `python3` nơi khác).
-- [ ] Thêm lối "bỏ qua tới nội dung" ở `ThanhDau` và `ThanhKetQua`; thêm vùng `aria-live` đọc tên các chữ căn cứ khi bấm chip (bảng "Còn lại" ở phần rà trợ năng của `VIEC2_BAO_CAO.md`, mục 2 và 5).
-- [ ] Sửa Phần 1 của `07`: so điểm ảnh Tử Vi là "15/18 ca dưới 0,5%, 3 ca lệch do làm tròn ở theme Tối", không phải "dưới 0,05%".
+- [x] (đã làm ở Việc 2b) Đưa Playwright vào `devDependencies` của `web/` (hiện mượn bản cài ở thư mục `astro-lens` của dự án khác). Bỏ đường dẫn mặc định trỏ sang dự án khác trong `scripts/kiem/chung.mjs`.
+- [x] (đã làm ở Việc 2b) `src/lib/bat-tu/chay-py.ts`: gọi `api/bat_tu.py` theo đường dẫn tuyệt đối tính từ gốc `web/`, không theo thư mục đang chạy. Cho chọn lệnh Python qua biến môi trường (mặc định `python` trên Windows, `python3` nơi khác).
+- [x] (đã làm ở Việc 2b) Thêm lối "bỏ qua tới nội dung" ở `ThanhDau` và `ThanhKetQua`; thêm vùng `aria-live` đọc tên các chữ căn cứ khi bấm chip (bảng "Còn lại" ở phần rà trợ năng của `VIEC2_BAO_CAO.md`, mục 2 và 5).
+- [x] (đã làm ở Việc 2b) Sửa Phần 1 của `07`: so điểm ảnh Tử Vi là "15/18 ca dưới 0,5%, 3 ca lệch do làm tròn ở theme Tối", không phải "dưới 0,05%".
 - [ ] **Trạng thái "chưa có bài"** (`ChuaCo` trong `KhungLuan.tsx`): giữ tạm, vì hiện chưa có đường luận nào cho hồ sơ mới. Khi bài nền Bát tự (WP8) chạy được thì **bỏ hẳn trạng thái này**: hồ sơ nào cũng có bài nền ngay. API `GET /api/bat-tu/bai` khi đó không bao giờ trả `chua` cho hồ sơ lập từ trang nhập. Đây là quyết định của người dùng (không có ai "chưa có bài").
-- [ ] Các mục "Cần người dùng quyết" của `VIEC2_BAO_CAO.md` làm theo câu trả lời ghi ở `00` (bảng quyết định, D8 đến D11).
+- [x] (đã làm ở Việc 2b; D8 hoãn) Các mục "Cần người dùng quyết" của `VIEC2_BAO_CAO.md` làm theo câu trả lời ghi ở `00` (bảng quyết định, D8 đến D11).
 
 ---
 
@@ -170,10 +170,10 @@ WP8 (bài nền Bát tự v1) dựa trên hợp đồng dữ liệu C1, nên là
 
 ## WP13. Phần hậu trường của website (thêm 28/11)
 
-> **Chuyển cho Claude Code, 28/11:** toàn bộ gói này nằm trong Việc 2b. Antigravity không làm, chỉ đọc `VIEC2B_BAO_CAO.md` khi nhận `web/`.
+> **Đã làm ở Việc 2b (28/11, Claude Code).** Bằng chứng ở `VIEC2B_BAO_CAO.md` và `PLAN.md` (dòng "V2b:"). Báo cáo viết ở `VIEC2B_BAO_CAO.md` thay cho `BAO_CAO_WP13.md`.
 
 **Chủ:** Antigravity, làm sau WP11. **Đọc:** `docs/thiet_ke/YEU_CAU_HAU_TRUONG.md` (danh sách ô đầy đủ nằm ở đó).
 
-- [ ] Nhóm **Chặn** (A1–A7): xong trước khi bất kỳ ai ngoài người dùng mở trang, kể cả bản xem trước ở D8. Quan trọng nhất là A1 (năm xem đang cố định 2026) và A2 (ngày sinh, tên, nơi sinh nằm trong phần truy vấn của đường dẫn).
-- [ ] Nhóm **Nên** (B1–B9).
-- [ ] `kiem_hau_truong.mjs` và báo cáo `BAO_CAO_WP13.md`.
+- [x] Nhóm **Chặn** (A1–A7): xong trước khi bất kỳ ai ngoài người dùng mở trang, kể cả bản xem trước ở D8. Quan trọng nhất là A1 (năm xem đang cố định 2026) và A2 (ngày sinh, tên, nơi sinh nằm trong phần truy vấn của đường dẫn).
+- [x] Nhóm **Nên** (B1–B9).
+- [x] `kiem_hau_truong.mjs` và báo cáo (ở `VIEC2B_BAO_CAO.md`).

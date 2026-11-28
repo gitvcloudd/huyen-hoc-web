@@ -5,10 +5,16 @@ Trí nhớ chung của dự án. Ai làm xong việc gì thì cập nhật tệp
 ## Quy ước phối hợp
 
 - **Claude ở ứng dụng chat (claude.ai):** lên kế hoạch, thảo luận, thiết kế, viết tri thức. Kết quả ghi vào `PLAN.md` hoặc `docs/` để Claude Code đọc được.
-- **Claude Code:** thực thi trong kho này: viết mã, chạy thử, commit, đẩy lên GitHub. Không tự đổi hướng lớn mà không ghi lại ở đây.
-- **Antigravity:** quét và chắt lọc tri thức ở `D:\AI AGENTS\Daily chat` (và sách Tử Vi vào `tuvi_kb.sqlite`); kết quả chép sang kho này dưới dạng tệp.
+- **Claude Code:** thực thi trong kho này khi được giao một việc cụ thể: viết mã, chạy thử, commit, đẩy lên GitHub. Không tự đổi hướng lớn mà không ghi lại ở đây. Từ 28/11 không sửa `web/` trừ khi được giao lại.
+- **Antigravity:** quét và chắt lọc tri thức ở `D:\AI AGENTS\Daily chat` (và sách Tử Vi vào `tuvi_kb.sqlite`); bộ luận nền `luan/`; giữ `web/` từ 28/11 (`docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md` mục 11).
 - Skill và cơ sở tri thức Bát tự chỉ sửa ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE` (dự án "Bát Tự"). Ở đây chỉ dùng bản chép (`goi_bat_tu/`, `engine/bat_tu/`).
 - Ngày giờ sinh và bài luận của người thật chỉ nằm trong kho riêng tư `huyen-hoc-web`.
+
+## Trạng thái (28/11/2026, cuối ngày)
+
+- Website "Vấn Thiên Các" xong Việc 2 và Việc 2b (tới Giai đoạn 8), chạy ở máy nhà, chưa triển khai. `web/` đã chuyển cho Antigravity.
+- Bàn giao tổng thể, bản đồ kho, quyết định đang chờ và việc kế tiếp theo từng người: `docs/BAN_GIAO.md`. Bảng quyết định đầy đủ: `docs/chuyen_giao/00_DOC_TRUOC.md`.
+- Việc kế tiếp chính: Antigravity nhận `web/` (WP11), chạy tiếp tri thức Tử Vi và bộ luận nền (WP0–WP5, WP10), làm R12.3 ở dự án "Bát Tự" (WP12); Claude chat nghiệm thu Việc 2b.
 
 ## Đã làm
 

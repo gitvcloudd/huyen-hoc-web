@@ -206,7 +206,7 @@ Chương Tổng quan (Tử Vi) tóm 3–5 ý điểm cao nhất của cả lá s
 
 ## 8. Gói dữ liệu cho web
 
-Antigravity xuất, Claude Code đọc. Mỗi môn một thư mục `luan/goi/<mon>/<phien_ban>/`:
+Antigravity xuất, bên giữ `web/` đọc (Antigravity từ 28/11). Mỗi môn một thư mục `luan/goi/<mon>/<phien_ban>/`:
 
 | Tệp | Nội dung | Tải khi |
 |---|---|---|
@@ -216,7 +216,7 @@ Antigravity xuất, Claude Code đọc. Mỗi môn một thư mục `luan/goi/<m
 | `can_cu/<cung>.json` | luật gốc: sách, trang, `exact_quote` | mở tab căn cứ |
 | `kiem/vector.json` | đầu vào và đầu ra mẫu để kiểm khớp | chỉ khi chạy kiểm |
 
-- Bộ khớp và bộ ghép **có bản Python tham chiếu** trong `luan/<mon>/ghep/`. Bên giữ `web/` viết bản TypeScript cho web (Claude Code cho tới hết Việc 2, sau đó Antigravity, xem `02` mục 11). Bản TypeScript phải ra **đúng y hệt** bản Python trên `kiem/vector.json` (tối thiểu 50 lá số giả).
+- Bộ khớp và bộ ghép **có bản Python tham chiếu** trong `luan/<mon>/ghep/`. Bên giữ `web/` viết bản TypeScript cho web (Antigravity từ 28/11, xem `02` mục 11). Bản TypeScript phải ra **đúng y hệt** bản Python trên `kiem/vector.json` (tối thiểu 50 lá số giả).
 - Đặc trưng lá số Tử Vi lấy từ `@nhatnguyet/ziwei` (thư viện web đang dùng). Bản tham chiếu Python dùng cùng thư viện qua `nghien_cuu/tu_vi/iz.mjs`, để hai bên chung một nguồn đặc trưng.
 - Đổi định dạng gói thì tăng số phiên bản chính và báo bên web.
 

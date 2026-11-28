@@ -65,20 +65,20 @@ v1 xong khi **tất cả** các dòng dưới đây đều đạt.
 
 ### Vừa (mỗi mục vài ngày)
 
-5. Ứng dụng web thật (Claude Code đang làm Việc 2).
+5. Ứng dụng web thật. **Đã có** (Việc 2, Việc 2b; `07`).
 6. Đưa dữ liệu luận lên web: định dạng gói dữ liệu, kích thước, cách tải (xem `04` mục 8).
-7. Lớp riêng tư và lên mạng.
+7. Lớp riêng tư và lên mạng. Đã có lớp mã vào trang tối thiểu và các bước triển khai dự kiến (`07` Phần 10); chưa triển khai, chưa có lớp riêng tư đầy đủ (F8).
 8. Đường chạy AI cho Bát tự ngoài máy người dùng (Gemini tách bước, hoặc GitHub Actions). Phải đo thời gian thật.
-9. Xuất PDF.
-10. Trang Phương pháp, trang giới thiệu, trang lỗi, trang trống.
+9. Xuất PDF. **Đã có** bản in A4 lưu được PDF từ trình duyệt (Việc 2b Giai đoạn 8).
+10. Trang Phương pháp, trang giới thiệu, trang lỗi, trang trống. Trang lỗi và trang trống đã có; trang Phương pháp chờ Claude chat soạn chữ.
 
 ### Nhỏ nhưng dễ quên
 
-11. Soát toàn bộ chữ trên giao diện: tên tab, nút, thông báo, chú thích (ví dụ "Ra ngoài").
-12. Dữ liệu mẫu để thử: vài lá số giả công khai được, thay cho ba ca người thật.
-13. Giờ sinh không rõ: cho chọn "không rõ giờ", Bát tự chạy ba trụ, Tử Vi báo không lập được.
-14. Năm nhuận âm lịch, giờ Tý đầu và giờ Tý cuối, giờ mùa hè trước 1975 ở Việt Nam, sinh ở nước ngoài. Ghi rõ trang xử thế nào.
-15. Ghi phiên bản: bài luận ghi rõ được tạo bằng bộ luật phiên bản nào, để sau này tái tạo được.
+11. Soát toàn bộ chữ trên giao diện: tên tab, nút, thông báo, chú thích (ví dụ "Ra ngoài"). Chữ đã gom về `web/src/chu/vi.ts`, nhãn tab Tử Vi đã đổi; soát toàn bộ theo `05` vẫn là WP3.
+12. Dữ liệu mẫu để thử: vài lá số giả công khai được, thay cho ba ca người thật. Web đã dùng lá số giả cho ảnh và kiểm; bộ tính vẫn còn ngày sinh ba ca trong ca tự kiểm (A11).
+13. Giờ sinh không rõ: cho chọn "không rõ giờ", Bát tự chạy ba trụ, Tử Vi báo không lập được. Hiện web lập theo giờ Tý và nhắc rõ; Bát tự ba trụ chờ skill.
+14. Năm nhuận âm lịch, giờ Tý đầu và giờ Tý cuối, giờ mùa hè trước 1975 ở Việt Nam, sinh ở nước ngoài. **Đã làm** ở Việc 2b (B9), theo đề xuất D12.
+15. Ghi phiên bản: bài luận ghi rõ được tạo bằng bộ luật phiên bản nào, để sau này tái tạo được. Dòng phiên bản đã có (bản dựng, bộ tính, bộ luật "chưa có").
 16. Sao lưu cơ sở dữ liệu và thư viện lời (hiện chỉ có trên một máy).
 
 ## 5. Lộ trình
@@ -87,7 +87,7 @@ Các mốc nối tiếp nhau. Trong mỗi mốc các mảng chạy song song. Kh
 
 ### M0. Nền móng (đang chạy)
 - Antigravity: chạy tiếp Pha 3A (Đợt A, B) theo file 06.
-- Claude Code: Việc 2 (ứng dụng web, Bát tự giao diện).
+- Claude Code: Việc 2 (ứng dụng web, Bát tự giao diện). **Xong 28/11** cùng Việc 2b; `web/` đã chuyển cho Antigravity.
 - **Xong khi:** Việc 2 báo cáo đạt; Pha 3A hết Đợt A, B.
 
 ### M1. Lời và căn cứ

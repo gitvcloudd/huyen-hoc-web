@@ -1,104 +1,126 @@
-# BÀN GIAO: WEBSITE CÁ NHÂN LUẬN TỬ VI VÀ BÁT TỰ
+# BÀN GIAO TỔNG THỂ: WEBSITE "VẤN THIÊN CÁC" (TỬ VI VÀ BÁT TỰ)
 
-Ngày 24/11/2026 (cập nhật: kèm gói Bát tự, quy tắc nội dung, hướng bộ luận không phụ thuộc AI; đính chính mục 3b ngày 25/11/2026). Viết cho phiên làm việc mới (chat mới, dự án mới hoặc Claude Code). Đọc hết trước khi làm.
+Viết lại ngày 28/11/2026, sau Việc 2b và sau khi `web/` chuyển cho Antigravity. Thay bản 24/11 (bản cũ còn trong lịch sử git). Viết cho phiên làm việc mới của bất kỳ tác tử nào: Antigravity, Claude Code, Claude ở ứng dụng chat.
+
+**Đọc theo thứ tự:** tệp này → `docs/chuyen_giao/00_DOC_TRUOC.md` (quyết định đang chờ) → `docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md` (ai làm gì, bất biến) → tài liệu của mảng mình làm (bảng ở mục 9). Sau mỗi lần nén ngữ cảnh, đọc lại `00` và `02`.
 
 ## 1. Người dùng và cách làm việc
 
-- Vương Nguyễn, nói tiếng Việt, xưng "mình", gọi Claude là "bạn". Thích câu trả lời bằng văn xuôi, gọn; không thích phải làm tay nhiều bước, không thích bị hỏi đáp từng câu một.
-- Người dùng không tự xem được Tử Vi hay Bát tự. Claude được toàn quyền quyết định phần chuyên môn và kỹ thuật; chỉ hỏi những điều thật sự thuộc về người dùng (mục đích, phong cách, phái).
-- Nguyên tắc luận của skill Bát tự R12 (đính chính ngày 25/11/2026: đây là nguyên tắc của skill, không phải chủ đích của người dùng, không mặc định áp cho website): luận đúng lý thuyết của sách gốc, không chỉnh kết luận cho khớp một người cụ thể ("không gọt chân cho vừa giày"). Lá số cho xu hướng, hoàn cảnh sống quyết định hình thức. Mỗi kết luận phải nói rõ thẻ tri thức đứng sau nó ở mức nào (đã kiểm ngoài mẫu, kiểm không ủng hộ, hay chỉ theo sách); phần chưa kiểm thì nói ở mức xu hướng.
+- Vương Nguyễn, nói tiếng Việt, xưng "mình", gọi tác tử là "bạn". Thích văn xuôi, gọn. Không muốn làm tay nhiều bước, không muốn bị hỏi dồn từng câu.
+- Người dùng không tự xem được Tử Vi hay Bát tự. Tác tử tự quyết phần chuyên môn và kỹ thuật; chỉ hỏi điều thuộc về người dùng (phong cách, phái, giọng luận, ai được xem, chi phí).
+- Câu hỏi chưa được trả lời thì làm theo đề xuất đã ghi ở `00`, và nói rõ là đang theo đề xuất.
+- Mọi chữ cho người đọc (giao diện, bài luận, báo cáo) theo `docs/chuyen_giao/05_CHUAN_TIENG_VIET_VA_AUDIT.md`.
 
 ## 2. Mục tiêu
 
-Một website cá nhân để lập lá số và luận **Tử Vi** và **Bát tự**, xem cho mình và bạn bè. Không thương mại, không thu tiền. Chỉ hai môn này, không lan sang chỉ tay, khuôn mặt, Kỳ Môn, Mai Hoa.
+Một website cá nhân lập lá số và luận **Tử Vi** và **Bát tự**, cho người dùng và bạn bè. Không thương mại, không thu tiền, chỉ hai môn này. Tên trang: **Vấn Thiên Các** (chốt 28/11).
 
-Quyết định đã có:
-- Hoàn toàn miễn phí (hosting, API).
-- Dùng mọi nguồn public (thư viện, repo, sách); người dùng không muốn lăn tăn về giấy phép vì đây là dùng cá nhân.
-- Giao diện phải thật chỉn chu; phong cách chưa chốt.
+Website v1 (chi tiết ở `docs/chuyen_giao/01_TAM_NHIN_V1_VA_LO_TRINH.md`): nhập ngày giờ sinh → lá số → **bài nền tự sinh không cần AI**, có tab căn cứ dẫn về sách; AI chỉ là lớp làm bài sâu hơn và Hỏi AI. Xem hợp, Thư viện để sau v1.
 
-## 3. Tài sản đã có
+## 3. Hiện trạng theo mảng (28/11/2026)
 
-**Gói mang sang:** `goi_bat_tu\`, nằm cạnh tài liệu này trong thư mục website (đọc `DANH_MUC.md` trong đó trước). Gồm:
+### 3.1 Website (`web/`): đã chạy ở máy nhà, chưa lên mạng
 
-- `1_skill_R12.2/`: skill luận Bát tự bản hiện hành, gói Claude và gói Gemini web, kèm hướng dẫn chạy. Quy trình: Tính (`bazi_calc.py`) → Phiếu máy hai bước (`phieu_may.py`) → Phiếu luận (cổng `kiem_phieu.py`) → Viết bài 10 chương (cổng `kiem_bai.py`) → xuất DOCX (`xuat_docx.py`). Chạy tốt trên Gemini (Antigravity tự chạy một ca khoảng 13–14 phút). Python thuần, không cần thư viện ngoài; bảng tra lịch, tiết khí, múi giờ Việt Nam nằm trong `calendar/`.
-- `2_co_so_tri_thuc/`: toàn bộ cơ sở tri thức Bát tự. `co_so_the.json` có 150 thẻ (17 mảng) và 48 loại cách vận; các tài liệu `01`–`13` giải thích từng thẻ lấy từ đâu; `du_lieu/` có ca trong sách đã số hóa và bộ kiểm mù; `nguyen_mau/` có mô-đun nghiên cứu và bài kiểm.
-- `3_ca_mau_R12.0/`: ba bài luận chạy thật (lá số, phiếu máy, phiếu luận, bài luận). Dữ liệu mẫu cho giao diện và ca kiểm bộ máy. Ngày sinh người thật, chỉ để trong kho riêng tư.
-- `4_ghi_chep/`: nhật ký phiên bản, kế hoạch tri thức, danh mục sách gốc, từ vựng thuật ngữ.
+- **Đã có:** ứng dụng Next.js 16 với khung chung nhiều môn; trang chủ, trang nhập, "Lá số đã lập" (xóa, hoàn tác, xuất, nhập tệp); trang Tử Vi (giao diện PA4, lá số vẽ bằng `@nhatnguyet/ziwei`); trang Bát tự (bàn tứ trụ, đường nối hợp xung, ngũ hành, thước vận ba tầng, khung luận hai chế độ Đọc bài và Xem căn cứ); ba theme Sáng, Ấm, Tối; in A4 và lưu PDF; ảnh PNG.
+- **Bộ tính:** Tử Vi tính trên trình duyệt. Bát tự chạy script Python thật của skill R12.2; lúc dựng được kiểm SHA-256 rồi chép vào `web/bo-tinh/`; kết quả qua web trùng từng byte với chạy tay.
+- **Hậu trường (Việc 2b):** thông tin sinh nằm ở phần `#` của đường dẫn (không lên máy chủ); năm xem theo ngày hiện tại; múi giờ lịch sử Việt Nam 1947–1975 và sinh ở nước ngoài; đầu HTTP bảo vệ, `robots.txt` chặn; trang 404 và trang lỗi tiếng Việt; lớp mã vào trang tối thiểu (biến `MA_VAO_TRANG`); dòng phiên bản ở chân trang, bản in, ảnh.
+- **Kiểm:** 12 bộ kiểm tự động và 2 script chụp ảnh (Playwright, Chromium và WebKit), danh sách và số đo ở `07` Phần 5. GitHub Actions chạy phần chính mỗi lần đẩy (khoảng 7 phút).
+- **Chưa có:** bài luận thật. Tử Vi hiện chữ mẫu ghép từ từ điển sao ngắn; Bát tự có bài cho lá số giả (viết tay) và ba ca người thật (chỉ ở máy nhà), hồ sơ khác hiện "Phần luận tự động chưa nối". Hỏi AI chưa nối. Xem hợp, Thư viện, Phương pháp là trang "Sắp có". Chưa triển khai Vercel (D8 hoãn).
+- **Chủ:** Antigravity, từ 28/11 (`02` mục 11). Claude Code không sửa `web/` trừ khi được giao lại.
+- **Tài liệu:** `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` (cách chạy, sơ đồ mã, luồng dữ liệu, bẫy, nợ kỹ thuật, các bước triển khai dự kiến); `docs/thiet_ke/VIEC2_BAO_CAO.md`, `VIEC2B_BAO_CAO.md`; `docs/thiet_ke/THANH_PHAN.md`.
 
-**Ở lại `BAT_TU_WORKSPACE` (không mang sang):** sách gốc `09_SOURCE_CORPUS\` (Trích Thiên Tủy, Tử Bình Chân Thuyên, Manh phái, Lục thân cao cấp...; **chưa có sách Tử Vi**); dữ kiện đời thật của các ca (`00_DU_KIEN_DOI_THAT...`, `04_CASES\`), chỉ dùng chấm lần cuối, không dùng để chỉnh luật; các bản skill cũ. Project "Bát Tự" trên claude.ai có `claude/TRANG_THAI_R11.md` (trạng thái skill).
+### 3.2 Tri thức và bộ luận nền Tử Vi: đang làm, chưa lên web
 
-Điểm mạnh riêng: bài luận tiếng Việt dài, có căn cứ sách, có cổng kiểm chất lượng, có bảng độ chắc từng thẻ. Các site mẫu đa số mạnh ở lập lá số và giao diện, phần luận ngắn hoặc giao hết cho AI chat.
+- Cơ sở tri thức ở `D:\AI AGENTS\Daily chat\tuvi-kb` (`tuvi_kb.sqlite`), Antigravity cầm. Số đo ngày 27/11: khoảng 19.000 luật có câu trích đã đối chiếu; Pha 3A đang chạy; Pha 4 (gộp luật) và Pha 5 (bộ luận) chưa làm. Số mới nhất xem `D:\AI AGENTS\Daily chat\Claude.md`.
+- Bộ biên dịch điều kiện v0 (`nghien_cuu/tu_vi/tvdsl.py`) đọc được 82% luật bản mới mà không cần AI.
+- Thiết kế bộ luận nền: `docs/chuyen_giao/04_KIEN_TRUC_BO_LUAN.md`. Thư mục `luan/` trong kho **chưa tạo** (WP2).
+- Bộ lập lá số Tử Vi đã chốt: Nhật Nguyệt (`@nhatnguyet/ziwei`), kiểm trên 3.014 lá số, lịch Việt 0 lệch (`docs/BAO_CAO_BO_LAP_LA_SO_VA_TU_VUNG_DIEU_KIEN.md`).
 
-Điểm thiếu: Tử Vi chưa có bộ tính, chưa có sách trong kho, chưa có thẻ tri thức. Bát tự chưa tự luận được nếu không có AI (xem mục 5c).
+### 3.3 Bát tự: skill R12.2, phần luận còn cần AI
 
-## 3b. Quy tắc nội dung của skill Bát tự R12 (chỉ là giới hạn của skill)
+- Bản gốc skill và tri thức ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE` (dự án "Bát Tự"). Kho này chỉ có bản chép: `goi_bat_tu/` (danh mục ở `goi_bat_tu/DANH_MUC.md`) và `engine/bat_tu/` (bản giải nén, `NGUON.md` ghi phiên bản và SHA-256). **Không sửa hai thư mục này.**
+- Máy tính được tứ trụ, đại vận, lưu niên, lưu nguyệt, lực ngũ hành, thập thần, quan hệ, lục thân. Phần luận (chốt cách, dụng, hỉ, kỵ; khớp thẻ; viết bài) còn cần AI, khoảng 13–14 phút một ca.
+- Việc website cần từ skill (R12.3, nhóm A1–A11): `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`. Mục mới A11: ca tự kiểm trong bộ tính đang dùng ngày sinh người thật.
+- Hướng bỏ AI ở lõi (đợt R13): viết lại điều kiện thẻ thành luật máy kiểm được, luật chọn nền theo thứ tự sách, đoạn văn mẫu cho từng thẻ. Cho v1, Bát tự dùng cách gọn ở `04` mục 5: luận phần máy đã tính chắc, không đòi chốt dụng thần.
+- Các quy tắc nội dung viết trong skill R12 (tình cảm trước hôn nhân ngang hôn nhân, thời điểm nói thành khoảng năm, không chẩn bệnh, không nói tuổi thọ…) **chỉ là giới hạn của skill**, không phải chủ đích của người dùng, không tự động áp cho Tử Vi hay bài nền của website (đính chính 25/11).
 
-Đính chính ngày 25/11/2026: các quy tắc dưới đây được viết vào skill luận Bát tự R12. Chúng là giới hạn của skill đó, không phải chủ đích của người dùng. Chúng chỉ áp khi chạy skill R12. Chúng không áp cho Tử Vi, và không mặc định áp cho phần luận riêng của website (kể cả bài máy tự sinh ở mục 5c). Nội dung website luận thế nào thì người dùng sẽ tự quyết sau.
+## 4. Ai cầm gì
 
-- Tình cảm, yêu đương trước hôn nhân ngang hàng với hôn nhân: người xem đa số trẻ, có người chưa muốn cưới, yêu lâu, hoặc độc thân.
-- Thời điểm tình cảm nói thành **khoảng năm** (không quá 3 năm, trong cửa sổ Lưu Niên 5 năm), không nói "năm cưới"; mời người xem cho mốc thật để tái luận.
-- Lá số cho xu hướng; hoàn cảnh và môi trường sống quyết định hình thức (tài liệu `13_MOI_TRUONG_SONG.md`). Không chỉnh luật cho khớp một người cụ thể.
-- Thẻ "kiểm không ủng hộ" chỉ nói ở mức xu hướng; thẻ "theo sách, chưa kiểm" nói rõ là theo sách.
-- Đổi nhãn đạo đức cổ thành lời trung tính; không gợi nghề phi pháp; không chẩn đoán bệnh cụ thể; không nói tuổi thọ.
+| Ai | Cầm |
+|---|---|
+| Người dùng | Quyết phong cách, phái, phạm vi, giọng luận, ai được xem, chi phí. Đọc thử bài mẫu. |
+| Claude (ứng dụng chat) | Kiến trúc, đặc tả, soát, viết giao việc. Giữ `docs/chuyen_giao/` và `docs/thiet_ke/`. |
+| Antigravity | `web/` (từ 28/11), `tuvi-kb`, bộ luận nền `luan/`, thư viện lời, soát chữ, bộ ca chuẩn, đường AI Bát tự, dự án "Bát Tự" ở `BAT_TU_WORKSPACE`. |
+| Claude Code | Chỉ làm khi được giao một việc cụ thể có yêu cầu viết theo mẫu `docs/thiet_ke/YEU_CAU_VIEC2.md`. |
 
-## 4. Site và repo tham khảo
+Chi tiết và phần "không đụng" ở `02` mục 1 và 2.
 
-| Nguồn | Lấy cảm hứng gì |
-| --- | --- |
-| iztro.com, ziwei.pub (thư viện `iztro`, JS, có tiếng Việt, có cấu hình theo phái) | bộ lập lá số Tử Vi, cách vẽ lá số |
-| ouranic.cn | trang kết quả: một câu tiêu đề tóm người, biểu đồ lục giác các mặt đời sống, ba thẻ (điểm mạnh, cách quan hệ, bài học), tab theo từng mặt; lá số có chế độ Phi tinh, Tam hợp, Tứ hóa với mũi tên |
-| app.ziwei.pro (StarAsk), zwknows.vercel.app | luận bằng AI, khung chat cạnh lá số |
-| tuvi-mcp.vercel.app (TuViMCP, Python, lối Tử Vi Việt: Tuần, Triệt, tên sao Hán Việt) | lá số kiểu Việt, chat AI (ảnh chụp từng báo lỗi API 503: chat trực tiếp dễ chập chờn) |
-| github.com/Nhat-Nguyet/nhatnguyet-lunar-ziwei-bazi-numerology (JS và Python, mặc định lịch Việt, có Tử Vi và Bát tự, có lớp tương thích iztro) | bộ tính thứ hai để đối chiếu, nhất là lịch Việt |
-| mingai.fun/bazi (太卜) | trang Bát tự |
+## 5. Kiến trúc đã dựng
 
-## 5. Kiến trúc đề xuất (chưa làm)
+- **Web:** Next.js 16.4, React 19.3, App Router, `cacheComponents`; CSS chép từ bản thiết kế PA4 (không dùng lớp Tailwind cho trang). Chữ giao diện gom ở `web/src/chu/vi.ts`.
+- **Trang kết quả dựng ở trình duyệt:** `/ho-so/<mã>/<môn>#l=…&d=…&g=…&gio=…&nx=…`. Hồ sơ lưu trong localStorage của trình duyệt, có xuất và nhập tệp. Chưa có cơ sở dữ liệu máy chủ.
+- **Bát tự:** `POST /api/bat-tu` chạy `web/api/bat_tu.py` → `bazi_calc.py`, `phieu_may.py` của bản chép. Bài luận qua `GET /api/bat-tu/bai` (trạng thái `xong`, `dang`, `chua`, `loi`).
+- **Chỗ cắm bộ luận nền:** gói dữ liệu theo `04` mục 8, bộ ghép TypeScript phải khớp bản Python (chờ Antigravity chốt định dạng; đề xuất ở `07` Phần 4).
+- **Triển khai dự kiến:** Vercel bản miễn phí, hàm Python cho bộ tính, dự phòng Vercel Services; các bước ở `07` Phần 10. Chưa làm.
 
-- **Công cụ:** viết mã bằng Claude Code trên một kho GitHub riêng tư (thư mục riêng, xem mục 5b); nghiên cứu, thiết kế và viết tri thức ở ứng dụng Claude.
-- **Giao diện:** Next.js và Tailwind, phông tiếng Việt đẹp (Be Vietnam Pro, Noto Serif). Đưa lên Vercel bản miễn phí (Hobby).
-- **Lá số Tử Vi:** tính ngay trên trình duyệt bằng `iztro` hoặc thư viện Nhật Nguyệt, chỉnh hiển thị theo lối Việt.
-- **Lá số Bát tự:** dùng lại nguyên `bazi_calc.py` và `phieu_may.py` qua hàm Python miễn phí của Vercel, để trang web và skill cho cùng một kết quả.
-- **Bài luận, hai chế độ:**
-  - *Bài đầy đủ:* chạy skill R12 ngoài trang (Antigravity hoặc Gemini web, miễn phí), rồi đưa bài lên. Trang trình bày kiểu tạp chí: tóm tắt, mục lục, chương, bảng đại vận.
-  - *Hỏi nhanh:* chat gọi Gemini bằng khóa API miễn phí của người dùng, kèm lá số và phiếu máy làm ngữ cảnh, có giới hạn lượt.
-- **Dữ liệu:** chưa cần cơ sở dữ liệu; lưu thành tệp trong kho riêng tư.
-- **Riêng tư:** ngày giờ sinh của bạn bè là thông tin riêng. Kho để riêng tư; trang bài luận của từng người có mã truy cập hoặc đường dẫn khó đoán.
+## 6. Bản đồ kho
 
-## 5b. Thư mục trên máy
+Kho git riêng tư `huyen-hoc-web` (GitHub), thư mục `D:\AI AGENTS\Antigravity\Huyen hoc cao cap`:
 
-- **Thư mục website:** `D:\AI AGENTS\Antigravity\Huyen hoc cao cap\` (đã tạo ngày 25/11/2026). Hiện có tài liệu này, `CLAUDE.md` và `goi_bat_tu\`. Chưa có mã, chưa thành kho git.
-- **`BAT_TU_WORKSPACE` giữ vai kho nghiên cứu**, không chứa mã website. Skill và cơ sở tri thức vẫn sửa ở đó (dự án "Bát Tự"). Mỗi khi skill có bản mới, chép lại sang `goi_bat_tu\` và cập nhật `DANH_MUC.md`.
-- **Khi bắt đầu viết mã,** Claude tự sắp lại: tài liệu này vào `docs/BAN_GIAO.md`, giải nén gói skill Claude vào `engine/bat_tu/` kèm `NGUON.md` ghi phiên bản, tạo kho git và đẩy lên GitHub riêng tư. Người dùng không phải làm tay.
-- **Bài luận của bạn bè** (chạy bằng skill ngoài trang) lưu trong thư mục website, chỗ riêng tư.
-- `BAT_TU_WORKSPACE\10_WEBSITE\` là bản tạm cũ, giống hệt nội dung đã chép sang; người dùng xóa được.
+| Đường dẫn | Là gì |
+|---|---|
+| `AGENTS.md`, `CLAUDE.md` | lối vào cho tác tử |
+| `PLAN.md` | trí nhớ chung: việc đã làm, có bằng chứng |
+| `docs/BAN_GIAO.md` | tệp này |
+| `docs/chuyen_giao/` | bộ chuyển giao `00`–`07`; báo cáo của Antigravity đặt tên `BAO_CAO_*.md` |
+| `docs/thiet_ke/` | yêu cầu và báo cáo từng việc web, đặc tả giao diện, bản thiết kế PA4 (`phuong_an/`), ảnh |
+| `docs/de_xuat/` | đề xuất cho dự án "Bát Tự" |
+| `web/` | ứng dụng (Antigravity) |
+| `engine/bat_tu/`, `goi_bat_tu/` | bản chép skill Bát tự, chỉ đọc; `goi_bat_tu/3_ca_mau_R12.0/` là ba ca người thật |
+| `nghien_cuu/tu_vi/` | mã kiểm bộ lập lá số Tử Vi, bộ biên dịch điều kiện v0 |
+| `.github/workflows/kiem-web.yml` | kiểm tự động trên GitHub |
 
-## 5c. Hướng tới bộ luận không phụ thuộc AI
+Ngoài kho: `D:\AI AGENTS\Daily chat\tuvi-kb` (tri thức Tử Vi), `D:\AI AGENTS\Daily chat\Claude.md` (báo cáo trạng thái tri thức), `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE` (skill Bát tự gốc, sách gốc, dữ kiện đời thật của các ca).
 
-Người dùng muốn về sau website tự luận được bằng luật có sẵn, AI chỉ là lớp phụ. Hiện trạng:
+## 7. Riêng tư và bất biến (tóm tắt; đầy đủ ở `02` mục 6, 7)
 
-- **Máy đã làm được:** lập tứ trụ, đại vận, lưu niên; đếm ngũ hành, thập thần, cường nhược, hàn nhiệt; tổ công Manh phái; hợp xung hình hại; lục thân (sao và cung phối ngẫu, khoảng năm tình cảm); dịch mã, không vong; đề xuất cách cục và phù ức; tra bảng vận theo cách (48 loại); khi đã có nền (cách, dụng, hỉ, kỵ) thì `kiem_nen` tự bật các thẻ bảng kiểm, khí thế, sức khỏe.
-- **Còn do AI làm:** (1) chốt nền ở bước 2: đề xuất của máy kiểm ngoài mẫu chưa hơn cách đoán luôn "vận tốt" (bảng vận theo cách đúng 16/31, so với 74%; phù ức đúng 19/25, so với 72%); (2) khớp khoảng 130 thẻ, vì điều kiện `mau` của thẻ đang viết bằng lời, chỉ 2 thẻ có đặc trưng máy; (3) xâu chuỗi các thẻ thành bài văn.
-- **Muốn bỏ AI ở lõi thì cần ba việc, làm ở dự án "Bát Tự" (đợt R13):** viết lại điều kiện từng thẻ thành luật máy kiểm được, dựa trên đặc trưng `phieu_may` đã có; luật chọn nền theo đúng thứ tự trong sách (cách cục trước, rồi phù ức, điều hậu), trả về cả phương án và độ chắc, không chỉnh theo ca thật; mỗi thẻ thêm một đoạn văn mẫu có chỗ điền, cộng luật ưu tiên khi hai thẻ trái nhau (theo `XAU_CHUOI_VA_DO_CHAC.md`). Kiểm bằng ca trong sách (`du_lieu/`), giữ nguyên bảng độ chắc.
-- **Kết quả cho website:** bài máy tự sinh từ thẻ, ổn định, cùng lá số cho cùng bài; AI (nếu có) chỉ chuốt câu và trả lời hỏi đáp. Thiết kế dữ liệu website nên để chỗ cho lớp này ngay từ đầu: lá số → đặc trưng → danh sách thẻ bật (mã, độ chắc, nguồn) → văn bản.
+- Kho để riêng tư. Ngày giờ sinh và bài luận của bạn bè là thông tin riêng.
+- Ba ca người thật (`goi_bat_tu/3_ca_mau_R12.0/`) chỉ dùng ở máy nhà, bật bằng `BAT_TU_CA_MAU=1`; không vào bản dựng, ảnh, bộ ca chuẩn, máy kiểm GitHub (workflow tự thất bại nếu biến này được đặt). Lưu ý: bộ tính R12.2 có ngày giờ sinh ba ca trong ca tự kiểm, và `web/scripts/bat-tu/kiem_khop.mjs` cũng ghi chúng (nợ ở `07` Phần 8).
+- Không ghi khóa API hay mã vào trang vào tệp nào; chỉ đặt bằng biến môi trường.
+- Không sửa `engine/`, `goi_bat_tu/`, skill và tri thức Bát tự ở kho này.
+- Ảnh và ca kiểm dùng lá số giả (12/08/1994 07:20 nữ cho Bát tự, 19/09/1990 20:00 nam cho Tử Vi).
 
-## 6. Câu hỏi còn mở và cập nhật ngày 25/11/2026
+## 8. Quyết định đang chờ người dùng
 
-1. **Phong cách:** chưa chốt. Người dùng còn ít định hướng hình ảnh và chưa rõ các site làm thế nào; muốn Claude hỗ trợ khảo sát repo GitHub và site mẫu trước, rồi mới chọn bố cục. Claude nghiêng về lai: giao diện hiện đại cho phần tóm tắt và lá số, dẫn vào bài luận kiểu tạp chí.
-2. **Phái Tử Vi:** khả năng cao theo lối Việt, bỏ lối Trung Quốc của Nghê Hải Hạ (chưa chốt hẳn).
-3. **Chế độ luận:** đã chốt có cả hai: luận trực tiếp (máy tự luận từ cơ sở tri thức Tử Vi đã hệ thống hóa theo cung, sao, chuỗi liên kết và biến thể, đủ chất lượng mà không cần AI, chạy mượt) và chat AI để luận thêm từ lá số.
-4. **Tri thức Tử Vi:** người dùng đã có sách Tử Vi thật, đang để Antigravity chắt lọc và số hóa (33 sách PDF, cơ sở `tuvi_kb.sqlite`, luật phân loại BASE_RULE / EXCEPTION_RULE / CAVEAT, có gắn phái). Phần này phục vụ luận, không phải lập lá số.
-5. **Cách làm việc:** dự kiến Claude ở ứng dụng Claude lên kế hoạch và thảo luận; Claude Code thực thi mã; `CLAUDE.md` và `PLAN.md` trong kho làm trí nhớ chung. GitHub đã kết nối, chưa tạo kho.
-6. **Bộ lập lá số Tử Vi (chốt 26/11/2026):** dùng Nhật Nguyệt (`@nhatnguyet/ziwei` trên trình duyệt, `nhatnguyet` Python), không dùng iztro. Đã kiểm trên 3.014 lá số với bộ tham chiếu viết theo Tân Biên: khớp 111/112 mục, lịch Việt 0 lệch. Bộ từ vựng điều kiện bản nháp v0 cũng đã có. Chi tiết trong `docs/BAO_CAO_BO_LAP_LA_SO_VA_TU_VUNG_DIEU_KIEN.md`, mã trong `nghien_cuu/tu_vi/`.
+Bảng đầy đủ kèm đề xuất ở `00`. Tóm tắt:
+1. Giọng luận (D1), phạm vi v1 (D3), riêng tư khi lên mạng (D4): đang theo đề xuất.
+2. Gemini miễn phí hay trả phí cho phần AI (D5), trước khi chạy cho người thật.
+3. Triển khai bản xem trước (D8): hoãn 28/11. Khi làm, người dùng tự đặt `MA_VAO_TRANG` trên Vercel.
+4. Múi giờ và giờ Tý (D12): đang theo đề xuất; với giờ 23:00–23:59 can trụ giờ khác nhau giữa hai môn.
+5. Biểu tượng trang: phương án (a) chữ "V" hay (b) dấu triện 問 (đang dùng a; ảnh ở `docs/thiet_ke/viec2b_anh/bieu_tuong_hai_phuong_an.png`).
+6. Ngày sinh ba ca trong bộ tính: chờ dự án Bát Tự thay bằng ca giả (A11) trước khi triển khai, hay chấp nhận.
+7. Bảo vệ nhánh `main` trên GitHub: chỉ bắt buộc được với gói GitHub Pro; hướng dẫn bật ở `VIEC2B_BAO_CAO.md` Giai đoạn 7.
+8. Kiểm tay trên điện thoại thật (Zalo, Messenger, Safari): `docs/thiet_ke/KIEM_TAY_TRINH_DUYET.md`.
 
-## 7. Lộ trình
+## 9. Việc kế tiếp
 
-1. **Định hình:** làm hai, ba bản thiết kế trang chủ và trang bài luận theo ba hướng phong cách để người dùng chọn bằng mắt. Làm khi người dùng nói bắt đầu.
-2. **Bản đầu chỉ có Bát tự:** nhập ngày giờ sinh, ra lá số và phần tóm tắt, hiển thị bài luận R12 đã chạy sẵn, tải PDF hoặc Word.
-3. **Tử Vi:** lập lá số bằng thư viện có sẵn; một đợt tri thức Tử Vi giống R12 (cần gom sách Tử Vi vào `09_SOURCE_CORPUS` trước).
-4. **Song song, ở dự án "Bát Tự":** đợt R13 chuyển thẻ thành luật máy (mục 5c); xong thì website hiện bài máy tự sinh ngay khi nhập ngày giờ sinh.
-5. **Sau đó:** hỏi đáp và tái luận theo mốc thật, lưu lá số.
+| Ai | Việc | Đọc |
+|---|---|---|
+| Antigravity | Nhận `web/` (WP11): chạy lại `07` Phần 2 và 5 trên máy mình, ghi số đo vào báo cáo nhận việc; xử các mục nợ ở `07` Phần 8 khi cần | `07`, `VIEC2B_BAO_CAO.md`, `06` WP11 |
+| Antigravity | Tri thức Tử Vi và bộ luận nền: WP0 (Pha 3A), WP1, WP2, WP4, WP5 (lát mỏng cung Mệnh), WP10 (sao lưu) | `06`, `04`, `05` |
+| Antigravity | Dự án "Bát Tự": R12.3 (A1–A11, C1), rồi đưa sang website | `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, `06` WP12 |
+| Antigravity và Claude chat | Chốt định dạng gói luận (`04` mục 8), rồi mới làm khung bài nền và tab căn cứ cho Tử Vi trên web (Giai đoạn 9 của Việc 2b, đã hoãn) | `04`, `YEU_CAU_VIEC2B.md` mục 5 |
+| Claude chat | Nghiệm thu Việc 2b và `07`; soạn bản nháp trang Phương pháp (Giai đoạn 10, đã hoãn) | `VIEC2B_BAO_CAO.md` |
+| Người dùng | Trả lời các mục ở mục 8 khi tiện | `00` |
 
-## 8. Lời nhắn cho phiên mới
+Hiệu năng (Giai đoạn 11) làm sau khi có bản xem trước đã triển khai.
 
-Người dùng chưa muốn làm bản thiết kế ngay; chờ người dùng nói bắt đầu. Khi bắt đầu thì theo lộ trình mục 7, bước 1 trước. Đừng hỏi lại những điều đã chốt ở mục 2. Mục 3b chỉ là giới hạn của skill Bát tự R12, không phải quy tắc chung cho website. Cần chi tiết về skill Bát tự thì đọc `goi_bat_tu/DANH_MUC.md` và các tài liệu trong gói, không đoán.
+## 10. Mốc đã qua
+
+| Ngày | Mốc |
+|---|---|
+| 24–25/11 | Bàn giao ban đầu từ dự án "Bát Tự"; chép gói skill R12.2 và tri thức sang. Đính chính: quy tắc nội dung R12 chỉ là giới hạn của skill. |
+| 26/11 | Tạo kho, khảo sát giao diện (`docs/KHAO_SAT_GIAO_DIEN.md`), các bản thiết kế A–E; chốt bộ lập lá số Nhật Nguyệt. |
+| 26–27/11 | Bản thiết kế PA4 ba vòng (`docs/thiet_ke/YEU_CAU_PA4.md`), người dùng duyệt hướng. |
+| 27/11 | Bộ chuyển giao `00`–`06`; Việc 2: ứng dụng Next.js, trang Tử Vi và Bát tự; bàn giao mã `07`, Claude chat nghiệm thu. |
+| 28/11 | Việc 2b: hậu trường, tên "Vấn Thiên Các", mã vào trang, chép bộ tính có kiểm, GitHub Actions, in và PDF. `web/` chuyển cho Antigravity. |

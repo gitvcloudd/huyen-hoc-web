@@ -22,17 +22,20 @@ Người dùng chưa rõ còn thiếu gì để xong v1. Tài liệu `01` trả 
 | `04_KIEN_TRUC_BO_LUAN.md` | bộ luận không cần AI cho cả Tử Vi và Bát tự | trước khi đụng vào dữ liệu luận |
 | `05_CHUAN_TIENG_VIET_VA_AUDIT.md` | cách viết tiếng Việt tự nhiên, quy trình soát chữ | **trước khi viết bất kỳ chữ nào cho người đọc** |
 | `06_GOI_VIEC_DOT_1.md` | các gói việc đầu tiên, có ô đánh dấu và tiêu chí đạt | khi làm việc |
-| `07_BAN_GIAO_MA_WEB.md` | Claude Code viết cuối Việc 2, Claude chat đã nghiệm thu 27/11. Sơ đồ mã web, cách chạy, kiểm, nợ kỹ thuật | trước khi đụng vào `web/` |
+| `07_BAN_GIAO_MA_WEB.md` | Claude Code viết cuối Việc 2, cập nhật cuối Việc 2b (28/11). Sơ đồ mã web, cách chạy, kiểm, nợ kỹ thuật, các bước triển khai dự kiến | trước khi đụng vào `web/` |
 
 Sau mỗi lần nén ngữ cảnh: đọc lại `00`, `02` và tài liệu của gói việc đang làm, rồi mới làm tiếp.
 
-## Bức tranh hiện tại (28/11/2026, 03:10)
+## Bức tranh hiện tại (28/11/2026, cuối ngày)
+
+Bản tổng thể, kèm bản đồ kho và việc kế tiếp theo từng người: `docs/BAN_GIAO.md` (viết lại 28/11).
 
 **Website** (kho riêng tư `huyen-hoc-web`, thư mục `D:\AI AGENTS\Antigravity\Huyen hoc cao cap`):
-- Giao diện Tử Vi PA4 đã xong vòng 3, người dùng đã duyệt hướng. Đây vẫn là các file HTML thử nghiệm trong `docs/thiet_ke/phuong_an/`, chưa phải ứng dụng.
-- **Việc 2 đã xong (27/11, 23:30)**: ứng dụng Next.js trong `web/` có khung chung nhiều môn, trang Tử Vi chuyển từ PA4, trang Bát tự đủ giao diện với bộ tính thật. Báo cáo ở `docs/thiet_ke/VIEC2_BAO_CAO.md`, bàn giao mã ở `07`.
-- **Bàn giao `web/` hoãn (28/11):** Claude Code làm thêm **Việc 2b** (`docs/thiet_ke/YEU_CAU_VIEC2B.md`): phần hậu trường, nợ kỹ thuật, lớp mã vào trang, bản xem trước. **`web/` vẫn do Claude Code giữ**; Antigravity không sửa `web/` cho tới khi nghiệm thu Việc 2b. Các gói không đụng `web/` (WP0–WP5, WP10, WP12) vẫn làm bình thường.
-- Phần luận Tử Vi trên web vẫn là **chữ mẫu** do máy ghép từ một từ điển sao ngắn. Chưa có bài luận thật.
+- Tên trang: **Vấn Thiên Các** (chốt 28/11).
+- **Việc 2 (27/11)**: ứng dụng Next.js trong `web/`, khung chung nhiều môn, trang Tử Vi chuyển từ PA4, trang Bát tự đủ giao diện với bộ tính thật. Báo cáo `docs/thiet_ke/VIEC2_BAO_CAO.md`.
+- **Việc 2b (28/11)**: phần hậu trường (thông tin sinh ở phần `#`, năm xem theo hôm nay, múi giờ lịch sử, đầu HTTP, trang lỗi, danh sách đã lập không mất âm thầm), tên trang, lớp mã vào trang, chép bộ tính có kiểm SHA-256, kiểm tự động trên GitHub Actions, in A4 và PDF. Giai đoạn 9–11 (khung bài nền Tử Vi, trang Phương pháp, hiệu năng) hoãn. Báo cáo `docs/thiet_ke/VIEC2B_BAO_CAO.md`.
+- **`web/` đã chuyển cho Antigravity (28/11)**, người dùng xác nhận. Claude Code không sửa `web/` nữa trừ khi được giao lại. Việc đầu của Antigravity với `web/` là WP11 ở `06`.
+- Chưa triển khai lên mạng (D8 hoãn). Phần luận Tử Vi trên web vẫn là **chữ mẫu**; Bát tự chỉ có bài cho lá số giả và ba ca người thật (máy nhà). Chưa có bài luận thật cho hồ sơ mới.
 
 **Cơ sở tri thức Tử Vi** (`D:\AI AGENTS\Daily chat\tuvi-kb`, Antigravity đang làm):
 - 2.205 tài liệu, 13.381 đoạn, **19.099 luật** (100% có câu trích đã đối chiếu).
@@ -64,14 +67,18 @@ Mỗi mục có đề xuất của Claude. Người dùng chưa trả lời thì
 | Mã | Câu hỏi | Đề xuất của Claude |
 |---|---|---|
 | D1 | Lời luận cho người đọc giữ nguyên giọng sách cổ, hay viết lại thành lời hiện đại, trung tính? (ví dụ "chủ về hình ngục", "tứ chi thương tàn") | Viết lại thành lời hiện đại, nói xu hướng, không phán số phận, không nói tuổi thọ, không chẩn bệnh. Lời sách gốc vẫn xem được ở tab "Căn cứ". Chi tiết ở `05` mục 6. |
-| D2 | Ai cầm mảng nào? | **Đã chốt 27/11:** Antigravity cầm cơ sở tri thức, bộ luận, thư viện lời, soát chữ, và cả `web/` sau khi nghiệm thu Việc 2. Claude Code giữ `web/` tới hết Việc 2 rồi bàn giao. Claude chat: kiến trúc, đặc tả, soát. Xem `02` mục 1 và 11. |
+| D2 | Ai cầm mảng nào? | **Đã chốt 27/11, thực hiện 28/11:** Antigravity cầm cơ sở tri thức, bộ luận, thư viện lời, soát chữ, và cả `web/` (nhận ngày 28/11 sau Việc 2b). Claude Code chỉ làm khi được giao. Claude chat: kiến trúc, đặc tả, soát. Xem `02` mục 1 và 11. |
 | D3 | Phạm vi v1 như `01` mục 3? | Đồng ý như đề xuất: Tử Vi và Bát tự có bài nền không cần AI; AI là bài sâu và Hỏi AI. Xem hợp, Thư viện để sau v1. |
 | D4 | Riêng tư khi đưa lên mạng: một mã chung cho cả trang, hay đường dẫn khó đoán cho từng hồ sơ? | Cả hai: một mã vào trang cho bạn bè, cộng đường dẫn khó đoán cho từng bài. |
 | D5 | Gemini bản miễn phí hay trả phí cho phần AI? | Bản miễn phí cho thử nghiệm với lá số giả. Trước khi chạy cho người thật thì người dùng quyết, vì Google dùng dữ liệu bản miễn phí để cải thiện sản phẩm. |
 | D6 | Có chạy Pha 3B (kho web 8.557 đoạn) không? | Chưa. Chạy hết Đợt A, B sách trước, đo độ phủ ý; chỉ chạy 3B cho những mảng còn thiếu. |
 | D7 | Đợt C (sách Trung Châu, phi tinh)? | Để sau v1, làm thành lớp riêng có ghi phái. |
-| D8 | Chạy bộ tính Bát tự (Python) trên Vercel thế nào? | **Đã chốt 27/11, theo đề xuất:** Lúc dựng, chép `engine/bat_tu` vào `web/` bằng một script có kiểm SHA-256 với `engine/bat_tu/NGUON.md`, rồi thử trên một bản xem trước (preview) chỉ có lá số giả, có mã vào trang. Không chạy được thì dùng Vercel Services. Người dùng đã cho phép triển khai thử bản xem trước này. |
-| D9 | Xóa hay giữ các trang cũ `/thiet-ke/*`? | **Đã chốt 27/11, theo đề xuất:** Xóa khỏi `web/` (lịch sử git vẫn giữ, bản HTML PA4 vẫn ở `docs/thiet_ke/phuong_an/`). Bớt mã thừa cho người nhận. |
-| D10 | Nhãn đường nối Bát tự cao 28–32 px thay vì 44 px? | **Đã chốt 27/11, theo đề xuất:** Giữ. Đạt chuẩn AA mới (24 px), và mỗi quan hệ vẫn chọn được qua thẻ chữ và bàn phím. |
-| D11 | Đẩy commit Việc 2 lên kho riêng tư? | **Đã chốt 27/11:** người dùng bảo Claude Code đẩy. Đẩy ngay, trước khi chuyển `web/` cho Antigravity, để có một mốc sạch. |
+| D8 | Chạy bộ tính Bát tự (Python) trên Vercel thế nào? | **Đã chốt 27/11, theo đề xuất:** Lúc dựng, chép `engine/bat_tu` vào `web/` bằng một script có kiểm SHA-256 với `engine/bat_tu/NGUON.md`, rồi thử trên một bản xem trước (preview) chỉ có lá số giả, có mã vào trang. Không chạy được thì dùng Vercel Services. Người dùng đã cho phép triển khai thử bản xem trước này. **28/11: hoãn triển khai.** Script chép có kiểm đã làm; các bước dự kiến ở `07` Phần 10. |
+| D9 | Xóa hay giữ các trang cũ `/thiet-ke/*`? | **Đã chốt 27/11, đã làm ở Việc 2b:** Xóa khỏi `web/` (lịch sử git vẫn giữ, bản HTML PA4 vẫn ở `docs/thiet_ke/phuong_an/`). Bớt mã thừa cho người nhận. |
+| D10 | Nhãn đường nối Bát tự cao 28–32 px thay vì 44 px? | **Đã chốt 27/11, đã làm:** Giữ. Đạt chuẩn AA mới (24 px), và mỗi quan hệ vẫn chọn được qua thẻ chữ và bàn phím. |
+| D11 | Đẩy commit Việc 2 lên kho riêng tư? | **Đã làm 27/11.** Việc 2b cũng đã gộp vào `main` và đẩy. |
 | D12 | Giờ sinh: có quy về múi giờ lịch sử (miền Nam trước 1975, sinh ở nước ngoài) không, có chỉnh theo giờ Mặt Trời không? | v1 chỉ quy giờ đồng hồ về giờ chuẩn của nơi sinh theo múi giờ lịch sử, có hỏi trước khi đổi; không chỉnh theo giờ Mặt Trời. Cách tính giờ Tý giữ như bộ tính hiện dùng. Chi tiết ở `docs/thiet_ke/YEU_CAU_HAU_TRUONG.md` mục B9. |
+| D12b | Với giờ 23:00–23:59, can trụ giờ đang khác giữa hai môn (Bát tự lấy can theo ngày hôm sau, Tử Vi theo ngày đang ghi). Giữ như bộ tính của từng môn hay thống nhất? | Giữ như bộ tính của từng môn, ghi rõ trên trang nhập. Đang theo đề xuất. |
+| D13 | Biểu tượng trang: (a) chữ "V" chấm sao màu đồng hay (b) dấu triện 問? | Đang dùng (a). Ảnh hai phương án: `docs/thiet_ke/viec2b_anh/bieu_tuong_hai_phuong_an.png`. |
+| D14 | Bộ tính R12.2 có ngày giờ sinh ba ca người thật trong ca tự kiểm; bản chép đi theo bản triển khai (chỉ phía máy chủ). Chờ dự án Bát Tự thay bằng ca giả (A11) hay chấp nhận? | Chờ A11 trước khi triển khai cho người ngoài. |
+| D15 | Bảo vệ nhánh `main` (bắt buộc kiểm đạt mới gộp) cần gói GitHub Pro với kho riêng tư. Nâng gói không? | Chưa cần: kiểm vẫn chạy và báo ở mỗi commit. Bật khi có nhiều người cùng đẩy. Hướng dẫn ở `VIEC2B_BAO_CAO.md` Giai đoạn 7. |

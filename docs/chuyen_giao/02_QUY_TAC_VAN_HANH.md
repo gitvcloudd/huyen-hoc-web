@@ -8,8 +8,8 @@
 |---|---|---|
 | **Người dùng** | Quyết phong cách, phái, phạm vi v1, giọng luận, ai được xem. Đọc thử lát mỏng. | Không phải làm tay các bước kỹ thuật. |
 | **Claude (ứng dụng chat)** | Kiến trúc, đặc tả, soát kết quả, viết giao việc. Giữ `docs/chuyen_giao/`. | Không sửa mã đang có chủ. |
-| **Claude Code** | Mã ứng dụng trong `web/` **cho tới khi người dùng nghiệm thu Việc 2b** (thêm 28/11: hoãn bàn giao để làm `YEU_CAU_VIEC2B.md`). Bản bàn giao theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`, cập nhật sau Việc 2b. | `tuvi-kb`, `luan/`, `engine/`, `goi_bat_tu/`. |
-| **Antigravity** | `tuvi-kb` (cơ sở tri thức Tử Vi), bộ luận nền (`luan/`, xem mục 2), thư viện lời, soát chữ, bộ ca chuẩn, đường AI Bát tự. **Sau nghiệm thu Việc 2: cả `web/`** (mục 11). Cả **dự án "Bát Tự"** ở `BAT_TU_WORKSPACE` (sửa skill ở đó, không sửa ở kho này). | `web/` trong lúc Claude Code còn giữ; skill và tri thức Bát tự. |
+| **Claude Code** | Đã giao `web/` cho Antigravity ngày 28/11 (sau Việc 2b). Từ đó chỉ làm việc được giao cụ thể, có yêu cầu viết theo mẫu `YEU_CAU_VIEC2.md`. | `web/` khi chưa được giao lại; `tuvi-kb`, `luan/`, `engine/`, `goi_bat_tu/`. |
+| **Antigravity** | `tuvi-kb` (cơ sở tri thức Tử Vi), bộ luận nền (`luan/`, xem mục 2), thư viện lời, soát chữ, bộ ca chuẩn, đường AI Bát tự. **Cả `web/`, từ 28/11** (mục 11). Cả **dự án "Bát Tự"** ở `BAT_TU_WORKSPACE` (sửa skill ở đó, không sửa ở kho này). | `web/` trong lúc Claude Code còn giữ; skill và tri thức Bát tự. |
 
 Trong lúc Claude Code còn giữ `web/`, việc cần cả hai bên (ví dụ đưa dữ liệu luận lên web) chia thế này: Antigravity làm tới **gói dữ liệu đúng định dạng ở `04` mục 8**, kèm tệp mô tả; Claude Code làm phần web đọc gói đó. Không ai sửa phần của bên kia; muốn đổi định dạng thì ghi đề xuất. Sau khi `web/` chuyển sang Antigravity, một bên làm cả hai đầu, nhưng **phép kiểm khớp giữa bản Python và bản TypeScript vẫn giữ nguyên**.
 
@@ -19,7 +19,7 @@ Kho website `D:\AI AGENTS\Antigravity\Huyen hoc cao cap`:
 
 | Thư mục | Chủ | Ghi chú |
 |---|---|---|
-| `web/` | Claude Code, rồi Antigravity sau nghiệm thu Việc 2 | Ứng dụng Next.js. Đọc `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` trước khi sửa. |
+| `web/` | Antigravity (từ 28/11) | Ứng dụng Next.js. Đọc `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` trước khi sửa. |
 | `docs/thiet_ke/` | Claude chat | Đặc tả giao diện. Người khác đề xuất thì ghi vào `docs/de_xuat/`. |
 | `docs/chuyen_giao/` | Claude chat | Bộ tài liệu này. Antigravity ghi báo cáo vào đây với tên `BAO_CAO_*.md`. |
 | `luan/` (mới) | Antigravity | Bộ luận nền: mã, thư viện lời, bộ ca chuẩn, công cụ soát. Xem `04` mục 10. |
@@ -123,4 +123,6 @@ Người dùng quyết ngày 27/11: sau khi nghiệm thu Việc 2, phần mã we
    - Antigravity giữ `web/`, đọc `07` trước khi sửa;
    - Claude Code không sửa `web/` nữa, trừ khi người dùng giao lại;
    - việc web mới vẫn có yêu cầu viết theo mẫu `YEU_CAU_VIEC2.md` (`03` mục 10), do Claude chat soạn hoặc soát.
-4. Antigravity làm việc web trên nhánh riêng, chạy đủ bộ kiểm ở Phần 5 của `07` trước khi gộp vào `main`, và giữ `07` đúng với mã sau mỗi thay đổi lớn.
+4. Antigravity làm việc web trên nhánh riêng, chạy đủ bộ kiểm ở Phần 5 của `07` trước khi gộp vào `main` (GitHub Actions chạy phần chính mỗi lần đẩy), và giữ `07` đúng với mã sau mỗi thay đổi lớn.
+
+**Đã thực hiện:** Việc 2b xong Giai đoạn 8 ngày 28/11 (`main` tại `f4e2a99`), người dùng xác nhận chuyển cùng ngày. Bước 2 (Claude chat nghiệm thu Việc 2b) còn mở; nếu nghiệm thu thấy lỗi thì ghi vào `07` Phần 8 để Antigravity sửa.

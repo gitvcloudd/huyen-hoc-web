@@ -10,7 +10,7 @@ Cấu trúc kho:
 - `goi_bat_tu/`: gói Bát tự chép từ dự án "Bát Tự", giữ nguyên.
 - `engine/bat_tu/`: skill R12 giải nén từ gói Claude (phiên bản và SHA-256 trong `NGUON.md`). Chỉ dùng, không sửa.
 - `nghien_cuu/tu_vi/`: mã kiểm bộ lập lá số Tử Vi và nguyên mẫu bộ từ vựng điều kiện.
-- `web/`: website Next.js + Tailwind. Lá số Tử Vi vẽ bằng `@nhatnguyet/ziwei` trên trình duyệt.
+- `web/`: website "Vấn Thiên Các" (Next.js). **Từ 28/11/2026 do Antigravity giữ; Claude Code không sửa `web/` trừ khi người dùng giao lại.** Đọc `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` trước khi đụng vào.
 
 Nhắc nhanh:
 - Trả lời bằng tiếng Việt, văn xuôi, gọn. Người dùng xưng "mình", gọi Claude là "bạn". Không bắt người dùng làm tay nhiều bước, không hỏi dồn từng câu.
