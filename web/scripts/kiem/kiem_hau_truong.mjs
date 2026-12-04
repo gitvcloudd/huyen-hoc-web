@@ -24,6 +24,7 @@ if (lam("a1")) {
     await ctx.clock.setFixedTime(new Date(luc));
     await den(p, "/ho-so/kiemnamxemtv/tu-vi#l=duong&d=1990-09-19&g=nam&gio=20:00");
     await p.waitForSelector("#ch .cell"); await cho(p);
+    await p.locator("#tl button", { hasText: "Lưu niên" }).click(); await cho(p);
     const tv = await p.evaluate(() => ({ cc: document.querySelector(".vc-nien .cards button.now span")?.textContent || "", nam: document.querySelector(".vc-nien .cards button.now b")?.textContent || "" }));
     const h1 = await hashCua(p);
     ok(tv.cc === tvCC && +tv.nam === tvNam && +h1.nx === tvNam, `Tử Vi lúc ${luc.slice(0, 10)}: năm xem ${tvNam} ${tvCC}, đường dẫn có nx`, JSON.stringify({ ...tv, nx: h1.nx }));
@@ -52,7 +53,9 @@ if (lam("a2")) {
   await den(p, "/lap-la-so?mon=bat-tu");
   await p.selectOption('[aria-label="Năm sinh"]', "1994"); await p.selectOption('[aria-label="Tháng sinh"]', "8"); await p.selectOption('[aria-label="Ngày sinh"]', "12");
   await p.selectOption('[aria-label="Giờ sinh"]', "7"); await p.selectOption('[aria-label="Phút"]', "20");
-  await p.fill("#ten", "Thử Riêng Tư"); await p.fill("#noi", "Thành phố Huế");
+  await p.fill("#ten", "Thử Riêng Tư");
+  await p.locator(".fc-phu summary").click();
+  await p.fill("#noi", "Thành phố Huế");
   await p.locator(".sx button", { hasText: "Nữ" }).click();
   await p.locator(".go").click();
   await p.waitForURL(/\/ho-so\/[a-z2-9]{12}\/bat-tu#/); await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await cho(p, 800);
@@ -91,8 +94,10 @@ if (lam("a6")) {
   const dau = await p.evaluate(() => ["Năm sinh", "Tháng sinh", "Ngày sinh", "Giờ sinh"].map((l) => document.querySelector(`[aria-label="${l}"]`).value));
   ok(dau.every((x) => x === "") && await p.locator('.sx [aria-pressed="true"]').count() === 0, "năm, tháng, ngày, giờ, giới tính để trống", dau.join(","));
   await p.locator(".go").click(); await cho(p);
-  let s = await p.evaluate(() => ({ loi: document.querySelector("#loi-nhap").textContent, tieu: document.activeElement?.getAttribute("aria-label"), inv: document.querySelector('[aria-label="Năm sinh"]').getAttribute("aria-invalid") }));
-  ok(s.loi === "Chọn năm sinh." && s.tieu === "Năm sinh" && s.inv === "true", "bấm Lập khi chưa chọn: báo ở ô năm, tiêu điểm nhảy vào ô đó", JSON.stringify(s));
+  const nut = await p.evaluate(() => document.querySelector(".go").getBoundingClientRect().bottom);
+  ok(nut <= 900, "nút Lập lá số nằm trong khung nhìn đầu 1440x900", `${Math.round(nut)}px`);
+  let s = await p.evaluate(() => ({ loi: document.querySelector("#loi-nhap").textContent, tieu: document.activeElement?.getAttribute("aria-label"), inv: document.querySelector('[aria-label="Ngày sinh"]').getAttribute("aria-invalid") }));
+  ok(s.loi === "Chọn ngày sinh." && s.tieu === "Ngày sinh" && s.inv === "true", "bấm Lập khi chưa chọn: báo ở ô ngày, tiêu điểm nhảy vào ô đó", JSON.stringify(s));
   ok(p.url().includes("/lap-la-so"), "không lập lá số khi thiếu");
   await p.selectOption('[aria-label="Năm sinh"]', "1990"); await p.selectOption('[aria-label="Tháng sinh"]', "2"); await p.selectOption('[aria-label="Ngày sinh"]', "30");
   await p.locator(".go").click(); await cho(p);
@@ -341,6 +346,7 @@ if (lam("b9")) {
   await den(p, "/lap-la-so?mon=bat-tu");
   await p.selectOption('[aria-label="Năm sinh"]', "1990"); await p.selectOption('[aria-label="Tháng sinh"]', "1"); await p.selectOption('[aria-label="Ngày sinh"]', "10");
   await p.selectOption('[aria-label="Giờ sinh"]', "10"); await p.locator(".sx button", { hasText: "Nữ" }).click();
+  await p.locator(".fc-phu summary").click();
   await p.locator(".ck", { hasText: "Sinh ở nước ngoài" }).locator("input").check(); await p.selectOption("#vung", "Europe/Paris"); await cho(p);
   ok(/UTC\+1\./.test(await p.locator(".mg-r").first().innerText()), "sinh ở Paris: trang ghi giờ đồng hồ lúc đó là UTC+1");
   await p.locator(".go").click(); await p.waitForURL(/bat-tu#.*tz=1/); await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await cho(p, 500);

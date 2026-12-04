@@ -102,7 +102,7 @@ Bảng đầy đủ kèm đề xuất ở `00`:
 
 | Thứ tự | Việc | Tài liệu đọc |
 |---|---|---|
-| **1** | **Nâng cấp giao diện 4 phần + dọn chữ `web/`:** thanh tab 2 hàng Hướng 2 không viền xám, cân lại lá số Tử Vi ~38/62, tinh gọn Bát Tự & form `/lap-la-so`, rà `web/src/chu/vi.ts` | `03`, `05`, `07` |
+| **1** *(Xong 04/12)* | **Nâng cấp giao diện 4 phần + dọn chữ `web/` (Hướng 2):** thanh tab 2 hàng không viền xám, cân lại lá số Tử Vi ~38/62, tinh gọn Bát Tự & `/lap-la-so` & Trang chủ, `/phuong-phap` đủ chữ, rà `web/src/chu/vi.ts` → [VIEC1_GIAO_DIEN_BAO_CAO.md](thiet_ke/VIEC1_GIAO_DIEN_BAO_CAO.md) | `03`, `05`, `07` |
 | **2** | **Hoàn tất Bát Tự nền v1 (`WP12` → `WP8`):** phát hành R12.3 ở `BAT_TU_WORKSPACE` (nhóm A + C1 + A11), đưa sang `engine/bat_tu/`, rồi viết 120 đoạn lõi Nhật chủ × Nguyệt lệnh & bỏ trạng thái `chua` trên `web/` | `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, `04` mục 5, `06` WP12 & WP8 |
 | **3** | **Hoàn thiện phát hành v1:** gom sửa các câu chữ Tử Vi còn cấn; quyết `D5` để mở đường AI (`WP9`); triển khai Vercel kèm `MA_VAO_TRANG` (`07` Phần 10) | `05`, `06` WP9, `07` Phần 10 |
 

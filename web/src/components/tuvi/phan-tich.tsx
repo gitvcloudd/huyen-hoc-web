@@ -32,10 +32,10 @@ function diem(m: LaSo, p: Cung) {
 }
 
 export function Radar({ m, hep }: { m: LaSo; hep: boolean }) {
-  const ax: [string, string][] = [["Sự nghiệp", "Quan Lộc"], ["Tài lộc", "Tài Bạch"], ["Tình cảm", "Phu Thê"], ["Tính cách", "Mệnh"], ["Sức khỏe", "Tật Ách"]];
+  const ax: [string, string][] = [["Sự nghiệp", "Quan Lộc"], ["Tài lộc", "Tài Bạch"], ["Tình duyên", "Phu Thê"], ["Tính cách", "Mệnh"], ["Sức khỏe", "Tật Ách"]];
   const vals = ax.map(([, n]) => { const p = m.palaces.find((x) => x.name === n) as Cung; return { p, v: diem(m, p), tong: false }; });
   const all = [...vals, { p: vals[0].p, v: Math.round(vals.reduce((a, b) => a + b.v, 0) / vals.length), tong: true }];
-  const L = ["Sự nghiệp", "Tài lộc", "Tình cảm", "Tính cách", "Sức khỏe", "Tổng hợp"];
+  const L = ["Sự nghiệp", "Tài lộc", "Tình duyên", "Tính cách", "Sức khỏe", "Tổng hợp"];
   const cx = 230, cy = 200, R = 130, pt = (k: number, r: number) => { const a = -Math.PI / 2 + (k * Math.PI) / 3; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
   const ring = (f: number) => Array.from({ length: 6 }, (_, k) => pt(k, R * f).map((n) => n.toFixed(1)).join(",")).join(" ");
   const sub = (o: (typeof all)[number]) => (o.tong ? "trung bình năm mặt" : o.p.major.length ? o.p.major.map((s) => s.name).join(" · ") : "mượn " + m.palaces[mod(o.p.i + 6)].major.map((s) => s.name).join(" · "));
@@ -232,6 +232,7 @@ export function BaiLuan({
       </div>
 
       <h1 className="ttl">{tong ? C.tongQuanTieuDe : `${nhanTab} · Cung ${p.name}`}</h1>
+      {C.phuDeChuong[tab] ? <p className="ch-phu">{C.phuDeChuong[tab]}</p> : null}
       <p className="sum">{term(tong ? tomTatTongQuan : tomTatCung)}</p>
 
       {tong ? (

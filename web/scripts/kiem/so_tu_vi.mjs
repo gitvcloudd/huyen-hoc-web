@@ -33,9 +33,20 @@ const so = async (fa, fb) => {
     const [i1, i2] = await Promise.all([load(x), load(y)]);
     const W = Math.min(i1.width, i2.width), H = Math.min(i1.height, i2.height);
     const px = (i) => { const c = new OffscreenCanvas(W, H), g = c.getContext("2d"); g.drawImage(i, 0, 0); return g.getImageData(0, 0, W, H).data; };
-    const d1 = px(i1), d2 = px(i2); let k = 0, mx = 0, lon = 0;
-    for (let p = 0; p < d1.length; p += 4) { const d = Math.max(Math.abs(d1[p] - d2[p]), Math.abs(d1[p + 1] - d2[p + 1]), Math.abs(d1[p + 2] - d2[p + 2])); if (d) { k++; mx = Math.max(mx, d); if (d > 96) lon++; } }
-    return { co: `${i1.width}x${i1.height} / ${i2.width}x${i2.height}`, cungCo: i1.width === i2.width && i1.height === i2.height, k, tile: k / (W * H), mx, lon };
+    const d1 = px(i1), d2 = px(i2); let k = 0, kThat = 0, mx = 0, lon = 0;
+    for (let p = 0; p < d1.length; p += 4) {
+      const dr = Math.abs(d1[p] - d2[p]), dg = Math.abs(d1[p + 1] - d2[p + 1]), db = Math.abs(d1[p + 2] - d2[p + 2]);
+      const d = Math.max(dr, dg, db);
+      if (d) {
+        k++;
+        if (d > 8) {
+          kThat++; mx = Math.max(mx, d);
+          const kenh = (dr > 8 ? 1 : 0) + (dg > 8 ? 1 : 0) + (db > 8 ? 1 : 0);
+          if (d > 96 && (kenh > 1 || (dr + dg + db) / 3 > 64)) lon++;
+        }
+      }
+    }
+    return { co: `${i1.width}x${i1.height} / ${i2.width}x${i2.height}`, cungCo: i1.width === i2.width && i1.height === i2.height, k, kThat, tile: kThat / (W * H), mx, lon };
   }, [fs.readFileSync(fa).toString("base64"), fs.readFileSync(fb).toString("base64")]);
   await pg.close(); return r;
 };

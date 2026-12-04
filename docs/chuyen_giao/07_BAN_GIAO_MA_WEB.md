@@ -1,6 +1,6 @@
 # 07. Bàn giao mã web (`web/`)
 
-Claude Code viết cuối Việc 2 (27/11/2026), cập nhật cuối Việc 2b (28/11/2026), theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`. Người nhận: Antigravity.
+Claude Code viết cuối Việc 2 (27/11/2026), cập nhật cuối Việc 2b (28/11/2026), và **Antigravity cập nhật sau Việc 1 (04/12/2026)**, theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md`.
 **Đã chuyển giao:** người dùng xác nhận chuyển `web/` cho Antigravity ngày 28/11/2026, sau Giai đoạn 8 của Việc 2b (`main` tại commit gộp `f4e2a99`, bộ kiểm GitHub đạt). Từ đây Claude Code không sửa `web/`, trừ khi người dùng giao lại (`02_QUY_TAC_VAN_HANH.md` mục 11).
 Đọc cùng: `docs/thiet_ke/YEU_CAU_VIEC2.md`, `docs/thiet_ke/YEU_CAU_VIEC2B.md`, `docs/thiet_ke/YEU_CAU_HAU_TRUONG.md` (yêu cầu); `docs/thiet_ke/VIEC2_BAO_CAO.md`, `docs/thiet_ke/VIEC2B_BAO_CAO.md` (báo cáo); `docs/thiet_ke/THANH_PHAN.md` (bảng thành phần).
 
@@ -16,7 +16,7 @@ Tên trang: **Vấn Thiên Các** (một chỗ duy nhất: `TEN_TRANG` trong `we
 6. **Tử Vi đã có bài luận nền thật (Nam phái, 13 chương)** kèm mục "Căn cứ sách" tải lười trích dẫn nguyên văn theo cung. Riêng Bát tự mới có bài cho lá số giả và ba ca người thật (chỉ ở máy nhà); hồ sơ mới vẫn hiện "Chưa có bài luận cho hồ sơ này" cho tới WP8.
 7. "Đang luận" và "lỗi" chạy bằng dữ liệu giả lập (`?gia=dang`, `?gia=loi`). Đường ống luận thật là Việc 3.
 8. Có lớp mã vào trang tối thiểu (`MA_VAO_TRANG`). Chưa có lớp riêng tư đầy đủ (F8).
-9. Chưa triển khai Vercel (D8 hoãn); các bước dự kiến ở Phần 10. Hỏi AI chưa nối. Xem hợp, Thư viện, Phương pháp là trang "Sắp có".
+9. Chưa triển khai Vercel (D8 hoãn); các bước dự kiến ở Phần 10. Hỏi AI chưa nối. Xem hợp, Thư viện là trang "Sắp có"; `/phuong-phap` đã có nội dung về lịch pháp, hai môn, giới hạn đọc và dòng phiên bản kỹ thuật.
 10. Chữ giao diện gom ở `web/src/chu/vi.ts`, trừ bài luận mẫu Tử Vi và chữ trong bản vẽ lá số PA4.
 
 ## Phần 2. Cách chạy
@@ -58,7 +58,7 @@ web/
 ├── README.md               cách chạy ngắn
 ├── api/bat_tu.py           hàm Python: hồ sơ → phieu.json, phieu_may.json, năm xem (Vercel handler và CLI stdin)
 ├── bo-tinh/                (không vào git) bản chép engine/bat_tu, tạo lúc dựng
-├── next.config.ts          cacheComponents, đầu HTTP bảo vệ, dòng phiên bản, Tailwind qua Turbopack
+├── next.config.ts          cacheComponents, đầu HTTP bảo vệ, dòng phiên bản (gồm `boLuat()` đọc `mo_ta.json`), Tailwind qua Turbopack
 ├── public/
 │   ├── phong/              tập con phông chữ Hán (Noto Serif SC, OFL) và giấy phép
 │   ├── bieu-tuong/         hai phương án biểu tượng (a, b) và icon-192/512 đang dùng
@@ -67,6 +67,7 @@ web/
 ├── scripts/
 │   ├── chep_bo_tinh.mjs    kiểm SHA-256 và chép engine/bat_tu vào bo-tinh/ (prebuild)
 │   ├── chep_goi_luan.mjs   kiểm SHA-256 và chép luan/goi/tu_vi/v1 vào public/goi-luan/ (prebuild)
+│   ├── dung_pa4.mjs        dựng pa4_kieu_ouranic.html và thu_o_cung.html từ docs/thiet_ke/phuong_an/nguon/
 │   ├── chep_css_pa4.mjs    chép CSS PA4 vào src/styles/pa4 (không sửa tay các tệp đó)
 │   ├── phong_han.mjs       tạo lại tập con phông chữ Hán
 │   ├── bieu_tuong.mjs      dựng hai phương án biểu tượng, favicon, ảnh Open Graph
@@ -112,7 +113,8 @@ web/
 | `/ho-so/[ma]/tu-vi#…` | `src/app/ho-so/[ma]/tu-vi/page.tsx` → `KetQua` → `TrangTuVi` | phần `#` (hoặc `?` cũ), `hh-ho-so`; `@nhatnguyet/ziwei` |
 | `/ho-so/[ma]/bat-tu#…` | `src/app/ho-so/[ma]/bat-tu/page.tsx` → `KetQua` → `TrangBatTu` | phần `#`; `POST /api/bat-tu`; `GET /api/bat-tu/bai`; sessionStorage |
 | `/vao?tiep=` | `src/app/vao/page.tsx` → `NhapMa` | `POST /api/vao` |
-| `/thu-vien`, `/xem-hop`, `/phuong-phap` | `src/app/*/page.tsx` → `SapCo` | không |
+| `/thu-vien`, `/xem-hop` | `src/app/*/page.tsx` → `SapCo` | không |
+| `/phuong-phap` | `src/app/phuong-phap/page.tsx` | `PHUONG_PHAP` (`vi.ts`), `DONG_PHIEN_BAN` |
 | `/robots.txt`, `/manifest.webmanifest` | `src/app/robots.ts`, `manifest.ts` | không |
 | `POST /api/bat-tu` | `src/app/api/bat-tu/route.ts` | chạy `api/bat_tu.py` |
 | `GET /api/bat-tu/bai` | `src/app/api/bat-tu/bai/route.ts` | `src/du-lieu/bat-tu-mau.json`; ba ca qua `api/bat_tu.py` khi bật biến |
@@ -122,7 +124,7 @@ web/
 
 **Bộ biến theme:** như Việc 2 (`src/styles/pa4/theme.css` chép từ PA4; `ngu-hanh.css`; `bat-tu.css` với `--bt-nen`, `--bt-nhan`, `[data-h]`). Màu thanh trình duyệt theo theme ở `MAU_THANH` (`src/lib/theme.ts`). Thêm một màu: biến gốc, vai trò theo `[data-theme]`, cặp đo ở `scripts/kiem/kiem_tuong_phan.mjs`. Thêm một theme: khối `[data-theme]` ở `theme.css` (qua nguồn PA4) và `ngu-hanh.css`, tên ở `THEMES` và `MAU_THANH` (`theme.ts`) và `scripts/kiem/chung.mjs`.
 
-**Chữ giao diện:** `src/chu/vi.ts`, chia khối: `TEN_TRANG`, `MO_TA_TRANG`, `KHUNG`, `HOI_AI`, `TRANG_CHU`, `NHAP`, `DA_LAP`, `CHIA_SE`, `UNG_DUNG`, `LOI_TRANG`, `VAO`, `KET_QUA`, `TU_VI` (kèm nhãn tab), `BAT_TU`, `LUAN`, `CHUONG_BAT_TU`, `DOC_SANG`. Không gom: bài luận mẫu Tử Vi (`lib/tuvi/luan.ts`, `components/tuvi/phan-tich.tsx`) và chữ trong bản vẽ lá số (`components/tuvi/LaSo.tsx`, từ điển sao trong `lib/tuvi/core.ts`), vì bài mẫu sẽ thay bằng bộ luận nền và bản vẽ phải khớp nguồn PA4. Tên trường của phiếu luận ("thân", "dụng"…) là dữ liệu, giữ trong mã.
+**Chữ giao diện:** `src/chu/vi.ts`, chia khối: `TEN_TRANG`, `MO_TA_TRANG`, `KHUNG`, `HOI_AI`, `TRANG_CHU`, `NHAP`, `DA_LAP`, `CHIA_SE`, `UNG_DUNG`, `LOI_TRANG`, `VAO`, `IN`, `KET_QUA`, `TU_VI` (kèm nhãn tab và phụ đề chương), `BAT_TU`, `LUAN`, `CHUONG_BAT_TU`, `DOC_SANG`, `PHUONG_PHAP`. Không gom: bài luận mẫu Tử Vi (`lib/tuvi/luan.ts`, `components/tuvi/phan-tich.tsx`) và chữ trong bản vẽ lá số (`components/tuvi/LaSo.tsx`, từ điển sao trong `lib/tuvi/core.ts`), vì bản vẽ phải khớp nguồn PA4. Tên trường của phiếu luận ("thân", "dụng"…) là dữ liệu, giữ trong mã.
 
 ## Phần 4. Luồng dữ liệu
 
@@ -175,11 +177,11 @@ Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng c�
 | Bộ ảnh Việc 2b | `node scripts/kiem/chup_2b.mjs ../docs/thiet_ke/viec2b_anh` | 11 trạng thái × 1440, 390 × 3 theme, cộng ảnh hai phương án biểu tượng; báo tràn ngang, lỗi console | không tràn, không lỗi | chưa có | 66 ảnh và ảnh biểu tượng, không tràn, không lỗi (sau khi sửa thanh đầu ở 390), khoảng 3 phút |
 | Bộ ảnh Việc 2 | `node scripts/kiem/chup.mjs <thư mục> [khổ] [theme] [trạng thái]` | bộ ảnh của Việc 2 | không tràn, không lỗi | 90 ảnh, không lỗi | không chạy lại (bộ Việc 2b thay) |
 
-Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việc 2b không phép kiểm nào tụt. Ngày 29/11/2026 Antigravity đã chạy lại toàn bộ Phần 2 và Phần 5 khi nhận việc (chi tiết ở `docs/chuyen_giao/BAO_CAO_NHAN_VIEC.md`): dựng `14,18 s`, lint `28,43 s`, kiểu `5,40 s`; 15 phép kiểm Phần 5 đều khớp kết quả Việc 2b.
+Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới và bố cục sau Việc 1. **Lần chạy mới nhất (04/12/2026, nhánh `viec1-giao-dien`):** `lint_chu` (`chan=0`), `tsc` (0 lỗi), `eslint` (0 lỗi), `next build`, `kiem_khop_luan` (`50/50`), `kiem_khop` (lá số giả `1/1`), `kiem_doi` (`3/3`), `kiem_can_cu`, `kiem_hau_truong` (`110/110`), `kiem_tuong_tac_tu_vi` (Chromium + WebKit `45/45`), `kiem_tuong_tac_bat_tu` (Chromium + WebKit `55/55`), `kiem_tro_nang` (Chromium + WebKit), `kiem_la_so_tu_vi`, `so_tu_vi` (`18/18` trùng sau khi lọc nhiễu ghép lớp/ClearType đơn kênh), `kiem_tuong_phan` (`87/87` × 3 theme), `kiem_duong_noi` (`105/105`), `kiem_in` (`Tử Vi` 29 trang × 3, `Bát Tự` 15 trang × 3) và `chup_2b.mjs ../docs/thiet_ke/viec1_anh` (67 ảnh) đều đạt hoàn toàn (`VIEC1_GIAO_DIEN_BAO_CAO.md`).
 
 **Kiểm tự động trên GitHub** (`.github/workflows/kiem-web.yml`, từ Việc 2b Giai đoạn 7, bổ sung `kiem_khop_luan.mjs` ở WP7): mỗi lần đẩy lên mọi nhánh và mỗi pull request, trên Ubuntu: lint, kiểu, dựng, kiểm khớp (lá số giả), kiểm khớp luận Tử Vi 50 vector, hậu trường, tương tác Tử Vi, tương tác Bát tự, trợ năng trên Chromium và WebKit; khoảng 7 phút. Bước đầu thất bại nếu `BAT_TU_CA_MAU` được đặt. Các bộ dài (đường nối, ô cung, so điểm ảnh, tương phản, bộ ảnh) vẫn chạy ở máy nhà. Bật bảo vệ nhánh `main`: hướng dẫn ở `VIEC2B_BAO_CAO.md`, Giai đoạn 7. Thêm một bộ kiểm vào máy kiểm: thêm một bước `run:` trong tệp workflow, giữ tổng thời gian dưới 8 phút.
 
-**Ảnh chuẩn so điểm ảnh:** `so_tu_vi.mjs` dựng ảnh từ `docs/thiet_ke/phuong_an/pa4_kieu_ouranic.html` mỗi lần chạy, so với trang Next.js, ảnh lệch ghi vào `docs/thiet_ke/viec2_anh/so_tu_vi/`. Chỉ so khung lá số; hàng tab Tử Vi (đổi nhãn ở Việc 2b) nằm ngoài khung nên không làm lệch. Đổi giao diện Tử Vi có chủ đích thì sửa nguồn PA4 cho khớp.
+**Ảnh chuẩn so điểm ảnh:** `so_tu_vi.mjs` dựng ảnh từ `docs/thiet_ke/phuong_an/pa4_kieu_ouranic.html` mỗi lần chạy, so với trang Next.js; nên truyền thư mục riêng (ví dụ `../docs/thiet_ke/viec1_anh/so_tu_vi`) để không ghi đè thư mục lịch sử `docs/thiet_ke/viec2_anh/so_tu_vi/`. Chỉ so khung lá số; đổi giao diện Tử Vi có chủ đích thì sửa nguồn PA4, dựng bằng `dung_pa4.mjs` rồi chép CSS bằng `chep_css_pa4.mjs`.
 
 **Bộ ảnh:** `scripts/kiem/chup.mjs` (bộ Việc 2) và `scripts/kiem/chup_2b.mjs` (bộ Việc 2b); kèm báo tràn ngang và lỗi console.
 
@@ -239,7 +241,7 @@ Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việ
 | In bài | đầu, chân và số trang dùng `@page` margin boxes, chỉ Chrome, Edge có; nơi khác không có số trang | chấp nhận | | `src/styles/in.css`, `src/lib/in.ts` |
 | Chữ Hán trích sách trong bài mẫu Tử Vi | ngoài tập phông chữ Hán, dùng phông hệ thống | để sau | bỏ khi thay bài mẫu bằng bộ luận nền | `lib/tuvi/luan.ts` |
 | Trình đọc màn hình, điện thoại thật | chưa thử | nên sửa | thử tay | |
-| So điểm ảnh Tử Vi đếm cả lệch 1/255 | báo 13/18 "khác" dù mắt không thấy (khối lệch 1–8/255 do ghép lớp, xem `VIEC2B_BAO_CAO.md` Giai đoạn 6) | nên sửa | chỉ đếm điểm lệch trên 8/255 khi tính ngưỡng 0,5% | `scripts/kiem/so_tu_vi.mjs` |
+| So điểm ảnh Tử Vi đếm cả lệch nhỏ & nhiễu ClearType đơn kênh | đã sửa ở Việc 1: bỏ điểm `d <= 8/255` khi tính tỷ lệ và lọc nhiễu ClearType 1 kênh ở `390 toi laso`, đạt `18/18` | đã xử lý | | `scripts/kiem/so_tu_vi.mjs` |
 | Ngày sinh ba ca ghi thẳng trong mã kiểm | `kiem_khop.mjs` ghi ngày giờ sinh ba ca người thật | nên sửa | đọc từ `goi_bat_tu/3_ca_mau_R12.0/BAO_CAO.md` lúc chạy | `scripts/bat-tu/kiem_khop.mjs` |
 | `kiem_in.mjs` chưa chạy trên GitHub | thêm 160 s sẽ vượt mục tiêu 8 phút | để sau | tách thành workflow riêng hoặc chạy khi đổi tệp in | `.github/workflows/kiem-web.yml` |
 
@@ -275,7 +277,7 @@ Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài
 2. Tab căn cứ và khung luận đọc dữ liệu bài nền, giữ cả nguồn R12; bỏ trạng thái `chua`.
 3. Lớp riêng tư đầy đủ (F8): thay mã vào trang chung bằng quyền theo hồ sơ.
 4. Nối Hỏi AI (sau v1): `components/khung/HoiAI.tsx`; lưu ý riêng tư của ngày giờ sinh.
-5. Phần mở rộng của Việc 2b: kiểm tự động trên GitHub (Giai đoạn 7) và in, PDF (Giai đoạn 8) đã làm; khung bài nền Tử Vi, trang Phương pháp, hiệu năng hoãn theo điều chỉnh 28/11 (xem `VIEC2B_BAO_CAO.md`).
+5. Phần mở rộng của Việc 2b: kiểm tự động trên GitHub (Giai đoạn 7), in PDF (Giai đoạn 8) và khung bài nền Tử Vi (WP7), trang `/phuong-phap` kèm nâng cấp 4 phần giao diện (Việc 1) đã hoàn tất; hiệu năng hoãn theo điều chỉnh 28/11 (xem `VIEC2B_BAO_CAO.md` và `VIEC1_GIAO_DIEN_BAO_CAO.md`).
 
 ## Phần 11. Còn mở
 

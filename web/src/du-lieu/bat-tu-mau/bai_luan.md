@@ -6,7 +6,7 @@
 | Lá số | Lá số giả, nữ, 12/08/1994 07:20, giờ Việt Nam |
 | Tứ trụ | Giáp Tuất · Nhâm Thân · Canh Ngọ · Canh Thìn |
 | Nhật chủ | Canh Kim, sinh tháng Thân, thân cường |
-| Cách | Lộc Kiếp (LK-3), dụng Hỏa, hỉ Mộc và Thủy, kỵ Kim và Thổ |
+| Cách | Lộc Kiếp, dụng Hỏa, hỉ Mộc và Thủy, kỵ Kim và Thổ |
 | Đại vận hiện tại | Mậu Thìn, từ 01/2026 đến 01/2036 |
 | Ghi chú | Bài mẫu viết tay để dựng giao diện, không phải bài của skill R12 |
 

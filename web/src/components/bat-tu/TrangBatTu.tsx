@@ -209,7 +209,6 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
                 onThang={(y, t) => moVan({ dv: dvCuaNam(ls.p, y), nam: y, thang: t }, "nguyet", `cs-${y}-${t}`)} />
               {ls.p.canh_bao.length ? <p className="bt-cb">{ls.p.canh_bao.join(" ")}</p> : null}
               <div className="acts"><a href={duongDanSua(hs, MON_TRANG)}>{Q.suaNgay}</a><a href="/lap-la-so">{Q.lapMoi}</a></div>
-              <p className="pb pb-khay">{DONG_PHIEN_BAN}</p>
             </>
           )}
         </aside>
@@ -244,7 +243,11 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
             <>
               {coTab ? (
                 <div className="tabs" role="tablist" aria-label={C.chuong} onKeyDown={tabPhim}>
-                  {CHUONG_TAB.map(([k, t]) => <button key={k} type="button" role="tab" id={`tab-${k}`} aria-controls="bt-panel" data-chuong={k} aria-selected={chuong === k} tabIndex={chuong === k ? 0 : -1} onClick={() => onChuong(k)}>{t}</button>)}
+                  {[CHUONG_TAB.slice(0, 6), CHUONG_TAB.slice(6)].map((hang, hi) => (
+                    <div key={hi} className="tabs-hang" role="presentation">
+                      {hang.map(([k, t]) => <button key={k} type="button" role="tab" id={`tab-${k}`} aria-controls="bt-panel" data-chuong={k} aria-selected={chuong === k} tabIndex={chuong === k ? 0 : -1} onClick={() => onChuong(k)}>{t}</button>)}
+                    </div>
+                  ))}
                 </div>
               ) : null}
               {!nc ? <p className="dang-tai">{C.dangLap}</p>

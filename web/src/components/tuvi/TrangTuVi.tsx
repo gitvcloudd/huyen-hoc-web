@@ -4,7 +4,7 @@
 import { KET_QUA as Q, TU_VI as C, TEN_TRANG } from "@/chu/vi";
 import GhiChuUngDung from "@/components/khung/GhiChuUngDung";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import { createPortal } from "react-dom";
+import { createPortal, flushSync } from "react-dom";
 import HoiAI from "@/components/khung/HoiAI";
 import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
 import { DS, datHash, docHash, duongDanSua, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
@@ -101,9 +101,9 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
     if (i != null) { const t = tabOf(m.palaces[i].name); setTab((cu) => (laMobile() && cu === "ai" ? cu : t)); if (!(laMobile() && tab === "ai")) setTabL(t); }
     if (i != null && !laMobile() && matchMedia("(max-width:1100px)").matches) rc.current?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth" });
   }, [m, tab]);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const w = window as unknown as { __hhTuVi?: unknown };
-    w.__hhTuVi = { m, sel, select, veLai: () => { const fr = document.getElementById("fr"), ch = document.getElementById("ch"); if (fr && ch) veLaiHinh(fr, ch, m, sel, true); } };
+    w.__hhTuVi = { m, sel, select: (i: number | null) => flushSync(() => select(i)), veLai: () => { const fr = document.getElementById("fr"), ch = document.getElementById("ch"); if (fr && ch) veLaiHinh(fr, ch, m, sel, true); } };
   }, [m, sel, select]);
   const datMTab = (t: MTab) => {
     setMtab(t); if (t !== "laso") setSheet(false);
@@ -130,16 +130,21 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   }, [taiMo]);
 
   const decade = m.decades[vc.d];
-  const T: [string, string][] = [["goc", Q.banMenh], ["dai", C.daiHan(decade.fromAge, decade.toAge)], ["nien", C.luuNien(vc.y)], ["nguyet", C.luuNguyet(vc.tang === "nguyet" ? vc.mo : undefined)], ["nhat", C.luuNhat], ["thoi", C.luuThoi]];
+  const T: [string, string][] = [["goc", Q.banMenh], ["dai", C.daiHan(decade.fromAge, decade.toAge)], ["nien", C.luuNien(vc.y)], ["nguyet", C.luuNguyet(vc.tang === "nguyet" ? vc.mo : undefined)]];
   const tang = (cls: string, id: string) => (
     <div className={cls} id={id} role="group" aria-label={Q.tangThoiGian}>
-      {T.map(([k, t]) => <button key={k} type="button" aria-pressed={vc.tang === k} disabled={k === "nhat" || k === "thoi"} title={k === "nhat" || k === "thoi" ? Q.sapCo : undefined}
+      {T.map(([k, t]) => <button key={k} type="button" aria-pressed={vc.tang === k}
         onClick={() => setVc({ ...vc, tang: k as VanChon["tang"] })}>{t}</button>)}
     </div>
   );
   const on = vc.tang !== "goc";
   const ys = namTrongDaiHan(m, vc.d);
   const ai = tab === "ai";
+  const tabPhim = (e: React.KeyboardEvent<HTMLDivElement>) => {
+    const it = [...e.currentTarget.querySelectorAll<HTMLButtonElement>("[data-tab]")], k = it.indexOf(document.activeElement as HTMLButtonElement);
+    if (k < 0 || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
+    e.preventDefault(); const n = it[(k + (e.key === "ArrowRight" ? 1 : it.length - 1)) % it.length]; n.focus(); chonTab(n.dataset.tab!);
+  };
 
   const tenFile = () => { const [y, mo, d] = m.date.split("-"); return `la-so-${d}-${mo}-${y}`; };
   return (
@@ -153,25 +158,29 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
             <button type="button" id="taiM" onClick={() => setXuat("png")}>{ICO.tai}{Q.taiLaSo}</button>
           </div>
           <GhiChuUngDung />
+          {on ? (
+            <div id="vcs" className="vc-tren">
+              <div className="vc vc-dai"><div className="vc-h"><b>{C.daiHanTen}</b>{C.daiHanGhi}</div><div className="cards">
+                {m.decades.map((d, k) => <button key={k} type="button" className={k === m.curDecade ? "now" : ""} aria-pressed={on && vc.d === k} onClick={() => setVc({ ...vc, tang: "dai", d: k, y: m.decades[k].fromYear })}><i>{C.tuoi(`${d.fromAge}–${d.toAge}`)}</i><b>{m.palaces[d.palaceIndex].cc}</b><span>{d.palace}</span></button>)}
+              </div></div>
+              {vc.tang === "nien" || vc.tang === "nguyet" ? (
+                <div className="vc vc-nien"><div className="vc-h"><b>{C.luuNienTen}</b>{C.luuNienGhi}</div><div className="cards">
+                  {ys.map((o) => <button key={o.y} type="button" className={o.y === m.viewYear ? "now" : ""} aria-pressed={(vc.tang === "nien" || vc.tang === "nguyet") && vc.y === o.y} onClick={() => setVc({ ...vc, tang: "nien", y: o.y })}><i>{C.tuoi(o.tuoi)}</i><b>{o.y}</b><span>{o.cc}</span></button>)}
+                </div></div>
+              ) : null}
+              {vc.tang === "nguyet" ? (
+                <div className="vc vc-ng"><div className="vc-h"><b>{C.luuNguyetTen}</b>{C.luuNguyetGhi(vc.y)}</div><div className="cards">
+                  {thangTrongNam(m, vc.y).map((o) => <button key={o.mo} type="button" aria-pressed={vc.tang === "nguyet" && vc.mo === o.mo} onClick={() => setVc({ ...vc, tang: "nguyet", mo: o.mo })}><i>{C.thangSo(o.mo)}</i><b>{o.cung}</b><span>{m.palaces[o.i].chi}</span></button>)}
+                </div></div>
+              ) : null}
+            </div>
+          ) : null}
           <ChumMo onMo={() => setZoom(true)}>
             <div className={anNgay ? "an-ngay" : undefined}>
               <LaSo m={m} van={van} sel={sel} an={[...an].join(" ")} onSelect={select} id="ch" frId="fr" dungId={JSON.stringify(vc)} />
             </div>
           </ChumMo>
           <p className="m-goi">{C.chamCung}</p>
-          <div id="vcs">
-            <div className="vc vc-dai"><div className="vc-h"><b>{C.daiHanTen}</b>{C.daiHanGhi}</div><div className="cards">
-              {m.decades.map((d, k) => <button key={k} type="button" className={k === m.curDecade ? "now" : ""} aria-pressed={on && vc.d === k} onClick={() => setVc({ ...vc, tang: "dai", d: k, y: m.decades[k].fromYear })}><i>{C.tuoi(`${d.fromAge}–${d.toAge}`)}</i><b>{m.palaces[d.palaceIndex].cc}</b><span>{d.palace}</span></button>)}
-            </div></div>
-            <div className="vc vc-nien"><div className="vc-h"><b>{C.luuNienTen}</b>{C.luuNienGhi}</div><div className="cards">
-              {ys.map((o) => <button key={o.y} type="button" className={o.y === m.viewYear ? "now" : ""} aria-pressed={(vc.tang === "nien" || vc.tang === "nguyet") && vc.y === o.y} onClick={() => setVc({ ...vc, tang: "nien", y: o.y })}><i>{C.tuoi(o.tuoi)}</i><b>{o.y}</b><span>{o.cc}</span></button>)}
-            </div></div>
-            {vc.tang === "nien" || vc.tang === "nguyet" ? (
-              <div className="vc vc-ng"><div className="vc-h"><b>{C.luuNguyetTen}</b>{C.luuNguyetGhi(vc.y)}</div><div className="cards">
-                {thangTrongNam(m, vc.y).map((o) => <button key={o.mo} type="button" aria-pressed={vc.tang === "nguyet" && vc.mo === o.mo} onClick={() => setVc({ ...vc, tang: "nguyet", mo: o.mo })}><i>{C.thangSo(o.mo)}</i><b>{o.cung}</b><span>{m.palaces[o.i].chi}</span></button>)}
-              </div></div>
-            ) : null}
-          </div>
           <div className="lay" id="lay"><span>{C.bamCung}</span></div>
           <div className="lay" id="lay2" role="group" aria-label={C.lopSao}>
             {([["chinh", "l1", C.chinhTinh], ["phu", "l2", C.phuTinh], ["tap", "", C.tapDieu]] as const).map(([k, cls, t]) => (
@@ -179,7 +188,6 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
             ))}
           </div>
           <div className="acts"><a href={duongDanSua(hs, MON_TRANG)}>{Q.suaNgay}</a><button type="button" aria-pressed={anNgay} onClick={() => setAnNgay(!anNgay)}>{anNgay ? C.hienNgay : C.anNgay}</button><a href="/lap-la-so">{Q.lapMoi}</a></div>
-          <p className="pb pb-khay">{DONG_PHIEN_BAN}</p>
         </aside>
         <main className="rcol" id="rc" ref={rc}>
           <div className="rhead">
@@ -202,7 +210,15 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               </div>
             </div>
           </div>
-          {ai ? null : <div className="tabs" role="tablist" aria-label={C.chuDe}>{TABS.map(([k, t, cung]) => <button key={k} type="button" role="tab" data-tab={k} aria-selected={tab === k} title={C.cung(cung)} onClick={() => chonTab(k)}>{t}</button>)}</div>}
+          {ai ? null : (
+            <div className="tabs" role="tablist" aria-label={C.chuDe} onKeyDown={tabPhim}>
+              {[TABS.slice(0, 6), TABS.slice(6)].map((hang, hi) => (
+                <div key={hi} className="tabs-hang" role="presentation">
+                  {hang.map(([k, t, cung]) => <button key={k} type="button" role="tab" data-tab={k} aria-selected={tab === k} tabIndex={tab === k ? 0 : -1} title={C.cung(cung)} onClick={() => chonTab(k)}>{t}</button>)}
+                </div>
+              ))}
+            </div>
+          )}
           {ai ? <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} />
             : <BaiLuan m={m} tab={tab} sel={sel} hep={hep} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onChonTab={chonTab} />}
         </main>
