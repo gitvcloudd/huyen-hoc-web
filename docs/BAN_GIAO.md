@@ -1,67 +1,64 @@
 # BÀN GIAO TỔNG THỂ: WEBSITE "VẤN THIÊN CÁC" (TỬ VI VÀ BÁT TỰ)
 
-Viết lại ngày 28/11/2026, sau Việc 2b và sau khi `web/` chuyển cho Antigravity. Thay bản 24/11 (bản cũ còn trong lịch sử git). Viết cho phiên làm việc mới của bất kỳ tác tử nào: Antigravity, Claude Code, Claude ở ứng dụng chat.
+> **Đã cập nhật 04/12/2026 (sau WP0–WP7):** Chỉnh lại sau khi hoàn tất trọn luồng Tử Vi nền v1 (`WP0–WP7`, `WP10`, `WP11`) và chuyển sang mô hình **một đầu mối kỹ thuật duy nhất (Antigravity)** làm việc trực tiếp với người dùng (không còn Claude chat / Claude Code tham gia).
 
-**Đọc theo thứ tự:** tệp này → `docs/chuyen_giao/00_DOC_TRUOC.md` (quyết định đang chờ) → `docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md` (ai làm gì, bất biến) → tài liệu của mảng mình làm (bảng ở mục 9). Sau mỗi lần nén ngữ cảnh, đọc lại `00` và `02`.
+**Đọc theo thứ tự:** tệp này → `docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md` (quy tắc & bất biến) → `docs/chuyen_giao/00_DOC_TRUOC.md` (quyết định đang chờ & mục lục bộ chuyển giao) → tài liệu chuyên đề của mảng đang làm (bảng ở mục 9). Sau mỗi lần nén ngữ cảnh, đọc lại `AGENTS.md`, `00` và `02`.
 
 ## 1. Người dùng và cách làm việc
 
-- Vương Nguyễn, nói tiếng Việt, xưng "mình", gọi tác tử là "bạn". Thích văn xuôi, gọn. Không muốn làm tay nhiều bước, không muốn bị hỏi dồn từng câu.
-- Người dùng không tự xem được Tử Vi hay Bát tự. Tác tử tự quyết phần chuyên môn và kỹ thuật; chỉ hỏi điều thuộc về người dùng (phong cách, phái, giọng luận, ai được xem, chi phí).
+- Vương Nguyễn, nói tiếng Việt, xưng "mình" hoặc "tôi", gọi tác tử là "bạn". Thích văn xuôi, gọn, đi thẳng vào việc. Không muốn làm tay nhiều bước, không muốn bị hỏi dồn từng câu.
+- Người dùng không tự xem được Tử Vi hay Bát Tự. Antigravity tự quyết phần chuyên môn và kỹ thuật; chỉ hỏi điều thuộc về người dùng (phong cách, phái, giọng luận, ai được xem, chi phí).
 - Câu hỏi chưa được trả lời thì làm theo đề xuất đã ghi ở `00`, và nói rõ là đang theo đề xuất.
 - Mọi chữ cho người đọc (giao diện, bài luận, báo cáo) theo `docs/chuyen_giao/05_CHUAN_TIENG_VIET_VA_AUDIT.md`.
 
 ## 2. Mục tiêu
 
-Một website cá nhân lập lá số và luận **Tử Vi** và **Bát tự**, cho người dùng và bạn bè. Không thương mại, không thu tiền, chỉ hai môn này. Tên trang: **Vấn Thiên Các** (chốt 28/11).
+Một website cá nhân lập lá số và luận **Tử Vi** và **Bát Tự**, cho người dùng và bạn bè. Không thương mại, không thu tiền, chỉ hai môn này. Tên trang: **Vấn Thiên Các**.
 
-Website v1 (chi tiết ở `docs/chuyen_giao/01_TAM_NHIN_V1_VA_LO_TRINH.md`): nhập ngày giờ sinh → lá số → **bài nền tự sinh không cần AI**, có tab căn cứ dẫn về sách; AI chỉ là lớp làm bài sâu hơn và Hỏi AI. Xem hợp, Thư viện để sau v1.
+Website v1 (`docs/chuyen_giao/01_TAM_NHIN_V1_VA_LO_TRINH.md`): nhập ngày giờ sinh → lá số → **bài nền tự sinh không cần AI**, có mục căn cứ dẫn về sách gốc; AI chỉ là lớp làm bài sâu hơn và Hỏi AI. Xem hợp, Thư viện để sau v1.
 
-## 3. Hiện trạng theo mảng (28/11/2026)
+## 3. Hiện trạng theo mảng (04/12/2026)
 
-### 3.1 Website (`web/`): đã chạy ở máy nhà, chưa lên mạng
+### 3.1 Website (`web/`): đã có bài nền Tử Vi thật, chạy ở máy nhà
 
-- **Đã có:** ứng dụng Next.js 16 với khung chung nhiều môn; trang chủ, trang nhập, "Lá số đã lập" (xóa, hoàn tác, xuất, nhập tệp); trang Tử Vi (giao diện PA4, lá số vẽ bằng `@nhatnguyet/ziwei`); trang Bát tự (bàn tứ trụ, đường nối hợp xung, ngũ hành, thước vận ba tầng, khung luận hai chế độ Đọc bài và Xem căn cứ); ba theme Sáng, Ấm, Tối; in A4 và lưu PDF; ảnh PNG.
-- **Bộ tính:** Tử Vi tính trên trình duyệt. Bát tự chạy script Python thật của skill R12.2; lúc dựng được kiểm SHA-256 rồi chép vào `web/bo-tinh/`; kết quả qua web trùng từng byte với chạy tay.
-- **Hậu trường (Việc 2b):** thông tin sinh nằm ở phần `#` của đường dẫn (không lên máy chủ); năm xem theo ngày hiện tại; múi giờ lịch sử Việt Nam 1947–1975 và sinh ở nước ngoài; đầu HTTP bảo vệ, `robots.txt` chặn; trang 404 và trang lỗi tiếng Việt; lớp mã vào trang tối thiểu (biến `MA_VAO_TRANG`); dòng phiên bản ở chân trang, bản in, ảnh.
-- **Kiểm:** 12 bộ kiểm tự động và 2 script chụp ảnh (Playwright, Chromium và WebKit), danh sách và số đo ở `07` Phần 5. GitHub Actions chạy phần chính mỗi lần đẩy (khoảng 7 phút).
-- **Chưa có:** bài luận thật. Tử Vi hiện chữ mẫu ghép từ từ điển sao ngắn; Bát tự có bài cho lá số giả (viết tay) và ba ca người thật (chỉ ở máy nhà), hồ sơ khác hiện "Phần luận tự động chưa nối". Hỏi AI chưa nối. Xem hợp, Thư viện, Phương pháp là trang "Sắp có". Chưa triển khai Vercel (D8 hoãn).
-- **Chủ:** Antigravity, từ 28/11 (`02` mục 11). Claude Code không sửa `web/` trừ khi được giao lại.
-- **Tài liệu:** `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` (cách chạy, sơ đồ mã, luồng dữ liệu, bẫy, nợ kỹ thuật, các bước triển khai dự kiến); `docs/thiet_ke/VIEC2_BAO_CAO.md`, `VIEC2B_BAO_CAO.md`; `docs/thiet_ke/THANH_PHAN.md`.
+- **Đã có:** ứng dụng Next.js 16 với khung chung nhiều môn; trang chủ, trang nhập, "Lá số đã lập" (lưu tối đa 500, xóa, hoàn tác, xuất/nhập tệp); trang Tử Vi (khung lá số PA4 từ `@nhatnguyet/ziwei` + **bài luận nền 13 chương Nam phái WP7** chạy tại chỗ bằng TypeScript trong `< 20 ms`/lá số, kèm mục "Căn cứ sách" tải lười nguyên văn sách cổ); trang Bát Tự (bàn tứ trụ từ bộ tính Python R12.2 kiểm SHA-256, đường nối hợp xung, ngũ hành, thước vận ba tầng, khung luận hai chế độ); ba theme Sáng, Ấm, Tối; in A4 / lưu PDF (Tử Vi 28 trang, Bát Tự 15 trang); ảnh PNG.
+- **Hậu trường:** thông tin sinh nằm ở phần `#` của đường dẫn (không lên máy chủ); năm xem theo ngày hiện tại; múi giờ lịch sử Việt Nam 1947–1975 và sinh ở nước ngoài; đầu HTTP bảo vệ, `robots.txt` chặn; trang 404 và trang lỗi tiếng Việt; lớp mã vào trang (`MA_VAO_TRANG`); dòng phiên bản ở chân trang, bản in, ảnh.
+- **Kiểm:** đủ bộ kiểm tự động Playwright (tương tác Tử Vi 45/45, Bát Tự 55/55, hậu trường 109/109, trợ năng 0 lỗi, tương phản 3 theme, in PDF, so điểm ảnh) cộng kiểm khớp bộ tính Bát Tự và `kiem_khop_luan.mjs` (50/50 vector Tử Vi). GitHub Actions (`.github/workflows/kiem-web.yml`) tự chạy khi đẩy.
+- **Cần làm tiếp trên `web/`:**
+  1. Gói nâng cấp giao diện 4 phần + dọn chữ `web/src/chu/vi.ts` (thanh tab 2 hàng Hướng 2 không viền xám, cân lại lá số Tử Vi ~38/62, gọn Bát Tự và form `/lap-la-so`).
+  2. Nối bài luận nền Bát Tự (`WP8`) và bỏ hẳn trạng thái "chưa có bài" cho hồ sơ mới.
+  3. Hỏi AI, Xem hợp, Thư viện, Phương pháp và triển khai xem trước Vercel (`D8`) khi người dùng chọn.
 
-### 3.2 Tri thức và bộ luận nền Tử Vi: đang làm, chưa lên web
+### 3.2 Tri thức và bộ luận nền Tử Vi (`tuvi-kb` và `luan/`): hoàn tất trọn luồng v1
 
-- Cơ sở tri thức ở `D:\AI AGENTS\Daily chat\tuvi-kb` (`tuvi_kb.sqlite`), Antigravity cầm. Số đo ngày 27/11: khoảng 19.000 luật có câu trích đã đối chiếu; Pha 3A đang chạy; Pha 4 (gộp luật) và Pha 5 (bộ luận) chưa làm. Số mới nhất xem `D:\AI AGENTS\Daily chat\Claude.md`.
-- Bộ biên dịch điều kiện v0 (`nghien_cuu/tu_vi/tvdsl.py`) đọc được 82% luật bản mới mà không cần AI.
-- Thiết kế bộ luận nền: `docs/chuyen_giao/04_KIEN_TRUC_BO_LUAN.md`. Thư mục `luan/` trong kho **chưa tạo** (WP2).
-- Bộ lập lá số Tử Vi đã chốt: Nhật Nguyệt (`@nhatnguyet/ziwei`), kiểm trên 3.014 lá số, lịch Việt 0 lệch (`docs/BAO_CAO_BO_LAP_LA_SO_VA_TU_VUNG_DIEU_KIEN.md`).
+- **Cơ sở tri thức (`D:\AI AGENTS\Daily chat\tuvi-kb\data\tuvi_kb.sqlite`):** 33 sách PDF (28 sách chữ + 5 sách scan đã OCR/Vision) và 2.172 bài Markdown từ kho web đã nạp toàn văn (`13.381` chunks). Đã trích **26.045 luật** (chủ yếu từ 14 sách trụ cột Nam phái Đợt A + cổ thư; `85/266` shards, `12` sách xong 100%).
+- **Bộ luận nền `luan/tu_vi/` (`WP2–WP7`):** biên dịch điều kiện qua `nghien_cuu/tu_vi/tvdsl.py`; gom **7.539 ý luận** cho 12 cung; viết đủ **1.728 đoạn lõi** (`144` × 12 cung) + **1.495 câu bổ sung** sạch (`lint_chu.py` `0` lỗi chặn, `chay_cham_12_cung.py` đạt `50/50` trên 50 lá số giả ở cả 7 cổng); xuất gói web `luan/goi/tu_vi/v1/` (`4.128` luật căn cứ duy nhất, kiểm khớp Python ↔ TypeScript **50/50 từng byte**).
+- **Để sang v1.1 (có chủ đích):** 9 sách Nam phái bổ trợ (Đợt B), các phái Trung Châu / Phi Tinh (Đợt C, theo `D7`), kho bài web (Pha 3B, theo `D6`), vận hạn Đại hạn / Lưu niên (1.534 luật hạn đã có trong DB), và lượt rà gọt diễn đạt câu chữ cuối.
+- **Bộ lập lá số Tử Vi:** `@nhatnguyet/ziwei`, kiểm trên 3.014 lá số, lịch Việt 0 lệch (`docs/BAO_CAO_BO_LAP_LA_SO_VA_TU_VUNG_DIEU_KIEN.md`).
 
-### 3.3 Bát tự: skill R12.2, phần luận còn cần AI
+### 3.3 Bát Tự: skill R12.2, chuẩn bị R12.3 và bài nền v1
 
-- Bản gốc skill và tri thức ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE` (dự án "Bát Tự"). Kho này chỉ có bản chép: `goi_bat_tu/` (danh mục ở `goi_bat_tu/DANH_MUC.md`) và `engine/bat_tu/` (bản giải nén, `NGUON.md` ghi phiên bản và SHA-256). **Không sửa hai thư mục này.**
-- Máy tính được tứ trụ, đại vận, lưu niên, lưu nguyệt, lực ngũ hành, thập thần, quan hệ, lục thân. Phần luận (chốt cách, dụng, hỉ, kỵ; khớp thẻ; viết bài) còn cần AI, khoảng 13–14 phút một ca.
-- Việc website cần từ skill (R12.3, nhóm A1–A11): `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`. Mục mới A11: ca tự kiểm trong bộ tính đang dùng ngày sinh người thật.
-- Hướng bỏ AI ở lõi (đợt R13): viết lại điều kiện thẻ thành luật máy kiểm được, luật chọn nền theo thứ tự sách, đoạn văn mẫu cho từng thẻ. Cho v1, Bát tự dùng cách gọn ở `04` mục 5: luận phần máy đã tính chắc, không đòi chốt dụng thần.
-- Các quy tắc nội dung viết trong skill R12 (tình cảm trước hôn nhân ngang hôn nhân, thời điểm nói thành khoảng năm, không chẩn bệnh, không nói tuổi thọ…) **chỉ là giới hạn của skill**, không phải chủ đích của người dùng, không tự động áp cho Tử Vi hay bài nền của website (đính chính 25/11).
+- Bản gốc skill và tri thức ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE`. Kho này chỉ giữ bản chép: `goi_bat_tu/` (`goi_bat_tu/DANH_MUC.md`) và `engine/bat_tu/` (`NGUON.md` ghi phiên bản và SHA-256). **Không sửa hai thư mục này trực tiếp từ đây.**
+- Máy tính được tứ trụ, đại vận, lưu niên, lưu nguyệt, lực ngũ hành, thập thần, quan hệ, lục thân. Phần luận (chốt cách, dụng, hỉ, kỵ; khớp thẻ; viết bài) còn cần AI (~13–14 phút/ca).
+- Việc kế tiếp cho Bát Tự: `WP12` (làm R12.3 tại `BAT_TU_WORKSPACE` theo `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, gồm C1 và A11 thay ngày sinh 3 ca người thật trong ca tự kiểm bằng ca giả), rồi `WP8` (120 đoạn Nhật chủ × Nguyệt lệnh + các phần máy tính chắc trong `04` mục 5).
+- Các quy tắc nội dung viết trong skill R12 **chỉ là giới hạn của skill**, không tự động áp cho Tử Vi hay bài nền website.
 
 ## 4. Ai cầm gì
 
-| Ai | Cầm |
+| Vai trò | Phạm vi |
 |---|---|
-| Người dùng | Quyết phong cách, phái, phạm vi, giọng luận, ai được xem, chi phí. Đọc thử bài mẫu. |
-| Claude (ứng dụng chat) | Kiến trúc, đặc tả, soát, viết giao việc. Giữ `docs/chuyen_giao/` và `docs/thiet_ke/`. |
-| Antigravity | `web/` (từ 28/11), `tuvi-kb`, bộ luận nền `luan/`, thư viện lời, soát chữ, bộ ca chuẩn, đường AI Bát tự, dự án "Bát Tự" ở `BAT_TU_WORKSPACE`. |
-| Claude Code | Chỉ làm khi được giao một việc cụ thể có yêu cầu viết theo mẫu `docs/thiet_ke/YEU_CAU_VIEC2.md`. |
+| **Người dùng (Vương Nguyễn)** | Quyết phong cách, phái, phạm vi, giọng luận, ai được xem, chi phí (`D5`), chọn thứ tự ưu tiên, đọc thử mẫu. |
+| **Antigravity** | Phụ trách toàn bộ kỹ thuật, thiết kế, dữ liệu, viết mã, soát chữ, kiểm thử và tài liệu: `web/`, `luan/`, `docs/`, `nghien_cuu/`, `D:\AI AGENTS\Daily chat\tuvi-kb` và `BAT_TU_WORKSPACE`. |
 
-Chi tiết và phần "không đụng" ở `02` mục 1 và 2.
+Chi tiết quy tắc và bất biến xem ở `docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md`.
 
 ## 5. Kiến trúc đã dựng
 
-- **Web:** Next.js 16.4, React 19.3, App Router, `cacheComponents`; CSS chép từ bản thiết kế PA4 (không dùng lớp Tailwind cho trang). Chữ giao diện gom ở `web/src/chu/vi.ts`.
-- **Trang kết quả dựng ở trình duyệt:** `/ho-so/<mã>/<môn>#l=…&d=…&g=…&gio=…&nx=…`. Hồ sơ lưu trong localStorage của trình duyệt, có xuất và nhập tệp. Chưa có cơ sở dữ liệu máy chủ.
-- **Bát tự:** `POST /api/bat-tu` chạy `web/api/bat_tu.py` → `bazi_calc.py`, `phieu_may.py` của bản chép. Bài luận qua `GET /api/bat-tu/bai` (trạng thái `xong`, `dang`, `chua`, `loi`).
-- **Chỗ cắm bộ luận nền:** gói dữ liệu theo `04` mục 8, bộ ghép TypeScript phải khớp bản Python (chờ Antigravity chốt định dạng; đề xuất ở `07` Phần 4).
-- **Triển khai dự kiến:** Vercel bản miễn phí, hàm Python cho bộ tính, dự phòng Vercel Services; các bước ở `07` Phần 10. Chưa làm.
+- **Web:** Next.js 16.4, React 19.3, App Router, `cacheComponents`; CSS giữ theo PA4 + mở rộng ở `web/src/styles/site.css`. Chữ giao diện gom ở `web/src/chu/vi.ts`.
+- **Trang kết quả dựng ở trình duyệt:** `/ho-so/<mã>/<môn>#l=…&d=…&g=…&gio=…&nx=…`. Hồ sơ lưu trong localStorage, có xuất/nhập tệp. Chưa dùng cơ sở dữ liệu máy chủ.
+- **Tử Vi nền (WP7):** `prebuild` kiểm SHA-256 chép `luan/goi/tu_vi/v1/` sang `web/public/goi-luan/tu_vi/v1/`. Trình duyệt tải `y_luan.json` + `loi.json`, chạy `luanTuViNen()` (`web/src/lib/luan/tu-vi/`), và tải lười `can_cu/<cung>.json` khi mở "Căn cứ sách".
+- **Bát Tự:** `POST /api/bat-tu` chạy `web/api/bat_tu.py` → bản chép `web/bo-tinh/bat_tu` (tạo lúc dựng từ `engine/bat_tu/`). Bài luận qua `GET /api/bat-tu/bai`.
+- **Triển khai dự kiến:** Vercel, hàm Python cho bộ tính, dự phòng Vercel Services; các bước ở `07` Phần 10. Chưa triển khai.
 
 ## 6. Bản đồ kho
 
@@ -69,58 +66,54 @@ Kho git riêng tư `huyen-hoc-web` (GitHub), thư mục `D:\AI AGENTS\Antigravit
 
 | Đường dẫn | Là gì |
 |---|---|
-| `AGENTS.md`, `CLAUDE.md` | lối vào cho tác tử |
+| `AGENTS.md`, `CLAUDE.md` | cổng vào cho tác tử (`CLAUDE.md` chỉ trỏ về đây) |
 | `PLAN.md` | trí nhớ chung: việc đã làm, có bằng chứng |
 | `docs/BAN_GIAO.md` | tệp này |
-| `docs/chuyen_giao/` | bộ chuyển giao `00`–`07`; báo cáo của Antigravity đặt tên `BAO_CAO_*.md` |
-| `docs/thiet_ke/` | yêu cầu và báo cáo từng việc web, đặc tả giao diện, bản thiết kế PA4 (`phuong_an/`), ảnh |
+| `docs/chuyen_giao/` | bộ quy tắc `00`–`07` và các báo cáo `BAO_CAO_WP*.md` |
+| `docs/thiet_ke/` | yêu cầu, báo cáo từng việc web (`VIEC2*`, `YEU_CAU_VIEC_BO_LUAN.md`), PA4 (`phuong_an/`), ảnh |
 | `docs/de_xuat/` | đề xuất cho dự án "Bát Tự" |
-| `web/` | ứng dụng (Antigravity) |
-| `engine/bat_tu/`, `goi_bat_tu/` | bản chép skill Bát tự, chỉ đọc; `goi_bat_tu/3_ca_mau_R12.0/` là ba ca người thật |
-| `nghien_cuu/tu_vi/` | mã kiểm bộ lập lá số Tử Vi, bộ biên dịch điều kiện v0 |
-| `.github/workflows/kiem-web.yml` | kiểm tự động trên GitHub |
+| `luan/` | bộ luận nền: chuẩn chữ `chung/`, mã & thư viện 12 cung `tu_vi/`, gói xuất `goi/tu_vi/v1/`, khung `bat_tu/` |
+| `web/` | ứng dụng Next.js (`src/lib/luan/tu-vi/` chạy bộ luận nền Tử Vi) |
+| `engine/bat_tu/`, `goi_bat_tu/` | bản chép skill Bát Tự, chỉ đọc; `goi_bat_tu/3_ca_mau_R12.0/` là ba ca người thật |
+| `nghien_cuu/tu_vi/` | mã kiểm bộ lập lá số Tử Vi, bộ biên dịch điều kiện `tvdsl.py` |
+| `.github/workflows/kiem-web.yml` | kiểm tự động trên GitHub (gồm `kiem_khop_luan.mjs`) |
 
-Ngoài kho: `D:\AI AGENTS\Daily chat\tuvi-kb` (tri thức Tử Vi), `D:\AI AGENTS\Daily chat\Claude.md` (báo cáo trạng thái tri thức), `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE` (skill Bát tự gốc, sách gốc, dữ kiện đời thật của các ca).
+Ngoài kho: `D:\AI AGENTS\Daily chat\tuvi-kb` (CSDL tri thức Tử Vi), `D:\AI AGENTS\Daily chat\Claude.md` (nhật ký `tuvi-kb`), `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE` (skill và tri thức Bát Tự gốc).
 
 ## 7. Riêng tư và bất biến (tóm tắt; đầy đủ ở `02` mục 6, 7)
 
 - Kho để riêng tư. Ngày giờ sinh và bài luận của bạn bè là thông tin riêng.
-- Ba ca người thật (`goi_bat_tu/3_ca_mau_R12.0/`) chỉ dùng ở máy nhà, bật bằng `BAT_TU_CA_MAU=1`; không vào bản dựng, ảnh, bộ ca chuẩn, máy kiểm GitHub (workflow tự thất bại nếu biến này được đặt). Lưu ý: bộ tính R12.2 có ngày giờ sinh ba ca trong ca tự kiểm, và `web/scripts/bat-tu/kiem_khop.mjs` cũng ghi chúng (nợ ở `07` Phần 8).
-- Không ghi khóa API hay mã vào trang vào tệp nào; chỉ đặt bằng biến môi trường.
-- Không sửa `engine/`, `goi_bat_tu/`, skill và tri thức Bát tự ở kho này.
-- Ảnh và ca kiểm dùng lá số giả (12/08/1994 07:20 nữ cho Bát tự, 19/09/1990 20:00 nam cho Tử Vi).
+- Ba ca người thật (`goi_bat_tu/3_ca_mau_R12.0/`) chỉ dùng ở máy nhà (`BAT_TU_CA_MAU=1`); tuyệt đối không đưa vào bản dựng, ảnh, bộ ca chuẩn, máy kiểm GitHub. Lưu ý: bộ tính R12.2 còn ngày giờ sinh ba ca trong ca tự kiểm và `web/scripts/bat-tu/kiem_khop.mjs` (sẽ gỡ ở WP12/A11).
+- Không ghi khóa API hay `MA_VAO_TRANG` vào tệp; chỉ đặt bằng biến môi trường.
+- Không sửa `engine/`, `goi_bat_tu/` trong kho này.
+- Ảnh và ca kiểm dùng lá số giả (Bát Tự: `12/08/1994 07:20` nữ; Tử Vi: `19/09/1990 20:00` nam).
 
 ## 8. Quyết định đang chờ người dùng
 
-Bảng đầy đủ kèm đề xuất ở `00`. Tóm tắt:
-1. Giọng luận (D1), phạm vi v1 (D3), riêng tư khi lên mạng (D4): đang theo đề xuất.
-2. Gemini miễn phí hay trả phí cho phần AI (D5), trước khi chạy cho người thật.
-3. Triển khai bản xem trước (D8): hoãn 28/11. Khi làm, người dùng tự đặt `MA_VAO_TRANG` trên Vercel.
-4. Múi giờ và giờ Tý (D12): đang theo đề xuất; với giờ 23:00–23:59 can trụ giờ khác nhau giữa hai môn.
-5. Biểu tượng trang: phương án (a) chữ "V" hay (b) dấu triện 問 (đang dùng a; ảnh ở `docs/thiet_ke/viec2b_anh/bieu_tuong_hai_phuong_an.png`).
-6. Ngày sinh ba ca trong bộ tính: chờ dự án Bát Tự thay bằng ca giả (A11) trước khi triển khai, hay chấp nhận.
-7. Bảo vệ nhánh `main` trên GitHub: chỉ bắt buộc được với gói GitHub Pro; hướng dẫn bật ở `VIEC2B_BAO_CAO.md` Giai đoạn 7.
-8. Kiểm tay trên điện thoại thật (Zalo, Messenger, Safari): `docs/thiet_ke/KIEM_TAY_TRINH_DUYET.md`.
+Bảng đầy đủ kèm đề xuất ở `00`:
+1. Giọng luận (`D1`), phạm vi v1 (`D3`), riêng tư khi lên mạng (`D4`): đang theo đề xuất.
+2. Gemini miễn phí hay trả phí cho phần AI (`D5`), quyết trước khi chạy AI cho người thật.
+3. Triển khai bản xem trước Vercel (`D8`): hoãn tới khi xong phần nền v1; khi làm, người dùng tự đặt `MA_VAO_TRANG`.
+4. Múi giờ và giờ Tý (`D12`, `D12b`): đang theo đề xuất.
+5. Ngày sinh ba ca trong bộ tính: làm ở `WP12` (A11) trước khi triển khai cho người ngoài.
+6. Kiểm tay trên điện thoại thật (Zalo, Messenger, Safari): `docs/thiet_ke/KIEM_TAY_TRINH_DUYET.md`.
 
-## 9. Việc kế tiếp
+## 9. Việc kế tiếp (theo thứ tự ưu tiên từ 04/12/2026)
 
-| Ai | Việc | Đọc |
+| Thứ tự | Việc | Tài liệu đọc |
 |---|---|---|
-| Antigravity | Nhận `web/` (WP11): chạy lại `07` Phần 2 và 5 trên máy mình, ghi số đo vào báo cáo nhận việc; xử các mục nợ ở `07` Phần 8 khi cần | `07`, `VIEC2B_BAO_CAO.md`, `06` WP11 |
-| Antigravity | Tri thức Tử Vi và bộ luận nền: WP0 (Pha 3A), WP1, WP2, WP4, WP5 (lát mỏng cung Mệnh), WP10 (sao lưu) | `06`, `04`, `05` |
-| Antigravity | Dự án "Bát Tự": R12.3 (A1–A11, C1), rồi đưa sang website | `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, `06` WP12 |
-| Antigravity và Claude chat | Chốt định dạng gói luận (`04` mục 8), rồi mới làm khung bài nền và tab căn cứ cho Tử Vi trên web (Giai đoạn 9 của Việc 2b, đã hoãn) | `04`, `YEU_CAU_VIEC2B.md` mục 5 |
-| Claude chat | Nghiệm thu Việc 2b và `07`; soạn bản nháp trang Phương pháp (Giai đoạn 10, đã hoãn) | `VIEC2B_BAO_CAO.md` |
-| Người dùng | Trả lời các mục ở mục 8 khi tiện | `00` |
-
-Hiệu năng (Giai đoạn 11) làm sau khi có bản xem trước đã triển khai.
+| **1** | **Nâng cấp giao diện 4 phần + dọn chữ `web/`:** thanh tab 2 hàng Hướng 2 không viền xám, cân lại lá số Tử Vi ~38/62, tinh gọn Bát Tự & form `/lap-la-so`, rà `web/src/chu/vi.ts` | `03`, `05`, `07` |
+| **2** | **Hoàn tất Bát Tự nền v1 (`WP12` → `WP8`):** phát hành R12.3 ở `BAT_TU_WORKSPACE` (nhóm A + C1 + A11), đưa sang `engine/bat_tu/`, rồi viết 120 đoạn lõi Nhật chủ × Nguyệt lệnh & bỏ trạng thái `chua` trên `web/` | `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, `04` mục 5, `06` WP12 & WP8 |
+| **3** | **Hoàn thiện phát hành v1:** gom sửa các câu chữ Tử Vi còn cấn; quyết `D5` để mở đường AI (`WP9`); triển khai Vercel kèm `MA_VAO_TRANG` (`07` Phần 10) | `05`, `06` WP9, `07` Phần 10 |
 
 ## 10. Mốc đã qua
 
 | Ngày | Mốc |
 |---|---|
-| 24–25/11 | Bàn giao ban đầu từ dự án "Bát Tự"; chép gói skill R12.2 và tri thức sang. Đính chính: quy tắc nội dung R12 chỉ là giới hạn của skill. |
+| 24–25/11 | Bàn giao ban đầu từ dự án "Bát Tự"; chép gói skill R12.2 và tri thức sang. |
 | 26/11 | Tạo kho, khảo sát giao diện (`docs/KHAO_SAT_GIAO_DIEN.md`), các bản thiết kế A–E; chốt bộ lập lá số Nhật Nguyệt. |
 | 26–27/11 | Bản thiết kế PA4 ba vòng (`docs/thiet_ke/YEU_CAU_PA4.md`), người dùng duyệt hướng. |
-| 27/11 | Bộ chuyển giao `00`–`06`; Việc 2: ứng dụng Next.js, trang Tử Vi và Bát tự; bàn giao mã `07`, Claude chat nghiệm thu. |
-| 28/11 | Việc 2b: hậu trường, tên "Vấn Thiên Các", mã vào trang, chép bộ tính có kiểm, GitHub Actions, in và PDF. `web/` chuyển cho Antigravity. |
+| 27/11 | Bộ chuyển giao `00`–`06`; Việc 2 (Next.js, Tử Vi & Bát Tự); bàn giao mã `07`. |
+| 28/11 | Việc 2b (hậu trường, tên "Vấn Thiên Các", mã vào trang, chép bộ tính có kiểm SHA-256, GitHub Actions, in PDF). Chuyển `web/` sang Antigravity. |
+| 29/11–03/12 | Antigravity hoàn tất trọn **WP11, WP10, WP2, WP0, WP1, WP4, WP5/WP5b, WP3, WP6** (12 cung Nam phái + Tổng quan: `1.728` lõi + `1.495` bổ sung) và **WP7** (gói `v1` + bộ luận TS khớp `50/50` vector, nối vào `web/`). Đã push mốc lên `origin/main` (`c12c1c7`). |
+| 04/12 | Tinh gọn bộ bàn giao về chế độ một tác tử duy nhất (Antigravity), cập nhật `AGENTS.md`, `CLAUDE.md`, `BAN_GIAO.md`, `00`, `02`, `PLAN.md`. |

@@ -2,19 +2,17 @@
 
 Trí nhớ chung của dự án. Ai làm xong việc gì thì cập nhật tệp này. Bối cảnh đầy đủ ở `docs/BAN_GIAO.md`.
 
-## Quy ước phối hợp
+## Quy ước phối hợp (cập nhật 04/12/2026)
 
-- **Claude ở ứng dụng chat (claude.ai):** lên kế hoạch, thảo luận, thiết kế, viết tri thức. Kết quả ghi vào `PLAN.md` hoặc `docs/` để Claude Code đọc được.
-- **Claude Code:** thực thi trong kho này khi được giao một việc cụ thể: viết mã, chạy thử, commit, đẩy lên GitHub. Không tự đổi hướng lớn mà không ghi lại ở đây. Từ 28/11 không sửa `web/` trừ khi được giao lại.
-- **Antigravity:** quét và chắt lọc tri thức ở `D:\AI AGENTS\Daily chat` (và sách Tử Vi vào `tuvi_kb.sqlite`); bộ luận nền `luan/`; giữ `web/` từ 28/11 (`docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md` mục 11).
-- Skill và cơ sở tri thức Bát tự chỉ sửa ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE` (dự án "Bát Tự"). Ở đây chỉ dùng bản chép (`goi_bat_tu/`, `engine/bat_tu/`).
+- **Từ 04/12/2026:** Dự án vận hành trực tiếp giữa **Người dùng (Vương Nguyễn)** và **Antigravity** (không còn Claude chat / Claude Code tham gia). Antigravity cầm toàn bộ `web/`, `luan/`, `docs/`, `nghien_cuu/`, `D:\AI AGENTS\Daily chat\tuvi-kb`, và dự án "Bát Tự" ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE`.
+- Ở kho này chỉ giữ bản chép chỉ đọc của skill Bát Tự (`goi_bat_tu/`, `engine/bat_tu/`).
 - Ngày giờ sinh và bài luận của người thật chỉ nằm trong kho riêng tư `huyen-hoc-web`.
 
-## Trạng thái (28/11/2026, cuối ngày)
+## Trạng thái (04/12/2026)
 
-- Website "Vấn Thiên Các" xong Việc 2 và Việc 2b (tới Giai đoạn 8), chạy ở máy nhà, chưa triển khai. `web/` đã chuyển cho Antigravity.
-- Bàn giao tổng thể, bản đồ kho, quyết định đang chờ và việc kế tiếp theo từng người: `docs/BAN_GIAO.md`. Bảng quyết định đầy đủ: `docs/chuyen_giao/00_DOC_TRUOC.md`.
-- Việc kế tiếp chính: Antigravity nhận `web/` (WP11), chạy tiếp tri thức Tử Vi và bộ luận nền (WP0–WP5, WP10), làm R12.3 ở dự án "Bát Tự" (WP12); Claude chat nghiệm thu Việc 2b.
+- **Đã xong trọn WP0–WP7, WP10, WP11 (`main` tại `c12c1c7` trên `origin/main`):** Website "Vấn Thiên Các" đã chạy bộ luận nền Tử Vi 13 chương thật (`luan/goi/tu_vi/v1/` + TS engine trong `web/src/lib/luan/tu-vi/`), đầy đủ mục "Căn cứ sách" và bộ kiểm tự động.
+- **Bàn giao tổng thể mới nhất:** [docs/BAN_GIAO.md](docs/BAN_GIAO.md). Quy tắc & bất biến: [docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md](docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md).
+- **Việc kế tiếp theo thứ tự:** (1) Nâng cấp giao diện 4 phần + dọn chữ `web/`; (2) `WP12` (R12.3 ở `BAT_TU_WORKSPACE`) → `WP8` (120 đoạn nền Bát Tự); (3) Rà diễn đạt câu chữ Tử Vi + triển khai xem trước / AI (`WP9`).
 
 ## Đã làm
 
@@ -346,3 +344,4 @@ Phần mở rộng (sau Giai đoạn 6, mỗi giai đoạn một nhánh `viec2b-
 - [x] WP3 (soát và chuẩn hóa tiếng Việt toàn dự án, 29/11/2026): viết `luan/chung/SOAT_CHU_GIAO_DIEN.md`; cập nhật `03`, `05` (đổi `Nói thẳng / Có điều kiện / Xu hướng` → `Rõ nét / Tùy điều kiện / Xu hướng`, ẩn nhãn kỹ thuật khỏi bài đọc, thống nhất `Tử Vi` & `Bát Tự`); chuẩn hóa `cau_noi.yaml`, `lint_chu.py`, `viet.py` (chỉ nối khi cùng chủ đề), `xuat_mau_html_menh.py`, `web/src/chu/vi.ts`, `phan-tich.tsx` và 6 tệp `web/src/`; kiểm lại `lint_chu.py` (`chan=0`), `cham.py` (`50/50`, `217–429` chữ, TB `342,2`), `build`/`tsc`/`eslint`, `kiem_tuong_tac_tu_vi` (`45/45`), `kiem_tuong_tac_bat_tu` (`55/55`), `kiem_in` (đạt hết). Báo cáo ở `docs/chuyen_giao/BAO_CAO_WP3.md`.
 - [x] WP6 (Pha 4 đầy đủ 12 cung Tử Vi & Chương Tổng quan, 03/12/2026 21:10 +07:00): gom 5.472 luật cho 11 cung còn lại thành 4.748 `y_luan` (toàn 12 cung: 8.973 luật → 7.539 `y_luan`, 0/25 gom nhầm); hoàn tất 1.728 đoạn lõi (`144` × 12 cung) + 1.495 câu bổ sung (trong đó 4 cung cuối `tu_tuc`, `phu_mau`, `huynh_de`, `no_boc` tạo nháp trên Gemini Pro web rồi Antigravity soát độc lập, cộng 4 đợt thanh lọc toàn 11 cung); siết `tu_dien_thay.yaml` + `cau_noi.yaml`, vá ghép `chon.py` & `viet.py`; `24/24` YAML đạt `lint_chu chan=0`; `12/12` cung lẻ + hồi quy `menh` + toàn bài 13 chương (`chay_cham_12_cung.py`, `2.530–3.447` chữ, TB `2.994,5`) đạt `50/50` ở cả 7 cổng; soát độc lập 50 câu 5 vòng (v4 `43/50`, TB `3,76`; v5 cuối `37/50`, 11 cung mới+TQ `36/46`); xuất 5 mẫu HTML 12 cung tại `luan/tu_vi/kiem/mau_12_cung/`; để phần Đại hạn/Lưu niên (1.534 luật hạn trong KB) sang v1.1. Báo cáo ở `docs/chuyen_giao/BAO_CAO_WP6.md`.
 - [x] WP7 (Gói dữ liệu Tử Vi & Bộ luận nền TypeScript trên web, 03/12/2026 21:56 +07:00): tạo `luan/tu_vi/ghep/xuat_goi.py` xuất `luan/goi/tu_vi/v1/` (1.495 `y_luan`, 1.728 đoạn lõi, 1.495 câu bổ sung, 12 tệp `can_cu/` = 4.128 luật, 50 vector = 650 chương, `lint_chan=0`, SHA-256 15/15 tệp); viết bộ luận nền TS `web/src/lib/luan/tu-vi/` khớp **50/50 vector từng byte** (`kiem_khop_luan.mjs`, TB 17,9 ms, max 35,4 ms, 100% `can_cu_ids`), thêm `chep_goi_luan.mjs` vào `prebuild` và CI GitHub; nối vào `TrangTuVi.tsx`, `phan-tich.tsx`, `vi.ts`, `site.css` kèm tải lười "Căn cứ sách"; đạt sạch `tsc`, `eslint`, `build`, quét riêng tư (`0` rò rỉ), `kiem_tuong_tac_tu_vi` (`45/45`), `kiem_tro_nang` (`0` lỗi), `kiem_hau_truong` (`109/109`), `kiem_tuong_phan` (`87/87` cặp & 19 trang × 3 theme), `kiem_in` (`28` trang Tử Vi). Đặc tả ở `docs/thiet_ke/YEU_CAU_VIEC_BO_LUAN.md` và báo cáo ở `docs/chuyen_giao/BAO_CAO_WP7.md`.
+- [x] Tinh gọn bộ bàn giao & lưu mốc Git (04/12/2026 18:07 +07:00): lưu 3 commit `WP0–WP7` (`9c37b41`, `6693658`, `c12c1c7`) và đẩy lên `origin/main`; cập nhật `AGENTS.md`, `CLAUDE.md`, `docs/BAN_GIAO.md`, `00_DOC_TRUOC.md`, `02_QUY_TAC_VAN_HANH.md`, `PLAN.md` về chế độ một tác tử Antigravity làm việc trực tiếp với người dùng.

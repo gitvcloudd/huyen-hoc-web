@@ -4,14 +4,14 @@
 
 ## 1. Ai làm gì
 
+> **Đã cập nhật 04/12/2026:** Từ mốc này không còn Claude chat / Claude Code tham gia. Dự án vận hành trực tiếp giữa **Người dùng** và **Antigravity**.
+
 | Ai | Cầm | Không đụng |
 |---|---|---|
-| **Người dùng** | Quyết phong cách, phái, phạm vi v1, giọng luận, ai được xem. Đọc thử lát mỏng. | Không phải làm tay các bước kỹ thuật. |
-| **Claude (ứng dụng chat)** | Kiến trúc, đặc tả, soát kết quả, viết giao việc. Giữ `docs/chuyen_giao/`. | Không sửa mã đang có chủ. |
-| **Claude Code** | Đã giao `web/` cho Antigravity ngày 28/11 (sau Việc 2b). Từ đó chỉ làm việc được giao cụ thể, có yêu cầu viết theo mẫu `YEU_CAU_VIEC2.md`. | `web/` khi chưa được giao lại; `tuvi-kb`, `luan/`, `engine/`, `goi_bat_tu/`. |
-| **Antigravity** | `tuvi-kb` (cơ sở tri thức Tử Vi), bộ luận nền (`luan/`, xem mục 2), thư viện lời, soát chữ, bộ ca chuẩn, đường AI Bát tự. **Cả `web/`, từ 28/11** (mục 11). Cả **dự án "Bát Tự"** ở `BAT_TU_WORKSPACE` (sửa skill ở đó, không sửa ở kho này). | `web/` trong lúc Claude Code còn giữ; skill và tri thức Bát tự. |
+| **Người dùng (Vương Nguyễn)** | Quyết phong cách, phái, phạm vi v1, giọng luận, ai được xem, chi phí (`D5`). Đọc thử lát mỏng/mẫu. | Không phải làm tay các bước kỹ thuật. |
+| **Antigravity** | Toàn bộ kỹ thuật, thiết kế, dữ liệu, viết mã, soát chữ, kiểm thử và tài liệu: `web/`, `luan/`, `docs/`, `nghien_cuu/`, `tuvi-kb`, và dự án "Bát Tự" ở `BAT_TU_WORKSPACE`. | Không sửa thẳng bản chép `engine/` và `goi_bat_tu/` trong kho này (chỉ sửa skill Bát Tự gốc ở `BAT_TU_WORKSPACE` rồi phát hành sang). |
 
-Trong lúc Claude Code còn giữ `web/`, việc cần cả hai bên (ví dụ đưa dữ liệu luận lên web) chia thế này: Antigravity làm tới **gói dữ liệu đúng định dạng ở `04` mục 8**, kèm tệp mô tả; Claude Code làm phần web đọc gói đó. Không ai sửa phần của bên kia; muốn đổi định dạng thì ghi đề xuất. Sau khi `web/` chuyển sang Antigravity, một bên làm cả hai đầu, nhưng **phép kiểm khớp giữa bản Python và bản TypeScript vẫn giữ nguyên**.
+*Lưu ý quy trình hai đầu (Tử Vi & Bát Tự):* Antigravity làm cả đầu Python tham chiếu lẫn đầu TypeScript trên `web/`, nhưng **phép kiểm khớp từng byte giữa bản Python và bản TypeScript (`kiem_khop_luan.mjs`, `kiem_khop.mjs`) vẫn giữ nguyên**.
 
 ## 2. Thư mục và chủ
 
@@ -19,16 +19,16 @@ Kho website `D:\AI AGENTS\Antigravity\Huyen hoc cao cap`:
 
 | Thư mục | Chủ | Ghi chú |
 |---|---|---|
-| `web/` | Antigravity (từ 28/11) | Ứng dụng Next.js. Đọc `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` trước khi sửa. |
-| `docs/thiet_ke/` | Claude chat | Đặc tả giao diện. Người khác đề xuất thì ghi vào `docs/de_xuat/`. |
-| `docs/chuyen_giao/` | Claude chat | Bộ tài liệu này. Antigravity ghi báo cáo vào đây với tên `BAO_CAO_*.md`. |
-| `luan/` (mới) | Antigravity | Bộ luận nền: mã, thư viện lời, bộ ca chuẩn, công cụ soát. Xem `04` mục 10. |
-| `goi_bat_tu/`, `engine/bat_tu/` | không ai | Bản chép, chỉ đọc. |
-| `nghien_cuu/` | ai cũng được | Thử nghiệm. Không dùng trực tiếp trong bản dựng. |
+| `web/` | Antigravity | Ứng dụng Next.js. Đọc `03` và `07_BAN_GIAO_MA_WEB.md` trước khi sửa. |
+| `docs/thiet_ke/` | Antigravity | Đặc tả thiết kế, yêu cầu việc và ảnh đối chiếu. |
+| `docs/chuyen_giao/` | Antigravity | Bộ quy tắc `00`–`07` và các báo cáo `BAO_CAO_WP*.md`. |
+| `luan/` | Antigravity | Bộ luận nền: mã, thư viện lời, gói xuất, bộ ca chuẩn, công cụ soát. |
+| `goi_bat_tu/`, `engine/bat_tu/` | chỉ đọc | Bản chép từ `BAT_TU_WORKSPACE`, không sửa trực tiếp tại đây. |
+| `nghien_cuu/` | Antigravity | Bộ kiểm lập lá số và bộ biên dịch điều kiện `tvdsl.py`. |
 
-Kho tri thức Tử Vi `D:\AI AGENTS\Daily chat\tuvi-kb`: Antigravity cầm. `Claude.md` ở `D:\AI AGENTS\Daily chat` là báo cáo trạng thái. Đề xuất của Claude nằm ở `DE_XUAT_CLAUDE_<ngày>\` với số thứ tự.
+Kho tri thức Tử Vi `D:\AI AGENTS\Daily chat\tuvi-kb`: Antigravity cầm (`D:\AI AGENTS\Daily chat\Claude.md` là nhật ký trạng thái cũ của `tuvi-kb`).
 
-Skill và tri thức Bát tự gốc ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE`: **không sửa từ dự án này**. Antigravity giữ cả dự án đó, nhưng hai kho vẫn tách: sửa skill ở `BAT_TU_WORKSPACE`, rồi đưa sang kho này theo quy trình phát hành ở mục 5 của `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`. Đề xuất cho dự án Bát Tự để ở `BAT_TU_WORKSPACE\03_HANDOFF\`, bản chép ở `docs/de_xuat/`.
+Skill và tri thức Bát tự gốc ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE`: Antigravity sửa ở đó, rồi đưa bản chép sang kho này theo quy trình phát hành ở mục 5 của `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`.
 
 ## 3. Nguồn sự thật
 
@@ -52,8 +52,8 @@ Thấy mâu thuẫn thì không tự chọn: ghi vào báo cáo, làm theo tài 
 
 **Dừng và báo** khi:
 - số đo vượt ngưỡng ghi trong gói việc;
-- cần sửa tệp không thuộc mình;
-- cần quyết định của người dùng (bảng "Quyết định đang chờ" ở `00`);
+- cần sửa tệp chỉ đọc (`engine/`, `goi_bat_tu/`);
+- cần quyết định của người dùng (bảng "Quyết định" ở `00`);
 - thao tác không đảo ngược được (xóa dữ liệu, ghi đè cơ sở dữ liệu không có bản sao).
 
 ## 5. Báo cáo
@@ -113,16 +113,7 @@ Người dùng có thể đổi ý giữa chừng. Khi đó:
 2. Ghi thay đổi vào tài liệu liên quan (dòng "đã thay" ở đầu mục cũ, không xóa).
 3. Báo lại các gói việc bị ảnh hưởng.
 
-## 11. Chuyển giao `web/` sau Việc 2
+## 11. Chuyển giao hoàn toàn về Antigravity
 
-Người dùng quyết ngày 27/11: sau khi nghiệm thu Việc 2, phần mã web cũng chuyển cho Antigravity.
-
-1. Claude Code viết `docs/chuyen_giao/07_BAN_GIAO_MA_WEB.md` theo `docs/thiet_ke/YEU_CAU_BAN_GIAO_CODE.md` (đã xong cuối Việc 2), rồi làm Việc 2b và cập nhật `07` (thêm 28/11).
-2. Claude chat nghiệm thu bản bàn giao cùng lúc với Việc 2, theo mục 5 của yêu cầu bàn giao: chạy lại lệnh, đối chiếu sơ đồ với kho, tìm phần làm tạm.
-3. Người dùng xác nhận chuyển. Từ lúc đó:
-   - Antigravity giữ `web/`, đọc `07` trước khi sửa;
-   - Claude Code không sửa `web/` nữa, trừ khi người dùng giao lại;
-   - việc web mới vẫn có yêu cầu viết theo mẫu `YEU_CAU_VIEC2.md` (`03` mục 10), do Claude chat soạn hoặc soát.
-4. Antigravity làm việc web trên nhánh riêng, chạy đủ bộ kiểm ở Phần 5 của `07` trước khi gộp vào `main` (GitHub Actions chạy phần chính mỗi lần đẩy), và giữ `07` đúng với mã sau mỗi thay đổi lớn.
-
-**Đã thực hiện:** Việc 2b xong Giai đoạn 8 ngày 28/11 (`main` tại `f4e2a99`), người dùng xác nhận chuyển cùng ngày. Bước 2 (Claude chat nghiệm thu Việc 2b) còn mở; nếu nghiệm thu thấy lỗi thì ghi vào `07` Phần 8 để Antigravity sửa.
+- **Ngày 28/11/2026:** `web/` chuyển từ Claude Code sang Antigravity sau Việc 2b (`f4e2a99`).
+- **Ngày 04/12/2026:** Toàn bộ dự án vận hành theo một đầu mối **Antigravity** (không còn Claude chat / Claude Code). Khi sửa `web/`, làm việc có kiểm thử đủ bộ ở Phần 5 của `07`, chạy trên nhánh riêng nếu thay đổi lớn, và giữ `07_BAN_GIAO_MA_WEB.md` khớp với mã.
