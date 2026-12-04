@@ -202,3 +202,63 @@ p.pb{margin:4px 0 0}
 .tv-cc-src b{color:var(--ink);font-weight:600}
 .tv-cc-quote{margin:4px 0 0;font-family:var(--f-read);font-size:15px;line-height:1.65;color:var(--ink)}
 .tv-cc-note{margin:4px 0 0!important;font-size:13.5px!important;color:var(--ink2)!important}
+
+/* Nâng cấp giao diện (Việc 1): thanh tab Hướng 2 không viền xám, phụ đề chương, chọn vận phía trên */
+.tabs,html[data-theme="am"] .tabs{margin-top:12px;background:transparent;box-shadow:none;border-radius:0;padding:0 0 10px;border-bottom:1px solid var(--rule);display:grid;gap:6px}
+.tabs-hang{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px}
+.tabs button,html[data-theme="am"] .tabs button{min-height:36px;padding:6px 13px;border:1px solid transparent;border-radius:999px;background:transparent;color:var(--ink2);font-size:14px;white-space:nowrap}
+.tabs button:hover,html[data-theme="am"] .tabs button:hover{color:var(--ink);background:var(--soft)}
+.tabs button[aria-selected="true"],html[data-theme="am"] .tabs button[aria-selected="true"]{background:var(--soft);border-color:var(--line);color:var(--ink);font-weight:700;box-shadow:none}
+.ch-phu{margin:-4px 0 12px;font-size:14.5px;line-height:1.55;color:var(--ink2)}
+.vc-tren{margin:0 0 10px}
+@media (max-width:760px){
+  .tabs,html[data-theme="am"] .tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px;padding:0 0 8px}
+  .tabs-hang{display:contents}
+  .tabs button,html[data-theme="am"] .tabs button{min-height:44px;min-width:44px;padding:7px 13px}
+}
+
+/* Thu gọn form /lap-la-so trên màn đầu 1440x900 */
+@media (min-width:761px){
+  .n-top{padding:12px 32px}
+  .n{padding:12px 32px 48px;gap:40px}
+  .n-l{padding-top:28px}
+  .fc{padding:16px 20px 18px}
+  .fc-t{margin-bottom:10px}
+  .fc label.l,.fc span.l{margin:10px 0 4px}
+  .fc .row{margin:10px 0 4px}
+  .tbox{padding:8px 10px}
+  .gio-r{margin-top:6px}
+  .gio-chu{margin-top:6px}
+  .ck{min-height:34px;margin-top:4px}
+  .fc .go{margin-top:14px;min-height:46px}
+}
+@media (max-width:760px){
+  .fc .g3{grid-template-columns:1fr 1.15fr 1.1fr}
+}
+.fc-phu{margin-top:8px;border-top:1px solid var(--rule);padding-top:6px}
+.fc-phu summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:36px;font-size:13.5px;font-weight:600;color:var(--ink2)}
+.fc-phu summary::-webkit-details-marker{display:none}
+.fc-phu summary::after{content:"+";font-size:17px;font-weight:400;color:var(--ink3)}
+.fc-phu[open] summary::after{content:"−"}
+.fc-phu-in{padding-bottom:4px}
+@media (max-width:760px),(pointer:coarse){.fc-phu summary{min-height:44px}}
+
+/* Trang chủ: hiện mô tả ngay, hạ cấp thị giác 2 thẻ Sắp có */
+.h-card .h-txt{opacity:1;justify-content:flex-end;align-items:flex-start;text-align:left;gap:6px;padding:64px 22px 20px;background:linear-gradient(to top,var(--c-art-veil-h) 0%,var(--c-art-veil) 58%,transparent 100%)}
+.h-card.is-off{width:84%;height:80%;margin:auto;box-shadow:none;border:1px solid var(--line)}
+.h-card.is-off img,.h-card.is-off svg{filter:saturate(.32) brightness(.68)}
+.h-nav li button.is-off{font-size:13.5px;color:var(--ink3)}
+.h-nav li button.is-off small{font-size:12px}
+.hm-sub{margin:6px 0 -8px;font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
+.hm-card.is-off{aspect-ratio:auto;min-height:128px;box-shadow:none;border:1px solid var(--line)}
+.hm-card.is-off img,.hm-card.is-off svg{filter:saturate(.3) brightness(.6)}
+.hm-card.is-off .hm-txt{padding:18px}
+.hm-card.is-off .hm-txt b{font-size:20px}
+
+/* Trang /phuong-phap */
+.pp-muc{margin:24px 0 0}
+.pp-muc h2{font-family:var(--f-disp);font-size:20px;font-weight:700;margin:0 0 8px}
+.pp-kt{margin:28px 0 14px;padding:14px 16px;border:1px solid var(--rule);border-radius:12px;background:var(--soft)}
+.pp-kt h2{font-size:15px;font-weight:700;margin:0 0 6px}
+.pp-kt p{font-size:14px!important;line-height:1.55!important;color:var(--ink2)!important;margin:0 0 6px!important}
+.pp-kt .pb{margin-bottom:0!important;color:var(--ink)!important}

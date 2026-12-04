@@ -19,7 +19,7 @@
 .frame{position:relative;margin:0 auto;padding:calc(28*var(--u)) calc(26*var(--u))}
 .chart{--row-h:minmax(calc(170*var(--u)),auto);border:max(var(--dp),calc(1.75*var(--u))) solid var(--c-chart-edge);border-radius:calc(12*var(--u));background:var(--c-cell-line);box-shadow:0 calc(1*var(--u)) calc(2*var(--u)) var(--shadow),0 calc(6*var(--u)) calc(22*var(--u)) var(--shadow)}
 .chart .grid{gap:max(var(--dp),calc(1*var(--u)));border-radius:calc(10.5*var(--u));overflow:hidden}
-.cell{--cell-pad:calc(9*var(--u)) calc(10*var(--u)) calc(8*var(--u));--fs-maj:calc(16.5*var(--u));--fs-sao:calc(13.5*var(--u));--fs-br:calc(11.5*var(--u));--fs-foot:calc(12*var(--u));--fs-hoa:calc(11*var(--u));background:var(--c-cell-bg);gap:calc(2*var(--u))}
+.cell{--cell-pad:calc(9*var(--u)) calc(10*var(--u)) calc(8*var(--u));--fs-maj:calc(17*var(--u));--fs-sao:calc(13.5*var(--u));--fs-tap-o:calc(11.8*var(--u));--fs-br:calc(11.5*var(--u));--fs-foot:calc(12*var(--u));--fs-hoa:calc(11*var(--u));background:var(--c-cell-bg);gap:calc(2*var(--u))}
 .cell:hover{background:var(--c-cell-hover)}
 .cell .c-top,.cell .c-name,.cell .c-foot{display:none}
 .cell .c-van{gap:calc(3*var(--u))}
@@ -29,20 +29,21 @@
 /* chính tinh */
 .cell .c-major{margin:0;gap:max(.5px,calc(1*var(--u)))}
 .cell .maj{gap:calc(4*var(--u));align-items:baseline;flex-wrap:wrap}
-.cell .maj-n{font-family:var(--f-maj);font-size:var(--fs-maj);font-weight:600;color:var(--maj);overflow:visible;white-space:nowrap;line-height:1.28;letter-spacing:0}
+.cell .maj-n{font-family:var(--f-maj);font-size:var(--fs-maj);font-weight:700;color:var(--maj);overflow:visible;white-space:nowrap;line-height:1.28;letter-spacing:0}
 .cell .maj .br{font-family:var(--f-mono);font-size:var(--fs-br);font-weight:500;color:var(--ink3)}
 .cell .maj .br[data-br="Hãm"]{color:var(--sat)}
 .cell .vcd{font-family:var(--f-star);font-size:calc(13*var(--u));font-style:normal;font-weight:500;color:var(--ink2)}
 .cell .vcd span{font-size:calc(12*var(--u));color:var(--ink3)}
 
 /* phụ tinh, sát tinh, tạp diệu, sao lưu: lưới hai cột, mỗi sao một ô, không gập, không cắt */
-.o-sao{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row dense;gap:0 calc(8*var(--u));margin-top:calc(3*var(--u))}
+.o-sao{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:row dense;gap:0 calc(8*var(--u));margin-top:calc(4*var(--u));padding-top:calc(3*var(--u));border-top:max(var(--dp),calc(.75*var(--u))) solid var(--rule)}
 .o-sao .s{min-width:0;white-space:nowrap;overflow:hidden;font-family:var(--f-star);font-size:var(--fs-sao);font-weight:500;line-height:1.36}
 .o-sao .s.rong{grid-column:1/-1}
 .o-sao .s.phai{text-align:right}
+.o-sao .s.tap-dau{margin-top:calc(2*var(--u))}
 .o-sao .s i{font-style:normal;font-family:var(--f-mono);font-size:var(--fs-br);font-weight:500;color:var(--ink3);margin-left:calc(3*var(--u))}
-.o-sao .cat{color:var(--cat)} .o-sao .sat{color:var(--sat)} .o-sao .tap{color:var(--tap)} .o-sao .luu{color:var(--c-van-nien)}
-.cell.o-nho{--fs-sao:calc(11*var(--u));--fs-maj:calc(14*var(--u))}
+.o-sao .cat{color:var(--cat);font-weight:600} .o-sao .sat{color:var(--sat);font-weight:600} .o-sao .tap{color:var(--tap);font-size:var(--fs-tap-o);font-weight:400} .o-sao .luu{color:var(--c-van-nien)}
+.cell.o-nho{--fs-sao:calc(11*var(--u));--fs-maj:calc(14.5*var(--u));--fs-tap-o:calc(10.8*var(--u))}
 .frame .hoa{font-size:var(--fs-hoa,calc(11*var(--u)));font-weight:600;padding:calc(2*var(--u)) calc(3*var(--u)) calc(1*var(--u));margin-left:calc(3*var(--u));border-radius:calc(2*var(--u));vertical-align:calc(2*var(--u))}
 .frame .maj .hoa{margin-left:0}
 .frame .hoa i{margin-right:calc(2*var(--u))}
@@ -76,13 +77,14 @@
 /* làm mờ phần chữ, giữ nền ô đặc (để nền khung lá số không lộ qua thành màu xám) */
 .chart[data-co="1"] .center,.chart[data-co="1"] .cell[data-rel]{opacity:1}
 .chart[data-co="1"] .center>*,.chart[data-co="1"] .cell[data-rel="xa"]>*,.chart[data-co="1"] .cell[data-rel="giap"]>*,.chart[data-co="1"] .cell[data-rel="nhihop"]>*{opacity:var(--c-dim);transition:opacity .18s ease}
+.chart[data-co="1"] .cell[data-rel="giap"]>*{opacity:.74}
 .cell[data-rel]{box-shadow:none}
 .cell[data-rel="goc"]{box-shadow:inset 0 0 0 calc(2*var(--u)) var(--sel)}
-.cell[data-rel="xung"],.cell[data-rel="tamhop"]{box-shadow:inset 0 0 0 calc(1.5*var(--u)) var(--c-rel-edge)}
+.cell[data-rel="xung"],.cell[data-rel="tamhop"]{box-shadow:inset 0 0 0 calc(1*var(--u)) var(--c-rel-edge)}
 svg.lines .ln.nhihop,svg.lines .ln.giap,svg.lines .dot.nhihop{display:none}
-svg.lines .ln{stroke:var(--c-rel-line);stroke-width:var(--lw,1px);stroke-dasharray:var(--da,5px 4px);stroke-linecap:round}
-svg.lines .dot{fill:var(--c-rel-line);stroke:none}
-svg.lines .dot.goc{fill:var(--c-rel-dot)}
+svg.lines .ln{stroke:var(--c-rel-line);stroke-width:var(--lw,1px);stroke-dasharray:var(--da,5px 4px);stroke-linecap:round;opacity:.68}
+svg.lines .dot{fill:var(--c-rel-line);fill-opacity:.72;stroke:none}
+svg.lines .dot.goc{fill:var(--c-rel-dot);fill-opacity:.86}
 svg.lines .ln,svg.lines .dot{animation:pa4-hien .18s ease both}
 @keyframes pa4-hien{from{opacity:0}to{opacity:1}}
 
@@ -99,7 +101,7 @@ svg.lines .ln,svg.lines .dot{animation:pa4-hien .18s ease both}
 
 /* ---------- Menu theme ---------- */
 .thm{position:relative}
-.thm-b{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-size:13.5px;color:var(--ink2)}
+.thm-b{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--paper);font-size:13.5px;color:var(--ink2);white-space:nowrap;flex:none}
 .thm-b b{font-weight:600;color:var(--ink)}
 .thm-b svg{width:10px;height:6px}
 .thm-m{position:absolute;right:0;top:calc(100% + 6px);z-index:60;min-width:150px;padding:6px;border:1px solid var(--rule);border-radius:12px;background:var(--paper);box-shadow:0 10px 30px var(--shadow-2)}
@@ -120,16 +122,20 @@ html[data-theme="am"] .chart .grid{gap:calc(7*var(--u));border-radius:0;overflow
 html[data-theme="am"] .cell{background:var(--paper);border:max(var(--dp),calc(1*var(--u))) solid var(--line);border-radius:calc(11*var(--u));box-shadow:0 calc(1*var(--u)) calc(2*var(--u)) var(--shadow)}
 html[data-theme="am"] .cell:hover{background:var(--raise)}
 html[data-theme="am"] .cell[data-rel="goc"]{box-shadow:inset 0 0 0 calc(2*var(--u)) var(--sel),0 calc(1*var(--u)) calc(2*var(--u)) var(--shadow)}
-html[data-theme="am"] .cell[data-rel="xung"],html[data-theme="am"] .cell[data-rel="tamhop"]{border-color:var(--c-rel-edge);box-shadow:inset 0 0 0 calc(.5*var(--u)) var(--c-rel-edge),0 calc(1*var(--u)) calc(2*var(--u)) var(--shadow)}
+html[data-theme="am"] .cell[data-rel="xung"],html[data-theme="am"] .cell[data-rel="tamhop"]{border-color:var(--c-rel-edge);box-shadow:0 calc(1*var(--u)) calc(2*var(--u)) var(--shadow)}
 html[data-theme="am"] .center{background:color-mix(in srgb,var(--paper) 72%,transparent);border:max(var(--dp),calc(1*var(--u))) solid var(--line);border-radius:calc(11*var(--u))}
 /* chính tinh chữ có chân; độ sáng viết tắt trong khung nhỏ cạnh tên */
-html[data-theme="am"] .cell .maj-n{font-weight:600;letter-spacing:-.01em}
+html[data-theme="am"] .cell .maj-n{font-weight:700;letter-spacing:-.01em}
 html[data-theme="am"] .cell .maj .br,html[data-theme="am"] .cell .maj .br[data-br="Hãm"]{font-family:var(--f-maj);font-weight:600;font-size:.72em;line-height:1;padding:calc(1*var(--u)) calc(3*var(--u));border:max(var(--dp),calc(1*var(--u))) solid currentColor;border-radius:calc(3*var(--u));color:var(--ink2)}
-html[data-theme="am"] .o-sao .s i{font-family:var(--f-ui);font-weight:600;font-size:.8em;line-height:1;padding:0 calc(2*var(--u));border:max(var(--dp),calc(1*var(--u))) solid currentColor;border-radius:calc(2*var(--u));margin-left:calc(2*var(--u));color:inherit}
-/* mọi sao tô màu theo ngũ hành, tông sậm; sao chưa xếp hành dùng chữ phụ */
-html[data-theme="am"] [data-h="Kim"]{color:var(--kim)} html[data-theme="am"] [data-h="Thủy"]{color:var(--thuy)} html[data-theme="am"] [data-h="Mộc"]{color:var(--moc)}
-html[data-theme="am"] [data-h="Hỏa"]{color:var(--hoa)} html[data-theme="am"] [data-h="Thổ"]{color:var(--tho)}
+html[data-theme="am"] .o-sao .s i{font-family:var(--f-ui);font-weight:600;font-size:calc(10.8*var(--u));line-height:1;padding:0 calc(2*var(--u));border:max(var(--dp),calc(1*var(--u))) solid currentColor;border-radius:calc(2*var(--u));margin-left:calc(2*var(--u));color:inherit}
+/* chính tinh và cát/sát tinh tô màu theo ngũ hành, tông sậm; tạp diệu giữ chữ phụ nhẹ */
+html[data-theme="am"] .cell .maj-n[data-h="Kim"],html[data-theme="am"] .o-sao .cat[data-h="Kim"],html[data-theme="am"] .o-sao .sat[data-h="Kim"]{color:var(--kim)}
+html[data-theme="am"] .cell .maj-n[data-h="Thủy"],html[data-theme="am"] .o-sao .cat[data-h="Thủy"],html[data-theme="am"] .o-sao .sat[data-h="Thủy"]{color:var(--thuy)}
+html[data-theme="am"] .cell .maj-n[data-h="Mộc"],html[data-theme="am"] .o-sao .cat[data-h="Mộc"],html[data-theme="am"] .o-sao .sat[data-h="Mộc"]{color:var(--moc)}
+html[data-theme="am"] .cell .maj-n[data-h="Hỏa"],html[data-theme="am"] .o-sao .cat[data-h="Hỏa"],html[data-theme="am"] .o-sao .sat[data-h="Hỏa"]{color:var(--hoa)}
+html[data-theme="am"] .cell .maj-n[data-h="Thổ"],html[data-theme="am"] .o-sao .cat[data-h="Thổ"],html[data-theme="am"] .o-sao .sat[data-h="Thổ"]{color:var(--tho)}
 html[data-theme="am"] .o-sao .s[data-h=""]{color:var(--ink2)}
+html[data-theme="am"] .o-sao .tap{color:var(--tap)}
 /* chân ô: can chi và tên cung chữ có chân; Mệnh là nhãn đỏ đặc chữ kem */
 html[data-theme="am"] .pf .mcc{font-family:var(--f-maj);font-weight:600;color:var(--ink)}
 html[data-theme="am"] .pf .tag{background:transparent;color:var(--ink);box-shadow:none;font-family:var(--f-maj);font-weight:700;letter-spacing:.02em;padding:calc(1*var(--u)) 0}

@@ -16,7 +16,7 @@ Tài liệu này gom các nguyên tắc đã chốt qua PA4 (Tử Vi) và Việc
 |---|---|---|
 | Theme | Sáng, Ấm "Kem và đồng", Tối; nét đồng `#9C7A3A` ở Ấm | `pa4_theme.css` |
 | Phông | Be Vietnam Pro (chữ), Fraunces (chính tinh, can chi, tiêu đề ở Ấm), IBM Plex Mono (số, ngày theo tiết). Tự chứa, không gọi Google Fonts lúc chạy | PA4 |
-| Khung trang kết quả | Thanh đầu có tầng thời gian; khay lá số trái, khung phân tích phải; ⤢ mở rộng, ⤓ tải và in | PA4 |
+| Khung trang kết quả | Thanh đầu 1 hàng 54 px có thời điểm xem; khay lá số trái (Tử Vi ~38/62 ở 1440 px), khung phân tích phải; ⤢ mở rộng, ⤓ tải và in | PA4, Việc 1 |
 | Điện thoại | Ba tab Lá số / Luận giải / Hỏi AI, mặc định Luận giải | PA4 |
 | Trang chủ | Tranh xếp dọc, mỗi môn một tranh | PA4 |
 | Lá số Tử Vi | Một bản vẽ gốc, thu phóng đều | PA4 |
@@ -40,7 +40,9 @@ Muốn đổi một dòng trong bảng này: viết đề xuất vào `docs/de_x
 - Nhãn tab cung Tử Vi dùng bảng ở `05` mục 4. Thay "Ra ngoài" và các nhãn dịch máy.
 - Chữ giao diện để trong **một tệp chữ** (`web/src/chu/vi.ts` hoặc tương tự), không rải trong thành phần. Soát chữ là soát tệp đó.
 - Câu ngắn, động từ trước. Nút nói việc sẽ xảy ra: "Lập lá số", "Xem căn cứ", "Tải bài", không phải "OK", "Gửi".
-- Không dùng thuật ngữ khi có lời thường; khi cần thuật ngữ (Hóa Kỵ, Thất Sát, dụng thần) thì có chú giải khi rê chuột hoặc chạm.
+- **Không dùng thuật ngữ khi có lời thường**; khi cần thuật ngữ (Hóa Kỵ, Thất Sát, dụng thần) thì có chú giải khi rê chuột hoặc chạm. Bỏ các nhãn kỹ thuật/nội bộ kiểu `"Xem trước"`, `"tính tự động"`, `"(Esc)"`, mã bảng kiểu `(LK-3)` khỏi chữ cho người đọc; chuỗi phiên bản kỹ thuật đặt ở `/phuong-phap` thay cho chân trang.
+- **Thanh tab chương (Hướng 2, chốt ở Việc 1):** Không đặt hộp xám segmented-control bao quanh thanh tab nhiều dòng. Dùng nút pill tối giản xếp 2 hàng cân đối (**6 + 7** cho Tử Vi, kèm dòng phụ đề `.ch-phu` dưới tiêu đề chương; **6 + 5** cho Bát Tự).
+- **Thiên Bàn Tử Vi & chọn vận:** Thiên Bàn hiện nạp âm bản mệnh (`napAm`) và thuận/nghịch lý, Mệnh/Cục đồng hay khắc (`thuanLy`, `menhCuc`). Chỉ đặt một cụm chọn Đại hạn/Lưu niên/Lưu nguyệt phía trên lá số và ẩn khi đang xem `Bản mệnh`.
 
 ## 5. Bài luận trên trang
 

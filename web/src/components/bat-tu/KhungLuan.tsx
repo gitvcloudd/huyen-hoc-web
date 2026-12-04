@@ -36,8 +36,10 @@ const Ctx = createContext<NC | null>(null);
 const useNC = () => useContext(Ctx)!;
 
 /* ---------- chữ ---------- */
+const laMaBang = (s?: string) => /^[A-ZĐ]{2,4}-\d+[a-z]?$/i.test((s || "").trim());
+const sachMaBang = (s: string) => s.replace(/\s*\([A-ZĐ]{2,4}-\d+[a-z]?\)/g, "");
 function Inl({ s }: { s: string }) {
-  const phan = s.split(/(\*\*[^*]+\*\*)/g);
+  const phan = sachMaBang(s).split(/(\*\*[^*]+\*\*)/g);
   return <>{phan.map((x, i) => (/^\*\*[^*]+\*\*$/.test(x) ? <strong key={i}>{x.slice(2, -2)}</strong> : x))}</>;
 }
 function Khois({ ds, bo }: { ds: Khoi[]; bo?: (s: string) => boolean }) {
@@ -170,7 +172,7 @@ function TongQuan({ bai }: { bai: BaiLuan }) {
         <p className="bt-dau-c">
           <span>{L.nhatChu} <b>{nc.can} {nc.hanh}</b></span>
           {pl?.nc?.["thân"] || may.cach_may?.than ? <span>{pl?.nc?.["thân"] || may.cach_may.than}</span> : null}
-          {may.cach_may?.cach ? <span>{L.cach} <b>{may.cach_may.cach}</b>{nen?.["cách"] ? ` (${nen["cách"]})` : ""}</span> : null}
+          {may.cach_may?.cach ? <span>{L.cach} <b>{may.cach_may.cach}</b>{nen?.["cách"] && !laMaBang(nen["cách"]) && nen["cách"] !== may.cach_may.cach ? ` (${nen["cách"]})` : ""}</span> : null}
           {nen?.["dụng"] ? <span>{L.dung} <b>{nen["dụng"]}</b></span> : null}
           {nen?.["hỉ"] ? <span>{L.hi} <b>{nen["hỉ"]}</b></span> : null}
           {nen?.["kỵ"] ? <span>{L.ky} <b>{nen["kỵ"]}</b></span> : null}
@@ -228,11 +230,13 @@ function TongQuan({ bai }: { bai: BaiLuan }) {
 
 /** "Bộ máy lá số" (chỉ ở tab căn cứ). Phiếu R12.2 chưa có khối này nên dựng từ dòng NỀN, NC và các dòng C. */
 function BoMay() {
-  const { qh, pl } = useNC();
+  const { may, qh, pl } = useNC();
   const nc = pl?.nc || {}, nen = pl?.nen || {};
   const coChe = pl?.coChe || [];
   const khoi = (tang: "can" | "chi") => qh.filter((q) => q.tang === tang).map((q) => ({ q, cc: coChe.filter((c) => khopQH(c.kyThuat, q)) }));
   const dong = (ds: [string, string | undefined][]) => ds.filter(([, v]) => v).map(([k, v]) => <p key={k}><b>{k}:</b> {v}</p>);
+  const cachHien = nen["cách"] && laMaBang(nen["cách"]) ? (may.cach_may?.cach || "") : nen["cách"];
+  const soMayHien = nen["so máy"] ? nen["so máy"].replace(/\b[A-ZĐ]{2,4}-\d+[a-z]?\b/g, may.cach_may?.cach || "cách này") : undefined;
   return (
     <section className="bt-blk bt-bomay">
       <h3>{L.boMay}</h3>
@@ -240,7 +244,7 @@ function BoMay() {
       <div className="bt-bm">
         <Vung as="article" className="bt-the" o={[maO("ngay", "can")]}>
           <h4>{L.nen}</h4>
-          {dong([[L.nenDong.nhatChu, nc["nhật chủ"]], [L.nenDong.than, nc["thân"]], [L.nenDong.dongKhi, nc["dòng khí"]], [L.nenDong.dauRa, nc["đầu ra"]], [L.nenDong.vuong, nc["vướng"]], [L.nenDong.dieuHau, nc["điều hậu"]], [L.nenDong.cach, nen["cách"] ? L.layTheo(nen["cách"], nen["lấy theo"] || "?") : undefined], [L.nenDong.soMay, nen["so máy"]]])}
+          {dong([[L.nenDong.nhatChu, nc["nhật chủ"]], [L.nenDong.than, nc["thân"]], [L.nenDong.dongKhi, nc["dòng khí"]], [L.nenDong.dauRa, nc["đầu ra"]], [L.nenDong.vuong, nc["vướng"]], [L.nenDong.dieuHau, nc["điều hậu"]], [L.nenDong.cach, cachHien ? L.layTheo(cachHien, nen["lấy theo"] || "?") : undefined], [L.nenDong.soMay, soMayHien]])}
           <Chips nho ds={[{ nhan: L.nhatChu, o: [maO("ngay", "can")], loai: "nen" }]} />
         </Vung>
         {(["can", "chi"] as const).map((t) => (

@@ -102,7 +102,7 @@ Bảng đầy đủ kèm đề xuất ở `00`:
 
 | Thứ tự | Việc | Tài liệu đọc |
 |---|---|---|
-| **1** | **Nâng cấp giao diện 4 phần + dọn chữ `web/`:** thanh tab 2 hàng Hướng 2 không viền xám, cân lại lá số Tử Vi ~38/62, tinh gọn Bát Tự & form `/lap-la-so`, rà `web/src/chu/vi.ts` | `03`, `05`, `07` |
+| **1** *(Xong 04/12)* | **Nâng cấp giao diện 4 phần + dọn chữ `web/` (Hướng 2):** thanh tab 2 hàng không viền xám, cân lại lá số Tử Vi ~38/62, tinh gọn Bát Tự & `/lap-la-so` & Trang chủ, `/phuong-phap` đủ chữ, rà `web/src/chu/vi.ts` → [VIEC1_GIAO_DIEN_BAO_CAO.md](thiet_ke/VIEC1_GIAO_DIEN_BAO_CAO.md) | `03`, `05`, `07` |
 | **2** | **Hoàn tất Bát Tự nền v1 (`WP12` → `WP8`):** phát hành R12.3 ở `BAT_TU_WORKSPACE` (nhóm A + C1 + A11), đưa sang `engine/bat_tu/`, rồi viết 120 đoạn lõi Nhật chủ × Nguyệt lệnh & bỏ trạng thái `chua` trên `web/` | `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, `04` mục 5, `06` WP12 & WP8 |
 | **3** | **Hoàn thiện phát hành v1:** gom sửa các câu chữ Tử Vi còn cấn; quyết `D5` để mở đường AI (`WP9`); triển khai Vercel kèm `MA_VAO_TRANG` (`07` Phần 10) | `05`, `06` WP9, `07` Phần 10 |
 
@@ -140,7 +140,15 @@ Người dùng đã chỉ ra 4 mẫu câu tiêu biểu chưa mượt 100% và d�
 - **Windows PowerShell 5.1:** luôn dùng `npm.cmd`, `npx.cmd`; không dùng `&&` (dùng `; if ($LASTEXITCODE -eq 0)`); mở rộng wildcard bằng `(Get-Item ...).FullName` khi gọi Python; đọc JSON người dùng lưu bằng `utf-8-sig`.
 - **Chạy lại máy chủ kiểm cổng `3100`:** dừng hẳn tiến trình `node.exe` đang giữ cổng `3100` (`Get-NetTCPConnection -LocalPort 3100`) trước khi `npm.cmd run build` và `npx.cmd next start -p 3100`.
 - **In PDF Tử Vi (`web/src/components/tuvi/phan-tich.tsx`):** giữ `<details className="fold">Tam phương tứ chính</details>` ở vị trí đầu tiên và không tự gọi `napCanCu` trong `onToggle` khi `moHet === true` (giữ bản in PDF gọn ~28 trang, dưới ngưỡng 40 trang của `kiem_in.mjs`).
-- **Trạng thái Git:** `origin/main` đang ở mốc `c12c1c7` (hết WP7); nhánh `main` cục bộ có thêm các commit tinh gọn & cập nhật `docs/BAN_GIAO.md`.
+- **Trạng thái Git:** `main` (đã đồng bộ `origin/main`) giữ hướng PA4 / Ouranic hiện đại; nhánh thay thế **`alt-thien-ban`** (đã tạo trên `origin/alt-thien-ban`) dùng để dựng giao diện Á Đông cổ điển song song. `Van thien cac demo2.html` đã chặn trong `.gitignore` (chỉ tham khảo cục bộ, không commit).
+
+### 9.4 Nhánh giao diện thay thế `alt-thien-ban` (Mức 3 — chốt 04/12/2026)
+
+Song song với `main`, người dùng chọn lập nhánh riêng **`alt-thien-ban`** trên cùng kho `huyen-hoc-web` (dùng chung `luan/goi/tu_vi/v1/` và `engine/bat_tu/`, không tách repo rời để tránh lệch dữ liệu; khi cần mở song song 2 cổng so sánh mới dùng `git worktree` tạm thời).
+
+- **Đặc tả đầy đủ:** [docs/thiet_ke/YEU_CAU_ALT_THIEN_BAN.md](thiet_ke/YEU_CAU_ALT_THIEN_BAN.md).
+- **Nguyên tắc:** viết mới 100% mã Next.js/React/CSS/SVG, không chép mã/ảnh/câu chữ từ `tuvivansu.com` hay `Van thien cac demo2.html`; phông tự chứa (`@fontsource/tinos`, `VTC Han` mở rộng từ `phong_han.mjs`), không gọi Google Fonts lúc chạy.
+- **Phạm vi Mức 3:** giữ lõi `Tử Vi`, `Bát Tự`, `Hồ sơ` (`/ho-so`), `Phương pháp`, cộng thêm **3 tiện ích mới** dùng `@nhatnguyet/am-lich` sẵn có: `/lich-van-nien` (lịch ngày + tháng + đổi âm–dương), `/chon-ngay-tot` (1 bộ lọc chung theo việc), `/xem-tuoi` (mệnh nạp âm, sao hạn, Kim lâu/Hoang ốc/Tam tai, xông đất — có chú thích phép dân gian). Trang chủ dùng vòng **Thiên Bàn 12 cung Tử Vi**, loại bỏ toàn bộ 20 mục SEO/phương Tây/giải trí.
 
 ## 10. Mốc đã qua
 
@@ -153,3 +161,4 @@ Người dùng đã chỉ ra 4 mẫu câu tiêu biểu chưa mượt 100% và d�
 | 28/11 | Việc 2b (hậu trường, tên "Vấn Thiên Các", mã vào trang, chép bộ tính có kiểm SHA-256, GitHub Actions, in PDF). Chuyển `web/` sang Antigravity. |
 | 29/11–03/12 | Antigravity hoàn tất trọn **WP11, WP10, WP2, WP0, WP1, WP4, WP5/WP5b, WP3, WP6** (12 cung Nam phái + Tổng quan: `1.728` lõi + `1.495` bổ sung) và **WP7** (gói `v1` + bộ luận TS khớp `50/50` vector, nối vào `web/`). Đã push mốc lên `origin/main` (`c12c1c7`). |
 | 04/12 | Tinh gọn bộ bàn giao về chế độ một tác tử duy nhất (Antigravity), cập nhật `AGENTS.md`, `CLAUDE.md`, `BAN_GIAO.md`, `00`, `02`, `PLAN.md`. |
+| 04/12 | Chốt phương án giao diện thay thế `alt-thien-ban` (Mức 3, viết mã gốc 100%, đặc tả `YEU_CAU_ALT_THIEN_BAN.md`), chặn `Van thien cac demo2.html` trong `.gitignore`, đẩy `main` và mở nhánh `origin/alt-thien-ban`. |

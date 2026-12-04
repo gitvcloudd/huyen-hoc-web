@@ -12,7 +12,7 @@
 /* ===== Phương án 4: dựng theo bố cục và cách tương tác của Ouranic =====
    Tên, logo, hình minh họa và câu chữ là của dự án này, không chép của Ouranic.
    Màu chỉ lấy từ biến (pa4_theme.css); không viết mã màu cứng trong phần này. */
-:root{--f-ui:"Be Vietnam Pro",system-ui,sans-serif;--f-head:var(--f-ui);--f-read:"Noto Sans","Be Vietnam Pro",system-ui,sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,monospace;--f-pn:var(--f-ui);--r:10px;--top:60px;--ease:cubic-bezier(.2,.7,.2,1)}
+:root{--f-ui:"Be Vietnam Pro",system-ui,sans-serif;--f-head:var(--f-ui);--f-read:"Noto Sans","Be Vietnam Pro",system-ui,sans-serif;--f-mono:"IBM Plex Mono",ui-monospace,monospace;--f-pn:var(--f-ui);--r:10px;--top:54px;--ease:cubic-bezier(.2,.7,.2,1)}
 body{font-size:15px;background:var(--bg);color:var(--ink)}
 a{color:inherit;text-decoration:none}
 button{font-family:inherit}
@@ -138,23 +138,24 @@ html:has(.hm){scroll-snap-type:y proximity}
 .fc .err{color:var(--son);font-size:13.5px;margin:8px 0 0}
 
 /* ---------- Trang lá số ---------- */
-.top{position:sticky;top:0;z-index:30;min-height:var(--top);display:flex;align-items:center;gap:20px;padding:0 20px;background:var(--bg);border-bottom:1px solid var(--rule)}
+.top{position:sticky;top:0;z-index:30;min-height:var(--top);display:flex;align-items:center;gap:12px;padding:0 18px;background:var(--bg);border-bottom:1px solid var(--rule)}
 .back{display:inline-flex;align-items:center;min-height:44px;font-size:14px;color:var(--ink2);white-space:nowrap}
 .back:hover{color:var(--ink)}
-.dt{font-weight:700;font-size:16px;white-space:nowrap}
+.dt{font-weight:700;font-size:15.5px;white-space:nowrap}
 .dt small{font-weight:400;color:var(--ink3);font-size:12.5px;margin-left:6px}
-.tl{display:inline-flex;background:var(--c-seg-track);box-shadow:inset 0 0 0 1px var(--c-seg-edge);border-radius:10px;padding:3px;gap:2px;overflow-x:auto}
-.tl button{border:0;background:transparent;min-height:36px;padding:6px 13px;border-radius:8px;font-size:13.5px;color:var(--ink2);white-space:nowrap}
+.tl{display:inline-flex;flex:none;background:var(--c-seg-track);box-shadow:inset 0 0 0 1px var(--c-seg-edge);border-radius:10px;padding:3px;gap:2px;overflow-x:visible;scrollbar-width:none}
+.tl button{border:0;background:transparent;min-height:36px;padding:6px 12px;border-radius:8px;font-size:13.5px;color:var(--ink2);white-space:nowrap}
 .tl button[aria-pressed="true"]{background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:600;box-shadow:0 1px 3px var(--shadow-2)}
 .tl button:disabled{color:var(--ink3);cursor:default}
 .top .acct{margin-left:auto}
-/* cột lá số: rộng W0 (831) + đệm 28 + viền 1 khi đủ chỗ; màn hẹp thì thu đều nhưng không dưới 0,75 W0 (phần luận nhường chỗ) */
-.sp{display:grid;grid-template-columns:clamp(652px,44vw,860px) minmax(0,1fr);align-items:start}
-.lcol{position:sticky;top:var(--top);height:calc(100vh - var(--top));overflow:auto;padding:12px 14px 28px;border-right:1px solid var(--rule);scrollbar-width:thin}
+/* cột lá số: ~38/62 ở 1440px để toàn bộ 12 cung nằm gọn không bị cắt đáy, phần luận rộng thoáng */
+.sp{display:grid;grid-template-columns:clamp(540px,38vw,780px) minmax(0,1fr);align-items:start}
+.lcol{position:sticky;top:var(--top);height:calc(100vh - var(--top));overflow:auto;padding:8px 10px 18px;border-right:1px solid var(--rule);scrollbar-width:thin}
 /* ô giữa và các hướng quanh khung: kích thước theo đơn vị bản vẽ gốc (--u, xem pa4_o.css) */
-.center{background:var(--c-cell-bg);padding:calc(10*var(--u)) calc(12*var(--u));gap:calc(6*var(--u));color:var(--ink);font-size:calc(15*var(--u))}
+.center{background:var(--c-cell-bg);padding:calc(8*var(--u)) calc(10*var(--u));gap:calc(5*var(--u));color:var(--ink);font-size:calc(15*var(--u))}
 .cb{font-family:var(--f-disp);font-weight:800;font-size:calc(16*var(--u));letter-spacing:.06em}
-.cs{font-weight:700;font-size:calc(14*var(--u))}
+.cs{font-weight:700;font-size:calc(13.5*var(--u))}
+.cn-ly{font-size:calc(11.8*var(--u));color:var(--ink2);line-height:1.3}
 .cn-tt{display:grid;grid-template-columns:1fr;gap:calc(2*var(--u));font-size:calc(12*var(--u));color:var(--ink2)}
 .cn-tt .tutru th{color:var(--ink2);font-size:calc(12*var(--u));padding:0 calc(10*var(--u)) calc(4*var(--u))}
 .cn-tt .tutru td{font-size:calc(13.5*var(--u));color:var(--son);font-weight:500;padding:0 calc(10*var(--u))}
@@ -359,7 +360,7 @@ html.zm-on,html.zm-on body{overflow:hidden}
   .top .acct{margin-left:auto}
   .dt{font-size:15px}.dt small{display:none}
   .top .tl{display:none}
-  .tl2{display:flex;margin:4px -13px 0;padding:3px 13px;border-radius:0;background:transparent;box-shadow:none;scrollbar-width:none;gap:8px}
+  .tl2{display:flex;overflow-x:auto;min-width:0;margin:4px -13px 0;padding:3px 13px;border-radius:0;background:transparent;box-shadow:none;scrollbar-width:none;gap:8px}
   .tl2::-webkit-scrollbar{display:none}
   .tl button{min-height:44px;padding:6px 16px;font-size:14.5px}
   .tl2 button{flex:none;border:1px solid var(--rule);border-radius:999px;background:var(--soft)}
@@ -638,10 +639,10 @@ html.zm-on,html.zm-on body{overflow:hidden}
       <div class="sp${S.mo?" is-mo":""}" data-mtab="${S.mtab}"><aside class="lcol" id="lcol" aria-label="Lá số">
         <div class="tl tl2" id="tl2" role="group" aria-label="Tầng thời gian"></div>
         <div class="mact"><button type="button" id="zoomB"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>Phóng to</button><button type="button" id="taiM">${ICO_O.tai}Tải lá số</button></div>
+        <div id="vcs"></div>
         <div class="fr-c"><div class="frame" id="fr"><div class="chart" id="ch"></div></div></div>
         <p class="m-goi">Chạm vào một cung để xem kỹ. Chụm hai ngón để phóng to.</p>
-        <div id="vcs"></div>
-        <div class="lay" id="lay"><span>Bấm vào một cung để xem tam phương tứ chính. Bấm lại hoặc nhấn Esc để bỏ chọn.</span></div>
+        <div class="lay" id="lay"><span>Bấm vào một cung để xem tam phương tứ chính; bấm lại để bỏ chọn.</span></div>
         <div class="lay" id="lay2" role="group" aria-label="Lớp sao"><button type="button" class="l1" data-an="chinh" aria-pressed="true">Chính tinh</button><button type="button" class="l2" data-an="phu" aria-pressed="true">Phụ tinh, sát tinh</button><button type="button" data-an="tap" aria-pressed="true">Tạp diệu</button></div>
         <div class="acts"><a href="#/lap">Sửa ngày sinh</a><button type="button" id="hideB" aria-pressed="false">Ẩn ngày sinh</button><a href="#/lap">Lập lá số mới</a></div>
       </aside><main class="rcol" id="rc"></main></div>
@@ -661,10 +662,10 @@ html.zm-on,html.zm-on body{overflow:hidden}
   }
   function paintTL(){
     const m=S.m,v=S.van,cur=m.decades[v.d];
-    const T=[["goc","Bản mệnh"],["dai",`Đại hạn ${cur.fromAge}–${cur.toAge}`],["nien",`Lưu niên ${v.y}`],["nguyet",`Lưu nguyệt${v.tang==="nguyet"?" tháng "+v.mo:""}`],["nhat","Lưu nhật"],["thoi","Lưu thời"]];
+    const T=[["goc","Bản mệnh"],["dai",`Đại hạn ${cur.fromAge}–${cur.toAge}`],["nien",`Lưu niên ${v.y}`],["nguyet",`Lưu nguyệt${v.tang==="nguyet"?" tháng "+v.mo:""}`]];
     // hai hàng tầng thời gian: trên thanh đầu (máy tính) và trong tab Lá số (điện thoại); cùng trạng thái
     for(const el of [$("#tl"),$("#tl2")]){if(!el)continue;
-      el.innerHTML=T.map(([k,t])=>`<button type="button" data-t="${k}" aria-pressed="${v.tang===k}" ${k==="nhat"||k==="thoi"?"disabled title=\"Sắp có\"":""}>${t}</button>`).join("");
+      el.innerHTML=T.map(([k,t])=>`<button type="button" data-t="${k}" aria-pressed="${v.tang===k}">${t}</button>`).join("");
       el.onclick=(e)=>{const b=e.target.closest("[data-t]");if(!b||b.disabled)return;S.van={...S.van,tang:b.dataset.t};paintTL();paintChart();paintVC();};}
   }
   const laMobile=()=>matchMedia("(max-width:760px)").matches;
@@ -682,7 +683,9 @@ html.zm-on,html.zm-on body{overflow:hidden}
   }
   function centerHTML(m){
     const [y,mo,d]=m.date.split("-"),cur=m.decades[Math.max(0,m.curDecade)];
-    return `<div class="cb">TỬ VI</div><div class="cs">${esc(m.amDuong)} &nbsp; ${esc(m.cuc)}</div>
+    const ly=[m.thuanLy,m.menhCuc].filter(Boolean).join(" · ");
+    return `<div class="cb">TỬ VI</div><div class="cs">${esc(m.amDuong)} · ${esc(m.cuc)}${m.napAm?` · ${esc(m.napAm)}`:""}</div>
+      ${ly?`<div class="cn-ly">${esc(ly)}</div>`:""}
       <div class="cn-tt"><span>Tứ trụ</span>${TV.tuTruHTML(m)}</div>
       <dl class="cn-kv"><dt>Mệnh chủ</dt><dd>${esc(m.menhChu)}</dd><dt>Thân chủ</dt><dd>${esc(m.thanChu)}</dd><dt>Mệnh cung</dt><dd>${esc(m.palaces[m.life].chi)}</dd><dt>Thân cung</dt><dd>${esc(m.palaces[m.body].chi)}</dd></dl>
       <div class="cn-time"><span>Dương lịch</span><b>${y}.${mo}.${d} ${esc(m.inp.gio||"")}</b><span>Âm lịch</span><b>${m.lunar.day}/${m.lunar.month} ${esc(m.namCC)}, giờ ${esc(m.gioChi)}</b></div>
@@ -783,9 +786,10 @@ html.zm-on,html.zm-on body{overflow:hidden}
   }
   function dongZoom(){const z=$("#zoom");if(!z)return;z.remove();document.documentElement.classList.remove("zm-on");const b=$("#zoomB");if(b&&laMobile())b.focus();veLai();}  function paintVC(){
     const m=S.m,v=S.van,ys=TV.namTrongDaiHan(m,v.d),on=v.tang!=="goc";
-    let h=`<div class="vc vc-dai"><div class="vc-h"><b>Đại hạn</b>mười năm một cung; bấm để xem đại hạn đó trên lá số</div><div class="cards">${m.decades.map((d,k)=>`<button type="button" data-d="${k}" class="${k===m.curDecade?"now":""}" aria-pressed="${on&&v.d===k}"><i>${d.fromAge}–${d.toAge} tuổi</i><b>${esc(m.palaces[d.palaceIndex].cc)}</b><span>${esc(d.palace)}</span></button>`).join("")}</div></div>
-      <div class="vc vc-nien"><div class="vc-h"><b>Lưu niên</b>các năm trong đại hạn đang chọn</div><div class="cards">${ys.map(o=>`<button type="button" data-y="${o.y}" class="${o.y===m.viewYear?"now":""}" aria-pressed="${(v.tang==="nien"||v.tang==="nguyet")&&v.y===o.y}"><i>${o.tuoi} tuổi</i><b>${o.y}</b><span>${esc(o.cc)}</span></button>`).join("")}</div></div>`;
-    if(v.tang==="nien"||v.tang==="nguyet"){const ms=TV.thangTrongNam(m,v.y);h+=`<div class="vc vc-ng"><div class="vc-h"><b>Lưu nguyệt</b>tháng âm lịch năm ${v.y}</div><div class="cards">${ms.map(o=>`<button type="button" data-mo="${o.mo}" aria-pressed="${v.tang==="nguyet"&&v.mo===o.mo}"><i>tháng ${o.mo}</i><b>${esc(o.cung)}</b><span>${esc(m.palaces[o.i].chi)}</span></button>`).join("")}</div></div>`;}
+    if(!on){$("#vcs").innerHTML="";return;}
+    let h=`<div class="vc vc-dai"><div class="vc-h"><b>Đại hạn</b>mười năm một cung; bấm để xem đại hạn đó trên lá số</div><div class="cards">${m.decades.map((d,k)=>`<button type="button" data-d="${k}" class="${k===m.curDecade?"now":""}" aria-pressed="${on&&v.d===k}"><i>${d.fromAge}–${d.toAge} tuổi</i><b>${esc(m.palaces[d.palaceIndex].cc)}</b><span>${esc(d.palace)}</span></button>`).join("")}</div></div>`;
+    if(v.tang==="nien"||v.tang==="nguyet") h+=`<div class="vc vc-nien"><div class="vc-h"><b>Lưu niên</b>các năm trong đại hạn đang chọn</div><div class="cards">${ys.map(o=>`<button type="button" data-y="${o.y}" class="${o.y===m.viewYear?"now":""}" aria-pressed="${(v.tang==="nien"||v.tang==="nguyet")&&v.y===o.y}"><i>${o.tuoi} tuổi</i><b>${o.y}</b><span>${esc(o.cc)}</span></button>`).join("")}</div></div>`;
+    if(v.tang==="nguyet"){const ms=TV.thangTrongNam(m,v.y);h+=`<div class="vc vc-ng"><div class="vc-h"><b>Lưu nguyệt</b>tháng âm lịch năm ${v.y}</div><div class="cards">${ms.map(o=>`<button type="button" data-mo="${o.mo}" aria-pressed="${v.tang==="nguyet"&&v.mo===o.mo}"><i>tháng ${o.mo}</i><b>${esc(o.cung)}</b><span>${esc(m.palaces[o.i].chi)}</span></button>`).join("")}</div></div>`;}
     $("#vcs").innerHTML=h;
     $("#vcs").onclick=(e)=>{const b=e.target.closest("button");if(!b)return;
       if(b.dataset.d!=null){const k=+b.dataset.d;S.van={...S.van,tang:"dai",d:k,y:m.decades[k].fromYear};}

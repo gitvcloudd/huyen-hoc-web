@@ -75,14 +75,14 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
   return (
     <div className={`bt-ban${coSang ? " is-sang" : ""}${noi.size ? " is-noi" : ""}`} ref={ban} id={id} data-tang={hienTang ? "1" : "0"}
       style={{ paddingTop: dem.tren, paddingBottom: dem.duoi, ["--lan" as string]: `${tham.lan}px` }}>
-      <div className="bt-cot" style={{ gridTemplateRows: `repeat(${hienTang ? 8 : 6},auto)` }}>
+      <div className="bt-cot" style={{ gridTemplateRows: `repeat(${hienTang ? 7 : 5},auto)` }}>
         {TRU.map((t: Tru, i) => {
           const x = p.tu_tru[i], ngay = t === "ngay";
           const ts = x.truong_sinh_nhat_chu;
           const chip = [...kv(TEN_TRU[t]), ...((p.dich_ma.co_trong_nguyen_cuc || []).includes(TEN_TRU[t]) ? [C.dichMa] : [])];
           return (
             <section key={t} className={`bt-tru${ngay ? " is-ngay" : ""}`} data-tru={t} data-h={mh(x.can)} aria-label={C.tru(TEN_TRU[t], x.can_chi)}
-              style={{ gridRow: `span ${hienTang ? 8 : 6}` }}>
+              style={{ gridRow: `span ${hienTang ? 7 : 5}` }}>
               <header className="bt-th"><b>{TEN_TRU[t]}</b><small>{CUNG_VI[t]}</small></header>
               <div className="bt-tt">{ngay ? C.nhatChu : x.thap_than_can}</div>
               <div className="bt-oc">
@@ -143,9 +143,9 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
 export function XuongBan() {
   return (
     <div className="bt-ban bt-xuong" role="status" aria-label={C.dangLapNhan}>
-      <div className="bt-cot" style={{ gridTemplateRows: "repeat(8,auto)" }}>
+      <div className="bt-cot" style={{ gridTemplateRows: "repeat(7,auto)" }}>
         {[0, 1, 2, 3].map((k) => (
-          <div key={k} className="bt-tru" style={{ gridRow: "span 8" }} aria-hidden="true">
+          <div key={k} className="bt-tru" style={{ gridRow: "span 7" }} aria-hidden="true">
             <i className="x-dong" /><i className="x-dong ngan" /><i className="x-dong ngan" />
             <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>
             <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>

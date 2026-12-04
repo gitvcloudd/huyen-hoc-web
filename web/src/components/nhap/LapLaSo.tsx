@@ -9,7 +9,7 @@ import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { DanhSachDaLap, useDanhSach } from "@/components/khung/DaLap";
 import { CHI, GIO } from "@/lib/tuvi/core";
-import { DS, docThamSo, duongDan, maHopLe, ngayHien, taoMa, GIA_BAT_TU, GIA_TU_VI, type HoSo, type Mon } from "@/lib/ho-so";
+import { DS, docThamSo, duongDan, maHopLe, ngayHien, taoMa, GIA_MAU, type HoSo, type Mon } from "@/lib/ho-so";
 import { loiNgay } from "@/lib/kiem-ngay";
 import { canHoiMien, lechTheoVung, lechVN, tatCaVung, VUNG_HAY_GAP, type Mien } from "@/lib/mui-gio";
 import { lunarToSolar } from "@nhatnguyet/am-lich";
@@ -37,6 +37,7 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
   const [ten, setTen] = useState(""), [noi, setNoi] = useState("");
   const [loi, setLoi] = useState<{ o: O | null; t: string } | null>(null);
   const [moDs, setMoDs] = useState(false);
+  const [moPhu, setMoPhu] = useState(false);
   const [maSua, setMaSua] = useState<string | null>(null);
   const form = useRef<HTMLFormElement>(null);
   // Điền sẵn khi mở để sửa (phần #, không gửi lên máy chủ); đặt state ngay trong lúc vẽ khi phần # đổi.
@@ -59,7 +60,7 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
   const yrs = useMemo(() => { const a: number[] = []; for (let k = namNay; k >= 1920; k--) a.push(k); return a; }, [namNay]);
   const ci = kbg || h === "" ? 0 : Math.floor(((+h + 1) % 24) / 2);
   const monMo: Mon = mon === "bat-tu" ? "bat-tu" : "tu-vi";
-  const mau = monMo === "bat-tu" ? GIA_BAT_TU : GIA_TU_VI;
+  const mau = GIA_MAU;
 
   const baoLoi = (o: O | null, t: string) => {
     setLoi({ o, t });
@@ -67,9 +68,9 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
   };
   const gui = (e: React.FormEvent) => {
     e.preventDefault();
-    if (!y) return baoLoi("y", C.loi.nam);
-    if (!m) return baoLoi("m", C.loi.thang);
     if (!d) return baoLoi("d", C.loi.ngay);
+    if (!m) return baoLoi("m", C.loi.thang);
+    if (!y) return baoLoi("y", C.loi.nam);
     const sai = loiNgay(lich, +y, +m, +d, lich === "am" && nhuan);
     if (sai) return baoLoi("d", sai);
     if (!kbg && h === "") return baoLoi("h", C.loi.gio);
@@ -111,7 +112,6 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
   return (
     <section className="n" id="noi-dung">
       <div className="n-l">
-        <p className="n-eb">{C.nhanTren}</p>
         <h1>{C.tieuDe}</h1>
         <p className="sub">{C.moTa}</p>
         <hr />
@@ -120,9 +120,7 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
       </div>
       <form className="fc" onSubmit={gui} noValidate ref={form}>
         <div className="fc-t">{C.tieuDeForm}</div>
-        <div className="fc-bar" aria-hidden="true"><i /><i /><i /><i /></div>
-        <span className="l" id="monL">{C.xemTruoc}</span>
-        <div className="mon-chon" role="group" aria-labelledby="monL">
+        <div className="mon-chon" role="group" aria-label={C.chonMon}>
           {MON_CHON.map(([k, t]) => <button key={k} type="button" aria-pressed={mon === k} onClick={() => setMon(k)}>{t}</button>)}
         </div>
         {ds.length ? (
@@ -143,9 +141,9 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
             <button type="button" aria-pressed={lich === "am"} onClick={() => setLich("am")}>{C.amLich}</button>
           </div></div>
         <div className="g3">
-          <select aria-label={C.namSinh} data-o="y" {...loiO("y")} value={y} onChange={(e) => setY(e.target.value)}><option value="">{C.nam}</option>{yrs.map((k) => <option key={k} value={k}>{k}</option>)}</select>
-          <select aria-label={C.thangSinh} data-o="m" {...loiO("m")} value={m} onChange={(e) => setM(e.target.value)}><option value="">{C.thang}</option>{Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>{C.thangSo(k + 1)}</option>)}</select>
           <select aria-label={C.ngaySinhO} data-o="d" {...loiO("d")} value={d} onChange={(e) => setD(e.target.value)}><option value="">{C.ngay}</option>{Array.from({ length: 31 }, (_, k) => <option key={k} value={k + 1}>{C.ngaySo(k + 1)}</option>)}</select>
+          <select aria-label={C.thangSinh} data-o="m" {...loiO("m")} value={m} onChange={(e) => setM(e.target.value)}><option value="">{C.thang}</option>{Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>{C.thangSo(k + 1)}</option>)}</select>
+          <select aria-label={C.namSinh} data-o="y" {...loiO("y")} value={y} onChange={(e) => setY(e.target.value)}><option value="">{C.nam}</option>{yrs.map((k) => <option key={k} value={k}>{k}</option>)}</select>
         </div>
         {lich === "am" ? <label className="ck"><input type="checkbox" checked={nhuan} onChange={(e) => setNhuan(e.target.checked)} /> {C.thangNhuan}</label> : null}
         <span className="l">{C.gioSinh}</span>
@@ -157,14 +155,6 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
         </div>
         <p className="gio-chu">{C.gioTy}</p>
         <label className="ck"><input type="checkbox" checked={kbg} onChange={(e) => setKbg(e.target.checked)} /> {C.khongBietGio}</label>
-        <label className="ck"><input type="checkbox" checked={nuocNgoai} onChange={(e) => { setNuocNgoai(e.target.checked); setDoiVe7(null); }} /> {C.nuocNgoai}</label>
-        {nuocNgoai ? (
-          <div className="mg">
-            <label className="l" htmlFor="vung">{C.muiGio}</label>
-            <select id="vung" data-o="vung" {...loiO("vung")} value={vung} onChange={(e) => setVung(e.target.value)}><option value="">{C.chonMuiGio}</option>{dsVung.map((v) => <option key={v} value={v}>{v.replace(/_/g, " ")}</option>)}</select>
-            {lnn != null ? <p className="mg-r" aria-live="polite">{C.muiGioLucDo(vung.split("/").pop()?.replace(/_/g, " ") || vung, utc(lnn))}</p> : null}
-          </div>
-        ) : null}
         {hoiMien ? (
           <div className="mg">
             <span className="l" id="mienL">{C.hoiMien}</span>
@@ -181,8 +171,21 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
           </p>
         ) : null}
         {doiVe7 ? <p className="mg-canh" role="status">{C.daDoi(`${doiVe7.h.padStart(2, "0")}:${doiVe7.mi.padStart(2, "0")}`, `${doiVe7.d}/${doiVe7.m}/${doiVe7.y}`)} <button type="button" onClick={() => { setY(doiVe7.y); setM(doiVe7.m); setD(doiVe7.d); setH(doiVe7.h); setMi(doiVe7.mi); setDoiVe7(null); }}>{C.hoanLai}</button></p> : null}
-        <label className="l" htmlFor="noi">{C.noiSinh}</label>
-        <input type="text" id="noi" placeholder={C.noiSinhVd} autoComplete="off" value={noi} onChange={(e) => setNoi(e.target.value)} />
+        <details className="fc-phu" open={moPhu || nuocNgoai || !!noi} onToggle={(e) => setMoPhu(e.currentTarget.open)}>
+          <summary>{C.tuyChonThem}</summary>
+          <div className="fc-phu-in">
+            <label className="ck"><input type="checkbox" checked={nuocNgoai} onChange={(e) => { setNuocNgoai(e.target.checked); setDoiVe7(null); }} /> {C.nuocNgoai}</label>
+            {nuocNgoai ? (
+              <div className="mg">
+                <label className="l" htmlFor="vung">{C.muiGio}</label>
+                <select id="vung" data-o="vung" {...loiO("vung")} value={vung} onChange={(e) => setVung(e.target.value)}><option value="">{C.chonMuiGio}</option>{dsVung.map((v) => <option key={v} value={v}>{v.replace(/_/g, " ")}</option>)}</select>
+                {lnn != null ? <p className="mg-r" aria-live="polite">{C.muiGioLucDo(vung.split("/").pop()?.replace(/_/g, " ") || vung, utc(lnn))}</p> : null}
+              </div>
+            ) : null}
+            <label className="l" htmlFor="noi">{C.noiSinh}</label>
+            <input type="text" id="noi" placeholder={C.noiSinhVd} autoComplete="off" value={noi} onChange={(e) => setNoi(e.target.value)} />
+          </div>
+        </details>
         <span className="l" id="gtL">{C.gioiTinh}</span>
         <div className="sx" role="group" aria-labelledby="gtL" {...(loi?.o === "gt" ? { "aria-describedby": "loi-nhap" } : {})}>
           <button type="button" data-o="gt" aria-pressed={gt === "nam"} onClick={() => setGt("nam")}>{C.nam_}</button>

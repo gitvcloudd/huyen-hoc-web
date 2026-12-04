@@ -119,16 +119,19 @@
       if (s.style.gridColumn === "1 / -1") { hL = Math.max(hL, row); hR = Math.max(hR, row); }
       else if (s.style.gridColumn === "1") hL = Math.max(hL, row); else hR = Math.max(hR, row);
     }
+    const rTap = Math.max(hL, hR);
+    hL = rTap; hR = rTap;
     for (const t of con) {
-      if (t.classList.contains("rong")) { const row = Math.max(hL, hR) + 1; dat(t, row, "1 / -1"); hL = hR = row; continue; }
-      if (hL <= hR) { dat(t, ++hL, "1"); } else { dat(t, ++hR, "2"); t.classList.add("phai"); }
+      if (t.classList.contains("rong")) { const row = Math.max(hL, hR) + 1; dat(t, row, "1 / -1"); if (rTap > 0 && row === rTap + 1) t.classList.add("tap-dau"); hL = hR = row; continue; }
+      if (hL <= hR) { const row = ++hL; dat(t, row, "1"); if (rTap > 0 && row === rTap + 1) t.classList.add("tap-dau"); }
+      else { const row = ++hR; dat(t, row, "2"); t.classList.add("phai"); if (rTap > 0 && row === rTap + 1) t.classList.add("tap-dau"); }
     }
   };
   PA4.vuaODo = function (wrap) {
     wrap.querySelectorAll(".cell").forEach((cell) => {
       cell.classList.remove("o-nho");
       const ss = [...cell.querySelectorAll(".o-sao .s")];
-      ss.forEach((s) => { s.classList.remove("rong", "phai"); s.style.gridRow = s.style.gridColumn = ""; });
+      ss.forEach((s) => { s.classList.remove("rong", "phai", "tap-dau"); s.style.gridRow = s.style.gridColumn = ""; });
       for (const s of ss) if (PA4.tran(s)) s.classList.add("rong");
       PA4.xepCot(ss);
       // chân ô: ô hẹp thì ba vòng sao lên một hàng riêng, đại hạn, can chi và tên cung xuống hàng dưới
@@ -189,7 +192,7 @@
     const q = TV.quanHe(sel);
     const C = (i) => { const r = TV.rectOf(grid, i); return [Math.round(r.x + r.w / 2) + 0.5, Math.round(r.y + r.h / 2) + 0.5]; };
     const seg = (i, j, cls) => { const [x1, y1] = C(i), [x2, y2] = C(j); return `<line class="ln ${cls}" data-rel="${cls.split(" ")[0]}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`; };
-    const dot = (i, cls) => { const [x, y] = C(i); return `<circle class="dot ${cls}" cx="${x}" cy="${y}" r="${Math.max(1.5, (cls === "goc" ? 3.4 : 2.8) * u).toFixed(2)}"/>`; };
+    const dot = (i, cls) => { const [x, y] = C(i); return `<circle class="dot ${cls}" cx="${x}" cy="${y}" r="${Math.max(1.25, (cls === "goc" ? 2.5 : 2.0) * u).toFixed(2)}"/>`; };
     svg.innerHTML = seg(sel, q.tamHop[0], "tamhop") + seg(sel, q.tamHop[1], "tamhop") + seg(q.tamHop[0], q.tamHop[1], "tamhop tamhop-day") + seg(sel, q.xung, "xung")
       + dot(q.tamHop[0], "tamhop") + dot(q.tamHop[1], "tamhop") + dot(q.xung, "xung") + dot(sel, "goc");
   };

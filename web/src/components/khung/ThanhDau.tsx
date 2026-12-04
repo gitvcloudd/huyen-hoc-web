@@ -2,7 +2,6 @@
    tên trang · menu môn · "Lá số đã lập" · bộ chọn theme. */
 import { KHUNG, TEN_TRANG } from "@/chu/vi";
 import Link from "next/link";
-import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import DaLap from "./DaLap";
 import ThemeMenu from "./ThemeMenu";
 
@@ -31,7 +30,6 @@ export function ChanTrang() {
     <footer className="ct">
       <nav aria-label={KHUNG.lienKet}><Link href="/phuong-phap">{KHUNG.phuongPhap}</Link><Link href="/xem-hop">{KHUNG.xemHopDai}</Link><Link href="/thu-vien">{KHUNG.thuVienDai}</Link></nav>
       <p>{TEN_TRANG} · {KHUNG.chanTrang}</p>
-      <p className="pb">{DONG_PHIEN_BAN}</p>
     </footer>
   );
 }

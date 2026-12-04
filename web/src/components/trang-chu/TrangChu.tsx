@@ -8,8 +8,7 @@ import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import DaLap, { useDanhSach } from "@/components/khung/DaLap";
 import ThemeMenu from "@/components/khung/ThemeMenu";
-import { duongDan, ngayHien } from "@/lib/ho-so";
-import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
+import { duongDan, GIA_MAU, ngayHien } from "@/lib/ho-so";
 
 type Muc = { k: string; t: string; sub: string; r: string; moi: string; go?: string };
 const SP: Muc[] = [
@@ -18,7 +17,7 @@ const SP: Muc[] = [
   { ...C.muc[2] },
   { ...C.muc[3] },
 ];
-const LK = [{ href: "/phuong-phap", t: KHUNG.phuongPhap }, { href: "/xem-hop", t: KHUNG.xemHopDai }, { href: "/thu-vien", t: KHUNG.thuVienDai }];
+const LK = [{ href: "/phuong-phap", t: KHUNG.phuongPhap }, { href: "/xem-hop", t: KHUNG.xemHopDai }, { href: "/thu-vien", t: KHUNG.thuVienDai }, { href: duongDan(GIA_MAU, "tu-vi"), t: C.xemMau }];
 const boSapCo = (s: string) => s.replace(/^Sắp có\. /, "");
 const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -63,20 +62,14 @@ function MayTinh() {
     reSize();
     window.addEventListener("resize", reSize);
     document.fonts.ready.then(() => { if (hs.isConnected) reSize(); });
-    // Máy cảm ứng: chạm lần đầu để hiện mô tả, chạm lần nữa mới mở mục
-    const cham = (e: MouseEvent) => {
-      const c = (e.target as Element).closest(".h-card"); if (!c || !matchMedia("(hover: none)").matches) return;
-      if (!c.classList.contains("is-hien")) { e.preventDefault(); hs.querySelectorAll(".h-card.is-hien").forEach((x) => x.classList.remove("is-hien")); c.classList.add("is-hien"); }
-    };
-    hs.addEventListener("click", cham);
-    return () => { hs.removeEventListener("scroll", onScroll); window.removeEventListener("resize", reSize); hs.removeEventListener("click", cham); };
+    return () => { hs.removeEventListener("scroll", onScroll); window.removeEventListener("resize", reSize); };
   }, []);
   return (
     <section className="h">
       <div className="h-top"><Link className="wm" href="/"><b>{TEN_TRANG}</b><span>{C.phuDe}</span></Link><div className="acct"><DaLap /><ThemeMenu /></div></div>
       <div className="h-mid">
         <nav className="h-nav" aria-label={C.cacMuc}>
-          <ul>{SP.map((x, k) => <li key={x.k}><button type="button" aria-current={k === spi} onClick={() => toKRef.current(k)}>{x.t}</button></li>)}</ul>
+          <ul>{SP.map((x, k) => <li key={x.k}><button type="button" className={x.go ? undefined : "is-off"} aria-current={k === spi} onClick={() => toKRef.current(k)}>{x.t}{x.go ? null : <small> · {C.sapCo}</small>}</button></li>)}</ul>
           <div className="sub">{SP[spi].sub}</div>
         </nav>
         <div className="h-scroll" ref={hsRef}>
@@ -105,7 +98,7 @@ function MayTinh() {
         <div className="h-right" aria-live="polite"><span>{SP[spi].r}</span><em>0{spi + 1}</em></div>
       </div>
       <footer className="h-foot"><nav aria-label={KHUNG.lienKet}>{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav>
-        <div className="r">{TEN_TRANG} · {C.chanRieng}<br />{C.chanLich}<br /><span className="pb">{DONG_PHIEN_BAN}</span></div></footer>
+        <div className="r">{TEN_TRANG} · {C.chanRieng}<br />{C.chanLich}</div></footer>
     </section>
   );
 }
@@ -150,14 +143,16 @@ function DienThoai() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={`/tranh/${s.k}.webp`} alt="" />{txt(s, k)}
           </Link>
-        ) : (
+        ) : null)}
+        <p className="hm-sub">{C.sapMoThem}</p>
+        {SP.map((s, k) => !s.go ? (
           <div className="hm-card is-off" id={`hm-${k}`} key={s.k} aria-disabled="true" role="group" aria-label={`${s.t}, sắp có`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={`/tranh/${s.k}.webp`} alt="" />{txt(s, k)}
           </div>
-        ))}
+        ) : null)}
       </main>
-      <footer className="hm-foot"><nav aria-label={KHUNG.lienKet}>{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav><p>{TEN_TRANG}. {C.chanDienThoai}</p><p className="pb">{DONG_PHIEN_BAN}</p></footer>
+      <footer className="hm-foot"><nav aria-label={KHUNG.lienKet}>{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav><p>{TEN_TRANG}. {C.chanDienThoai}</p></footer>
       <div className="hm-sheet" id="menuS" role="dialog" aria-modal="true" aria-label={C.danhSachMuc} hidden={!mo} ref={sh} onKeyDown={giu} onClick={(e) => { if (e.target === sh.current) dong(); }}>
         <div className="hm-sh-in">
           <div className="hm-sh-h"><b>{C.cacMuc}</b><button type="button" className="hm-x" aria-label={C.dongDanhSach} onClick={dong}>×</button></div>

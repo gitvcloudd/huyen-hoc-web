@@ -62,9 +62,11 @@ export function Cell({ m, p, van, la }: { m: TLaSo; p: Cung; van: Van | null; la
 
 export function Center({ m }: { m: TLaSo }) {
   const [y, mo, d] = m.date.split("-"), cur = m.decades[Math.max(0, m.curDecade)];
+  const ly = [m.thuanLy, m.menhCuc].filter(Boolean).join(" · ");
   return (
     <div className="center">
-      <div className="cb">TỬ VI</div><div className="cs">{`${m.amDuong}   ${m.cuc}`}</div>
+      <div className="cb">TỬ VI</div><div className="cs">{`${m.amDuong} · ${m.cuc}${m.napAm ? ` · ${m.napAm}` : ""}`}</div>
+      {ly ? <div className="cn-ly">{ly}</div> : null}
       <div className="cn-tt"><span>Tứ trụ</span>
         <table className="tutru"><thead><tr><th>Năm</th><th>Tháng</th><th>Ngày</th><th>Giờ</th></tr></thead>
           <tbody><tr>{m.tuTru.map((t, k) => <td key={k}>{t.split(" ").map((x, j) => <span key={j}>{x}</span>)}</td>)}</tr></tbody></table></div>
@@ -81,7 +83,7 @@ type Props = { m: TLaSo; van: Van; sel: number | null; an?: string; onSelect?: (
 export default function LaSo({ m, van, sel, an = "", onSelect, id, frId, dungId = "" }: Props) {
   const fr = useRef<HTMLDivElement>(null), ch = useRef<HTMLDivElement>(null);
   const selRef = useRef(sel);
-  useEffect(() => { selRef.current = sel; });
+  useLayoutEffect(() => { selRef.current = sel; });
   // Dựng mới: đo cho vừa ô ở cỡ gốc, Tuần/Triệt, đường nối, hướng.
   useLayoutEffect(() => {
     if (fr.current && ch.current) veLai(fr.current, ch.current, m, selRef.current, true);
