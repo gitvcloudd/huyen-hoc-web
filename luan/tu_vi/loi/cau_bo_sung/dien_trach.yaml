@@ -62,8 +62,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Nhờ có nhiều yếu tố tốt đẹp nâng đỡ, nhà cửa và đất đai của bạn tích tụ được rất nhiều."
-      - "Khi có thêm thuận lợi hỗ trợ, bạn dễ sở hữu cơ ngơi nhà đất dồi dào cùng vườn tược rộng rãi."
+      - "Nhờ có thêm nhiều thuận lợi hội tụ, bạn dễ gây dựng được nhiều nhà cửa và đất đai."
+      - "Khi có sự hỗ trợ đúng lúc, bạn dễ sở hữu cơ ngơi nhà đất rộng rãi cùng vườn tược khang trang."
   - id: "TV.DIEN_TRACH.TRIET.TIEN_BAC.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -318,7 +318,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn có duyên tự nhiên trong việc được thừa hưởng lại cơ ngơi của gia đình nhà cửa từ gia đình."
+      - "Bạn có duyên tự nhiên trong việc được thừa hưởng lại cơ ngơi nhà cửa từ gia đình."
       - "Phần tài sản của ông bà để lại thường tìm đến bạn khá thuận lợi, giúp bạn sớm có điểm tựa."
   - id: "TV.DIEN_TRACH.CHIEU.NHA_CUA.02"
     phai: "nam_phai"
@@ -494,7 +494,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn rất biết cách thu vén chi tiêu và giữ gìn tài sản nhà đất gia đình được bền chặt."
+      - "Bạn rất biết thu vén chi tiêu, chăm lo giữ gìn nhà đất của gia đình được bền chặt."
       - "Nhờ lối quản lý chặt chẽ và khéo lo toan nội trợ, cơ ngơi nhà cửa của bạn luôn vững vàng."
   - id: "TV.DIEN_TRACH.THANH_LONG.NHA_CUA.01"
     phai: "nam_phai"
@@ -559,7 +559,7 @@ muc_loi:
       ngay: "2026-11-30"
     loi:
       - "Đi bất cứ đâu bạn cũng dễ gặp người giúp đỡ về chuyện nhà cửa, giúp nơi ở luôn yên ổn."
-      - "Bạn có người tốt giúp đỡ hỗ trợ mỗi khi tìm kiếm hay thu xếp chỗ ăn chốn ở, mọi việc đều thuận lợi."
+      - "Bạn có người tốt hỗ trợ mỗi khi tìm kiếm hay thu xếp chỗ ăn chốn ở, mọi việc đều thuận lợi."
   - id: "TV.DIEN_TRACH.TUYET.NHA_CUA.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -670,7 +670,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Nhờ được hỗ trợ thuận lợi, bạn dễ sở hữu rất nhiều đất đai và đất đai rộng rãi."
+      - "Nhờ được hỗ trợ thuận lợi, bạn dễ sở hữu rất nhiều nhà cửa và đất đai rộng rãi."
       - "Nhờ có sự trợ giúp đúng lúc, tài sản nhà đất của bạn phát triển rất tốt với nhiều đất đai rộng rãi."
   - id: "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.08"
     phai: "nam_phai"
@@ -1022,7 +1022,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Nhờ có tài lộc hỗ trợ cùng lúc, bạn dễ sở hữu rất nhiều đất đai và đất đai màu mỡ."
+      - "Nhờ có tài lộc hỗ trợ cùng lúc, bạn dễ sở hữu rất nhiều nhà cửa và đất đai màu mỡ."
       - "Nhờ nguồn lực tài chính đồng hành thuận lợi, tài sản ruộng nương của bạn tích lũy được rất nhiều."
   - id: "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.07"
     phai: "nam_phai"
@@ -1230,7 +1230,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn có duyên phận rõ rệt trong việc tiếp nhận và thừa hưởng cơ ngơi của gia đình nhà đất."
+      - "Bạn có duyên phận rõ rệt trong việc tiếp nhận và thừa hưởng cơ ngơi nhà đất của gia đình."
       - "Chuyện nhà cửa của bạn dễ được hưởng phần gia sản do thế hệ trước truyền lại."
   - id: "TV.DIEN_TRACH.AN_QUANG.NHA_CUA.01"
     phai: "nam_phai"
@@ -1262,8 +1262,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn có phần phúc được thừa hưởng lại tài sản thừa tự từ gia đình và dòng họ."
-      - "Phần cơ nghiệp thừa tự của tổ tiên truyền lại thường thuộc về bạn một cách êm đẹp."
+      - "Bạn có phần phúc được thừa hưởng tài sản của gia đình từ gia đình và dòng họ."
+      - "Phần cơ nghiệp gia đình của tổ tiên truyền lại thường thuộc về bạn một cách êm đẹp."
   - id: "TV.DIEN_TRACH.THIEN_QUY.NHA_CUA.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1294,8 +1294,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn có duyên được thừa hưởng phần tài sản thừa tự do gia đình và tổ tiên truyền lại."
-      - "Cơ nghiệp thừa tự của ông bà dễ thuộc về bạn một cách thuận lợi và êm đẹp."
+      - "Bạn có duyên được thừa hưởng phần tài sản do gia đình và tổ tiên truyền lại."
+      - "Cơ nghiệp gia đình của ông bà dễ thuộc về bạn một cách thuận lợi và êm đẹp."
   - id: "TV.DIEN_TRACH.DA_LA.NHA_CUA.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1310,7 +1310,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn khó hưởng tài sản nhà đất cha mẹ, trong nhà hay lục đục phiền muộn và phải đi xa tự lập mới có nhà đất."
+      - "Bạn khó hưởng nhà đất của cha mẹ, trong nhà hay lục đục phiền muộn và phải đi xa tự lập mới có nhà đất."
       - "Gia đình dễ bất hòa quanh chuyện tài sản, buộc bạn phải rời quê lập nghiệp phương xa mới gây dựng được chỗ ở."
   - id: "TV.DIEN_TRACH.DA_LA.NHA_CUA.02"
     phai: "nam_phai"
@@ -1390,7 +1390,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Đất đai và đất đai của bạn rất phong phú, càng tự gây dựng chăm lo thì càng thêm thịnh vượng."
+      - "Nhà cửa và đất đai của bạn rất phong phú, càng tự gây dựng chăm lo thì càng thêm thịnh vượng."
       - "Bạn có duyên tích lũy nhiều bất động sản, tự tay phát triển cơ ngơi ngày một rộng lớn và sung túc."
   - id: "TV.DIEN_TRACH.GAP_HOA.NHA_CUA.03"
     phai: "nam_phai"
@@ -1406,7 +1406,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn có duyên phận thuận lợi trong việc được thừa hưởng lại cơ ngơi của gia đình nhà đất của gia đình."
+      - "Bạn có duyên phận thuận lợi trong việc được thừa hưởng lại cơ ngơi nhà đất của gia đình."
       - "Cơ nghiệp nhà cửa do ông bà để lại dễ truyền đến tay bạn một cách suôn sẻ, tự nhiên."
   - id: "TV.DIEN_TRACH.GAP_HOA.NHA_CUA.05"
     phai: "nam_phai"
@@ -1710,7 +1710,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn được hưởng phần cơ ngơi của gia đình nhà đất để lại và còn bồi đắp thêm cho cơ ngơi ngày càng thịnh vượng."
+      - "Bạn được hưởng phần cơ ngơi nhà đất của gia đình để lại và còn bồi đắp thêm cho cơ ngơi ngày càng thịnh vượng."
       - "Tài sản gia đình truyền lại giúp bạn có điểm tựa tốt để phát triển nhà cửa thêm phần sung túc."
   - id: "TV.DIEN_TRACH.VAN_XUONG.NHA_CUA.02"
     phai: "nam_phai"
@@ -1742,7 +1742,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn có duyên phận rõ nét trong việc được gia đình giao lại và thừa hưởng cơ ngơi của gia đình nhà đất."
+      - "Bạn có duyên phận rõ nét trong việc được gia đình giao lại và thừa hưởng cơ ngơi nhà đất của gia đình."
       - "Phần cơ nghiệp do ông bà để lại thường tìm đến bạn khá thuận lợi để bạn tiếp quản và giữ gìn."
   - id: "TV.DIEN_TRACH.CO_THAN.NHA_CUA.02"
     phai: "nam_phai"

@@ -143,7 +143,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Chuyện con cái của bạn mang nhiều nét thuận lợi, dễ có cảnh nhà đông con và đầm ấm. Số con trong gia đình bạn thường khá dồi dào, phổ biến từ bốn đến năm người con trở lên. Nổi bật hơn cả là trong các con dễ có người tài giỏi, bản lĩnh và làm rạng rỡ nếp nhà. Quá trình bạn đồng hành cùng các con nhờ thế thường nhẹ lòng và có nhiều niềm vui."
+      - "Chuyện con cái của bạn mang nhiều nét thuận lợi, dễ có cảnh nhà đông con và đầm ấm. Số con trong gia đình bạn thường khá dồi dào, phổ biến là cảnh nhà đông con, sum vầy. Nổi bật hơn cả là trong các con dễ có người tài giỏi, bản lĩnh và làm rạng rỡ nếp nhà. Quá trình bạn đồng hành cùng các con nhờ thế thường nhẹ lòng và có nhiều niềm vui."
   - id: "TV.TU_TUC.LOI.TU_VI.TY"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -207,7 +207,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Chuyện con cái của bạn mang nhiều tín hiệu tốt đẹp, dễ có cảnh nhà đông vui và đầy đặn. Tùy hoàn cảnh từng giai đoạn, gia đình bạn có thể dừng ở hai con hoặc đông tới năm người con trở lên. Xu hướng chung trong nhà thường nghiêng về con gái nhiều hơn con trai. Điểm sáng rõ nhất là trong các con dễ có người rất tài giỏi, sớm tạo dựng được thành tựu đáng tự hào."
+      - "Chuyện con cái của bạn mang nhiều tín hiệu tốt đẹp, dễ có cảnh nhà đông vui và đầy đặn. Tùy hoàn cảnh từng giai đoạn, gia đình bạn có thể dừng ở hai con hoặc đông con hơn nữa. Xu hướng chung trong nhà thường nghiêng về con gái nhiều hơn con trai. Điểm sáng rõ nhất là trong các con dễ có người rất tài giỏi, sớm tạo dựng được thành tựu đáng tự hào."
   - id: "TV.TU_TUC.LOI.THIEN_CO.SUU"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -447,7 +447,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Đường con cái của bạn rất thuận lợi và đầy đặn, gia đình thường có từ năm người con trở lên. Các con gái trong nhà nổi bật với tính cách hiền lành, đảm đang và giữ được nề nếp gia phong. Không chỉ sống chuẩn mực, con cái còn có bản lĩnh vững vàng, biết gánh vác nhiều việc lớn. Nhờ vậy, bạn có thể yên tâm tận hưởng không khí sum vầy và gắn bó giữa các thế hệ."
+      - "Đường con cái của bạn rất thuận lợi và đầy đặn, gia đình thường đông con, sum vầy. Các con gái trong nhà nổi bật với tính cách hiền lành, đảm đang và giữ được nề nếp gia phong. Không chỉ sống chuẩn mực, con cái còn có bản lĩnh vững vàng, biết gánh vác nhiều việc lớn. Nhờ vậy, bạn có thể yên tâm tận hưởng không khí sum vầy và gắn bó giữa các thế hệ."
   - id: "TV.TU_TUC.LOI.VU_KHUC_THIEN_TUONG.DAN"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -687,7 +687,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Đường con cái của bạn rất sáng và đông đúc, có thể đón từ năm người con trở lên với con trai thường nhiều hơn con gái. Con đầu lòng của bạn dễ nuôi lớn trọn vẹn, và trong nhà dễ có người con nổi trội làm rạng rỡ gia đình. Về sau, các con đều trưởng thành vững vàng và đạt được vị thế cao trong xã hội. Khi còn nhỏ, bạn chỉ cần chú ý sinh vào thời điểm thuận lợi để việc chăm sóc thêm nhẹ nhàng."
+      - "Đường con cái của bạn rất sáng và đông đúc, dễ đón nhiều con với con trai thường nhiều hơn con gái. Con đầu lòng của bạn dễ nuôi lớn trọn vẹn, và trong nhà dễ có người con nổi trội làm rạng rỡ gia đình. Về sau, các con đều trưởng thành vững vàng và đạt được vị thế cao trong xã hội. Khi còn nhỏ, bạn chỉ cần chú ý sinh vào thời điểm thuận lợi để việc chăm sóc thêm nhẹ nhàng."
   - id: "TV.TU_TUC.LOI.THAM_LANG.THIN"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -847,7 +847,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Chuyện con cái của bạn rất vượng và đông đúc, có thể có từ năm người con trở lên và nuôi lớn trọn vẹn. Con trai trong nhà thường nhiều hơn con gái, đặc biệt con đầu lòng dễ nuôi và có người con nổi bật, thành công lớn. Về sau, các con đều trưởng thành vững vàng và có địa vị tốt. Khi còn nhỏ, chỉ cần sinh đúng thời điểm thuận lợi thì việc chăm sóc càng thêm êm xuôi."
+      - "Chuyện con cái của bạn rất vượng và đông đúc, dễ có nhiều con và nuôi lớn trọn vẹn. Con trai trong nhà thường nhiều hơn con gái, đặc biệt con đầu lòng dễ nuôi và có người con nổi bật, thành công lớn. Về sau, các con đều trưởng thành vững vàng và có địa vị tốt. Khi còn nhỏ, chỉ cần sinh đúng thời điểm thuận lợi thì việc chăm sóc càng thêm êm xuôi."
   - id: "TV.TU_TUC.LOI.THIEN_CO.TY_RAN"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -911,7 +911,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Đường con cái của bạn thuộc dạng đông đúc và sáng sủa, thường có từ năm người con trở lên trong gia đình. Trong số các con dễ có một người rất nổi trội, thành đạt làm rạng danh gia đình, còn những người khác cũng có cuộc sống khá giả. Thuở nhỏ, việc nuôi dạy đôi lúc vẫn cần gặp đúng độ tuổi thích hợp để tránh vài va chạm nhỏ. Nhờ nền tảng vững, chuyện chăm lo cho thế hệ sau của bạn nhìn chung rất trọn vẹn."
+      - "Đường con cái của bạn thuộc dạng đông đúc và sáng sủa, thường khá đông con trong gia đình. Trong số các con dễ có một người rất nổi trội, thành đạt làm rạng danh gia đình, còn những người khác cũng có cuộc sống khá giả. Thuở nhỏ, việc nuôi dạy đôi lúc vẫn cần gặp đúng độ tuổi thích hợp để tránh vài va chạm nhỏ. Nhờ nền tảng vững, chuyện chăm lo cho thế hệ sau của bạn nhìn chung rất trọn vẹn."
   - id: "TV.TU_TUC.LOI.THIEN_TUONG.TY_RAN"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1023,7 +1023,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Chuyện con cái của bạn rất thuận lợi và đông đúc, có thể đón từ năm người con trở lên với cả trai lẫn gái. Trong gia đình, con trai thường nhiều hơn con gái, đặc biệt con đầu lòng dễ nuôi lớn trọn vẹn. Các con về sau đều trưởng thành vững vàng, đạt được vị thế cao và có người nổi trội làm rạng danh gia đình. Đây là nền tảng rất đẹp giúp bạn yên tâm khi chăm lo cho thế hệ sau."
+      - "Chuyện con cái của bạn rất thuận lợi và đông đúc, dễ đón nhiều con với cả trai lẫn gái. Trong gia đình, con trai thường nhiều hơn con gái, đặc biệt con đầu lòng dễ nuôi lớn trọn vẹn. Các con về sau đều trưởng thành vững vàng, đạt được vị thế cao và có người nổi trội làm rạng danh gia đình. Đây là nền tảng rất đẹp giúp bạn yên tâm khi chăm lo cho thế hệ sau."
   - id: "TV.TU_TUC.LOI.THAM_LANG.NGO"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1103,7 +1103,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Đường con cái của bạn rất sáng sủa và đông đúc, thường có từ bốn đến năm người con trở lên. Không khí gia đình nhờ thế luôn ấm cúng, sum vầy và đủ đầy thế hệ sau. Đặc biệt, trong số các con rất dễ xuất hiện người nổi trội, thành đạt và mang lại niềm tự hào lớn cho gia đình."
+      - "Đường con cái của bạn rất sáng sủa và đông đúc, thường đông con và ấm cúng. Không khí gia đình nhờ thế luôn ấm cúng, sum vầy và đủ đầy thế hệ sau. Đặc biệt, trong số các con rất dễ xuất hiện người nổi trội, thành đạt và mang lại niềm tự hào lớn cho gia đình."
   - id: "TV.TU_TUC.LOI.TU_VI.NGO"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1407,7 +1407,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Chuyện con cái của bạn có nền tảng rất thuận lợi, gia đình dễ đông đúc với từ năm người con trở lên. Nếp nhà giữ được gia phong hiền thục, các con lớn lên chững chạc và biết lo toan. Đặc biệt, con gái của bạn nổi bật với tính cách hiền lành, đảm đang, đủ bản lĩnh làm chỗ dựa vững vàng cho gia đình."
+      - "Chuyện con cái của bạn có nền tảng rất thuận lợi, gia đình dễ đông con, không khí ấm áp. Nếp nhà giữ được gia phong hiền thục, các con lớn lên chững chạc và biết lo toan. Đặc biệt, con gái của bạn nổi bật với tính cách hiền lành, đảm đang, đủ bản lĩnh làm chỗ dựa vững vàng cho gia đình."
   - id: "TV.TU_TUC.LOI.VU_KHUC_THIEN_TUONG.THAN"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1455,7 +1455,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Đường con cái của bạn rất vượng, có duyên đông đúc với khoảng năm người con trở lên và con gái nhiều hơn con trai. Nếu đứa con đầu lòng là con gái, quá trình nuôi dạy các con về sau sẽ càng suôn sẻ và trọn vẹn. Trong gia đình bạn dễ có người con giỏi giang, nổi bật và làm rạng rỡ tiếng thơm cho cả nhà."
+      - "Đường con cái của bạn rất vượng, có duyên đông con cái và con gái nhiều hơn con trai. Nếu đứa con đầu lòng là con gái, quá trình nuôi dạy các con về sau sẽ càng suôn sẻ và trọn vẹn. Trong gia đình bạn dễ có người con giỏi giang, nổi bật và làm rạng rỡ tiếng thơm cho cả nhà."
   - id: "TV.TU_TUC.LOI.THAI_DUONG_THIEN_LUONG.DAU"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1631,7 +1631,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Chuyện con cái của bạn mang nét rất thuận, gia đình dễ đông đúc với khoảng năm người con trở lên. Con gái trong nhà thường nhiều hơn con trai, và nếu con đầu lòng là gái thì việc nuôi dạy về sau càng trọn vẹn. Bạn còn có duyên sinh được người con rất sáng giá, sau này mang lại niềm tự hào và làm rạng rỡ cả dòng họ."
+      - "Chuyện con cái của bạn mang nét rất thuận, gia đình dễ đông con, không khí sum vầy. Con gái trong nhà thường nhiều hơn con trai, và nếu con đầu lòng là gái thì việc nuôi dạy về sau càng trọn vẹn. Bạn còn có duyên sinh được người con rất sáng giá, sau này mang lại niềm tự hào và làm rạng rỡ cả dòng họ."
   - id: "TV.TU_TUC.LOI.THAI_DUONG.TUAT"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1791,7 +1791,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Bạn có duyên rất vượng về đường con cái, gia đình thường đông đúc với khoảng năm người con trở lên. Trong số con cái, tỷ lệ con gái thường nhiều hơn con trai và có người rất giỏi giang, làm rạng rỡ cho gia đình. Nếu bạn đón con gái đầu lòng thì việc nuôi dạy về sau càng thêm thuận lợi và trọn vẹn. Không khí chăm lo cho thế hệ sau nhờ vậy khá ấm áp và đầy đặn."
+      - "Bạn có duyên rất vượng về đường con cái, gia đình thường đông con, nhiều tiếng cười. Trong số con cái, tỷ lệ con gái thường nhiều hơn con trai và có người rất giỏi giang, làm rạng rỡ cho gia đình. Nếu bạn đón con gái đầu lòng thì việc nuôi dạy về sau càng thêm thuận lợi và trọn vẹn. Không khí chăm lo cho thế hệ sau nhờ vậy khá ấm áp và đầy đặn."
   - id: "TV.TU_TUC.LOI.THAI_DUONG.HOI"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1871,7 +1871,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Bạn có duyên rất tốt về đường con cái, gia đình thường đông vui với khoảng năm người con trở lên. Trong số các con dễ có một người đặc biệt nổi bật, có vị thế vững vàng và làm rạng rỡ cho cả gia đình. Những người con còn lại cũng có nền tảng cuộc sống khá giả, ổn định nên bạn ít phải lo nghĩ nặng nề về thế hệ sau."
+      - "Bạn có duyên rất tốt về đường con cái, gia đình thường đông con, ấm áp sum vầy. Trong số các con dễ có một người đặc biệt nổi bật, có vị thế vững vàng và làm rạng rỡ cho cả gia đình. Những người con còn lại cũng có nền tảng cuộc sống khá giả, ổn định nên bạn ít phải lo nghĩ nặng nề về thế hệ sau."
   - id: "TV.TU_TUC.LOI.THIEN_TUONG.HOI"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -2143,7 +2143,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Chuyện con cái và cách nuôi dạy thế hệ sau của bạn gắn bó chặt chẽ với nếp nhà và môi trường gia đạo chung. Khi gia đình giữ được sự ổn định, bạn có duyên con cái khá vượng, thường có từ hai con đến khoảng năm người con trở lên. Trong nhà, tỷ lệ đón con gái thường nhỉnh hơn con trai. Đáng mừng hơn cả là thế hệ sau dễ có người con giỏi giang, nổi bật và tạo dựng được vị thế đáng nể."
+      - "Chuyện con cái và cách nuôi dạy thế hệ sau của bạn gắn bó chặt chẽ với nếp nhà và môi trường gia đạo chung. Khi gia đình giữ được sự ổn định, bạn có duyên con cái khá vượng, thường có từ hai con hoặc đông con, sum vầy. Trong nhà, tỷ lệ đón con gái thường nhỉnh hơn con trai. Đáng mừng hơn cả là thế hệ sau dễ có người con giỏi giang, nổi bật và tạo dựng được vị thế đáng nể."
   - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
     phai: "nam_phai"
     loai: "doan_loi"

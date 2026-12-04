@@ -31,15 +31,15 @@ doi_lap:
     tu_nhien: 4
   - text: "Có điều,"
     tu_nhien: 5
-  - text: "Đổi lại,"
+  - text: "Song bên cạnh đó,"
     tu_nhien: 5
-  - text: "Bù lại,"
+  - text: "Ở chiều ngược lại,"
     tu_nhien: 5
   - text: "Chỉ có điều,"
     tu_nhien: 5
   - text: "Dù vậy,"
     tu_nhien: 4
-  - text: "Nhưng đổi lại,"
+  - text: "Song cũng cần lưu ý,"
     tu_nhien: 5
 
 he_qua:

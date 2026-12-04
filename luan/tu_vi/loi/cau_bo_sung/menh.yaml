@@ -526,7 +526,7 @@ muc_loi:
       nguoi_soat: "gemini-3-flash-audit"
       ngay: "2026-11-29"
     loi:
-      - "Bạn là chỗ dựa vững chắc cho gia đình, biết thu vén khéo để chồng con yên tâm phát triển. Nhờ có bạn, nếp nhà ngày càng đi lên."
+      - "Bạn là chỗ dựa vững chắc cho gia đình, biết thu vén việc nhà khéo léo để chồng con yên tâm phát triển. Nhờ có bạn, nếp nhà ngày càng đi lên."
       - "Không chỉ tự chủ, bạn còn góp phần lớn giúp cuộc sống của chồng con thêm hưng thịnh. Sự quán xuyến của bạn mở ra nhiều thuận lợi cho cả nhà."
   - id: "TV.MENH.TRIET.TIEN_BAC.01"
     phai: "nam_phai"
@@ -559,7 +559,7 @@ muc_loi:
       ngay: "2026-11-29"
     loi:
       - "Dù xung quanh có nhiều va chạm hay biến động mạnh, bạn vẫn giữ được sự tự trọng và nếp sống đàng hoàng. Cốt cách vững vàng giúp bạn không bao giờ đánh mất giá trị bản thân."
-      - "Bạn có bản lĩnh tự tôn khá cao nên khó bị hoàn cảnh khắc nghiệt kéo xuống. Ngay cả trong lúc khó khăn nhất, bạn vẫn giữ được tư thế chững chạc và lòng kiêu hãnh."
+      - "Bạn có lòng tự tôn khá cao và bản lĩnh vững vàng nên khó bị hoàn cảnh khắc nghiệt kéo xuống. Ngay cả trong lúc khó khăn nhất, bạn vẫn giữ được tư thế chững chạc và lòng kiêu hãnh."
   - id: "TV.MENH.VAN_XUONG.TIEN_BAC.03"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1390,7 +1390,7 @@ muc_loi:
       nguoi_soat: "gemini-3-flash-audit"
       ngay: "2026-11-29"
     loi:
-      - "Bạn rất biết cách thu vén, làm hậu phương vững chắc giúp chồng yên tâm phát triển và con nên người. Gia đình nhờ vậy luôn êm ấm, đủ đầy và trọn vẹn niềm vui."
+      - "Bạn rất biết thu vén gia đình, làm hậu phương vững chắc giúp chồng yên tâm phát triển và con nên người. Gia đình nhờ vậy luôn êm ấm, đủ đầy và trọn vẹn niềm vui."
       - "Sự khéo léo và chu đáo của bạn mang lại nhiều may mắn cho con đường của chồng con. Cuộc sống gia đình bạn thường viên mãn, ít thiếu thốn cả về tình cảm lẫn vật chất."
   - id: "TV.MENH.THIEN_TUONG.NGOAI_HINH.03"
     phai: "nam_phai"
@@ -1534,7 +1534,7 @@ muc_loi:
       nguoi_soat: "gemini-3-flash-audit"
       ngay: "2026-11-29"
     loi:
-      - "Nếu bạn là nữ, cuộc sống thường gặp nhiều may mắn và dễ có được sự sung túc. Bạn còn mang lại nhiều điều tốt đẹp cho chồng con."
+      - "Cuộc sống thường gặp nhiều may mắn và dễ có được sự sung túc. Bạn còn mang lại nhiều điều tốt đẹp cho chồng con."
       - "Phụ nữ có nét này thường sở hữu cuộc sống dư dả và địa vị cao. Gia đình bạn cũng nhờ đó mà êm ấm, thuận lợi hơn."
   - id: "TV.MENH.GIOI.TINH_CAM.06"
     phai: "nam_phai"
@@ -1838,7 +1838,7 @@ muc_loi:
       nguoi_soat: "gemini-3-flash-audit"
       ngay: "2026-11-29"
     loi:
-      - "Nếu bạn là nữ, bạn dễ có nét ưa nhìn, đầu óc lanh lợi và hay gặp nhiều may mắn."
+      - "Bạn dễ có nét ưa nhìn, đầu óc lanh lợi và hay gặp nhiều may mắn."
       - "Với nữ giới, bạn thường có vẻ ngoài sáng sủa, nhanh ý và cuộc sống dễ có phần êm ả."
   - id: "TV.MENH.THIEN_DONG.SUC_KHOE.01"
     phai: "nam_phai"
@@ -2254,7 +2254,7 @@ muc_loi:
       nguoi_soat: "gemini-3-flash-audit"
       ngay: "2026-11-29"
     loi:
-      - "Nếu bạn là nữ, chuyện tình cảm dễ gặp ngăn trở nên cần cân nhắc kỹ trước khi quyết định gắn bó lâu dài."
+      - "Chuyện tình cảm dễ gặp ngăn trở nên cần cân nhắc kỹ trước khi quyết định gắn bó lâu dài."
       - "Đời sống lứa đôi của bạn có thể trải qua nhiều thăng trầm, việc kết hôn quá sớm dễ dẫn đến những nỗi buồn chia ly."
   - id: "TV.MENH.THIEN_DIEU.TAI_NANG.01"
     phai: "nam_phai"
@@ -2286,7 +2286,7 @@ muc_loi:
       nguoi_soat: "gemini-3-flash-audit"
       ngay: "2026-11-29"
     loi:
-      - "Nếu bạn là nữ, cần chú trọng giữ gìn danh tiếng và sự hòa thuận trong các mối quan hệ tình cảm cá nhân."
+      - "Cần chú trọng giữ gìn danh tiếng và sự hòa thuận trong các mối quan hệ tình cảm cá nhân."
       - "Bạn nên cẩn trọng trong lối sống để tránh những hiểu lầm không đáng có làm ảnh hưởng đến hạnh phúc gia đình."
   - id: "TV.MENH.THIEN_DIEU.TINH_CACH.01"
     phai: "nam_phai"
@@ -2894,8 +2894,8 @@ muc_loi:
       nguoi_soat: "gemini-3-flash-audit"
       ngay: "2026-11-29"
     loi:
-      - "Bạn có xu hướng tìm về những giá trị tinh thần và thường quan tâm đến đạo lý. Lối sống hướng thiện giúp tâm hồn bạn luôn giữ được sự nhẹ nhàng và thanh thản."
-      - "Sự bình yên trong tâm trí là điều bạn luôn ưu tiên thay vì mải mê theo đuổi danh lợi. Bạn dễ tìm thấy niềm vui qua các hoạt động mang tính nhân văn sâu sắc."
+      - "Bạn có xu hướng tìm về đời sống tinh thần và đạo lý; sự tu tập hay làm việc thiện giúp tâm hồn luôn thanh thản."
+      - "Sự bình yên trong tâm trí là điều bạn ưu tiên hơn danh lợi; bạn dễ tìm thấy niềm vui qua lối sống hướng thiện, tu tâm."
   - id: "TV.MENH.TRIET.PHUC_DUC.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"

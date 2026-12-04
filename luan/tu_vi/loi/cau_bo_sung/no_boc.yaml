@@ -30,7 +30,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Bạn thường khó tìm được người giúp việc ưng ý để phụ giúp công việc hằng ngày. Bạn bè và cấp dưới quanh bạn dễ thiếu năng lực, lại cư xử kém phần tình nghĩa."
+      - "Bạn thường khó tìm được người phụ việc ưng ý để đỡ đần công việc hằng ngày. Bạn bè và cấp dưới quanh bạn dễ thiếu năng lực, lại cư xử kém phần tình nghĩa."
       - "Việc tuyển chọn người hỗ trợ cho bạn hay gặp trắc trở vì ít người làm được việc. Những người xung quanh vừa kém khả năng chuyên môn, vừa thiếu sự chân thành và chữ tín."
   - id: "TV.NO_BOC.CHIEU.BAN_BE.03"
     phai: "nam_phai"
@@ -94,8 +94,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Bạn bè thân thiết quanh bạn thường không nhiều, người giúp việc cũng khó gắn bó lâu dài. Họ hay thay đổi chỗ làm và thường để lại lời oán trách sau lưng bạn."
-      - "Số lượng bạn bè gắn kết với bạn khá ít, còn cấp dưới thì nay ở mai đi. Dù bạn đối xử chu đáo, người hỗ trợ vẫn dễ sinh lòng bất mãn và trách móc."
+      - "Bạn bè thân thiết quanh bạn thường không nhiều, người giúp việc cũng khó gắn bó lâu và hay trách móc sau lưng."
+      - "Số lượng bạn bè gắn kết với bạn khá ít, còn cấp dưới thì hay đổi chỗ và dễ sinh lòng bất mãn, oán trách."
   - id: "TV.NO_BOC.TUAN.BAN_BE.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -190,8 +190,8 @@ muc_loi:
       nguoi_soat: "antigravity-wp6-cleanup"
       ngay: "2026-12-03"
     loi:
-      - "Nếu bạn là nữ, dù sống ngay thẳng vẫn dễ vướng lời đàm tiếu, nên cần giữ ranh giới rõ ràng để bảo vệ lòng tin."
-      - "Với bạn nữ, giao tiếp bên ngoài dễ gây hiểu lầm, nên cần giữ sự thẳng thắn, ranh giới rõ ràng để tránh rạn nứt."
+      - "Dù sống ngay thẳng vẫn dễ vướng lời đàm tiếu, nên cần giữ ranh giới rõ ràng để bảo vệ lòng tin."
+      - "Giao tiếp bên ngoài dễ gây hiểu lầm, nên cần giữ sự thẳng thắn, ranh giới rõ ràng để tránh rạn nứt."
   - id: "TV.NO_BOC.TRIET.BAN_BE.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1182,8 +1182,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Nếu bạn là nam, bạn dễ mang lụy vì tình cảm và hay vướng bận nhiều mối duyên bên ngoài."
-      - "Với bạn nam, chuyện tình cảm dễ khiến bạn thích trăng gió, đa mang nhiều mối quan hệ ngoài luồng."
+      - "Bạn dễ mang lụy vì tình cảm và hay vướng bận nhiều mối duyên bên ngoài."
+      - "Chuyện tình cảm dễ khiến bạn thích trăng gió, đa mang nhiều mối quan hệ ngoài luồng."
   - id: "TV.NO_BOC.DA_LA.BAN_BE.02"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1294,8 +1294,8 @@ muc_loi:
       nguoi_soat: "antigravity-wp6-cleanup"
       ngay: "2026-12-03"
     loi:
-      - "Nếu bạn là nữ, hãy giữ sự thẳng thắn và ranh giới rõ ràng với người ngoài để vun đắp lòng tin, tránh rạn nứt gia đình."
-      - "Với bạn nữ, sự cởi mở trong giao thiệp dễ gây hiểu lầm với bạn đời, nên rất cần minh bạch và giữ ranh giới rõ ràng."
+      - "Hãy giữ sự thẳng thắn và ranh giới rõ ràng với người ngoài để vun đắp lòng tin, tránh rạn nứt gia đình."
+      - "Sự cởi mở trong giao thiệp dễ gây hiểu lầm với bạn đời, nên rất cần minh bạch và giữ ranh giới rõ ràng."
   - id: "TV.NO_BOC.VAN_XUONG.BAN_BE.02"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1567,7 +1567,7 @@ muc_loi:
       ngay: "2026-12-01"
     loi:
       - "Trên con đường xây dựng sự nghiệp, bạn thường được nhiều người xung quanh đứng ra nâng đỡ."
-      - "Bạn dễ gặp người tốt giúp đỡ là bạn bè, đồng nghiệp giúp sức để tiến xa hơn trong công việc."
+      - "Bạn dễ gặp người tốt là bạn bè, đồng nghiệp giúp sức để tiến xa hơn trong công việc."
   - id: "TV.NO_BOC.HUU_BAT.BAN_BE.03"
     phai: "nam_phai"
     loai: "cau_bo_sung"

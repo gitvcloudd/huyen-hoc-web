@@ -21,6 +21,31 @@ const HEADCOUNT_HIGH = [
 const HEADCOUNT_LOW = [
   "ít con", "hiếm muộn", "không con", "ít anh chị em", "không có anh chị em", "thưa vắng",
 ];
+const ACCUM_HIGH = [
+  "dễ tích lũy", "tích lũy tài chính", "tích lũy tài sản", "tích lũy dần", "tích lũy được",
+  "khéo tích lũy", "giỏi giữ", "khéo giữ", "giữ vững tiền", "giữ gìn tiền bạc", "giữ gìn tài sản",
+  "cầm giữ tiền bạc", "tài sản bền lâu", "giữ được lâu bền", "dễ trở nên giàu có", "tạo dựng sự khá giả",
+  "gây dựng khối tài sản lớn", "vừa ý về chuyện tiền bạc", "hài lòng suốt quãng đời",
+  "từ trung niên trở đi sẽ như ý", "ổn định và vừa lòng", "tạo dựng nhà cửa khá dễ dàng",
+  "sở hữu rất nhiều đất đai", "cơ ngơi đẹp đẽ, cao rộng",
+];
+const ACCUM_LOW = [
+  "khó tích lũy", "khó tích tụ", "khó để tích góp", "khó giữ bền", "khó giữ được lâu", "khó lòng giữ lại",
+  "không giữ được lâu", "không giữ nổi", "chẳng giữ nổi", "trắng tay", "túng thiếu", "nghèo túng",
+  "nghèo khó", "cảnh túng quẫn", "hao hụt liên miên", "nguồn tiền tích lũy bị suy giảm",
+  "vừa đủ trang trải ăn uống qua ngày", "vừa đủ ăn qua ngày", "buổi đầu dựng nhà gặp nhiều trắc trở",
+];
+const INHERIT_HIGH = [
+  "thừa hưởng", "hưởng phần cơ ngơi", "di sản gia đình", "cha mẹ để lại", "tổ tiên truyền lại", "tổ tiên để lại",
+];
+const INHERIT_LOW = [
+  "không truyền lại", "không truyền sang", "không được thừa hưởng", "khó hưởng tài sản", "không được hưởng cơ ngơi",
+];
+const CLASH_AXES: [string[], string[]][] = [
+  [HEADCOUNT_HIGH, HEADCOUNT_LOW],
+  [ACCUM_HIGH, ACCUM_LOW],
+  [INHERIT_HIGH, INHERIT_LOW],
+];
 
 function round4(n: number): number {
   return Math.round(n * 10000) / 10000;
@@ -119,14 +144,17 @@ function itemTextBlob(it: ChonItem): string {
   return `${tom} ${lois}`.toLowerCase();
 }
 
-function isHeadcountClash(a: ChonItem, b: ChonItem): boolean {
+function isDirectClash(a: ChonItem, b: ChonItem): boolean {
   const ta = itemTextBlob(a);
   const tb = itemTextBlob(b);
-  const aHi = HEADCOUNT_HIGH.some((k) => ta.includes(k));
-  const aLo = HEADCOUNT_LOW.some((k) => ta.includes(k));
-  const bHi = HEADCOUNT_HIGH.some((k) => tb.includes(k));
-  const bLo = HEADCOUNT_LOW.some((k) => tb.includes(k));
-  return (aHi && bLo) || (aLo && bHi);
+  for (const [hiKw, loKw] of CLASH_AXES) {
+    const aHi = hiKw.some((k) => ta.includes(k));
+    const aLo = loKw.some((k) => ta.includes(k));
+    const bHi = hiKw.some((k) => tb.includes(k));
+    const bLo = loKw.some((k) => tb.includes(k));
+    if ((aHi && bLo) || (aLo && bHi)) return true;
+  }
+  return false;
 }
 
 const ORDER_CUC: Record<string, number> = {
@@ -256,7 +284,7 @@ export function chonCung(
         if (dropIds.has(tItem.y.id)) continue;
         for (const xItem of xaus) {
           if (dropIds.has(xItem.y.id)) continue;
-          if (isHeadcountClash(tItem, xItem)) {
+          if (isDirectClash(tItem, xItem)) {
             if (xItem.diem >= tItem.diem) {
               dropIds.add(tItem.y.id);
               break;
