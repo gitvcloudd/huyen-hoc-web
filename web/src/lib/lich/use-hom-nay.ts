@@ -12,10 +12,16 @@ const nghe = (cb: () => void) => {
 
 function layChuoiNgayGio(): string {
   const t = homNay();
-  return `${t.y}-${t.m}-${t.d}-${t.h}`;
+  return `${t.y}-${t.m}-${t.d}-${t.h}-${t.mi}`;
 }
 
-export function useHomNay(): { sanSang: boolean; gioHienTai: number; canhGioHienTai: number; ngay: ThongTinNgay } {
+export function useHomNay(): {
+  sanSang: boolean;
+  gioHienTai: number;
+  phutTrongNgay: number;
+  canhGioHienTai: number;
+  ngay: ThongTinNgay;
+} {
   const key = useSyncExternalStore(nghe, layChuoiNgayGio, () => null);
   return useMemo(() => {
     if (!key) {
@@ -23,14 +29,16 @@ export function useHomNay(): { sanSang: boolean; gioHienTai: number; canhGioHien
       return {
         sanSang: false,
         gioHienTai: 9,
+        phutTrongNgay: 9 * 60,
         canhGioHienTai: chiSoCanhGio(9),
         ngay: thongTinNgay(4, 12, 2026),
       };
     }
-    const [y, m, d, h] = key.split("-").map(Number);
+    const [y, m, d, h, mi] = key.split("-").map(Number);
     return {
       sanSang: true,
       gioHienTai: h,
+      phutTrongNgay: h * 60 + mi,
       canhGioHienTai: chiSoCanhGio(h),
       ngay: thongTinNgay(d, m, y),
     };

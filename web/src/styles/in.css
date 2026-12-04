@@ -15,12 +15,16 @@
   #in .in-ls:last-child{break-after:auto}
   /* lá số vừa một trang: khung lá số co theo bề ngang trang */
   #in .in-ls>div{max-width:100%}
-  /* khay Bát tự (bàn tứ trụ và ngũ hành) cao khoảng 1.050 px, trang A4 chứa khoảng 990 px: thu còn 82% (lá số dày nhất đã thử cao khoảng 1.100 px) để lá số nằm gọn trang đầu */
-  #in .in-ls .bt-xk>:not(.in-h){zoom:.82}
+  /* khay Bát tự (bàn tứ trụ và ngũ hành) cao khoảng 1.050 px, trang A4 chứa khoảng 990 px: giữ Ngũ hành 2 cột và thu vừa trang đầu */
+  #in .in-ls .bt-khay{gap:10px}
+  #in .in-ls .bt-nh{grid-template-columns:340px minmax(0,1fr);align-items:center;gap:18px;padding:12px 16px}
+  #in .in-ls .bt-xk>:not(.in-h){zoom:.78}
   #in .in-h{flex-wrap:wrap;row-gap:2px}
   #in .in-h b{white-space:nowrap}
   /* mỗi chương bắt đầu trang mới */
   #in .in-ch+.in-ch,#in .in-luan .bt-in-ch+.bt-in-ch{break-before:page}
+  /* giữ mục Đường đi của Tứ Hóa ở trang sau trang 2 trong bản in Tử Vi */
+  #in .tv-fold-tuhoa{break-before:page}
   /* không cắt đôi đoạn, bảng, thẻ */
   #in p,#in li,#in blockquote,#in table,#in tr,#in figure,#in .blk,#in details.fold,#in .three div,#in .bt-tru,#in .bt-ban,#in .bt-c,#in .bt-blk,#in .bt-kl,#in .bt-o,#in .vc,#in .bt-v{break-inside:avoid-page}
   #in p,#in li{orphans:3;widows:3}

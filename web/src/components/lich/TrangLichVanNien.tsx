@@ -100,18 +100,41 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
                 <button type="button" className="alt-btn-sec" onClick={() => setNgayChon(congNgay(duongChon, 1))}>{C.homSau}</button>
               </div>
               <div className="alt-day-pick">
-                <label htmlFor="lv-ngay">Chọn ngày dương</label>
-                <input
-                  id="lv-ngay"
-                  type="date"
-                  min="1900-01-01"
-                  max="2100-12-31"
-                  value={`${duongChon.year}-${String(duongChon.month).padStart(2, "0")}-${String(duongChon.day).padStart(2, "0")}`}
-                  onChange={(e) => {
-                    const [yy, mm, dd] = e.target.value.split("-").map(Number);
-                    if (yy && mm && dd) setNgayChon({ year: yy, month: mm, day: dd });
-                  }}
-                />
+                <span className="alt-day-pick-lbl">Chọn ngày dương</span>
+                <div className="alt-day-selects">
+                  <select
+                    aria-label="Chọn ngày dương"
+                    value={duongChon.day}
+                    onChange={(e) => setNgayChon({ ...duongChon, day: +e.target.value })}
+                  >
+                    {Array.from(
+                      { length: new Date(duongChon.year, duongChon.month, 0).getDate() },
+                      (_, i) => <option key={i} value={i + 1}>Ngày {i + 1}</option>
+                    )}
+                  </select>
+                  <select
+                    aria-label="Chọn tháng dương"
+                    value={duongChon.month}
+                    onChange={(e) => {
+                      const mm = +e.target.value;
+                      const maxD = new Date(duongChon.year, mm, 0).getDate();
+                      setNgayChon({ year: duongChon.year, month: mm, day: Math.min(duongChon.day, maxD) });
+                    }}
+                  >
+                    {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}
+                  </select>
+                  <select
+                    aria-label="Chọn năm dương"
+                    value={duongChon.year}
+                    onChange={(e) => {
+                      const yy = +e.target.value;
+                      const maxD = new Date(yy, duongChon.month, 0).getDate();
+                      setNgayChon({ year: yy, month: duongChon.month, day: Math.min(duongChon.day, maxD) });
+                    }}
+                  >
+                    {dsNam.map((y) => <option key={y} value={y}>{y}</option>)}
+                  </select>
+                </div>
               </div>
             </div>
             <BangLichNgay ngay={ttNgay} canhGioHienTai={laHomNay ? canhGioHienTai : undefined} hienNutLap />

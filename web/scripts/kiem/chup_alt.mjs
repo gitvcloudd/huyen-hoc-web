@@ -1,5 +1,5 @@
-// Chụp bộ ảnh đối chiếu alt-thien-ban ở khổ 1440 và 390 (dpr 3), chế độ Sáng (giấy dó) và Tối (mực huyền), dùng lá số giả.
-//   node scripts/kiem/chup_alt.mjs [thư mục ảnh]
+// Chụp bộ ảnh đối chiếu alt-thien-ban Vòng 2 ở khổ 1440 và 390 (dpr 3), chế độ Sáng (giấy dó) và Tối (mực huyền).
+// Gồm 11 ảnh viewport × 2 khổ × 2 chế độ (44 ảnh) + 8 ảnh fullPage cho / và /tu-vi (tổng 52 ảnh), dùng lá số giả.
 import fs from "node:fs";
 import path from "node:path";
 import { BAT_TU, TU_VI, chromium, den, moTrang } from "./chung.mjs";
@@ -8,10 +8,10 @@ const dir = process.argv[2] || "../docs/thiet_ke/alt_thien_ban_anh";
 fs.mkdirSync(dir, { recursive: true });
 
 const CA = [
-  { ten: "trang_chu", url: "/" },
+  { ten: "trang_chu", url: "/", full: true },
   { ten: "lap_la_so", url: "/lap-la-so" },
-  { ten: "tu_vi", url: TU_VI, act: async (p, mob) => { if (mob) await p.locator("#mt-laso").click(); await p.waitForSelector("#ch .cell"); await p.waitForTimeout(400); } },
-  { ten: "bat_tu", url: BAT_TU, act: async (p, mob) => { if (mob) await p.locator("#mt-laso").click(); await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await p.waitForTimeout(500); } },
+  { ten: "tu_vi", url: TU_VI, full: true, act: async (p) => { await p.waitForSelector("#ch .cell"); await p.waitForTimeout(400); } },
+  { ten: "bat_tu", url: BAT_TU, act: async (p) => { await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await p.waitForTimeout(500); } },
   { ten: "lich_ngay", url: "/lich-van-nien" },
   { ten: "lich_thang", url: "/lich-van-nien?che=thang" },
   { ten: "lich_doi_ngay", url: "/lich-van-nien?che=doi-ngay" },
@@ -39,9 +39,12 @@ let dem = 0;
 for (const w of [1440, 390]) {
   for (const t of ["sang", "toi"]) {
     for (const c of CA) {
-      const { ctx, p, mob } = await moTrang(b, w, t, { reducedMotion: "reduce" });
+      const { ctx, p } = await moTrang(b, w, t, { reducedMotion: "reduce" });
       await den(p, c.url);
-      if (c.act) await c.act(p, mob);
+      if (c.act) await c.act(p);
+      // Mở toàn bộ reveal nếu cần rồi chụp
+      await p.evaluate(() => document.querySelectorAll(".vtc-reveal").forEach((el) => { el.dataset.reveal = "in"; }));
+      await p.waitForTimeout(150);
       const tran = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
       if (tran > 0) {
         loi++;
@@ -53,6 +56,10 @@ for (const w of [1440, 390]) {
       }
       await p.screenshot({ path: path.join(dir, `alt_${w}_${t}_${c.ten}.png`) });
       dem++;
+      if (c.full) {
+        await p.screenshot({ path: path.join(dir, `alt_${w}_${t}_${c.ten}_full.png`), fullPage: true });
+        dem++;
+      }
       await ctx.close();
     }
   }

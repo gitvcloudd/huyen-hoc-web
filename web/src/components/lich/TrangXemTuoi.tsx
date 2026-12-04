@@ -8,9 +8,9 @@ import { yearCanChi } from "@/lib/lich/lich";
 import { useHomNay } from "@/lib/lich/use-hom-nay";
 import { xemTuoiNhanh } from "@/lib/lich/xem-tuoi";
 
-export default function TrangXemTuoi() {
+export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
   const { ngay: homNay } = useHomNay();
-  const [namSinh, setNamSinh] = useState(1990);
+  const [namSinh, setNamSinh] = useState(namDau && namDau >= 1930 && namDau <= 2025 ? namDau : 1990);
   const [gt, setGt] = useState<"nam" | "nu">("nam");
   const [namXemChon, setNamXemChon] = useState<number | null>(null);
 

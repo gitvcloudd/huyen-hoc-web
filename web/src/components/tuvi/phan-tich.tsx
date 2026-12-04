@@ -1,10 +1,11 @@
 "use client";
-/* Khung phân tích Tử Vi: hiển thị bài luận nền 12 cung + Tổng quan từ gói dữ liệu thật (WP7) và trích dẫn căn cứ sách gốc. */
+/* Khung phân tích Tử Vi Vòng 2: hiển thị bài luận nền 13 chương WP7 + Căn cứ sách gốc tải lười.
+   Đã gỡ bỏ hoàn toàn biểu đồ lục giác Radar kiểu Ouranic; giữ chuẩn trang in PDF & Tam phương tứ chính. */
 import { Fragment, useCallback, useState, type ReactNode } from "react";
 import { TU_VI as C } from "@/chu/vi";
 import type { BaiLuanNen, CanCuMap, CanCuRule, ChuongLuan, MucLuan } from "@/lib/luan/tu-vi";
 import { TEN_CUNG_TO_SLUG, docCanCuDaCo, taiCanCuCung } from "@/lib/luan/tu-vi/tai-goi";
-import { CUNG, giaiThich, mod, type Cung, type LaSo } from "@/lib/tuvi/core";
+import { CUNG, giaiThich, type LaSo } from "@/lib/tuvi/core";
 import { TABS, cungCuaThe, tabOf, tuHoaCau, va } from "@/lib/tuvi/luan";
 
 export type TrangThaiLuan = "dang" | "xong" | "loi";
@@ -17,43 +18,10 @@ const TERM: Record<string, string> = {
   "hãm địa": "Sao ở vị trí kém thuận, dễ bộc lộ mặt trái.",
 };
 
-/** Gắn giải nghĩa thuật ngữ (rê chuột) vào câu. */
 export function term(s: string): ReactNode {
   let parts: (string | { k: string })[] = [s];
   for (const k of Object.keys(TERM)) parts = parts.flatMap((x) => (typeof x === "string" ? x.split(k).flatMap((y, i) => (i ? [{ k }, y] : [y])) : [x]));
   return parts.map((x, i) => (typeof x === "string" ? <Fragment key={i}>{x}</Fragment> : <span key={i} className="term" title={TERM[x.k]}>{x.k}</span>));
-}
-
-function diem(m: LaSo, p: Cung) {
-  const g = giaiThich(m, p.i), sao = p.major.length ? p.major : g.muon;
-  let s = 52 + 7 * g.cat.length - 7 * g.sat.length;
-  sao.forEach((x) => { if (["Miếu", "Vượng", "Đắc"].includes(x.br || "")) s += 6; if (x.br === "Hãm") s -= 8; });
-  return Math.max(18, Math.min(94, s));
-}
-
-export function Radar({ m, hep }: { m: LaSo; hep: boolean }) {
-  const ax: [string, string][] = [["Sự nghiệp", "Quan Lộc"], ["Tài lộc", "Tài Bạch"], ["Tình cảm", "Phu Thê"], ["Tính cách", "Mệnh"], ["Sức khỏe", "Tật Ách"]];
-  const vals = ax.map(([, n]) => { const p = m.palaces.find((x) => x.name === n) as Cung; return { p, v: diem(m, p), tong: false }; });
-  const all = [...vals, { p: vals[0].p, v: Math.round(vals.reduce((a, b) => a + b.v, 0) / vals.length), tong: true }];
-  const L = ["Sự nghiệp", "Tài lộc", "Tình cảm", "Tính cách", "Sức khỏe", "Tổng hợp"];
-  const cx = 230, cy = 200, R = 130, pt = (k: number, r: number) => { const a = -Math.PI / 2 + (k * Math.PI) / 3; return [cx + r * Math.cos(a), cy + r * Math.sin(a)]; };
-  const ring = (f: number) => Array.from({ length: 6 }, (_, k) => pt(k, R * f).map((n) => n.toFixed(1)).join(",")).join(" ");
-  const sub = (o: (typeof all)[number]) => (o.tong ? "trung bình năm mặt" : o.p.major.length ? o.p.major.map((s) => s.name).join(" · ") : "mượn " + m.palaces[mod(o.p.i + 6)].major.map((s) => s.name).join(" · "));
-  const poly = all.map((o, k) => pt(k, (R * o.v) / 100).map((n) => n.toFixed(1)).join(",")).join(" ");
-  return (
-    <svg viewBox={hep ? "-95 -6 650 412" : "0 0 460 400"} role="img" aria-label={`Độ mạnh tương đối của sáu mặt: ${all.map((o, k) => `${L[k]} ${o.v}`).join(", ")}`}>
-      {[0.25, 0.5, 0.75, 1].map((f) => <polygon key={f} points={ring(f)} fill="none" stroke="var(--rule)" />)}
-      {Array.from({ length: 6 }, (_, k) => { const [x, y] = pt(k, R); return <line key={k} x1={cx} y1={cy} x2={x.toFixed(1)} y2={y.toFixed(1)} stroke="var(--rule)" />; })}
-      <polygon points={poly} fill="var(--c-radar-fill)" fillOpacity=".16" stroke="var(--c-radar)" strokeWidth="2.2" />
-      {all.map((o, k) => { const [x, y] = pt(k, (R * o.v) / 100); return <circle key={k} cx={x.toFixed(1)} cy={y.toFixed(1)} r="4" fill="var(--c-radar)" />; })}
-      {all.map((o, k) => {
-        const [x, y] = pt(k, R + 38); const anc = Math.abs(x - cx) < 5 ? "middle" : x > cx ? "start" : "end";
-        return (
-          <Fragment key={k}><text className="ax" x={x.toFixed(1)} y={(y - 4).toFixed(1)} textAnchor={anc}>{L[k]}</text><text className="sv" x={x.toFixed(1)} y={(y + 13).toFixed(1)} textAnchor={anc}>{sub(o)}</text></Fragment>
-        );
-      })}
-    </svg>
-  );
 }
 
 function tabDichChoCung(tenCung: string): string {
@@ -128,13 +96,11 @@ function CanCuMucView({
   );
 }
 
-/** Thân bài luận của một chủ đề. moHet: mở mọi mục gập (trang in). */
 export function BaiLuan({
   m,
   tab,
   sel,
   moHet = false,
-  hep = false,
   baiNen = null,
   trangThaiLuan = "dang",
   onThuLai,
@@ -184,13 +150,9 @@ export function BaiLuan({
       if (cached) seeded[sl] = cached;
       else thieu.push(sl);
     }
-    if (Object.keys(seeded).length > 0) {
-      setCanCuMap((prev) => ({ ...prev, ...seeded }));
-    }
-    if (thieu.length === 0) {
-      setCanCuTrangThai("xong");
-      return;
-    }
+    if (Object.keys(seeded).length > 0) setCanCuMap((prev) => ({ ...prev, ...seeded }));
+    if (thieu.length === 0) { setCanCuTrangThai("xong"); return; }
+
     setCanCuTrangThai("dang");
     Promise.all(thieu.map(async (sl) => [sl, await taiCanCuCung(sl)] as const))
       .then((pairs) => {
@@ -201,9 +163,7 @@ export function BaiLuan({
         });
         setCanCuTrangThai("xong");
       })
-      .catch(() => {
-        setCanCuTrangThai("loi");
-      });
+      .catch(() => setCanCuTrangThai("loi"));
   }, []);
 
   const dh = m.decades[Math.max(0, m.curDecade)];
@@ -217,11 +177,10 @@ export function BaiLuan({
     }
   }
   const allCanCuCount = allCanCuSet.size;
-
   const daCoMenhTrongTq = tong && !!chuong?.cac_muc.some((muc) => muc.cung_dich === "Mệnh");
 
   return (
-    <>
+    <div className="tv-bai-wrap">
       <div className="chips2">
         <span className="k">
           Chính tinh ở {p.name} · {sao.length ? sao.map((s) => s.name).join(" · ") : "vô chính diệu"}
@@ -233,13 +192,6 @@ export function BaiLuan({
 
       <h1 className="ttl">{tong ? C.tongQuanTieuDe : `${nhanTab} · Cung ${p.name}`}</h1>
       <p className="sum">{term(tong ? tomTatTongQuan : tomTatCung)}</p>
-
-      {tong ? (
-        <>
-          <div className="radar"><Radar m={m} hep={hep} /></div>
-          <p className="radar-n">Độ mạnh tương đối suy từ sao hội về mỗi cung, chỉ để hình dung, không phải điểm số.</p>
-        </>
-      ) : null}
 
       <section className="blk">
         <h3>{tong ? C.diemNoiBat : `Luận cung ${p.name}`}</h3>
@@ -277,13 +229,11 @@ export function BaiLuan({
             ) : null}
           </div>
         ) : (
-          chuong.cac_muc.map((muc, k) => (
-            <p key={muc.y_luan_id || k}>{muc.text}</p>
-          ))
+          chuong.cac_muc.map((muc, k) => <p key={muc.y_luan_id || k}>{muc.text}</p>)
         )}
       </section>
 
-      <div style={{ marginTop: 26 }}>
+      <div className="tv-folds">
         <details className="fold" open={sel != null || moHet}>
           <summary>Tam phương tứ chính</summary>
           <div className="in">
@@ -311,13 +261,6 @@ export function BaiLuan({
           </details>
         ) : null}
 
-        {!moHet || tong ? (
-          <details className="fold" open={moHet}>
-            <summary>Đường đi của Tứ Hóa</summary>
-            <div className="in"><p>{tuHoaCau(m)}</p></div>
-          </details>
-        ) : null}
-
         <details
           className="fold"
           open={moHet}
@@ -340,13 +283,7 @@ export function BaiLuan({
               </div>
             ) : (
               chuong.cac_muc.map((muc, k) => (
-                <CanCuMucView
-                  key={muc.y_luan_id || k}
-                  muc={muc}
-                  chuongCung={chuong.cung}
-                  canCuMap={canCuMap}
-                  moHet={false}
-                />
+                <CanCuMucView key={muc.y_luan_id || k} muc={muc} chuongCung={chuong.cung} canCuMap={canCuMap} moHet={false} />
               ))
             )}
           </div>
@@ -363,12 +300,19 @@ export function BaiLuan({
         </details>
 
         {!moHet || tong ? (
+          <details className={`fold${tong ? " tv-fold-tuhoa" : ""}`} open={moHet}>
+            <summary>Đường đi của Tứ Hóa</summary>
+            <div className="in"><p>{tuHoaCau(m)}</p></div>
+          </details>
+        ) : null}
+
+        {!moHet || tong ? (
           <details className="fold" open={moHet}>
             <summary>Lưu ý</summary>
             <div className="in"><p>{C.luuYBaiNen}</p></div>
           </details>
         ) : null}
       </div>
-    </>
+    </div>
   );
 }

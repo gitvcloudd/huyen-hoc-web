@@ -1,55 +1,42 @@
 "use client";
-/* Khối Lịch ngày & 12 canh giờ + Cung Mặt Trời SVG, dùng chung cho Trang chủ và /lich-van-nien. */
+/* Khối Lịch ngày & 12 canh giờ + Cung Mặt Trời Bézier bậc 2 theo giờ thực UTC+7. */
 import Link from "next/link";
 import { LICH_UI } from "@/chu/vi";
 import { dinhDangNgayDuong, hanCanChi, type ThongTinNgay } from "@/lib/lich/lich";
 
-function CungMatTroi({ canhGio }: { canhGio: number }) {
-  // 12 canh giờ xếp trên nửa cung tròn từ Tý (trái, 180°) qua Ngọ (đỉnh, 90°) tới Hợi (phải, 0°).
-  // Góc 0h (Tý) ở dưới trái, 12h (Ngọ) ở đỉnh: ánh xạ chi 0..11 sang góc từ 200° tới -20°.
-  const W = 440;
-  const H = 132;
-  const cx = 220;
-  const cy = 114;
-  const R = 92;
-  const gocCua = (i: number) => ((180 - (i / 11) * 180) * Math.PI) / 180;
-  const pActive = gocCua(canhGio);
-  const sx = (cx + R * Math.cos(pActive)).toFixed(2);
-  const sy = (cy - R * Math.sin(pActive)).toFixed(2);
+function CungMatTroi({ phutTrongNgay }: { phutTrongNgay: number }) {
+  // Điểm P(t) trên đường Bézier bậc 2: M 10 115 Q 500 -60 990 115 (hộp viewBox 0..1000 x 0..120).
+  const clamped = Math.max(0, Math.min(1440, phutTrongNgay));
+  const t = clamped / 1440;
+  const u = 1 - t;
+  const x = u * u * 10 + 2 * u * t * 500 + t * t * 990;
+  const y = u * u * 115 + 2 * u * t * -60 + t * t * 115;
+  const leftPct = (x / 10).toFixed(2) + "%";
+  const topPct = (y / 1.2).toFixed(2) + "%";
 
   return (
-    <div className="alt-sun">
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={LICH_UI.cungMatTroi}>
-        <line x1="24" y1={cy} x2={W - 24} y2={cy} stroke="var(--rule)" strokeWidth="1" strokeDasharray="3 4" />
-        <path
-          d={`M ${cx - R} ${cy} A ${R} ${R} 0 0 1 ${cx + R} ${cy}`}
-          fill="none"
-          stroke="var(--gold)"
-          strokeWidth="1.5"
-          opacity="0.7"
-        />
-        {Array.from({ length: 12 }, (_, i) => {
-          const a = gocCua(i);
-          const x = (cx + R * Math.cos(a)).toFixed(2);
-          const y = (cy - R * Math.sin(a)).toFixed(2);
-          const active = i === canhGio;
-          return (
-            <circle
-              key={i}
-              cx={x}
-              cy={y}
-              r={active ? "4" : "2.4"}
-              fill={active ? "var(--son)" : "var(--gold)"}
-              opacity={active ? "1" : "0.65"}
-            />
-          );
-        })}
-        <circle cx={sx} cy={sy} r="10" fill="var(--son-s)" stroke="var(--son)" strokeWidth="1.6" />
-        <circle cx={sx} cy={sy} r="4.5" fill="var(--son)" />
-        <text x={cx - R - 8} y={cy + 14} textAnchor="middle" className="alt-sun-lb">Tý 23h</text>
-        <text x={cx} y={cy - R - 10} textAnchor="middle" className="alt-sun-lb">Ngọ 12h</text>
-        <text x={cx + R + 8} y={cy + 14} textAnchor="middle" className="alt-sun-lb">Hợi 22h</text>
-      </svg>
+    <div className="alt-sun" aria-label={LICH_UI.cungMatTroi}>
+      <div className="alt-sun-stage">
+        <svg viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="10" y1="115" x2="990" y2="115" stroke="var(--rule)" strokeWidth="1" />
+          <path
+            d="M10 115 Q 500 -60 990 115"
+            fill="none"
+            stroke="var(--gold)"
+            strokeWidth="1.6"
+            strokeDasharray="4 6"
+            opacity="0.72"
+          />
+        </svg>
+        <div className="alt-sun-orb" style={{ left: leftPct, top: topPct }} aria-hidden="true" />
+      </div>
+      <div className="alt-sun-labels" aria-hidden="true">
+        <span>Tý · 00:00</span>
+        <span>Mão · 06:00</span>
+        <span>Ngọ · 12:00</span>
+        <span>Dậu · 18:00</span>
+        <span>Hợi · 23:59</span>
+      </div>
     </div>
   );
 }
@@ -57,10 +44,12 @@ function CungMatTroi({ canhGio }: { canhGio: number }) {
 export default function BangLichNgay({
   ngay,
   canhGioHienTai,
+  phutTrongNgay,
   hienNutLap = false,
 }: {
   ngay: ThongTinNgay;
   canhGioHienTai?: number;
+  phutTrongNgay?: number;
   hienNutLap?: boolean;
 }) {
   const { duong, am, canChiNam, canChiThang, canChiNgay, truc, mocTietHienTai, sao, napAmNgay, tuoiXung, canhGio } = ngay;
@@ -125,7 +114,9 @@ export default function BangLichNgay({
         </div>
       </div>
 
-      {canhGioHienTai != null ? <CungMatTroi canhGio={canhGioHienTai} /> : null}
+      {canhGioHienTai != null ? (
+        <CungMatTroi phutTrongNgay={phutTrongNgay ?? canhGioHienTai * 120} />
+      ) : null}
 
       <div className="alt-gio-sec">
         <div className="alt-gio-head">
@@ -143,14 +134,19 @@ export default function BangLichNgay({
                 key={g.branch}
                 className={`alt-gio-o${g.hoangDao ? " is-hd" : ""}${isNow ? " is-now" : ""}`}
               >
+                {g.hoangDao ? (
+                  <>
+                    <span className="alt-gio-hd-pill">Hoàng đạo</span>
+                    <i className="alt-gio-hd-dot" aria-hidden="true" title={LICH_UI.hoangDao} />
+                  </>
+                ) : null}
                 <div className="alt-gio-top">
-                  <b>{g.canChi.label}</b>
+                  <b>{g.branch}</b>
                   <span className="han" lang="zh" aria-hidden="true">{g.han}</span>
                 </div>
+                <span className="alt-gio-cc">{g.canChi.label}</span>
                 <span className="alt-gio-range">{g.range.replace("-", "–")}</span>
-                <span className="alt-gio-than">
-                  {g.hoangDao ? LICH_UI.hoangDao : g.spirit}
-                </span>
+                <span className="alt-gio-than">{g.hoangDao ? LICH_UI.hoangDao : g.spirit}</span>
               </div>
             );
           })}

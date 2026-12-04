@@ -65,6 +65,19 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
         {nen ? <p className="bt-vo-cg"><span><i className="d" aria-hidden="true" />{C.vongDoi}</span><span><i className="hi" aria-hidden="true" />{C.vongDon}</span><span><i className="k" aria-hidden="true" />{C.vongDut}</span></p> : null}
       </div>
       <div className="bt-nh-ben">
+        <div className="bt-luc-bars" aria-label={C.mayDo}>
+          {HANH.map((h) => {
+            const v = luc[h] || 0;
+            const tl = Math.max(4, Math.min(100, Math.round((v / max) * 100)));
+            return (
+              <div key={h} className="bt-luc-row" data-h={MA_HANH[h]}>
+                <span className="bt-luc-ten">{h}</span>
+                <span className="bt-luc-track" aria-hidden="true"><i style={{ ["--w" as string]: `${tl}%` }} /></span>
+                <span className="bt-luc-val">{phanTram(v)}</span>
+              </div>
+            );
+          })}
+        </div>
         <div className="bt-vn" data-h={MA_HANH[hNC]}>
           <p className="bt-nh-h">{C.thanVuong}</p>
           <ol aria-label={C.nhatChuNac(NAC[nac])}>

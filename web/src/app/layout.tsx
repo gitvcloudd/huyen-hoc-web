@@ -1,14 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import "@/styles/fonts.css";
-import "@/styles/pa4/base.css";
-import "@/styles/pa4/theme.css";
-import "@/styles/pa4/o.css";
-import "@/styles/pa4/trang.css";
 import "@/styles/ngu-hanh.css";
 import "@/styles/alt-theme.css";
-import "@/styles/site.css";
-import "@/styles/bat-tu.css";
+import "@/styles/alt-base.css";
 import "@/styles/alt.css";
+import "@/styles/alt-tu-vi.css";
+import "@/styles/bat-tu.css";
 import "@/styles/in.css";
 import { THEME_SCRIPT } from "@/lib/theme";
 import { MO_TA_TRANG, TEN_TRANG } from "@/chu/vi";

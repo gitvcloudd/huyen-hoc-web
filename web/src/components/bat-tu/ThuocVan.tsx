@@ -36,6 +36,7 @@ export default function ThuocVan({ p, pl, chon, onDV, onNam, onThang }: Props) {
             return (
               <button key={i} type="button" className={`bt-v${i === hienTai ? " now" : ""}`} aria-pressed={chon.dv === i} data-dv={i}
                 aria-label={C.nutDaiVan(d.can_chi, d.tuoi.replace("-", " đến "), a, b, i === hienTai)} onClick={() => onDV(i)}>
+                <span className="bt-dv-thoi" aria-hidden="true" />
                 <i>{d.tuoi.replace("-", "–")}</i><CanChi cc={d.can_chi} /><small>{a}–{b}</small><Dai cc={d.can_chi} />
               </button>
             );

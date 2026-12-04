@@ -1,8 +1,8 @@
 "use client";
-/* Thanh đầu 2 tầng & Chân trang cho giao diện alt-thien-ban:
-   - Tầng tiện ích mỏng: ngày dương, ngày âm, Can Chi ngày, trạng thái Hoàng đạo, lối tắt.
-   - Thanh chính: Ấn triện 問 + Vấn Thiên Các | 6 mục Mức 3 | Lá số đã lập · Theme · CTA Lập lá số.
-   - Mobile (≤ 760px): nút mở tấm ngăn kéo #menuB / #menuS đạt vùng chạm 44×44 px. */
+/* Thanh đầu 2 tầng kính mờ & Chân trang chung cho toàn bộ website alt-thien-ban Vòng 2:
+   - Tầng trên (min-height: 40px): ngày dương, ngày âm, Can Chi ngày, chấm sáng Hoàng đạo/Hắc đạo + 2 lối tắt.
+   - Thanh chính dính (sticky 76px, backdrop-filter blur): ấn triện 問 hình thoi 45° + Vấn Thiên Các | 6 mục Mức 3 | Hồ sơ · Theme icon · CTA pill ánh lướt.
+   - Hỗ trợ lối bỏ qua bàn phím cho cả trang thường (#noi-dung) lẫn trang kết quả (#lcol, #rc). */
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -23,9 +23,7 @@ export const MUC_CHINH = [
   { href: "/ho-so", t: KHUNG.hoSoCuaToi, match: "/ho-so" },
 ] as const;
 
-const reduce = () => typeof window !== "undefined" && matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-export default function ThanhDau() {
+export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolean }) {
   const pathname = usePathname();
   const { ngay } = useHomNay();
   const { ds } = useDanhSach();
@@ -67,7 +65,15 @@ export default function ThanhDau() {
 
   return (
     <header className="alt-hdr">
-      <a className="bo-qua" href="#noi-dung">{KHUNG.boQuaNoiDung}</a>
+      {boQuaKetQua ? (
+        <>
+          <a className="bo-qua" href="#lcol">{KHUNG.boQuaLaSo}</a>
+          <a className="bo-qua" href="#rc">{KHUNG.boQuaLuan}</a>
+        </>
+      ) : (
+        <a className="bo-qua" href="#noi-dung">{KHUNG.boQuaNoiDung}</a>
+      )}
+
       <div className="alt-util">
         <div className="alt-in alt-util-in">
           <div className="alt-util-l">
@@ -75,11 +81,12 @@ export default function ThanhDau() {
             <span className="alt-sep" aria-hidden="true">·</span>
             <span>{ngayAmText}</span>
             <span className={`alt-hd-tag ${ngay.hoangDao ? "is-tot" : "is-thuong"}`}>
+              <i className="alt-hd-dot" aria-hidden="true" />
               {ngay.hoangDao ? KHUNG.hoangDao : KHUNG.hacDao}
             </span>
           </div>
           <div className="alt-util-r">
-            <Link href="/lich-van-nien?che=doi-ngay">{KHUNG.doiNgayTat}</Link>
+            <Link href="/lich-van-nien?che=thang">Lịch tháng</Link>
             <Link href={duongDan(GIA_TU_VI, "tu-vi")}>{KHUNG.laSoMauTat}</Link>
           </div>
         </div>
@@ -88,16 +95,15 @@ export default function ThanhDau() {
       <div className="alt-nav-bar">
         <div className="alt-in alt-nav-in">
           <Link className="alt-brand" href="/">
-            <AnTrien size={34} />
+            <AnTrien size={48} />
             <span className="alt-brand-txt">
               <b>{TEN_TRANG}</b>
-              <small>{TRANG_CHU.phuDe}</small>
             </span>
           </Link>
 
           <nav className="alt-mn" aria-label={KHUNG.menuMon}>
             {MUC_CHINH.map((x) => {
-              const active = x.match && pathname === x.match;
+              const active = Boolean(x.match && (x.match === "/ho-so" ? pathname?.startsWith("/ho-so") : pathname === x.match));
               return (
                 <Link key={x.href} href={x.href} aria-current={active ? "page" : undefined}>
                   {x.t}
@@ -109,7 +115,7 @@ export default function ThanhDau() {
           <div className="alt-nav-act">
             <DaLap />
             <ThemeMenu />
-            <Link className="alt-cta" href="/lap-la-so">{KHUNG.lapLaSo}</Link>
+            <Link className="alt-cta alt-cta-shimmer" href="/lap-la-so">{KHUNG.lapLaSo}</Link>
             <button
               ref={mb}
               type="button"
@@ -174,12 +180,11 @@ export default function ThanhDau() {
 }
 
 export function ChanTrang() {
-  void reduce;
   return (
     <footer className="alt-ft">
       <div className="alt-in alt-ft-in">
         <div className="alt-ft-brand">
-          <AnTrien size={28} />
+          <AnTrien size={36} />
           <div>
             <b>{TEN_TRANG}</b>
             <p>{KHUNG.chanTrang}</p>

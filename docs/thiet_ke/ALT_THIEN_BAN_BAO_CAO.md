@@ -1,5 +1,100 @@
 # Báo cáo triển khai nhánh giao diện `alt-thien-ban` (Mức 3)
 
+> **Cập nhật Vòng 2:** 04/12/2026 22:28 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
+> **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
+
+---
+
+# Phần II · Vòng 2 — Nâng cấp giao diện thư tịch & bố cục cuộn dọc `1240px` (04/12/2026)
+
+Thực hiện theo bản bổ sung **Vòng 2** của [YEU_CAU_ALT_THIEN_BAN.md](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/YEU_CAU_ALT_THIEN_BAN.md) và quy tắc [02_QUY_TAC_VAN_HANH.md](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md) mục 6: giữ nguyên 100% phần lõi Mức 3 (`web/src/lib/lich/`, các tuyến `/lich-van-nien`, `/chon-ngay-tot`, `/xem-tuoi`, `/ho-so`, `/phuong-phap`, `@fontsource/tinos`, `"VTC Han"`, bộ luận nền Tử Vi WP7, bộ tính Bát Tự R12.2), làm lại trọn bộ lớp giao diện & hiệu ứng thoát hoàn toàn khỏi `pa4/*.css` (`base.css`, `theme.css`, `o.css`, `trang.css`) và `site.css`, chuyển trang kết quả Tử Vi và Bát Tự từ 2 cột Ouranic sang bố cục cuộn dọc `1240px`.
+
+## 1. Kết quả Vòng 2
+
+1. **Thoát hoàn toàn CSS PA4 & dựng nền thiết kế tự lập (`alt-theme.css`, `alt-base.css`, `alt-tu-vi.css`):**
+   - `layout.tsx` và `global-error.tsx` nạp đúng `8` tệp stylesheet cùng thứ tự (`@fontsource/be-vietnam-pro`, `@fontsource/ibm-plex-mono`, `@fontsource/tinos`, `fonts.css`, `ngu-hanh.css`, `alt-theme.css`, `alt-base.css`, `alt.css`, `alt-tu-vi.css`, `bat-tu.css`, `in.css`); không còn bất kỳ lệnh nhập nào tới `pa4/*` hay `site.css` trong `web/src/` (`0` lệnh nạp; chỉ giữ 4 chú thích tham khảo).
+   - Bổ sung vân giấy dó SVG `feTurbulence` lên `body::after` (tắt ở `@media print`), ấn triện hình thoi `問` xoay `45°` viền đôi (`AnTrien.tsx`), nút đổi theme icon Mặt Trời / Mặt Trăng `44×44px` gọn ở góc phải (`ThemeMenu.tsx`), và ánh lướt chéo `110°` trên các nút CTA chính.
+   - Mở rộng tập con phông `"VTC Han"` lên **96 chữ** (`19.120 B < 30 KB`), thêm đầy đủ chữ Hán cho ấn triện, 12 con giáp, bộ số `壹 貳 參` và can chi phụ trợ.
+   - Sửa trọn 2 lỗi kỹ thuật của bản demo: mọi chữ kim loại `.gold-text` khai báo đủ `background: var(--gold-grad); -webkit-background-clip: text; background-clip: text; color: transparent;` (`-webkit-text-fill-color: transparent`); toàn bộ `.vtc-reveal` dùng `IntersectionObserver` trong `use-reveal.ts` kèm fallback thời gian `2.200 ms` và chuẩn `prefers-reduced-motion` để không khối nào bị kẹt `opacity: 0`.
+2. **Trang chủ 5 khối & Công cụ Mức 3:**
+   - Hero Thiên Bàn 4 vòng xoay ngược chiều + 12 huy hiệu cung **đối xoay giữ chữ đứng**, bỏ hẳn 12 nút chữ nhật thừa bên dưới (`alt-tb-pills = 0`), tách riêng trạng thái rê (`hoverCung`) và khóa chọn (`chonCung`) để bấm không bị nuốt trạng thái.
+   - Lịch hôm nay với **cung Mặt Trời Bézier** nối `use-hom-nay.ts` (`phutTrongNgay`) + 12 canh giờ (`6×2` trên mobile, badge Hoàng đạo thu thành chấm tròn vàng `10px` ở `≤ 900px`).
+   - Thêm khối **12 thẻ con giáp 3D** nối trực tiếp kết quả `xemTuoiNhanh()` từ `xem-tuoi.ts` (Thái Tuế, Tam Tai, Nạp âm theo từng tuổi, kèm chuyển thẳng `/xem-tuoi?nam=...`); bỏ `:hover` tự xoay lưng khi rê trúng nút `.cg-flip-btn` để bấm ổn định trên cả Chromium và WebKit.
+   - `/lich-van-nien`: thay `<input type="date">` bằng 3 ô `<select>` tiếng Việt chuẩn **Ngày → Tháng → Năm** không còn `MM/DD/YYYY`.
+   - `/lap-la-so`: trang nhập 3 bước `壹 貳 參` có viền góc chữ L thư tịch, lưới 12 canh giờ xuống `3×4` trên di động.
+3. **Lá số Tử Vi `1240px` & Cải tiến Tuần/Triệt Nam phái:**
+   - Chuyển `/ho-so/[ma]/tu-vi` sang bố cục cuộn dọc 4 tầng (`1240px`): Tầng 1 lá số 4×4 (`<button.cell>`), Tầng 2 Hộp xem nhanh cung đang chọn (`#tv-xem`), Tầng 3 bảng Vận 12 Đại hạn + 4 ô Tứ Hóa + 10 Lưu niên (bỏ hẳn `<Radar>`), Tầng 4 bài luận 13 chương WP7 kèm nút `↑ Về lá số` gọn và ngăn Hỏi AI cuối trang.
+   - **Tuần/Triệt chuẩn Nam phái (`hinh.ts`, `alt-tu-vi.css`):** chỉ đặt đúng **1 thẻ giấy nền đặc `.tt-anchor`** cắt đường kẻ lưới trên giáp ranh 2 cung (4 cặp cạnh ngang giữa 2 ô + 2 cặp cạnh dọc Ngọ–Mùi & Tý–Sửu sát mép Thiên Bàn; khi đồng vị ghép cặp `[Tuần][Triệt]` phân biệt vàng đồng / đỏ son), tăng khoảng thoáng `.tt-dt`/`.tt-db` để không đè chữ `"Mậu Tý"`/`"Phúc Đức"` ngay cả ở `768px` và `390px`.
+   - Giữ đường tia Tam hợp / Xung chiếu nằm dưới lớp chữ Thiên Bàn với `text-shadow` bảo vệ độ rõ, tách dòng sao `Lưu` bằng gạch đứt mảnh trên chân ô cung và thêm chú giải **5 màu Ngũ hành sao** dưới lá số.
+   - **Di động `≤ 767px`:** giữ nguyên lưới **HTML 4×4 `<button>`** (`≥ 44×44px`) thu phóng theo container query (`cqw`, `@container laso (max-width:640px)`), chạm cung cuộn mượt xuống `#tv-xem` (`scroll-margin-top: 96px`), nút `Phóng to 2×` mở đúng tỷ lệ `2×` nhờ giữ `.zm-s .fr-c { max-width: none }`.
+4. **Trang Bát Tự `1240px` & Bản in PDF:**
+   - Chuyển `/ho-so/[ma]/bat-tu` sang 5 tầng cuộn dọc `1240px`: Tầng 1 Tứ trụ dàn ngang + dây ngoặc, Tầng 2 Ấn tròn Nhật chủ (vòng nét đứt xoay 60s + quầng thở 5s), Tầng 3 Khối Ngũ hành + 5 thanh lực, Tầng 4 Trục Đại vận thoi `45°` + 10 Lưu niên + Lưu nguyệt, Tầng 5 Khung luận `6+5` với ô căn cứ sticky ở lề phải tại `1440px`.
+   - Khắc phục bản in A4: truyền `mXuat` khử `m.ten` vào tâm lá số Tử Vi khi bật "Ẩn tên khi in và tải"; giữ khối Ngũ hành 2 cột trong `#in` (`182mm`) để khay Bát Tự nằm gọn ở Trang 1.
+
+## 2. Số đo Vòng 2 (trước – sau & trên cổng `3101`)
+
+Toàn bộ lệnh chạy tại `D:\AI AGENTS\Antigravity\VanThienCac-alt\web` với `BASE="http://localhost:3101"` (tắt hoàn toàn `3101` sau khi xong). Lưu ý minh bạch thời điểm chạy đối chứng với lần vá cuối ở `TrangTuVi.tsx` & `in.css` (chỉ sửa bản in `#in` & `mXuat` khử tên):
+
+| Phép kiểm | Vòng 1 (PA4 lai) | Vòng 2 (kết quả mới nhất trên `3101`) | Trạng thái |
+|---|---|---|---|
+| `npx tsc --noEmit -p .` | 0 lỗi | **0 lỗi** (sau lần sửa cuối) | Đạt |
+| `npx eslint .` | 0 lỗi | **0 lỗi, 0 cảnh báo** (sau lần sửa cuối) | Đạt |
+| `npm run build` (`Next.js 16.4.6`) | `22` route | **`22` route**, `prebuild` kiểm SHA-256 `76` tệp Bát Tự & `15/15` tệp Tử Vi | Đạt |
+| `node scripts/phong_han.mjs` | `83` chữ (`16.188 B`) | **`96` chữ, `19.120 B`** (`< 30 KB`) | Đạt |
+| `node scripts/lich/kiem_lich.mjs` | `5/5` | **Đạt `5/5`** (Chromium bản trước vá `#in`, lõi lịch giữ nguyên) | Đạt |
+| `node scripts/tu-vi/kiem_khop_luan.mjs` | `50/50`, TB `13,0 ms` | **Đạt `50/50`** (TB `17,5 ms`, max `33,9 ms`; `3.819` mục / `7.927` lượt dẫn, thiếu `0`, SHA-256 `15/15`) | Đạt |
+| `node scripts/bat-tu/kiem_khop.mjs` | `1/1` | **Đạt `1/1`** từng byte (`55.943 B` / `5.821 B`, không bật `BAT_TU_CA_MAU`) | Đạt |
+| `node scripts/bat-tu/kiem_doi.mjs` & `kiem_can_cu.mjs` | `3/3` · `367/554` | **Đạt `3/3`** · **`367/554` (`66%`)** | Đạt |
+| `node scripts/kiem/kiem_hau_truong.mjs` | `109/109` | **Đạt `109/109`** (cả lớp mã `3102` & bản chép `bo-tinh`) | Đạt |
+| `node scripts/kiem/kiem_tuong_tac_tu_vi.mjs` | `44/44` | **Chromium `36/36` · WebKit `36/36`** (chạy lại **sau lần sửa cuối**) | Đạt |
+| `node scripts/kiem/kiem_tuong_tac_bat_tu.mjs` | `55/55` | **Chromium `50/50` · WebKit `50/50`** (gồm ô căn cứ sticky `1440px` & `390px`; bản liền trước vá `#in`) | Đạt |
+| `node scripts/kiem/kiem_cong_cu_muc3.mjs` | `22/22` | **Chromium `22/22` · WebKit `22/22`** (bản liền trước vá `#in`) | Đạt |
+| `node scripts/kiem/kiem_tro_nang.mjs` | `0` lỗi | **Chromium `0` lỗi · WebKit `0` lỗi** (`23` trạng thái `390px` + `13` trang `200%` ở `720px`, chạy lại **sau lần sửa cuối**) | Đạt |
+| `node scripts/kiem/kiem_tuong_phan.mjs dong` | `87/87` + `27×3` | **Đạt `100%`**: `87/87` cặp tĩnh × 3 theme + `29` trạng thái × 3 theme (`87` lượt DOM; bản liền trước vá `#in`) | Đạt |
+| `node scripts/kiem/kiem_la_so_tu_vi.mjs` | `100%` | **Đạt `100%`**: `7` lá số × `5` khổ × `3` theme (`0` cắt, `0` tràn, `0` <44px, `0` `+n`/`…`) + `15` tổ hợp 6 cặp Tuần/Triệt & đồng vị + 12 cung đường nối | Đạt |
+| `node scripts/kiem/kiem_duong_noi.mjs` | `105/105` | **Đạt `105/105`** (`5` lá số × `7` khổ × `3` theme) | Đạt |
+| `node scripts/kiem/kiem_in.mjs` | `28` / `15` trang | **Đạt `100%`** (chạy lại **sau lần sửa cuối**): Tử Vi `30` trang (`7.235` chữ có dấu), Bát Tự `16` trang (`2.240` chữ có dấu, gọn Trang 1), nền `rgb(255, 255, 255)`, đủ ẩn tên cả 2 môn, Bát Tự chưa có bài `1` trang | Đạt |
+| `node scripts/kiem/chup_alt.mjs` | `44` ảnh | **Đạt `52` ảnh** (`44` viewport + `8` `fullPage` cho `/` và `/tu-vi`, `0` tràn ngang, `0` lỗi console; chạy lại **sau lần sửa cuối**) | Đạt |
+| Quét an toàn & sạch `pa4/` | `ro_ri=0` | `pa4_imports=0` (chỉ 4 dòng comment), `ro_ri=0`, `ca_mau=0` (chạy **sau lần sửa cuối**) | Đạt |
+
+## 3. Đã đổi gì ở Vòng 2
+
+- **Bất biến & SHA-256 kiểm chứng:** `engine/`, `goi_bat_tu/`, `luan/` không thay đổi byte nào:
+  - `luan/goi/tu_vi/v1/mo_ta.json`: `EFF835C9221112AD6AE7A35D8B18739CD2F2B4598CA384CAB09D1672A211F42A`
+  - `engine/bat_tu/NGUON.md`: `00E59939A8DFE3681AE2611B5E1287CE9C7F642C1E771C6203E22750292C86E3`
+- **Tệp thêm mới:** `web/src/styles/alt-base.css`, `web/src/styles/alt-tu-vi.css`, `web/src/lib/use-reveal.ts`, cùng `8` ảnh `fullPage` `docs/thiet_ke/alt_thien_ban_anh/alt_{1440,390}_{sang,toi}_{trang_chu,tu_vi}_full.png`.
+- **Tệp sửa đổi giao diện & logic phụ trợ:**
+  - `web/scripts/phong_han.mjs`, `web/public/phong/noto-serif-sc-han-500.woff2`, `web/src/styles/fonts.css`.
+  - `web/src/app/layout.tsx`, `web/src/app/global-error.tsx`, `web/src/styles/alt-theme.css`, `web/src/styles/alt.css`, `web/src/styles/bat-tu.css`, `web/src/styles/in.css`.
+  - `web/src/lib/lich/use-hom-nay.ts`, `web/src/lib/tuvi/hinh.ts`.
+  - `web/src/components/khung/{AnTrien,ThemeMenu,ThanhDau,ThanhKetQua}.tsx`.
+  - `web/src/components/trang-chu/{ThienBanSvg,TrangChu}.tsx`, `web/src/components/lich/{BangLichNgay,TrangLichVanNien,TrangXemTuoi}.tsx`, `web/src/app/xem-tuoi/page.tsx`, `web/src/components/nhap/LapLaSo.tsx`.
+  - `web/src/components/tuvi/{LaSo,TrangTuVi,phan-tich}.tsx`, `web/src/components/bat-tu/{BanTuTru,KhoiNguHanh,ThuocVan,TrangBatTu}.tsx`.
+- **Bộ kiểm Vòng 2:** cập nhật `kiem_tuong_phan.mjs` (đọc `ngu-hanh.css` + `alt-theme.css`, hỗ trợ `background-clip: text`), `kiem_la_so_tu_vi.mjs` (6 cặp Tuần/Triệt & đồng vị Nam phái), `kiem_tuong_tac_tu_vi.mjs` (`36` mục Vòng 2 gồm Thiên Bàn, thẻ 3D, mobile HTML 4×4 & Phóng to 2×), `kiem_tuong_tac_bat_tu.mjs` (`50` mục `1240px`), và `chup_alt.mjs` (`52` ảnh).
+
+## 4. Ví dụ & Kiểm định thị giác trực tiếp bộ ảnh
+
+Đã mở xem trực tiếp bằng mắt các ảnh đối chiếu trọng tâm trong `docs/thiet_ke/alt_thien_ban_anh/` (`alt_1440_{sang,toi}_{trang_chu,tu_vi}_full.png`, `alt_390_{sang,toi}_{trang_chu,tu_vi}_full.png`, `alt_{1440,390}_sang_bat_tu.png`, `alt_1440_toi_bat_tu.png`, `alt_1440_sang_{lap_la_so,lich_ngay,xem_tuoi}.png`):
+- **Trang chủ `1440` Sáng & Tối (`alt_1440_*_trang_chu_full.png`):** ấn triện `問` 45° sắc nét, Thiên Bàn 4 vòng đồng tâm cân đối với 12 huy hiệu chữ đứng (không còn hàng nút chữ nhật thừa), chữ kim loại `.gold-text` ánh đồng/vàng sáng rõ trên nền mực huyền `#0E0C0A`, cung Mặt Trời Bézier mượt, 12 thẻ con giáp 3D ngay ngắn `6×2` (nhãn `Năm 2026` nền `--c-life-bg` chữ `--c-life-fg` rõ trên cả 3 theme), toàn bộ khối `vtc-reveal` hiện đủ không kẹt mờ.
+- **Trang Tử Vi `1440` & `390` (`alt_*_tu_vi_full.png`):** Tuần (vàng đồng) ở cạnh ngang giữa Huynh Đệ – Mệnh và Triệt (đỏ son) ở cạnh dọc Ngọ – Mùi chỉ hiện 1 thẻ duy nhất cắt đường kẻ lưới, chính tinh 5 màu Ngũ hành + dải chú giải gọn ở chân lá số, Tầng 2–4 xếp dọc rộng `1240px`, di động `390px` giữ nguyên 4×4 HTML `<button>` sát 2 mép không cắt chữ, nút `↑ Về lá số` gọn gàng không đè chữ.
+- **Bát Tự `1440` & `390` (`alt_*_bat_tu.png`):** 4 Trụ lớn dàn ngang với dây ngoặc `Giáp xung hai Canh`, huy hiệu `Nhật chủ` nổi bật trên Trụ Ngày, di động `390px` vừa khung `0` tràn ngang.
+- **Công cụ Mức 3 & Trang nhập (`alt_1440_sang_{lap_la_so,lich_ngay,xem_tuoi}.png`):** 3 `<select>` lịch Việt Nam sạch lỗi locale, form 3 bước `壹 貳 參` viền góc chữ L thanh thoát, Xem tuổi nhanh cân đối.
+
+## 5. Chưa xong & giới hạn kỹ thuật Vòng 2
+
+- **Giới hạn chụp `fullPage` ở `390px` DPR 3:** trong `alt_390_sang_trang_chu_full.png`, `alt_390_toi_trang_chu_full.png`, `alt_390_sang_tu_vi_full.png`, `alt_390_toi_tu_vi_full.png`, phần đáy cùng của trang rất dài bị cắt trắng/chặn bởi giới hạn bề mặt tối đa `16.384 px` của Chromium khi ghép `fullPage` với `deviceScaleFactor: 3` (trên trình duyệt thật cuộn bình thường vẫn hiển thị hết 100%, đã xác minh `scrollWidth <= clientWidth` và `0` lỗi).
+- **Minh họa bàn 4×4 trang chủ (`MinhHoa4x4`):** ở ô nhỏ trên desktop (`1440px`), chữ tên cung và sao một số ô hơi sát nhau vì là minh họa tĩnh thu nhỏ; lá số thật `/ho-so/.../tu-vi` hoàn toàn sạch `0` đè chữ trên `7` lá số × `5` khổ × `3` theme.
+- **Vận hành & thực tế:** chưa kiểm tra bằng tay trên phần cứng iPhone Safari thật, trình duyệt trong app Zalo/Messenger và trình đọc màn hình NVDA/VoiceOver; `Hỏi AI` và luận Đại hạn/Lưu niên Tử Vi vẫn giữ ở phạm vi sau Mức 3 (`v1.1`).
+
+## 6. Cần người dùng quyết Vòng 2
+
+1. **Nghiệm thu thị giác & hợp nhất nhánh:** xác nhận bộ ảnh `docs/thiet_ke/alt_thien_ban_anh/` đã đạt kỳ vọng thẩm mỹ của Vòng 2 để quyết định có hợp nhất `alt-thien-ban` vào `main` làm giao diện chính thức của **Vấn Thiên Các** hay chưa.
+2. **Đẩy nhánh lên GitHub:** mọi thay đổi Vòng 2 đã hoàn tất kiểm thử và chuẩn bị commit cục bộ tại nhánh `alt-thien-ban` (chưa push); chờ lệnh đẩy lên `origin/alt-thien-ban`.
+
+---
+
+# Phần I · Vòng 1 — Khung Mức 3 ban đầu (lưu trữ đối chiếu)
+
 > **Ngày hoàn tất:** 04/12/2026 (giờ Việt Nam `+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
 > **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
 

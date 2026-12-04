@@ -1,33 +1,49 @@
 "use client";
-/* Trang kết quả Tử Vi: chuyển từ PA4 sang React, gắn bộ luận nền 12 cung (WP7) và căn cứ sách gốc.
-   Tương tác một chiều: bấm cung thì phần luận đổi theo. Esc gỡ từng lớp. Điện thoại: ba tab, tấm chi tiết cung, lá số phóng to. */
+/* Trang kết quả Tử Vi Vòng 2: Bố cục cuộn dọc rộng 1240px gồm 4 tầng rõ rệt (thoát hoàn toàn PA4 / Ouranic):
+   - Tầng 1: Lá số 4×4 đầy đủ 12 cung, Tuần/Triệt 1 thẻ cắt đường giáp ranh, 5 màu Ngũ hành + chú giải, nút Phóng to 2× & Tải ảnh.
+   - Tầng 2: Hộp xem nhanh cung đang chọn (0.9fr / 1.5fr), 3 nút nhảy Tam hợp/Xung chiếu, nút "Đọc bài luận cung này ↓".
+   - Tầng 3: Dải 12 Đại hạn ngang + 3 thẻ tóm tắt vận + 4 ô Tứ Hóa + Lưu niên / Lưu nguyệt.
+   - Tầng 4: Bài luận nền 13 chương WP7 kiểu thư tịch + mục lục 6+7 + "↑ Về lá số" gọn đầu khối + ngăn Hỏi AI thu gọn cuối trang. */
 import { KET_QUA as Q, TU_VI as C, TEN_TRANG } from "@/chu/vi";
 import GhiChuUngDung from "@/components/khung/GhiChuUngDung";
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { ChanTrang } from "@/components/khung/ThanhDau";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import HoiAI from "@/components/khung/HoiAI";
 import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
-import { DS, datHash, docHash, duongDanSua, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
+import { DS, datHash, docHash, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
 import { namXemTuVi } from "@/lib/nam-xem";
 import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import { chuanBiIn, docAnTen, ghiAnTen, giuIn, sinhIn, tenIn } from "@/lib/in";
 import { luanTuViNen, type BaiLuanNen } from "@/lib/luan/tu-vi";
 import { tuLaSoSangDacTrung } from "@/lib/luan/tu-vi/dac-trung";
 import { taiGoiTuVi, type GoiTuVi } from "@/lib/luan/tu-vi/tai-goi";
-import { CUNG, giaiThich, lap, mod, namTrongDaiHan, thangTrongNam, van as tinhVan, vanMacDinh, type LaSo as TLaSo, type VanChon } from "@/lib/tuvi/core";
+import { CAN, CHI, CUNG, HOA_CLS, giaiThich, lap, mod, namTrongDaiHan, quanHe, thangTrongNam, van as tinhVan, vanMacDinh, type Hoa, type LaSo as TLaSo, type VanChon } from "@/lib/tuvi/core";
 import { TABS, tabOf } from "@/lib/tuvi/luan";
-import { W0, vuaODo, veLai as veLaiHinh } from "@/lib/tuvi/hinh";
-import LaSo, { Cell } from "./LaSo";
+import { W0, veLai as veLaiHinh } from "@/lib/tuvi/hinh";
+import LaSo from "./LaSo";
 import { BaiLuan, type TrangThaiLuan } from "./phan-tich";
 
-const MON_TRANG = "tu-vi";
 const IN_W = 680;
+const HANH_CHU_GIAI = [
+  { h: "moc", ten: "Mộc" },
+  { h: "hoa", ten: "Hỏa" },
+  { h: "tho", ten: "Thổ" },
+  { h: "kim", ten: "Kim" },
+  { h: "thuy", ten: "Thủy" },
+] as const;
+
+const HOA_LIST: { loai: Hoa; label: string }[] = [
+  { loai: "Lộc", label: "Hóa Lộc" },
+  { loai: "Quyền", label: "Hóa Quyền" },
+  { loai: "Khoa", label: "Hóa Khoa" },
+  { loai: "Kỵ", label: "Hóa Kỵ" },
+];
+
 const ICO = {
-  mo: <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
-  thu: <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 6.5h-4v-4M9.5 6.5L14 2M2.5 9.5h4v4M6.5 9.5L2 14" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
   tai: <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5L8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
 };
-const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:760px)").matches;
+const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:767px)").matches;
 const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export default function TrangTuVi({ hs }: { hs: HoSo }) {
@@ -39,14 +55,12 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
     return { tang: tg, d: soTrongKhoang(q.get("dh"), 0, m.decades.length - 1) ?? g.d, y: soTrongKhoang(q.get("ln"), 1900, 2200) ?? g.y, mo: soTrongKhoang(q.get("lt"), 1, 12) ?? 1 };
   });
   const [tab, setTab] = useState(() => { const c = docHash().get("c"); return c && TABS.some((x) => x[0] === c) ? c : "tong"; });
-  const [tabL, setTabL] = useState(tab);
   const [an, setAn] = useState<Set<string>>(new Set());
-  const [moRong, setMoRong] = useState(false);
   const [mtab, setMtab] = useState<MTab>("luan");
-  const [sheet, setSheet] = useState(false);
   const [zoom, setZoom] = useState(false);
   const [taiMo, setTaiMo] = useState(false);
   const [anNgay, setAnNgay] = useState(false);
+  const [aiMo, setAiMo] = useState(false);
   const [xuat, setXuat] = useState<null | "png" | "in">(null);
   const [anTen, setAnTen] = useState(docAnTen);
   const [hep, setHep] = useState(false);
@@ -58,15 +72,8 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   useEffect(() => {
     let huy = false;
     taiGoiTuVi()
-      .then((g) => {
-        if (huy) return;
-        setGoi(g);
-        setTrangThaiLuan("xong");
-      })
-      .catch(() => {
-        if (huy) return;
-        setTrangThaiLuan("loi");
-      });
+      .then((g) => { if (!huy) { setGoi(g); setTrangThaiLuan("xong"); } })
+      .catch(() => { if (!huy) setTrangThaiLuan("loi"); });
     return () => { huy = true; };
   }, [lanTaiGoi]);
 
@@ -81,34 +88,59 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   }, [m, goi]);
 
   const van = useMemo(() => tinhVan(m, vc), [m, vc]);
-  const rc = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null), moB = useRef<HTMLButtonElement>(null);
+  const rc = useRef<HTMLElement>(null), lcol = useRef<HTMLElement>(null), xemRef = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null);
+
   useEffect(() => { DS.them(hs); }, [hs]);
   useEffect(() => {
     const hasVan = vc.tang !== "goc";
-    datHash({ c: tabL === "tong" ? null : tabL, cung: sel, tg: hasVan ? vc.tang : null, dh: hasVan ? vc.d : null, ln: vc.tang === "nien" || vc.tang === "nguyet" ? vc.y : null, lt: vc.tang === "nguyet" ? vc.mo : null });
-  }, [tabL, sel, vc]);
+    datHash({ c: tab === "tong" ? null : tab, cung: sel, tg: hasVan ? vc.tang : null, dh: hasVan ? vc.d : null, ln: vc.tang === "nien" || vc.tang === "nguyet" ? vc.y : null, lt: vc.tang === "nguyet" ? vc.mo : null });
+  }, [tab, sel, vc]);
   useEffect(() => { if (!hs.nx) datHash({ nx: m.viewYear }); }, [hs.nx, m.viewYear]);
   useEffect(() => {
     document.title = `${tieuDeHoSo(hs)} · Tử Vi`;
-    const mq = matchMedia("(max-width:760px)"); const f = () => { setHep(mq.matches); if (!mq.matches) { setSheet(false); setZoom(false); } }; f();
-    mq.addEventListener("change", f); return () => mq.removeEventListener("change", f);
+    const mq = matchMedia("(max-width:767px)");
+    const f = () => { setHep(mq.matches); if (!mq.matches) setZoom(false); };
+    f();
+    mq.addEventListener("change", f);
+    return () => mq.removeEventListener("change", f);
   }, [hs]);
 
-  const chonTab = useCallback((t: string) => { setTab(t); if (t !== "ai") setTabL(t); }, []);
-  const select = useCallback((i: number | null) => {
+  const cuonSmooth = useCallback((el: HTMLElement | null) => {
+    if (!el) return;
+    el.scrollIntoView({ behavior: reduce() ? "auto" : "smooth", block: "start" });
+  }, []);
+
+  const select = useCallback((i: number | null, tuZoom = false) => {
     setSel(i);
-    setSheet(i != null && laMobile() && !document.getElementById("zoom"));
-    if (i != null) { const t = tabOf(m.palaces[i].name); setTab((cu) => (laMobile() && cu === "ai" ? cu : t)); if (!(laMobile() && tab === "ai")) setTabL(t); }
-    if (i != null && !laMobile() && matchMedia("(max-width:1100px)").matches) rc.current?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth" });
-  }, [m, tab]);
+    if (i != null) {
+      setTab(tabOf(m.palaces[i].name));
+      if (!tuZoom && laMobile() && !document.getElementById("zoom")) {
+        requestAnimationFrame(() => requestAnimationFrame(() => cuonSmooth(xemRef.current)));
+      }
+    }
+  }, [m, cuonSmooth]);
+
   useEffect(() => {
     const w = window as unknown as { __hhTuVi?: unknown };
-    w.__hhTuVi = { m, sel, select, veLai: () => { const fr = document.getElementById("fr"), ch = document.getElementById("ch"); if (fr && ch) veLaiHinh(fr, ch, m, sel, true); } };
+    w.__hhTuVi = {
+      m,
+      sel,
+      select: (i: number | null) => select(i, true),
+      veLai: () => {
+        const fr = document.getElementById("fr"), ch = document.getElementById("ch");
+        if (fr && ch) veLaiHinh(fr, ch, m, sel, true);
+      },
+    };
   }, [m, sel, select]);
+
   const datMTab = (t: MTab) => {
-    setMtab(t); if (t !== "laso") setSheet(false);
-    if (t === "ai") setTab("ai"); else if (t === "luan" && tab === "ai") setTab(tabL || "tong");
-    window.scrollTo(0, 0);
+    setMtab(t);
+    if (t === "laso") cuonSmooth(lcol.current);
+    else if (t === "luan") cuonSmooth(rc.current);
+    else {
+      setAiMo(true);
+      requestAnimationFrame(() => cuonSmooth(document.getElementById("hoi-ai")));
+    }
   };
 
   useEffect(() => {
@@ -116,205 +148,472 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
       if (e.key !== "Escape" || (e.target as Element).closest("input,textarea,select,.thm-m")) return;
       if (taiMo) { e.preventDefault(); setTaiMo(false); taiB.current?.focus(); return; }
       if (zoom) { e.preventDefault(); setZoom(false); return; }
-      if (sheet) { e.preventDefault(); select(null); return; }
-      if (moRong) { e.preventDefault(); setMoRong(false); requestAnimationFrame(() => moB.current?.focus()); return; }
       if (sel != null) select(null);
     };
-    document.addEventListener("keydown", f); return () => document.removeEventListener("keydown", f);
-  }, [taiMo, zoom, sheet, moRong, sel, select]);
+    document.addEventListener("keydown", f);
+    return () => document.removeEventListener("keydown", f);
+  }, [taiMo, zoom, sel, select]);
+
   useEffect(() => {
     if (!taiMo) return;
     (document.querySelector(".tai-m [data-tai]") as HTMLElement | null)?.focus();
     const f = (e: MouseEvent) => { if (!(e.target as Element).closest(".tai")) setTaiMo(false); };
-    document.addEventListener("click", f); return () => document.removeEventListener("click", f);
+    document.addEventListener("click", f);
+    return () => document.removeEventListener("click", f);
   }, [taiMo]);
 
   const decade = m.decades[vc.d];
-  const T: [string, string][] = [["goc", Q.banMenh], ["dai", C.daiHan(decade.fromAge, decade.toAge)], ["nien", C.luuNien(vc.y)], ["nguyet", C.luuNguyet(vc.tang === "nguyet" ? vc.mo : undefined)]];
+  const T: [string, string][] = [
+    ["goc", Q.banMenh],
+    ["dai", C.daiHan(decade.fromAge, decade.toAge)],
+    ["nien", C.luuNien(vc.y)],
+    ["nguyet", C.luuNguyet(vc.tang === "nguyet" ? vc.mo : undefined)],
+  ];
   const tang = (cls: string, id: string) => (
     <div className={cls} id={id} role="group" aria-label={Q.tangThoiGian}>
-      {T.map(([k, t]) => <button key={k} type="button" aria-pressed={vc.tang === k}
-        onClick={() => setVc({ ...vc, tang: k as VanChon["tang"] })}>{t}</button>)}
+      {T.map(([k, t]) => (
+        <button key={k} type="button" aria-pressed={vc.tang === k} onClick={() => setVc({ ...vc, tang: k as VanChon["tang"] })}>
+          {t}
+        </button>
+      ))}
     </div>
   );
+
   const on = vc.tang !== "goc";
   const ys = namTrongDaiHan(m, vc.d);
-  const ai = tab === "ai";
-
   const tenFile = () => { const [y, mo, d] = m.date.split("-"); return `la-so-${d}-${mo}-${y}`; };
+
+  // Cung hiển thị ở Tầng 2 (Hộp xem nhanh): cung đang chọn hoặc mặc định cung Mệnh
+  const cungXem = m.palaces[sel ?? m.life];
+  const qhXem = useMemo(() => quanHe(cungXem.i), [cungXem.i]);
+  const gtXem = useMemo(() => giaiThich(m, cungXem.i), [m, cungXem.i]);
+  const namCanChiXem = `${CAN[(((vc.y - 4) % 10) + 10) % 10]} ${CHI[mod(vc.y - 4)]}`;
+  const cungTieuHanNam = m.decades[vc.d]?.palace || m.palaces[m.life].name;
+  const cungLuuNien = m.palaces.find((p) => m.tieuHan[p.i] === namCanChiXem.split(" ")[1]);
+
+  // 4 sao Hóa nguyên cục của lá số
+  const tuHoaGoc = useMemo(() => {
+    const out: Record<Hoa, { sao: string; cung: string } | null> = { Lộc: null, Quyền: null, Khoa: null, Kỵ: null };
+    for (const p of m.palaces) {
+      for (const s of [...p.major, ...p.good, ...p.bad, ...p.misc]) {
+        if (s.hoa && !out[s.hoa]) out[s.hoa] = { sao: s.name, cung: p.name };
+      }
+    }
+    return out;
+  }, [m]);
+
+  const hanhDongTai = (
+    <div className="tai">
+      <button
+        ref={taiB}
+        type="button"
+        id="taiB"
+        className="tai-b"
+        aria-haspopup="menu"
+        aria-expanded={taiMo}
+        title={Q.taiVe}
+        aria-label={Q.taiVe}
+        onClick={(e) => { e.stopPropagation(); setTaiMo(!taiMo); }}
+      >
+        {ICO.tai}
+        <span>{Q.taiVe}</span>
+      </button>
+      <div
+        className="tai-m"
+        role="menu"
+        aria-label={Q.taiVe}
+        hidden={!taiMo}
+        onKeyDown={(e) => {
+          const it = [...e.currentTarget.querySelectorAll<HTMLElement>("[data-tai]")], k = it.indexOf(document.activeElement as HTMLElement);
+          if (e.key === "ArrowDown") { e.preventDefault(); it[(k + 1) % it.length].focus(); }
+          if (e.key === "ArrowUp") { e.preventDefault(); it[(k + it.length - 1) % it.length].focus(); }
+        }}
+      >
+        <button type="button" role="menuitem" data-tai="png" onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhLaSo}</button>
+        <button type="button" role="menuitem" data-tai="in" onClick={() => { setTaiMo(false); setXuat("in"); }}>{Q.inBai}</button>
+        {tenIn(hs, false) ? (
+          <button type="button" role="menuitemcheckbox" aria-checked={anTen} data-tai="an" className="tai-an" onClick={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}>
+            <span aria-hidden="true">{anTen ? "✓" : ""}</span>{Q.anTen}
+          </button>
+        ) : null}
+        <GhiChuUngDung />
+      </div>
+    </div>
+  );
+
   return (
-    <>
-      <ThanhKetQua hs={hs} mon="tu-vi" mtab={mtab} onMTab={datMTab} tang={tang("tl", "tl")} />
-      <div className={`sp${moRong ? " is-mo" : ""}`} data-mtab={mtab}>
-        <aside className="lcol" id="lcol" aria-label={Q.laSo}>
-          {tang("tl tl2", "tl2")}
-          <div className="mact">
-            <button type="button" id="zoomB" onClick={() => setZoom(true)}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>{Q.phongTo}</button>
-            <button type="button" id="taiM" onClick={() => setXuat("png")}>{ICO.tai}{Q.taiLaSo}</button>
+    <div className="alt-page">
+      <ThanhKetQua hs={hs} mon="tu-vi" mtab={mtab} onMTab={datMTab} tang={tang("tl", "tl")} hanhDong={hanhDongTai} />
+
+      <div className="tv-doc alt-in">
+        {/* TẦNG 1: LÁ SỐ 4×4 RỘNG 1240PX */}
+        <section className="lcol tv-tang1" id="lcol" ref={lcol} aria-label={Q.laSo}>
+          <div className={anNgay ? "an-ngay" : undefined}>
+            <LaSo m={m} van={van} sel={sel} an={[...an].join(" ")} onSelect={(i) => select(i, false)} id="ch" frId="fr" dungId={JSON.stringify(vc)} />
           </div>
-          <GhiChuUngDung />
-          <ChumMo onMo={() => setZoom(true)}>
-            <div className={anNgay ? "an-ngay" : undefined}>
-              <LaSo m={m} van={van} sel={sel} an={[...an].join(" ")} onSelect={select} id="ch" frId="fr" dungId={JSON.stringify(vc)} />
+
+          <div className="tv-duoi-ls">
+            <div className="tv-hanh-cg" aria-label="Chú giải 5 màu Ngũ hành của sao">
+              <span className="tv-hanh-lbl">Ngũ hành sao:</span>
+              {HANH_CHU_GIAI.map((h) => (
+                <span key={h.h} className="tv-hanh-muc" data-h={h.h}>
+                  <i aria-hidden="true" />{h.ten}
+                </span>
+              ))}
             </div>
-          </ChumMo>
-          <p className="m-goi">{C.chamCung}</p>
-          <div id="vcs">
-            <div className="vc vc-dai"><div className="vc-h"><b>{C.daiHanTen}</b>{C.daiHanGhi}</div><div className="cards">
-              {m.decades.map((d, k) => <button key={k} type="button" className={k === m.curDecade ? "now" : ""} aria-pressed={on && vc.d === k} onClick={() => setVc({ ...vc, tang: "dai", d: k, y: m.decades[k].fromYear })}><i>{C.tuoi(`${d.fromAge}–${d.toAge}`)}</i><b>{m.palaces[d.palaceIndex].cc}</b><span>{d.palace}</span></button>)}
-            </div></div>
-            <div className="vc vc-nien"><div className="vc-h"><b>{C.luuNienTen}</b>{C.luuNienGhi}</div><div className="cards">
-              {ys.map((o) => <button key={o.y} type="button" className={o.y === m.viewYear ? "now" : ""} aria-pressed={(vc.tang === "nien" || vc.tang === "nguyet") && vc.y === o.y} onClick={() => setVc({ ...vc, tang: "nien", y: o.y })}><i>{C.tuoi(o.tuoi)}</i><b>{o.y}</b><span>{o.cc}</span></button>)}
-            </div></div>
-            {vc.tang === "nien" || vc.tang === "nguyet" ? (
-              <div className="vc vc-ng"><div className="vc-h"><b>{C.luuNguyetTen}</b>{C.luuNguyetGhi(vc.y)}</div><div className="cards">
-                {thangTrongNam(m, vc.y).map((o) => <button key={o.mo} type="button" aria-pressed={vc.tang === "nguyet" && vc.mo === o.mo} onClick={() => setVc({ ...vc, tang: "nguyet", mo: o.mo })}><i>{C.thangSo(o.mo)}</i><b>{o.cung}</b><span>{m.palaces[o.i].chi}</span></button>)}
-              </div></div>
-            ) : null}
-          </div>
-          <div className="lay" id="lay"><span>{C.bamCung}</span></div>
-          <div className="lay" id="lay2" role="group" aria-label={C.lopSao}>
-            {([["chinh", "l1", C.chinhTinh], ["phu", "l2", C.phuTinh], ["tap", "", C.tapDieu]] as const).map(([k, cls, t]) => (
-              <button key={k} type="button" className={cls || undefined} data-an={k} aria-pressed={!an.has(k)} onClick={() => { const n = new Set(an); if (n.has(k)) n.delete(k); else n.add(k); setAn(n); }}>{t}</button>
-            ))}
-          </div>
-          <div className="acts"><a href={duongDanSua(hs, MON_TRANG)}>{Q.suaNgay}</a><button type="button" aria-pressed={anNgay} onClick={() => setAnNgay(!anNgay)}>{anNgay ? C.hienNgay : C.anNgay}</button><a href="/lap-la-so">{Q.lapMoi}</a></div>
-          <p className="pb pb-khay">{DONG_PHIEN_BAN}</p>
-        </aside>
-        <main className="rcol" id="rc" ref={rc}>
-          <div className="rhead">
-            <div className="big" role="group" aria-label={Q.khungPhai}>
-              <button type="button" aria-pressed={!ai} onClick={() => setTab(sel != null ? tabOf(m.palaces[sel].name) : tabL || "tong")}>{Q.phanTich}</button>
-              <button type="button" aria-pressed={ai} onClick={() => setTab("ai")}>{Q.hoiAI}</button>
-            </div>
-            <div className="ic">
-              <button ref={moB} type="button" id="moB" aria-pressed={moRong} title={moRong ? Q.thuVeEsc : Q.moRong} aria-label={moRong ? Q.thuVe : Q.moRong} onClick={() => setMoRong(!moRong)}>{moRong ? ICO.thu : ICO.mo}</button>
-              <div className="tai">
-                <button ref={taiB} type="button" id="taiB" aria-haspopup="menu" aria-expanded={taiMo} title={Q.taiVe} aria-label={Q.taiVe} onClick={(e) => { e.stopPropagation(); setTaiMo(!taiMo); }}>{ICO.tai}</button>
-                <div className="tai-m" role="menu" aria-label={Q.taiVe} hidden={!taiMo} onKeyDown={(e) => {
-                  const it = [...e.currentTarget.querySelectorAll<HTMLElement>("[data-tai]")], k = it.indexOf(document.activeElement as HTMLElement);
-                  if (e.key === "ArrowDown") { e.preventDefault(); it[(k + 1) % it.length].focus(); } if (e.key === "ArrowUp") { e.preventDefault(); it[(k + it.length - 1) % it.length].focus(); }
-                }}>
-                  <button type="button" role="menuitem" data-tai="png" onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhLaSo}</button>
-                  <button type="button" role="menuitem" data-tai="in" onClick={() => { setTaiMo(false); setXuat("in"); }}>{Q.inBai}</button>
-                  {tenIn(hs, false) ? <button type="button" role="menuitemcheckbox" aria-checked={anTen} data-tai="an" className="tai-an" onClick={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}><span aria-hidden="true">{anTen ? "✓" : ""}</span>{Q.anTen}</button> : null}
-                  <GhiChuUngDung /></div>
+
+            <div className="tv-ls-tools">
+              <div className="lay" id="lay2" role="group" aria-label={C.lopSao}>
+                {([["chinh", C.chinhTinh], ["phu", C.phuTinh], ["tap", C.tapDieu]] as const).map(([k, t]) => (
+                  <button key={k} type="button" data-an={k} aria-pressed={!an.has(k)} onClick={() => { const n = new Set(an); if (n.has(k)) n.delete(k); else n.add(k); setAn(n); }}>
+                    {t}
+                  </button>
+                ))}
+              </div>
+              <div className="tv-ls-act">
+                <button type="button" id="zoomB" className="tv-pill-btn" onClick={() => setZoom(true)}>
+                  <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
+                  Phóng to 2×
+                </button>
+                <button type="button" id="taiM" className="tv-pill-btn tv-pill-pri" onClick={() => setXuat("png")}>
+                  {ICO.tai}
+                  Tải ảnh lá số
+                </button>
+                <button type="button" className="tv-pill-btn" aria-pressed={anNgay} onClick={() => setAnNgay(!anNgay)}>
+                  {anNgay ? C.hienNgay : C.anNgay}
+                </button>
               </div>
             </div>
+            <GhiChuUngDung />
           </div>
-          {ai ? null : <div className="tabs tabs-2h tabs-tv" role="tablist" aria-label={C.chuDe}>{TABS.map(([k, t, cung]) => <button key={k} type="button" role="tab" data-tab={k} data-sub={cung} aria-selected={tab === k} title={C.cung(cung)} onClick={() => chonTab(k)}>{t}</button>)}</div>}
-          {ai ? <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} />
-            : <BaiLuan m={m} tab={tab} sel={sel} hep={hep} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onChonTab={chonTab} />}
+        </section>
+
+        {/* TẦNG 2: HỘP XEM NHANH CUNG ĐANG CHỌN (0.9fr / 1.5fr) */}
+        <section className="tv-xem khung-kep" id="tv-xem" ref={xemRef} aria-live="polite" aria-label="Xem nhanh cung đang chọn">
+          <div className="tv-xem-l">
+            <span className="alt-eyebrow">{sel == null ? "CUNG MỆNH MẶC ĐỊNH" : "CUNG ĐANG CHỌN"}</span>
+            <h2>
+              Cung {cungXem.name}
+              {cungXem.life ? <span className="tv-xem-seal han" lang="zh" aria-hidden="true">命</span> : null}
+              {cungXem.body ? <span className="tv-xem-seal is-than han" lang="zh" aria-hidden="true">身</span> : null}
+            </h2>
+            <p className="tv-xem-mo">{C.cungNoiVe(cungXem.name, CUNG[cungXem.name])}</p>
+            <dl className="tv-xem-kv">
+              <div><dt>Can Chi</dt><dd>{cungXem.cc} ({cungXem.chi})</dd></div>
+              {cungXem.dh ? <div><dt>Đại hạn</dt><dd>{cungXem.dh.from}–{cungXem.dh.to} tuổi</dd></div> : null}
+              {cungXem.tuan || cungXem.triet ? (
+                <div><dt>Không vong</dt><dd>{[cungXem.tuan ? "Tuần" : "", cungXem.triet ? "Triệt" : ""].filter(Boolean).join(" & ")}</dd></div>
+              ) : null}
+            </dl>
+          </div>
+
+          <div className="tv-xem-r">
+            <div className="tv-xem-sao-nhom">
+              <b>Chính tinh:</b>{" "}
+              {cungXem.major.length ? (
+                cungXem.major.map((s) => `${s.name}${s.br ? ` (${s.br})` : ""}${s.hoa ? ` · Hóa ${s.hoa}` : ""}`).join(", ")
+              ) : (
+                <span>Vô chính diệu (mượn {gtXem.muon.map((s) => s.name).join(", ") || "chưa rõ"})</span>
+              )}
+            </div>
+
+            <div className="tv-xem-chips">
+              {cungXem.good.map((s) => (
+                <span key={s.name} className="tv-xem-chip is-cat">{s.name}{s.hoa ? ` · ${s.hoa}` : ""}</span>
+              ))}
+              {cungXem.bad.map((s) => (
+                <span key={s.name} className="tv-xem-chip is-sat">{s.name}{s.hoa ? ` · ${s.hoa}` : ""}</span>
+              ))}
+            </div>
+
+            <div className="tv-xem-nhay">
+              <span>Tam phương tứ chính:</span>
+              <button type="button" onClick={() => select(qhXem.xung, true)}>
+                Xung chiếu: {m.palaces[qhXem.xung].name}
+              </button>
+              <button type="button" onClick={() => select(qhXem.tamHop[0], true)}>
+                Tam hợp: {m.palaces[qhXem.tamHop[0]].name}
+              </button>
+              <button type="button" onClick={() => select(qhXem.tamHop[1], true)}>
+                Tam hợp: {m.palaces[qhXem.tamHop[1]].name}
+              </button>
+            </div>
+
+            <div className="tv-xem-foot">
+              <button
+                type="button"
+                className="alt-btn-pri alt-cta-shimmer"
+                onClick={() => {
+                  setTab(tabOf(cungXem.name));
+                  cuonSmooth(rc.current);
+                }}
+              >
+                Đọc bài luận cung này ↓
+              </button>
+              <button type="button" className="tv-ve-laso" onClick={() => cuonSmooth(lcol.current)}>
+                ↑ Về lá số
+              </button>
+            </div>
+          </div>
+        </section>
+
+        {/* TẦNG 3: 12 ĐẠI HẠN NGANG + 3 THẺ TÓM TẮT + 4 Ô TỨ HÓA + LƯU NIÊN / LƯU NGUYỆT */}
+        <section className="tv-tang3" id="vcs" aria-label="Đại hạn, Lưu niên và Tứ Hóa">
+          <div className="vc vc-dai khung-kep">
+            <div className="vc-h">
+              <b>{C.daiHanTen} (12 cung)</b>
+              <span>{C.daiHanGhi}</span>
+            </div>
+            <div className="cards tv-dai-12">
+              {m.decades.map((d, k) => (
+                <button
+                  key={k}
+                  type="button"
+                  className={k === m.curDecade ? "now" : ""}
+                  aria-pressed={on && vc.d === k}
+                  onClick={() => setVc({ ...vc, tang: "dai", d: k, y: m.decades[k].fromYear })}
+                >
+                  <i>{d.fromAge}–{d.toAge}</i>
+                  <b>{m.palaces[d.palaceIndex].cc}</b>
+                  <span>{d.palace}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="tv-van-3">
+            <article className="tv-van-card khung-kep">
+              <span className="alt-eyebrow">ĐẠI HẠN ĐANG CHỌN</span>
+              <strong>{decade.fromAge}–{decade.toAge} tuổi</strong>
+              <p>An tại cung <b>{decade.palace}</b> ({decade.fromYear}–{decade.toYear}).</p>
+            </article>
+            <article className="tv-van-card khung-kep">
+              <span className="alt-eyebrow">TIỂU HẠN / LƯU NIÊN</span>
+              <strong>Năm {vc.y} · {namCanChiXem}</strong>
+              <p>Đại hạn <b>{cungTieuHanNam}</b>{cungLuuNien ? ` · Tiểu hạn tại cung ${cungLuuNien.name}` : ""}.</p>
+            </article>
+            <article className="tv-van-card khung-kep">
+              <span className="alt-eyebrow">TUỔI MỤ XEM HẠN</span>
+              <strong>{vc.y - m.lunar.year + 1} tuổi</strong>
+              <p>Lịch âm {m.lunar.day}/{m.lunar.month} năm {m.namCC}, {m.cuc}.</p>
+            </article>
+          </div>
+
+          <div className="tv-tuhoa-4" aria-label="Tứ Hóa nguyên cục">
+            {HOA_LIST.map(({ loai, label }) => {
+              const tt = tuHoaGoc[loai];
+              return (
+                <div key={loai} className={`tv-th-box is-${HOA_CLS[loai]}`}>
+                  <span className={`hoa hoa-${HOA_CLS[loai]}`}>{label}</span>
+                  <b>{tt ? tt.sao : "—"}</b>
+                  <small>{tt ? `Tại cung ${tt.cung}` : "Chưa an"}</small>
+                </div>
+              );
+            })}
+          </div>
+
+          <div className="vc vc-nien khung-kep">
+            <div className="vc-h"><b>{C.luuNienTen}</b><span>{C.luuNienGhi}</span></div>
+            <div className="cards tv-nien-10">
+              {ys.map((o) => (
+                <button key={o.y} type="button" className={o.y === m.viewYear ? "now" : ""} aria-pressed={(vc.tang === "nien" || vc.tang === "nguyet") && vc.y === o.y} onClick={() => setVc({ ...vc, tang: "nien", y: o.y })}>
+                  <i>{C.tuoi(o.tuoi)}</i>
+                  <b>{o.y}</b>
+                  <span>{o.cc}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {vc.tang === "nien" || vc.tang === "nguyet" ? (
+            <div className="vc vc-ng khung-kep">
+              <div className="vc-h"><b>{C.luuNguyetTen}</b><span>{C.luuNguyetGhi(vc.y)}</span></div>
+              <div className="cards tv-ng-12">
+                {thangTrongNam(m, vc.y).map((o) => (
+                  <button key={o.mo} type="button" aria-pressed={vc.tang === "nguyet" && vc.mo === o.mo} onClick={() => setVc({ ...vc, tang: "nguyet", mo: o.mo })}>
+                    <i>{C.thangSo(o.mo)}</i>
+                    <b>{o.cung}</b>
+                    <span>{m.palaces[o.i].chi}</span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          ) : null}
+        </section>
+
+        {/* TẦNG 4: BÀI LUẬN NỀN 13 CHƯƠNG KIỂU THƯ TỊCH */}
+        <main className="rcol tv-tang4" id="rc" ref={rc}>
+          <div className="tv-luan-top">
+            <div>
+              <span className="alt-eyebrow">LUẬN GIẢI NGUYÊN CỤC · 13 CHƯƠNG</span>
+              <h2 className="tv-luan-head">Bài luận theo sách <em>Nam phái</em></h2>
+            </div>
+            <button type="button" className="tv-ve-laso" onClick={() => cuonSmooth(lcol.current)}>
+              ↑ Về lá số
+            </button>
+          </div>
+
+          <div className="tabs tabs-2h tabs-tv" role="tablist" aria-label={C.chuDe}>
+            {TABS.map(([k, t, cung]) => (
+              <button key={k} type="button" role="tab" data-tab={k} data-sub={cung} aria-selected={tab === k} title={C.cung(cung)} onClick={() => setTab(k)}>
+                {t}
+              </button>
+            ))}
+          </div>
+
+          <div className="tv-luan-than">
+            <BaiLuan m={m} tab={tab} sel={sel} hep={hep} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onChonTab={(t) => setTab(t)} />
+          </div>
+
+          {/* Ngăn Hỏi AI gọn riêng ở cuối phần luận (bỏ khung pill Ouranic ở đầu trang) */}
+          <details className="tv-ai-drawer" id="hoi-ai" open={aiMo} onToggle={(e) => setAiMo(e.currentTarget.open)}>
+            <summary id="hoiAiB">
+              <b>Hỏi thêm về lá số này</b>
+              <span>{aiMo ? "Thu gọn" : "Mở ngăn hỏi đáp"}</span>
+            </summary>
+            <div className="tv-ai-in">
+              <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} />
+            </div>
+          </details>
+
+          <p className="pb pb-khay">{DONG_PHIEN_BAN}</p>
         </main>
       </div>
-      <TamChiTiet m={m} sel={sheet ? sel : null} van={van} onDong={() => select(null)} onDoc={() => { setSheet(false); datMTab("luan"); }} />
-      {zoom ? <LopPhong m={m} van={van} sel={sel} an={[...an].join(" ")} onSelect={select} onDong={() => { setZoom(false); requestAnimationFrame(() => document.getElementById("zoomB")?.focus()); }} /> : null}
-      {xuat ? <Xuat kieu={xuat} m={m} van={van} hs={hs} anTen={anTen} tenFile={tenFile()} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onXong={() => setXuat(null)} /> : null}
-    </>
-  );
-}
 
-/** Chụm hai ngón trên lá số thì mở lá số phóng to. */
-function ChumMo({ onMo, children }: { onMo: () => void; children: React.ReactNode }) {
-  const pts = useRef(new Set<number>());
-  return (
-    <div onPointerDown={(e) => { if (e.pointerType !== "touch") return; pts.current.add(e.pointerId); if (pts.current.size === 2) { pts.current.clear(); onMo(); } }}
-      onPointerUp={(e) => pts.current.delete(e.pointerId)} onPointerCancel={(e) => pts.current.delete(e.pointerId)}>{children}</div>
-  );
-}
+      <ChanTrang />
 
-/** Điện thoại: tấm trượt lên từ đáy, ghi ô cung ở cỡ chữ thật, kèm tóm tắt tam phương tứ chính. */
-function TamChiTiet({ m, sel, van, onDong, onDoc }: { m: TLaSo; sel: number | null; van: ReturnType<typeof tinhVan>; onDong: () => void; onDoc: () => void }) {
-  const box = useRef<HTMLElement>(null), xRef = useRef<HTMLButtonElement>(null);
-  const p = sel != null ? m.palaces[sel] : null;
-  useLayoutEffect(() => {
-    if (!p || !box.current) return;
-    const fr = box.current.querySelector(".sh-fr"); if (fr) vuaODo(fr);
-    if (document.activeElement?.closest(".cell")) xRef.current?.focus({ preventScroll: true });
-  }, [p]);
-  const g = p ? giaiThich(m, p.i) : null;
-  return (
-    <section className={`sheet2${p ? " is-open" : ""}`} id="sheet" role="dialog" aria-label={C.chiTiet} aria-hidden={!p} ref={box}>
-      {p && g ? (
-        <>
-          <div className="sh-grip" aria-hidden="true" />
-          <div className="sh-h"><h3>{C.cung(p.name)}{p.body ? C.than : ""}</h3><button ref={xRef} type="button" className="sh-x" aria-label={C.dongChiTiet} onClick={onDong}>×</button></div>
-          <p className="sh-mo">{C.cungNoiVe(p.name, CUNG[p.name])} {p.cc}{p.dh ? C.daiHanTuoi(p.dh.from, p.dh.to) : ""}{p.body ? C.thanCu : ""}.</p>
-          <div className="frame sh-fr"><Cell m={m} p={p} van={van} la /></div>
-          <p className="mc-rel"><b>{C.tamPhuong}</b>{C.tamPhuongCau(m.palaces[mod(p.i + 6)].name, m.palaces[mod(p.i + 4)].name, m.palaces[mod(p.i + 8)].name, g.cat.length, g.sat.length)}</p>
-          <button type="button" className="mc-go" id="mcGo" onClick={onDoc}>{C.docLuanCung}</button>
-        </>
+      {zoom ? (
+        <LopPhong
+          m={m}
+          van={van}
+          sel={sel}
+          an={[...an].join(" ")}
+          onSelect={(i) => select(i, true)}
+          onDong={() => { setZoom(false); requestAnimationFrame(() => document.getElementById("zoomB")?.focus()); }}
+        />
       ) : null}
-    </section>
+      {xuat ? (
+        <Xuat
+          kieu={xuat}
+          m={m}
+          van={van}
+          hs={hs}
+          anTen={anTen}
+          tenFile={tenFile()}
+          baiNen={baiNen}
+          trangThaiLuan={trangThaiLuan}
+          onThuLai={thuLaiLuan}
+          onXong={() => setXuat(null)}
+        />
+      ) : null}
+    </div>
   );
 }
 
-/** Lá số phóng to toàn màn: dựng lại ở bề rộng k × màn (k từ 1 đến 2,5), chữ vẫn sắc; kéo để xem, chụm hai ngón để phóng. */
+/** Lá số phóng to toàn màn (khởi tạo 2× theo nút "Phóng to 2×"). */
 function LopPhong({ m, van, sel, an, onSelect, onDong }: { m: TLaSo; van: ReturnType<typeof tinhVan>; sel: number | null; an: string; onSelect: (i: number | null) => void; onDong: () => void }) {
-  const [k, setK] = useState(1);
-  const s = useRef<HTMLDivElement>(null), z = useRef<HTMLDivElement>(null), kRef = useRef(1);
+  const [k, setK] = useState(2);
+  const s = useRef<HTMLDivElement>(null), z = useRef<HTMLDivElement>(null), kRef = useRef(2);
   const datK = useCallback((nk: number, mx?: number, my?: number) => {
-    const el = s.current; if (!el) return;
-    nk = Math.max(1, Math.min(2.5, nk)); const k0 = kRef.current; if (Math.abs(nk - k0) < 0.002) return;
-    const r = el.getBoundingClientRect(); const x = mx ?? r.width / 2, y = my ?? r.height / 2;
+    const el = s.current;
+    if (!el) return;
+    nk = Math.max(1, Math.min(2.5, nk));
+    const k0 = kRef.current;
+    if (Math.abs(nk - k0) < 0.002) return;
+    const r = el.getBoundingClientRect(), x = mx ?? r.width / 2, y = my ?? r.height / 2;
     const fx = (el.scrollLeft + x) / k0, fy = (el.scrollTop + y) / k0;
-    kRef.current = nk; el.style.setProperty("--k", String(nk)); setK(nk);
-    el.scrollLeft = fx * nk - x; el.scrollTop = fy * nk - y;
+    kRef.current = nk;
+    el.style.setProperty("--k", String(nk));
+    setK(nk);
+    el.scrollLeft = fx * nk - x;
+    el.scrollTop = fy * nk - y;
   }, []);
+
   useEffect(() => {
     document.documentElement.classList.add("zm-on");
+    if (s.current) s.current.style.setProperty("--k", "2");
     (z.current?.querySelector('[data-z="x"]') as HTMLElement | null)?.focus();
-    const w = window as unknown as { __hhZoom?: (v: number) => void }; w.__hhZoom = (v) => datK(v);
+    const w = window as unknown as { __hhZoom?: (v: number) => void };
+    w.__hhZoom = (v) => datK(v);
     const el = s.current!;
-    const pts = new Map<number, { x: number; y: number }>(); let d0 = 0, k0 = 1, keo: null | { x: number; y: number; l: number; t: number } = null, daKeo = false;
-    const down = (e: PointerEvent) => { if (e.pointerType === "mouse" && e.button !== 0) return; pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); daKeo = false;
-      if (pts.size === 2) { const [a, b] = [...pts.values()]; d0 = Math.hypot(a.x - b.x, a.y - b.y); k0 = kRef.current; keo = null; } else keo = { x: e.clientX, y: e.clientY, l: el.scrollLeft, t: el.scrollTop }; };
-    const move = (e: PointerEvent) => { if (!pts.has(e.pointerId)) return; pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
-      if (pts.size === 2 && d0) { const [a, b] = [...pts.values()], r = el.getBoundingClientRect(); daKeo = true; datK((k0 * Math.hypot(a.x - b.x, a.y - b.y)) / d0, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top); }
-      else if (keo && (e.pointerType !== "mouse" || e.buttons === 1)) { const dx = e.clientX - keo.x, dy = e.clientY - keo.y; if (Math.abs(dx) + Math.abs(dy) > 6) daKeo = true; if (daKeo) { el.scrollLeft = keo.l - dx; el.scrollTop = keo.t - dy; } } };
+    const pts = new Map<number, { x: number; y: number }>();
+    let d0 = 0, k0 = 2, keo: null | { x: number; y: number; l: number; t: number } = null, daKeo = false;
+    const down = (e: PointerEvent) => {
+      if (e.pointerType === "mouse" && e.button !== 0) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      daKeo = false;
+      if (pts.size === 2) { const [a, b] = [...pts.values()]; d0 = Math.hypot(a.x - b.x, a.y - b.y); k0 = kRef.current; keo = null; }
+      else keo = { x: e.clientX, y: e.clientY, l: el.scrollLeft, t: el.scrollTop };
+    };
+    const move = (e: PointerEvent) => {
+      if (!pts.has(e.pointerId)) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      if (pts.size === 2 && d0) {
+        const [a, b] = [...pts.values()], r = el.getBoundingClientRect();
+        daKeo = true;
+        datK((k0 * Math.hypot(a.x - b.x, a.y - b.y)) / d0, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top);
+      } else if (keo && (e.pointerType !== "mouse" || e.buttons === 1)) {
+        const dx = e.clientX - keo.x, dy = e.clientY - keo.y;
+        if (Math.abs(dx) + Math.abs(dy) > 6) daKeo = true;
+        if (daKeo) { el.scrollLeft = keo.l - dx; el.scrollTop = keo.t - dy; }
+      }
+    };
     const up = (e: PointerEvent) => { pts.delete(e.pointerId); if (pts.size < 2) d0 = 0; if (!pts.size) keo = null; };
     const click = (e: MouseEvent) => { if (daKeo) { e.stopPropagation(); e.preventDefault(); daKeo = false; } };
     const wheel = (e: WheelEvent) => { if (!e.ctrlKey) return; e.preventDefault(); const r = el.getBoundingClientRect(); datK(kRef.current * (e.deltaY < 0 ? 1.1 : 1 / 1.1), e.clientX - r.left, e.clientY - r.top); };
-    el.addEventListener("pointerdown", down); el.addEventListener("pointermove", move); el.addEventListener("pointerup", up); el.addEventListener("pointercancel", up);
-    el.addEventListener("click", click, true); el.addEventListener("wheel", wheel, { passive: false });
-    return () => { document.documentElement.classList.remove("zm-on"); delete w.__hhZoom; el.removeEventListener("pointerdown", down); el.removeEventListener("pointermove", move); el.removeEventListener("pointerup", up); el.removeEventListener("pointercancel", up); el.removeEventListener("click", click, true); el.removeEventListener("wheel", wheel); };
+    el.addEventListener("pointerdown", down);
+    el.addEventListener("pointermove", move);
+    el.addEventListener("pointerup", up);
+    el.addEventListener("pointercancel", up);
+    el.addEventListener("click", click, true);
+    el.addEventListener("wheel", wheel, { passive: false });
+    return () => {
+      document.documentElement.classList.remove("zm-on");
+      delete w.__hhZoom;
+      el.removeEventListener("pointerdown", down);
+      el.removeEventListener("pointermove", move);
+      el.removeEventListener("pointerup", up);
+      el.removeEventListener("pointercancel", up);
+      el.removeEventListener("click", click, true);
+      el.removeEventListener("wheel", wheel);
+    };
   }, [datK]);
+
   const giu = (e: React.KeyboardEvent) => {
     if (e.key !== "Tab" || !z.current) return;
-    const f = [...z.current.querySelectorAll<HTMLElement>("button,[tabindex='0']")].filter((x) => x.getClientRects().length); if (!f.length) return;
-    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    const f = [...z.current.querySelectorAll<HTMLElement>("button,[tabindex='0']")].filter((x) => x.getClientRects().length);
+    if (!f.length) return;
+    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+    else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
   };
+
   return createPortal(
     <div className="zoom" id="zoom" role="dialog" aria-modal="true" aria-label={C.phongToNhan} ref={z} onKeyDown={giu}>
-      <div className="zm-h"><b>{Q.laSo}</b><span className="zm-k" aria-live="polite">{String(Math.round(k * 10) / 10).replace(".", ",")}×</span>
+      <div className="zm-h">
+        <b>{Q.laSo}</b>
+        <span className="zm-k" aria-live="polite">{String(Math.round(k * 10) / 10).replace(".", ",")}×</span>
         <button type="button" data-z="-" aria-label={C.thuNho} onClick={() => datK(kRef.current * 0.8)}>−</button>
         <button type="button" data-z="+" aria-label={C.phongToThem} onClick={() => datK(kRef.current * 1.25)}>+</button>
-        <button type="button" data-z="x" onClick={onDong}>{C.dong}</button></div>
-      <div className="zm-s" id="zms" ref={s}><LaSo m={m} van={van} sel={sel} an={an} onSelect={onSelect} id="chz" frId="frz" /></div>
-    </div>, document.body);
+        <button type="button" data-z="x" onClick={onDong}>{C.dong}</button>
+      </div>
+      <div className="zm-s" id="zms" ref={s}>
+        <LaSo m={m} van={van} sel={sel} an={an} onSelect={onSelect} id="chz" frId="frz" />
+      </div>
+    </div>,
+    document.body
+  );
 }
 
-/** Dựng riêng một lá số ngoài màn hình để xuất ảnh (bề rộng gốc W0, ảnh gấp đôi) hoặc in (bề rộng IN_W, kèm bài luận). */
 function Xuat({
   kieu, m, van, hs, anTen, tenFile, baiNen, trangThaiLuan, onThuLai, onXong,
 }: {
-  kieu: "png" | "in";
-  m: TLaSo;
-  van: ReturnType<typeof tinhVan>;
-  hs: HoSo;
-  anTen: boolean;
-  tenFile: string;
-  baiNen: BaiLuanNen | null;
-  trangThaiLuan: TrangThaiLuan;
-  onThuLai: () => void;
-  onXong: () => void;
+  kieu: "png" | "in"; m: TLaSo; van: ReturnType<typeof tinhVan>; hs: HoSo; anTen: boolean; tenFile: string;
+  baiNen: BaiLuanNen | null; trangThaiLuan: TrangThaiLuan; onThuLai: () => void; onXong: () => void;
 }) {
   const goc = useRef<HTMLDivElement>(null);
   useEffect(() => {
     let huy = false;
-    if (kieu === "in" && trangThaiLuan === "dang" && !baiNen) {
-      return;
-    }
+    if (kieu === "in" && trangThaiLuan === "dang" && !baiNen) return;
     (async () => {
       await document.fonts.ready;
       await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
@@ -325,7 +624,12 @@ function Xuat({
           const fr = goc.current.querySelector(".tv-xk") as HTMLElement;
           const url = await toPng(fr, { pixelRatio: 2, backgroundColor: getComputedStyle(document.body).backgroundColor });
           (window as unknown as { __hhPNG?: number }).__hhPNG = url.length;
-          const a = document.createElement("a"); a.href = url; a.download = tenFile + ".png"; document.body.appendChild(a); a.click(); a.remove();
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = tenFile + ".png";
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
         } finally { onXong(); }
       } else {
         const don = chuanBiIn({ mon: "Tử Vi", sinh: sinhIn(hs, m.inp.gio || "giờ " + m.gioChi), namXem: m.viewYear, phienBan: DONG_PHIEN_BAN });
@@ -337,13 +641,36 @@ function Xuat({
     })();
     return () => { huy = true; };
   }, [kieu, onXong, tenFile, hs, m, baiNen, trangThaiLuan]);
+
   const [y, mo, d] = m.date.split("-");
-  if (kieu === "png") return createPortal(<div className="xuat" aria-hidden="true" ref={goc}><div style={{ width: W0 }} className="tv-xk"><LaSo m={m} van={van} sel={null} /><p className="pb">{TEN_TRANG} · {DONG_PHIEN_BAN} · năm xem {m.viewYear}</p></div></div>, document.body);
+  const mXuat = anTen ? { ...m, ten: "" } : m;
+  if (kieu === "png") {
+    return createPortal(
+      <div className="xuat" aria-hidden="true" ref={goc}>
+        <div style={{ width: W0 }} className="tv-xk">
+          <LaSo m={mXuat} van={van} sel={null} />
+          <p className="pb">{TEN_TRANG} · {DONG_PHIEN_BAN} · năm xem {m.viewYear}</p>
+        </div>
+      </div>,
+      document.body
+    );
+  }
   return createPortal(
     <div id="in" ref={goc}>
-      <div className="in-h"><b>{C.inTieuDe}<small>{TEN_TRANG}</small></b><span>{tenIn(hs, anTen) ? tenIn(hs, anTen) + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"} · năm xem {m.viewYear}</span></div>
-      <div className="in-ls"><div style={{ width: IN_W }}><LaSo m={m} van={van} sel={null} /></div></div>
-      <div className="in-luan">{TABS.map(([k]) => <div key={k} className="in-ch"><BaiLuan m={m} tab={k} sel={null} moHet baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={onThuLai} /></div>)}</div>
+      <div className="in-h">
+        <b>{C.inTieuDe}<small>{TEN_TRANG}</small></b>
+        <span>{tenIn(hs, anTen) ? tenIn(hs, anTen) + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"} · năm xem {m.viewYear}</span>
+      </div>
+      <div className="in-ls"><div style={{ width: IN_W }}><LaSo m={mXuat} van={van} sel={null} /></div></div>
+      <div className="in-luan">
+        {TABS.map(([k]) => (
+          <div key={k} className="in-ch">
+            <BaiLuan m={m} tab={k} sel={null} moHet baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={onThuLai} />
+          </div>
+        ))}
+      </div>
       <p className="pb">{DONG_PHIEN_BAN}</p>
-    </div>, document.body);
+    </div>,
+    document.body
+  );
 }

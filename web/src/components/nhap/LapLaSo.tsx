@@ -135,6 +135,10 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
       </div>
 
       <form className="fc alt-fc khung-kep" onSubmit={gui} noValidate ref={form}>
+        <span className="fc-goc fc-goc-tl" aria-hidden="true" />
+        <span className="fc-goc fc-goc-tr" aria-hidden="true" />
+        <span className="fc-goc fc-goc-bl" aria-hidden="true" />
+        <span className="fc-goc fc-goc-br" aria-hidden="true" />
         <div className="fc-t">{C.tieuDeForm}</div>
 
         {/* Bước 1: Người xem */}
@@ -287,7 +291,7 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
           </select>
         </fieldset>
 
-        <button className="go" type="submit">{maSua ? C.lapLai : C.lap}</button>
+        <button className="go alt-cta-shimmer" type="submit">{maSua ? C.lapLai : C.lap}</button>
         <p className="err" id="loi-nhap" role="alert" hidden={!loi}>{loi?.t}</p>
         <p className="fc-mau">{C.muonXem} <Link href={duongDan(mau, monMo)}>{C.xemMau}</Link> ({ngayHien(mau)}, {mau.gio}, {mau.gt === "nu" ? "nữ" : "nam"}; {C.khongPhai}).</p>
       </form>
