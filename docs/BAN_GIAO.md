@@ -104,7 +104,7 @@ Bảng đầy đủ kèm đề xuất ở `00`:
 |---|---|---|
 | **1** *(Xong 04/12)* | **Nâng cấp giao diện 4 phần + dọn chữ `web/` (Hướng 2):** thanh tab 2 hàng không viền xám, cân lại lá số Tử Vi ~38/62, tinh gọn Bát Tự & `/lap-la-so` & Trang chủ, `/phuong-phap` đủ chữ, rà `web/src/chu/vi.ts` → [VIEC1_GIAO_DIEN_BAO_CAO.md](thiet_ke/VIEC1_GIAO_DIEN_BAO_CAO.md) | `03`, `05`, `07` |
 | **2** | **Hoàn tất Bát Tự nền v1 (`WP12` → `WP8`):** phát hành R12.3 ở `BAT_TU_WORKSPACE` (nhóm A + C1 + A11), đưa sang `engine/bat_tu/`, rồi viết 120 đoạn lõi Nhật chủ × Nguyệt lệnh & bỏ trạng thái `chua` trên `web/` | `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, `04` mục 5, `06` WP12 & WP8 |
-| **3** | **Hoàn thiện phát hành v1:** gom sửa các câu chữ Tử Vi còn cấn; quyết `D5` để mở đường AI (`WP9`); triển khai Vercel kèm `MA_VAO_TRANG` (`07` Phần 10) | `05`, `06` WP9, `07` Phần 10 |
+| **3** | **Hoàn thiện phát hành v1:** *(Mục 9.2 rà gọt câu chữ Tử Vi đã xong 04/12)*; quyết `D5` để mở đường AI (`WP9`); triển khai Vercel kèm `MA_VAO_TRANG` (`07` Phần 10) | `05`, `06` WP9, `07` Phần 10 |
 
 ### 9.1 Chi tiết Việc 1: Nâng cấp Giao diện 4 phần & Dọn chữ trên `web/` (người dùng đã duyệt Hướng 2)
 
@@ -126,9 +126,9 @@ Người dùng đã xem đối chiếu với `ouranic.cn` và chọn **Hướng 
   - Thay các cụm còn cứng từ đợt dựng cũ: `"Xem trước"`, `"Tầng thời gian"`, `"Ảnh khay lá số (PNG)"`, `"Lực ngũ hành theo máy đo"`, `"tính tự động"`, `"Mạch xuyên suốt"`, `"Dòng khí"`, `"Điểm nghẽn"`, `"Nút thắt thiên can"`, `"Trục địa chi"`, hậu tố `"(Esc)"`; chuyển chuỗi phiên bản kỹ thuật dài ở chân trang vào `/phuong-phap`; ẩn mã nội bộ kiểu `LK-3`.
 - **Lưu ý kiểm thử khi sửa `web/`:** `web/src/styles/pa4/*.css` do `chep_css_pa4.mjs` sinh — viết ghi đè có tổ chức ở `site.css` (hoặc sửa nguồn PA4 nếu đổi khung lá số có chủ đích để `so_tu_vi.mjs` khớp), cập nhật các câu assert tìm theo chữ/bố cục cũ trong `web/scripts/kiem/kiem_*.mjs` cùng `03` & `07`, rồi chạy đủ `tsc`, `eslint`, `build` và toàn bộ Playwright ở cổng `3100`.
 
-### 9.2 Ghi chú gọt diễn đạt kho lời Tử Vi (làm sau khi xong giao diện web)
+### 9.2 Ghi chú gọt diễn đạt kho lời Tử Vi *(Đã hoàn tất 04/12/2026 trên `main`, nhánh `muc9-2-got-loi-tu-vi`)*
 
-Người dùng đã chỉ ra 4 mẫu câu tiêu biểu chưa mượt 100% và dặn Antigravity **tự rà xét lại toàn diện một lượt sau khi hoàn thiện**:
+Đã hoàn tất 4 mẫu câu người dùng chỉ định (`vi_du_nguoi_dung.yaml`) và rà toàn diện 24 tệp YAML (`got_loi_muc9_2.py`, dọn `101` cụm ghép máy/lặp, bỏ `131` tiền tố giới tính thừa, sửa `12` mục `soat_50`, mềm hóa `14` đoạn sinh đẻ cổ, loại `1` mục nhạy cảm, khóa `13` cụm vào `tu_dien_thay.yaml`), thay liên từ `doi_lap` trong `cau_noi.yaml`, đồng bộ lọc mâu thuẫn 3 trục + chống lặp liên từ trong `chon.{py,ts}` và `viet.{py,ts}`, xuất lại `luan/goi/tu_vi/v1/` (SHA-256 `mo_ta.json`: `D1C1EC716BBA7863B5F36FFE689927B5662458777A2B2E420091F7105962282D`) khớp `50/50` vector từng byte (`kiem_khop_luan.mjs`). Chi tiết kiểm định trước đây nêu ra khi bắt đầu:
 1. `luan/tu_vi/loi/doan_loi/menh.yaml` (dòng ~306, 1266): đổi `"rất dám xông pha"` → `"mạnh dạn xông pha"` (xác nhận mở khóa sửa `menh.yaml` của WP5b trước khi sửa).
 2. Cụm `"thu vén"` (`menh`, `dien_trach`, `tai_bach`, `phu_the`): do sách gốc dùng từ `"thu vén"` nên người dùng đồng ý giữ nguyên hoặc mở ngoặc giải nghĩa nhẹ nếu ngữ cảnh hiện đại dễ lạ tai.
 3. `luan/tu_vi/loi/cau_bo_sung/menh.yaml` (dòng ~562): `"bản lĩnh tự tôn khá cao"` — tách rõ hoặc viết thẳng `"lòng tự tôn khá cao"` (`"bản lĩnh"` và `"tự tôn"` không phải một cụm đi liền).

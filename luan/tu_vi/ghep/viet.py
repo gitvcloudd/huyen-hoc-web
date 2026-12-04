@@ -54,7 +54,11 @@ def _lowercase_first(s: str) -> str:
     return s[0].lower() + s[1:]
 
 
-def _connectors_clash(cn: str, next_text: str) -> bool:
+def _connectors_clash(cn: str, next_text: str, prev_text: str = "") -> bool:
+    if prev_text:
+        cn_clean = cn.rstrip(",.:;!?").strip().lower()
+        if cn_clean and cn_clean in prev_text.lower():
+            return True
     cw = _word_list(cn)
     nw = _word_list(next_text)
     if not cw or not nw:
@@ -73,19 +77,19 @@ def _connectors_clash(cn: str, next_text: str) -> bool:
     return False
 
 
-def _chon_cau_noi(rel: str, seed: str, cau_noi_map: dict[str, list[str]], used_cnt: Counter, next_text: str = "") -> str:
+def _chon_cau_noi(rel: str, seed: str, cau_noi_map: dict[str, list[str]], used_cnt: Counter, next_text: str = "", prev_text: str = "") -> str:
     pool = cau_noi_map.get(rel) or []
     if not pool:
         return ""
     start = stable_index(seed, len(pool))
     for off in range(len(pool)):
         cand = pool[(start + off) % len(pool)]
-        if used_cnt[cand] < 2 and not _connectors_clash(cand, next_text):
+        if used_cnt[cand] < 2 and not _connectors_clash(cand, next_text, prev_text):
             used_cnt[cand] += 1
             return cand
     for off in range(len(pool)):
         cand = pool[(start + off) % len(pool)]
-        if not _connectors_clash(cand, next_text):
+        if not _connectors_clash(cand, next_text, prev_text):
             return cand
     return ""
 
@@ -222,7 +226,7 @@ def viet_cung(
             if isinstance(op_opts, str):
                 op_opts = [op_opts]
             op_text = _pick_option(op_opts, f"{ma_la_so}|{op_item['y']['id']}", running_words + _word_list(base_sentence))
-            cn_dl = _chon_cau_noi("doi_lap", f"{ma_la_so}|dl|{idx}", cau_noi_map, used_cn, op_text) or "Mặt khác,"
+            cn_dl = _chon_cau_noi("doi_lap", f"{ma_la_so}|dl|{idx}", cau_noi_map, used_cn, op_text, base_sentence) or "Mặt khác,"
             base_sentence = f"{base_sentence} {cn_dl} {_lowercase_first(op_text)}"
             opp_rids = [int(r) for r in op_item["y"]["luat"]]
             all_rids.extend(opp_rids)
@@ -241,7 +245,7 @@ def viet_cung(
             cn_cav = ""
             for off in range(len(_CAVEAT_OPENERS)):
                 cand_op = _CAVEAT_OPENERS[(start_op + off) % len(_CAVEAT_OPENERS)]
-                if not _connectors_clash(cand_op, cav_text):
+                if not _connectors_clash(cand_op, cav_text, base_sentence):
                     cn_cav = cand_op
                     break
             if cn_cav:
@@ -305,6 +309,7 @@ def viet_menh(
 _STRIP_OPENER_RX = re.compile(
     r"^(?:Bên cạnh đó|Ngoài ra|Thêm vào đó|Cùng với đó|Không chỉ vậy|Hơn nữa|"
     r"Tuy nhiên|Có điều|Mặt khác|Dù vậy|Tuy vậy|Ngược lại|"
+    r"Song bên cạnh đó|Ở chiều ngược lại|Song cũng cần lưu ý|Đổi lại|Bù lại|"
     r"Nhờ vậy|Vì thế|Nhờ đó|Do đó|Chính vì vậy|Thành ra),\s+",
     re.IGNORECASE,
 )

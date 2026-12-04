@@ -1518,8 +1518,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Cha bạn thường giữ vai trò con trưởng trong nhà, hoặc đảm nhận vị trí thay trưởng và có chức vị rõ ràng."
-      - "Trong dòng họ, cha bạn hay là trưởng nam hoặc gánh vác việc lớn như con trưởng, lại có danh chức ngoài xã hội."
+      - "Cha bạn thường là con trưởng trong nhà, hoặc đứng ra gánh vác việc họ như con trưởng và có vị thế rõ ràng."
+      - "Trong dòng họ, cha bạn hay là trưởng nam hoặc người đảm đương việc chung của gia đình, lại có danh chức ngoài xã hội."
   - id: "TV.PHU_MAU.THIEN_VIET.GIA_DINH.02"
     phai: "nam_phai"
     loai: "cau_bo_sung"

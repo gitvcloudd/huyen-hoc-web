@@ -1,13 +1,22 @@
-# Danh sách góp ý và chỉnh sửa trực tiếp từ người dùng (Vương Nguyễn).
-# Theo 05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 9: ý người dùng thắng.
-# Mỗi khi người dùng sửa một câu trong lát mỏng hoặc các đợt sau, ghi lại đúng mẫu dưới đây.
-#
-# Mẫu mục ghi:
-# - id: TV.MENH.TUVI-MIEU.TINH_CACH.01
-#   ngay: 2026-12-01
-#   truoc: "Câu cũ chưa vừa ý."
-#   sau: "Câu đã sửa theo góp ý của người dùng."
-#   ly_do: "Ghi ngắn gọn lý do đổi giọng hoặc đổi từ."
-#   quy_tac_rut_ra: null
-
-vi_du: []
+# Các mẫu câu người dùng trực tiếp góp ý và chỉnh diễn đạt (05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 9)
+vi_du:
+  - id: "TV.MENH.LOI.TU_VI_PHA_QUAN"
+    truoc: "và rất dám xông pha trong những hoàn cảnh nhiều biến động."
+    sau: "và mạnh dạn xông pha trong những hoàn cảnh nhiều biến động."
+    ly_do: "Cụm 'rất dám' không tự nhiên trong tiếng Việt; thay bằng 'mạnh dạn'."
+    ngay: "2026-12-04"
+  - id: "TV.MENH.TU_VI.TINH_CACH.02"
+    truoc: "Bạn có bản lĩnh tự tôn khá cao nên khó bị hoàn cảnh khắc nghiệt kéo xuống."
+    sau: "Bạn có lòng tự tôn khá cao và bản lĩnh vững vàng nên khó bị hoàn cảnh khắc nghiệt kéo xuống."
+    ly_do: "'bản lĩnh' và 'tự tôn' không ghép liền một cụm; tách rõ thành 'lòng tự tôn' và 'bản lĩnh vững vàng'."
+    ngay: "2026-12-04"
+  - id: "TV.TAI_BACH.LINH_TINH.TIEN_BAC.06"
+    truoc: "Nhờ tính cách chi tiêu rất dè sẻn và biết thắt chặt ngân sách, bạn tích lũy dần để trở nên giàu có."
+    sau: "Nhờ thói quen chi tiêu dè sẻn và biết thắt chặt ngân sách, bạn tích lũy dần để tạo dựng sự khá giả."
+    ly_do: "Dè sẻn là thói quen, không phải tính cách; tránh ghép câu đối lập kiểu 'Đổi lại,' chọi trực diện cùng khía cạnh tích lũy."
+    ngay: "2026-12-04"
+  - id: "TV.CHUNG.THU_VEN"
+    truoc: "biết thu vén khéo để chồng con yên tâm phát triển / thu vén giúp giữ vững tiền nong"
+    sau: "biết thu vén việc nhà khéo léo / khéo thu vén từng khoản thu chi"
+    ly_do: "Giữ từ 'thu vén' của sách gốc nhưng luôn gắn tân ngữ cụ thể (việc nhà, gia đình, từng khoản thu chi, nhà cửa) cho thuận tai."
+    ngay: "2026-12-04"

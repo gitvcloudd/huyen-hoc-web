@@ -78,7 +78,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn dễ có thêm nguồn thu nhờ người tốt giúp đỡ giúp sức và mở đường về tài chính."
+      - "Bạn dễ có thêm nguồn thu nhờ người tốt giúp sức và mở đường về tài chính."
       - "Chuyện tiền bạc của bạn thường có người tốt nâng đỡ, mang lại khoản lợi đáng kể."
   - id: "TV.TAI_BACH.HUU_BAT.TIEN_BAC.03"
     phai: "nam_phai"
@@ -158,7 +158,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Vận tài chính của bạn khởi sắc mạnh mẽ và ngày càng khởi sắc."
+      - "Vận tài chính của bạn khởi sắc mạnh mẽ và ngày càng vững vàng."
       - "Đà phát triển tiền bạc của bạn rất mạnh, giúp tài chính thêm phần sung túc."
   - id: "TV.TAI_BACH.TA_PHU.TIEN_BAC.03"
     phai: "nam_phai"
@@ -254,8 +254,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Chuyện tiền bạc của bạn dễ rơi vào cảnh thanh bạch nhưng nghèo túng."
-      - "Bạn dễ đối diện với tình trạng thu nhập eo hẹp, đời sống vật chất khá túng thiếu."
+      - "Chuyện tiền bạc của bạn dễ rơi vào cảnh thanh bạch nhưng thiếu thốn."
+      - "Bạn dễ gặp cảnh thu nhập eo hẹp, đời sống vật chất khá túng thiếu."
   - id: "TV.TAI_BACH.LINH_TINH.TIEN_BAC.04"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -590,7 +590,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Nhờ tính cách chi tiêu rất dè sẻn và biết thắt chặt ngân sách, bạn tích lũy dần để trở nên giàu có."
+      - "Nhờ thói quen chi tiêu dè sẻn và biết thắt chặt ngân sách, bạn tích lũy dần để tạo dựng sự khá giả."
       - "Thói quen sống tằn tiện giúp bạn giữ được phần lớn tiền bạc làm ra và từng bước tạo dựng sự sung túc."
   - id: "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.02"
     phai: "nam_phai"
@@ -814,8 +814,8 @@ muc_loi:
       nguoi_soat: "antigravity-wp6-cleanup"
       ngay: "2026-12-03"
     loi:
-      - "Khi tài chính gặp hoàn cảnh khó khăn, tính cách của bạn dễ bị ảnh hưởng theo hướng quá chi li và keo kiệt."
-      - "Chuyện tiền bạc không thuận có thể khiến bạn trở nên chặt chẽ quá mức, thậm chí hơi bủn xỉn."
+      - "Trong chuyện tiền bạc, bạn dễ trở nên quá chi li, cân đo từng đồng khiến bản thân và người gần gũi thấy gò bó."
+      - "Tính cách tiết kiệm đôi lúc đi hơi quá thành chặt chẽ từng khoản nhỏ, bạn nên giữ độ thoáng vừa phải với người thân."
   - id: "TV.TAI_BACH.GAP_HOA.CONG_VIEC.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1535,7 +1535,7 @@ muc_loi:
       ngay: "2026-11-30"
     loi:
       - "Phái nữ thường khá sẵn tiền và dễ kiếm thu nhập nhờ lợi thế về nhan sắc."
-      - "Với bạn nữ, lợi thế về nhan sắc giúp việc kiếm tiền trở nên suôn sẻ và dư dả hơn."
+      - "Lợi thế về nhan sắc giúp việc kiếm tiền trở nên suôn sẻ và dư dả hơn."
   - id: "TV.TAI_BACH.VAN_XUONG.TIEN_BAC.05"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1679,7 +1679,7 @@ muc_loi:
       ngay: "2026-11-30"
     loi:
       - "Bạn biết cách thu vén chi tiêu hợp lý và giữ gìn tiền bạc rất cẩn thận, không để hao hụt."
-      - "Tài chính của bạn được chăm chút kỹ như người nội trợ khéo thu vén, giúp giữ vững tiền nong và tài sản."
+      - "Bạn chăm chút tài chính kỹ lưỡng, khéo thu vén từng khoản thu chi nên giữ vững được tiền nong và tài sản."
   - id: "TV.TAI_BACH.LUU_HA.TIEN_BAC.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1870,8 +1870,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Với bạn nam, con đường tiền bạc thường có sự nâng đỡ đáng kể từ người vợ hoặc nhân tình."
-      - "Nếu bạn là nam, tài chính của bạn dễ được hưởng lợi hoặc có thêm nguồn tiền nhờ vợ hay người tình."
+      - "Con đường tiền bạc thường có sự nâng đỡ đáng kể từ người vợ hoặc nhân tình."
+      - "Tài chính của bạn dễ được hưởng lợi hoặc có thêm nguồn tiền nhờ vợ hay người tình."
   - id: "TV.TAI_BACH.HOA_TINH.TINH_CACH.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"

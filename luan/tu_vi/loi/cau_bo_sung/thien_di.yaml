@@ -302,8 +302,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn càng năng động khi ra ngoài thì càng dễ có người tốt giúp đỡ nâng đỡ, lúc gặp việc lại thêm may mắn."
-      - "Sự xông xáo ngoài xã hội giúp bạn dễ gặp người tốt giúp đỡ nâng đỡ, ngay cả khi có việc vẫn đón nhiều may mắn."
+      - "Bạn càng năng động khi ra ngoài thì càng dễ có người tốt nâng đỡ, lúc gặp việc lại thêm may mắn."
+      - "Sự xông xáo ngoài xã hội giúp bạn dễ gặp người tốt nâng đỡ, ngay cả khi có việc vẫn đón nhiều may mắn."
   - id: "TV.THIEN_DI.HOA_TINH.TIEN_BAC.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -702,7 +702,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Ra ngoài buôn bán hay làm nghề kỹ thuật, bạn dễ phát đạt và gặp người tốt giúp đỡ nâng đỡ. Dù vậy vẫn có kẻ xấu dòm ngó, nếu gặp thêm bất lợi dễ vướng điều tiếng, tai nạn."
+      - "Ra ngoài buôn bán hay làm nghề kỹ thuật, bạn dễ phát đạt và gặp người tốt nâng đỡ. Dù vậy vẫn có kẻ xấu dòm ngó, nếu gặp thêm bất lợi dễ vướng điều tiếng, tai nạn."
       - "Đi ra ngoài làm ăn hoặc theo nghề khéo tay, bạn dễ phát đạt và có người tốt hỗ trợ. Tuy nhiên vẫn có người xấu dòm ngó, khi gặp thêm bất lợi dễ nảy sinh miệng tiếng và tai nạn."
   - id: "TV.THIEN_DI.DIA_KIEP.BAN_BE.01"
     phai: "nam_phai"
@@ -751,7 +751,7 @@ muc_loi:
       ngay: "2026-11-30"
     loi:
       - "Ra ngoài xã hội, bạn hay gặp người tốt sẵn lòng nâng đỡ và thường được gần gũi giới có địa vị, quyền chức cao."
-      - "Môi trường bên ngoài mang đến cho bạn nhiều người tốt giúp đỡ hỗ trợ. Bạn cũng có dịp tiếp xúc, làm việc gần với những người nắm giữ vị thế cao trọng."
+      - "Môi trường bên ngoài mang đến cho bạn nhiều người tốt hỗ trợ. Bạn cũng có dịp tiếp xúc, làm việc gần với những người nắm giữ vị thế cao trọng."
   - id: "TV.THIEN_DI.TA_PHU.BAN_BE.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -830,7 +830,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Khi đi xa hoặc xuất ngoại, bạn dễ gặp được người tốt giúp đỡ nâng đỡ và làm ăn phát đạt."
+      - "Khi đi xa hoặc xuất ngoại, bạn dễ gặp được người tốt nâng đỡ và làm ăn phát đạt."
       - "Những chuyến đi xa hay ra nước ngoài giúp bạn có cơ hội gặp người sang trọng, từ đó phát triển thuận lợi."
   - id: "TV.THIEN_DI.TUE_PHA.DI_XA.01"
     phai: "nam_phai"

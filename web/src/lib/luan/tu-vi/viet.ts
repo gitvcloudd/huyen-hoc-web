@@ -7,7 +7,7 @@ import type { CauNoiMap, ChuongLuan, DoanLoiMuc, MucLuan, YLuan } from "./types.
 const CAVEAT_OPENERS = ["Tuy vậy,", "Có điều,", "Tuy nhiên,", "Lưu ý thêm là"] as const;
 const SPECIAL_FIRST_WORDS = new Set(["dù", "tuy", "nếu", "vì", "nhờ"]);
 const STRIP_OPENER_RX =
-  /^(?:Bên cạnh đó|Ngoài ra|Thêm vào đó|Cùng với đó|Không chỉ vậy|Hơn nữa|Tuy nhiên|Có điều|Mặt khác|Dù vậy|Tuy vậy|Ngược lại|Nhờ vậy|Vì thế|Nhờ đó|Do đó|Chính vì vậy|Thành ra),\s+/i;
+  /^(?:Bên cạnh đó|Ngoài ra|Thêm vào đó|Cùng với đó|Không chỉ vậy|Hơn nữa|Tuy nhiên|Có điều|Mặt khác|Dù vậy|Tuy vậy|Ngược lại|Song bên cạnh đó|Ở chiều ngược lại|Song cũng cần lưu ý|Đổi lại|Bù lại|Nhờ vậy|Vì thế|Nhờ đó|Do đó|Chính vì vậy|Thành ra),\s+/i;
 
 const TRU_COT: Record<string, number> = {
   "Mệnh": 5,
@@ -55,7 +55,11 @@ export function wordList(s: string): string[] {
   return m ? m.map((w) => w.toLowerCase()) : [];
 }
 
-function connectorsClash(cn: string, nextText: string): boolean {
+function connectorsClash(cn: string, nextText: string, prevText = ""): boolean {
+  if (prevText) {
+    const cnClean = cn.replace(/[,.:;!?]+$/, "").trim().toLowerCase();
+    if (cnClean && prevText.toLowerCase().includes(cnClean)) return true;
+  }
   const cw = wordList(cn);
   const nw = wordList(nextText);
   if (cw.length === 0 || nw.length === 0) return false;
@@ -83,6 +87,7 @@ function chonCauNoi(
   cauNoiMap: CauNoiMap,
   usedCnt: Map<string, number>,
   nextText = "",
+  prevText = "",
 ): string {
   const pool = cauNoiMap[rel] || [];
   if (pool.length === 0) return "";
@@ -90,14 +95,14 @@ function chonCauNoi(
   for (let off = 0; off < pool.length; off++) {
     const cand = pool[(start + off) % pool.length];
     const used = usedCnt.get(cand) || 0;
-    if (used < 2 && !connectorsClash(cand, nextText)) {
+    if (used < 2 && !connectorsClash(cand, nextText, prevText)) {
       usedCnt.set(cand, used + 1);
       return cand;
     }
   }
   for (let off = 0; off < pool.length; off++) {
     const cand = pool[(start + off) % pool.length];
-    if (!connectorsClash(cand, nextText)) {
+    if (!connectorsClash(cand, nextText, prevText)) {
       return cand;
     }
   }
@@ -222,7 +227,7 @@ export function vietCung(
         `${maLaSo}|${opItem.y.id}`,
         [...runningWords, ...wordList(baseSentence)],
       );
-      const cnDl = chonCauNoi("doi_lap", `${maLaSo}|dl|${idx}`, cauNoiMap, usedCn, opText) || "Mặt khác,";
+      const cnDl = chonCauNoi("doi_lap", `${maLaSo}|dl|${idx}`, cauNoiMap, usedCn, opText, baseSentence) || "Mặt khác,";
       baseSentence = `${baseSentence} ${cnDl} ${lowercaseFirst(opText)}`;
       oppRids = (opItem.y.luat || []).map((r) => Number(r));
       allRids.push(...oppRids);
@@ -243,7 +248,7 @@ export function vietCung(
       let cnCav = "";
       for (let off = 0; off < CAVEAT_OPENERS.length; off++) {
         const candOp = CAVEAT_OPENERS[(startOp + off) % CAVEAT_OPENERS.length];
-        if (!connectorsClash(candOp, cavText)) {
+        if (!connectorsClash(candOp, cavText, baseSentence)) {
           cnCav = candOp;
           break;
         }
