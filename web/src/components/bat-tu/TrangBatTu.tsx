@@ -243,7 +243,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
           {ai ? <HoiAI khoa={`${hs.ma}:bat-tu`} goiY={C.goiY(namXem ?? "nay")} /> : (
             <>
               {coTab ? (
-                <div className="tabs" role="tablist" aria-label={C.chuong} onKeyDown={tabPhim}>
+                <div className="tabs tabs-2h tabs-bt" role="tablist" aria-label={C.chuong} onKeyDown={tabPhim}>
                   {CHUONG_TAB.map(([k, t]) => <button key={k} type="button" role="tab" id={`tab-${k}`} aria-controls="bt-panel" data-chuong={k} aria-selected={chuong === k} tabIndex={chuong === k ? 0 : -1} onClick={() => onChuong(k)}>{t}</button>)}
                 </div>
               ) : null}

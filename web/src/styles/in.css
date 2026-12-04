@@ -9,8 +9,8 @@
     @bottom-left{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:8pt;color:#4a4f57;vertical-align:top;padding-top:3mm}
     @bottom-right{font-family:"Be Vietnam Pro",system-ui,sans-serif;font-size:8pt;color:#4a4f57;vertical-align:top;padding-top:3mm}
   }
-  html,body{background:#fff!important}
-  #in{width:182mm;max-width:100%;background:#fff;color:var(--ink)}
+  html,body{background:#fff!important;background-image:none!important}
+  #in{width:182mm;max-width:100%;background:#fff;color:var(--ink);--bg:#FFFFFF;--paper:#FFFFFF;--soft:#F6F4EF}
   #in .in-ls{break-after:page}
   #in .in-ls:last-child{break-after:auto}
   /* lá số vừa một trang: khung lá số co theo bề ngang trang */

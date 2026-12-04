@@ -1,0 +1,129 @@
+/* Hệ biến thiết kế 3 tầng cho alt-thien-ban (thư tịch Á Đông cổ điển).
+   Nạp sau pa4/theme.css để ghi đè bảng màu & kiểu chữ nhưng vẫn giữ trọn các tên biến mà base.css, o.css, bat-tu.css đọc.
+   Mọi biến đo tương phản tĩnh đều dùng mã #RRGGBB thuần để kiem_tuong_phan.mjs phân giải trực tiếp. */
+
+:root{
+  --f-disp:"Tinos","Fraunces",Georgia,serif;
+  --f-maj:"Tinos","Fraunces",Georgia,serif;
+  --f-ui:"Be Vietnam Pro",system-ui,sans-serif;
+  --f-head:var(--f-disp);
+  --f-read:"Be Vietnam Pro",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --f-pn:var(--f-disp);
+  --f-star:"IBM Plex Sans Condensed","Be Vietnam Pro",system-ui,sans-serif;
+  --f-han:"VTC Han","Noto Serif CJK SC","Songti SC",serif;
+}
+
+/* ---------- Sáng (Mặc định alt-thien-ban: Giấy dó ấm · Mực than · Đỏ son · Vàng đồng) ---------- */
+[data-theme="sang"]{
+  --bg:#F3EDE2; --soft:#EBE3D4; --paper:#FBF8F2; --raise:#FFFFFF; --tray:#E6DCCA;
+  --ink:#231E1A; --ink2:#463D35; --ink3:#5A5047;
+  --rule:#D9CEBC; --line:#8C7E6A; --edge:#7A6C58;
+  --son:#9A2A1E; --son-s:#F7E2DB;
+  --gold:#9E7528; --gold-ink:#735214; --gold-s:#F4E8CE;
+  --ngoc:#1C5E40; --ngoc-s:#E2EFE5;
+  --cat:#1C5E40; --sat:#9A2A1E; --tap:#463D35; --maj:#231E1A;
+  --blue:#234B82; --blue-s:#E3ECF7; --green:#1C5E40; --green-s:#E2EFE5; --purple:#64327A; --purple-s:#EFE4F4;
+  --hoa-loc:#1C5E40; --hoa-quyen:#64327A; --hoa-khoa:#234B82; --hoa-ky:#9A2A1E; --on-hoa:#FBF8F2;
+  --sel:#9A2A1E; --rel:#9E7528;
+  --shadow:rgba(52,38,22,.07); --shadow-2:rgba(52,38,22,.15);
+  --dark-btn:#9A2A1E; --on-dark:#FBF8F2;
+  --flash:rgba(158,117,40,.22); --focus:#9A2A1E;
+
+  --c-rel-edge:#9E7528; --c-rel-line:#9E7528; --c-rel-dot:#9A2A1E;
+  --c-radar:#9A2A1E; --c-radar-fill:#9E7528; --c-card-ico:#735214; --c-chip-k:#735214;
+  --c-seg-track:#EBE3D4; --c-seg-on:#FBF8F2; --c-seg-on-fg:#231E1A; --c-seg-edge:#D9CEBC; --c-seg-mark:#9A2A1E;
+  --c-btn-dark:#9A2A1E; --c-btn-dark-fg:#FBF8F2;
+  --c-pick-bg:#F4E8CE; --c-pick-edge:#9E7528; --c-pick-fg:#735214;
+  --c-accent-ink:#9A2A1E;
+  --c-tt-bg:#231E1A; --c-tt-fg:#FBF8F2;
+  --c-tag-bg:#EBE3D4; --c-tag-fg:#231E1A;
+  --c-life-bg:#9A2A1E; --c-life-fg:#FBF8F2; --c-life-edge:#9A2A1E;
+  --c-tuan-bg:#9A2A1E; --c-tuan-fg:#FBF8F2; --c-triet-bg:#4D465E; --c-triet-fg:#FBF8F2;
+  --c-orn:#9E7528; --c-card-bg:#FBF8F2; --c-card-edge:#D9CEBC;
+  --c-van-dai:#1C5E40; --c-van-nien:#234B82; --c-van-nguyet:#64327A;
+  --bt-nen:#EBE3D4; --bt-nhan:#9A2A1E;
+  --vien-doi:rgba(158,117,40,.30);
+}
+
+/* ---------- Ấm (Giấy cổ trầm & đồng) ---------- */
+html[data-theme="am"]{
+  --bg:#EFE6D5; --soft:#E5DAC4; --paper:#FAF5EA; --raise:#FFFDF7; --tray:#DFD2B9;
+  --ink:#211C18; --ink2:#433A31; --ink3:#574D43;
+  --rule:#D3C5AE; --line:#877862; --edge:#756651;
+  --son:#96281C; --son-s:#F7E2DB;
+  --gold:#9A7125; --gold-ink:#6E4E12; --gold-s:#F2E4C4;
+  --ngoc:#1B5A3D; --ngoc-s:#E2EFE5;
+  --cat:#1B5A3D; --sat:#96281C; --tap:#433A31; --maj:#211C18;
+  --blue:#21477B; --blue-s:#E1EAF4; --green:#1B5A3D; --green-s:#E2EFE5; --purple:#602F75; --purple-s:#EFE3EC;
+  --hoa-loc:#1B5A3D; --hoa-quyen:#602F75; --hoa-khoa:#21477B; --hoa-ky:#96281C; --on-hoa:#FAF5EA;
+  --sel:#211C18; --rel:#9A7125;
+  --shadow:rgba(70,50,24,.08); --shadow-2:rgba(70,50,24,.16);
+  --dark-btn:#7A5818; --on-dark:#FFF9EE;
+  --flash:rgba(154,113,37,.22); --focus:#6E4E12;
+
+  --f-disp:"Tinos","Fraunces",Georgia,serif; --f-maj:"Tinos","Fraunces",Georgia,serif; --f-read:"Be Vietnam Pro",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --c-rel-edge:#9A7125; --c-rel-line:#9A7125; --c-rel-dot:#6E4E12;
+  --c-radar:#6E4E12; --c-radar-fill:#9A7125; --c-card-ico:#6E4E12; --c-chip-k:#6E4E12;
+  --c-seg-track:#E5DAC4; --c-seg-on:#FAF5EA; --c-seg-on-fg:#211C18; --c-seg-edge:#D3C5AE; --c-seg-mark:#9A7125;
+  --c-btn-dark:#7A5818; --c-btn-dark-fg:#FFF9EE;
+  --c-pick-bg:#F2E4C4; --c-pick-edge:#9A7125; --c-pick-fg:#6E4E12;
+  --c-accent-ink:#6E4E12;
+  --c-tt-bg:#211C18; --c-tt-fg:#FAF5EA;
+  --c-tag-bg:#E5DAC4; --c-tag-fg:#211C18;
+  --c-life-bg:#96281C; --c-life-fg:#FFF9EE; --c-life-edge:#96281C;
+  --c-tuan-bg:#96281C; --c-tuan-fg:#FFF9EE; --c-triet-bg:#4B4862; --c-triet-fg:#F3F0F8;
+  --c-orn:#9A7125; --c-card-bg:#FAF5EA; --c-card-edge:#D3C5AE;
+  --bt-nen:#DFD2B9; --bt-nhan:#9A7125;
+  --vien-doi:rgba(154,113,37,.32);
+}
+
+/* ---------- Tối (Mực huyền · Vàng kim · Son dịu) ---------- */
+[data-theme="toi"]{
+  --bg:#0E0C0A; --soft:#15120E; --paper:#1B1712; --raise:#241F18; --tray:#15120E;
+  --ink:#F2E8D4; --ink2:#D8CCB6; --ink3:#B8A98E;
+  --rule:#3D3220; --line:#7A6B52; --edge:#8E7D60;
+  --son:#E57A6B; --son-s:#361F1C;
+  --gold:#D9B366; --gold-ink:#D9B366; --gold-s:#2D2414;
+  --ngoc:#7CC49B; --ngoc-s:#1A2B21;
+  --cat:#7CC49B; --sat:#E57A6B; --tap:#D8CCB6; --maj:#F2E8D4;
+  --blue:#93B4E8; --blue-s:#1B2535; --green:#7CC49B; --green-s:#1A2B21; --purple:#C7A4E6; --purple-s:#2E2238;
+  --hoa-loc:#7CC49B; --hoa-quyen:#C7A4E6; --hoa-khoa:#93B4E8; --hoa-ky:#E57A6B; --on-hoa:#120F0C;
+  --sel:#D9B366; --rel:#D9B366;
+  --shadow:rgba(0,0,0,.45); --shadow-2:rgba(0,0,0,.62);
+  --dark-btn:#D9B366; --on-dark:#14100C;
+  --flash:rgba(217,179,102,.25); --focus:#D9B366;
+
+  --c-rel-edge:#D9B366; --c-rel-line:#D9B366; --c-rel-dot:#F2E8D4;
+  --c-radar:#D9B366; --c-radar-fill:#D9B366; --c-card-ico:#D9B366; --c-chip-k:#D9B366;
+  --c-seg-track:#15120E; --c-seg-on:#241F18; --c-seg-on-fg:#F2E8D4; --c-seg-edge:#3D3220; --c-seg-mark:#D9B366;
+  --c-btn-dark:#D9B366; --c-btn-dark-fg:#14100C;
+  --c-pick-bg:#2D2414; --c-pick-edge:#D9B366; --c-pick-fg:#D9B366;
+  --c-accent-ink:#D9B366;
+  --c-tt-bg:#D9B366; --c-tt-fg:#14100C;
+  --c-tag-bg:#15120E; --c-tag-fg:#F2E8D4;
+  --c-life-bg:#E57A6B; --c-life-fg:#120F0C; --c-life-edge:#E57A6B;
+  --c-tuan-bg:#E57A6B; --c-tuan-fg:#120F0C; --c-triet-bg:#93B4E8; --c-triet-fg:#120F0C;
+  --c-orn:#D9B366; --c-card-bg:#1B1712; --c-card-edge:#3D3220;
+  --c-van-dai:#7CC49B; --c-van-nien:#93B4E8; --c-van-nguyet:#C7A4E6;
+  --bt-nen:#15120E; --bt-nhan:#D9B366;
+  --vien-doi:rgba(217,179,102,.24);
+}
+
+/* Chữ Hán trong khung lá số dùng phông tự chứa */
+.han,.center .cb::before,.bt-dau-han{font-family:var(--f-han)!important}
+
+/* Vân giấy dó nhẹ bằng CSS thuần, không dùng ảnh ngoài */
+body{
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(rgba(120,96,60,.035) 1px, transparent 0),
+    radial-gradient(rgba(120,96,60,.025) 1px, transparent 0);
+  background-size:28px 28px;
+  background-position:0 0, 14px 14px;
+}
+[data-theme="toi"] body{
+  background-image:
+    radial-gradient(rgba(217,179,102,.04) 1px, transparent 0),
+    radial-gradient(rgba(217,179,102,.025) 1px, transparent 0);
+}

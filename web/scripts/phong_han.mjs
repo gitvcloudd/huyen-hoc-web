@@ -7,7 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const GOC = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const chu = new Set("甲乙丙丁戊己庚辛壬癸子丑寅卯辰巳午未申酉戌亥木火土金水問天閣");
+const chu = new Set("甲乙丙丁戊己庚辛壬癸子丑寅卯辰巳午未申酉戌亥木火土金水問天閣壹貳參紫微斗數八字命理命宮宫父母福德田宅官祿禄奴僕仆遷移迁疾厄財财帛子女夫妻兄弟身曆吉歲書冊星陰陽日月時節氣直");
 const quet = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, f.name); if (f.isDirectory()) quet(p); else if (/\.(ts|tsx|css|json|md)$/.test(f.name)) for (const c of fs.readFileSync(p, "utf8").match(/[㐀-鿿]/g) || []) chu.add(c); } };
 quet(path.join(GOC, "src"));
 const text = [...chu].sort().join("");

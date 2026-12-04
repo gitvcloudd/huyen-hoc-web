@@ -91,8 +91,8 @@ if (lam("a6")) {
   const dau = await p.evaluate(() => ["Năm sinh", "Tháng sinh", "Ngày sinh", "Giờ sinh"].map((l) => document.querySelector(`[aria-label="${l}"]`).value));
   ok(dau.every((x) => x === "") && await p.locator('.sx [aria-pressed="true"]').count() === 0, "năm, tháng, ngày, giờ, giới tính để trống", dau.join(","));
   await p.locator(".go").click(); await cho(p);
-  let s = await p.evaluate(() => ({ loi: document.querySelector("#loi-nhap").textContent, tieu: document.activeElement?.getAttribute("aria-label"), inv: document.querySelector('[aria-label="Năm sinh"]').getAttribute("aria-invalid") }));
-  ok(s.loi === "Chọn năm sinh." && s.tieu === "Năm sinh" && s.inv === "true", "bấm Lập khi chưa chọn: báo ở ô năm, tiêu điểm nhảy vào ô đó", JSON.stringify(s));
+  let s = await p.evaluate(() => ({ loi: document.querySelector("#loi-nhap").textContent, tieu: document.activeElement?.getAttribute("aria-label"), inv: document.querySelector('[aria-label="Ngày sinh"]').getAttribute("aria-invalid") }));
+  ok(s.loi === "Chọn ngày sinh." && s.tieu === "Ngày sinh" && s.inv === "true", "bấm Lập khi chưa chọn: báo ở ô ngày, tiêu điểm nhảy vào ô đó", JSON.stringify(s));
   ok(p.url().includes("/lap-la-so"), "không lập lá số khi thiếu");
   await p.selectOption('[aria-label="Năm sinh"]', "1990"); await p.selectOption('[aria-label="Tháng sinh"]', "2"); await p.selectOption('[aria-label="Ngày sinh"]', "30");
   await p.locator(".go").click(); await cho(p);
@@ -210,7 +210,7 @@ if (lam("b1")) {
   const yc = []; p.on("request", (r) => yc.push(r.url()));
   await den(p, "/ho-so/kiemphonghanx/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026");
   await p.waitForSelector("#ban .bt-o"); await cho(p, 500);
-  const f = await p.evaluate(async () => { await document.fonts.ready; const o = document.querySelector("#ban .bt-o"); return { fam: getComputedStyle(o).fontFamily, ok: document.fonts.check('500 28px "VTC Han"', "甲庚子"), nap: [...document.fonts].some((x) => x.family.replace(/"/g, "") === "VTC Han" && x.status === "loaded") }; });
+  const f = await p.evaluate(async () => { await document.fonts.ready; const o = document.querySelector("#ban .bt-o"); return { fam: getComputedStyle(o).fontFamily, ok: document.fonts.check('500 28px "VTC Han"', "甲庚子問壹貳參"), nap: [...document.fonts].some((x) => x.family.replace(/"/g, "") === "VTC Han" && x.status === "loaded") }; });
   const tep = yc.find((u) => u.includes("/phong/noto-serif-sc-han-500.woff2"));
   const co = tep ? (await (await fetch(tep)).arrayBuffer()).byteLength : 0;
   ok(f.fam.startsWith('"VTC Han"') && f.ok && f.nap, "ô can chi dùng phông chữ Hán tự chứa, đã nạp", JSON.stringify(f));
@@ -296,13 +296,14 @@ if (lam("b6")) {
   r = await post(JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026, tz: "abc" }));
   j = await r.json();
   ok(r.status === 400 && !/Traceback|engine|bazi_calc|\\\\/.test(JSON.stringify(j)), "lỗi nhập không lộ đường dẫn máy, tên script", `${r.status} ${j.loi}`);
-  // Giả Python treo: chạy thêm một máy chủ ở cổng 3101 với BAT_TU_SCRIPT trỏ tới tệp ngủ 120 giây, hạn chờ 3 giây.
+  // Giả Python treo: chạy thêm một máy chủ ở cổng phụ (tránh trùng BASE) với BAT_TU_SCRIPT trỏ tới tệp ngủ 120 giây, hạn chờ 3 giây.
   const { spawn } = await import("node:child_process");
-  const may = spawn("npx next start -p 3101", { cwd: process.cwd(), shell: true, env: { ...process.env, BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" }, detached: process.platform !== "win32" });
+  const portTreo = new URL(BASE).port === "3101" ? 3103 : 3101;
+  const may = spawn(`npx next start -p ${portTreo}`, { cwd: process.cwd(), shell: true, env: { ...process.env, BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" }, detached: process.platform !== "win32" });
   let san = false; may.stdout.on("data", (d) => { if (/ready/i.test(String(d))) san = true; });
   for (let k = 0; k < 80 && !san; k++) await new Promise((x) => setTimeout(x, 250));
   const t0 = Date.now();
-  r = await fetch("http://localhost:3101/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
+  r = await fetch(`http://localhost:${portTreo}/api/bat-tu`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
   j = await r.json(); const ms = Date.now() - t0;
   ok(r.status === 504 && /quá lâu/.test(j.loi) && ms < 10000, "Python treo: dừng sau hạn chờ, 504, câu tiếng Việt", `${r.status} ${j.loi} ${ms} ms`);
   dungMay(spawn, may);
@@ -318,7 +319,7 @@ if (lam("b7")) {
   for (const u of ["/icon.png", "/apple-icon.png", "/favicon.ico", "/og.png"]) { const r = await fetch(BASE + u); ok(r.ok && (await r.arrayBuffer()).byteLength > 0, `có ${u}`); }
   const { ctx, p } = await moTrang(b, 1440, "toi");
   await den(p, "/");
-  ok(await p.evaluate(() => document.querySelector('meta[name="theme-color"]')?.getAttribute("content")) === "#17191D", "theme-color theo theme Tối");
+  ok(await p.evaluate(() => document.querySelector('meta[name="theme-color"]')?.getAttribute("content")) === "#0E0C0A", "theme-color theo theme Tối");
   await ctx.close();
 }
 

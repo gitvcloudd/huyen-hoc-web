@@ -14,6 +14,13 @@ const cho = (sel) => async (p) => p.waitForSelector(sel, { timeout: 30000 });
 const TRANG = [
   ["trang không tìm thấy", "/khong-co"], ["trang nhập mã", "/vao"],
   ["trang chủ", "/"], ["trang chủ · menu", "/", async (p) => p.locator("#menuB").click()], ["trang nhập", "/lap-la-so"],
+  ["Lịch vạn niên · ngày", "/lich-van-nien"],
+  ["Lịch vạn niên · tháng", "/lich-van-nien?che=thang"],
+  ["Lịch vạn niên · đổi ngày", "/lich-van-nien?che=doi-ngay"],
+  ["Chọn ngày tốt", "/chon-ngay-tot"],
+  ["Xem tuổi nhanh", "/xem-tuoi"],
+  ["Hồ sơ đã lập", "/ho-so"],
+  ["Phương pháp", "/phuong-phap"],
   ["Tử Vi · Luận giải", TU_VI], ["Tử Vi · tab Lá số", TU_VI, LS], ["Tử Vi · tấm chi tiết cung", TU_VI, async (p) => { await LS(p); await p.locator("#ch .cell.is-life").click(); }],
   ["Tử Vi · phóng to", TU_VI, async (p) => { await LS(p); await p.locator("#zoomB").click(); }], ["Tử Vi · Hỏi AI", TU_VI, async (p) => p.locator("#mt-ai").click()],
   ["Bát tự · Luận giải", BAT_TU, cho(".bt-luan .tabs")], ["Bát tự · tab Lá số", BAT_TU, async (p) => { await cho(".bt-luan .tabs")(p); await LS(p); }],

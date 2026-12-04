@@ -7,7 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
-const css = ["pa4/theme.css", "ngu-hanh.css"].map((f) => fs.readFileSync(path.join(HERE, "..", "..", "src", "styles", f), "utf8")).join("\n").replace(/\/\*[\s\S]*?\*\//g, "");
+const css = ["pa4/theme.css", "ngu-hanh.css", "alt-theme.css"].map((f) => fs.readFileSync(path.join(HERE, "..", "..", "src", "styles", f), "utf8")).join("\n").replace(/\/\*[\s\S]*?\*\//g, "");
 const THEMES = ["sang", "am", "toi"], TEN = { sang: "Sáng", am: "Ấm", toi: "Tối" };
 function block(sel) {
   const out = {};
@@ -91,8 +91,11 @@ if (process.argv[2] === "dong") {
   };
   const CA = [
     [1440, "chu", "/", []], [1440, "nhap", "/lap-la-so", []],
+    [1440, "lich-ngay", "/lich-van-nien", []], [1440, "lich-thang", "/lich-van-nien?che=thang", []], [1440, "lich-doi", "/lich-van-nien?che=doi-ngay", []],
+    [1440, "chon-ngay", "/chon-ngay-tot", []], [1440, "xem-tuoi", "/xem-tuoi", []], [1440, "ho-so", "/ho-so", []], [1440, "phuong-phap", "/phuong-phap", []],
     [1440, "tu-vi", TU_VI, []], [1440, "tu-vi chọn", TU_VI, ["#ch .cell.is-life"]], [1440, "tu-vi Hỏi AI", TU_VI, [".big button:nth-child(2)"]],
-    [390, "chu", "/", []], [390, "chu menu", "/", ["#menuB"]], [390, "tu-vi lá số", TU_VI, ["#mt-laso"]], [390, "tu-vi tấm chi tiết", TU_VI, ["#mt-laso", "#ch .cell.is-life"]],
+    [390, "chu", "/", []], [390, "chu menu", "/", ["#menuB"]], [390, "lich-thang", "/lich-van-nien?che=thang", []], [390, "xem-tuoi", "/xem-tuoi", []],
+    [390, "tu-vi lá số", TU_VI, ["#mt-laso"]], [390, "tu-vi tấm chi tiết", TU_VI, ["#mt-laso", "#ch .cell.is-life"]],
     [1440, "bát tự", BAT_TU, ["!.bt-ban"]], [1440, "bát tự chọn chữ", BAT_TU, ["!.bt-ban", '.bt-o[data-o="ngay-can"]']], [1440, "bát tự căn cứ", BAT_TU, ["!.bt-luan", '[data-che="cancu"]']],
     [1440, "bát tự vận trình", BAT_TU, ["!.bt-luan", '[data-chuong="van"]']], [390, "bát tự lá số", BAT_TU, ["!.bt-luan .tabs", "#mt-laso", "!.bt-ban"]],
     [1440, "bát tự căn cứ chương", BAT_TU, ["!.bt-luan .tabs", '[data-che="cancu"]', '[data-chuong="c5"]']], [1440, "bát tự chọn đường", BAT_TU, ["!.bt-nhan", ".bt-nhan"]],

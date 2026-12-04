@@ -1,8 +1,9 @@
 "use client";
 /* Thanh đầu trang kết quả (YEU_CAU_VIEC2.md mục 4): ‹ Quay lại · tên và ngày sinh · công tắc Tử Vi / Bát tự ·
    tầng thời gian · Lá số đã lập · giao diện. Trên điện thoại thêm ba tab Lá số / Luận giải / Hỏi AI ngay dưới. */
-import { KHUNG } from "@/chu/vi";
+import { KHUNG, TEN_TRANG } from "@/chu/vi";
 import Link from "next/link";
+import AnTrien from "./AnTrien";
 import ChiaSe from "./ChiaSe";
 import DaLap from "./DaLap";
 import ThemeMenu from "./ThemeMenu";
@@ -21,6 +22,7 @@ export default function ThanhKetQua({ hs, mon, tang, mtab, onMTab }: { hs: HoSo;
     <>
     <header className="top">
       <a className="bo-qua" href="#lcol">{KHUNG.boQuaLaSo}</a><a className="bo-qua" href="#rc">{KHUNG.boQuaLuan}</a>
+      <Link className="alt-kq-home" href="/" aria-label={TEN_TRANG} title={TEN_TRANG}><AnTrien size={24} /></Link>
       <Link className="back" href="/lap-la-so" aria-label={KHUNG.quayLaiNhan}>‹<span> {KHUNG.quayLai}</span></Link>
       <span className="dt">{ngayHien(hs)}<small>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten : ""}</small></span>
       <nav className="mon-sw" aria-label={KHUNG.mon}>

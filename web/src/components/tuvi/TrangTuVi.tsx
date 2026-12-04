@@ -130,10 +130,10 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   }, [taiMo]);
 
   const decade = m.decades[vc.d];
-  const T: [string, string][] = [["goc", Q.banMenh], ["dai", C.daiHan(decade.fromAge, decade.toAge)], ["nien", C.luuNien(vc.y)], ["nguyet", C.luuNguyet(vc.tang === "nguyet" ? vc.mo : undefined)], ["nhat", C.luuNhat], ["thoi", C.luuThoi]];
+  const T: [string, string][] = [["goc", Q.banMenh], ["dai", C.daiHan(decade.fromAge, decade.toAge)], ["nien", C.luuNien(vc.y)], ["nguyet", C.luuNguyet(vc.tang === "nguyet" ? vc.mo : undefined)]];
   const tang = (cls: string, id: string) => (
     <div className={cls} id={id} role="group" aria-label={Q.tangThoiGian}>
-      {T.map(([k, t]) => <button key={k} type="button" aria-pressed={vc.tang === k} disabled={k === "nhat" || k === "thoi"} title={k === "nhat" || k === "thoi" ? Q.sapCo : undefined}
+      {T.map(([k, t]) => <button key={k} type="button" aria-pressed={vc.tang === k}
         onClick={() => setVc({ ...vc, tang: k as VanChon["tang"] })}>{t}</button>)}
     </div>
   );
@@ -202,7 +202,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               </div>
             </div>
           </div>
-          {ai ? null : <div className="tabs" role="tablist" aria-label={C.chuDe}>{TABS.map(([k, t, cung]) => <button key={k} type="button" role="tab" data-tab={k} aria-selected={tab === k} title={C.cung(cung)} onClick={() => chonTab(k)}>{t}</button>)}</div>}
+          {ai ? null : <div className="tabs tabs-2h tabs-tv" role="tablist" aria-label={C.chuDe}>{TABS.map(([k, t, cung]) => <button key={k} type="button" role="tab" data-tab={k} data-sub={cung} aria-selected={tab === k} title={C.cung(cung)} onClick={() => chonTab(k)}>{t}</button>)}</div>}
           {ai ? <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} />
             : <BaiLuan m={m} tab={tab} sel={sel} hep={hep} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onChonTab={chonTab} />}
         </main>

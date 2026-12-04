@@ -79,25 +79,30 @@ console.log("== Máy tính 1536");
   await ctx.close();
 }
 
-console.log("\n== Trang chủ và trang nhập (máy tính 1440)");
+console.log("\n== Trang chủ Thiên Bàn và trang nhập 3 bước (máy tính 1440)");
 {
   const { ctx, p } = await moTrang(b, 1440, "sang");
   await den(p, "/");
-  await p.mouse.move(720, 450); await p.mouse.wheel(0, 300); await p.waitForTimeout(1200);
-  ok((await p.locator('.h-nav [aria-current="true"]').textContent()) === "Bát Tự", "cuộn một nấc thì sang mục 2 (Bát Tự)");
-  await p.locator(".h-nav button").first().click(); await p.waitForTimeout(800);
-  ok((await p.locator(".h-right em").textContent()) === "01", "bấm menu Lá số Tử Vi thì cuộn về mục 1");
-  ok((await p.locator(".h-card.is-off").count()) === 2, "Xem hợp, Thư viện ghi Sắp có, không bấm được");
-  const op = await p.evaluate(() => getComputedStyle(document.querySelector(".h-card .h-txt")).opacity);
-  ok(op === "0", "tranh sáng rõ, mô tả ẩn khi chưa di chuột");
-  await p.locator(".h-sec .h-card").nth(1).hover(); await p.waitForTimeout(400);
-  ok(await p.evaluate(() => getComputedStyle(document.querySelectorAll(".h-card .h-txt")[1]).opacity === "1"), "di chuột vào tranh thì hiện mô tả");
-  await p.locator(".h-sec .h-card").nth(1).click(); await p.waitForURL(/lap-la-so\?mon=bat-tu/); await p.waitForTimeout(500);
-  ok(await p.evaluate(() => document.querySelector('.mon-chon [aria-pressed="true"]').textContent === "Bát Tự"), "bấm tranh Bát Tự thì sang trang nhập, chọn sẵn Bát Tự");
-  await p.selectOption('[aria-label="Giờ sinh"]', "20");
+  const hc = await p.evaluate(() => ({
+    wedges: document.querySelectorAll(".alt-tb-wedge").length,
+    tools: document.querySelectorAll(".alt-tool-card").length,
+    off: document.querySelectorAll(".alt-tool-card.is-off").length,
+    gio: document.querySelectorAll(".alt-gio-o").length,
+    hd: document.querySelectorAll(".alt-gio-o.is-hd").length,
+    mini: document.querySelectorAll(".alt-mini-cell").length,
+  }));
+  ok(hc.wedges === 12 && hc.tools === 6 && hc.off === 0 && hc.gio === 12 && hc.hd === 6 && hc.mini === 12, "trang chủ: đủ Thiên Bàn 12 cung, 6 công cụ, 12 canh giờ (6 Hoàng đạo), bàn 4×4", JSON.stringify(hc));
+  await p.locator(".alt-tb-pills button", { hasText: "Quan Lộc" }).click(); await p.waitForTimeout(150);
+  ok(/Cung Quan Lộc/.test(await p.locator(".alt-tb-center").innerText()), "chọn cung trên Thiên Bàn: tâm hiện ý nghĩa cung đó");
+  await p.locator(".alt-mini-cell", { hasText: "Quan Lộc" }).click(); await p.waitForTimeout(150);
+  ok(/Cung Quan Lộc/.test(await p.locator(".alt-mh-card").innerText()) && (await p.locator(".alt-mini-svg line").count()) === 4, "minh họa 4×4: bấm cung đổi thẻ tóm tắt và vẽ 4 tia");
+  await p.locator(".alt-tool-card", { hasText: "Bát Tự Tứ Trụ" }).click(); await p.waitForURL(/lap-la-so\?mon=bat-tu/); await p.waitForTimeout(400);
+  ok(await p.evaluate(() => document.querySelector('.mon-chon [aria-pressed="true"]').textContent === "Bát Tự"), "bấm thẻ Bát Tự thì sang trang nhập, chọn sẵn Bát Tự");
+  ok((await p.locator(".alt-step").count()) === 3, "trang nhập có đủ 3 bước 壹 貳 參");
+  await p.locator(".alt-canh-grid button", { hasText: "Tuất" }).click(); await p.waitForTimeout(100);
   const gio = await p.evaluate(() => ({ t: document.querySelector(".gio-r").textContent, b: [...document.querySelectorAll(".gio-r b")].map((x) => x.textContent).join() }));
-  ok(gio.t === "20:00 thuộc giờ Tuất (19:00–20:59)" && gio.b === "giờ Tuất", "dòng giờ một dòng, một điểm nhấn", gio.t);
-  await p.selectOption('[aria-label="Năm sinh"]', "1990"); await p.selectOption('[aria-label="Tháng sinh"]', "9"); await p.selectOption('[aria-label="Ngày sinh"]', "19");
+  ok(gio.t === "19:00 thuộc giờ Tuất (19:00–20:59)" && gio.b === "giờ Tuất", "chọn canh giờ Tuất trên lưới 6×2 đồng bộ ô giờ", gio.t);
+  await p.selectOption('[aria-label="Ngày sinh"]', "19"); await p.selectOption('[aria-label="Tháng sinh"]', "9"); await p.selectOption('[aria-label="Năm sinh"]', "1990");
   await p.locator('.sx button', { hasText: "Nam" }).click();
   await p.locator(".mon-chon button").first().click(); await p.locator(".go").click(); await p.waitForURL(/\/ho-so\/[a-z2-9]{12}\/tu-vi#/); await p.waitForTimeout(600);
   ok(await p.evaluate(() => !!document.querySelector("#ch .cell")), "lập lá số thì mở trang Tử Vi với mã hồ sơ khó đoán");
@@ -112,8 +117,8 @@ console.log("\n== Điện thoại 390 × 844, dpr 3");
 {
   const { ctx, p } = await moTrang(b, 390, "sang");
   await den(p, "/");
-  const hm = await p.evaluate(() => ({ cards: document.querySelectorAll(".hm-card").length, w: Math.round(document.querySelector(".hm-card").getBoundingClientRect().width), snap: getComputedStyle(document.documentElement).scrollSnapType }));
-  ok(hm.cards === 4 && hm.w >= 350 && hm.snap.startsWith("y") && !hm.snap.includes("mandatory"), "trang chủ: 4 tranh xếp dọc, cuộn dừng nhẹ", JSON.stringify(hm));
+  const hm = await p.evaluate(() => ({ tools: document.querySelectorAll(".alt-tool-card").length, gio: document.querySelectorAll(".alt-gio-o").length, tran: document.documentElement.scrollWidth - document.documentElement.clientWidth }));
+  ok(hm.tools === 6 && hm.gio === 12 && hm.tran <= 0, "trang chủ: đủ 6 công cụ, 12 canh giờ, không tràn ngang", JSON.stringify(hm));
   await p.locator("#menuB").click(); await p.waitForTimeout(150);
   ok(await p.evaluate(() => !document.querySelector("#menuS").hidden), "nút menu mở tấm danh sách mục");
   await p.keyboard.press("Escape"); await p.waitForTimeout(150);

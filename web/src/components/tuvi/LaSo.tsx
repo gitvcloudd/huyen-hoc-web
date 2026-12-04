@@ -65,6 +65,7 @@ export function Center({ m }: { m: TLaSo }) {
   return (
     <div className="center">
       <div className="cb">TỬ VI</div><div className="cs">{`${m.amDuong}   ${m.cuc}`}</div>
+      {m.napAm ? <div className="cs-sub">{`${m.napAm}${m.menhCuc ? ` · ${m.menhCuc}` : ""}`}</div> : null}
       <div className="cn-tt"><span>Tứ trụ</span>
         <table className="tutru"><thead><tr><th>Năm</th><th>Tháng</th><th>Ngày</th><th>Giờ</th></tr></thead>
           <tbody><tr>{m.tuTru.map((t, k) => <td key={k}>{t.split(" ").map((x, j) => <span key={j}>{x}</span>)}</td>)}</tr></tbody></table></div>

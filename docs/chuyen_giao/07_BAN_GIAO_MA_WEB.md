@@ -68,28 +68,31 @@ web/
 │   ├── chep_bo_tinh.mjs    kiểm SHA-256 và chép engine/bat_tu vào bo-tinh/ (prebuild)
 │   ├── chep_goi_luan.mjs   kiểm SHA-256 và chép luan/goi/tu_vi/v1 vào public/goi-luan/ (prebuild)
 │   ├── chep_css_pa4.mjs    chép CSS PA4 vào src/styles/pa4 (không sửa tay các tệp đó)
-│   ├── phong_han.mjs       tạo lại tập con phông chữ Hán
-│   ├── bieu_tuong.mjs      dựng hai phương án biểu tượng, favicon, ảnh Open Graph
+│   ├── phong_han.mjs       tạo lại tập con phông chữ Hán (83 chữ trên nhánh `alt-thien-ban`)
+│   ├── bieu_tuong.mjs      dựng hai phương án biểu tượng (triện `問`), favicon, ảnh Open Graph
+│   ├── lich/               kiểm thư viện lịch Việt Nam (`kiem_lich.mjs`, 5/5)
 │   ├── tu-vi/              kiểm khớp 50 vector Python ↔ TS (`kiem_khop_luan.mjs`)
 │   ├── bat-tu/             kiểm khớp bộ tính, bộ đổi, căn cứ; dựng bài mẫu
-│   └── kiem/               kiểm giao diện (Playwright), chụp ảnh; chung.mjs dùng chung; gia/ tệp giả để kiểm
+│   └── kiem/               kiểm giao diện (Playwright), chụp ảnh (`chup_alt.mjs`, `kiem_cong_cu_muc3.mjs`); chung.mjs dùng chung; gia/ tệp giả để kiểm
 └── src/
     ├── proxy.ts            lớp mã vào trang (Next 16 gọi middleware là proxy)
     ├── app/
     │   ├── layout.tsx, page.tsx, not-found.tsx, error.tsx, global-error.tsx, robots.ts, manifest.ts, icon.png, apple-icon.png, favicon.ico
-    │   ├── lap-la-so/, ho-so/[ma]/{tu-vi,bat-tu}/, vao/, thu-vien/, xem-hop/, phuong-phap/
+    │   ├── lap-la-so/, ho-so/, ho-so/[ma]/{tu-vi,bat-tu}/, lich-van-nien/, chon-ngay-tot/, xem-tuoi/, vao/, thu-vien/, xem-hop/, phuong-phap/
     │   └── api/            bat-tu/ (POST lá số), bat-tu/bai/ (GET bài luận), vao/ (POST mã vào trang)
     ├── chu/vi.ts           mọi chữ giao diện tiếng Việt và tên trang
     ├── components/
-    │   ├── khung/          ThanhDau, ThanhKetQua, ChiaSe, DaLap (DanhSachDaLap), ThemeMenu, HoiAI, SapCo, KetQua, GhiChuUngDung
-    │   ├── trang-chu/      trang chủ
-    │   ├── nhap/           trang nhập chung
+    │   ├── khung/          AnTrien, ThanhDau, ThanhKetQua, TrangHoSo, ChiaSe, DaLap (DanhSachDaLap), ThemeMenu, HoiAI, SapCo, KetQua, GhiChuUngDung
+    │   ├── trang-chu/      TrangChu, ThienBanSvg (vòng Thiên Bàn 12 cung SVG)
+    │   ├── lich/           BangLichNgay, TrangLichVanNien, TrangChonNgayTot, TrangXemTuoi
+    │   ├── nhap/           trang nhập 3 bước `壹 貳 參`
     │   ├── vao/            ô nhập mã vào trang
     │   ├── tuvi/           LaSo, TrangTuVi, phan-tich
     │   └── bat-tu/         BanTuTru (XuongBan), KhoiNguHanh, ThuocVan, KhungLuan, TrangBatTu
     ├── du-lieu/            bài mẫu của lá số giả (md và json)
     ├── lib/
     │   ├── ho-so.ts        hồ sơ, mã, đường dẫn #, danh sách, xuất và nhập tệp
+    │   ├── lich/           lich.ts, chon-ngay.ts, xem-tuoi.ts, use-hom-nay.ts
     │   ├── nam-xem.ts      năm xem theo hôm nay (giờ Việt Nam)
     │   ├── mui-gio.ts      múi giờ lịch sử Việt Nam, múi giờ nước ngoài
     │   ├── kiem-ngay.ts    kiểm ngày có thật (dương, âm lịch)
@@ -100,19 +103,24 @@ web/
     │   ├── tuvi/           core (lập số), hinh (đo vẽ), luan (tiện ích tab, Tứ Hóa, danh sách từ điển)
     │   ├── luan/tu-vi/     bộ luận nền TS (`tvdsl`, `khop`, `chon`, `viet`, `tai-goi`, `sha256`, `dac-trung`)
     │   └── bat-tu/         phieu, doi, can-cu, ve-duong, van, chay-py
-    └── styles/             fonts (kèm phông chữ Hán), pa4/ (chép), ngu-hanh.css, site.css, bat-tu.css, in.css (trang in A4)
+    └── styles/             fonts (Tinos + VTC Han + Be Vietnam Pro + IBM Plex), pa4/ (chép), ngu-hanh.css, alt-theme.css, site.css, bat-tu.css, alt.css, in.css (trang in A4)
 ```
 
 **Định tuyến:**
 
 | Đường dẫn | Tệp | Dữ liệu đọc |
 |---|---|---|
-| `/` | `src/app/page.tsx` → `TrangChu` | localStorage `hh-ho-so` |
+| `/` | `src/app/page.tsx` → `TrangChu` | localStorage `hh-ho-so`, `@nhatnguyet/am-lich`, `@nhatnguyet/ziwei` |
 | `/lap-la-so?mon=` (`#sua=<mã>&…` để sửa) | `src/app/lap-la-so/page.tsx` → `LapLaSo` | localStorage `hh-ho-so`, phần `#` |
+| `/ho-so` | `src/app/ho-so/page.tsx` → `TrangHoSo` | localStorage `hh-ho-so` |
 | `/ho-so/[ma]/tu-vi#…` | `src/app/ho-so/[ma]/tu-vi/page.tsx` → `KetQua` → `TrangTuVi` | phần `#` (hoặc `?` cũ), `hh-ho-so`; `@nhatnguyet/ziwei` |
 | `/ho-so/[ma]/bat-tu#…` | `src/app/ho-so/[ma]/bat-tu/page.tsx` → `KetQua` → `TrangBatTu` | phần `#`; `POST /api/bat-tu`; `GET /api/bat-tu/bai`; sessionStorage |
+| `/lich-van-nien` (`?che=ngay\|thang\|doi-ngay`) | `src/app/lich-van-nien/page.tsx` → `TrangLichVanNien` | `@nhatnguyet/am-lich`, `src/lib/lich/` |
+| `/chon-ngay-tot` | `src/app/chon-ngay-tot/page.tsx` → `TrangChonNgayTot` | `src/lib/lich/chon-ngay.ts` |
+| `/xem-tuoi` | `src/app/xem-tuoi/page.tsx` → `TrangXemTuoi` | `src/lib/lich/xem-tuoi.ts` |
 | `/vao?tiep=` | `src/app/vao/page.tsx` → `NhapMa` | `POST /api/vao` |
-| `/thu-vien`, `/xem-hop`, `/phuong-phap` | `src/app/*/page.tsx` → `SapCo` | không |
+| `/phuong-phap` | `src/app/phuong-phap/page.tsx` | Tĩnh + `phien-ban.ts` |
+| `/thu-vien`, `/xem-hop` | `src/app/*/page.tsx` → `SapCo` | không (không gắn vào menu Mức 3) |
 | `/robots.txt`, `/manifest.webmanifest` | `src/app/robots.ts`, `manifest.ts` | không |
 | `POST /api/bat-tu` | `src/app/api/bat-tu/route.ts` | chạy `api/bat_tu.py` |
 | `GET /api/bat-tu/bai` | `src/app/api/bat-tu/bai/route.ts` | `src/du-lieu/bat-tu-mau.json`; ba ca qua `api/bat_tu.py` khi bật biến |
@@ -176,6 +184,8 @@ Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng c�
 | Bộ ảnh Việc 2 | `node scripts/kiem/chup.mjs <thư mục> [khổ] [theme] [trạng thái]` | bộ ảnh của Việc 2 | không tràn, không lỗi | 90 ảnh, không lỗi | không chạy lại (bộ Việc 2b thay) |
 
 Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việc 2b không phép kiểm nào tụt. Ngày 29/11/2026 Antigravity đã chạy lại toàn bộ Phần 2 và Phần 5 khi nhận việc (chi tiết ở `docs/chuyen_giao/BAO_CAO_NHAN_VIEC.md`): dựng `14,18 s`, lint `28,43 s`, kiểu `5,40 s`; 15 phép kiểm Phần 5 đều khớp kết quả Việc 2b.
+
+**Nhánh giao diện `alt-thien-ban` (04/12/2026, chạy trên cổng `3101`):** đạt toàn bộ Phần 5 cộng thêm `kiem_lich.mjs` (`5/5`, `0,1 s`) và `kiem_cong_cu_muc3.mjs` (`22/22` Chromium `15,7 s`, WebKit `22,0 s`): `tsc`/`eslint`/`build` 0 lỗi (`22` route), `kiem_khop_luan` (`50/50`, TB `13,0 ms`), `kiem_khop` (`1/1` lá số giả), `kiem_doi` (`3/3`), `kiem_can_cu` (`367/554`), `kiem_hau_truong` (`109/109`, `106,4 s`), `kiem_tuong_tac_tu_vi` (`44/44` Chromium `19,3 s` & WebKit `30,5 s`), `kiem_tuong_tac_bat_tu` (`55/55` Chromium `23,9 s` & WebKit `33,9 s`), `kiem_tro_nang` (đạt 23 trạng thái `390px` + 13 trang `200%`, `58,2 s` Chromium & `141,6 s` WebKit), `kiem_tuong_phan dong` (`87/87` cặp × 3 theme + `27` trạng thái × 3 theme, `139,2 s`), `kiem_la_so_tu_vi` (`229,7 s`), `kiem_duong_noi` (`105/105`, `240,2 s`), `kiem_in` (`28`/`15` trang × 3 theme, `162,5 s`), và chụp `44` ảnh đối chiếu `chup_alt.mjs` (`0` tràn ngang, `0` lỗi console, `85,1 s`). Chi tiết ở `docs/thiet_ke/ALT_THIEN_BAN_BAO_CAO.md`.
 
 **Kiểm tự động trên GitHub** (`.github/workflows/kiem-web.yml`, từ Việc 2b Giai đoạn 7, bổ sung `kiem_khop_luan.mjs` ở WP7): mỗi lần đẩy lên mọi nhánh và mỗi pull request, trên Ubuntu: lint, kiểu, dựng, kiểm khớp (lá số giả), kiểm khớp luận Tử Vi 50 vector, hậu trường, tương tác Tử Vi, tương tác Bát tự, trợ năng trên Chromium và WebKit; khoảng 7 phút. Bước đầu thất bại nếu `BAT_TU_CA_MAU` được đặt. Các bộ dài (đường nối, ô cung, so điểm ảnh, tương phản, bộ ảnh) vẫn chạy ở máy nhà. Bật bảo vệ nhánh `main`: hướng dẫn ở `VIEC2B_BAO_CAO.md`, Giai đoạn 7. Thêm một bộ kiểm vào máy kiểm: thêm một bước `run:` trong tệp workflow, giữ tổng thời gian dưới 8 phút.
 

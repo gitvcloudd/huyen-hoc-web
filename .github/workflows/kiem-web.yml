@@ -88,6 +88,9 @@ jobs:
           done
           cat /tmp/next.log; exit 1
 
+      - name: Kiểm đơn vị lịch vạn niên
+        run: node scripts/lich/kiem_lich.mjs
+
       - name: Kiểm khớp bộ tính (lá số giả)
         run: node scripts/bat-tu/kiem_khop.mjs
 
@@ -101,6 +104,8 @@ jobs:
         run: node scripts/kiem/kiem_tuong_tac_tu_vi.mjs
       - name: Tương tác Bát tự (Chromium)
         run: node scripts/kiem/kiem_tuong_tac_bat_tu.mjs
+      - name: Công cụ Mức 3 (Chromium)
+        run: node scripts/kiem/kiem_cong_cu_muc3.mjs
       - name: Trợ năng (Chromium)
         run: node scripts/kiem/kiem_tro_nang.mjs
 
@@ -109,6 +114,9 @@ jobs:
         env: { TRINH_DUYET: webkit }
       - name: Tương tác Bát tự (WebKit)
         run: node scripts/kiem/kiem_tuong_tac_bat_tu.mjs
+        env: { TRINH_DUYET: webkit }
+      - name: Công cụ Mức 3 (WebKit)
+        run: node scripts/kiem/kiem_cong_cu_muc3.mjs
         env: { TRINH_DUYET: webkit }
       - name: Trợ năng (WebKit)
         run: node scripts/kiem/kiem_tro_nang.mjs
