@@ -106,6 +106,42 @@ Bảng đầy đủ kèm đề xuất ở `00`:
 | **2** | **Hoàn tất Bát Tự nền v1 (`WP12` → `WP8`):** phát hành R12.3 ở `BAT_TU_WORKSPACE` (nhóm A + C1 + A11), đưa sang `engine/bat_tu/`, rồi viết 120 đoạn lõi Nhật chủ × Nguyệt lệnh & bỏ trạng thái `chua` trên `web/` | `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, `04` mục 5, `06` WP12 & WP8 |
 | **3** | **Hoàn thiện phát hành v1:** gom sửa các câu chữ Tử Vi còn cấn; quyết `D5` để mở đường AI (`WP9`); triển khai Vercel kèm `MA_VAO_TRANG` (`07` Phần 10) | `05`, `06` WP9, `07` Phần 10 |
 
+### 9.1 Chi tiết Việc 1: Nâng cấp Giao diện 4 phần & Dọn chữ trên `web/` (người dùng đã duyệt Hướng 2)
+
+Người dùng đã xem đối chiếu với `ouranic.cn` và chọn **Hướng 2** cho phần nâng cấp giao diện này:
+
+- **Phần 1 — Thanh tab chương (Hướng 2 đã chốt):**
+  - Bỏ khung hộp xám kiểu segmented-control bao quanh thanh tab nhiều dòng; chuyển sang thanh tab tối giản 2 hàng cân đối:
+    - **Tử Vi (`6 + 7`):** Hàng 1 `Tổng quan · Mệnh (Tính cách) · Sự nghiệp · Tài lộc · Tình duyên · Phúc đức`; Hàng 2 `Đi xa · Nhà đất · Sức khỏe · Con cái · Cha mẹ · Anh chị em · Bạn bè, cộng sự` (hoặc giữ khóa tab hiện hành nhưng xếp cân `6+7`), kèm dòng phụ đề tiếng Việt tự nhiên ngay dưới tiêu đề mỗi chương.
+    - **Bát Tự (`6 + 5`):** Chia 2 hàng cân đối cho 11 chương.
+- **Phần 2 — Khung lá số & thanh đầu Tử Vi (`TrangTuVi.tsx`, `LaSo.tsx`, `ThanhKetQua.tsx`):**
+  - Thanh đầu gọn 1 hàng (~54 px ở khổ `1440 px`): chữ `Giao diện` không bị rớt dòng, bỏ mũi tên cuộn thừa, ẩn 2 nút vô hiệu hóa `Lưu nhật / Lưu thời`.
+  - Cân lại tỷ lệ 2 cột lá số / bài luận (~38/62 học nguyên tắc bố cục của `ouranic.cn`, không chép mã hay tài sản) để đủ 12 cung nằm gọn trong khung `1440×900` không bị cắt đáy.
+  - Phân cấp thị giác sao trong ô cung: chính tinh nổi bật rõ, cát tinh / sát tinh tách nhóm dễ quét, tạp diệu nhỏ và nhạt hơn; đưa các trường đã tính sẵn (`napAm`, `thuanLy`, `menhCuc`) lên Thiên Bàn; chỉ giữ 1 cụm chọn Đại hạn/Lưu niên ở trên (bỏ lặp ở dưới); làm dịu độ mờ Tam phương tứ chính và chấm neo.
+- **Phần 3 — Trang Bát Tự, Form `/lap-la-so` & Trang chủ (`BanTuTru.tsx`, `KhoiNguHanh.tsx`, `ThuocVan.tsx`, `LapLaSo.tsx`, `TrangChu.tsx`):**
+  - **Bát Tự:** căn đều chiều cao 4 trụ trên điện thoại, chú giải đường nối gọn 1 dòng, gắn nhãn hành + `%` ngay trên thanh Ngũ hành, bỏ lặp chip `Cách/Dụng/Hỉ/Kỵ`, xếp lưới Đại vận gọn.
+  - **Form `/lap-la-so`:** đổi thứ tự ngày sinh sang `Ngày → Tháng → Năm`; thu gọn trường phụ (`Nơi sinh`, `Sinh ở nước ngoài`); bỏ thanh `.fc-bar`, bỏ nhãn `"Xem trước"` và `"01 /"` để nút `"Lập lá số và xem luận giải"` nằm gọn ngay trên màn đầu ở `1440×900`.
+  - **Trang chủ:** bỏ kiểu ẩn mô tả bắt rê chuột mới thấy; hạ cấp thị giác 2 thẻ `"Sắp có"` (*Xem hợp*, *Thư viện*); thống nhất 1 hồ sơ mẫu giả dùng chung cho cả Tử Vi và Bát Tự nếu phù hợp bộ kiểm.
+- **Phần 4 — Dọn tiếng Việt giao diện (`web/src/chu/vi.ts` và các component Bát Tự):**
+  - Thay các cụm còn cứng từ đợt dựng cũ: `"Xem trước"`, `"Tầng thời gian"`, `"Ảnh khay lá số (PNG)"`, `"Lực ngũ hành theo máy đo"`, `"tính tự động"`, `"Mạch xuyên suốt"`, `"Dòng khí"`, `"Điểm nghẽn"`, `"Nút thắt thiên can"`, `"Trục địa chi"`, hậu tố `"(Esc)"`; chuyển chuỗi phiên bản kỹ thuật dài ở chân trang vào `/phuong-phap`; ẩn mã nội bộ kiểu `LK-3`.
+- **Lưu ý kiểm thử khi sửa `web/`:** `web/src/styles/pa4/*.css` do `chep_css_pa4.mjs` sinh — viết ghi đè có tổ chức ở `site.css` (hoặc sửa nguồn PA4 nếu đổi khung lá số có chủ đích để `so_tu_vi.mjs` khớp), cập nhật các câu assert tìm theo chữ/bố cục cũ trong `web/scripts/kiem/kiem_*.mjs` cùng `03` & `07`, rồi chạy đủ `tsc`, `eslint`, `build` và toàn bộ Playwright ở cổng `3100`.
+
+### 9.2 Ghi chú gọt diễn đạt kho lời Tử Vi (làm sau khi xong giao diện web)
+
+Người dùng đã chỉ ra 4 mẫu câu tiêu biểu chưa mượt 100% và dặn Antigravity **tự rà xét lại toàn diện một lượt sau khi hoàn thiện**:
+1. `luan/tu_vi/loi/doan_loi/menh.yaml` (dòng ~306, 1266): đổi `"rất dám xông pha"` → `"mạnh dạn xông pha"` (xác nhận mở khóa sửa `menh.yaml` của WP5b trước khi sửa).
+2. Cụm `"thu vén"` (`menh`, `dien_trach`, `tai_bach`, `phu_the`): do sách gốc dùng từ `"thu vén"` nên người dùng đồng ý giữ nguyên hoặc mở ngoặc giải nghĩa nhẹ nếu ngữ cảnh hiện đại dễ lạ tai.
+3. `luan/tu_vi/loi/cau_bo_sung/menh.yaml` (dòng ~562): `"bản lĩnh tự tôn khá cao"` — tách rõ hoặc viết thẳng `"lòng tự tôn khá cao"` (`"bản lĩnh"` và `"tự tôn"` không phải một cụm đi liền).
+4. `luan/tu_vi/loi/cau_bo_sung/tai_bach.yaml` (dòng ~593): đổi `"Nhờ tính cách chi tiêu rất dè sẻn"` → `"Nhờ thói quen chi tiêu..."` (dè sẻn là thói quen, không phải tính cách), đồng thời rà các cặp câu `tot`–`xau` nối bằng `"Đổi lại,"` bị chọi nhau trực diện trên cùng khía cạnh *"tích lũy"*.
+5. Sau khi sửa YAML nhớ chạy lại `python luan/tu_vi/ghep/xuat_goi.py` và `node scripts/tu-vi/kiem_khop_luan.mjs` để đồng bộ gói `luan/goi/tu_vi/v1/`.
+
+### 9.3 Lưu ý kỹ thuật thực chiến & Trạng thái Git cho phiên mới
+
+- **Windows PowerShell 5.1:** luôn dùng `npm.cmd`, `npx.cmd`; không dùng `&&` (dùng `; if ($LASTEXITCODE -eq 0)`); mở rộng wildcard bằng `(Get-Item ...).FullName` khi gọi Python; đọc JSON người dùng lưu bằng `utf-8-sig`.
+- **Chạy lại máy chủ kiểm cổng `3100`:** dừng hẳn tiến trình `node.exe` đang giữ cổng `3100` (`Get-NetTCPConnection -LocalPort 3100`) trước khi `npm.cmd run build` và `npx.cmd next start -p 3100`.
+- **In PDF Tử Vi (`web/src/components/tuvi/phan-tich.tsx`):** giữ `<details className="fold">Tam phương tứ chính</details>` ở vị trí đầu tiên và không tự gọi `napCanCu` trong `onToggle` khi `moHet === true` (giữ bản in PDF gọn ~28 trang, dưới ngưỡng 40 trang của `kiem_in.mjs`).
+- **Trạng thái Git:** `origin/main` đang ở mốc `c12c1c7` (hết WP7); nhánh `main` cục bộ có thêm các commit tinh gọn & cập nhật `docs/BAN_GIAO.md`.
+
 ## 10. Mốc đã qua
 
 | Ngày | Mốc |
