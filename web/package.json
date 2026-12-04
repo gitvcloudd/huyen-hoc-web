@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/chep_bo_tinh.mjs",
+    "prebuild": "node scripts/chep_bo_tinh.mjs && node scripts/chep_goi_luan.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"

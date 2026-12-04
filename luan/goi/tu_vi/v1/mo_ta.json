@@ -1,0 +1,61 @@
+{
+  "phien_ban": "1.0.0",
+  "thu_muc": "v1",
+  "phai": "nam_phai",
+  "ngay": "2026-12-03T21:24:48+07:00",
+  "nguon_dac_trung": "@nhatnguyet/ziwei@0.4.0",
+  "so_cung": 12,
+  "so_y_luan": 1495,
+  "so_doan_loi": 1728,
+  "so_cau_bo_sung": 1495,
+  "so_can_cu_duy_nhat": 4128,
+  "so_vector": 50,
+  "cong_chat_luong": {
+    "truy_nguyen": "100%",
+    "da_soat": "100% (soat.trung_thanh = dat)",
+    "lint_chan": 0,
+    "lint_canh_bao": 46,
+    "tat_dinh": "50/50",
+    "soat_mau_50_cau": {
+      "trung_thanh_v4": "43/50 (86,0%)",
+      "tu_nhien_v4": "3,76/5",
+      "trung_thanh_v5": "37/50 (74,0%; 11 cung mới + TQ 36/46 = 78,3%)",
+      "tu_nhien_v5": "3,44/5",
+      "ghi_chu": "Xem BAO_CAO_WP6.md mục 2 và 5"
+    }
+  },
+  "kich_thuoc_byte": {
+    "y_luan.json": 731339,
+    "loi.json": 2194666,
+    "can_cu/menh.json": 308909,
+    "can_cu/quan_loc.json": 114895,
+    "can_cu/tai_bach.json": 117534,
+    "can_cu/phu_the.json": 134752,
+    "can_cu/thien_di.json": 93338,
+    "can_cu/phuc_duc.json": 140282,
+    "can_cu/dien_trach.json": 125349,
+    "can_cu/tat_ach.json": 82542,
+    "can_cu/tu_tuc.json": 109477,
+    "can_cu/phu_mau.json": 110384,
+    "can_cu/huynh_de.json": 102492,
+    "can_cu/no_boc.json": 78905,
+    "kiem/vector.json": 3927976
+  },
+  "sha256": {
+    "y_luan.json": "3bb0ca21a560aa1a64ae0da5badaa1a28b6769efdb2fa51b080d97555049ecf9",
+    "loi.json": "3152eaa40c656e1b71913f55ecdc76bf4b90712dbb379c1188d74e0749f89a05",
+    "can_cu/menh.json": "16aa06780ec6321cb8f263d72190fcf527872824b50c60f557c0292e76b858a9",
+    "can_cu/quan_loc.json": "97c4a8ca8a0fb07f79c7d25a6104d494fb5c1e3b7480f5b81ff8965d5056074b",
+    "can_cu/tai_bach.json": "175f4627e0566c8e01b027d37e31a2850c840f6c6d7f3be338b36f5c763cb8dc",
+    "can_cu/phu_the.json": "9c2371e4bb065f54896e422ef21ce9d57291f3a22ca1003f5f0d99124a4cbb9e",
+    "can_cu/thien_di.json": "2508c746f19a7e53f5c067019385d359ce8049c56a2aa054d2942fdfdc80653b",
+    "can_cu/phuc_duc.json": "f82fc6126913699da2b96e8aec79b261ae1a698ba48677e318ad97f32d4d61f8",
+    "can_cu/dien_trach.json": "b3e06686c4254dea7a5eb7c1f52a7d19a2c86f413d1f20435a794b034f35abad",
+    "can_cu/tat_ach.json": "bfffcc9d5050dbd527f369d547cb01bfb528f6c146cb4c0a7d77aa75ae92e5c9",
+    "can_cu/tu_tuc.json": "5f7046323b9199043b2f2d54a14bebc081a812866a71d22bef56d9e8f3ba5157",
+    "can_cu/phu_mau.json": "92f6087f57b9127e415dc36d4d71db03940751a6d1b7c32b822b030b826905ae",
+    "can_cu/huynh_de.json": "34e30b25e6f3f2f7b8158957a15aafafbcb313a752707f4325670fef97a7400a",
+    "can_cu/no_boc.json": "2e1570ea7717954b9f1f571bf05f89c62ad3a067e3add166fa689b77c0e6019c",
+    "kiem/vector.json": "caf87bc2bc8ca91d4290528572ae7f1350d2ae2d88d65f91ac47af24de1c2f2b"
+  }
+}

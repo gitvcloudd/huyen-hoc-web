@@ -317,7 +317,7 @@ function Xuat({ kieu, la, bai, nen, pl, hs, anTen, tenFile, onXong }: { kieu: "p
           const a = document.createElement("a"); a.href = url; a.download = tenFile + ".png"; document.body.appendChild(a); a.click(); a.remove();
         } finally { onXong(); }
       } else {
-        const don = chuanBiIn({ mon: "Bát tự", sinh: sinhIn(hs, hs.gio ?? undefined), namXem: la.p.luu_nien[0]?.nam ?? "", phienBan: DONG_PHIEN_BAN });
+        const don = chuanBiIn({ mon: "Bát Tự", sinh: sinhIn(hs, hs.gio ?? undefined), namXem: la.p.luu_nien[0]?.nam ?? "", phienBan: DONG_PHIEN_BAN });
         if (giuIn()) return; // bộ kiểm xuất PDF: giữ trang in, không mở hộp thoại
         let daDon = false;
         const xong = () => { if (daDon) return; daDon = true; removeEventListener("afterprint", xong); don(); onXong(); };

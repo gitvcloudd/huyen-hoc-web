@@ -1,24 +1,26 @@
 "use client";
-/* Trang kết quả Tử Vi: chuyển nguyên PA4 đã duyệt (pa4.html, phần trang lá số) sang React.
+/* Trang kết quả Tử Vi: chuyển từ PA4 sang React, gắn bộ luận nền 12 cung (WP7) và căn cứ sách gốc.
    Tương tác một chiều: bấm cung thì phần luận đổi theo. Esc gỡ từng lớp. Điện thoại: ba tab, tấm chi tiết cung, lá số phóng to. */
-import { KET_QUA as Q, TU_VI as C } from "@/chu/vi";
+import { KET_QUA as Q, TU_VI as C, TEN_TRANG } from "@/chu/vi";
 import GhiChuUngDung from "@/components/khung/GhiChuUngDung";
-import { TEN_TRANG } from "@/chu/vi";
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import HoiAI from "@/components/khung/HoiAI";
 import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
 import { DS, datHash, docHash, duongDanSua, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
-const MON_TRANG = "tu-vi";
 import { namXemTuVi } from "@/lib/nam-xem";
 import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import { chuanBiIn, docAnTen, ghiAnTen, giuIn, sinhIn, tenIn } from "@/lib/in";
+import { luanTuViNen, type BaiLuanNen } from "@/lib/luan/tu-vi";
+import { tuLaSoSangDacTrung } from "@/lib/luan/tu-vi/dac-trung";
+import { taiGoiTuVi, type GoiTuVi } from "@/lib/luan/tu-vi/tai-goi";
 import { CUNG, giaiThich, lap, mod, namTrongDaiHan, thangTrongNam, van as tinhVan, vanMacDinh, type LaSo as TLaSo, type VanChon } from "@/lib/tuvi/core";
 import { TABS, tabOf } from "@/lib/tuvi/luan";
 import { W0, vuaODo, veLai as veLaiHinh } from "@/lib/tuvi/hinh";
 import LaSo, { Cell } from "./LaSo";
-import { BaiLuan } from "./phan-tich";
+import { BaiLuan, type TrangThaiLuan } from "./phan-tich";
 
+const MON_TRANG = "tu-vi";
 const IN_W = 680;
 const ICO = {
   mo: <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5L9 7M6.5 13.5h-4v-4M2.5 13.5L7 9" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
@@ -30,7 +32,6 @@ const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export default function TrangTuVi({ hs }: { hs: HoSo }) {
   const m = useMemo<TLaSo>(() => lap({ lich: hs.lich, d: hs.d, gio: hs.gio, chi: hs.chi, gt: hs.gt, nhuan: hs.nhuan, ten: hs.ten, nam: hs.nx ?? namXemTuVi() }), [hs]);
-  // Trạng thái đang đọc lấy từ phần # (B3): c = chủ đề, cung = cung đang chọn, tg/dh/ln/lt = tầng thời gian.
   const [sel, setSel] = useState<number | null>(() => soTrongKhoang(docHash().get("cung"), 0, 11));
   const [vc, setVc] = useState<VanChon>(() => {
     const q = docHash(), g = vanMacDinh(m), tg = q.get("tg");
@@ -49,15 +50,43 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   const [xuat, setXuat] = useState<null | "png" | "in">(null);
   const [anTen, setAnTen] = useState(docAnTen);
   const [hep, setHep] = useState(false);
+
+  const [goi, setGoi] = useState<GoiTuVi | null>(null);
+  const [trangThaiLuan, setTrangThaiLuan] = useState<TrangThaiLuan>("dang");
+  const [lanTaiGoi, setLanTaiGoi] = useState(0);
+
+  useEffect(() => {
+    let huy = false;
+    taiGoiTuVi()
+      .then((g) => {
+        if (huy) return;
+        setGoi(g);
+        setTrangThaiLuan("xong");
+      })
+      .catch(() => {
+        if (huy) return;
+        setTrangThaiLuan("loi");
+      });
+    return () => { huy = true; };
+  }, [lanTaiGoi]);
+
+  const thuLaiLuan = useCallback(() => {
+    setTrangThaiLuan("dang");
+    setLanTaiGoi((n) => n + 1);
+  }, []);
+
+  const baiNen = useMemo<BaiLuanNen | null>(() => {
+    if (!goi) return null;
+    return luanTuViNen(tuLaSoSangDacTrung(m), goi.yLuan, goi.loi);
+  }, [m, goi]);
+
   const van = useMemo(() => tinhVan(m, vc), [m, vc]);
   const rc = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null), moB = useRef<HTMLButtonElement>(null);
   useEffect(() => { DS.them(hs); }, [hs]);
-  // Ghi chỗ đang đọc vào phần # (không tạo mục lịch sử mới), để tải lại, quay lại, gửi đường dẫn thì mở đúng chỗ (B3).
   useEffect(() => {
-    const van = vc.tang !== "goc";
-    datHash({ c: tabL === "tong" ? null : tabL, cung: sel, tg: van ? vc.tang : null, dh: van ? vc.d : null, ln: vc.tang === "nien" || vc.tang === "nguyet" ? vc.y : null, lt: vc.tang === "nguyet" ? vc.mo : null });
+    const hasVan = vc.tang !== "goc";
+    datHash({ c: tabL === "tong" ? null : tabL, cung: sel, tg: hasVan ? vc.tang : null, dh: hasVan ? vc.d : null, ln: vc.tang === "nien" || vc.tang === "nguyet" ? vc.y : null, lt: vc.tang === "nguyet" ? vc.mo : null });
   }, [tabL, sel, vc]);
-  // Ghi năm xem lên đường dẫn để mở lại đúng như lúc xem (A1).
   useEffect(() => { if (!hs.nx) datHash({ nx: m.viewYear }); }, [hs.nx, m.viewYear]);
   useEffect(() => {
     document.title = `${tieuDeHoSo(hs)} · Tử Vi`;
@@ -65,14 +94,13 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
     mq.addEventListener("change", f); return () => mq.removeEventListener("change", f);
   }, [hs]);
 
-  const chonTab = (t: string) => { setTab(t); if (t !== "ai") setTabL(t); };
+  const chonTab = useCallback((t: string) => { setTab(t); if (t !== "ai") setTabL(t); }, []);
   const select = useCallback((i: number | null) => {
     setSel(i);
     setSheet(i != null && laMobile() && !document.getElementById("zoom"));
     if (i != null) { const t = tabOf(m.palaces[i].name); setTab((cu) => (laMobile() && cu === "ai" ? cu : t)); if (!(laMobile() && tab === "ai")) setTabL(t); }
     if (i != null && !laMobile() && matchMedia("(max-width:1100px)").matches) rc.current?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth" });
   }, [m, tab]);
-  // Chỉ để kiểm thử tự động (đặt vị trí Tuần, Triệt rồi vẽ lại), không dùng trong giao diện.
   useEffect(() => {
     const w = window as unknown as { __hhTuVi?: unknown };
     w.__hhTuVi = { m, sel, select, veLai: () => { const fr = document.getElementById("fr"), ch = document.getElementById("ch"); if (fr && ch) veLaiHinh(fr, ch, m, sel, true); } };
@@ -83,7 +111,6 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
     window.scrollTo(0, 0);
   };
 
-  // Esc gỡ từng lớp, lớp trên cùng trước: menu tải, lá số phóng to, tấm chi tiết cung, mở rộng phần luận, cung đang chọn.
   useEffect(() => {
     const f = (e: KeyboardEvent) => {
       if (e.key !== "Escape" || (e.target as Element).closest("input,textarea,select,.thm-m")) return;
@@ -114,7 +141,6 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   const ys = namTrongDaiHan(m, vc.d);
   const ai = tab === "ai";
 
-  /* ---------- xuất ảnh lá số và trang in ---------- */
   const tenFile = () => { const [y, mo, d] = m.date.split("-"); return `la-so-${d}-${mo}-${y}`; };
   return (
     <>
@@ -172,18 +198,18 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
                   <button type="button" role="menuitem" data-tai="png" onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhLaSo}</button>
                   <button type="button" role="menuitem" data-tai="in" onClick={() => { setTaiMo(false); setXuat("in"); }}>{Q.inBai}</button>
                   {tenIn(hs, false) ? <button type="button" role="menuitemcheckbox" aria-checked={anTen} data-tai="an" className="tai-an" onClick={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}><span aria-hidden="true">{anTen ? "✓" : ""}</span>{Q.anTen}</button> : null}
-                <GhiChuUngDung /></div>
+                  <GhiChuUngDung /></div>
               </div>
             </div>
           </div>
           {ai ? null : <div className="tabs" role="tablist" aria-label={C.chuDe}>{TABS.map(([k, t, cung]) => <button key={k} type="button" role="tab" data-tab={k} aria-selected={tab === k} title={C.cung(cung)} onClick={() => chonTab(k)}>{t}</button>)}</div>}
           {ai ? <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} />
-            : <BaiLuan m={m} tab={tab} sel={sel} hep={hep} />}
+            : <BaiLuan m={m} tab={tab} sel={sel} hep={hep} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onChonTab={chonTab} />}
         </main>
       </div>
       <TamChiTiet m={m} sel={sheet ? sel : null} van={van} onDong={() => select(null)} onDoc={() => { setSheet(false); datMTab("luan"); }} />
       {zoom ? <LopPhong m={m} van={van} sel={sel} an={[...an].join(" ")} onSelect={select} onDong={() => { setZoom(false); requestAnimationFrame(() => document.getElementById("zoomB")?.focus()); }} /> : null}
-      {xuat ? <Xuat kieu={xuat} m={m} van={van} hs={hs} anTen={anTen} tenFile={tenFile()} onXong={() => setXuat(null)} /> : null}
+      {xuat ? <Xuat kieu={xuat} m={m} van={van} hs={hs} anTen={anTen} tenFile={tenFile()} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onXong={() => setXuat(null)} /> : null}
     </>
   );
 }
@@ -269,10 +295,26 @@ function LopPhong({ m, van, sel, an, onSelect, onDong }: { m: TLaSo; van: Return
 }
 
 /** Dựng riêng một lá số ngoài màn hình để xuất ảnh (bề rộng gốc W0, ảnh gấp đôi) hoặc in (bề rộng IN_W, kèm bài luận). */
-function Xuat({ kieu, m, van, hs, anTen, tenFile, onXong }: { kieu: "png" | "in"; m: TLaSo; van: ReturnType<typeof tinhVan>; hs: HoSo; anTen: boolean; tenFile: string; onXong: () => void }) {
+function Xuat({
+  kieu, m, van, hs, anTen, tenFile, baiNen, trangThaiLuan, onThuLai, onXong,
+}: {
+  kieu: "png" | "in";
+  m: TLaSo;
+  van: ReturnType<typeof tinhVan>;
+  hs: HoSo;
+  anTen: boolean;
+  tenFile: string;
+  baiNen: BaiLuanNen | null;
+  trangThaiLuan: TrangThaiLuan;
+  onThuLai: () => void;
+  onXong: () => void;
+}) {
   const goc = useRef<HTMLDivElement>(null);
   useEffect(() => {
     let huy = false;
+    if (kieu === "in" && trangThaiLuan === "dang" && !baiNen) {
+      return;
+    }
     (async () => {
       await document.fonts.ready;
       await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
@@ -287,21 +329,21 @@ function Xuat({ kieu, m, van, hs, anTen, tenFile, onXong }: { kieu: "png" | "in"
         } finally { onXong(); }
       } else {
         const don = chuanBiIn({ mon: "Tử Vi", sinh: sinhIn(hs, m.inp.gio || "giờ " + m.gioChi), namXem: m.viewYear, phienBan: DONG_PHIEN_BAN });
-        if (giuIn()) return; // bộ kiểm xuất PDF: giữ trang in, không mở hộp thoại
+        if (giuIn()) return;
         const xong = () => { removeEventListener("afterprint", xong); don(); onXong(); };
         addEventListener("afterprint", xong);
         window.print();
       }
     })();
     return () => { huy = true; };
-  }, [kieu, onXong, tenFile, hs, m]);
+  }, [kieu, onXong, tenFile, hs, m, baiNen, trangThaiLuan]);
   const [y, mo, d] = m.date.split("-");
   if (kieu === "png") return createPortal(<div className="xuat" aria-hidden="true" ref={goc}><div style={{ width: W0 }} className="tv-xk"><LaSo m={m} van={van} sel={null} /><p className="pb">{TEN_TRANG} · {DONG_PHIEN_BAN} · năm xem {m.viewYear}</p></div></div>, document.body);
   return createPortal(
     <div id="in" ref={goc}>
       <div className="in-h"><b>{C.inTieuDe}<small>{TEN_TRANG}</small></b><span>{tenIn(hs, anTen) ? tenIn(hs, anTen) + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"} · năm xem {m.viewYear}</span></div>
       <div className="in-ls"><div style={{ width: IN_W }}><LaSo m={m} van={van} sel={null} /></div></div>
-      <div className="in-luan">{TABS.map(([k]) => <div key={k} className="in-ch"><BaiLuan m={m} tab={k} sel={null} moHet /></div>)}</div>
+      <div className="in-luan">{TABS.map(([k]) => <div key={k} className="in-ch"><BaiLuan m={m} tab={k} sel={null} moHet baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={onThuLai} /></div>)}</div>
       <p className="pb">{DONG_PHIEN_BAN}</p>
     </div>, document.body);
 }

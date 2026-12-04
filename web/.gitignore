@@ -42,3 +42,6 @@ next-env.d.ts
 
 # bản chép bộ tính Bát tự, tạo lúc dựng bằng scripts/chep_bo_tinh.mjs (nguồn: engine/bat_tu)
 /bo-tinh/
+
+# bản chép gói dữ liệu luận Tử Vi, tạo lúc dựng bằng scripts/chep_goi_luan.mjs (nguồn: luan/goi/tu_vi)
+/public/goi-luan/

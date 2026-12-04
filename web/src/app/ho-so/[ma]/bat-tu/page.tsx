@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import KetQua from "@/components/khung/KetQua";
 
-export const metadata: Metadata = { title: "Bát tự" };
+export const metadata: Metadata = { title: "Bát Tự" };
 export default function Page() {
   return (
     <Suspense fallback={<div className="dang-tai">Đang lập lá số…</div>}>

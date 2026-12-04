@@ -50,7 +50,7 @@ export function DanhSachDaLap({ mon, onMo }: { mon?: Mon; onMo?: () => void }) {
             <li key={h.ma}>
               <span className="ds-t"><b>{h.ten || ngayHien(h)}</b><small>{ngayHien(h, true)} · {h.gt === "nu" ? "nữ" : "nam"}{h.gio ? ` · ${h.gio}` : ` · ${C.khongGio}`}</small></span>
               <span className="ds-mo">
-                {mon ? <Link href={duongDan(h, mon)} onClick={onMo}>{C.mo}</Link> : <><Link href={duongDan(h, "tu-vi")} onClick={onMo}>Tử Vi</Link><Link href={duongDan(h, "bat-tu")} onClick={onMo}>Bát tự</Link></>}
+                {mon ? <Link href={duongDan(h, mon)} onClick={onMo}>{C.mo}</Link> : <><Link href={duongDan(h, "tu-vi")} onClick={onMo}>Tử Vi</Link><Link href={duongDan(h, "bat-tu")} onClick={onMo}>Bát Tự</Link></>}
                 <button type="button" className="ds-x" aria-label={C.xoaMot(h.ten || ngayHien(h, true))} title={C.xoa} onClick={() => xoa(h.ma, h.ten || ngayHien(h))}>×</button>
               </span>
             </li>

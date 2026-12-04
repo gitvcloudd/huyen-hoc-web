@@ -5,7 +5,7 @@
    Mã hồ sơ là chuỗi ngẫu nhiên khó đoán. */
 
 export type Mon = "tu-vi" | "bat-tu";
-export const MON: Record<Mon, string> = { "tu-vi": "Tử Vi", "bat-tu": "Bát tự" };
+export const MON: Record<Mon, string> = { "tu-vi": "Tử Vi", "bat-tu": "Bát Tự" };
 
 export type HoSo = {
   ma: string;

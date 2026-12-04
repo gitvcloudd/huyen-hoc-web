@@ -19,8 +19,8 @@ export async function POST(req: Request) {
   if (kq.code === 0) return new Response(kq.out, { headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
   console.error(`[api/bat-tu] lỗi bộ tính: mã ${kq.code}, ${kq.ms} ms`); // không ghi thân yêu cầu (có ngày sinh)
   if (kq.code === -2) return tra("Bộ tính chạy quá lâu. Thử lại sau ít phút.", 504);
-  if (kq.code === -1) return tra("Máy chủ chưa chạy được bộ tính Bát tự.", 503);
-  let loi = "Bộ tính Bát tự gặp lỗi khi lập lá số này. Thử lại sau.";
+  if (kq.code === -1) return tra("Máy chủ chưa chạy được bộ tính Bát Tự.", 503);
+  let loi = "Bộ tính Bát Tự gặp lỗi khi lập lá số này. Thử lại sau.";
   try { const j = JSON.parse(kq.out); if (kq.code === 2 && j.loi) loi = j.loi; } catch { /* giữ câu mặc định */ }
   return tra(loi, kq.code === 2 ? 400 : 500);
 }

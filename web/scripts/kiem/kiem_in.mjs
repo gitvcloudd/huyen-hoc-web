@@ -18,7 +18,7 @@ const TEN = "Kiểm Thử In";
 const coTen = (u) => u.replace(/&ten=[^&]*/, "") + "&ten=" + encodeURIComponent(TEN);
 const MON = [
   { k: "tu-vi", ten: "Tử Vi", url: TU_VI, sinh: "19/9/1990, 20:00, nam", cho: "#ch .cell", trang: [2, 40], han: [], cuoiLaSo: "Tứ Hóa" },
-  { k: "bat-tu", ten: "Bát tự", url: BAT_TU, sinh: "12/8/1994, 07:20, nữ", cho: "#ban .bt-tru", trang: [2, 60], han: ["甲", "戌", "壬", "申", "庚", "午", "辰"], cuoiLaSo: "Thân vượng hay nhược" },
+  { k: "bat-tu", ten: "Bát Tự", url: BAT_TU, sinh: "12/8/1994, 07:20, nữ", cho: "#ban .bt-tru", trang: [2, 60], han: ["甲", "戌", "壬", "申", "庚", "午", "辰"], cuoiLaSo: "Thân vượng hay nhược" },
 ];
 const DAU_VIET = /[ăâđêôơưấầẩẫậắằẳẵặếềểễệốồổỗộớờởỡợứừửữựíìỉĩịúùủũụýỳỷỹỵáàảãạéèẻẽẹóòỏõọ]/giu;
 
@@ -100,11 +100,11 @@ for (const mon of MON) {
   t = (await docPdf(r.buf)).trang.join("\n");
   ok(r.anChecked === "false" && t.includes(TEN), `${mon.ten}: đã chọn "Kèm tên" khi chia sẻ thì mặc định in tên`);
 }
-console.log("== Bát tự chưa có bài: vẫn in được lá số");
+console.log("== Bát Tự chưa có bài: vẫn in được lá số");
 {
   const r = await inPdf({ url: "/ho-so/kieminchuacobai/bat-tu#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026", theme: "sang", cho: "#ban .bt-tru" });
   const { trang } = await docPdf(r.buf);
-  ok(trang.length === 1 && trang[0].includes("Vấn Thiên Các · Bát tự · 19/9/1990"), "một trang lá số", `${trang.length} trang`);
+  ok(trang.length === 1 && trang[0].includes("Vấn Thiên Các · Bát Tự · 19/9/1990"), "một trang lá số", `${trang.length} trang`);
 }
 await b.close();
 console.log(truot ? `\nTRƯỢT ${truot}` : "\nTất cả đạt");
