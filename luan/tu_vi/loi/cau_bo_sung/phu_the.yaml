@@ -1,0 +1,1890 @@
+# Thư viện câu bổ sung cung Phu Thê (WP6, Nam phái)
+muc_loi:
+  - id: "TV.PHU_THE.NHOM.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10442]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn hay xảy ra bất hòa. Nếu có phải xa cách nhau, chuyện đó cũng chỉ diễn ra trong một quãng ngắn."
+      - "Tuy hai vợ chồng hay mâu thuẫn, nhưng nếu có chia ly thì quãng thời gian xa nhau cũng chỉ ngắn ngủi."
+  - id: "TV.PHU_THE.NHOM.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10443]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện cưới xin dễ gặp trở ngại, bạn nên kết hôn muộn và chọn người chín chắn để giữ bền vững."
+      - "Để tránh rạn nứt trong hôn nhân, hai bạn cần giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin."
+  - id: "TV.PHU_THE.GIOI.TINH_CAM.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếu bạn là nữ, đường tình cảm dễ trải qua nhiều thử thách khiến lòng dạ khó yên và nên lập gia đình muộn."
+      - "Với bạn nữ, chuyện lứa đôi nhiều trắc trở dễ làm tâm trạng bất an nên cần sự kiên nhẫn và ranh giới rõ ràng."
+  - id: "TV.PHU_THE.TUAN_HOAC_TRIET.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [25391]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong đời sống chung, bạn và bạn đời rất dễ xảy ra va chạm, bất hòa khó tránh."
+      - "Tình cảm vợ chồng thường nảy sinh xung khắc, hai người khó giữ được sự êm ấm lâu dài."
+  - id: "TV.PHU_THE.TUAN.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10477]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn nên lập gia đình muộn hơn hoặc chọn người ở xa để tránh va chạm chia lìa. Trước khi ổn định, chuyện tình cảm thường qua vài lần buồn thương, trắc trở."
+      - "Ở giai đoạn đầu, chuyện cưới xin nên chậm lại hoặc kết đôi với người phương xa để giảm xung đột. Đường tình duyên của bạn thường trải qua hai ba lần chia cách."
+  - id: "TV.PHU_THE.TUAN.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14957]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường hôn nhân của bạn thường đến chậm, dễ rơi vào cảnh muộn vợ muộn chồng."
+      - "Chuyện lập gia đình của bạn thường đến muộn hơn so với bạn bè cùng lứa."
+  - id: "TV.PHU_THE.CHIEU.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14954]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường kết hôn muộn hơn người xung quanh, chuyện yên bề gia thất dễ đến trễ."
+      - "Chuyện lập gia đình của bạn khó thành sớm, thường phải đợi đến khi muộn màng mới nên đôi."
+  - id: "TV.PHU_THE.GIOI.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [5905]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Với phụ nữ, chuyện vợ chồng và con cái tác động rất lớn đến niềm vui trọn vẹn trong cuộc sống."
+      - "Nếu bạn là nữ, sự êm ấm của đời sống hôn nhân và con cái ảnh hưởng trực tiếp tới hạnh phúc lâu dài."
+  - id: "TV.PHU_THE.GIOI.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [23116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, điều cốt yếu nhất vẫn nằm ở đời sống vợ chồng. Những yếu tố thuộc về riêng bản thân bạn không quan trọng bằng sự êm ấm lứa đôi."
+      - "Với bạn nữ, hạnh phúc gia đạo giữ vị trí then chốt hơn hết thảy. Dù cá tính và vận riêng của bạn thế nào, phần tình duyên vợ chồng mới là điều đáng bận tâm nhất."
+  - id: "TV.PHU_THE.GIOI.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18282]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn có duyên gặp được người bạn đời giàu sang và gia cảnh khấm khá."
+      - "Đường hôn nhân mang lại cho bạn nữ cơ hội gắn bó cùng nửa kia có điều kiện khá giả."
+  - id: "TV.PHU_THE.CHIEU.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14951]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện kết hôn của bạn khó thành sớm, thường phải trải qua cảnh muộn vợ muộn chồng."
+      - "Nhân duyên đôi lứa thường đến muộn, bạn thường lập gia đình trễ hơn người khác."
+  - id: "TV.PHU_THE.DE_VUONG.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3911, 12578]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hai bạn sống thuận hòa, đều có năng lực, người bạn đời khéo vun vén và con cháu đông vui, hiếu thuận."
+      - "Đời sống gia đình giữ được sự êm ấm nhờ nửa kia đảm đang việc nhà và con cháu sum vầy, hiếu thảo."
+  - id: "TV.PHU_THE.CHI.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [11902, 11903, 11904]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hai vợ chồng biết nhường nhịn, tôn trọng và dành nhiều tình thương cho nhau trong cuộc sống chung."
+      - "Trong đời sống hôn nhân, bạn và nửa kia thường giữ thái độ nể trọng, biết nhân nhượng và thương yêu nhau."
+  - id: "TV.PHU_THE.CHIEU.TINH_CAM.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14956]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Duyên vợ chồng của bạn thường đến muộn, khó thành đôi từ sớm."
+      - "Chuyện lập gia đình của bạn thường diễn ra trễ, dễ rơi vào cảnh muộn duyên."
+  - id: "TV.PHU_THE.CHIEU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [23125]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi kết hôn, bạn và người bạn đời đều có xuất thân hoặc nền tảng gia đình khá giả, tương xứng."
+      - "Sự gắn kết giữa hai bạn tạo nên cặp đôi môn đăng hộ đối với nền tảng giàu sang."
+  - id: "TV.PHU_THE.TANG_MON.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [1753, 3392, 3704]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Hôn nhân có dấu hiệu cưới chạy tang, vợ chồng dễ sống ly thân, chia xa hoặc gặp cảnh tang sự lẻ bóng. Kết đôi với người có khiếm khuyết trên cơ thể lại giúp giảm bớt sự chia lìa."
+      - "Bạn dễ gặp chuyện cưới chạy tang, hoặc trong đời sống vợ chồng xảy ra chia cách, mất mát khiến một người phải sống đơn chiếc. Nếu nên duyên cùng người không lành lặn hoàn toàn về thể chất, cảnh chia ly sẽ đỡ nặng nề hơn."
+  - id: "TV.PHU_THE.GIAP.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [12798]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng tình cảm vợ chồng vốn không mấy thuận lợi, lại thêm nhiều áp lực va chạm nên hôn nhân dễ xảy ra biến cố."
+      - "Chuyện vợ chồng của bạn thiếu sự nâng đỡ êm ả ngay từ đầu. Khi gặp thêm tác động bất lợi, đời sống hôn nhân rất dễ nảy sinh biến động."
+  - id: "TV.PHU_THE.CHIEU.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14952]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường bước vào hôn nhân trễ hơn bình thường, dễ rơi vào cảnh muộn vợ muộn chồng."
+      - "Chuyện kết duyên và lập gia đình của bạn thường đến muộn, khó thành đôi từ sớm."
+  - id: "TV.PHU_THE.THIEN_CO.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21092]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng dễ tan vỡ nếu kết đôi sớm. Khi bạn chọn kết hôn muộn, tình cảm mới giữ được sự bền lâu."
+      - "Chuyện lứa đôi nếu vội vàng dễ dẫn đến chia ly. Bạn nên lập gia đình muộn một chút thì cuộc sống chung mới yên ổn."
+  - id: "TV.PHU_THE.VAN_KHUC.TINH_CAM.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21144]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn dễ xảy ra cảnh mâu thuẫn và bất hòa."
+      - "Hai vợ chồng thường khó giữ được sự êm ấm vì dễ nảy sinh va chạm."
+  - id: "TV.PHU_THE.CHIEU.TINH_CAM.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25143]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện kết hôn của bạn diễn ra tự nhiên mà không cần qua mai mối. Việc cưới xin cũng nhẹ nhàng, ít tốn kém tiền bạc."
+      - "Bạn dễ tự tìm hiểu và gắn bó mà chẳng nhờ người làm mối. Chi phí cho chuyện cưới hỏi nhờ vậy cũng rất ít hoặc không mất tiền."
+  - id: "TV.PHU_THE.THAI_DUONG.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [13734]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nam, vận trình dễ có niềm vui kép khi vừa lấy được vợ vừa thi cử đỗ đạt."
+      - "Với bạn nam, tin mừng cưới vợ và kết quả thi đỗ dễ đến trọn vẹn cùng một thời điểm."
+  - id: "TV.PHU_THE.HONG_LOAN.TINH_CAM.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [20543]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, đường tình duyên dễ sớm rơi vào cảnh lẻ bóng nhưng lòng dạ vẫn còn nhiều xốn xang."
+      - "Với bạn nữ, dù sớm đối mặt cảnh đơn chiếc trong hôn nhân, tâm tư vẫn dễ rung động trước chuyện tình cảm."
+  - id: "TV.PHU_THE.VAN_XUONG.TINH_CAM.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21142]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tình cảm dễ phát sinh thử thách, bạn và người bạn đời cần giữ ranh giới rõ ràng để tránh rạn nứt."
+      - "Để giữ hôn nhân bền vững, hai bạn cần sống thẳng thắn với nửa kia và cùng nhau vun đắp lòng tin."
+  - id: "TV.PHU_THE.THIEN_TUONG.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [10420, 11910]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn thường biết nhường nhịn và giữ thái độ nể trọng người bạn đời."
+      - "Với bạn nam, sự nể trọng và sẵn lòng nhường nhịn nửa kia giúp gia đình êm ấm."
+  - id: "TV.PHU_THE.THIEN_TUONG.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [12986, 18200]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn có duyên gặp được người bạn đời vừa ưa nhìn vừa hiền thục."
+      - "Với bạn nam, nửa kia thường có dung mạo dễ mến, tính nết hiền hậu và rất đảm đang."
+  - id: "TV.PHU_THE.HOA_TINH.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18244, 21155]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống lứa đôi dễ xảy ra nhiều va chạm và thiếu hòa hợp giữa vợ chồng."
+      - "Tình cảm vợ chồng thường khó yên ấm vì dễ nảy sinh mâu thuẫn, bất hòa."
+  - id: "TV.PHU_THE.HONG_LOAN.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [12130]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình duyên dễ gặp điều chẳng lành và nhiều trắc trở ngay trước ngày cưới."
+      - "Trước khi chính thức thành vợ chồng, mối quan hệ của bạn dễ trải qua biến cố làm vướng bận lòng người."
+  - id: "TV.PHU_THE.VU_KHUC.TINH_CAM.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên tốt khi vừa gặp được người bạn đời ưng ý vừa có thêm nguồn tiền bạc."
+      - "Chuyện hôn nhân mang lại nhiều thuận lợi, giúp bạn gắn bó cùng nửa kia và vững vàng kinh tế."
+  - id: "TV.PHU_THE.THAI_DUONG.TINH_CAM.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21113]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Người bạn đời hết lòng yêu thương bạn, nhưng chuyện cưới xin nên đợi muộn một chút mới êm đẹp."
+      - "Tình cảm nửa kia dành cho bạn rất sâu đậm, song cả hai nên lập gia đình muộn để thêm hòa hợp."
+  - id: "TV.PHU_THE.TUAN_HOAC_TRIET.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25392]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cả hai vợ chồng đều dễ bộc lộ tính tình hoặc cách hành xử thiếu ngay thẳng."
+      - "Trong đời sống chung, cả hai người đều thường hành động và suy nghĩ thiếu đứng đắn."
+  - id: "TV.PHU_THE.TRIET.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10478]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn nên kết hôn muộn hoặc lấy người phương xa để bớt va chạm, vì tình duyên dễ qua vài lần chia cách."
+      - "Chuyện tình duyên dễ qua vài phen buồn thương, chia cách; kết hôn muộn hoặc lấy người ở xa giúp bớt xung khắc."
+  - id: "TV.PHU_THE.TRIET.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14958]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường hôn nhân của bạn thường đến muộn, chuyện vợ chồng không thành đôi từ sớm."
+      - "Duyên vợ chồng đến với bạn khá muộn, cần thêm thời gian chờ đợi mới thành đôi."
+  - id: "TV.PHU_THE.VU_KHUC.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống chung với người bạn đời dễ căng thẳng do tranh quyền, cần giữ ranh giới rõ ràng để tránh rạn nứt."
+      - "Bạn nên kết hôn muộn, chọn nửa kia chín chắn và cùng nhau vun đắp lòng tin để giữ gìn bền vững."
+  - id: "TV.PHU_THE.VAN_KHUC.TINH_CAM.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21145]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tình cảm vợ chồng của bạn nhìn chung rất êm đẹp và thuận hòa."
+      - "Chuyện lứa đôi mang nhiều nét thuận lợi, giúp mối quan hệ hôn nhân thêm phần tốt đẹp."
+  - id: "TV.PHU_THE.TU_VI.TINH_CAM.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22864]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ gặp người bạn đời vừa giàu sang vừa có vị thế đáng nể."
+      - "Với bạn nữ, nửa kia thường có cuộc sống sung túc và sự nghiệp thành đạt vững vàng."
+  - id: "TV.PHU_THE.TU_VI.TINH_CAM.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22866]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, đời sống vật chất tuy dư ăn dư để nhưng tính tình dễ nhiều mưu mẹo và ham muốn chuyện ái ân."
+      - "Với bạn nữ, cuộc sống gia đình không thiếu thốn tiền bạc nhưng dễ vướng bản tính khôn lỏi và thiếu tiết chế chuyện chăn gối."
+  - id: "TV.PHU_THE.CU_MON.TINH_CAM.16"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [23130]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, đường hôn nhân dễ gặp nhiều trắc trở, qua vài lần mai mối vẫn chưa thành đôi."
+      - "Với bạn nữ, chuyện cưới xin ban đầu không suôn sẻ khi trải qua ba lần dạm hỏi mà vẫn còn dang dở."
+  - id: "TV.PHU_THE.THAM_LANG.TINH_CAM.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [23608]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ gặp người bạn đời hay tụ tập ăn nhậu và cần giữ ranh giới rõ ràng."
+      - "Với bạn nữ, nửa kia dễ ham vui bên ngoài nên hai người cần thẳng thắn, vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.TU_VI.TINH_CAM.15"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25736, 25737]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Hai vợ chồng không đến mức xung khắc nặng, nhưng lại hay đối xử với nhau ngang ngược và vô lý."
+      - "Đời sống hôn nhân của bạn tránh được cảnh xung khắc gay gắt, song cả hai dễ giữ thái độ ngang ngược và vô lý với nhau."
+  - id: "TV.PHU_THE.GAP_HOA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10451]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn có duyên gắn bó cùng người bạn đời có tài sản và kinh tế vững."
+      - "Với bạn nam, nửa kia dễ là người khá giả và có tích lũy riêng."
+  - id: "TV.PHU_THE.THAM_LANG.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [10482]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù bạn là nam hay nữ, sự gắn bó này đều dễ mang lại bất lợi và tổn thương cho bạn đời."
+      - "Trong đời sống vợ chồng, bạn rất dễ vô tình gây tổn hại hoặc khiến người bạn đời chịu nhiều thiệt thòi."
+  - id: "TV.PHU_THE.THIEN_MA.TINH_CAM.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18234]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn và người bạn đời đều dễ thành đạt, có địa vị vững vàng và được nhiều người nể trọng."
+      - "Đời sống hôn nhân mang lại sự tương xứng đẹp khi cả bạn lẫn nửa kia đều có danh tiếng."
+  - id: "TV.PHU_THE.THAM_LANG.TINH_CAM.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21118]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm vợ chồng của bạn dễ rơi vào cảnh chia lìa, khó giữ được sự gắn bó lâu dài bên nhau."
+      - "Đời sống hôn nhân có nguy cơ rạn nứt cao khiến hai người dễ phải sống xa cách hoặc chia tay."
+  - id: "TV.PHU_THE.CU_MON.TINH_CAM.14"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21124]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường hôn nhân dễ trắc trở khiến bạn thường trải qua nhiều đời vợ hoặc nhiều lần lập gia đình."
+      - "Chuyện vợ chồng khó giữ được một mối duyên duy nhất, dễ dẫn đến việc phải lập gia đình nhiều lần."
+  - id: "TV.PHU_THE.THIEN_LUONG.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21132]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong đời sống chung, bạn và người bạn đời dễ xảy ra lục đục và thiếu sự êm ấm."
+      - "Giữa hai bạn thường nảy sinh bất đồng nhỏ khiến không khí cùng nửa kia hay bị căng thẳng."
+  - id: "TV.PHU_THE.TUAN.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [23137]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện mai mối và tiến tới hôn nhân của bạn dễ bị dang dở, thường phải qua tới ba lần mới thành."
+      - "Việc kết duyên ban đầu gặp nhiều trắc trở khi các mối mai dễ đứt gánh, phải đến lần thứ ba mới trọn vẹn."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10457]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn và người bạn đời thường xuyên xảy ra bất hòa, khó tìm được tiếng nói chung."
+      - "Đời sống chung dễ có nhiều khác biệt khiến tình cảm với nửa kia hay bị sứt mẻ."
+  - id: "TV.PHU_THE.HONG_LOAN.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [13948, 21477]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn và người bạn đời dễ rơi vào cảnh lục đục, hay lời qua tiếng lại khi trò chuyện."
+      - "Trong giao tiếp hằng ngày, nửa kia và bạn dễ va chạm câu chữ khiến gia đình mất vui."
+  - id: "TV.PHU_THE.GAP_HOA.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10452]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn có duyên gắn bó cùng người bạn đời giàu sang và kinh tế tốt."
+      - "Với bạn nữ, đường hôn nhân dễ kết nối cùng nửa kia có điều kiện giàu sang."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10456]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ kết hôn với người bạn đời có chức vị trong xã hội."
+      - "Với bạn nữ, nửa kia thường là người có vị trí và danh phận đáng nể."
+  - id: "TV.PHU_THE.HONG_LOAN.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [10501]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường tình cảm dễ gặp thử thách, hai bạn cần giữ sự thẳng thắn và ranh giới rõ ràng để tránh rạn nứt."
+      - "Bạn nên kết hôn muộn, chọn người bạn đời chín chắn và cùng nửa kia vun đắp lòng tin để giữ bền vững."
+  - id: "TV.PHU_THE.VAN_KHUC.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14625]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn và người bạn đời dễ phải ở xa nhau, thậm chí có thể vắng mặt một người lúc cưới hỏi."
+      - "Chuyện hôn nhân thường thiếu sự gần gũi thường xuyên, hoặc ngay dịp cưới xin dễ thiếu vắng nửa kia."
+  - id: "TV.PHU_THE.VAN_KHUC.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18212]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn có duyên sớm gắn bó cùng một người bạn đời hiền thục."
+      - "Với bạn nam, đường tình cảm thuận lợi giúp bạn sớm gặp được nửa kia nết na."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18229]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ gặp được người bạn đời có danh giá và vị thế tốt."
+      - "Với bạn nữ, nửa kia thường là người có địa vị vững vàng và cuộc sống vẻ vang."
+  - id: "TV.PHU_THE.TU_VI.TINH_CAM.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21088]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn và người bạn đời dễ rơi vào cảnh xung khắc, khó tìm thấy sự hòa hợp khi chung sống."
+      - "Đời sống hôn nhân thường phát sinh nhiều va chạm gay gắt khiến bạn và nửa kia dễ làm nhau buồn."
+  - id: "TV.PHU_THE.THIEN_TUONG.TINH_CAM.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21128]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong quan hệ vợ chồng, hai người dễ xung khắc mạnh và thường gặp bất lợi khi ở cạnh nhau."
+      - "Sự gắn bó lứa đôi thiếu êm xuôi do cả hai dễ có những xung đột sâu sắc trong đời sống chung."
+  - id: "TV.PHU_THE.TUAN.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [23136]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường cưới hỏi qua mai mối dễ bị đứt đoạn, thường phải trải qua ba lần mới thành đôi."
+      - "Các mối duyên được giới thiệu ban đầu hay dang dở giữa chừng, bạn phải đến lần thứ ba mới nên duyên."
+  - id: "TV.PHU_THE.CHIEU.TINH_CAM.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25194]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện hôn nhân dễ gặp biến động, bạn nên kết hôn muộn và chọn người bạn đời chín chắn để giữ bền vững."
+      - "Để giữ gìn hạnh phúc lâu dài, hai bạn cần thẳng thắn với nửa kia và vun đắp lòng tin tránh rạn nứt."
+  - id: "TV.PHU_THE.LOC_TON.TINH_CAM.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25763]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn và người bạn đời dễ đồng lòng gây dựng cuộc sống, nhờ vậy mà cùng nhau giàu sang."
+      - "Khi hai vợ chồng biết phối hợp nhịp nhàng, kinh tế gia đình dễ đạt mức giàu sang, sung túc."
+  - id: "TV.PHU_THE.DAI_HAO.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10465]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện cưới xin của bạn thường diễn ra suôn sẻ và rất dễ dàng, ít gặp rào cản."
+      - "Bạn thường tiến tới hôn nhân khá nhẹ nhàng, mọi thủ tục cưới hỏi đều thuận lợi."
+  - id: "TV.PHU_THE.THIEN_KHOI.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10447]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ gặp được người bạn đời có phong thái sang trọng và là con trưởng."
+      - "Với bạn nữ, nửa kia tương lai hay là con trưởng và mang nét sống sang trọng."
+  - id: "TV.PHU_THE.THIEN_CO.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18162]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, tính cách bạn thường ngay thẳng, dễ lập gia đình sớm cùng người bạn đời trẻ trung, ưa nhìn."
+      - "Với bạn nam, bạn hay sống thẳng thắn, kết hôn sớm và sánh đôi bên nửa kia trẻ đẹp."
+  - id: "TV.PHU_THE.THIEN_PHU.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18184]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn dễ gắn bó cùng người bạn đời trẻ đẹp, hiền thục và luôn tôn trọng nhau."
+      - "Với bạn nam, duyên lứa đôi rất đầm ấm khi nửa kia vừa hiền hậu vừa trẻ trung, xinh đẹp."
+  - id: "TV.PHU_THE.THIEN_PHU.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18185]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ gắn bó với người bạn đời đứng tuổi nhưng có vị thế cao, đáng nể."
+      - "Với bạn nữ, nửa kia thường chững chạc, đứng tuổi, có danh giá và hết mực yêu thương bạn."
+  - id: "TV.PHU_THE.THIEN_CO.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21090]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn nên gắn bó cùng người bạn đời ít tuổi hơn để thêm hòa hợp."
+      - "Với bạn nam, việc chọn nửa kia trẻ tuổi hơn thường mang lại sự ăn ý trong gia đình."
+  - id: "TV.PHU_THE.PHA_QUAN.TINH_CAM.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21620, 23133]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường hôn nhân của bạn dễ gặp nhiều trắc trở, có khi phải qua hai ba lần mới thành đôi trọn vẹn."
+      - "Chuyện cưới hỏi thường khó thành ngay từ đầu, nhiều khả năng phải trải qua vài lần trắc trở mới yên bề gia thất."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10453]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, trong đời sống chung bạn thường nể trọng và hay chiều theo người bạn đời."
+      - "Với bạn nam, bạn thường nhường nhịn và giữ sự tôn trọng trước tiếng nói của nửa kia."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ gặp và gắn bó cùng người bạn đời có danh giá."
+      - "Với bạn nữ, nửa kia thường là người có tên tuổi, uy tín và được nhiều người coi trọng."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18228]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ gặp người bạn đời thành đạt và có vị thế vững vàng."
+      - "Với bạn nữ, nửa kia tương lai thường xây dựng được sự nghiệp nổi bật và danh tiếng tốt."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10455]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn dễ kết hôn với người bạn đời có học thức và hiểu biết."
+      - "Với bạn nam, nửa kia đồng hành cùng bạn trong hôn nhân thường là người có tri thức rộng."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn dễ gắn bó cùng người bạn đời có vị thế và công việc vững."
+      - "Với bạn nam, nửa kia thường nắm giữ chức vụ rõ ràng và có vai trò đáng nể."
+  - id: "TV.PHU_THE.THAM_LANG_THIEN_HINH.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14350]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Người bạn đời của bạn dễ làm việc trong giới nghệ thuật hay giải trí, nhưng vẫn giữ ranh giới rõ ràng."
+      - "Bạn dễ gắn bó với nửa kia làm nghề sáng tạo hoặc giải trí, cả hai vẫn vun đắp được lòng tin bền vững."
+  - id: "TV.PHU_THE.VU_KHUC.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14403]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong đời sống chung, người bạn đời thường nắm thế chủ động và dễ lấn át quyền quyết định của bạn."
+      - "Quyền quyết định trong nhà dễ nghiêng về phía nửa kia, nên bạn cần khéo trao đổi để giữ cân bằng."
+  - id: "TV.PHU_THE.THAM_LANG.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14613]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện hôn nhân của bạn dễ gặp nhiều trắc trở và có nguy cơ đi đến thất bại."
+      - "Đời sống vợ chồng thiếu sự bền vững nên dễ rơi vào cảnh hôn nhân thất bại."
+  - id: "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18254]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường tình duyên khá thuận lợi, bạn nam dễ gắn bó cùng người bạn đời trẻ đẹp, đảm đang và hiền thục."
+      - "Hôn nhân mang lại nhiều êm ấm khi bạn nam gặp được nửa kia trẻ trung, khéo léo và nết na."
+  - id: "TV.PHU_THE.LOC_TON.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21147]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tình cảm của bạn dễ rơi vào cảnh cô độc, thiếu sự gắn kết lâu dài với bạn đời."
+      - "Trong chuyện vợ chồng, bạn thường có cảm giác lẻ bóng và dễ đối mặt với sự cô độc."
+  - id: "TV.PHU_THE.LOC_TON.TINH_CAM.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21149]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện lứa đôi của bạn khó tìm được sự đồng hành trọn vẹn nên dễ chịu cảnh cô độc."
+      - "Đời sống hôn nhân của bạn dễ thiếu vắng sự sẻ chia, khiến bạn thường có cảm giác cô đơn, trống trải."
+  - id: "TV.PHU_THE.TRIET.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [23135]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện mai mối hay tìm hiểu ban đầu của bạn dễ dang dở, phải qua nhiều trắc trở mới nên duyên."
+      - "Đường tìm hiểu qua mai mối khó suôn sẻ ngay từ đầu mà cần sự kiên nhẫn vượt qua nhiều thử thách để thành đôi."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [24462]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tình cảm vợ chồng của bạn thường thất thường, lúc rất gắn bó nhưng cũng có lúc sinh lòng oán giận nhau."
+      - "Trong đời sống lứa đôi, hai người dễ rơi vào trạng thái nắng mưa thất thường. Có giai đoạn rất gần gũi nhưng đôi khi lại nảy sinh oán trách."
+  - id: "TV.PHU_THE.THAM_LANG.TINH_CAM.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25744]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong hôn nhân, hai bạn cần giữ sự thẳng thắn, ranh giới rõ ràng với người bạn đời để tránh rạn nứt."
+      - "Đời sống chung với nửa kia đòi hỏi sự minh bạch và vun đắp lòng tin để giữ gìn bền vững."
+  - id: "TV.PHU_THE.CU_MON.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [8129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, bạn nên lập gia đình muộn một chút để tránh những chuyện dở dang và đau buồn về sau."
+      - "Với bạn nữ, việc kết hôn muộn hơn một nhịp sẽ phù hợp hơn. Nhờ vậy, bạn tránh được nhiều cảnh dở dang và tổn thương về sau."
+  - id: "TV.PHU_THE.BACH_HO.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [1787, 3326]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện cưới hỏi của bạn dễ gặp trở ngại bất ngờ, đời sống lứa đôi về sau cũng dễ trải qua giai đoạn xa cách."
+      - "Đường hôn nhân của bạn dễ nảy sinh biến cố bất ngờ lúc thành hôn, về sau cũng cần nhiều nhẫn nhịn để tránh cảnh chia cách."
+  - id: "TV.PHU_THE.TUONG_QUAN.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10462]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn thường nể và nhường người bạn đời vì nửa kia rất hay ghen tuông."
+      - "Với bạn nam, tính hay ghen của nửa kia khiến bạn thường giữ thái độ dè chừng, nể nang trong nhà."
+  - id: "TV.PHU_THE.THAT_SAT.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [16140]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, đường tình cảm vợ chồng thường có nhiều điểm bất lợi và khó được suôn sẻ."
+      - "Với bạn nữ, đời sống vợ chồng dễ gặp nhiều trắc trở. Chuyện tình cảm thường chịu tác động bất lợi và thiếu sự êm ấm."
+  - id: "TV.PHU_THE.THAI_DUONG.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18168]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn có duyên gắn bó cùng người bạn đời có vị thế và được nể trọng."
+      - "Với bạn nam, đường hôn nhân thuận lợi giúp bạn sánh đôi bên nửa kia có địa vị đáng quý."
+  - id: "TV.PHU_THE.VU_KHUC.TINH_CAM.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18173]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn thường kết hôn với người bạn đời có địa vị và vị thế cao."
+      - "Với bạn nữ, nửa kia dễ là người nắm giữ vị trí vững vàng và được nể trọng."
+  - id: "TV.PHU_THE.THAM_LANG.TINH_CAM.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18196]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, chuyện tình cảm ban đầu hay trắc trở, bạn nên kết hôn muộn với người bạn đời đứng tuổi."
+      - "Với bạn nữ, việc lập gia đình muộn và chọn nửa kia chững chạc sẽ giúp hôn nhân vững vàng hơn."
+  - id: "TV.PHU_THE.LOC_TON.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18231]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn dễ có duyên gắn bó cùng người bạn đời trẻ trung, xinh đẹp."
+      - "Với bạn nam, nửa kia thường có ngoại hình ưa nhìn và mang lại nét tươi mới cho gia đình."
+  - id: "TV.PHU_THE.KINH_DUONG.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18238]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn dễ xảy ra sự xung khắc và va chạm, khó giữ được hòa khí lâu dài."
+      - "Mối quan hệ hôn nhân của bạn tiềm ẩn nhiều xung khắc. Vợ chồng dễ xảy ra va chạm, làm tình cảm bị tổn thương."
+  - id: "TV.PHU_THE.THIEN_MA.TINH_CAM.13"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25257]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ nên duyên vợ chồng khi đi xa, gặp người bạn đời giỏi buôn bán, kinh tế sung túc và trọn đời an vui."
+      - "Nhân duyên của bạn thường nảy nở từ những chuyến đi xa. Người bạn đời giỏi kinh doanh, có điều kiện kinh tế khá giả giúp gia đình sống sung túc suốt đời."
+  - id: "TV.PHU_THE.AN_QUANG.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3112]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Hôn nhân của bạn đến từ tình yêu chân thành như duyên lành tự nhiên, hai người thuận hòa và giữ lòng chung thủy trước mọi nghịch cảnh."
+      - "Tình cảm vợ chồng được xây dựng trên nền tảng yêu thương thật lòng. Dù gặp khó khăn thử thách, hai bạn vẫn đồng lòng gắn bó và sắt son bên nhau."
+  - id: "TV.PHU_THE.THIEN_HU.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3434]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhân duyên của bạn dễ trắc trở buổi đầu, có khi phải xa nhau rồi mới cưới được. Về chung sống cũng dễ có nhiều nỗi buồn và nước mắt."
+      - "Tình duyên ban đầu thường gặp nhiều trắc trở, phải qua giai đoạn xa cách mới thành đôi. Đời sống vợ chồng sau này cũng dễ vướng nhiều muộn phiền."
+  - id: "TV.PHU_THE.KINH_DUONG.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [3503]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống chung dễ có lúc bất hòa, xa cách một dạo, thậm chí ghen tuông nên cần giữ ranh giới rõ ràng."
+      - "Hôn nhân với người bạn đời hay gặp sóng gió, cả hai cần thẳng thắn và vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.DA_LA.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3534]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn và người bạn đời dễ rơi vào cảnh bất hòa, thường xuyên nảy sinh chuyện gây gổ, cãi cọ."
+      - "Trong sinh hoạt hằng ngày, nửa kia và bạn hay xảy ra xung khắc, dễ to tiếng kéo dài."
+  - id: "TV.PHU_THE.DA_LA.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [21476]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường hôn nhân của bạn thường thiếu trọn vẹn, nếu không rơi vào cảnh cô độc thì cũng chịu nhiều nỗi buồn khổ."
+      - "Chuyện tình cảm lứa đôi khó mang lại cảm giác an vui trọn vẹn. Bạn dễ trải qua cảm giác lẻ loi đơn độc hoặc phải chịu nhiều ưu phiền trong hôn nhân."
+  - id: "TV.PHU_THE.HOA_TINH.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3642]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Gia đạo dễ xảy ra va chạm gay gắt, nếu gặp thêm nhiều điều bất ổn thì hôn nhân càng chịu sóng gió lớn."
+      - "Không khí gia đình thường căng thẳng do xung khắc, bạn nên giữ bình tĩnh và nhường nhịn để tránh biến cố nặng."
+  - id: "TV.PHU_THE.HOA_TINH.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [13373]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tình cảm vợ chồng khó giữ được sự gắn bó lâu dài, hai người dễ sống xa cách hoặc đi đến chia ly."
+      - "Sự gắn kết trong hôn nhân không thật sự bền chặt. Hai bạn dễ có lúc mỗi người một ngả và khó giữ được sự sum vầy."
+  - id: "TV.PHU_THE.THAI.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3964]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn và người bạn đời có tâm hồn đồng điệu, cùng yêu thích văn nghệ, giải trí và nét sống phóng khoáng."
+      - "Đời sống chung với nửa kia khá cởi mở khi cả hai đều chuộng vui chơi và mang chất nghệ sĩ."
+  - id: "TV.PHU_THE.GAP_HOA.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [5563]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn nam dễ nể sợ hoặc bị nửa kia lấn lướt, còn bạn nữ thường gặp người bạn đời có chức quyền lớn."
+      - "Trong đời sống chung, người bạn đời của bạn nữ hay có uy thế cao, còn bạn nam thường nhường quyền cho nửa kia."
+  - id: "TV.PHU_THE.THAI.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [12613]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn và người bạn đời thường có sự thấu hiểu, cảm thông sâu sắc với nhau trước khi tiến tới hôn nhân."
+      - "Hôn nhân của bạn được xây dựng trên nền tảng tình cảm gắn kết từ trước. Cả hai đã thực sự đồng cảm và hiểu rõ về nhau rồi mới chính thức nên duyên."
+  - id: "TV.PHU_THE.HONG_LOAN.TINH_CAM.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [25187]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Mối quan hệ vợ chồng của bạn dễ nảy sinh nhiều xung khắc và va chạm trong đời sống chung."
+      - "Đời sống lứa đôi dễ gặp nhiều bất hòa, thiếu sự tương hợp giữa hai phía. Bạn và người bạn đời dễ vô tình làm tổn thương hoặc gây trở ngại cho nhau."
+  - id: "TV.PHU_THE.THIEN_KHOI.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10445]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn dễ cưới được người bạn đời xinh đẹp, có học vấn, tài sản và là con trưởng."
+      - "Với bạn nam, nửa kia thường là con trưởng, vừa có diện mạo ưa nhìn vừa vững tri thức lẫn kinh tế."
+  - id: "TV.PHU_THE.THIEN_KHOI.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18225]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn dễ gắn bó cùng người bạn đời có vị trí và địa vị."
+      - "Với bạn nam, nửa kia thường nắm giữ chức vụ rõ ràng và có tiếng nói trong công việc."
+  - id: "TV.PHU_THE.TUONG_QUAN.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10463]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, trong lòng bạn vẫn dành sự tôn trọng và nể phục cho chồng. Tuy vậy, trong sinh hoạt hằng ngày bạn lại hay tìm cách lấn lướt anh ấy."
+      - "Bạn nữ thường giữ tâm thế vừa nể chồng lại vừa muốn nắm phần áp đảo. Dù đánh giá cao người bạn đời, bạn vẫn có thói quen bắt nạt chồng trong vài tình huống."
+  - id: "TV.PHU_THE.HONG_LOAN.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10471]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, chuyện cưới xin khá thuận lợi bên người bạn đời ưa nhìn, nhưng cần giữ ranh giới rõ ràng."
+      - "Với bạn nam, bạn dễ gặp nửa kia xinh đẹp và cần vun đắp lòng tin để tránh phát sinh quan hệ phức tạp."
+  - id: "TV.PHU_THE.DAO_HOA.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10472]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ gặp người bạn đời tài hoa, cuốn hút nhưng đời sống chung hay có rắc rối tình cảm."
+      - "Với bạn nữ, nửa kia có nhiều tài lẻ và duyên dáng, song chuyện tình cảm đôi khi gây phiền toái cho gia đình."
+  - id: "TV.PHU_THE.THAI_DAO_HOA.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14083]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, chuyện tình cảm của bạn thường đi theo hướng sống chung hoặc gần gũi nhau trước rồi mới chính thức cưới hỏi."
+      - "Với bạn nữ, hai người dễ có sự gần gũi như vợ chồng từ sớm. Lễ cưới và danh phận chính thức thường diễn ra sau giai đoạn hai bạn đã gắn bó cùng nhau."
+  - id: "TV.PHU_THE.TU_VI.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18159]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn có duyên gặp người bạn đời xinh đẹp, hai người gắn bó hòa hợp suốt đời."
+      - "Với bạn nam, nửa kia có ngoại hình thu hút và cuộc sống lứa đôi giữ được sự êm ấm lâu bền."
+  - id: "TV.PHU_THE.THAI_AM.TINH_CAM.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18190]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn dễ có duyên với người bạn đời xinh đẹp, thông minh, nhưng nên chọn lựa chín chắn."
+      - "Với bạn nam, nửa kia thường nổi bật bởi vẻ ngoài thanh lịch, trí tuệ sắc sảo và cần giữ gìn bền vững."
+  - id: "TV.PHU_THE.THAM_LANG.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Với bạn nam, chuyện lập gia đình thường không trọn vẹn ở lần đầu mà dễ trải qua tới ba lần kết hôn."
+      - "Đường hôn nhân của bạn nam thường biến động qua nhiều lần gắn bó. Theo quan niệm xưa, bạn dễ phải bước qua ba lần cưới hỏi trong đời."
+  - id: "TV.PHU_THE.CU_MON.TINH_CAM.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18198]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Với bạn nam, bạn thường có sự tương hợp tốt với người bạn đời chững chạc, đứng tuổi."
+      - "Nếu bạn là nam, người đồng hành mang lại cảm giác ăn ý cho bạn thường là người đã đứng tuổi và chín chắn."
+  - id: "TV.PHU_THE.VAN_XUONG.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18208]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nam, bạn dễ kết duyên cùng người bạn đời vừa xinh đẹp, đảm đang lại thông minh."
+      - "Với bạn nam, nửa kia thường hội tụ vẻ ngoài thu hút, sự khéo léo và đầu óc sáng dạ."
+  - id: "TV.PHU_THE.VAN_XUONG.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18209]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, bạn có duyên gắn bó cùng người bạn đời thành đạt, có danh giá."
+      - "Với bạn nữ, nửa kia thường có sự nghiệp vững vàng, vị thế tốt và được nhiều người kính trọng."
+  - id: "TV.PHU_THE.VAN_KHUC.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18213]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, người bạn đời của bạn thường là người đã đứng tuổi, chững chạc."
+      - "Với bạn nữ, bạn hay lập gia đình cùng nửa kia chín chắn và có độ tuổi lớn hơn."
+  - id: "TV.PHU_THE.THIEN_MA.TINH_CAM.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18235]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Với bạn nam, chuyện hôn nhân mang lại nhiều may mắn khi bạn vừa cưới được vợ vừa có thêm tiền bạc."
+      - "Nếu bạn là nam, việc lập gia đình dễ đi liền với may mắn về kinh tế. Bạn vừa nên duyên vợ chồng vừa có thêm nền tảng tài chính vững vàng."
+  - id: "TV.PHU_THE.LINH_TINH.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18245]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn dễ xảy ra xung khắc, va chạm khiến tình cảm khó giữ được sự êm ả."
+      - "Giữa bạn và bạn đời thường thiếu sự hài hòa trong lối sống hằng ngày. Hai người dễ nảy sinh mâu thuẫn, làm ảnh hưởng đến sự gắn kết lâu dài."
+  - id: "TV.PHU_THE.THAM_LANG.TINH_CAM.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [23605]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nam, người phụ nữ bạn kết hôn thường là con gái trưởng trong nhà."
+      - "Với bạn nam, bạn thường nên duyên vợ chồng cùng một người phụ nữ giữ vai trò chị cả trong gia đình."

@@ -1,0 +1,20 @@
+{
+  "phien_ban": "1.0",
+  "nguon": "docs/chuyen_giao/04_KIEN_TRUC_BO_LUAN.md#3.2",
+  "chu_de": [
+    { "ma": "tinh_cach", "ten": "Tính cách" },
+    { "ma": "ngoai_hinh", "ten": "Ngoại hình" },
+    { "ma": "tai_nang", "ten": "Tài năng" },
+    { "ma": "cong_viec", "ten": "Công việc" },
+    { "ma": "tien_bac", "ten": "Tiền bạc" },
+    { "ma": "tinh_cam", "ten": "Tình cảm" },
+    { "ma": "gia_dinh", "ten": "Gia đình" },
+    { "ma": "con_cai", "ten": "Con cái" },
+    { "ma": "ban_be", "ten": "Bạn bè" },
+    { "ma": "suc_khoe", "ten": "Sức khỏe" },
+    { "ma": "nha_cua", "ten": "Nhà cửa" },
+    { "ma": "di_xa", "ten": "Đi xa" },
+    { "ma": "phuc_duc", "ten": "Phúc đức" },
+    { "ma": "thoi_van", "ten": "Thời vận" }
+  ]
+}

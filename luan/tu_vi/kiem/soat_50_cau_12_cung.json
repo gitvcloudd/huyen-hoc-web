@@ -1,0 +1,473 @@
+{
+  "ngay_chot": "2026-12-03",
+  "vong_cuoi": 5,
+  "seed_cuoi": 20261205,
+  "tong_hop": {
+    "so_muc": 50,
+    "so_dat": 37,
+    "ti_le_dat": 0.74,
+    "tu_nhien_tb": 3.44,
+    "tu_nhien_min": 2
+  },
+  "tong_hop_11_cung_va_tong_quan": {
+    "so_muc": 46,
+    "so_dat": 36,
+    "ti_le_dat": 0.7826,
+    "tu_nhien_tb": 3.435,
+    "tu_nhien_min": 2
+  },
+  "lich_su_cac_vong": [
+    {
+      "vong": 1,
+      "seed": 20261201,
+      "so_dat": 23,
+      "so_muc": 50,
+      "ti_le_dat": 0.46,
+      "tu_nhien_tb": 3.06,
+      "tu_nhien_min": 2,
+      "ghi_chu": "Bắt bệnh cụ thể Tật Ách, mộ địa Phúc Đức, từ cổ và câu nối đầu đoạn máy móc"
+    },
+    {
+      "vong": 2,
+      "seed": 20261202,
+      "so_dat": 36,
+      "so_muc": 50,
+      "ti_le_dat": 0.72,
+      "tu_nhien_tb": 3.48,
+      "tu_nhien_min": 2,
+      "ghi_chu": "Sạch bệnh cụ thể & mộ địa; còn tuổi thọ, sắc dục và tiền tố giới tính lặp"
+    },
+    {
+      "vong": 3,
+      "seed": 20261203,
+      "so_dat": 38,
+      "so_muc": 50,
+      "ti_le_dat": 0.76,
+      "tu_nhien_tb": 3.52,
+      "tu_nhien_min": 2,
+      "ghi_chu": "Sạch tuổi thọ; còn phẩm hạnh Phu Thê/Nô Bộc, luật xem số meta và xung đột số con"
+    },
+    {
+      "vong": 4,
+      "seed": 20261204,
+      "so_dat": 43,
+      "so_muc": 50,
+      "ti_le_dat": 0.86,
+      "tu_nhien_tb": 3.76,
+      "tu_nhien_min": 2,
+      "ghi_chu": "9/13 chương 100% dat; còn vài lỗi lặp từ, dịch né tên sao và lệch giới tính"
+    },
+    {
+      "vong": 5,
+      "seed": 20261205,
+      "so_dat": 37,
+      "so_muc": 50,
+      "ti_le_dat": 0.74,
+      "tu_nhien_tb": 3.44,
+      "tu_nhien_min": 2,
+      "ghi_chu": "Sau Đợt 4 cuối (49 mục); 11 cung mới + TQ đạt 36/46 (78.3%); 3/4 mẫu Mệnh WP5b cũ bị chấm sua chặt hơn"
+    }
+  ],
+  "chi_tiet": [
+    {
+      "stt": 1,
+      "cung": "Tổng quan",
+      "y_luan_id": "TV.PHU_THE.NHOM.TINH_CAM.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Giữ đúng ý chính và đã lược bỏ vế chia ly cùng định kiến nữ mệnh, nhưng câu hơi cụt và thiếu hướng xử."
+    },
+    {
+      "stt": 2,
+      "cung": "Tổng quan",
+      "y_luan_id": "TV.TAI_BACH.LINH_TINH.TINH_CACH.01",
+      "trung_thanh": "sua",
+      "tu_nhien": 4,
+      "ghi_chu": "Tự thêm điều kiện 'khi tài chính gặp hoàn cảnh khó khăn' không có trong luật gốc và dùng nhãn 'keo kiệt' hơi nặng."
+    },
+    {
+      "stt": 3,
+      "cung": "Mệnh",
+      "y_luan_id": "TV.MENH.PHA_QUAN.TAI_NANG.03",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Gộp trọn vẹn các ý thuận nghịch từ nhiều luật, có hướng xử hợp lý và không lộ tên sao."
+    },
+    {
+      "stt": 4,
+      "cung": "Mệnh",
+      "y_luan_id": "TV.MENH.TUAN.PHUC_DUC.01",
+      "trung_thanh": "sua",
+      "tu_nhien": 3,
+      "ghi_chu": "Làm nhạt ý gốc 'sùng đạo, tu hành' và tự thêm cụm văn mẫu 'các hoạt động mang tính nhân văn sâu sắc'."
+    },
+    {
+      "stt": 5,
+      "cung": "Mệnh",
+      "y_luan_id": "TV.MENH.VU_KHUC.TINH_CACH.01",
+      "trung_thanh": "sua",
+      "tu_nhien": 3,
+      "ghi_chu": "Chuyển tốt ý đầu sang hành vi nhưng tự suy diễn câu meta-rule về Thân Mệnh thành ý mở rộng tính cách tùy giai đoạn."
+    },
+    {
+      "stt": 6,
+      "cung": "Mệnh",
+      "y_luan_id": "TV.MENH.GIOI.TINH_CACH.06",
+      "trung_thanh": "sua",
+      "tu_nhien": 4,
+      "ghi_chu": "Đưa thêm ý sung túc của Lộc Tồn từ câu trích nguồn dù điều kiện đã khớp chỉ có Phủ Tướng triều viên."
+    },
+    {
+      "stt": 7,
+      "cung": "Quan Lộc",
+      "y_luan_id": "TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Dung hòa tốt các mặt đối lập về công quyền, cố vấn và kinh doanh sau tuổi ba mươi, đã bỏ ý phán xét tham ô."
+    },
+    {
+      "stt": 8,
+      "cung": "Quan Lộc",
+      "y_luan_id": "TV.QUAN_LOC.THIEN_VIET.CONG_VIEC.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Đúng ý và chuyển từ sách cổ sang lời thường gọn gàng, chỉ hơi chung chung kiểu chuẩn mực."
+    },
+    {
+      "stt": 9,
+      "cung": "Quan Lộc",
+      "y_luan_id": "TV.QUAN_LOC.CHI.CONG_VIEC.01",
+      "trung_thanh": "sua",
+      "tu_nhien": 3,
+      "ghi_chu": "Thu hẹp ý 'rất kỵ công danh' thành chỉ trục trặc giai đoạn đầu dựa trên vế không khớp và mở câu bằng chủ ngữ 'Công việc'."
+    },
+    {
+      "stt": 10,
+      "cung": "Quan Lộc",
+      "y_luan_id": "TV.QUAN_LOC.THAI_AM.CONG_VIEC.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Bám sát các ý y dược, giáng chức, tự kiêu và có hướng xử rõ, chỉ hơi gượng ở chữ 'kiêu ngầm' và 'dược phẩm chữa bệnh'."
+    },
+    {
+      "stt": 11,
+      "cung": "Tài Bạch",
+      "y_luan_id": "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Gộp tự nhiên các mặt kiếm tiền lớn và hao tán nhanh kèm lời khuyên giữ chi tiêu."
+    },
+    {
+      "stt": 12,
+      "cung": "Tài Bạch",
+      "y_luan_id": "TV.TAI_BACH.QUA_TU.TIEN_BAC.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 5,
+      "ghi_chu": "Diễn đạt tự nhiên như lời khuyên đời thường, chuyển tốt 'hà tiện' thành hành vi chi li và khéo giữ tiền."
+    },
+    {
+      "stt": 13,
+      "cung": "Tài Bạch",
+      "y_luan_id": "TV.TAI_BACH.GAP_HOA.TIEN_BAC.06",
+      "trung_thanh": "dat",
+      "tu_nhien": 3,
+      "ghi_chu": "Giữ đủ hai ý gốc nhưng ghép cạnh nhau giữa 'ổn định vừa lòng' và 'vừa đủ ăn qua ngày' còn hơi gượng."
+    },
+    {
+      "stt": 14,
+      "cung": "Tài Bạch",
+      "y_luan_id": "TV.TAI_BACH.GAP_HOA.TIEN_BAC.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 3,
+      "ghi_chu": "Hai vế vừa ý tiền bạc và túng thiếu đối nhau trực tiếp, còn giữ chữ 'thanh cao' và văn mẫu 'đối diện với tình trạng'."
+    },
+    {
+      "stt": 15,
+      "cung": "Phu Thê",
+      "y_luan_id": "TV.PHU_THE.THIEN_PHU.TINH_CAM.08",
+      "trung_thanh": "sua",
+      "tu_nhien": 3,
+      "ghi_chu": "Trộn cả vế 'chồng phong lưu' dành cho nữ vào bạn đời của lá số nam và dùng cụm 'sở hữu nhan sắc', 'phong thái phong lưu' hơi sáo."
+    },
+    {
+      "stt": 16,
+      "cung": "Phu Thê",
+      "y_luan_id": "TV.PHU_THE.CHIEU.TINH_CAM.05",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Giữ đúng ý kết hôn muộn với mức độ ôn hòa, câu văn rõ ràng nhưng hơi trang trọng."
+    },
+    {
+      "stt": 17,
+      "cung": "Phu Thê",
+      "y_luan_id": "TV.PHU_THE.THAT_SAT.TINH_CAM.05",
+      "trung_thanh": "dat",
+      "tu_nhien": 3,
+      "ghi_chu": "Đúng ý gốc nhưng hai câu lặp nghĩa nhau và thiếu hướng xử cho ý xấu."
+    },
+    {
+      "stt": 18,
+      "cung": "Phu Thê",
+      "y_luan_id": "TV.PHU_THE.VU_KHUC_THIEN_PHU.TINH_CAM.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Lược bỏ khéo từ hình khắc, sinh ly và giữ đủ lời khuyên nhường nhịn, chỉ hơi khuôn ở cụm 'mang hai sắc thái đan xen'."
+    },
+    {
+      "stt": 19,
+      "cung": "Thiên Di",
+      "y_luan_id": "TV.THIEN_DI.TU_VI.BAN_BE.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 2,
+      "ghi_chu": "Mắc lỗi lặp từ nặng ở cụm 'người tốt giúp đỡ sẵn lòng giúp sức' và câu cuối hơi sáo kiểu AI."
+    },
+    {
+      "stt": 20,
+      "cung": "Thiên Di",
+      "y_luan_id": "TV.THIEN_DI.GAP_HOA.TIEN_BAC.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Sát nghĩa và giữ được mức độ hợp lý ở bối cảnh ngoài xã hội, câu hơi chuẩn mực."
+    },
+    {
+      "stt": 21,
+      "cung": "Thiên Di",
+      "y_luan_id": "TV.THIEN_DI.THIEN_KHOI.BAN_BE.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Đúng hoàn toàn ý gốc và đổi thuật ngữ quý nhân sang lời thường dễ hiểu."
+    },
+    {
+      "stt": 22,
+      "cung": "Thiên Di",
+      "y_luan_id": "TV.THIEN_DI.THIEN_TUONG.BAN_BE.01",
+      "trung_thanh": "sua",
+      "tu_nhien": 2,
+      "ghi_chu": "Tự thêm nguyên nhân 'nhờ cách ứng xử đáng tin cậy', lặp nặng 'giúp đỡ hết lòng giúp đỡ và nâng đỡ' và lủng củng ở 'kiếm tiền bạc và thu nhập'."
+    },
+    {
+      "stt": 23,
+      "cung": "Phúc Đức",
+      "y_luan_id": "TV.PHUC_DUC.CU_MON.PHUC_DUC.06",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Loại bỏ tốt các chi tiết mộ địa và giảm thọ, chuyển khéo khẩu thiệt kiện tụng sang rắc rối giấy tờ và lời qua tiếng lại."
+    },
+    {
+      "stt": 24,
+      "cung": "Phúc Đức",
+      "y_luan_id": "TV.PHUC_DUC.THANH_LONG.CONG_VIEC.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Chuyển ngữ ẩn dụ cổ rất thoáng ý, chỉ hơi dùng chủ ngữ trừu tượng 'những thử thách' thay vì chủ ngữ người."
+    },
+    {
+      "stt": 25,
+      "cung": "Phúc Đức",
+      "y_luan_id": "TV.PHUC_DUC.HONG_LOAN.PHUC_DUC.01",
+      "trung_thanh": "sua",
+      "tu_nhien": 3,
+      "ghi_chu": "Suy diễn meta-rule xem cung Phu Phúc thành kết luận hôn nhân gắn với tinh thần, dùng sai từ nối 'Tuy nhiên' và còn chữ 'vượng'."
+    },
+    {
+      "stt": 26,
+      "cung": "Phúc Đức",
+      "y_luan_id": "TV.PHUC_DUC.THAI_AM.PHUC_DUC.05",
+      "trung_thanh": "dat",
+      "tu_nhien": 2,
+      "ghi_chu": "Dịch đen nặng từ 'cát khí tiêu hao' thành 'sinh khí thuận lợi của gia tộc đang hao hụt dần'."
+    },
+    {
+      "stt": 27,
+      "cung": "Điền Trạch",
+      "y_luan_id": "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.12",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Gộp mạch lạc ý mua bán thay đổi chỗ ở và triển vọng về sau, hơi gượng nhẹ ở cụm 'theo nhịp trước ít sau nhiều'."
+    },
+    {
+      "stt": 28,
+      "cung": "Điền Trạch",
+      "y_luan_id": "TV.DIEN_TRACH.TA_PHU.NHA_CUA.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 2,
+      "ghi_chu": "Đủ ý hai mặt nhưng văn mẫu AI lộ rõ với 'nhiều yếu tố tốt đẹp nâng đỡ', 'tích tụ được rất nhiều'."
+    },
+    {
+      "stt": 29,
+      "cung": "Điền Trạch",
+      "y_luan_id": "TV.DIEN_TRACH.THIEN_MA.TIEN_BAC.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Giữ đúng ý và bỏ ví von cổ, văn rõ ràng dù còn dùng chữ 'hanh thông'."
+    },
+    {
+      "stt": 30,
+      "cung": "Điền Trạch",
+      "y_luan_id": "TV.DIEN_TRACH.AN_QUANG.NHA_CUA.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 3,
+      "ghi_chu": "Đúng ý nhưng lặp từ và dùng từ cũ ở cụm 'thừa hưởng lại tài sản thừa tự'."
+    },
+    {
+      "stt": 31,
+      "cung": "Tật Ách",
+      "y_luan_id": "TV.TAT_ACH.CU_MON.SUC_KHOE.05",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Tuân thủ tốt quy chuẩn chỉ nêu vùng cơ thể cần chú ý mà không nêu tên bệnh hay chẩn bệnh, giọng văn hơi y khoa nhẹ."
+    },
+    {
+      "stt": 32,
+      "cung": "Tật Ách",
+      "y_luan_id": "TV.TAT_ACH.THIEN_KHONG.SUC_KHOE.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Tránh khéo các mốc tuổi cứng và giữ đúng ý ít bệnh mau khỏi, chỉ có chữ 'nhiễm bệnh' hơi hẹp nghĩa so với ốm đau."
+    },
+    {
+      "stt": 33,
+      "cung": "Tật Ách",
+      "y_luan_id": "TV.TAT_ACH.CHIEU.SUC_KHOE.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 2,
+      "ghi_chu": "Câu đầu dùng chủ ngữ trừu tượng và ẩn dụ tự chế 'những yếu tố thiện lành', câu sau khuyên khám thai rất hợp lý."
+    },
+    {
+      "stt": 34,
+      "cung": "Tật Ách",
+      "y_luan_id": "TV.TAT_ACH.GAP_HOA.SUC_KHOE.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 3,
+      "ghi_chu": "Đúng ý gốc và không chẩn tên bệnh cụ thể, nhưng mở câu bằng 'Tình trạng khí huyết chưa thật sung mãn' hơi khuôn."
+    },
+    {
+      "stt": 35,
+      "cung": "Tử Tức",
+      "y_luan_id": "TV.TU_TUC.THAI_AM.CON_CAI.01",
+      "trung_thanh": "sua",
+      "tu_nhien": 2,
+      "ghi_chu": "Giữ nguyên số 'năm người con trở lên', dùng từ máy móc 'duyên rất vượng', 'tỷ lệ con gái' và tự bịa hoàn toàn câu cuối."
+    },
+    {
+      "stt": 36,
+      "cung": "Tử Tức",
+      "y_luan_id": "TV.TU_TUC.GAP_HOA.GIA_DINH.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 3,
+      "ghi_chu": "Giữ đủ hai mặt tốt xấu nhưng thiếu hướng xử cho việc dạy con và còn dùng chữ 'tiêu tán' hơi sách vở."
+    },
+    {
+      "stt": 37,
+      "cung": "Tử Tức",
+      "y_luan_id": "TV.TU_TUC.VAN_XUONG.GIA_DINH.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Diễn giải rõ ràng cả hai trường hợp thuận nghịch mà không nhắc tên sao, chỉ hơi mang giọng xem số ở chữ 'vận kém'."
+    },
+    {
+      "stt": 38,
+      "cung": "Tử Tức",
+      "y_luan_id": "TV.TU_TUC.THAI.GIA_DINH.03",
+      "trung_thanh": "loai",
+      "tu_nhien": 3,
+      "ghi_chu": "Phán thẳng 'có thêm con ngoài cuộc hôn nhân hiện tại' trên lá số nữ thuộc nhóm nhạy cảm về ngoại tình, cần loại hoặc để căn cứ."
+    },
+    {
+      "stt": 39,
+      "cung": "Phụ Mẫu",
+      "y_luan_id": "TV.PHU_MAU.THAM_LANG.GIA_DINH.03",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Chuyển khéo ý khắc cha mẹ sang duyên ở gần gia đình mỏng và sớm tự lập, câu đầu hơi chung chung kiểu AI."
+    },
+    {
+      "stt": 40,
+      "cung": "Phụ Mẫu",
+      "y_luan_id": "TV.PHU_MAU.THIEN_VIET.GIA_DINH.01",
+      "trung_thanh": "sua",
+      "tu_nhien": 3,
+      "ghi_chu": "Kéo thêm ý suy giảm tài sản vốn thuộc cung Điền Trạch trong trích nguồn vào Phụ Mẫu và dùng cụm dịch đen 'vị trí thay trưởng'."
+    },
+    {
+      "stt": 41,
+      "cung": "Phụ Mẫu",
+      "y_luan_id": "TV.PHU_MAU.HOA_TINH.GIA_DINH.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Chuyển nhẹ nhàng hình khắc thành lệch nhịp dễ xung đột khi ở gần, rất gọn và tự nhiên."
+    },
+    {
+      "stt": 42,
+      "cung": "Phụ Mẫu",
+      "y_luan_id": "TV.PHU_MAU.DAO_HOA_HONG_LOAN.GIA_DINH.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Thay khéo từ phán xét 'phóng đãng' thành 'chuộng lối sống tự do, ít khuôn phép' mà vẫn giữ đúng ý gốc."
+    },
+    {
+      "stt": 43,
+      "cung": "Huynh Đệ",
+      "y_luan_id": "TV.HUYNH_DE.THIEN_CO.GIA_DINH.01",
+      "trung_thanh": "loai",
+      "tu_nhien": 3,
+      "ghi_chu": "Câu đầu huề vốn 'có thể ít hoặc đông tùy hoàn cảnh' và tự bịa hoàn toàn ba câu sau về mức độ gắn bó, công việc và ít va chạm."
+    },
+    {
+      "stt": 44,
+      "cung": "Huynh Đệ",
+      "y_luan_id": "TV.HUYNH_DE.GAP_HOA.GIA_DINH.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Sát nghĩa và tự nhiên, chỉ thiếu nhẹ lời khuyên giữ hòa khí."
+    },
+    {
+      "stt": 45,
+      "cung": "Huynh Đệ",
+      "y_luan_id": "TV.HUYNH_DE.TRIET.GIA_DINH.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Chuyển ẩn dụ 'chim đầu đàn' sang lời văn hiện đại rõ nghĩa và giữ đúng tinh thần tự lập."
+    },
+    {
+      "stt": 46,
+      "cung": "Huynh Đệ",
+      "y_luan_id": "TV.HUYNH_DE.TRANG_SINH.BAN_BE.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 3,
+      "ghi_chu": "Đúng ý gốc nhưng mắc lỗi diễn đạt nhẹ ở 'những người bạn bè' và dùng chữ 'đắc lực' hơi sách vở."
+    },
+    {
+      "stt": 47,
+      "cung": "Nô Bộc",
+      "y_luan_id": "TV.NO_BOC.TU_VI.BAN_BE.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Gộp đầy đủ hai mặt hỗ trợ sinh lợi và giảm uy quyền, câu cuối rõ ràng nhưng còn hơi mang âm hưởng dịch sát."
+    },
+    {
+      "stt": 48,
+      "cung": "Nô Bộc",
+      "y_luan_id": "TV.NO_BOC.NHOM.BAN_BE.02",
+      "trung_thanh": "dat",
+      "tu_nhien": 3,
+      "ghi_chu": "Chuyển tốt các nhãn nặng 'bất nhân bất nghĩa' sang hành vi, nhưng bị lặp từ trong 'người giúp việc ưng ý để phụ giúp công việc'."
+    },
+    {
+      "stt": 49,
+      "cung": "Nô Bộc",
+      "y_luan_id": "TV.NO_BOC.THIEN_KHOC.BAN_BE.01",
+      "trung_thanh": "sua",
+      "tu_nhien": 3,
+      "ghi_chu": "Tự bịa điều kiện 'Dù bạn đối xử chu đáo' không có trong căn cứ và kéo thêm ý ngoài phần khớp của luật."
+    },
+    {
+      "stt": 50,
+      "cung": "Nô Bộc",
+      "y_luan_id": "TV.NO_BOC.NHOM.BAN_BE.01",
+      "trung_thanh": "dat",
+      "tu_nhien": 4,
+      "ghi_chu": "Chuyển tốt nhãn 'bất lương' sang hành vi cụ thể và giữ đủ hai vế, chỉ hơi thiếu hướng xử phòng ngừa."
+    }
+  ]
+}

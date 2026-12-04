@@ -1,0 +1,502 @@
+[
+  {
+    "id": "TV.MENH.BAC_SY.TAI_NANG.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 3 luật cùng điều kiện Bác Sỹ thủ Mệnh và cùng ý thông minh, kín đáo, nhân hậu, lợi thi cử và giải bệnh."
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_THAI_AM.TINH_CACH.05",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien đã union chuẩn chi [Dần, Thân], cùng ý nghĩa, chỉ có tom_y nêu riêng cung Dần (thiếu Thân)."
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG.TINH_CACH.17",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien đã union chuẩn chi [Tỵ, Hợi] cho nữ mệnh Thiên Lương, nhưng tom_y chỉ ghi cung Tỵ (thiếu Hợi)."
+  },
+  {
+    "id": "TV.MENH.CU_MON.TAI_NANG.15",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Cự Môn tại [Tý, Ngọ] hội Khoa Quyền Lộc và tom_y khái quát chuẩn cho cả hai cung."
+  },
+  {
+    "id": "TV.MENH.HOA_TINH.TINH_CAM.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện nữ mệnh Hỏa Tinh Hãm địa và cùng kết luận dâm dật, khắc chồng hại con."
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.TIEN_BAC.07",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien đã union chuẩn chi [Tý, Ngọ] cùng Hữu Bật Kình Dương, chỉ có tom_y nêu riêng tại Tý (thiếu Ngọ)."
+  },
+  {
+    "id": "TV.MENH.THAM_LANG_LIEM_TRINH.TINH_CACH.09",
+    "ket_luan": "gom_dung",
+    "ly_do": "dieu_kien giữ đủ Tham Liêm tại [Tỵ, Hợi] gặp Triệt; cả 2 luật và tom_y khớp hoàn toàn."
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG.TINH_CACH.09",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng áp dụng cho nam mệnh Thiên Lương tại Tỵ với cùng ý phóng đãng, phiêu lưu."
+  },
+  {
+    "id": "TV.MENH.CHI.SUC_KHOE.03",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Mệnh ở Tứ Chính [Tý, Ngọ, Mão, Dậu] và cùng ý sức khỏe đầy đủ, tinh thần kiên quyết."
+  },
+  {
+    "id": "TV.MENH.CU_MON.TAI_NANG.04",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Cự Môn Hãm địa thủ Mệnh và đều luận kém thông minh, gian quyệt, thị phi; tom_y đại diện chuẩn."
+  },
+  {
+    "id": "TV.MENH.LINH_TINH.GIA_DINH.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện nữ mệnh Linh Tinh và cùng ý cương cường, chống đối lục thân, hại chồng khắc con."
+  },
+  {
+    "id": "TV.MENH.THAI_TUE_VAN_XUONG.CONG_VIEC.01",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien đã union chuẩn chi [Thìn, Tuất] cùng các phụ tinh, nhưng tom_y chỉ ghi cung Thìn (thiếu Tuất)."
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.PHUC_DUC.02",
+    "ket_luan": "gom_dung",
+    "ly_do": "dieu_kien giữ chuẩn chi [Dậu, Mão] cho Tham Lang và tom_y khái quát chuẩn cho cả hai cung."
+  },
+  {
+    "id": "TV.MENH.THIEN_DONG.SUC_KHOE.01",
+    "ket_luan": "nen_tach",
+    "ly_do": "Cùng ý Thiên Đồng ôn hòa phúc thọ, nhưng 11566 xét riêng Nam mệnh (khớp dieu_kien) còn 20625 nói chung cả hai giới."
+  },
+  {
+    "id": "TV.MENH.VU_KHUC_PHA_QUAN.CONG_VIEC.02",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien đã union chuẩn chi [Tỵ, Hợi] cho Vũ Phá, nhưng tom_y chỉ nêu tại Tỵ (thiếu Hợi)."
+  },
+  {
+    "id": "TV.MENH.LIEM_TRINH_THAM_LANG.TINH_CACH.05",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ đủ Liêm Tham Hãm tại [Tỵ, Hợi], nhưng tom_y chỉ nhắc cung Tỵ (thiếu Hợi)."
+  },
+  {
+    "id": "TV.MENH.THAT_SAT.TINH_CACH.12",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện nữ mệnh Thất Sát và cùng kết luận không tốt / dễ bị khắc hại."
+  },
+  {
+    "id": "TV.MENH.DAO_HOA_THIEN_DIEU.TINH_CAM.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện nữ mệnh Đào Hoa Thiên Diêu và cùng ý khó giữ trinh bạch."
+  },
+  {
+    "id": "TV.MENH.THIEN_DONG.TINH_CACH.18",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien đã union chuẩn can_nam [Bính, Tân] cho nữ mệnh Thiên Đồng, nhưng tom_y chỉ ghi tuổi Bính (thiếu Tân)."
+  },
+  {
+    "id": "TV.MENH.CU_MON_THIEN_CO.TIEN_BAC.09",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien đã union chuẩn chi [Mão, Dậu] cho nữ mệnh Cự Cơ gặp cát tinh, nhưng tom_y chỉ nêu tại Mão (thiếu Dậu)."
+  },
+  {
+    "id": "TV.MENH.HONG_LOAN_DAO_HOA.TAI_NANG.01",
+    "ket_luan": "nen_tach",
+    "ly_do": "Cùng ý Hồng Đào Tấu Vũ khéo kim chỉ, nhưng 976 không giới hạn nữ mệnh và có thêm vế gặp Hỷ Thần."
+  },
+  {
+    "id": "TV.MENH.VU_KHUC_THAM_LANG.TIEN_BAC.03",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien đã union chuẩn chi [Sửu, Mùi] cho Vũ Tham tiền bần hậu phú, nhưng tom_y chỉ ghi tại Sửu (thiếu Mùi)."
+  },
+  {
+    "id": "TV.MENH.VAN_XUONG_VAN_KHUC.TIEN_BAC.01",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien đã union chuẩn chi [Sửu, Mùi] cho Xương Khúc đồng cung, nhưng tom_y chỉ ghi tại Sửu (thiếu Mùi)."
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.CONG_VIEC.40",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn chi [Tý, Ngọ] và không sát tinh, nhưng tom_y chỉ nêu tại Tý (thiếu Ngọ)."
+  },
+  {
+    "id": "TV.MENH.THIEN_TUONG_HONG_LOAN.TINH_CAM.03",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện nữ mệnh Thiên Tướng Hồng Loan và cùng ý lấy chồng quý hiển."
+  },
+  {
+    "id": "TV.MENH.CU_MON.TINH_CACH.54",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Cự Môn tại [Tý, Ngọ] hội Song Hao, nhưng tom_y chỉ ghi tại Tý (thiếu Ngọ)."
+  },
+  {
+    "id": "TV.MENH.THIEN_HINH.TINH_CACH.03",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 4 luật cùng điều kiện Thiên Hình tại [Dần, Thân, Mão, Dậu] và tom_y khái quát chuẩn cho cả 4 cung."
+  },
+  {
+    "id": "TV.MENH.THIEN_TUONG_HUU_BAT.PHUC_DUC.01",
+    "ket_luan": "nen_tach",
+    "ly_do": "Cùng điều kiện Thiên Tướng Hữu Bật hưởng phúc, nhưng 361 bổ sung ngoại lệ giảm phúc cho nữ mệnh một số tuổi/cung."
+  },
+  {
+    "id": "TV.MENH.CU_MON.TINH_CACH.47",
+    "ket_luan": "gom_dung",
+    "ly_do": "dieu_kien giữ chuẩn nữ mệnh Cự Môn Vượng tuổi [Quý, Tân], cả 2 luật và tom_y khớp hoàn toàn."
+  },
+  {
+    "id": "TV.MENH.TUE_PHA_THIEN_KHOC.NGOAI_HINH.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Tuế Phá Khốc Hư tại Mệnh và cùng ý đau răng, sâu răng, hư răng."
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.TINH_CACH.52",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn nam mệnh Tham Lang tại [Hợi, Tý] gặp Hình Kỵ, nhưng tom_y chỉ nêu cung Hợi (thiếu Tý)."
+  },
+  {
+    "id": "TV.MENH.CU_MON_THIEN_CO.CONG_VIEC.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Cự Cơ tại Mão tuổi Ất và cùng ý quyền cao chức trọng."
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CAM.09",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn nữ mệnh Cơ Lương tại [Thìn, Tuất], nhưng tom_y chỉ ghi ở Thìn (thiếu Tuất)."
+  },
+  {
+    "id": "TV.MENH.GAP_HOA.TINH_CACH.06",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Khoa Kỵ đồng cung tại [Hợi, Tý], nhưng tom_y chỉ ghi ở Hợi (thiếu Tý)."
+  },
+  {
+    "id": "TV.MENH.CU_MON.TINH_CACH.51",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Cự Môn tại [Tý, Ngọ] gặp Tuần, nhưng tom_y chỉ ghi tại Tý (thiếu Ngọ)."
+  },
+  {
+    "id": "TV.MENH.THAT_SAT.SUC_KHOE.06",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Thất Sát tại [Dần, Thân, Tỵ, Hợi] gia Hình Kỵ, nhưng tom_y chỉ nêu tại Dần (thiếu Thân/Tỵ/Hợi)."
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.TINH_CACH.06",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 4 luật cùng điều kiện nữ mệnh Tham Lang và cùng ý hay ghen tuông."
+  },
+  {
+    "id": "TV.MENH.TAU_THU.TAI_NANG.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Tấu Thư tại Mệnh và cùng ý có tài năng văn nghệ, cốt cách thanh cao."
+  },
+  {
+    "id": "TV.MENH.CHI.TINH_CACH.28",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Mệnh ở [Thân, Dậu] với bản mệnh Thủy, nhưng tom_y chỉ ghi cung Thân (thiếu Dậu)."
+  },
+  {
+    "id": "TV.MENH.CHI.TINH_CACH.20",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn VCD tại [Dần, Thân] Cự Nhật xung và Cơ Nguyệt Đồng Lương tam hợp, nhưng tom_y chỉ nêu Dần (thiếu Thân)."
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.CONG_VIEC.33",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn nam mệnh Phá Quân tại [Tý, Ngọ] hội Sát Tham, nhưng tom_y chỉ ghi cung Tý (thiếu Ngọ)."
+  },
+  {
+    "id": "TV.MENH.HONG_LOAN_BAT_TOA.CONG_VIEC.02",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Hồng Loan Bát Tọa thủ Mệnh và cùng ý sớm có công danh, danh tiếng."
+  },
+  {
+    "id": "TV.MENH.TU_VI.GIA_DINH.05",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 3 luật cùng điều kiện nữ mệnh Tử Vi tại [Dần, Ngọ, Thân] hội cát tinh và tom_y khái quát chuẩn."
+  },
+  {
+    "id": "TV.MENH.TU_VI_THIEN_PHU.TIEN_BAC.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện theo sách gốc (Tử Phủ [Tỵ, Hợi] Tả Hữu) và cùng ý phú quý song toàn."
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.CONG_VIEC.32",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Tham Lang [Tỵ, Hợi] gia sát tinh và tom_y khái quát chuẩn."
+  },
+  {
+    "id": "TV.MENH.THIEN_PHU.TINH_CAM.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện nữ mệnh Thiên Phủ và cùng ý hiền hòa ngay thẳng, vượng phu ích tử."
+  },
+  {
+    "id": "TV.MENH.SANG_SUA_CHINH_TINH.TIEN_BAC.03",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Mệnh sáng sủa hội Khoa Quyền Lộc và cùng ý giàu sang, phú quý song toàn."
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG.CONG_VIEC.37",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 3 luật cùng điều kiện Thái Dương tại [Mão, Thìn, Tỵ] hội Xương Khúc Khôi Việt và tom_y khái quát chuẩn."
+  },
+  {
+    "id": "TV.MENH.LIEM_TRINH.TINH_CAM.24",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn nữ mệnh Liêm Trinh tại [Tuất, Sửu, Mùi], nhưng tom_y chỉ ghi cung Tuất (thiếu Sửu/Mùi)."
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.SUC_KHOE.07",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Tham Lang Hãm tại [Tý, Ngọ] và có claim_text giống hệt nhau."
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.TINH_CACH.31",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn nam mệnh Phá Quân tại [Thìn, Tuất], nhưng tom_y chỉ ghi cung Thìn (thiếu Tuất)."
+  },
+  {
+    "id": "TV.MENH.KINH_DUONG.NGOAI_HINH.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Kình Dương đơn thủ và cùng ý miêu tả ngoại hình cao thô, da xám, mắt lồi."
+  },
+  {
+    "id": "TV.MENH.THIEN_DONG.TINH_CACH.19",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn nam mệnh Thiên Đồng tại [Tỵ, Hợi], nhưng tom_y chỉ ghi tại Tỵ (thiếu Hợi)."
+  },
+  {
+    "id": "TV.MENH.VAN_KHUC.TAI_NANG.06",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Văn Khúc tại [Tuất, Thìn] gặp Khoa Tuế Quyền, nhưng tom_y chỉ ghi ở Tuất (thiếu Thìn)."
+  },
+  {
+    "id": "TV.MENH.VAN_XUONG_VAN_KHUC.TIEN_BAC.02",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Xương Khúc tại [Tý, Hợi] chính tinh sáng sủa, nhưng tom_y chỉ ghi tại Tý (thiếu Hợi)."
+  },
+  {
+    "id": "TV.MENH.DAI_HAO_TIEU_HAO.TINH_CACH.06",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Song Hao tại [Mão, Dậu] gặp Hóa Lộc, nhưng tom_y chỉ ghi tại Mão (thiếu Dậu)."
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_THIEN_LUONG.PHUC_DUC.06",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Cơ Lương tại [Thìn, Tuất] gặp Triệt, nhưng tom_y chỉ ghi tại Thìn (thiếu Tuất)."
+  },
+  {
+    "id": "TV.MENH.THAT_SAT.TINH_CAM.15",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn nữ mệnh Thất Sát tại [Ngọ, Tý], nhưng tom_y chỉ ghi tại Ngọ (thiếu Tý)."
+  },
+  {
+    "id": "TV.MENH.CHI.TINH_CACH.22",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Mệnh [Sửu, Mùi] Nhật Nguyệt hợp chiếu gặp Tuần, nhưng tom_y chỉ ghi tại Sửu (thiếu Mùi)."
+  },
+  {
+    "id": "TV.MENH.LOC_TON.TIEN_BAC.41",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Lộc Tồn tại [Tý, Ngọ], nhưng tom_y chỉ ghi ở Tý (thiếu Ngọ)."
+  },
+  {
+    "id": "TV.MENH.CHI.TINH_CAM.04",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn 6 cung (Tỵ Dậu Sửu, Thân Tý Thìn), nhưng tom_y chỉ ghi riêng cung Tỵ."
+  },
+  {
+    "id": "TV.MENH.TU_VI.CONG_VIEC.19",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Tử Vi tại [Thìn, Tuất] hội cát tinh Quyền Lộc và cùng ý lợi cho thương mại."
+  },
+  {
+    "id": "TV.MENH.CHI.CONG_VIEC.09",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn [Sửu, Mùi] Nhật Nguyệt xung chiếu, nhưng tom_y chỉ nêu chiều Sửu đối Mùi (và quote 7891 lệch sang hợp chiếu)."
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.13",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Cơ Lương tại [Thìn, Tuất] gặp Hình Kỵ, nhưng tom_y chỉ ghi tại Thìn (thiếu Tuất)."
+  },
+  {
+    "id": "TV.MENH.LIEM_TRINH.TIEN_BAC.03",
+    "ket_luan": "gom_dung",
+    "ly_do": "dieu_kien giữ chuẩn Liêm Trinh Hãm tại [Tỵ, Hợi] không cát tinh, 2 luật và tom_y khớp hoàn toàn."
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG_THIEN_MA.TINH_CACH.06",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện nữ mệnh Thiên Lương Thiên Mã tại Tỵ và cùng ý dâm tiện."
+  },
+  {
+    "id": "TV.MENH.THIEN_MA_DAO_HOA.TINH_CAM.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện nữ mệnh Thiên Mã Đào Hoa và cùng ý tự kết giao ái tình không cần mai mối."
+  },
+  {
+    "id": "TV.MENH.TIEU_HAO.CONG_VIEC.04",
+    "ket_luan": "gom_dung",
+    "ly_do": "dieu_kien giữ chuẩn Tiểu Hao Đắc địa tuổi [Dần, Thân], 2 luật và tom_y khớp hoàn toàn."
+  },
+  {
+    "id": "TV.MENH.PHUONG_CAC_LONG_TRI.TAI_NANG.01",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Phượng Long vượng tại [Mão, Dậu], nhưng tom_y chỉ ghi cung Mão (thiếu Dậu)."
+  },
+  {
+    "id": "TV.MENH.THIEN_DONG.SUC_KHOE.04",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Thiên Đồng tại [Tỵ, Hợi] gặp Không Kình, nhưng tom_y chỉ ghi cung Tỵ (thiếu Hợi)."
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG.TINH_CACH.02",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Thái Dương Hãm gặp Triệt án ngữ và cùng ý trở nên sáng sủa tốt đẹp."
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG_THAI_AM.TINH_CACH.12",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Nhật Nguyệt đồng cung tại [Sửu, Mùi], nhưng tom_y chỉ ghi tại Sửu (thiếu Mùi)."
+  },
+  {
+    "id": "TV.MENH.THIEN_TUONG.CONG_VIEC.09",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Thiên Tướng tại [Thìn, Tuất], nhưng tom_y chỉ ghi cung Thìn (thiếu Tuất)."
+  },
+  {
+    "id": "TV.MENH.LIEM_TRINH.TINH_CAM.25",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn nữ mệnh Liêm Trinh tại [Dần, Thân], nhưng tom_y chỉ ghi tại Dần (thiếu Thân)."
+  },
+  {
+    "id": "TV.MENH.CU_MON_THAI_DUONG.TINH_CACH.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "dieu_kien giữ chuẩn Cự Nhật tại [Dần, Thân], cả 2 luật và tom_y khớp hoàn toàn."
+  },
+  {
+    "id": "TV.MENH.TRANG_SINH.NGOAI_HINH.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Tràng Sinh tại Mệnh và cùng ý vóc dáng mập mạp, sức khỏe tốt, sống lâu."
+  },
+  {
+    "id": "TV.MENH.LOC_TON_THIEN_MA.TAI_NANG.02",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cả 2 luật cùng điều kiện Lộc Mã tại [Dần, Thân, Tỵ, Hợi] và cùng ý đỗ đạt khoa bảng."
+  },
+  {
+    "id": "TV.MENH.TANG_MON_BACH_HO.TAI_NANG.03",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn nam mệnh Tang Hổ tại [Thìn, Thân, Mão, Dậu], nhưng tom_y chỉ ghi tại Thìn."
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.TINH_CACH.38",
+    "ket_luan": "nen_tach",
+    "ly_do": "dieu_kien giữ chuẩn Phá Quân tại [Thìn, Tuất] hội Kình Đà Hỏa Linh, nhưng tom_y chỉ ghi tại Thìn (thiếu Tuất)."
+  },
+  {
+    "id": "TV.MENH.THAN_CU.TINH_CACH.03",
+    "ket_luan": "gom_dung",
+    "ly_do": "dieu_kien giữ chuẩn Mệnh Thân VCD tại [Tý, Ngọ, Hợi] gặp Mã Hình Linh Kiếp, 3 luật và tom_y khớp hoàn toàn."
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG.CONG_VIEC.15",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG.SUC_KHOE.04",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.VAN_XUONG_VAN_KHUC.TINH_CACH.03",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.CU_MON.TINH_CACH.13",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THIEN_HINH_TU_VI.TINH_CACH.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp với vế Tử Vi Thiên Phủ trong trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THIEN_KHONG.CONG_VIEC.03",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THAI_AM_THIEN_LUONG.NGOAI_HINH.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.DIA_KHONG.PHUC_DUC.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG.CONG_VIEC.09",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.KINH_DUONG.PHUC_DUC.05",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.TA_PHU_HUU_BAT.PHUC_DUC.05",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.QUAN_PHU.BAN_BE.02",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG.TIEN_BAC.25",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THAI_AM.NGOAI_HINH.16",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.VAN_XUONG_THIEN_CO.TAI_NANG.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp với claim_text."
+  },
+  {
+    "id": "TV.MENH.GAP_HOA.TIEN_BAC.05",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_VU_KHUC.TAI_NANG.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.TU_VI_THIEN_PHU.CONG_VIEC.07",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THAI_AM.TINH_CACH.20",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  },
+  {
+    "id": "TV.MENH.THIEN_MA_THIEN_LUONG.TINH_CACH.01",
+    "ket_luan": "gom_dung",
+    "ly_do": "Cụm chỉ có 1 luật duy nhất, dieu_kien và tom_y khớp hoàn toàn với trích dẫn."
+  }
+]

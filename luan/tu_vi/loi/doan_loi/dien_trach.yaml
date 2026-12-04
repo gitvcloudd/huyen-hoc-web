@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Điền Trạch (WP6, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.DIEN_TRACH.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [18858, 22464, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Về chuyện nhà cửa và đất đai, bạn thường khó giữ nguyên được cơ ngơi sẵn có từ gia đình hoặc tổ tiên để lại. Tuy vậy, khi tự mình đứng ra gây dựng, vận nhà đất của bạn lại mở ra rất mạnh và dễ có bước tiến bất ngờ. Nhà cửa, đất đai của bạn chủ yếu thành hình từ chính công sức lập nghiệp riêng, càng chủ động tạo dựng càng dễ tích lũy vững."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.02"]
+    rule_ids: [18862, 22469, 18846, 22438, 8951, 18929]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn khởi đầu khá mỏng, giai đoạn trước thường chưa có nhiều tài sản riêng. Dù có phần duyên với cơ nghiệp ông cha, tài sản cũ lại dễ hao hụt và khó giữ trọn vẹn. Bù lại, càng về sau bạn càng tự tay gây dựng được, giúp chỗ ăn chốn ở ngày một thêm đầy đặn."
+  - id: "TV.DIEN_TRACH.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.07", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.14", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.13", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05"]
+    rule_ids: [18937, 22501, 25947, 2479, 9003, 18868, 22480, 18869, 22481, 18867, 25594, 4221, 19915]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà đất của bạn thường trải qua cảnh hao tán ở giai đoạn đầu trước khi tự tay tạo dựng được cơ ngơi. Bạn thường mua tậu nhà cửa rất nhanh, nhưng tài sản cũng dễ lên xuống thất thường theo biến động hoàn cảnh và thời cuộc. Dù có lúc tiến lúc thoái và khó giữ trọn di sản cũ, nền tảng gia nghiệp vẫn có chỗ để bạn khôi phục và duy trì. Tuy nhiên, về sau bạn cần giữ gìn cẩn trọng để tránh cơ nghiệp suy giảm hoặc phải rời bỏ nơi ở cũ."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.11"]
+    rule_ids: [8975, 8976, 8977]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn khá chật vật và gần như không có sẵn nhà cửa, đất đai từ sớm. Suốt một chặng dài, nơi ăn chốn ở của bạn khó ổn định và việc tích lũy bất động sản thường gặp nhiều cản trở. Phải đến giai đoạn cuối đời, khi gặp vận may thuận lợi hơn, bạn mới có thể sở hữu một phần nhà đất nhỏ cho riêng mình."
+  - id: "TV.DIEN_TRACH.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03"]
+    rule_ids: [18855, 22457]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn khó trông cậy vào phần sẵn có từ gia đình. Bạn dễ phải rời xa nền tảng cũ của tổ tiên, đồng thời khó giữ được tài sản truyền lại. Nếu muốn có chốn an cư ổn định, bạn cần kiên nhẫn tự mình gây dựng từ đầu."
+  - id: "TV.DIEN_TRACH.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAT_SAT.NHA_CUA.04", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.01", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.11"]
+    rule_ids: [2442, 18865, 4314]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc mua vào bán ra nhà cửa và đất đai của bạn diễn ra khá thất thường, khiến nhà cửa, đất đai dễ biến động. Dù vẫn có cơ hội tiếp nhận một phần nghiệp tổ và tự tạo dựng thêm, bạn cũng dễ gặp bất lợi hoặc chậm có tài sản. Đôi lúc bạn có thể phải bán bớt hoặc hao hụt nhà đất cũ trước khi ổn định lại. Chỉ khi bạn tự lập gây dựng bằng chính sức mình, cơ ngơi mới thật sự vững vàng lâu dài."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Với chuyện nhà cửa và đất đai, bạn khó gắn bó lâu dài với tài sản nhà đất mà tổ tiên hay gia đình để lại. Nét quen thuộc của bạn là rời xa nền tảng cũ để đi lập nghiệp và tìm chốn ở riêng cho mình. Khi bạn chủ động tự tay gây dựng từ đầu thay vì dựa vào phần sẵn có, cơ ngơi nhà đất lại càng thuận lợi và vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.05", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.04", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.22", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [18850, 8956, 18923, 21807, 18844, 18922, 19454, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn rất vượng, dễ sở hữu nhiều ruộng đất và tài sản giá trị lớn. Dù khởi đầu có thể từ hai bàn tay trắng, bạn vẫn đủ khả năng tự tay tạo dựng nên một cơ ngơi sung túc. Càng về sau, tài sản nhà đất của bạn càng mở rộng và ngày một thịnh vượng, mang lại đời sống vật chất vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.05", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [9000, 18864, 19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn rất êm ấm, thường nhận được phần tài sản từ tổ tiên và thế hệ trước để lại. Không chỉ giữ gìn tốt cơ ngơi cũ của gia đình, bạn còn có duyên mua tậu thêm rất nhiều bất động sản về sau. Không khí sinh hoạt trong mái ấm gia đình cũng nhờ đó mà hài hòa, đem lại nhiều điều tốt lành và phúc phần bền lâu."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI.NHA_CUA.10"]
+    rule_ids: [18836, 22392, 8944]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn nhìn chung bình ổn, yên ấm và ít gặp những biến động lớn. Bạn dễ giữ vững được phần tài sản nhà đất do cha mẹ hoặc tổ tiên truyền lại, giữ cho nơi ăn chốn ở luôn tươm tất. Khi bạn tự mình sắp xếp, vun vén và chăm lo cho không gian sống, đất đai nhà cửa càng thêm tươi tốt và vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC_THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU_VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.03", "TV.DIEN_TRACH.VU_KHUC_THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01"]
+    rule_ids: [18917, 22423, 22445, 25952, 18840, 8967, 8992, 18847, 22442, 12218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng nhà cửa và đất đai rất vững, thường được thừa hưởng cơ nghiệp lớn từ ông cha để lại. Bạn biết cách bảo vệ và gìn giữ tài sản gia đình, giúp chỗ ăn chốn ở luôn rộng rãi, khang trang và bền chặt. Không dừng lại ở việc giữ của, bạn còn phát triển thêm đất cát vườn ruộng khiến gia sản về sau thịnh đạt bội phần."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.LIEM_TRINH_THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.THAT_SAT_LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAT_SAT.NHA_CUA.01"]
+    rule_ids: [18931, 22440, 18846, 22438, 2445, 8952]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn khó dựa vào tài sản nhà đất sẵn có mà phải rời nền tảng cũ để tự lập. Tài sản gia đình truyền lại dễ hao tán, khiến buổi đầu gây dựng chốn ở khá vất vả. Tuy nhiên, nhờ bền bỉ tự tay tạo dựng, về sau bạn vẫn có nơi ăn chốn ở vững vàng và khá giả."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.02", "TV.DIEN_TRACH.THAI_DUONG_THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THAI_DUONG_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [12803, 21801, 8980, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có đường nhà cửa và đất đai rất sáng sủa, dễ sở hữu nhiều bất động sản và nhà cửa, đất đai giá trị. Cơ ngơi của bạn thường được kết hợp giữa một phần từ cơ ngơi của gia đình truyền lại và một phần do chính bạn tự tay tạo lập. Càng tích lũy theo thời gian, nhà cửa và ruộng đất của bạn càng gia tăng mạnh mẽ, đem lại sự sung túc bền lâu."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn không gắn chặt với phần tài sản nhà đất mà gia đình hay tổ tiên gây dựng sẵn. Bạn thường rời bỏ cơ ngơi cũ để tự bước ra tạo lập một nơi ăn chốn ở mới cho riêng mình. Việc tự tay gây dựng hoàn toàn từ đầu tuy cần nhiều công sức nhưng lại giúp tài sản nhà đất của bạn ổn định và bền lâu."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_DONG_CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.CU_MON.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_DONG_CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [18925, 22429, 18859, 22465, 8964, 18844, 19567, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn gặp nhiều vất vả, đất đai ít ỏi và dễ rơi vào cảnh trắng tay. Bạn cũng dễ vướng vào lời qua tiếng lại hoặc tranh chấp rắc rối xoay quanh chuyện nhà đất. Đường an cư nhìn chung nhiều chật vật, đòi hỏi sự cẩn trọng và kiên trì mới mong ổn định."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn mang nhiều nét êm ả, đem lại cảm giác yên ổn và tốt lành. Không gian sống quanh bạn dễ giữ được sự hài hòa, giúp gia đạo sinh thêm phúc khí và tránh bớt những xáo trộn lớn. Nhờ nền tảng ôn hòa này, việc chăm lo và giữ gìn chốn ăn ở của bạn diễn ra nhẹ nhàng, thuận chiều theo năm tháng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03"]
+    rule_ids: [8992, 18847, 22442]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn rất thuận lợi, thường được thừa hưởng sẵn tài sản nhà đất từ tổ tiên để lại. Bạn dễ sở hữu nhiều đất cát, vườn ruộng xum xuê và có một không gian sống sung túc, đầy đặn. Không chỉ giữ gìn tốt nền tảng cũ, bạn còn có khả năng mở mang cơ nghiệp gia đình phát triển lên mức rất thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.01"]
+    rule_ids: [18919, 22422, 8943, 18904, 8951, 18929, 8968]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn thường khởi đầu khá khiêm tốn, lúc đầu ít ỏi hoặc dễ gặp hao tán. Tuy vậy, càng về sau bạn càng có khả năng tự tay tạo dựng được nhiều nhà đất và gây dựng tài sản nhà đất vững vàng. Khi bạn chủ động tự mình lập nghiệp thay vì trông chờ sẵn có, cơ ngơi càng dễ phát đạt và thịnh vượng hơn nữa."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN_TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_PHA_QUAN.NHA_CUA.02", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05", "TV.DIEN_TRACH.TU_VI_PHA_QUAN.NHA_CUA.03"]
+    rule_ids: [18937, 22501, 25947, 18836, 22392, 18867, 25594, 2480, 8946, 18907, 19915, 22399]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù gia đình hay ông bà cha mẹ có để lại nhà đất, bạn cũng khó thụ hưởng lâu dài hoặc sớm phải rời đi xa. Tài sản tổ truyền ở giai đoạn đầu dễ bị bán bớt hoặc hao tán trước khi mọi thứ đi vào ổn định. Về sau, bạn thường tự tay gầy dựng lại cơ ngơi riêng và từng bước tạo thành điền sản vững chắc. Khi tự mình thu xếp và quản lý lấy chốn ở, đất đai nhà cửa của bạn càng ngày càng tươi tốt và thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.05", "TV.DIEN_TRACH.THAM_LANG_VU_KHUC.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.03"]
+    rule_ids: [18839, 18853, 22458, 10685, 8969, 18918, 12218, 13786]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn vốn có duyên với cơ nghiệp lớn do ông cha để lại, nhưng tài sản cũ ở giai đoạn đầu thường khó giữ được bền. Nơi ăn chốn ở và đất đai của bạn chưa dễ ổn định sớm mà cần trải qua quãng thời gian biến động ban đầu. Phải bước từ trung vận trở đi, bạn mới tự tay tạo lập và giữ cho nhà đất trở nên tốt đẹp, vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.02"]
+    rule_ids: [18846, 22438, 8948, 8949]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn gặp nhiều trắc trở, khó giữ được phần tài sản nhà đất mà tổ tiên để lại. Nếu gia đình có sẵn nhà đất, bạn cũng dễ rơi vào cảnh không được thừa hưởng trọn vẹn hoặc để hao tán mất. Trong đời sống, bạn thường phải suy nghĩ nhiều, lao tâm khổ tứ và tốn nhiều công sức xoay xở quanh chuyện chỗ ở, đất đai."
+  - id: "TV.DIEN_TRACH.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.12", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.06", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.13", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05"]
+    rule_ids: [18937, 22501, 25947, 18867, 25594, 2481, 23334, 4221, 19915]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn rất khó ổn định, phần tài sản nhà đất cha mẹ để lại thường dễ bị bán hết hoặc hao tán. Bạn cũng gặp nhiều trở ngại khi muốn lập một chốn an cư lâu bền, nên nơi ăn chốn ở hay phải thay đổi liên miên. Sau những lần hao hụt ở giai đoạn đầu, bạn mới có cơ hội từng bước gây dựng lại điền sản từ hai bàn tay mình."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.THAI_DUONG_CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.03", "TV.DIEN_TRACH.THAI_DUONG_CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [18858, 22464, 18913, 22411, 13744, 18912, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù thời gian đầu có thể chưa có sẵn nhà đất trong tay, bạn vẫn được hưởng phần phúc đức từ cơ nghiệp tổ tiên. Khi bước vào giai đoạn tự tay gây tạo, tài sản nhà cửa và đất đai của bạn lại dễ bứt lên nhanh và rất thịnh vượng. Nhờ chủ động lập nghiệp bền bỉ, cơ ngơi về sau của bạn ngày càng đầy đặn, khang trang và ổn định vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.TU_VI_THAT_SAT.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.02"]
+    rule_ids: [4512, 8947, 8954, 22439, 8969, 18918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dù gia đình đi trước có để lại khá nhiều nhà đất, bạn vẫn khó thừa hưởng trọn vẹn phần tài sản ấy. Nhà cửa, đất đai sẵn có thường không giữ được lâu mà dễ hao hụt và sa sút qua từng chặng đời. Nếu tự tay gây dựng từ đầu, bạn cũng phải ngoài ba mươi tuổi hoặc về sau mới mong ổn định chốn ăn ở."
+  - id: "TV.DIEN_TRACH.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAT_SAT.NHA_CUA.05", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.12", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.01", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.11"]
+    rule_ids: [2446, 9001, 18865, 4314]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn thường khởi đầu chậm và không nhận được nhiều phần tài sản nhà đất từ cha mẹ để lại. Ngay cả khi có sẵn di sản gia đình, phần tài sản này cũng dễ hao hụt vì biến động làm ăn hoặc hoàn cảnh thời cuộc. Đổi lại, bạn lại có năng lực tự lập rất mạnh để gầy dựng cơ ngơi từ chính đôi tay của mình. Càng về sau, nhờ tự mình phấn đấu, bạn càng trở nên khá giả và mua tậu được nhiều nhà đất vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.02", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08", "TV.DIEN_TRACH.THAI_AM_THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404, 4268, 8989, 18908, 22408, 19454, 22451]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng nhà cửa và đất đai ban đầu của bạn ở mức vừa phải, khó trông cậy lâu dài vào tài sản nhà đất tổ tiên. Bạn thường rời cơ ngơi cũ của gia đình để tự lập ở bên ngoài. Khi tự mình đứng ra tạo dựng từ đầu, chuyện nhà đất của bạn sẽ từng bước ổn định và tốt đẹp hơn."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_LUONG_THIEN_DONG.NHA_CUA.01"]
+    rule_ids: [18864, 8963, 18844, 18926, 19665, 22428, 22431, 22478]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn khởi đầu khá khiêm tốn, ban đầu còn ít ỏi và chưa thật dư dả. Dù vậy, bạn vẫn giữ gìn tốt phần tài sản ông cha để lại và luôn chăm chỉ vun đắp thêm. Nhờ tự tay gây dựng, càng về sau cơ ngơi nhà đất của bạn càng thêm nhiều và thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_PHU_TU_VI.NHA_CUA.01"]
+    rule_ids: [18836, 22392, 8942, 18902, 8992, 18847, 22442, 22443]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng nhà cửa và đất đai rất tốt, dễ sở hữu nhiều bất động sản giá trị. Nhà cửa, đất đai quanh bạn xanh tốt và sung túc, tạo thành cơ ngơi rộng lớn, dư dả. Khi bạn tự tay sắp xếp và tạo lập thêm, tài sản đất đai càng ngày càng thịnh vượng và phát đạt."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.03", "TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01"]
+    rule_ids: [18861, 22468, 18919, 22422, 18840, 8968, 12218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn vốn có duyên được thừa hưởng cơ nghiệp từ ông cha để lại trong chuyện nhà cửa và đất đai. Tuy nhiên, giai đoạn đầu tài sản lại dễ hao tán trước khi mọi thứ vào guồng ổn định. Về sau, nhờ tự tay tạo dựng lại tài sản nhà đất riêng, bạn sẽ có cơ ngơi nhà đất vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.06", "TV.DIEN_TRACH.PHA_QUAN_LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_PHA_QUAN.NHA_CUA.02", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05"]
+    rule_ids: [18937, 22501, 25947, 18846, 22438, 18867, 25594, 23334, 2482, 8953, 18932, 19915]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn gặp nhiều bất lợi, phần tài sản nhà đất cha mẹ hay tổ tiên để lại rất khó giữ. Ở giai đoạn đầu, tài sản gia đình thường dễ bị bán hết hoặc hao tán sạch trước khi bạn kịp ổn định cuộc sống. Con đường tạo lập nhà đất của bạn nhiều trắc trở, phải qua giai đoạn hao tán trước mới mong gây dựng lại về sau."
+  - id: "TV.DIEN_TRACH.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.21", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [8996, 4268, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Về chuyện nhà cửa và đất đai, bạn gặp nhiều thiệt thòi khi gần như không có sẵn nhà cửa, đất đai. Khả năng tích lũy nhà đất suốt thời trẻ và trung vận khá mỏng, khiến nơi ở thường thiếu sự ổn định lâu dài. Phải đến lúc về già, nhờ gặp duyên may thuận lợi hơn, bạn mới có thể sở hữu một mái nhà yên ổn cho riêng mình."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THAI_DUONG_THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [13744, 18864, 18915, 19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn rất thuận lợi, được hưởng sẵn phúc đức cùng cơ nghiệp từ tổ tiên truyền lại. Bạn biết cách gìn giữ bền vững tài sản của thế hệ trước, giúp nền tảng nhà đất ngày càng khởi sắc và mở rộng. Không khí trong gia đình cũng luôn ấm êm, đem lại nhiều điều tốt lành và phúc phần lâu dài cho cuộc sống của bạn."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON_THIEN_CO.NHA_CUA.04", "TV.DIEN_TRACH.CU_MON_THIEN_CO.NHA_CUA.05", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [18857, 22463, 18909, 22405, 18838, 22404, 23883, 25951, 4169, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dù phải rời khỏi nền tảng nhà đất của gia đình để tự lập, đường an cư của bạn lại rất sáng sủa. Khi tự tay tạo dựng, bạn dễ gặp thời phát mạnh về bất động sản và nhanh chóng mở mang cơ ngơi riêng. Thành quả về lâu dài giúp bạn sở hữu nhà cửa khang trang, đất đai rộng rãi và đời sống vật chất sung túc."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.10", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [8955, 18844, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn có nhịp đi lên rõ rệt, khởi đầu tuy ít ỏi nhưng về sau lại rất nhiều. Bạn thường bắt đầu từ hai bàn tay trắng và tự mình gầy dựng mọi thứ thay vì dựa vào tài sản sẵn có. Càng về sau, cơ ngơi của bạn càng trở nên giàu có lớn và ngày một thịnh vượng bền vững theo thời gian."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03"]
+    rule_ids: [8992, 18847, 22442]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có duyên lớn với nhà cửa và đất đai khi được thừa hưởng sẵn tài sản nhà đất từ gia đình và tổ tiên. Tài sản của bạn khá đầy đặn, sớm có nơi ăn chốn ở ổn định cùng đất đai tươi tốt. Dựa trên nền tảng đó, bạn còn đủ sức mở mang cơ ngơi chung lên mức rất thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.01"]
+    rule_ids: [18919, 22422, 8943, 18904, 8951, 18929, 8968]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn giai đoạn đầu còn mỏng, dễ trải qua lúc ít ỏi hoặc hao tán trước rồi mới vững. Theo thời gian, bạn từng bước tự tay tạo lập lại được tài sản nhà đất riêng và tích lũy thêm rất nhiều nhà đất. Cơ nghiệp nhờ tự mình gây dựng sẽ ngày càng phát đạt, mang lại chốn an cư thịnh vượng về sau."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.02"]
+    rule_ids: [18855, 22457, 18836, 22392, 8947, 18903]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn có cơ hội được thừa hưởng phần tài sản nhà đất do gia đình hoặc tổ tiên để lại. Tuy nhiên, tài sản cũ lại không dễ giữ được lâu bền mà thường hao tán hoặc suy giảm ở chặng về sau. Khi bạn tự tay thu xếp, quán xuyến không gian sống và chăm lo lại từ đầu, nhà đất vẫn có thể ổn định và tươi tốt hơn."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.THAT_SAT_VU_KHUC.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAT_SAT.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01"]
+    rule_ids: [18866, 2447, 8971, 18920, 12218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn gặp nhiều bất lợi, gần như không có sẵn hoặc chỉ sở hữu rất ít nhà cửa, đất đai. Bạn thường đi xa lập nghiệp, rời nền tảng cũ, nên dù cha mẹ có để lại nhà đất cũng dễ mất vì hoàn cảnh biến động. Đường an cư nhìn chung chật vật suốt nhiều năm, phải đến lúc về già gặp may mới có một căn nhà nhỏ để ở yên."
+  - id: "TV.DIEN_TRACH.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.CU_MON.NHA_CUA.04", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [18859, 22465, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn gặp nhiều gian nan, rất dễ hao tán tài sản nhà đất cũ và rơi vào cảnh tay trắng. Bạn thường phải bận lòng, chật vật xoay xở quanh chuyện chỗ ở, đất đai mà việc tích lũy lại khó thành. Ngoài ra, chuyện nhà đất cũng dễ kéo theo những lời qua tiếng lại, bất đồng hoặc rắc rối về giấy tờ khiến bạn thêm mệt mỏi."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_PHU.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_PHU_LIEM_TRINH.NHA_CUA.01"]
+    rule_ids: [18846, 22438, 8950, 8992, 18847, 22442, 18927, 22441, 22444]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn vốn có duyên được thừa hưởng sẵn tài sản nhà đất nhà cửa từ tổ tiên để lại. Nền tảng ban đầu khá đầy đặn, nhưng việc giữ gìn tài sản lâu dài lại gặp nhiều khó khăn. Càng về sau, cơ nghiệp này càng dễ hao hụt và sa sút, khó giữ được sự bền vững như trước."
+  - id: "TV.DIEN_TRACH.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.08", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.13", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05"]
+    rule_ids: [18937, 22501, 25947, 18867, 25594, 2483, 4221, 19915]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn trải qua nhiều biến động, phần tài sản gia đình để lại thường khó giữ trọn. Dù có nhà đất từ sớm, bạn vẫn dễ phải bán đi hoặc rời bỏ quê quán do tác động của hoàn cảnh, thời cuộc. Tình hình nhà cửa, đất đai suốt thời gian dài thường ở thế lúc có lúc không, trước hao tán rồi sau mới gây dựng lại. Phải đến giai đoạn về già, mọi chuyện mới đi vào ổn định giúp bạn giữ vững được cơ ngơi nhà đất cho riêng mình."
+  - id: "TV.DIEN_TRACH.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [4268, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù bản chất có sự gắn bó tự nhiên với chuyện nhà cửa và đất đai, vận nhà cửa, đất đai của bạn lại ở thế suy yếu. Bạn thường gặp cảnh ít ỏi về ruộng nương, nhà cửa hoặc có lúc gần như không tích lũy được tài sản riêng đáng kể. Việc gây dựng một cơ ngơi rộng lớn gặp nhiều hạn chế, khiến hành trình an cư của bạn diễn ra chậm rãi và khiêm tốn."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.10", "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.03"]
+    rule_ids: [8972, 8973, 8974, 13744]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn được hưởng phần phúc đức dày và tiếp nhận cơ nghiệp rất lớn lao từ tổ tiên truyền lại. Nền tảng nhà cửa, đất đai ở giai đoạn đầu của bạn vì thế khá vững vàng, đầy đặn và mang nhiều thuận lợi sẵn có. Tuy nhiên, càng về sau cơ nghiệp này lại thường suy giảm và sa sút theo năm tháng nếu không được giữ gìn tốt."
+  - id: "TV.DIEN_TRACH.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAM_LANG.NHA_CUA.10", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.06"]
+    rule_ids: [8997, 18854, 22459]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn giai đoạn đầu không dễ giữ bền, thường phải lìa bỏ hoặc làm hao tán phần cơ ngơi của gia đình sẵn có. Bước chuyển tích cực chỉ thực sự rõ nét từ khoảng trung vận trở đi khi bạn tự tay đứng ra tạo lập lại mọi thứ. Càng về sau, vận nhà đất càng trở nên tốt đẹp giúp bạn tự mua tậu được khá nhiều nhà cửa, đất đai vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAT_SAT.NHA_CUA.08", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.09", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.11"]
+    rule_ids: [2448, 9002, 18866, 4314]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn gặp nhiều trở ngại, thường chậm có tài sản và rất khó giữ được phần di sản cũ. Quá trình an cư diễn ra chật vật, khiến bạn hay phải dời đổi nơi ăn chốn ở hết lần này đến lần khác. Nhà cửa, đất đai suốt đời thường rất mỏng hoặc dễ rơi vào cảnh trắng tay, khó tích tụ được cơ ngơi lâu bền. Khi có nhà đất trong tay, bạn cũng cần thận trọng chuyện giấy tờ, giữ hòa khí và chú ý chăm lo sức khỏe cho mình."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_CO_THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG_THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404, 22506, 22507, 18863, 22477, 19665, 22407, 22479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn rất sáng sủa, có khả năng giữ gìn và làm cho cơ nghiệp gia đình ngày càng khởi sắc. Dù trải qua giai đoạn phải tự tách ra lập nghiệp riêng, cơ ngơi của gia đình cũ vẫn có cơ hội hồi sinh và phát đạt mạnh mẽ. Sự kết hợp giữa nền tảng thế hệ trước để lại cùng công sức tự tay tạo lập giúp tài sản nhà đất của bạn bền vững lâu dài."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.13", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [8961, 8962, 18844, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn khởi đầu rất mỏng, thường gần như không có sẵn hoặc chỉ sở hữu phần tài sản nhỏ mọn. Trong quá trình mua bán hay giữ gìn chỗ ở, bạn cũng dễ vướng vào những bất đồng, tranh chấp liên quan đến đất đai. Tuy vậy, nếu bền bỉ tự tay gây dựng từ những điều nhỏ nhất, tình hình nhà đất về sau vẫn có thể tăng tiến hơn trước."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_TUONG_TU_VI.NHA_CUA.01"]
+    rule_ids: [18862, 22469, 18836, 22392, 8943, 18904, 22470]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có đường nhà cửa và đất đai rất tốt đẹp, dễ được thừa hưởng sẵn tài sản từ ông cha truyền lại. Cơ ngơi quanh bạn thường có nhiều nhà đất, đất đai tốt tươi và ngày một thịnh vượng theo thời gian. Khi bạn tự tay sắp xếp và chủ động tạo lập thêm, tài sản nhà đất lại càng phát đạt, mang lại cuộc sống an cư sung túc."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC.NHA_CUA.11", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01"]
+    rule_ids: [8965, 8966, 18839, 12218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có phúc phần rất lớn về nhà cửa và đất đai, thường được thừa hưởng sẵn cơ nghiệp đồ sộ từ ông cha để lại. Nền tảng nhà cửa, đất đai vốn đã vững chắc ngay từ đầu, giúp bạn sớm có chốn an cư ổn định và rộng rãi. Không những giữ trọn vẹn di sản gia đình, bạn còn làm cho cơ ngơi nhà đất càng về sau càng thêm thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.CU_MON.NHA_CUA.04", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [18859, 22465, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn gặp nhiều trắc trở, khó giữ được phần tài sản cũ của gia đình để lại. Nguy cơ hao tán hoặc rơi vào cảnh trắng tay khá cao, khiến bạn thường xuyên vất vả lo toan vì chỗ ăn chốn ở. Bên cạnh đó, việc sở hữu hay giao dịch nhà đất cũng dễ phát sinh chuyện rắc rối, điều tiếng và tranh cãi không đáng có."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.THAM_LANG_LIEM_TRINH.NHA_CUA.01"]
+    rule_ids: [18855, 22457, 18846, 22438, 8954, 22439, 18928, 22460]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dù gia đình đi trước có để lại khá nhiều nhà đất, bạn vẫn khó thừa hưởng hoặc rất dễ làm hao tán hết. Phần nhà cửa, đất đai vào tay bạn thường không giữ được bao lâu và dễ phải rời xa nền tảng cũ của gia đình. Hành trình ổn định chỗ ở nhìn chung nhiều biến động, ngay cả về sau cũng khó giữ được nơi an cư cố định lâu dài."
+  - id: "TV.DIEN_TRACH.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.18", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [8981, 8982, 8983, 4268, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Về chuyện nhà cửa và đất đai, bạn hầu như không được thừa hưởng phần tài sản nhà đất cũ từ tổ tiên hay gia đình để lại. Nền tảng tài sản ban đầu khá mỏng, đòi hỏi bạn phải hoàn toàn tự lực thay vì trông cậy vào nguồn vốn sẵn có. Bù lại, bạn vốn có duyên sâu với đất đai ruộng nương, nên khi tự tay gây dựng vẫn có thể tạo được rất nhiều nhà đất."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.10", "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.01", "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.02"]
+    rule_ids: [8972, 8973, 8974, 13743, 22409]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng nhà cửa và đất đai rất tốt ở giai đoạn đầu, được hưởng phúc đức cùng cơ nghiệp lớn từ tổ tiên truyền lại. Nhờ thừa hưởng di sản gia đình, chỗ ăn chốn ở ban đầu của bạn thường rộng rãi, đàng hoàng và nhiều thuận lợi. Tuy nhiên, cơ nghiệp ấy về sau lại thường sa sút theo thời gian, đòi hỏi sự gìn giữ bền bỉ mới tránh hao hụt."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn ít có duyên gắn bó lâu dài với phần tài sản nhà đất mà tổ tiên để lại. Cuộc sống thường đưa đẩy bạn rời xa cơ ngơi gia đình để tự tìm hướng an cư lập nghiệp ở một nơi khác. Việc tự tay gây dựng từ đầu tuy đòi hỏi nhiều công sức nhưng lại rất hợp xu hướng, giúp tài sản của bạn ổn định hơn."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.12", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [8959, 8960, 18844, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Giai đoạn đầu trong chuyện nhà cửa và đất đai, bạn chỉ có rất ít tài sản và khó ở yên lâu tại một chỗ. Nơi ăn chốn ở của bạn hay phải thay đổi, việc mua vào bán ra nhà đất cũng diễn ra khá liên tục. Tuy nhiên, theo nhịp trước ít sau nhiều, nếu kiên trì tự tay gây dựng thì cơ ngơi về sau vẫn có thể trở nên thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn nhìn chung mang nhiều nét tốt lành, giúp tạo dựng không gian sống yên ổn. Không khí sinh hoạt trong gia đình thường hướng về sự hiền hòa, ấm áp, dễ sinh thêm phúc khí cho mái ấm chung. Nhờ sự nhẹ nhàng và thuận hòa ấy, việc chăm lo chốn ăn ở của bạn có thêm điểm tựa tinh thần vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03"]
+    rule_ids: [8992, 18847, 22442]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn rất khởi sắc, thường được thừa hưởng sẵn tài sản nhà đất từ tổ tiên truyền lại. Tài sản đất cát, vườn tược quanh bạn khá nhiều và xum xuê, tạo nên cuộc sống sung túc, vững chãi. Không dừng ở việc giữ vốn cũ, bạn còn có khả năng mở mang cơ nghiệp gia đình thêm thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_TUONG.NHA_CUA.04"]
+    rule_ids: [8999]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn diễn ra khá suôn sẻ, đặc biệt thuận lợi mỗi khi muốn tạo lập tài sản mới. Bạn có duyên mua tậu nhà đất nhẹ nhàng và dễ dàng hơn so với nhiều người xung quanh. Nhờ việc mua bán gặp nhiều thuận lợi, bạn thường ít gặp trở ngại lớn khi xây dựng chốn an cư."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.THAT_SAT_TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI_THAT_SAT.NHA_CUA.03"]
+    rule_ids: [18836, 22392, 2449, 8945, 18906]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn vốn có duyên thừa hưởng phần di sản nhà đất rất lớn lao, thậm chí đồ sộ từ gia đình và dòng họ để lại. Tuy nhiên, phần cơ nghiệp sẵn có ấy lại rất khó giữ gìn nguyên vẹn qua những biến động của cuộc sống. Bạn thường tự mình đứng ra tạo lập lại một tài sản nhà đất mới bằng chính sức lực và cách sắp xếp riêng. Khi tự tay quản lý và vun vén từ đầu, đất đai nhà cửa của bạn lại trở nên tươi tốt và ngày càng thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_PHA_QUAN.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.04", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.06", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.06", "TV.DIEN_TRACH.PHA_QUAN_VU_KHUC.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_PHA_QUAN.NHA_CUA.01"]
+    rule_ids: [18937, 22501, 25947, 18867, 25594, 18921, 25946, 18841, 22420, 23334, 2484, 8970]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn trải qua nhiều biến động mạnh, tài sản nhà đất tổ truyền rất dễ bị bán hết hoặc hao tán. Ngay cả khi có sẵn tài sản trong tay, bạn cũng khó giữ được lâu bền mà thường phải rời bỏ nền tảng cũ của gia đình. Phải sau giai đoạn hao hụt ban đầu, bạn mới từng bước tự mình gây dựng lại và tạo thành cơ ngơi nhà đất về sau."
+  - id: "TV.DIEN_TRACH.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [18858, 22464, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn không thuận lợi trong việc giữ gìn phần tài sản nhà đất cũ do gia đình để lại. Thay vào đó, vận tài sản của bạn lại sáng rực khi bạn tự mình bước ra tạo lập cơ ngơi hoàn toàn mới. Nhờ sự chủ động gây dựng riêng, chuyện nhà đất của bạn rất dễ có bước phát triển nhanh chóng và mạnh mẽ bất ngờ."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.02"]
+    rule_ids: [18862, 22469, 18846, 22438, 8951, 18929]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn khởi đầu khá mỏng, giai đoạn trước thường chưa có tài sản riêng và khó giữ trọn tài sản nhà đất cũ. Dù vẫn có phần duyên với cơ nghiệp ông cha, tài sản truyền lại dễ bị hao hụt trước khi ổn định. Theo thời gian, bạn tự tay gây dựng được chốn an cư vững vàng, giúp nhà đất chuyển từ ít sang nhiều."
+  - id: "TV.DIEN_TRACH.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.14", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.09", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.13", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05"]
+    rule_ids: [18937, 22501, 25947, 18868, 22480, 18869, 22481, 18867, 25594, 2485, 4221, 19915]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn thường trải qua giai đoạn hao tán ban đầu rồi mới tự tay gây dựng lại được. Phần tài sản tổ truyền lúc đầu khó giữ nguyên vẹn, thậm chí có thể phải bán bớt do hoàn cảnh biến động. Dù quá trình tích lũy có lúc tiến lúc thoái, về sau bạn vẫn khôi phục và làm rạng rỡ được nền tảng gia nghiệp."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.10", "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.01", "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.02", "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.12"]
+    rule_ids: [8972, 8973, 8974, 13743, 22409, 10682]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có khởi đầu rất thuận lợi về nhà cửa và đất đai nhờ được thừa hưởng phúc đức cùng cơ nghiệp lớn từ tổ tiên. Nền tảng tài sản gia đình truyền lại giúp bạn có điểm tựa vững vàng và chốn sinh hoạt đàng hoàng ngay từ sớm. Dù vậy, tài sản nhà đất lớn này lại thường suy giảm và sa sút theo thời gian, cần sự chăm lo liên tục mới giữ bền."
+  - id: "TV.DIEN_TRACH.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.11"]
+    rule_ids: [18855, 22457, 23914]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn khởi đầu có nền tảng gia đình nhưng thường khó giữ được bền lâu. Bạn cần trải qua giai đoạn tự lập, từ khoảng trung vận trở đi mới tự tay tạo dựng nên cơ ngơi vững chắc. Khi bước vào vận thuận, khả năng mở mang nhà đất của bạn rất rộng lớn, có duyên sở hữu tài sản ở nhiều nơi."
+  - id: "TV.DIEN_TRACH.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAT_SAT.NHA_CUA.06", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.01", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.11"]
+    rule_ids: [2451, 18865, 4314]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn thường có nhịp mua vào bán ra nhanh chóng nhưng lại biến động khá thất thường. Dù vẫn có cơ hội tiếp nhận phần cơ ngơi của gia đình nhất định, bạn cũng dễ gặp bất lợi, chậm ổn định hoặc hao hụt tài sản cũ. Có giai đoạn bạn phải bán bớt nhà đất trước khi tìm lại được thế cân bằng cho cuộc sống gia đình. Chỉ khi tự lực gây dựng bằng chính nỗ lực của mình, cơ ngơi nhà đất của bạn mới thật sự bền vững."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Với chuyện nhà cửa và đất đai, bạn không thuận theo con đường tiếp quản nguyên vẹn tài sản nhà đất từ tổ tiên truyền lại. Bạn thường rời bỏ cơ ngơi cũ của gia đình để đi tìm một không gian sống và hướng gây dựng độc lập hơn. Chính sự tự lực tạo lập từ đầu lại mở ra thuận lợi lớn nhất, giúp bạn có được chốn an cư phù hợp với mình."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.05", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.06", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.14", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [4268, 8958, 18924, 23913, 18844, 18922, 19454, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn nhìn chung ở mức bình thường và trải qua không ít lúc thành bại thất thường. Do nền tảng ban đầu không quá dày, việc tích lũy nhà cửa, đất đai dễ có những chặng lên xuống. Tuy vậy, nhờ kiên trì gây dựng, đến tuổi về già bạn vẫn có một mái ấm yên ổn cho riêng mình."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [18863, 22477, 19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng nhà cửa và đất đai rất vững vàng, dễ giữ gìn trọn vẹn tài sản do thế hệ trước để lại. Không chỉ bảo toàn được cơ ngơi cũ, bạn còn giúp cơ ngơi của gia đình gia đình ngày càng khởi sắc và phát triển ổn định. Nơi ăn chốn ở của bạn luôn mang lại cảm giác tốt lành, giúp gia đạo thêm phúc khí và bình an lâu dài."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI.NHA_CUA.09"]
+    rule_ids: [18836, 22392, 8941]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn rất thuận lợi, dễ sở hữu nhiều bất động sản cùng đất đai tốt tươi. Cơ ngơi của bạn ngày càng mở mang vững vàng, mang lại không gian sống khang trang, rộng rãi và ổn định. Đặc biệt, khi bạn tự tay sắp xếp và chủ động tạo lập thêm, tài sản nhà đất lại càng phát đạt mạnh hơn nữa."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC_THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU_VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.03", "TV.DIEN_TRACH.VU_KHUC_THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01"]
+    rule_ids: [18917, 22423, 22445, 25952, 18840, 8967, 8992, 18847, 22442, 12218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn được thừa hưởng nền tảng nhà cửa và đất đai rất lớn từ cơ nghiệp ông cha để lại. Nhờ biết cách bảo vệ và gìn giữ gia nghiệp, bạn thường sở hữu nhà cửa to lớn cùng nhiều đất cát vườn ruộng bền vững. Càng về sau, nhà cửa, đất đai của bạn càng được bồi đắp thêm, tạo nên sự giàu sang và thịnh đạt bội phần."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.LIEM_TRINH_THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.THAT_SAT_LIEM_TRINH.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THAT_SAT.NHA_CUA.01"]
+    rule_ids: [18931, 22440, 18846, 22438, 2452, 8952]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Về chuyện nhà cửa và đất đai, bạn thường phải rời khỏi nền tảng gia đình để tự lực gây dựng từ đầu. Phần tài sản cũ khó giữ được lâu nên giai đoạn đầu lập nghiệp của bạn diễn ra khá vất vả và thăng trầm. Tuy vậy, nhờ bền bỉ tự tay tạo lập, càng về sau bạn vẫn có được nơi ăn chốn ở ổn định và khá giả."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.02", "TV.DIEN_TRACH.THAI_DUONG_THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THAI_DUONG_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [12803, 21801, 8980, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn rất vượng, dễ sở hữu nhiều bất động sản, ruộng nương và không gian sống sung túc. Cơ ngơi nhà đất thường kết hợp giữa một phần từ cơ ngơi của gia đình truyền lại và một phần do chính bạn tự tay tạo lập. Nhờ duyên tích lũy nhà cửa, đất đai bền chặt, giá trị nhà cửa của bạn càng ngày càng gia tăng và đầy đặn."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Về chuyện nhà cửa và đất đai, bạn khó gắn bó lâu dài với phần tài sản nhà đất mà gia đình hay tổ tiên để lại. Bạn thường rời xa nền tảng cũ để tự tìm chốn ở riêng, chủ động sắp xếp cuộc sống tại một nơi mới. Khi tự mình đứng ra tạo lập từ đầu, cơ ngơi nhà đất của bạn mới thực sự thuận lợi và vững bền theo năm tháng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_DONG_CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.CU_MON.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_DONG_CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [18925, 22429, 18859, 22465, 8964, 18844, 19567, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn khá gian nan, đất đai ít ỏi và dễ rơi vào cảnh trắng tay. Bạn cũng thường phiền lòng vì những rắc rối, lời qua tiếng lại hoặc tranh chấp quanh chuyện nhà đất. Đường an cư nhiều vất vả, đòi hỏi sự cẩn trọng và kiên nhẫn mới mong giữ được ổn định."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn mang nhiều nét an lành, tạo dựng được một nơi ở dễ chịu và bình yên. Đời sống sinh hoạt trong gia đình thường ôn hòa, gắn bó, góp phần bồi đắp thêm phúc khí cho cả mái ấm chung. Nhờ sự thuận hòa ấy, việc giữ gìn và chăm lo chốn an cư của bạn luôn có cảm giác nhẹ nhàng, êm ả."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03"]
+    rule_ids: [8992, 18847, 22442]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng nhà cửa và đất đai rất tốt, thường được thừa hưởng sẵn tài sản nhà đất giá trị từ tổ tiên để lại. Tài sản đất cát, vườn ruộng quanh bạn khá nhiều và xum xuê, giúp việc an cư lập nghiệp diễn ra rất thuận lợi. Từ nền tảng vững vàng đó, bạn còn có sức mở mang cơ nghiệp gia đình phát triển lên mức cực kỳ thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.01"]
+    rule_ids: [18919, 22422, 8943, 18904, 8951, 18929, 8968]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn có nhịp đi lên theo thời gian, giai đoạn đầu thường ít ỏi hoặc dễ hao tán. Tuy nhiên, càng về sau bạn càng có khả năng tự tay tạo lập và tích lũy được rất nhiều nhà đất vững chắc. Khi bạn chủ động tự gây dựng tài sản nhà đất riêng, cơ ngơi ngày càng phát đạt và mang lại sự thịnh vượng lâu dài."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN_TU_VI.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI_PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_PHA_QUAN.NHA_CUA.02", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05", "TV.DIEN_TRACH.TU_VI_PHA_QUAN.NHA_CUA.03"]
+    rule_ids: [18937, 22501, 25947, 18836, 22392, 18867, 25594, 2486, 8946, 18907, 19915, 22399]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù gia đình hay ông bà cha mẹ có để lại nhà đất, bạn cũng khó được hưởng lâu hoặc phải đi nơi khác làm ăn. Tài sản tổ truyền ở giai đoạn đầu dễ bị bán bớt hoặc hao tán trước khi bạn tìm được hướng đi ổn định. Về sau, bạn tự tay gầy dựng lại cơ ngơi riêng và từng bước tạo thành nền tảng nhà đất rất bền vững. Khi chính bạn trực tiếp sắp xếp và chăm lo cho không gian sống, đất đai nhà cửa càng trở nên tươi tốt, thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.05", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.TIEN_BAC.01"]
+    rule_ids: [18839, 18853, 22458, 8969, 18918, 12218, 13786, 19304]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên với cơ nghiệp của gia đình để lại, nhưng phần tài sản cũ ấy thường khó giữ được lâu bền. Ở giai đoạn đầu, chuyện nhà cửa và đất đai chưa thể ổn định ngay mà còn qua nhiều lần thay đổi. Phải bước từ ngoài ba mươi tuổi và sang trung vận trở đi, bạn mới tự tay gây dựng được cơ ngơi vững vàng, tốt đẹp."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.02"]
+    rule_ids: [18846, 22438, 8948, 8949]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn rất khó giữ được phần tài sản nhà đất cũ mà tổ tiên để lại. Dù gia đình có sẵn nhà đất, bạn vẫn dễ gặp cảnh không được thừa hưởng hoặc để tài sản hao tán đi mất. Suốt quá trình tạo lập chỗ ở, bạn thường phải lao tâm khổ tứ và lo nghĩ rất nhiều về các vấn đề đất đai."
+  - id: "TV.DIEN_TRACH.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.10", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.06", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.13", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05"]
+    rule_ids: [18937, 22501, 25947, 18867, 25594, 2487, 23334, 4221, 19915]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn buổi đầu rất trắc trở, phần tài sản cha mẹ để lại dễ bị bán hết hoặc hao tán. Bạn khó dựng được chốn an cư yên ổn lâu dài ngay từ sớm, khiến nơi ăn chốn ở thường xuyên phải thay đổi. Dù vậy, mỗi lần chuyển dời bạn lại hay gặp người sẵn lòng giúp đỡ, nâng đỡ để vượt qua giai đoạn khó khăn. Sau chặng đường hao hụt ban đầu, bạn vẫn có cơ hội tự tay gây dựng và đạt thành tài sản nhà đất về sau."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_DUONG_CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.CU_MON_THAI_DUONG.NHA_CUA.01", "TV.DIEN_TRACH.THAI_DUONG_CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [18914, 22412, 22466, 18912, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn khó giữ được tài sản nhà đất tổ tiên mà thường phải rời nền tảng cũ để tự lập. Dù giai đoạn đầu gần như chưa có sẵn tài sản trong tay, mức độ hao hụt hay trắc trở cũng được giảm bớt phần nào. Theo thời gian, nhờ nỗ lực tự tay gây dựng từ đầu, bạn vẫn có thể tạo thành cơ ngơi nhà đất cho riêng mình."
+  - id: "TV.DIEN_TRACH.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.TU_VI_THAT_SAT.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.02"]
+    rule_ids: [4512, 8947, 8954, 22439, 8969, 18918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dù người đi trước có để lại khá nhiều nhà đất, bạn vẫn khó được thừa hưởng trọn vẹn phần di sản ấy. Nhà cửa, đất đai sẵn có thường không giữ được bao lâu, dễ hao hụt và sa sút qua từng năm tháng. Ngay cả lúc có tuổi, chuyện an cư vẫn dễ biến động trừ khi bạn tự lập từ đầu và kiên trì gây dựng muộn."
+  - id: "TV.DIEN_TRACH.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAT_SAT.NHA_CUA.07", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.01", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.11"]
+    rule_ids: [2453, 18865, 4314]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường nhận được rất ít di sản nhà đất từ thế hệ trước để lại, thậm chí giai đoạn đầu khá chậm có tài sản. Việc dựa vào nguồn sẵn có của gia đình không mang lại nhiều thuận lợi, đôi lúc còn dễ gặp bất lợi hoặc hao hụt. Dù vẫn có nét duyên tạo dựng cơ ngơi, bạn buộc phải tự mình lập nghiệp từ đầu thay vì trông chờ thừa kế. Khi bạn kiên trì tự lực phấn đấu, tài sản nhà cửa và ruộng đất về sau vẫn có thể phát triển rất sung túc."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.05", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.GIA_DINH.01", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.02", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08", "TV.DIEN_TRACH.THAI_AM_THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404, 18850, 8988, 9027, 18908, 22408, 19454, 22451]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn thường rời bỏ tài sản nhà đất cũ của gia đình để tự mình tạo lập riêng. Khi chủ động tự tay gây dựng từ đầu, vận nhà đất của bạn mở ra rất thuận lợi. Nhờ vậy, bạn dễ tích lũy được khá nhiều nhà cửa và đất đai vững vàng cho mình."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_LUONG_THIEN_DONG.NHA_CUA.01"]
+    rule_ids: [18864, 8963, 18844, 18926, 19665, 22428, 22431, 22478]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn ban đầu tuy còn ít ỏi và đơn sơ, nhưng về sau lại tích lũy được rất nhiều. Bạn biết cách gìn giữ phần tài sản thế hệ trước để lại, đồng thời tự tay làm ăn và mở rộng thêm cơ ngơi riêng. Nhờ sự chăm chút bền bỉ từ hai bàn tay mình, nhà đất của bạn từng bước chuyển sang cảnh giàu thịnh và vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_PHU_TU_VI.NHA_CUA.01"]
+    rule_ids: [18836, 22392, 8942, 18902, 8992, 18847, 22442, 22443]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có đường nhà cửa và đất đai rất thịnh vượng, dễ sở hữu nhiều bất động sản giá trị. Nhà cửa và đất đai của bạn khá rộng rãi, sung túc, tạo nên một cơ ngơi đầy đặn. Khi bạn tự tay sắp xếp và tạo lập thêm, tài sản đất đai lại càng phát đạt bền vững theo thời gian."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.03", "TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01"]
+    rule_ids: [18861, 22468, 18919, 22422, 18840, 8968, 12218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn vốn có duyên thừa hưởng cơ nghiệp từ ông cha để lại trong chuyện nhà cửa và đất đai. Dù vậy, giai đoạn đầu tài sản vẫn dễ bị hao tán thay vì giữ nguyên được phần vốn cũ. Về sau, nhờ tự mình tạo dựng lại tài sản nhà đất riêng, bạn vẫn sở hữu được cơ ngơi nhà đất ổn định và vững chắc."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.06", "TV.DIEN_TRACH.PHA_QUAN_LIEM_TRINH.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_PHA_QUAN.NHA_CUA.02", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05"]
+    rule_ids: [18937, 22501, 25947, 18846, 22438, 18867, 25594, 23334, 2488, 8953, 18932, 19915]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn gặp nhiều thử thách, phần tài sản nhà đất cha mẹ hay tổ tiên để lại rất khó giữ. Ở giai đoạn đầu, tài sản gia đình thường dễ bị bán hết hoặc hao tán sạch trước khi cuộc sống vào guồng ổn định. Bạn phải tự vượt qua quãng thời gian mất mát và biến động ban đầu rồi mới có thể gây dựng lại nhà đất về sau."
+  - id: "TV.DIEN_TRACH.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.19", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.04", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [8995, 18849, 22446, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù cơ ngơi của gia đình để lại rất ít ỏi, đường nhà cửa và đất đai của bạn lại rất vượng nhờ khả năng tự tay tạo dựng. Bạn có duyên đặc biệt với chuyện đất cát, ruộng nương, nên càng tự lực làm ăn càng dễ tích lũy được nhiều tài sản. Thành quả lâu dài giúp bạn mua tậu được nhiều nhà đất, sở hữu nhà cao cửa rộng và cuộc sống vật chất sung túc."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_DUONG_THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [18916, 19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn nhìn chung giữ ở mức bình thường, không quá phô trương nhưng cũng ít sóng gió lớn. Nơi ăn chốn ở diễn ra đều đặn theo nhịp sống chung, giúp bạn có một không gian sinh hoạt ổn định và vừa vặn. Không khí trong gia đình vẫn mang nét tốt lành, êm ấm và góp phần nuôi dưỡng thêm phúc khí cho mái nhà của bạn."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON_THIEN_CO.NHA_CUA.04", "TV.DIEN_TRACH.CU_MON_THIEN_CO.NHA_CUA.05", "TV.DIEN_TRACH.THIEN_CO_CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [18857, 22463, 18910, 22406, 18838, 22404, 23883, 25951, 4169, 4364, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn không giữ được trọn vẹn tài sản nhà đất tổ tiên mà thường gặp cảnh trước lớn sau nhỏ. Bạn thường rời bỏ cơ ngơi cũ của gia đình để tự mình tìm hướng tạo lập mới cho phù hợp hơn. Đổi lại, khi tự tay đứng ra gây dựng, bạn vẫn có vận phát rất mạnh về bất động sản và dễ gặp nhiều may mắn. Nhờ nỗ lực tự lập đúng lúc, bạn hoàn toàn có cơ hội sở hữu nhà cửa khang trang và bền vững lâu dài."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.11", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [8957, 18844, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn khởi đầu còn ít ỏi và trải qua nhiều nhịp thành bại thất thường. Nền tảng nhà cửa, đất đai chưa dễ ổn định sớm, đòi hỏi bạn phải tự tay gây dựng từ những bước đi đầu tiên. Theo xu hướng trước ít sau nhiều, càng kiên trì về sau bạn càng dễ thịnh vượng và có chốn an cư vững chắc khi về già."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03"]
+    rule_ids: [8992, 18847, 22442]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn rất thuận chiều, dễ được thừa hưởng tài sản nhà đất sẵn có từ tổ tiên truyền lại. Nhà cửa, đất đai quanh bạn khá phong phú với nhiều đất cát và đất đai xum xuê, mang lại nền tảng sống sung túc. Từ nguồn vốn vững chắc ấy, bạn còn đủ sức mở mang cơ nghiệp gia đình phát triển lên mức ngày càng thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.01"]
+    rule_ids: [18919, 22422, 8943, 18904, 8951, 18929, 8968]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn có khởi đầu khá mỏng, giai đoạn trước dễ ít ỏi hoặc vướng cảnh hao tán. Theo năm tháng, bạn tự tay tạo dựng lại được tài sản nhà đất riêng và từng bước mở rộng thêm nhiều tài sản nhà đất. Khi bạn chủ động tự mình lập nghiệp, cơ ngơi gia đình ngày càng phát đạt và đạt đến sự thịnh vượng bền lâu."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.02"]
+    rule_ids: [18855, 22457, 18836, 22392, 8947, 18903]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn vốn có duyên được thừa hưởng phần cơ ngơi của gia đình về nhà cửa và đất đai từ gia đình truyền lại. Tuy nhiên, tài sản nhà đất cũ này khó giữ bền vững mà dễ bị hao tán hoặc suy giảm ở giai đoạn về sau. Khi bạn tự tay thu xếp và chăm chút lại chốn ở của mình, đất đai nhà cửa vẫn có thể tươi tốt hơn."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.THAT_SAT_VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC_THAT_SAT.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01"]
+    rule_ids: [18866, 2454, 8971, 18920, 12218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa và đất đai của bạn khá hiếm hoi, gần như không có nhà cửa, đất đai hoặc thường xuyên rơi vào cảnh trắng tay. Bạn hay đi làm ăn xa và rời nền tảng cũ, nên dù gia đình có để lại nhà đất cũng dễ mất vì biến động. Đường an cư nhìn chung vất vả, phải đến lúc về già gặp may lắm bạn mới có một căn nhà nhỏ."
+  - id: "TV.DIEN_TRACH.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.CU_MON.NHA_CUA.04", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [18859, 22465, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn nhiều trắc trở, khó giữ được cơ ngơi của gia đình cũ và rất dễ rơi vào cảnh trắng tay. Bạn thường phải chịu nhiều vất vả, nhọc lòng vì những vấn đề xoay quanh nơi ăn chốn ở hay đất đai. Ngoài ra, chuyện mua bán hoặc sở hữu nhà đất cũng dễ kéo theo tranh cãi, điều tiếng và rắc rối giấy tờ kéo dài."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_PHU.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_PHU_LIEM_TRINH.NHA_CUA.01"]
+    rule_ids: [18846, 22438, 8950, 8992, 18847, 22442, 18927, 22441, 22444]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn vốn được thừa hưởng phần tài sản nhà đất nhà cửa khá sung túc từ tổ tiên để lại. Ban đầu cơ ngơi gia đình tương đối đầy đặn, nhưng việc giữ gìn tài sản lâu dài lại gặp nhiều trở ngại. Càng về sau, cơ nghiệp ấy càng dễ hao tán và sa sút, khó giữ được sự bền vững như trước."
+  - id: "TV.DIEN_TRACH.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.11", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.13", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.05"]
+    rule_ids: [18937, 22501, 25947, 18867, 25594, 2489, 4221, 19915]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, bạn khó giữ được phần tài sản nhà đất gia đình để lại mà thường phải tự xoay xở lại. Dù có tạo lập nhà đất từ sớm, bạn vẫn dễ phải bán đi hoặc vì hoàn cảnh thời cuộc mà rời bỏ quê hương. Tình hình nhà cửa, đất đai suốt thời gian dài khá bấp bênh, lúc có lúc không và hay trải qua hao tán trước. Phải đến lúc về già, bạn mới từng bước kiến thiết và giữ vững được một cơ ngơi nhà đất ổn định cho riêng mình."
+  - id: "TV.DIEN_TRACH.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.04", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [18849, 22446, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn rất sáng sủa, dễ sở hữu nhiều ruộng đất và không gian sống rộng rãi. Bạn có duyên tự nhiên với việc tích lũy nhà cửa, đất đai, giúp cơ ngơi ngày càng khang trang, nhà cao cửa rộng. Nhờ nền tảng vững vàng đó, chuyện an cư của bạn diễn ra êm thuận và mang lại đời sống vật chất sung túc."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.11"]
+    rule_ids: [8975, 8976, 8977]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn khá khó khăn, gần như không có sẵn nhà cửa, đất đai để trông cậy. Trong phần lớn quãng đời tuổi trẻ và trung niên, việc tích lũy bất động sản thường chậm chạp và thiếu sự ổn định. Phải đến lúc về già, khi gặp vận may thuận lợi hơn, bạn mới có thể sở hữu một phần nhà đất nhỏ cho mình."
+  - id: "TV.DIEN_TRACH.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.06"]
+    rule_ids: [18854, 22459]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn tuy có phần cơ ngơi của gia đình từ trước nhưng lại không dễ giữ gìn lâu bền. Giai đoạn đầu, nhà cửa, đất đai thường chưa ổn định mà cần thời gian thử thách trước khi vào thế vững vàng. Phải từ trung vận trở đi, khi tự tay đứng ra tạo lập, vận nhà đất của bạn mới trở nên tốt đẹp hơn."
+  - id: "TV.DIEN_TRACH.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAT_SAT.NHA_CUA.10", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.THAT_SAT.NHA_CUA.11"]
+    rule_ids: [2455, 18866, 4314]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn gặp nhiều trở ngại, việc tạo lập cơ ngơi thường rất gian nan và chậm chạp. Bạn khó được hưởng phần di sản từ tổ tiên để lại, dễ rơi vào cảnh trắng tay hoặc phải bán bớt tài sản cũ. Cuộc sống cũng khiến bạn hay phải đổi dời chỗ ở nhiều lần trước khi tìm được một nơi ổn định cho mình."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_CO_THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG_THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404, 22506, 22507, 18863, 22477, 19665, 22407, 22479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có đường nhà cửa và đất đai rất tốt lành, vừa giữ gìn được tài sản thế hệ trước vừa giúp cơ ngơi của gia đình khởi sắc. Dù có giai đoạn tự tách ra tạo lập cuộc sống riêng, cơ nghiệp gia đình vẫn có nhịp hồi sinh và phát đạt mạnh. Nhờ sự kết hợp giữa nền tảng cũ và sức tự lập mới, không gian sống của bạn ngày càng vững vàng, ấm êm."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.13", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [8961, 8962, 18844, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng nhà cửa và đất đai ban đầu của bạn rất mỏng, hầu như không có sẵn hoặc chỉ có phần tài sản nhỏ mọn. Trong đời sống, bạn cũng hay gặp những chuyện tranh chấp, bất đồng liên quan đến quyền lợi đất đai và chỗ ở. Tuy nhiên, nếu tự mình bền bỉ gây dựng từng bước một, chuyện nhà đất về sau vẫn có thể tăng lên và khởi sắc hơn."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_TUONG_TU_VI.NHA_CUA.01"]
+    rule_ids: [18862, 22469, 18836, 22392, 8943, 18904, 22470]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn rất khởi sắc, thường được hưởng sẵn tài sản từ ông cha truyền lại. Bạn dễ sở hữu nhiều nhà đất cùng đất đai tươi tốt, giúp cơ nghiệp gia đình ngày một sung túc và bền vững. Khi tự tay sắp xếp và chủ động tạo dựng thêm, nhà cửa, đất đai của bạn lại càng phát đạt mạnh mẽ hơn nữa."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC.NHA_CUA.11", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01"]
+    rule_ids: [8965, 8966, 18839, 12218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có đường nhà cửa và đất đai rất vượng, được thừa hưởng cơ nghiệp lớn từ ông cha và tổ tiên truyền lại. Nền tảng nhà cửa, đất đai của gia đình vốn đã dày dặn, giúp bạn có chỗ ăn chốn ở ổn định ngay từ sớm. Không chỉ giữ gìn tốt cơ ngơi sẵn có, bạn còn làm cho tài sản nhà đất càng về sau càng thêm thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.CU_MON.NHA_CUA.08", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [8998, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong chuyện nhà cửa và đất đai, dù gia đình có sẵn cơ ngơi của gia đình nhưng bạn lại không được thừa hưởng hoặc khó giữ phần cũ. Bạn thường rời quê hương đi lập nghiệp phương xa và tự mình gây dựng cơ ngơi từ hai bàn tay trắng. Nhờ sự tự lập nơi đất khách, về sau bạn lại mua tậu được rất nhiều nhà đất và sở hữu tài sản vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.THAM_LANG_LIEM_TRINH.NHA_CUA.01"]
+    rule_ids: [18855, 22457, 18846, 22438, 8954, 22439, 18928, 22460]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dù gia đình có để lại khá nhiều nhà đất, bạn vẫn khó được thừa hưởng hoặc dễ làm hao tán hết tài sản cũ. Phần nhà cửa, đất đai vào tay bạn thường không giữ được lâu, dễ phải rời bỏ nền tảng cũ từ sớm. Đường an cư nhìn chung nhiều trắc trở, khiến ngay cả về sau bạn vẫn khó có được nơi ở yên ổn dài lâu."
+  - id: "TV.DIEN_TRACH.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_AM.NHA_CUA.20", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.04", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [8984, 8985, 8986, 18849, 22446, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn ban đầu tuy diễn ra bình thường, nhưng nền tảng lâu dài lại rất sáng sủa và giàu có. Bạn có duyên sâu với đất đai và ruộng nương, dễ tích lũy được nhiều nhà cửa, đất đai giá trị theo năm tháng. Nhờ vận nhà đất khởi sắc, bạn có cơ hội sở hữu nhà cao cửa rộng cùng nhiều đất đai sung túc, vững bền."
+  - id: "TV.DIEN_TRACH.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.11"]
+    rule_ids: [8975, 8976, 8977]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn gặp nhiều trở ngại, hầu như không có sẵn nhà cửa, đất đai từ gia đình. Suốt một chặng đường dài, việc gây dựng chỗ ăn chốn ở ổn định và tích lũy bất động sản diễn ra khá chật vật. Phải đến khi bước vào tuổi già, nhờ gặp thêm may mắn, bạn mới có thể có được một chút nhà đất riêng cho mình."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01"]
+    rule_ids: [18838, 22404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Với chuyện nhà cửa và đất đai, bạn khó gắn bó lâu bền với phần tài sản nhà đất mà tổ tiên để lại từ trước. Bạn thường rời bỏ cơ ngơi cũ của gia đình để đi tìm một chốn ở mới và hướng đi độc lập hơn. Khi tự mình đứng ra tạo lập từ hai bàn tay trắng, việc an cư của bạn mới từng bước ổn định tốt đẹp."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.12", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [8959, 8960, 18844, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ở giai đoạn đầu, nhà cửa và đất đai của bạn còn rất ít, nơi ăn chốn ở hay phải thay đổi và mua bán liên tục. Nhà cửa, đất đai chưa thể ổn định ngay từ sớm mà cần thời gian thử thách, tích góp qua nhiều biến động. Theo nhịp trước ít sau nhiều, khi bạn kiên trì tự tay gây dựng thì cơ ngơi về sau vẫn trở nên rất thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn mang nhiều nét êm ấm, đem lại sự tốt lành cho đời sống gia đình. Không gian sinh hoạt quanh bạn dễ giữ được sự bình yên, giúp mọi người trong nhà gắn bó và thêm nhiều phúc khí. Nhờ sự thuận hòa ấy, nơi ăn chốn ở của bạn luôn có cảm giác an ổn và nhẹ nhàng theo năm tháng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_PHU.NHA_CUA.03"]
+    rule_ids: [8992, 18847, 22442]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có đường nhà cửa và đất đai rất thuận lợi, dễ được thừa hưởng tài sản nhà đất vững vàng từ tổ tiên truyền lại. Cơ ngơi quanh bạn thường có nhiều đất cát và đất đai tươi tốt, tạo điều kiện cho cuộc sống an cư sung túc. Từ nền tảng sẵn có ấy, bạn còn đủ sức mở mang gia nghiệp lên mức rất thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THIEN_TUONG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC_THIEN_TUONG.NHA_CUA.01"]
+    rule_ids: [18919, 22422, 8943, 18904, 8951, 18929, 8968]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường nhà cửa và đất đai của bạn có khởi đầu khá khiêm tốn, lúc đầu thường ít ỏi hoặc dễ gặp hao tán. Tuy vậy, càng về sau bạn càng tự tay tạo lập lại được tài sản nhà đất riêng và tích lũy thêm nhiều nhà đất. Khi bạn chủ động tự gây dựng cơ ngơi cho mình, nhà cửa, đất đai ngày càng phát đạt và thịnh vượng bền lâu."
+  - id: "TV.DIEN_TRACH.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.THAT_SAT_TU_VI.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI_THAT_SAT.NHA_CUA.02", "TV.DIEN_TRACH.TU_VI_THAT_SAT.NHA_CUA.03"]
+    rule_ids: [18836, 22392, 2456, 8945, 18906]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn vốn có duyên được thừa hưởng nhiều di sản nhà đất giá trị từ ông bà và tổ tiên truyền lại. Tuy nhiên, phần cơ nghiệp rất lớn ấy lại khó giữ gìn nguyên vẹn trước những đổi thay của cuộc sống. Bạn thường tự mình đứng ra tạo lập lại một tài sản nhà đất mới bằng chính công sức riêng. Khi tự tay sắp xếp và chăm lo cho chốn ở, đất đai nhà cửa của bạn càng ngày càng tươi tốt và thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.04", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_PHA_QUAN.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.04", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.06", "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.06", "TV.DIEN_TRACH.PHA_QUAN_VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC_PHA_QUAN.NHA_CUA.01"]
+    rule_ids: [18937, 22501, 25947, 18867, 25594, 18921, 25946, 18841, 22420, 23334, 2490, 8970]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa và đất đai của bạn trải qua nhiều sóng gió, tài sản tổ truyền dễ bị bán hết hoặc hao tán. Dù có sẵn tài sản nhà đất trong tay, bạn cũng khó giữ bền mà thường phải rời bỏ nền tảng cũ của gia đình. Phải sau giai đoạn phá tán ban đầu, bạn mới từng bước tự mình làm nên và gây dựng lại nhà đất về sau."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.05", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.06", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.14", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.01"]
+    rule_ids: [9050, 4268, 8958, 18924, 23913, 18844, 18922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn thường không được thừa hưởng sẵn tài sản nhà đất tổ tiên mà buộc phải tự tay gây dựng từ nền tảng khiêm tốn. Quá trình tích lũy nhà đất nhìn chung ở mức bình thường và có nhiều nhịp thành bại thất thường. Dù vậy, khi kiên trì tự lập qua nhiều chặng thăng trầm, đến lúc về già bạn vẫn có mái ấm yên ổn cho mình."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.02", "TV.DIEN_TRACH.THAI_DUONG_THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THAI_DUONG_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [9050, 12803, 21801, 8980, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Bạn thường không được thừa hưởng cơ ngơi của gia đình mà phải tự tay gây dựng mọi thứ từ đầu. Tuy nhiên, bạn lại có duyên lớn giúp tài sản nhà đất gia tăng thuận lợi theo thời gian. Nhờ nỗ lực tự lập đúng lúc, bạn hoàn toàn có cơ hội sở hữu nhiều nhà đất vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.CU_MON.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_DONG_CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [9050, 18925, 22429, 18859, 22465, 8964, 18844, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn không được thừa hưởng cơ ngơi của gia đình mà phải tự lực từ hai bàn tay trắng trong cảnh vườn ruộng rất ít ỏi. Quá trình tạo lập nhà cửa, đất đai khá chật vật, thậm chí dễ rơi vào cảnh trắng tay và lo toan vất vả. Ngoài ra, chuyện nhà đất cũng dễ kéo theo điều tiếng, bất đồng khiến bạn càng phải thận trọng về giấy tờ."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.05", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.01"]
+    rule_ids: [9050, 18839, 18853, 22458, 8969, 18918, 12218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Dù vẫn có nét duyên chạm tới phần cơ nghiệp lớn của gia đình, tài sản cũ ban đầu lại không dễ giữ bền. Bạn cần tự tay gây dựng cơ ngơi riêng thay vì ỷ lại vào những gì có sẵn từ trước. Phải từ trung vận trở đi, khi bạn bền bỉ tạo lập, vận nhà đất mới trở nên tốt đẹp và vững chắc."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAI_DUONG_CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.CU_MON_THAI_DUONG.NHA_CUA.01", "TV.DIEN_TRACH.THAI_DUONG_CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [9050, 18914, 22412, 22466, 18912, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn không được thừa hưởng tài sản nhà đất tổ tiên mà thường phải rời nền tảng cũ để tự tay gây dựng. Dù khởi đầu chưa có gì trong tay, mức độ trắc trở và hao tổn trên đường an cư vẫn được giảm bớt phần nào. Kiên trì tự lập từng bước, về sau bạn vẫn có thể gây tạo thành cơ ngơi nhà đất ổn định cho mình."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.05", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.GIA_DINH.01", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.02"]
+    rule_ids: [9050, 18838, 22404, 18850, 8988, 9027, 18908, 22408]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Bạn không được thừa hưởng sẵn cơ ngơi của gia đình mà thường rời bỏ nền tảng cũ để tự mình tạo lập cuộc sống riêng. Chính con đường tự lập ấy lại rất thuận lợi, giúp khả năng tích lũy bất động sản của bạn ngày càng khởi sắc. Về sau, bạn có cơ hội sở hữu khá nhiều nhà cửa và ruộng đất vững vàng cho gia đình."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [9050, 18864, 8963, 18844, 18926, 19665, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Giai đoạn đầu bạn có rất ít nhà đất và khó trông chờ hoàn toàn vào phần cơ ngơi của gia đình để lại. Tuy nhiên, bạn biết giữ gìn phần tài sản thế hệ trước còn lại và bền bỉ tự tay gây dựng thêm từ đầu. Càng về sau, cơ ngơi nhà đất của bạn càng tăng tiến mạnh mẽ, trở nên rất nhiều và thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAI_DUONG_THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [9050, 18916, 19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Bạn khó trông cậy vào cơ ngơi của gia đình để lại mà cần tự tay gây dựng từng bước một cho riêng mình. Quy mô nhà cửa và đất đai nhìn chung giữ ở mức bình thường, vừa vặn với nhịp sống hằng ngày. Bù lại, không khí trong mái ấm gia đình khá tốt lành, hài hòa và đem lại nhiều phúc khí bền lâu."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON_THIEN_CO.NHA_CUA.04", "TV.DIEN_TRACH.CU_MON_THIEN_CO.NHA_CUA.05", "TV.DIEN_TRACH.THIEN_CO_CU_MON.NHA_CUA.01"]
+    rule_ids: [9050, 18857, 22463, 18910, 22406, 18838, 22404, 23883, 25951, 4169, 4364]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn không giữ được trọn vẹn tài sản nhà đất tổ tiên mà dễ gặp cảnh trước lớn sau nhỏ nếu chỉ dựa vào vốn cũ. Tuy vậy, khi rời nền tảng cũ để tự mình tạo lập lại từ đầu, vận nhà đất của bạn lại phát rất mạnh. Nhờ chủ động tự gây dựng, bạn vẫn có cơ hội mở mang cơ ngơi khang trang cho riêng mình."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.02"]
+    rule_ids: [9050, 18855, 22457, 18836, 22392, 8947, 18903]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Bạn không được hưởng cơ ngơi của gia đình bền lâu mà dễ làm hao tán hoặc suy giảm phần tài sản cũ về sau. Mọi cơ ngơi thực chất đều đòi hỏi bạn phải tự tay gây dựng lại bằng chính công sức của mình. Khi bạn chủ động tự sắp xếp và chăm lo cho không gian sống, đất đai nhà cửa vẫn có nét tươi tốt hơn."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_CO_THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_CO_THIEN_LUONG.NHA_CUA.01"]
+    rule_ids: [9050, 18838, 22404, 18863, 22477, 22506, 22507, 19665, 22407]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn ít khi hưởng trọn ngay từ đầu mà thường tự tách ra lập nghiệp, tự tay gây dựng cơ ngơi mới. Tuy vậy, nền tảng gia đình vẫn có độ vững nhất định giúp bạn giữ gìn được phần tài sản thế hệ trước để lại. Khi tự lập kết hợp được với gốc rễ gia đạo, tài sản nhà đất của bạn ngày càng khởi sắc."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.THAM_LANG_LIEM_TRINH.NHA_CUA.01"]
+    rule_ids: [9050, 18855, 22457, 18846, 22438, 8954, 22439, 18928, 22460]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Bạn không được thừa hưởng cơ ngơi của gia đình, thậm chí phần tài sản nhà đất cũ của gia đình dễ hao tán hoặc phải rời bỏ từ sớm. Vì thế, bạn buộc phải tự tay gây dựng lại từ đầu giữa nhiều thử thách mới mong tạo được chỗ ở ổn định."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.05", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.04", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.22", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THAI_AM.NHA_CUA.01"]
+    rule_ids: [9050, 18850, 8956, 18923, 21807, 18844, 18922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn không được thừa hưởng tài sản nhà đất từ tổ tiên mà phải bắt đầu tự tay gây dựng từ hai bàn tay trắng. Bù lại, vận nhà cửa, đất đai về sau lại mở ra rất mạnh, giúp bạn tích lũy được nhiều ruộng đất giá trị. Càng kiên trì lập nghiệp theo năm tháng, cơ ngơi nhà đất của bạn càng giàu có và ngày một thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.02", "TV.DIEN_TRACH.THAI_DUONG_THAI_AM.NHA_CUA.03", "TV.DIEN_TRACH.THAI_DUONG_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [9050, 12803, 21801, 8980, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Bạn không thể chỉ trông chờ vào cơ ngơi của gia đình mà phải chủ động tự tay gây dựng mới tạo nên nền tảng riêng. Khi bước vào giai đoạn phát triển, tài sản nhà đất của bạn gia tăng rất tốt đẹp và rộng mở. Nhờ công sức tự lập bền bỉ, cơ ngơi về sau của bạn thường rất sung túc và vững vàng."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.CU_MON.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_DONG_CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [9050, 18925, 22429, 18859, 22465, 8964, 18844, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn không được hưởng cơ ngơi của gia đình mà phải tự lực gây dựng trong hoàn cảnh vườn ruộng, tài sản rất ít ỏi. Việc tích lũy chỗ ăn chốn ở gặp nhiều trắc trở, dễ rơi vào cảnh trắng tay và lo lắng kéo dài. Chuyện nhà đất cũng dễ vướng lời qua tiếng lại, bất đồng khiến bạn càng phải giữ gìn giấy tờ thật cẩn thận."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.02", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.05", "TV.DIEN_TRACH.THAM_LANG_VU_KHUC.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.VU_KHUC_THAM_LANG.NHA_CUA.02"]
+    rule_ids: [9050, 18839, 18853, 22458, 10685, 8969, 18918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Dù vẫn có cơ duyên chạm vào nền tảng cơ nghiệp lớn của gia đình, tài sản cũ ban đầu lại khó giữ bền. Bạn buộc phải tự mình gây dựng một lối đi riêng thay vì dựa dẫm vào phần sẵn có từ trước. Phải từ trung vận trở đi, việc tạo lập nhà đất của bạn mới vào guồng thuận lợi và tốt đẹp hơn."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.THAI_DUONG_CU_MON.NHA_CUA.02", "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.03", "TV.DIEN_TRACH.THAI_DUONG_CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [9050, 18858, 22464, 18913, 22411, 13744, 18912, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn khó hưởng tài sản nhà đất có sẵn ngay từ đầu mà cần tự tay gây dựng phần cơ ngơi cho riêng mình. Dù khởi đầu chưa có gì trong tay, khi tự lập bạn lại dễ bứt lên rất mạnh. Càng về sau, tài sản nhà cửa và đất đai của bạn càng phát triển nhanh và trở nên thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_THAI_AM.NHA_CUA.02", "TV.DIEN_TRACH.THAI_AM.NHA_CUA.08"]
+    rule_ids: [9050, 18838, 22404, 4268, 8989, 18908, 22408, 19454]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Bạn không được hưởng cơ ngơi của gia đình mà thường rời bỏ nền tảng cũ của gia đình để tự mình gây dựng lại. Tuy tài sản ban đầu khá mỏng và ở mức bình thường, việc tự lập vẫn giúp bạn từng bước cải thiện hoàn cảnh. Mức độ đầy đặn của nhà cửa đất đai vì thế phụ thuộc lớn vào sự bền bỉ tự tạo dựng của chính bạn."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_DONG_THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_DONG.NHA_CUA.03"]
+    rule_ids: [9050, 18864, 8963, 18844, 18926, 19665, 22428]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Ban đầu bạn thường không được hưởng nhiều từ cơ ngơi của gia đình và chỉ sở hữu phần nhà đất khá khiêm tốn. Dù vậy, bạn vẫn giữ gìn tốt chút nền tảng thế hệ trước để lại rồi tự tay làm ăn, tích lũy thêm. Càng về sau, cơ ngơi nhà đất của bạn càng tăng mạnh từ ít thành nhiều và đạt đến sự thịnh vượng."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THAI_DUONG_THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04"]
+    rule_ids: [9050, 13744, 18864, 18915, 19665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Lúc đầu bạn khó tiếp quản trọn vẹn tài sản nhà đất sẵn có mà vẫn cần tự tay gây dựng phần nền riêng. Bù lại, gia đạo vẫn có phúc đức làm hậu thuẫn, giúp bạn biết cách giữ gìn tài sản của thế hệ trước. Nhờ đó, càng về sau đường nhà đất của bạn càng khởi sắc và tạo được sự ổn định lâu dài."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO_CU_MON.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.CU_MON_THIEN_CO.NHA_CUA.04", "TV.DIEN_TRACH.CU_MON_THIEN_CO.NHA_CUA.05", "TV.DIEN_TRACH.CU_MON.NHA_CUA.06"]
+    rule_ids: [9050, 18857, 22463, 18909, 22405, 18838, 22404, 23883, 25951, 4169, 19567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn không được thừa hưởng cơ ngơi của gia đình mà phải rời nền tảng cũ của gia đình để tự tay tạo lập từ đầu. Chính hướng đi tự lập ấy lại mở ra vận phát rất mạnh, giúp chuyện nhà đất của bạn chuyển biến nhanh chóng. Theo thời gian, bạn hoàn toàn có khả năng sở hữu vườn rộng nhà cao cùng cơ ngơi khang trang cho mình."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.TU_VI.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.TU_VI_THAM_LANG.NHA_CUA.02"]
+    rule_ids: [9050, 18855, 22457, 18836, 22392, 8947, 18903]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Bạn không được hưởng cơ ngơi của gia đình lâu dài, phần tài sản cũ của gia đình cũng dễ hao tán hoặc sa sút về sau. Do đó, bạn cần tự tay gây dựng lại từ đầu chứ khó trông cậy vào nền tảng sẵn có. Khi chủ động sắp xếp và tự mình vun vén cho nơi ở, đất đai nhà cửa vẫn có thể tươi tốt hơn."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_CO.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.01", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.02", "TV.DIEN_TRACH.THIEN_CO_THIEN_LUONG.NHA_CUA.03", "TV.DIEN_TRACH.THIEN_LUONG.NHA_CUA.04", "TV.DIEN_TRACH.THIEN_CO_THIEN_LUONG.NHA_CUA.01"]
+    rule_ids: [9050, 18838, 22404, 18863, 22477, 22506, 22507, 19665, 22407]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn ít có duyên thụ hưởng sẵn ngay từ đầu mà thường phải tách ra tự mình tạo lập cơ ngơi mới. Dù vậy, bạn vẫn biết cách giữ gìn phần tài sản thế hệ trước để lại khi đã có đủ sự trưởng thành. Nhờ kết hợp giữa tự lập và nền tảng gia đình, cơ ngơi của gia đình nhà đất về sau vẫn có nhịp khởi sắc."
+  - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.DIEN_TRACH.VO_CHINH_DIEU.NHA_CUA.01", "TV.DIEN_TRACH.THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.LIEM_TRINH.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.01", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.02", "TV.DIEN_TRACH.LIEM_TRINH_THAM_LANG.NHA_CUA.03", "TV.DIEN_TRACH.THAM_LANG_LIEM_TRINH.NHA_CUA.01"]
+    rule_ids: [9050, 18855, 22457, 18846, 22438, 8954, 22439, 18928, 22460]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhà cửa, đất đai và nơi ở của bạn dễ thay đổi theo hoàn cảnh chung, gắn với người xung quanh và chậm ổn định giai đoạn đầu. Bạn không được thừa hưởng cơ ngơi của gia đình, thậm chí phần tài sản nhà đất cũ của gia đình dễ hao tán hoặc phải rời bỏ từ sớm. Vì thế, bạn buộc phải tự tay gây dựng lại từ đầu giữa nhiều biến động mới mong tạo được chỗ ở ổn định."

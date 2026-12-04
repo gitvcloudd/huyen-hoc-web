@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Mệnh (WP5b, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.MENH.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TINH_CACH.50", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.CU_MON.TAI_NANG.07", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.CU_MON.TINH_CACH.06", "TV.MENH.CU_MON.TINH_CACH.37"]
+    rule_ids: [9773, 19557, 23724, 23149, 23769, 23150, 23770, 4144, 8105, 8107, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 12919, 25486]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường thông minh, sáng suốt trong xét đoán và ăn nói rất đanh thép, có sức thuyết phục. Phẩm chất bên trong của bạn giống như ngọc ẩn trong đá, càng qua thử thách càng bộc lộ rõ giá trị. Nhờ tinh thần kiên quyết và can trường, bạn dễ gây dựng được cuộc sống khá giả và vững vàng. Tuy nhiên, lời nói thẳng thắn đôi lúc dễ kéo theo hiểu lầm hoặc lời qua tiếng lại không đáng có. Giữ sự mềm mỏng khi tranh luận sẽ giúp bạn tránh vạ miệng và bền vững hơn."
+  - id: "TV.MENH.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.THIEN_TUONG.TAI_NANG.08", "TV.MENH.LIEM_TRINH.TINH_CACH.01", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.LIEM_TRINH.NGOAI_HINH.01", "TV.MENH.THIEN_TUONG_LIEM_TRINH.TINH_CACH.01", "TV.MENH.LIEM_TRINH.NGOAI_HINH.02", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04"]
+    rule_ids: [17632, 21680, 8169, 13838, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 4178, 4475, 12236, 12267, 19611]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có cốt cách đứng đắn, trung trực, ăn nói thành thực và dễ động lòng trước hoàn cảnh khó khăn. Bên trong bạn vẫn có phần táo bạo, thích cạnh tranh, nhưng nét đôn hậu tự nhiên giúp kìm lại sự nóng nảy. Nhờ thông minh, tinh thần kiên quyết và sức khỏe ổn định, bạn dễ tạo dựng cuộc sống khá giả và êm ấm. Mặt cần giữ là xu hướng thích hưởng thụ, dễ sa vào thú vui tốn kém hoặc tranh chấp giấy tờ. Biết tiết chế sở thích cá nhân sẽ giúp đường đi của bạn an toàn và bền hơn."
+  - id: "TV.MENH.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.PHA_QUAN.TINH_CACH.25", "TV.MENH.PHA_QUAN.CONG_VIEC.38", "TV.MENH.PHA_QUAN.CONG_VIEC.39", "TV.MENH.PHA_QUAN.GIA_DINH.09", "TV.MENH.PHA_QUAN.TAI_NANG.02", "TV.MENH.PHA_QUAN.TINH_CACH.03", "TV.MENH.PHA_QUAN.CONG_VIEC.08", "TV.MENH.PHA_QUAN.TINH_CACH.11", "TV.MENH.PHA_QUAN.TINH_CACH.12", "TV.MENH.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [8269, 23268, 23269, 23297, 23298, 23272, 23273, 8248, 8251, 8253, 19938, 23265, 4211]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn là người thông minh, can đảm, ưa xông pha và có khả năng xoay xở tốt trong những việc lớn. Nhờ sự quyết đoán và tài tổ chức, bạn dễ đạt được vị trí cao cùng nguồn thu nhập khá. Tuy vậy, đường đời thường trải qua nhiều bước thăng trầm, tiền bạc và vị thế dễ lên xuống thất thường. Bạn cũng dễ sớm rời xa gia đình để tự lập và đôi lúc mềm lòng trước những lời khen khéo. Giữ đầu óc tỉnh táo khi chọn người đồng hành sẽ giúp thành quả của bạn đỡ hao hụt."
+  - id: "TV.MENH.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_DUONG.TAI_NANG.08", "TV.MENH.THAI_DUONG.CONG_VIEC.25", "TV.MENH.THAI_DUONG.NGOAI_HINH.16", "TV.MENH.THAI_DUONG.NGOAI_HINH.03", "TV.MENH.THAI_DUONG.CONG_VIEC.05", "TV.MENH.THAI_DUONG.TINH_CACH.25", "TV.MENH.THAI_DUONG.CONG_VIEC.27", "TV.MENH.THAI_DUONG.TINH_CACH.34", "TV.MENH.THAI_DUONG.CONG_VIEC.46", "TV.MENH.CHI.TINH_CAM.04"]
+    rule_ids: [7853, 7854, 2955, 24145, 24146, 24147, 24148, 24149, 7879, 13722, 25635, 7871, 24164, 24184, 11896, 11897, 11898, 11899, 11900, 11901]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tâm tính ngay thẳng, chân thực, trọng đạo lý và thường yêu thích sách vở hay chiều sâu tư tưởng. Bề ngoài bạn hay mang nét trầm tư, ít phô trương và sống khá tiết kiệm, chừng mực. Dù có năng lực, bạn dễ gặp cảnh bỏ nhiều công sức mà kết quả chưa tương xứng, nhất là thời trẻ phải đi lại vất vả. Điểm cần rèn là giữ sự bền bỉ, tránh hăng hái lúc đầu rồi nhanh chán nản khi gặp trắc trở. Chịu khó bước ra môi trường mới và đi từng bước chắc chắn sẽ giúp bạn mở ra cơ hội tốt hơn."
+  - id: "TV.MENH.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAM_LANG.SUC_KHOE.07", "TV.MENH.THAM_LANG.CONG_VIEC.28", "TV.MENH.THAM_LANG.TINH_CACH.41", "TV.MENH.THAM_LANG.TINH_CACH.39", "TV.MENH.THAM_LANG.TINH_CAM.05", "TV.MENH.THAM_LANG.TINH_CACH.01", "TV.MENH.THAM_LANG.TINH_CACH.02", "TV.MENH.THAM_LANG.TINH_CACH.03", "TV.MENH.THAM_LANG.TINH_CACH.04", "TV.MENH.THAM_LANG.CONG_VIEC.02"]
+    rule_ids: [8019, 8020, 19532, 19533, 19534, 19535, 23493, 23494, 23495, 23496, 23541, 23542, 21391, 21392, 4228, 8042, 10769, 25652, 4231]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nhiều tham vọng, nhạy bén với chuyện buôn bán và có duyên với các nghề kỹ thuật hay thủ công khéo léo. Tuy vậy, bạn lại dễ thiếu bền chí, hay đổi hướng giữa chừng và đôi lúc nói quá khả năng thực tế. Sức hút tình cảm cùng sở thích hưởng thụ khiến bạn dễ xao nhãng công việc nếu thiếu điểm dừng. Vì thế, chuyện tiền bạc và sự nghiệp thường chật vật lúc đầu, sức khỏe cũng dễ giảm sút khi sống thiếu điều độ. Rèn tính kỷ luật và theo đuổi một mục tiêu rõ ràng sẽ giúp bạn tạo nền tảng vững hơn."
+  - id: "TV.MENH.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAT_SAT.TIEN_BAC.08", "TV.MENH.THAT_SAT.TINH_CACH.22", "TV.MENH.THAT_SAT.CONG_VIEC.24", "TV.MENH.THAT_SAT.TINH_CACH.19", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THAT_SAT.NGOAI_HINH.02", "TV.MENH.THAT_SAT.NGOAI_HINH.03", "TV.MENH.THAT_SAT.TINH_CACH.08", "TV.MENH.THAT_SAT.TINH_CACH.15"]
+    rule_ids: [15512, 23194, 15513, 23195, 15514, 23196, 14713, 21814, 21815, 21816, 21817, 19727, 19728, 19729, 19730, 4308, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 4295, 12296, 13049, 23470]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang khí chất cương nghị, quyết đoán, có sức khỏe dồi dào và khả năng chịu áp lực rất tốt. Sự nhanh nhạy cùng bản lĩnh dám làm giúp bạn dễ tạo dựng uy tín, vị thế cao và cuộc sống khá giả. Trong công việc lẫn tình cảm, bạn luôn giữ thế chủ động và hiếm khi để người khác lấn át. Đổi lại, tính cách mạnh mẽ đôi lúc trở nên gắt gỏng hoặc quá cứng rắn với người xung quanh. Biết tiết chế sự nóng nảy và thêm phần mềm mỏng sẽ giúp uy tín của bạn càng bền vững."
+  - id: "TV.MENH.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_CO.NGOAI_HINH.01", "TV.MENH.THIEN_CO.TAI_NANG.10", "TV.MENH.THIEN_CO.TIEN_BAC.04", "TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.THIEN_CO.TAI_NANG.06", "TV.MENH.THIEN_CO.TAI_NANG.07", "TV.MENH.THIEN_CO.TINH_CACH.11", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_CO.TAI_NANG.01"]
+    rule_ids: [4318, 4328, 4331, 23622, 23623, 23624, 23625, 23626, 23627, 7920, 21427, 22073, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 2549]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, khôn ngoan, hay suy tính sâu và có khả năng xoay chuyển tình huống rất linh hoạt. Nhờ đầu óc nhạy bén cùng đôi tay khéo léo, bạn làm được nhiều việc khác nhau và hợp với những mảng cần tư duy chiến lược. Điều đáng quý là bạn sống nhân hậu, có lòng thương người và luôn giữ được sự chừng mực trong cách cư xử. Với nền tảng sức khỏe ổn định và tinh thần kiên quyết, bạn dễ gây dựng cuộc sống khá giả, êm ấm về lâu dài."
+  - id: "TV.MENH.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM.CONG_VIEC.14", "TV.MENH.THIEN_DONG_THAI_AM.TINH_CACH.05", "TV.MENH.THAI_AM.TAI_NANG.03", "TV.MENH.THAI_AM.TIEN_BAC.14", "TV.MENH.THAI_AM.NGOAI_HINH.13", "TV.MENH.THIEN_DONG.TIEN_BAC.14", "TV.MENH.THIEN_DONG.TINH_CACH.14", "TV.MENH.THAI_AM.CONG_VIEC.05", "TV.MENH.THIEN_DONG_THAI_AM.NGOAI_HINH.03", "TV.MENH.THAI_AM.TINH_CACH.28"]
+    rule_ids: [8002, 24313, 25643, 25644, 7983, 19469, 22929, 23895, 23920, 24027, 4388, 10728]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính tình vui vẻ, hiền hòa, sống nhân hậu và thường yêu thích cái đẹp cùng văn chương nghệ thuật. Nhờ đầu óc thông minh và khả năng tham mưu sáng suốt, bạn dễ sớm có vị trí tốt trong công việc. Bạn cũng có năng lực tự tay gây dựng nền tảng kinh tế khá giả, hướng tới cuộc sống êm ấm và bền lâu. Điều cần lưu ý là sự mềm lòng và nét phong lưu đôi lúc khiến chuyện tình cảm dễ phát sinh rắc rối. Giữ ranh giới rõ ràng trong các mối quan hệ sẽ giúp bạn bảo vệ trọn vẹn sự bình yên của mình."
+  - id: "TV.MENH.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_LUONG.TAI_NANG.06", "TV.MENH.THIEN_LUONG.TINH_CACH.23", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_LUONG.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.02", "TV.MENH.THIEN_LUONG.TINH_CACH.01", "TV.MENH.THIEN_LUONG.PHUC_DUC.01", "TV.MENH.THIEN_LUONG.TIEN_BAC.05"]
+    rule_ids: [17729, 23948, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 2711, 4404, 12280, 4406, 13001, 21331]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sống nhân hậu, khoan hòa, khiêm nhường và luôn chọn cách xử thế mềm mỏng, kín đáo. Ngay từ tuổi trẻ, bạn đã có lợi thế trong học hành, thi cử và thường gây thiện cảm nhờ sự điềm đạm. Bạn biết giữ gìn tiền bạc cẩn thận nhưng vẫn sẵn lòng san sẻ, giúp đỡ người xung quanh khi cần. Đôi lúc bạn thích sự tự do, rong chơi nên cần duy trì thói quen làm việc đều đặn để không bỏ lỡ cơ hội. Nhờ nền tảng sức khỏe ổn định và tâm tính lành, bạn thường vượt qua được những lúc khó khăn một cách êm thấm."
+  - id: "TV.MENH.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.TU_VI.BAN_BE.02", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.TU_VI.NGOAI_HINH.01", "TV.MENH.TU_VI.NGOAI_HINH.02", "TV.MENH.TU_VI.TINH_CACH.04"]
+    rule_ids: [4488, 4489, 12060, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 12183, 25625, 19854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính tình đôn hậu, ngay thẳng, sống chừng mực và tạo được sự tin cậy với người đối diện. Nhờ sức khỏe ổn định và tinh thần kiên quyết, bạn luôn giữ được thế chủ động trong cuộc sống lẫn chuyện tình cảm. Dù không phải kiểu người quá sắc sảo hay phô trương, bạn vẫn có nền tảng khá vững để tự lo liệu việc của mình. Điểm thiệt thòi là bạn bè hoặc cộng sự xung quanh thường ít hỗ trợ được nhiều, đôi lúc còn dễ nản chí hay xa cách. Chủ động dựa vào năng lực bản thân sẽ giúp bạn yên tâm và vững vàng hơn."
+  - id: "TV.MENH.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.VU_KHUC.CONG_VIEC.09", "TV.MENH.VU_KHUC.TINH_CACH.04", "TV.MENH.VU_KHUC.NGOAI_HINH.02", "TV.MENH.VU_KHUC.TIEN_BAC.11", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02"]
+    rule_ids: [4445, 7951, 5115, 14700, 4528, 4531, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 12190, 4448, 19427]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có năng lực rất mạnh trong việc kiếm tiền, giữ tài sản và gây dựng sự nghiệp lớn. Tính cách bạn dung hòa tốt giữa sự quyết đoán, uy nghiêm với nét khoan hòa, nhân hậu và biết tính toán đường dài. Khi gặp việc khó, bạn thường bình tĩnh tìm ra hướng tháo gỡ chắc chắn nên dễ được nhiều người nể trọng. Với nền tảng sức khỏe dồi dào và tinh thần kiên quyết, bạn có nhiều thuận lợi để sống sung túc, vững vàng và êm ấm lâu dài."
+  - id: "TV.MENH.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH_THAT_SAT.TIEN_BAC.02", "TV.MENH.LIEM_TRINH.TINH_CAM.01", "TV.MENH.THAT_SAT.TINH_CACH.03", "TV.MENH.THAT_SAT.TINH_CACH.04", "TV.MENH.LIEM_TRINH_THAT_SAT.TIEN_BAC.01", "TV.MENH.LIEM_TRINH_THAT_SAT.TIEN_BAC.03", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.LIEM_TRINH.NGOAI_HINH.01", "TV.MENH.THAT_SAT.NGOAI_HINH.02"]
+    rule_ids: [17632, 21680, 23423, 23424, 4179, 4297, 25682, 6103, 23409, 11896, 11897, 11898, 11899, 11900, 11901, 4178, 4295]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang tính cách ngay thẳng, can đảm, quyết đoán và có tài xoay xở nhanh trước những tình huống khó. Nhờ bản lĩnh vững vàng, bạn có khả năng tích lũy dần để đạt được cuộc sống khá giả và phong lưu. Bạn cũng có sức hút tự nhiên trong giao tiếp và luôn giữ thế chủ động trong chuyện tình cảm. Mặt cần kiểm soát là sự nóng nảy, hiếu thắng và tâm lý muốn ăn thua hay hưởng thụ quá đà. Giữ chữ tín, tránh hành động liều lĩnh sẽ giúp thành quả bạn gây dựng được bền vững lâu dài."
+  - id: "TV.MENH.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM_THAI_DUONG.CONG_VIEC.01", "TV.MENH.THAI_DUONG_THAI_AM.CONG_VIEC.07", "TV.MENH.THAI_DUONG_THAI_AM.TINH_CACH.12", "TV.MENH.THAI_AM.TAI_NANG.04", "TV.MENH.THAI_DUONG.CONG_VIEC.17", "TV.MENH.THAI_AM.CONG_VIEC.06", "TV.MENH.THAI_DUONG_THAI_AM.CONG_VIEC.02", "TV.MENH.THAI_DUONG_THAI_AM.TINH_CACH.09", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.THAI_AM.NGOAI_HINH.04"]
+    rule_ids: [24141, 20741, 20742, 24090, 24091, 7984, 24025, 24028, 4285, 21845, 11896, 11897, 11898, 11899, 11900, 11901, 4253]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, sống khoan hòa, nhân hậu và thường có niềm yêu thích với văn chương hay các lĩnh vực nghệ thuật. Ngay từ sớm, bạn đã có cơ hội tạo dựng vị trí riêng và luôn giữ được sự chủ động trong chuyện tình cảm. Tuy vậy, nội tâm bạn đôi lúc hơi giằng co giữa hai thái cực nên sức bật sự nghiệp dễ bị chững lại ở mức khá. Thay vì cầu toàn hoặc ôm đồm nhiều hướng cùng lúc, bạn nên chọn một mục tiêu rõ ràng để theo đuổi. Sự kiên trì đều đặn sẽ giúp bạn nâng tầm thành quả của mình lên vững chắc hơn."
+  - id: "TV.MENH.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_CO.NGOAI_HINH.01", "TV.MENH.THIEN_CO.TAI_NANG.10", "TV.MENH.THIEN_CO.TIEN_BAC.04", "TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.THIEN_CO.TAI_NANG.06", "TV.MENH.THIEN_CO.TAI_NANG.07", "TV.MENH.THIEN_CO.TINH_CACH.11", "TV.MENH.THIEN_CO.TIEN_BAC.08", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.THIEN_CO.TAI_NANG.01"]
+    rule_ids: [4318, 4328, 4331, 23622, 23623, 23624, 23625, 23626, 23627, 7920, 21427, 22073, 23638, 11896, 11897, 11898, 11899, 11900, 11901, 2549]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có đầu óc nhanh nhạy, khôn ngoan, giỏi suy tính đường dài và ứng biến linh hoạt trước thay đổi. Nhờ sự đa tài cùng đôi tay khéo léo, bạn hợp với công việc cần tư duy chiến lược hoặc kinh doanh thực tế. Nét đáng quý ở bạn là tâm tính nhân hậu, có lòng thương người và cách sống khá chừng mực. Bạn cũng giữ được sự độc lập trong chuyện tình cảm và có nhiều thuận lợi để xây dựng cuộc sống khá giả, êm ấm."
+  - id: "TV.MENH.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TAI_NANG.04", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THIEN_DONG.BAN_BE.01", "TV.MENH.THIEN_DONG.TAI_NANG.07", "TV.MENH.CU_MON.TINH_CACH.04", "TV.MENH.CU_MON.NGOAI_HINH.06", "TV.MENH.CU_MON.TINH_CACH.42", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.THIEN_DONG.NGOAI_HINH.01"]
+    rule_ids: [9773, 19557, 23724, 4152, 8117, 4144, 8105, 2649, 4384, 12255, 25662, 25663, 11896, 11897, 11898, 11899, 11900, 11901, 2645]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn vốn hiền lành, thích sự vui vẻ nhưng tâm trạng thường thay đổi và dễ thiếu kiên nhẫn. Cách nói chuyện đôi khi chưa khéo léo dễ gây hiểu lầm, khiến bạn có xu hướng khép kín và ít bạn thân. Sự do dự và hay nghi ngại cũng khiến công việc gặp nhiều trở ngại hơn mức cần thiết. Bạn nên tập nói chậm lại, giữ vững ý kiến cá nhân thay vì quá nương nhờ vào người khác. Khi làm chủ được cảm xúc và lời nói, cuộc sống của bạn sẽ trở nên nhẹ nhàng và thuận lợi hơn."
+  - id: "TV.MENH.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_LUONG.TAI_NANG.02", "TV.MENH.THIEN_LUONG.CONG_VIEC.14", "TV.MENH.THIEN_LUONG.TINH_CACH.06", "TV.MENH.THIEN_LUONG.TIEN_BAC.07", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.THIEN_LUONG.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.02", "TV.MENH.THIEN_LUONG.TINH_CACH.01", "TV.MENH.THIEN_LUONG.PHUC_DUC.01"]
+    rule_ids: [4407, 4410, 25679, 24014, 11896, 11897, 11898, 11899, 11900, 11901, 2711, 4404, 12280, 4406, 13001]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, sắc sảo, có trực giác tinh tế và thường suy nghĩ thấu đáo trước khi đưa ra quyết định. Tính cách bạn nhân hậu, kín đáo, khiêm nhường nhưng bên trong vẫn giữ được sự quyết liệt và chủ động cần thiết. Bạn có duyên với các lĩnh vực chữ nghĩa, giảng dạy, tư vấn hoặc công việc liên quan đến chăm sóc sức khỏe. Nhờ biết tính toán và sống tử tế, bạn dễ tích lũy được nguồn tiền bạc dư dả và tạo dựng uy tín bền vững. Khi gặp chuyện bất trắc hay lúc sức khỏe sa sút, bạn thường có sức bền tốt để sớm vượt qua."
+  - id: "TV.MENH.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.THIEN_PHU.SUC_KHOE.01", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02", "TV.MENH.THIEN_PHU.CONG_VIEC.07", "TV.MENH.CHI.SUC_KHOE.02", "TV.MENH.CHI.CONG_VIEC.13"]
+    rule_ids: [4445, 7951, 12764, 11896, 11897, 11898, 11899, 11900, 11901, 12190, 4448, 19427, 12765, 11542, 14068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính cách khoan hòa, nhân hậu, ngay thẳng và biết cách suy tính để gỡ rối những việc phức tạp. Trong công việc, bạn làm mọi thứ khá cẩn thận nhưng thường hợp vai trò điều phối hơn là tự tay làm từng việc nhỏ. Bạn có duyên tích lũy tiền bạc, tài sản và giữ được sự mềm dẻo, không thích làm phiền người xung quanh. Tuy vậy, hành trình đi đến thành công thường đòi hỏi nhiều kiên nhẫn, sức khỏe cũng đôi lúc hay mệt vặt. Chịu khó chăm sóc thể lực và xắn tay làm trực tiếp khi cần sẽ giúp thành quả của bạn vững vàng hơn."
+  - id: "TV.MENH.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.TAI_NANG.13", "TV.MENH.THIEN_TUONG.TINH_CACH.01", "TV.MENH.THIEN_TUONG.TAI_NANG.09", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04", "TV.MENH.THIEN_TUONG.NGOAI_HINH.01", "TV.MENH.THIEN_TUONG.NGOAI_HINH.02", "TV.MENH.CHI.SUC_KHOE.02", "TV.MENH.CHI.CONG_VIEC.13"]
+    rule_ids: [4463, 4465, 8170, 11896, 11897, 11898, 11899, 11900, 11901, 12267, 19611, 19621, 25668, 11542, 14068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, đứng đắn, ăn nói thành thực và thường không nhịn được khi thấy chuyện bất công. Tính cách bạn vừa cứng cỏi, can đảm vừa có lòng trắc ẩn, sẵn sàng bênh vực người yếu thế. Trong công việc quản lý hay buôn bán, bạn đều có duyên tạo dựng vị thế và tích lũy tiền bạc khá giả. Tuy vậy, chặng đầu thường đòi hỏi nhiều nỗ lực, sức khỏe cũng đôi lúc hay mệt vặt nhưng bạn ít muốn làm phiền ai. Chịu khó chăm sóc thể lực và giữ sự điềm tĩnh sẽ giúp cuộc sống của bạn êm ấm, bền vững hơn."
+  - id: "TV.MENH.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.PHA_QUAN.TAI_NANG.03", "TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.TU_VI_PHA_QUAN.TINH_CACH.02", "TV.MENH.TU_VI_PHA_QUAN.BAN_BE.01", "TV.MENH.PHA_QUAN.CONG_VIEC.41", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.PHA_QUAN.NGOAI_HINH.01", "TV.MENH.TU_VI.NGOAI_HINH.01", "TV.MENH.TU_VI.NGOAI_HINH.02"]
+    rule_ids: [8249, 4488, 4489, 6095, 12059, 23305, 11896, 11897, 11898, 11899, 11900, 11901, 4199, 12183, 25625]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, bản lĩnh, có tài lãnh đạo, tổ chức và rất dám xông pha trong những hoàn cảnh nhiều biến động. Tính cách bạn mạnh mẽ, quyết đoán nhưng đôi lúc dễ trở nên bướng bỉnh, hiếu thắng hoặc phản ứng gắt khi gặp việc trái ý. Trong chuyện tình cảm, bạn luôn giữ được sự chủ động và hiếm khi để người khác lấn át. Điều cần lưu tâm là khâu chọn lọc bạn bè và cộng sự để tránh đặt niềm tin nhầm chỗ. Biết tiết chế cái tôi và nhìn người kỹ hơn sẽ giúp sự nghiệp của bạn vững vàng hơn nhiều."
+  - id: "TV.MENH.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VU_KHUC.CONG_VIEC.06", "TV.MENH.VU_KHUC.CONG_VIEC.08", "TV.MENH.THAM_LANG_VU_KHUC.TIEN_BAC.06", "TV.MENH.THAM_LANG_VU_KHUC.TIEN_BAC.07", "TV.MENH.THAM_LANG_VU_KHUC.TINH_CACH.08", "TV.MENH.VU_KHUC_THAM_LANG.TIEN_BAC.02", "TV.MENH.VU_KHUC_THAM_LANG.TIEN_BAC.03", "TV.MENH.THAM_LANG_VU_KHUC.TIEN_BAC.09", "TV.MENH.THAM_LANG.TIEN_BAC.02", "TV.MENH.VU_KHUC.TINH_CACH.03"]
+    rule_ids: [15357, 15358, 15359, 15360, 22125, 22126, 8047, 8048, 15312, 15313, 8049, 8050, 13783, 13784, 22089, 22090, 17669, 17670, 8011, 14699]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Hành trình của bạn thường vất vả lúc trẻ nhưng càng về sau càng vững, nhất là từ ngoài ba mươi tuổi trở đi. Bạn có duyên lớn với kinh doanh, thương mại và dễ tạo dựng uy tín, vị thế cao khi bước vào trung niên. Vì từng trải qua giai đoạn chật vật sớm, bạn rất biết quý trọng tiền bạc và quản lý chi tiêu cực kỳ chặt chẽ. Đôi lúc sự chặt chẽ ấy có phần hơi quá mức khiến người xung quanh thấy bạn khó gần. Giữ sự kiên trì ở chặng đầu và cởi mở hơn khi đã vững vàng sẽ giúp hậu vận thật sự sung túc, an nhàn."
+  - id: "TV.MENH.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH.TINH_CACH.01", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.LIEM_TRINH.NGOAI_HINH.01", "TV.MENH.LIEM_TRINH.NGOAI_HINH.02", "TV.MENH.LIEM_TRINH.TINH_CAM.02", "TV.MENH.LIEM_TRINH.TINH_CAM.04", "TV.MENH.LIEM_TRINH.TINH_CACH.11", "TV.MENH.LIEM_TRINH.TINH_CACH.52", "TV.MENH.LIEM_TRINH.TINH_CACH.56"]
+    rule_ids: [17632, 21680, 13838, 11534, 11538, 4178, 12236, 13836, 19358, 23342, 23383, 23468]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bản chất bạn là người thẳng thắn, trong sạch, có nét thâm trầm, ít nói và sở hữu nền tảng sức khỏe dồi dào. Tuy vậy, bên trong bạn lại ẩn chứa sự táo bạo, thích cạnh tranh và đôi lúc hơi đề cao bản thân. Nét cuốn hút tự nhiên cùng tâm lý thích hưởng thụ dễ kéo bạn vào những thú vui tốn kém nếu thiếu điểm dừng. Khi buông thả, bạn cũng dễ vướng vào chuyện tình cảm phức tạp hoặc rắc rối giấy tờ ảnh hưởng đến uy tín. Biết đặt giới hạn cho sở thích cá nhân và giữ sự điềm tĩnh sẽ giúp đường đi của bạn an toàn hơn."
+  - id: "TV.MENH.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.PHA_QUAN.TINH_CACH.01", "TV.MENH.PHA_QUAN.TINH_CACH.02", "TV.MENH.PHA_QUAN.CONG_VIEC.05", "TV.MENH.PHA_QUAN.CONG_VIEC.06", "TV.MENH.PHA_QUAN.CONG_VIEC.07", "TV.MENH.PHA_QUAN.TINH_CACH.11", "TV.MENH.PHA_QUAN.TINH_CACH.12", "TV.MENH.PHA_QUAN.TIEN_BAC.04", "TV.MENH.PHA_QUAN.CONG_VIEC.21", "TV.MENH.PHA_QUAN.CONG_VIEC.28"]
+    rule_ids: [4201, 23318, 8226, 8259, 13051, 19938, 23265, 21837, 23201, 13113]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có óc kinh doanh, đôi tay khéo léo và thường hợp sớm rời xa gia đình để tự lập ở môi trường mới. Bạn biết nhiều việc khác nhau nhưng lại dễ làm dàn trải, chưa đủ sâu để thật sự tinh thông một nghề. Tính cách cứng cỏi đôi lúc hóa thành bướng bỉnh, nóng vội và dễ mềm lòng trước những lời khen khéo xung quanh. Vì thế, chuyện tiền bạc và sự nghiệp thường chật vật nếu bạn làm việc theo cảm hứng hoặc hay bỏ dở giữa chừng. Tập trung rèn thật giỏi một kỹ năng cốt lõi và giữ sự bền bỉ sẽ giúp bạn dần ổn định cuộc sống."
+  - id: "TV.MENH.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON_THAI_DUONG.TIEN_BAC.01", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.CU_MON_THAI_DUONG.TINH_CACH.01", "TV.MENH.CU_MON_THAI_DUONG.TINH_CACH.02", "TV.MENH.CU_MON.TAI_NANG.07", "TV.MENH.THAI_DUONG.CONG_VIEC.16", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAI_DUONG.NGOAI_HINH.01", "TV.MENH.CU_MON_THAI_DUONG.PHUC_DUC.01"]
+    rule_ids: [9773, 19557, 23724, 8138, 19589, 4144, 8105, 9767, 9768, 23735, 23736, 8107, 24024, 11534, 11538, 4275, 8137]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, vui vẻ, nhân hậu, có trí xét đoán sáng suốt và cách ăn nói đanh thép, rất dễ tạo dựng tên tuổi. Nền tảng sức khỏe của bạn khá dồi dào, tuổi trẻ sớm có cơ hội tiến thân và nhiều thuận lợi để sống sung túc. Điểm cần để ý là lòng tự hào đôi lúc hơi cao cùng lời nói thẳng dễ kéo theo hiểu lầm, lời qua tiếng lại. Bạn cũng nên chú ý giữ gìn sức khỏe định kỳ, nhất là vùng tim mạch và hô hấp khi làm việc căng thẳng. Giữ sự khiêm nhường và mềm mỏng trong giao tiếp sẽ giúp danh tiếng của bạn bền lâu hơn."
+  - id: "TV.MENH.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAM_LANG.NGOAI_HINH.05", "TV.MENH.THAM_LANG.TAI_NANG.01", "TV.MENH.THAM_LANG.TIEN_BAC.04", "TV.MENH.THAM_LANG.TINH_CACH.25", "TV.MENH.THAM_LANG.TINH_CACH.26", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAM_LANG.NGOAI_HINH.03", "TV.MENH.THAM_LANG.NGOAI_HINH.04", "TV.MENH.THAM_LANG.CONG_VIEC.12", "TV.MENH.THAM_LANG.TINH_CACH.32"]
+    rule_ids: [12840, 12889, 4226, 8013, 22088, 23460, 11534, 11538, 4224, 12252, 12841, 23465]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn nhanh nhẹn, tháo vát, có đầu óc tổ chức kinh doanh tốt và sở hữu nền tảng thể lực dồi dào. Thời trẻ bạn thường hơi lãng đãng, ham vui, dễ hăng hái lúc đầu rồi chóng chán hoặc hay nói quá thực tế. Nhờ bản chất trung hậu và biết xoay xở, bạn thường đi vào guồng ổn định hơn khi bắt đầu đứng tuổi. Khi đó, sự kiên trì tăng lên giúp bạn có nhiều cơ hội đạt được cuộc sống khá giả và vững vàng. Bớt phô trương và rèn thói quen làm việc đến nơi đến chốn từ sớm sẽ giúp bạn rút ngắn thời gian thử thách."
+  - id: "TV.MENH.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAT_SAT.TIEN_BAC.08", "TV.MENH.THAT_SAT.TINH_CACH.22", "TV.MENH.THAT_SAT.CONG_VIEC.20", "TV.MENH.THAT_SAT.CONG_VIEC.24", "TV.MENH.THAT_SAT.TINH_CACH.19", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAT_SAT.NGOAI_HINH.02", "TV.MENH.THAT_SAT.NGOAI_HINH.03", "TV.MENH.THAT_SAT.TINH_CACH.08", "TV.MENH.THAT_SAT.TINH_CACH.15"]
+    rule_ids: [15512, 23194, 15513, 23195, 15514, 23196, 14713, 21814, 21815, 21816, 21817, 8194, 8195, 19727, 19728, 19729, 19730, 4308, 11534, 11538, 4295, 12296, 13049, 23470]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có bản lĩnh mạnh mẽ, sự nhanh nhạy và nền tảng thể lực dồi dào, rất hợp với vai trò đứng mũi chịu sào. Nhờ tư duy linh hoạt và tinh thần dám làm, bạn có nhiều thuận lợi để đạt vị thế cao và cuộc sống khá giả. Tuy nhiên, lòng tự hào cao đôi lúc khiến bạn dễ lộ vẻ tự đắc hoặc phản ứng hơi gắt với người xung quanh. Giữ sự điềm tĩnh, khiêm nhường và tránh nóng nảy trong ứng xử sẽ giúp uy tín của bạn bền vững lâu dài."
+  - id: "TV.MENH.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM.TINH_CACH.26", "TV.MENH.THAI_AM.TAI_NANG.06", "TV.MENH.THIEN_CO.NGOAI_HINH.02", "TV.MENH.THIEN_CO.TAI_NANG.11", "TV.MENH.THIEN_CO.TAI_NANG.08", "TV.MENH.THAI_AM.TAI_NANG.05", "TV.MENH.THAI_AM.TINH_CACH.07", "TV.MENH.THAI_AM.GIA_DINH.01", "TV.MENH.THAI_AM.TIEN_BAC.10", "TV.MENH.THAI_AM.NGOAI_HINH.14"]
+    rule_ids: [601, 4255, 4319, 4330, 7929, 7990, 8000, 12792, 12817, 22930]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tâm hồn giàu cảm xúc, thích văn chương, du lịch và hợp với nghề thủ công hay buôn bán thực tế. Tuy không quá ham danh lợi, nội tâm bạn lại dễ trăn trở, mơ mộng và hay nản chí khi gặp việc kéo dài. Tính cách đôi lúc hơi bướng bỉnh khiến cuộc sống có phần vất vả, cần cẩn trọng trong đi lại để tránh các va chạm gây thương tích. Dù vậy, nhờ biết xoay xở kiếm sống, bạn vẫn giữ được mức đủ ăn đủ mặc chứ hiếm khi túng thiếu kéo dài."
+  - id: "TV.MENH.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_DONG.TINH_CACH.11", "TV.MENH.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.MENH.THIEN_DONG.TIEN_BAC.13", "TV.MENH.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.02", "TV.MENH.THIEN_LUONG.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.02"]
+    rule_ids: [23852, 23919, 23932, 23933, 23894, 4387, 11534, 11538, 2645, 12228, 2711, 4404, 12280]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính cách vui vẻ, hiền từ, sống phúc hậu, thích làm việc thiện và sở hữu nền tảng sức khỏe rất dồi dào. Nhờ đầu óc nhanh nhạy, đảm đang cùng khiếu tự nhiên về giảng dạy hay chăm sóc sức khỏe, bạn dễ tạo dựng uy tín tốt. Bạn có khả năng tự tay gây dựng cuộc sống khá giả, sung túc từ nền tảng khiêm tốn mà không cần dựa dẫm nhiều. Dù đôi lúc hơi kín đáo hay có chút tự hào, sự điềm đạm và lòng nhân hậu vẫn giúp bạn luôn được quý mến."
+  - id: "TV.MENH.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.TU_VI_THIEN_PHU.CONG_VIEC.02", "TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.TU_VI_THIEN_PHU.TINH_CACH.10", "TV.MENH.TU_VI_THIEN_PHU.BAN_BE.01", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.TU_VI_THIEN_PHU.TINH_CACH.01", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01"]
+    rule_ids: [4445, 7951, 9603, 4488, 4489, 6746, 12058, 11534, 11538, 875, 12190, 4448]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang cốt cách đôn hậu, ngay thẳng, sống trọng nghĩa khí và có phong thái chững chạc, rất đáng tin cậy. Bạn sở hữu khả năng lãnh đạo, tổ chức tốt cùng tư duy sâu sắc để giải quyết những việc khó một cách êm thấm. Nhờ tính tình hiền hòa và sức khỏe ổn định, bạn thường gặp được người thân, bạn bè hay cộng sự chân thành giúp đỡ. Bạn hợp với môi trường ổn định, quản lý hơn là chạy theo kiểu buôn bán mạo hiểm, xô bồ. Giữ sự khiêm tốn, tránh tự mãn sẽ giúp bạn duy trì cuộc sống sung túc và bình an lâu dài."
+  - id: "TV.MENH.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.NGOAI_HINH.07", "TV.MENH.THIEN_TUONG.TAI_NANG.07", "TV.MENH.VU_KHUC.TINH_CACH.04", "TV.MENH.VU_KHUC.NGOAI_HINH.02", "TV.MENH.VU_KHUC.TIEN_BAC.11", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VU_KHUC.TINH_CAM.01", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04", "TV.MENH.VU_KHUC.TINH_CACH.08"]
+    rule_ids: [631, 8168, 14700, 4528, 4531, 11534, 11538, 4532, 12267, 19611, 17605]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn đứng đắn, ngay thẳng, quyết đoán, ăn nói chắc chắn và có lòng nhân từ, sẵn sàng bênh vực người yếu thế. Phong thái ung dung, sức khỏe tốt cùng khả năng giữ tiền sắc bén giúp bạn dễ gây dựng sự nghiệp lớn và cuộc sống khá giả. Đổi lại, sâu bên trong bạn thường có cảm giác hơi cô đơn, ít bạn bè thật sự thân thiết hoặc dễ xa cách người thân. Đôi lúc sự tự hào và gu hưởng thụ cũng khiến bạn hơi cầu toàn trong các mối quan hệ. Chủ động mở lòng chia sẻ nhiều hơn với gia đình sẽ giúp bạn thấy ấm áp và cân bằng hơn."
+  - id: "TV.MENH.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH.CONG_VIEC.11", "TV.MENH.LIEM_TRINH.CONG_VIEC.01", "TV.MENH.PHA_QUAN.TINH_CACH.01", "TV.MENH.PHA_QUAN.TINH_CACH.02", "TV.MENH.PHA_QUAN.CONG_VIEC.05", "TV.MENH.PHA_QUAN.CONG_VIEC.06", "TV.MENH.PHA_QUAN.CONG_VIEC.07", "TV.MENH.PHA_QUAN.TIEN_BAC.04", "TV.MENH.PHA_QUAN.CONG_VIEC.21"]
+    rule_ids: [17632, 21680, 21303, 21304, 4181, 4201, 23318, 8226, 8259, 13051, 21837, 23201]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có đầu óc thực tế, đôi tay khéo léo, hợp với nghề kỹ thuật hoặc các công việc thiên về bảo vệ, kiểm soát kỷ luật. Bạn thường phải sớm tự lập, rời xa gia đình tìm hướng đi riêng và dễ trải qua nhiều lần đổi nghề trước khi ổn định. Tính khí nóng nảy, bướng bỉnh cùng xu hướng ham vui đôi lúc khiến bạn khó giữ các mối quan hệ bền lâu. Vì hay thay đổi mục tiêu và làm nhiều việc cùng lúc mà chưa thật sâu, chuyện tiền bạc thời gian đầu thường khá chật vật. Học cách kìm nóng giận, sống chân thành và rèn vững một tay nghề sẽ giúp cuộc sống dần khởi sắc."
+  - id: "TV.MENH.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM.TINH_CACH.26", "TV.MENH.THAI_AM.TAI_NANG.05", "TV.MENH.THAI_AM.TINH_CACH.07", "TV.MENH.THAI_AM.GIA_DINH.01", "TV.MENH.THAI_AM.TINH_CACH.08", "TV.MENH.THAI_AM.TIEN_BAC.10", "TV.MENH.THAI_AM.NGOAI_HINH.14", "TV.MENH.THAI_AM.TINH_CACH.39", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THAI_AM.NGOAI_HINH.04"]
+    rule_ids: [601, 7990, 8000, 12792, 12799, 12817, 22930, 21961, 11535, 11540, 4253]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tâm hồn nhạy cảm, thích văn chương, thích đi đây đó nhưng không quá màng chuyện tranh đua danh lợi. Tuy sức khỏe nền khá ổn định, bạn lại dễ thiếu kiên nhẫn với những công việc nặng nhọc đòi hỏi sự chịu đựng kéo dài. Tính cách đôi lúc hơi bướng bỉnh và hay thấy chưa trọn vẹn với thực tế khiến tinh thần dễ nảy sinh cảm giác bất mãn. Dù không đến mức rơi vào cảnh túng thiếu, bạn vẫn nên quan tâm nhiều hơn đến sức khỏe và gắn kết với người thân. Rèn thêm sự bền bỉ trong công việc hằng ngày sẽ giúp cuộc sống của bạn ổn định và nhẹ nhàng hơn."
+  - id: "TV.MENH.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_DUONG.TIEN_BAC.23", "TV.MENH.THAI_DUONG.TIEN_BAC.24", "TV.MENH.THAI_DUONG.CONG_VIEC.16", "TV.MENH.THIEN_LUONG_THAI_DUONG.CONG_VIEC.01", "TV.MENH.THIEN_LUONG_THAI_DUONG.TIEN_BAC.01", "TV.MENH.THAI_DUONG.TINH_CACH.30", "TV.MENH.THAI_DUONG.TINH_CACH.33", "TV.MENH.THIEN_LUONG_THAI_DUONG.PHUC_DUC.01", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [7865, 13729, 24049, 24045, 24046, 24047, 24024, 4412, 8185, 10724, 21804, 23985, 11535, 11540, 2711]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang khí chất sáng sủa, đường hoàng, tinh thần kiên quyết và có nền tảng sức khỏe rất dồi dào. Nhờ tư duy linh hoạt, mưu trí cùng tâm tính phúc hậu, bạn thường sớm có bước tiến rõ rệt trong sự nghiệp ngay từ tuổi trẻ. Đường đời của bạn nhìn chung khá hanh thông, nhiều thuận lợi để đạt vị thế cao và tạo dựng cuộc sống sung túc, an nhàn. Giữ vững sự chân thành và tinh thần cầu tiến sẽ giúp những thành quả tốt đẹp này đi cùng bạn thật bền lâu."
+  - id: "TV.MENH.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TINH_CACH.34", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.CU_MON_THIEN_CO.TINH_CACH.09", "TV.MENH.THIEN_CO_CU_MON.CONG_VIEC.01", "TV.MENH.CU_MON_THIEN_CO.CONG_VIEC.15", "TV.MENH.CU_MON_THIEN_CO.TIEN_BAC.08", "TV.MENH.CU_MON_THIEN_CO.TINH_CACH.17", "TV.MENH.THIEN_CO.TAI_NANG.02"]
+    rule_ids: [9773, 19557, 23724, 23851, 25584, 4144, 8105, 23622, 23623, 23624, 23625, 23626, 23627, 10714, 10716, 13708, 13709, 23805, 23806, 25665, 25664, 23786, 23787, 7918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, nhanh nhạy, mưu trí, đảm đang và có khả năng xoay chuyển tình huống rất linh hoạt trong công việc. Tâm tính bạn vốn nhân hậu, thích giúp người và có nhiều thuận lợi để đạt vị trí tốt trong môi trường quản lý. Tuy nhiên, bạn thường hợp rời xa nền tảng cũ để tự lập ở nơi khác thì sự nghiệp mới thật sự bật lên. Mặt cần giữ là thói quen chi tiêu rộng tay, dễ ham vui và lời nói sắc bén đôi lúc kéo theo hiểu lầm, lời qua tiếng lại. Biết kiểm soát chi tiêu và tiết chế ngôn từ sẽ giúp bạn giữ trọn uy tín lẫn thành quả của mình."
+  - id: "TV.MENH.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_DONG.CONG_VIEC.07", "TV.MENH.THIEN_DONG.NGOAI_HINH.04", "TV.MENH.THIEN_DONG.TAI_NANG.06", "TV.MENH.THIEN_DONG.TIEN_BAC.01", "TV.MENH.THIEN_DONG.CONG_VIEC.06", "TV.MENH.THIEN_DONG.TINH_CACH.15", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_DONG.NGOAI_HINH.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.02", "TV.MENH.THIEN_DONG.TINH_CACH.08"]
+    rule_ids: [2647, 4380, 4381, 4385, 21322, 25700, 11535, 11540, 2645, 12228, 19321]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có bản tính ôn hòa, khiêm tốn, nhân hậu, thích làm việc thiện và thường dễ gặp được người tốt giúp đỡ. Bạn thông minh, có năng khiếu chữ nghĩa, sức khỏe ổn định và có khả năng tự tay gây dựng cuộc sống khá giả từ bàn tay trắng. Nét cần chú ý là tính khí hay thay đổi, thích mới mẻ nên dễ đổi chỗ làm, chỗ ở hoặc thiếu kiên nhẫn theo đuổi một hướng. Vì làm việc thiên về tình cảm hơn lý trí, bạn đôi lúc khó giữ tiền bạc bền lâu nếu thiếu kế hoạch rõ ràng. Tập giữ lập trường vững vàng hơn trước mỗi lựa chọn sẽ giúp bạn tận hưởng cuộc sống êm ấm và trọn vẹn hơn."
+  - id: "TV.MENH.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.THIEN_PHU.SUC_KHOE.01", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02", "TV.MENH.THIEN_PHU.CONG_VIEC.07"]
+    rule_ids: [4445, 7951, 12764, 11535, 11540, 12190, 4448, 19427, 12765]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính cách khoan hòa, nhân hậu, ngay thẳng, ưa làm việc thiện và biết cách suy tính gỡ rối việc khó. Với sức khỏe dồi dào và tinh thần kiên quyết, bạn có nhiều thuận lợi để tích lũy tài sản, sống êm ấm lâu dài. Trong công việc, bạn làm mọi thứ khá cẩn thận nhưng thường hợp vai trò điều phối hơn là tự tay làm từng việc nhỏ. Bề ngoài bạn tỏ ra khiêm nhường nhưng bên trong vẫn có chủ kiến riêng và nét phong lưu khá rõ. Giữ sự gần gũi, sẵn sàng xắn tay cùng mọi người khi cần sẽ giúp uy tín của bạn càng bền vững."
+  - id: "TV.MENH.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.TINH_CACH.10", "TV.MENH.THIEN_TUONG.TINH_CACH.11", "TV.MENH.THIEN_TUONG.TAI_NANG.10", "TV.MENH.THIEN_TUONG.NGOAI_HINH.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04", "TV.MENH.THIEN_TUONG.NGOAI_HINH.01", "TV.MENH.THIEN_TUONG.NGOAI_HINH.02"]
+    rule_ids: [4464, 12970, 8171, 25669, 11535, 11540, 12267, 19611, 19621, 25668]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bản chất bạn đứng đắn, trung trực, ăn nói chắc chắn, giàu lòng trắc ẩn và có nền tảng sức khỏe khá ổn định. Dù có chí phấn đấu bền bỉ, bạn lại dễ thiếu tự tin, lo xa quá hóa cầu an nên ít dám nắm bắt cơ hội mới. Đôi lúc bạn cũng dễ sa vào sở thích vui chơi nhất thời và cảm thấy cuộc sống chưa thật sự trọn vẹn như ý. Dù vậy, bạn vẫn giữ được mức sống đủ đầy và êm ấm nếu biết chủ động vượt qua tâm lý ngại thay đổi."
+  - id: "TV.MENH.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.TU_VI_THAM_LANG.TINH_CACH.05", "TV.MENH.THAM_LANG.CONG_VIEC.29", "TV.MENH.THAM_LANG.CONG_VIEC.28", "TV.MENH.THAM_LANG.TINH_CACH.41", "TV.MENH.THAM_LANG.PHUC_DUC.02", "TV.MENH.THAM_LANG.PHUC_DUC.03", "TV.MENH.THAM_LANG.TINH_CACH.01", "TV.MENH.THAM_LANG.TINH_CACH.02", "TV.MENH.THAM_LANG.TINH_CACH.03", "TV.MENH.THAM_LANG.TINH_CACH.04"]
+    rule_ids: [13688, 14723, 8021, 8022, 19532, 19533, 19534, 19535, 23493, 23494, 23495, 23496, 8095, 8096, 23534, 23533, 4228, 8042, 10769, 25652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nội tâm bạn dễ dao động giữa mong muốn hưởng thụ và cảm giác chán nản, muốn lùi khỏi chuyện ồn ào bên ngoài. Nếu thiếu kiên định, hay nói quá khả năng hoặc chọn nhầm bạn đồng hành, bạn dễ gặp trở ngại và khó giữ thành quả lâu dài. Điều đáng chú ý là bạn lại có duyên đặc biệt với đời sống tinh thần, đạo lý và sự tĩnh lặng bên trong. Chọn môi trường sống lành mạnh, giữ kỷ luật và nuôi dưỡng sự an tĩnh sẽ giúp bạn đứng vững hơn nhiều."
+  - id: "TV.MENH.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VU_KHUC.TAI_NANG.03", "TV.MENH.VU_KHUC.PHUC_DUC.05", "TV.MENH.THAT_SAT.TINH_CACH.05", "TV.MENH.THAT_SAT.TINH_CACH.06", "TV.MENH.THAT_SAT.CONG_VIEC.10", "TV.MENH.THAT_SAT.CONG_VIEC.11", "TV.MENH.THAT_SAT.DI_XA.01", "TV.MENH.THAT_SAT.CONG_VIEC.18", "TV.MENH.VU_KHUC.CONG_VIEC.05", "TV.MENH.VU_KHUC.NGOAI_HINH.02"]
+    rule_ids: [4529, 4534, 4298, 25683, 8225, 13050, 12290, 23200, 2810, 4528]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, thẳng thắn, có chí lớn, nhạy bén với chuyện kinh doanh và sở hữu nền tảng khá tốt về tiền bạc. Tuy nhiên, bạn thường phải sớm rời xa gia đình lập nghiệp ở nơi khác và dễ biết nhiều nghề nhưng chưa thật sự sâu. Tính cách mạnh mẽ, hiếu thắng đôi lúc trở nên nóng nảy, liều lĩnh hoặc tâm trạng hay thay đổi thất thường, trầm ngâm khó đoán. Rèn sự điềm tĩnh, tránh quyết định vội vàng và đào sâu một chuyên môn sẽ giúp bạn giữ thành quả bền vững hơn."
+  - id: "TV.MENH.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TAI_NANG.04", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.CU_MON.CONG_VIEC.18", "TV.MENH.CU_MON.TINH_CACH.43", "TV.MENH.CU_MON.CONG_VIEC.17", "TV.MENH.CU_MON.TINH_CACH.41", "TV.MENH.CU_MON.TINH_CACH.04", "TV.MENH.CU_MON.NGOAI_HINH.06", "TV.MENH.CU_MON.TINH_CACH.40"]
+    rule_ids: [9773, 19557, 23724, 4152, 8117, 4144, 8105, 21281, 21282, 8131, 8132, 3014, 23829, 23837, 23830, 23838, 12255, 25662, 21963]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có xu hướng hay đa nghi, dễ nhạy cảm và thường vướng vào hiểu lầm, lời qua tiếng lại vì ăn nói thiếu khéo léo. Điều này đôi lúc khiến bạn ngại giao thiệp rộng, ít bạn bè thân và hay cảm thấy đơn độc khi gặp chuyện. Trong công việc, mọi thứ thường tiến triển chậm, dễ bị dang dở giữa chừng nên khó hoàn tất gọn ngay trong một lần. Rèn cách nói chuyện chân thành, chừng mực và kiên nhẫn theo việc đến cùng sẽ giúp bạn giảm bớt cản trở."
+  - id: "TV.MENH.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.LIEM_TRINH.NGOAI_HINH.01", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02", "TV.MENH.LIEM_TRINH.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.CONG_VIEC.07"]
+    rule_ids: [4445, 7951, 17632, 21680, 11896, 11897, 11898, 11899, 11900, 11901, 11251, 11252, 4178, 12190, 4448, 19427, 12236, 12765]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng rất tốt để tích lũy tiền bạc, tài sản và xây dựng cuộc sống khá giả, êm ấm lâu dài. Tính cách bạn kết hợp giữa sự khoan hòa, ngay thẳng, biết tính toán với nét táo bạo, thích cạnh tranh và chủ động trong tình cảm. Trong công việc, bạn làm mọi thứ khá cẩn thận nhưng thường hợp vai trò điều phối hơn là tự tay làm từng việc nhỏ. Mặt cần giữ là tâm lý thích hưởng thụ phóng khoáng quá mức và đôi lúc thấy bị gò bó bởi hoàn cảnh xung quanh. Tiết chế chi tiêu cho thú vui cá nhân sẽ giúp vị thế của bạn ngày càng vững chắc."
+  - id: "TV.MENH.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.PHA_QUAN.CONG_VIEC.25", "TV.MENH.PHA_QUAN.TINH_CACH.27", "TV.MENH.PHA_QUAN.TINH_CACH.36", "TV.MENH.PHA_QUAN.TIEN_BAC.01", "TV.MENH.PHA_QUAN.TAI_NANG.04", "TV.MENH.PHA_QUAN.TINH_CACH.04", "TV.MENH.PHA_QUAN.TINH_CACH.11", "TV.MENH.PHA_QUAN.TINH_CACH.12", "TV.MENH.PHA_QUAN.CONG_VIEC.41", "TV.MENH.CHI.TINH_CAM.04"]
+    rule_ids: [652, 8282, 23280, 23281, 4203, 8250, 8252, 19938, 23265, 23305, 11896, 11897, 11898, 11899, 11900, 11901]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, can đảm, có tài xoay xở, suy tính sâu và thường hợp với những môi trường nhiều biến động, thử thách. Bạn dễ phải rời xa nền tảng cũ của gia đình để tự lập phương xa thì mới tạo dựng được sự nghiệp riêng. Dù có khả năng kiếm tiền và đạt vị thế khá, đường đời vẫn hay gặp bước thăng trầm, được rồi lại hao nếu thiếu thận trọng. Tính cách hiếu thắng cùng thói quen mềm lòng trước lời khen khéo đôi lúc khiến bạn chọn nhầm người đồng hành. Giữ sự công tâm, tỉnh táo và biết tích lũy phòng xa sẽ giúp thành quả của bạn bền vững hơn nhiều."
+  - id: "TV.MENH.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM.TINH_CACH.26", "TV.MENH.THAI_AM.TAI_NANG.05", "TV.MENH.THAI_AM.TINH_CACH.07", "TV.MENH.THAI_AM.GIA_DINH.01", "TV.MENH.THAI_AM.TINH_CACH.08", "TV.MENH.THAI_AM.TIEN_BAC.10", "TV.MENH.THAI_AM.NGOAI_HINH.14", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THAI_AM.NGOAI_HINH.04"]
+    rule_ids: [601, 7990, 8000, 12792, 12799, 12817, 22930, 11896, 11897, 11898, 11899, 11900, 11901, 11251, 11252, 4253]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tâm hồn nhạy cảm, yêu thích văn chương, du ngoạn và không quá đặt nặng chuyện tranh đua danh lợi. Tuy nhiên, bạn dễ thiếu kiên nhẫn với những công việc nặng nhọc, tính khí đôi lúc hơi bướng bỉnh và hay thấy chưa trọn vẹn. Trong chuyện tình cảm, bạn vẫn giữ được sự chủ động nhưng cần quan tâm nhiều hơn đến sức khỏe và người thân. Dù cuộc sống có lúc vất vả hay cảm giác bị gò bó, bạn vẫn giữ được mức đủ đầy chứ hiếm khi túng thiếu. Rèn thêm sự bền bỉ trong công việc hằng ngày sẽ giúp tinh thần bạn nhẹ nhàng và chủ động hơn."
+  - id: "TV.MENH.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_DUONG.TIEN_BAC.24", "TV.MENH.THAI_DUONG.CONG_VIEC.16", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THAI_DUONG.NGOAI_HINH.01", "TV.MENH.THAI_DUONG.TAI_NANG.05", "TV.MENH.THAI_DUONG.TAI_NANG.06", "TV.MENH.CHI.TINH_CACH.14", "TV.MENH.CHI.SUC_KHOE.02", "TV.MENH.CHI.CONG_VIEC.13"]
+    rule_ids: [24045, 24046, 24047, 24024, 11896, 11897, 11898, 11899, 11900, 11901, 11251, 11252, 4275, 19248, 25634, 11263, 11542, 14068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, nhân hậu, khoan hòa, phong thái đường hoàng và sớm có cơ hội khẳng định vị trí ngay từ tuổi trẻ. Bạn có nhiều thuận lợi để đạt cuộc sống khá giả, uy tín tốt và luôn giữ thế chủ động trong chuyện tình cảm. Tuy vậy, lòng tốt và sự cởi mở đôi lúc khiến bạn hơi cả tin, khó phân biệt rõ ai thật lòng ai vụ lợi. Đường đi đến thành công lớn vẫn đòi hỏi nhiều kiên trì, sức khỏe cũng đôi lúc hay mệt vặt nhưng bạn ít muốn làm phiền ai. Chú ý chăm sóc thể lực và quan sát kỹ hơn trong các mối quan hệ sẽ giúp thành quả của bạn vững bền."
+  - id: "TV.MENH.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAM_LANG.TIEN_BAC.03", "TV.MENH.THAM_LANG.TINH_CACH.25", "TV.MENH.THAM_LANG.TINH_CACH.26", "TV.MENH.THAM_LANG.TINH_CACH.43", "TV.MENH.THAM_LANG.TINH_CACH.44", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THAM_LANG.NGOAI_HINH.03", "TV.MENH.THAM_LANG.NGOAI_HINH.04", "TV.MENH.THAM_LANG.CONG_VIEC.12"]
+    rule_ids: [8012, 22088, 23460, 8051, 23514, 11896, 11897, 11898, 11899, 11900, 11901, 11251, 11252, 4224, 12252, 12841]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng rất tốt để gây dựng cuộc sống khá giả và vững vàng, nhưng thành quả rõ rệt thường đến từ ngoài ba mươi tuổi. Thời trẻ bạn có phần lãng đãng, hào hoa, dễ nói nhiều hơn làm hoặc hay phóng đại khả năng thực tế khi giao tiếp. Khi bước vào giai đoạn chín chắn, sự kiên trì và bản lĩnh giúp bạn vượt qua cảm giác gò bó ban đầu để bứt phá. Trong chuyện tình cảm, bạn cũng luôn giữ được sự chủ động và không dễ bị người khác lấn át. Sống chân thành, bớt phô trương và kiên nhẫn tích lũy từ sớm sẽ giúp đường đi của bạn càng thêm thuận lợi."
+  - id: "TV.MENH.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAT_SAT.TINH_CACH.05", "TV.MENH.THAT_SAT.TINH_CACH.06", "TV.MENH.THAT_SAT.CONG_VIEC.10", "TV.MENH.THAT_SAT.CONG_VIEC.11", "TV.MENH.THAT_SAT.DI_XA.01", "TV.MENH.THAT_SAT.CONG_VIEC.18", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THAT_SAT.NGOAI_HINH.02", "TV.MENH.THAT_SAT.NGOAI_HINH.03"]
+    rule_ids: [4298, 25683, 8225, 13050, 12290, 23200, 11896, 11897, 11898, 11899, 11900, 11901, 11251, 11252, 4295, 12296]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có cá tính mạnh, độc lập, không dễ để người khác lấn át nhưng thường phải sớm rời xa gia đình lập nghiệp nơi khác. Bạn biết xoay xở nhiều việc khác nhau nhưng dễ rơi vào cảnh biết nhiều nghề mà chưa thật sự tinh thông sâu một mảng. Nội tâm bạn đôi lúc khá thất thường, khi trầm ngâm ít nói, lúc lại nóng nảy nên dễ gặp va chạm không đáng có. Vì hay có cảm giác bị hoàn cảnh bó buộc, bạn càng cần tránh hành động liều lĩnh theo cảm xúc nhất thời. Chọn một nghề cốt lõi để rèn thật vững và tập kìm nóng giận sẽ giúp cuộc sống dần ổn định hơn."
+  - id: "TV.MENH.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_CO_THIEN_LUONG.TAI_NANG.03", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.12", "TV.MENH.THIEN_CO.TINH_CACH.16", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.03", "TV.MENH.THIEN_CO.TAI_NANG.12", "TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.THIEN_CO_THIEN_LUONG.CONG_VIEC.05", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.10", "TV.MENH.THIEN_CO.TAI_NANG.02", "TV.MENH.THIEN_CO.TAI_NANG.03"]
+    rule_ids: [7944, 23662, 7945, 21856, 23695, 23696, 7933, 7934, 23650, 4332, 23622, 23623, 23624, 23625, 23626, 23627, 13710, 13711, 20676, 20677, 7918, 23634]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, học rộng, đa tài, có tư duy chiến lược sắc bén và khả năng xoay chuyển tình huống rất linh hoạt. Tâm tính bạn nhân hậu, phúc hậu, có lòng từ thiện và thường sở hữu một chuyên môn giỏi để tự lập vững vàng. Nhờ vừa có tài vừa có đức, bạn có nhiều thuận lợi để gây dựng cuộc sống khá giả, êm ấm và được kính trọng. Dù đôi lúc suy nghĩ nhiều hoặc gặp vài giai đoạn thử thách, sự điềm đạm và lòng thiện lành luôn giúp bạn vượt qua nhẹ nhàng."
+  - id: "TV.MENH.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_DONG.BAN_BE.01", "TV.MENH.THIEN_DONG.TAI_NANG.07", "TV.MENH.THIEN_DONG.TINH_CACH.15", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THIEN_DONG.NGOAI_HINH.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.02", "TV.MENH.THIEN_DONG.TINH_CACH.08", "TV.MENH.THIEN_DONG.TINH_CACH.10", "TV.MENH.THIEN_DONG.TINH_CACH.12"]
+    rule_ids: [2649, 4384, 25700, 11896, 11897, 11898, 11899, 11900, 11901, 11251, 11252, 2645, 12228, 19321, 21509, 23891]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bản chất bạn vốn hiền hòa, khiêm tốn, có lòng thiện lành và vẫn giữ được sự chủ động trong chuyện tình cảm. Tuy vậy, bạn lại hay thay đổi tâm trạng, thiếu lập trường cố định nên dễ đổi công việc, chỗ ở hoặc bỏ dở kế hoạch. Cách nói chuyện đôi lúc thiếu cẩn trọng dễ kéo theo hiểu lầm, lời qua tiếng lại và làm nảy sinh cảm giác muốn buông xuôi. Bạn cũng có xu hướng hơi trông chờ vào người khác khi gặp việc khó, khiến hành trình tự lập mất nhiều thời gian hơn. Rèn tính kiên nhẫn, giữ lời nói chừng mực và tự quyết từng việc nhỏ sẽ giúp cuộc sống dần vào guồng ổn định."
+  - id: "TV.MENH.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.CONG_VIEC.09", "TV.MENH.TU_VI.CONG_VIEC.18", "TV.MENH.THIEN_TUONG.TAI_NANG.08", "TV.MENH.TU_VI.TINH_CACH.10", "TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.TU_VI_THIEN_TUONG.CONG_VIEC.01", "TV.MENH.TU_VI.NGOAI_HINH.01"]
+    rule_ids: [17708, 19638, 17709, 19639, 16357, 16358, 8169, 21962, 4488, 4489, 11896, 11897, 11898, 11899, 11900, 11901, 11251, 11252, 4492, 12183]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, đôn hậu, thẳng thắn, có tài lãnh đạo, tổ chức và phong thái uy nghiêm nên rất dễ tạo sự tin cậy. Nhờ tư duy mưu lược và biết cách dùng người, bạn có nhiều thuận lợi để phát triển sự nghiệp và tích lũy tiền bạc khá giả. Bạn cũng luôn giữ sự chủ động trong chuyện tình cảm và có khả năng xoay chuyển hoàn cảnh thay vì chịu bị gò bó. Điểm cần để ý là gu hưởng thụ cao hoặc đôi lúc tiền bạc khá nhưng vị thế danh tiếng lên chậm hơn kỳ vọng. Giữ sự khiêm nhường và theo đuổi giá trị thực chất sẽ giúp cả tài chính lẫn uy tín cùng vững mạnh."
+  - id: "TV.MENH.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VU_KHUC.CONG_VIEC.06", "TV.MENH.VU_KHUC.CONG_VIEC.07", "TV.MENH.VU_KHUC.TINH_CACH.03", "TV.MENH.VU_KHUC.NGOAI_HINH.02", "TV.MENH.VU_KHUC.TIEN_BAC.11", "TV.MENH.VU_KHUC.TINH_CACH.15", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.VU_KHUC.TINH_CAM.01", "TV.MENH.VU_KHUC.TINH_CACH.08"]
+    rule_ids: [15357, 15358, 15359, 15360, 22123, 22124, 14699, 4528, 4531, 8052, 11896, 11897, 11898, 11899, 11900, 11901, 11251, 11252, 4532, 17605]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn cương trực, ngay thẳng, quyết đoán, có đại lượng và năng lực rất mạnh trong việc kiếm tiền cũng như dựng sự nghiệp lớn. Đây là nền tảng rất thuận để tạo uy tín lẫy lừng và cuộc sống khá giả, đặc biệt khởi sắc mạnh từ ngoài ba mươi tuổi. Trong chuyện tình cảm, bạn luôn giữ thế chủ động và hiếm khi để hoàn cảnh hay người khác lấn át mình. Đổi lại, sâu bên trong bạn dễ có cảm giác hơi cô đơn, ít bạn bè thật sự thân thiết hoặc xa cách người thân. Chủ động mở lòng chia sẻ với gia đình sẽ giúp bạn vừa giữ sự nghiệp vững vừa thấy ấm áp hơn."
+  - id: "TV.MENH.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TAI_NANG.04", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.CU_MON.TINH_CACH.04", "TV.MENH.CU_MON.NGOAI_HINH.06", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.CU_MON.TINH_CACH.06", "TV.MENH.CU_MON.TINH_CACH.37"]
+    rule_ids: [9773, 19557, 23724, 4152, 8117, 4144, 8105, 12255, 25662, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 12919, 25486]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có sức khỏe nền khá dồi dào, tinh thần can trường, lý luận chặt chẽ và luôn giữ thế chủ động trong chuyện tình cảm. Tuy nhiên, lòng tự hào cao cùng cách ăn nói thẳng thắn, thiếu khéo léo dễ kéo theo hiểu lầm, cãi vã hoặc vạ miệng. Tâm lý hay đa nghi và ngại mở lòng cũng khiến bạn ít bạn bè thân thiết, dễ thấy căng thẳng khi giao tiếp rộng. Nếu thiếu sự chừng mực trong lời nói và hành động, cuộc sống dễ vất vả hơn mức cần thiết. Tập lắng nghe nhiều hơn, bớt phô trương và nói chuyện mềm mỏng sẽ giúp bạn biến khả năng ăn nói thành lợi thế thật sự."
+  - id: "TV.MENH.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH_THAM_LANG.TINH_CACH.05", "TV.MENH.THAM_LANG.NGOAI_HINH.08", "TV.MENH.THAM_LANG.TINH_CACH.38", "TV.MENH.LIEM_TRINH.GIA_DINH.02", "TV.MENH.LIEM_TRINH.CONG_VIEC.01", "TV.MENH.THAM_LANG.TINH_CACH.01", "TV.MENH.THAM_LANG.TINH_CACH.02", "TV.MENH.THAM_LANG.TINH_CACH.03", "TV.MENH.THAM_LANG.TINH_CACH.04"]
+    rule_ids: [17632, 21680, 23166, 23167, 606, 8043, 8044, 13844, 13845, 4181, 4228, 8042, 10769, 25652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có óc kinh doanh, đôi tay khéo léo, hợp với các nghề thủ công hoặc buôn bán và thường tự lập sớm. Tuy nhiên, tính cách đôi khi nóng nảy, thích đua chen và thiếu kiên định dễ khiến bạn gặp nhiều cản trở. Nếu quá ham vui hoặc thiếu cân nhắc trong hành động, cuộc sống dễ nảy sinh rắc rối liên quan đến quy định pháp lý. Giữ kỷ luật cá nhân và tập trung vào một nghề chuyên môn sẽ giúp bạn có cuộc sống bình an, vững vàng hơn."
+  - id: "TV.MENH.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM.TINH_CACH.26", "TV.MENH.THAI_AM.TAI_NANG.05", "TV.MENH.THAI_AM.TINH_CACH.07", "TV.MENH.THAI_AM.GIA_DINH.01", "TV.MENH.THAI_AM.TINH_CACH.08", "TV.MENH.THAI_AM.TIEN_BAC.10", "TV.MENH.THAI_AM.NGOAI_HINH.14", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAI_AM.NGOAI_HINH.04"]
+    rule_ids: [601, 7990, 8000, 12792, 12799, 12817, 22930, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 4253]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tâm hồn thích văn chương, du ngoạn, không quá màng chuyện danh lợi và luôn giữ thế chủ động trong tình cảm. Tuy nền thể lực khá tốt, bạn lại dễ thiếu kiên nhẫn với việc nặng nhọc và có phần thích hưởng thụ, hơi đề cao bản thân. Tính khí đôi lúc bướng bỉnh khiến cuộc sống dễ vất vả, tinh thần hay thấy chưa thật sự trọn vẹn. Dù không đến mức rơi vào cảnh túng thiếu, bạn vẫn nên quan tâm nhiều hơn đến sức khỏe và người thân trong nhà. Rèn thêm sự bền bỉ trong công việc hằng ngày sẽ giúp mọi thứ nhẹ nhàng và ổn định hơn."
+  - id: "TV.MENH.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_DUONG.CONG_VIEC.11", "TV.MENH.THAI_DUONG.CONG_VIEC.39", "TV.MENH.THAI_DUONG.TIEN_BAC.24", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAI_DUONG.NGOAI_HINH.01", "TV.MENH.THAI_DUONG.TAI_NANG.05", "TV.MENH.THAI_DUONG.TAI_NANG.06"]
+    rule_ids: [19226, 24023, 17288, 24045, 24046, 24047, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 4275, 19248, 25634]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, khoan hậu, có phong thái đường hoàng và sớm có bước tiến rực rỡ trong sự nghiệp ngay từ tuổi trẻ. Nền tảng của bạn rất thuận cả về công việc lẫn tiền bạc, lại có sức khỏe dồi dào và sự chủ động trong tình cảm. Điểm cần lưu ý là lòng tự hào đôi lúc hơi cao cùng sự cởi mở dễ khiến bạn khó phân biệt rõ ai thật lòng. Giữ sự khiêm nhường và quan sát kỹ hơn trong các mối quan hệ sẽ giúp thành quả tốt đẹp của bạn bền vững lâu dài."
+  - id: "TV.MENH.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.THIEN_CO.TAI_NANG.04", "TV.MENH.THIEN_CO.TAI_NANG.05", "TV.MENH.THIEN_CO.CONG_VIEC.15", "TV.MENH.THIEN_CO.TINH_CACH.13", "TV.MENH.THIEN_CO.TAI_NANG.09", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_CO.TAI_NANG.01", "TV.MENH.THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [23622, 23623, 23624, 23625, 23626, 23627, 7919, 23635, 23633, 23922, 2558, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 2549, 4329]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, khôn ngoan, đa tài, có tư duy mưu trí và khả năng xoay chuyển tình huống rất linh hoạt. Điểm nổi trội của bạn là đôi tay khéo léo tinh xảo, rất hợp với các ngành kỹ thuật, máy móc hoặc nghề cần tay nghề cao. Tâm tính bạn vui vẻ, nhân hậu, thích giúp người, sức khỏe dồi dào và luôn giữ sự chủ động trong tình cảm. Đôi lúc lòng tự hào cao khiến bạn hơi muốn chứng tỏ mình trước đám đông. Giữ sự điềm đạm và đào sâu chuyên môn sẽ giúp bạn đạt cuộc sống khá giả, êm ấm lâu dài."
+  - id: "TV.MENH.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_DONG.CONG_VIEC.07", "TV.MENH.THIEN_DONG.NGOAI_HINH.04", "TV.MENH.THIEN_DONG.TAI_NANG.06", "TV.MENH.THIEN_DONG.TIEN_BAC.01", "TV.MENH.THIEN_DONG.CONG_VIEC.06", "TV.MENH.THIEN_DONG.TINH_CACH.15", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.02"]
+    rule_ids: [2647, 4380, 4381, 4385, 21322, 25700, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 2645, 12228]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sống ôn hòa, nhân hậu, hay làm việc thiện nên thường được người tốt giúp đỡ và tự gây dựng được sự nghiệp. Nền tảng thể lực của bạn khá tốt, chuyện tình cảm giữ được thế chủ động và có nhiều thuận lợi để sống khá giả. Tuy vậy, bạn lại thích đi đây đó, hay đổi chỗ làm, chỗ ở và dễ hành động theo cảm xúc hơn lý trí. Đôi lúc sự tự hào và tính khí thay đổi nhanh cũng khiến bạn khó giữ tiền bạc thật bền lâu. Tập giữ lập trường ổn định hơn sẽ giúp cuộc sống của bạn trọn vẹn và vững vàng hơn."
+  - id: "TV.MENH.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_LUONG.TINH_CAM.06", "TV.MENH.THIEN_LUONG.TAI_NANG.03", "TV.MENH.THIEN_LUONG.NGOAI_HINH.03", "TV.MENH.THIEN_LUONG.TINH_CACH.13", "TV.MENH.THIEN_LUONG.SUC_KHOE.05", "TV.MENH.THIEN_LUONG.TINH_CACH.07", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.01"]
+    rule_ids: [641, 4409, 4411, 13022, 23949, 25680, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 2711, 4404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang nét đôn hậu, dễ tạo thiện cảm, sức khỏe tốt và luôn chủ động trong các mối quan hệ. Tuy nhiên, tâm hồn yêu tự do đôi khi khiến bạn thiếu kiên định, dễ thay đổi mục tiêu hoặc công việc giữa chừng. Vì thích chi tiêu thoải mái và ngại ràng buộc, bạn thường lập nghiệp xa nhà và khó tích lũy lúc trẻ. Rèn luyện tính bền bỉ và giữ sự chừng mực trong tình cảm sẽ giúp cuộc sống của bạn sớm ổn định, yên vui."
+  - id: "TV.MENH.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.THIEN_PHU.SUC_KHOE.01", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02", "TV.MENH.THIEN_PHU.CONG_VIEC.07"]
+    rule_ids: [4445, 7951, 12764, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 12190, 4448, 19427, 12765]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn khoan hòa, nhân hậu, ngay thẳng, biết tính toán gỡ rối việc khó và có nền tảng rất tốt để tích lũy tài sản. Nhờ sức khỏe dồi dào cùng sự chủ động trong cuộc sống, bạn có nhiều thuận lợi để hướng tới cuộc sống sung túc, êm ấm. Trong công việc, bạn làm mọi thứ khá cẩn thận nhưng thường thích điều phối, sắp xếp hơn là tự tay làm từng việc nhỏ. Bề ngoài bạn tỏ ra khiêm nhường nhưng bên trong vẫn có lòng tự hào cao và nét phong lưu khá rõ. Giữ sự gần gũi, bớt phô trương sẽ giúp uy tín và thành quả của bạn càng vững chắc."
+  - id: "TV.MENH.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.TAI_NANG.13", "TV.MENH.THIEN_TUONG.TINH_CACH.01", "TV.MENH.THIEN_TUONG.TAI_NANG.09", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04", "TV.MENH.THIEN_TUONG.NGOAI_HINH.01", "TV.MENH.THIEN_TUONG.NGOAI_HINH.02"]
+    rule_ids: [4463, 4465, 8170, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 12267, 19611, 19621, 25668]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, đứng đắn, trung trực, ăn nói chắc chắn và có lòng trắc ẩn, thấy chuyện bất công thường không nhịn được. Tính cách bạn vừa can đảm, cứng cỏi vừa đôn hậu, có sức khỏe dồi dào và luôn giữ sự chủ động trong tình cảm. Bạn rất có duyên với công việc quản lý hay buôn bán, dễ tạo dựng vị thế tốt cùng nguồn thu nhập khá giả. Điểm cần giữ là lòng tự hào hơi cao, gu hưởng thụ mạnh và sự coi trọng hình thức bề ngoài. Biết tiết chế sở thích cá nhân và sống khiêm nhường sẽ giúp cuộc sống của bạn êm ấm lâu dài."
+  - id: "TV.MENH.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.TU_VI_THAT_SAT.CONG_VIEC.02", "TV.MENH.TU_VI_THAT_SAT.CONG_VIEC.03", "TV.MENH.TU_VI_THAT_SAT.BAN_BE.01", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAT_SAT.NGOAI_HINH.02", "TV.MENH.THAT_SAT.NGOAI_HINH.03", "TV.MENH.TU_VI_THAT_SAT.CONG_VIEC.01"]
+    rule_ids: [4488, 4489, 4873, 6093, 12054, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 4295, 12296, 4490]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang khí chất uy nghiêm, bản lĩnh lãnh đạo sắc bén và khả năng tổ chức, xoay chuyển hoàn cảnh rất mạnh mẽ. Nhờ tầm nhìn sâu rộng cùng sức khỏe dồi dào, bạn có nhiều thuận lợi để nắm giữ vị trí quan trọng và sống khá giả. Xung quanh bạn cũng thường có người thân, bạn bè hoặc cộng sự đắc lực hỗ trợ trong những giai đoạn cần thiết. Trong chuyện tình cảm, bạn luôn giữ thế chủ động nhưng đôi lúc lòng tự hào quá cao khiến người khác thấy bạn hơi khó gần. Giữ sự mềm mỏng, biết lắng nghe sẽ giúp uy tín và sự nghiệp của bạn càng rực rỡ, bền lâu."
+  - id: "TV.MENH.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VU_KHUC.TAI_NANG.04", "TV.MENH.VU_KHUC_PHA_QUAN.TAI_NANG.01", "TV.MENH.VU_KHUC.TAI_NANG.05", "TV.MENH.VU_KHUC_PHA_QUAN.CONG_VIEC.02", "TV.MENH.PHA_QUAN.TINH_CACH.01", "TV.MENH.PHA_QUAN.TINH_CACH.02", "TV.MENH.PHA_QUAN.CONG_VIEC.05", "TV.MENH.PHA_QUAN.CONG_VIEC.06", "TV.MENH.PHA_QUAN.CONG_VIEC.07", "TV.MENH.VU_KHUC.NGOAI_HINH.01"]
+    rule_ids: [4530, 9613, 9614, 13775, 13776, 13788, 13789, 4201, 23318, 8226, 8259, 13051, 12221]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có đôi tay rất khéo léo, đầu óc thực tế và hợp lập thân bằng các nghề thủ công, kỹ thuật hoặc công nghệ. Bạn thường phải sớm rời xa gia đình để tự lập phương xa, dễ biết nhiều việc nhưng khó đi thật sâu một nghề. Đường sự nghiệp hay gặp trắc trở phần nhiều do tính khí bướng bỉnh, hiếu thắng, nóng nảy và đôi lúc hơi chi li. Nếu thiếu sự chân thành và kiên nhẫn, bạn dễ tự làm mất lòng tin của người xung quanh. Tập trung rèn thật giỏi một tay nghề cụ thể và sống cởi mở hơn sẽ giúp cuộc sống dần ổn định."
+  - id: "TV.MENH.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TINH_CACH.50", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.CU_MON.TAI_NANG.07", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.CU_MON.TINH_CACH.06", "TV.MENH.CU_MON.TINH_CACH.37"]
+    rule_ids: [9773, 19557, 23724, 23149, 23769, 23150, 23770, 4144, 8105, 8107, 11535, 11540, 12919, 25486]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, nhân hậu, sáng suốt trong xét đoán và có lối ăn nói đanh thép, lý luận chặt chẽ đầy sức thuyết phục. Năng lực của bạn giống như viên ngọc quý cần qua mài giũa, càng trải qua thử thách càng bộc lộ rõ giá trị. Với tinh thần kiên quyết, can trường và sức khỏe dồi dào, bạn có nhiều thuận lợi để gây dựng cuộc sống khá giả, vững vàng. Mặt cần lưu ý là sự thẳng thắn đôi lúc dễ dẫn đến vạ miệng, hiểu lầm hoặc lời qua tiếng lại không đáng có. Giữ cách nói chuyện mềm mỏng, chừng mực sẽ giúp bạn tránh rắc rối và giữ bền uy tín."
+  - id: "TV.MENH.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.THIEN_TUONG.TAI_NANG.08", "TV.MENH.LIEM_TRINH.TINH_CACH.01", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.LIEM_TRINH.NGOAI_HINH.01", "TV.MENH.THIEN_TUONG_LIEM_TRINH.TINH_CACH.01", "TV.MENH.LIEM_TRINH.NGOAI_HINH.02", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04", "TV.MENH.LIEM_TRINH.TINH_CAM.02"]
+    rule_ids: [17632, 21680, 8169, 13838, 11535, 11540, 4178, 4475, 12236, 12267, 19611, 13836]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn đứng đắn, trung trực, ăn nói thành thực, giàu lòng trắc ẩn và có nền tảng sức khỏe cùng tinh thần rất kiên quyết. Bên trong bạn vẫn có phần táo bạo, ưa cạnh tranh nhưng nét đôn hậu tự nhiên giúp kìm lại sự nóng nảy, khắc nghiệt. Nhờ thông minh và phong thái uy nghiêm, bạn có nhiều thuận lợi để gây dựng cuộc sống khá giả và êm ấm. Điều cần giữ là sức hút trong chuyện tình cảm cùng xu hướng thích hưởng thụ, dễ sa vào thú vui tốn kém hoặc tranh chấp giấy tờ. Biết tiết chế sở thích cá nhân sẽ giúp đường đi của bạn an toàn và bền vững hơn."
+  - id: "TV.MENH.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.PHA_QUAN.TINH_CACH.26", "TV.MENH.PHA_QUAN.CONG_VIEC.38", "TV.MENH.PHA_QUAN.CONG_VIEC.39", "TV.MENH.PHA_QUAN.GIA_DINH.09", "TV.MENH.PHA_QUAN.TAI_NANG.02", "TV.MENH.PHA_QUAN.TINH_CACH.03", "TV.MENH.PHA_QUAN.CONG_VIEC.08", "TV.MENH.PHA_QUAN.TINH_CACH.11", "TV.MENH.PHA_QUAN.TINH_CACH.12", "TV.MENH.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [8280, 23268, 23269, 23297, 23298, 23272, 23273, 8248, 8251, 8253, 19938, 23265, 4211]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, can đảm, ưa xông pha, có tài thao lược và khả năng đạt được vị thế cao cùng nguồn thu nhập khá. Tuy nhiên, đường đời thường trải qua nhiều bước thăng trầm, tiền bạc và vị trí dễ lên xuống thất thường. Bạn cũng dễ sớm rời xa gia đình để tự lập, đôi lúc hay gắt gỏng, nói năng thiếu mềm mỏng hoặc dễ tin lời khen khéo. Chuyện tình cảm gia đình vì thế cũng cần sự nhẫn nại để tránh khoảng cách hay va chạm không đáng có. Giữ lời nói ôn hòa và đầu óc tỉnh táo khi chọn người đồng hành sẽ giúp thành quả của bạn bền vững hơn."
+  - id: "TV.MENH.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_DUONG.CONG_VIEC.11", "TV.MENH.THAI_DUONG.TINH_CACH.42", "TV.MENH.THAI_DUONG.TINH_CACH.32", "TV.MENH.THAI_DUONG.TIEN_BAC.25", "TV.MENH.THAI_DUONG.TIEN_BAC.26", "TV.MENH.THAI_DUONG.TINH_CACH.29", "TV.MENH.THAI_DUONG.TINH_CACH.31", "TV.MENH.THAI_DUONG.CONG_VIEC.41", "TV.MENH.THAI_DUONG.CONG_VIEC.42", "TV.MENH.CHI.SUC_KHOE.03"]
+    rule_ids: [19226, 24023, 21802, 24163, 24181, 7866, 9771, 10681, 11934, 21385, 24180, 11535, 11540]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang khí chất rực rỡ, đường hoàng, tinh thần kiên quyết và nền tảng sức khỏe rất dồi dào. Ngay từ tuổi trẻ, bạn đã sớm có cơ hội khẳng định năng lực và tạo dựng uy tín nổi bật trong công việc. Đường sự nghiệp lẫn tài chính của bạn có nhiều thuận lợi lớn để nắm giữ vị trí quan trọng và sống sung túc. Tuy vậy, vị thế mạnh đôi lúc dễ kéo theo tâm lý muốn tự quyết mọi thứ hoặc hơi chuyên quyền. Giữ sự rộng lượng và biết lắng nghe tập thể sẽ giúp ánh hào quang của bạn bền vững lâu dài."
+  - id: "TV.MENH.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAM_LANG.SUC_KHOE.07", "TV.MENH.THAM_LANG.CONG_VIEC.28", "TV.MENH.THAM_LANG.TINH_CACH.41", "TV.MENH.THAM_LANG.TINH_CACH.01", "TV.MENH.THAM_LANG.TINH_CACH.02", "TV.MENH.THAM_LANG.TINH_CACH.03", "TV.MENH.THAM_LANG.TINH_CACH.04", "TV.MENH.THAM_LANG.CONG_VIEC.02", "TV.MENH.THAM_LANG.TINH_CACH.25", "TV.MENH.THAM_LANG.TINH_CACH.26"]
+    rule_ids: [8019, 8020, 19532, 19533, 19534, 19535, 23493, 23494, 23495, 23496, 4228, 8042, 10769, 25652, 4231, 22088, 23460]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có óc kinh doanh, nhiều tham vọng và khéo léo trong các công việc thực tế. Tuy nhiên, bạn dễ thiếu bền chí, hay thay đổi mục tiêu và đôi lúc nói nhiều hơn làm. Sức hút từ những thú vui hưởng thụ dễ khiến bạn xao nhãng, làm đường sự nghiệp và tiền bạc gặp nhiều trở ngại. Việc thiếu tính kỷ luật và hay dùng những mẹo nhỏ có thể gây ảnh hưởng đến uy tín lâu dài. Rèn luyện sự chân thực, kiên trì và sống điều độ sẽ giúp bạn tạo dựng nền tảng cuộc sống vững chắc hơn."
+  - id: "TV.MENH.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAT_SAT.TIEN_BAC.08", "TV.MENH.THAT_SAT.TINH_CACH.22", "TV.MENH.THAT_SAT.CONG_VIEC.24", "TV.MENH.THAT_SAT.TINH_CACH.19", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THAT_SAT.NGOAI_HINH.02", "TV.MENH.THAT_SAT.NGOAI_HINH.03", "TV.MENH.THAT_SAT.TINH_CACH.08", "TV.MENH.THAT_SAT.TINH_CACH.15"]
+    rule_ids: [15512, 23194, 15513, 23195, 15514, 23196, 14713, 21814, 21815, 21816, 21817, 19727, 19728, 19729, 19730, 4308, 11535, 11540, 4295, 12296, 13049, 23470]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang khí chất cương nghị, quyết đoán, có sức khỏe dồi dào và tinh thần kiên quyết trước mọi thử thách lớn. Sự nhanh nhạy, linh hoạt cùng bản lĩnh dám làm giúp bạn dễ đạt vị thế cao, uy tín lớn và cuộc sống khá giả. Bạn có xu hướng chủ động nắm bắt cơ hội rất nhanh và không ngại cạnh tranh trong môi trường áp lực cao. Đổi lại, tính cách mạnh mẽ đôi lúc trở nên quá gắt gỏng hoặc tạo cảm giác căng thẳng cho người xung quanh. Biết tiết chế sự nóng nảy và giữ cách ứng xử mềm mỏng sẽ giúp uy tín của bạn bền vững lâu dài."
+  - id: "TV.MENH.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_CO.NGOAI_HINH.01", "TV.MENH.THIEN_CO.TAI_NANG.10", "TV.MENH.THIEN_CO.TIEN_BAC.04", "TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.THIEN_CO.TAI_NANG.06", "TV.MENH.THIEN_CO.TAI_NANG.07", "TV.MENH.THIEN_CO.TINH_CACH.11", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_CO.TAI_NANG.01", "TV.MENH.THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [4318, 4328, 4331, 23622, 23623, 23624, 23625, 23626, 23627, 7920, 21427, 22073, 11535, 11540, 2549, 4329]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, khôn ngoan, đa tài, giỏi suy tính chiến lược và biết ứng biến rất linh hoạt trước mọi thay đổi. Bên cạnh óc kinh doanh nhạy bén, bạn còn có đôi tay khéo léo tinh xảo, rất hợp với các công việc cần kỹ năng chuyên môn cao. Điều đáng quý là bạn sống nhân hậu, phúc hậu, có lòng thương người và luôn giữ được sự điềm đạm. Với sức khỏe ổn định và tinh thần kiên quyết, bạn có nhiều thuận lợi để gây dựng cuộc sống khá giả, êm ấm lâu dài."
+  - id: "TV.MENH.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM.TINH_CACH.26", "TV.MENH.THIEN_DONG.CONG_VIEC.08", "TV.MENH.THIEN_DONG.TAI_NANG.07", "TV.MENH.THIEN_DONG_THAI_AM.TINH_CACH.05", "TV.MENH.THAI_AM.TAI_NANG.05", "TV.MENH.THAI_AM.TINH_CACH.07", "TV.MENH.THAI_AM.GIA_DINH.01", "TV.MENH.THAI_AM.TIEN_BAC.10", "TV.MENH.THAI_AM.NGOAI_HINH.14", "TV.MENH.THIEN_DONG.NHA_CUA.01"]
+    rule_ids: [601, 2648, 4384, 25643, 25644, 7990, 8000, 12792, 12817, 22930, 23911]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có óc kinh doanh thực tế, thích buôn bán hoặc làm nghề riêng, lại có duyên tích lũy nhà cửa và không đến mức túng thiếu. Tâm hồn bạn giàu cảm xúc, yêu thích văn chương, có nét phong lưu cuốn hút nhưng lại dễ đa tình và hay thay đổi. Tuy không quá màng danh lợi, sự thiếu kiên nhẫn và tính khí hơi bướng bỉnh đôi lúc khiến bạn dễ nản chí giữa chừng. Bạn cũng nên chú ý giữ gìn sức khỏe, tiết chế chuyện hưởng thụ và giữ ranh giới rõ ràng trong tình cảm. Sống thực tế, bền bỉ hơn sẽ giúp bạn tận hưởng tốt nền tảng sẵn có của mình."
+  - id: "TV.MENH.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_LUONG.CONG_VIEC.18", "TV.MENH.THIEN_LUONG.CONG_VIEC.19", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_LUONG.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.02", "TV.MENH.THIEN_LUONG.TINH_CACH.01", "TV.MENH.THIEN_LUONG.PHUC_DUC.01", "TV.MENH.THIEN_LUONG.TIEN_BAC.05", "TV.MENH.THIEN_LUONG.CONG_VIEC.13"]
+    rule_ids: [15429, 23996, 11535, 11540, 2711, 4404, 12280, 4406, 13001, 21331, 23941]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sống nhân hậu, liêm chính, khoan hòa, xử thế mềm mỏng và ít khi thích khoe khoang về bản thân. Nhờ sự nghiêm cẩn, biết tính toán cùng tinh thần kiên quyết, bạn có nhiều thuận lợi để đạt vị thế cao và uy tín tốt. Bạn rất biết giữ gìn tiền bạc nhưng lại sẵn lòng dùng nguồn lực của mình để làm việc thiện, giúp đỡ người xung quanh. Với nền tảng sức khỏe ổn định và tâm tính lành, bạn thường vượt qua được những lúc khó khăn hay bệnh tật một cách êm thấm."
+  - id: "TV.MENH.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.TU_VI.BAN_BE.01", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.TU_VI.NGOAI_HINH.01", "TV.MENH.TU_VI.NGOAI_HINH.02", "TV.MENH.TU_VI.TINH_CACH.04"]
+    rule_ids: [4488, 4489, 12053, 11535, 11540, 12183, 25625, 19854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, đôn hậu, có phong thái uy nghiêm và sở hữu khả năng lãnh đạo, tổ chức cùng tầm nhìn sâu rộng. Nhờ sức khỏe dồi dào và tinh thần kiên quyết, bạn dễ tạo dựng được vị thế vững chắc và thu phục lòng người xung quanh. Điểm thuận lợi nữa là bạn bè hay cộng sự của bạn thường khá trung thành, đắc lực khi cùng làm việc lớn. Tuy vậy, trong quan hệ giữa người thân và cộng sự đôi lúc có sự lệch nhịp nhẹ, cần bạn khéo léo dung hòa."
+  - id: "TV.MENH.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.VU_KHUC.CONG_VIEC.09", "TV.MENH.VU_KHUC.TINH_CACH.04", "TV.MENH.VU_KHUC.NGOAI_HINH.02", "TV.MENH.VU_KHUC.TIEN_BAC.11", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02", "TV.MENH.VU_KHUC.TINH_CAM.01"]
+    rule_ids: [4445, 7951, 5115, 14700, 4528, 4531, 11535, 11540, 12190, 4448, 19427, 4532]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có năng lực rất mạnh trong việc kiếm tiền, giữ tài sản, nhà đất và gây dựng sự nghiệp lớn vững chắc. Tính cách bạn dung hòa tốt giữa sự quyết đoán, uy nghi với nét khoan hòa, nhân hậu và biết suy tính tháo gỡ việc khó. Nhờ nền tảng sức khỏe dồi dào cùng tinh thần kiên quyết, bạn có nhiều thuận lợi để hướng tới cuộc sống sung túc, êm ấm. Đổi lại, sâu bên trong bạn đôi lúc vẫn có cảm giác hơi cô đơn hoặc ít bạn bè thật sự gần gũi. Chủ động mở lòng chia sẻ với người thân sẽ giúp cuộc sống của bạn thêm trọn vẹn."
+  - id: "TV.MENH.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH_THAT_SAT.TIEN_BAC.02", "TV.MENH.LIEM_TRINH.TINH_CAM.01", "TV.MENH.THAT_SAT.TINH_CACH.03", "TV.MENH.THAT_SAT.TINH_CACH.04", "TV.MENH.LIEM_TRINH_THAT_SAT.TIEN_BAC.01", "TV.MENH.LIEM_TRINH_THAT_SAT.TIEN_BAC.03", "TV.MENH.LIEM_TRINH.NGOAI_HINH.01", "TV.MENH.THAT_SAT.NGOAI_HINH.02", "TV.MENH.THAT_SAT.NGOAI_HINH.03"]
+    rule_ids: [17632, 21680, 23423, 23424, 4179, 4297, 25682, 6103, 23409, 4178, 4295, 12296]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang tính cách ngay thẳng, liêm khiết, can đảm, có mưu cơ và bản lĩnh xử lý rất gọn những tình huống khó. Nhờ tinh thần quyết đoán, bạn có khả năng tích lũy dần để đạt được cuộc sống khá giả và phong lưu. Bạn cũng có sức hút tự nhiên trong giao tiếp nhưng đôi lúc lại dễ nóng nảy, hiếu thắng hoặc thích hưởng thụ quá đà. Điều quan trọng nhất là giữ chữ tín, sống chừng mực và tránh hành động liều lĩnh để thành quả luôn được bền vững."
+  - id: "TV.MENH.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_DUONG.TINH_CACH.27", "TV.MENH.THAI_AM_THAI_DUONG.CONG_VIEC.01", "TV.MENH.THAI_DUONG_THAI_AM.CONG_VIEC.07", "TV.MENH.THAI_DUONG_THAI_AM.TINH_CACH.12", "TV.MENH.THAI_AM.TAI_NANG.04", "TV.MENH.THAI_DUONG.CONG_VIEC.17", "TV.MENH.THAI_AM.CONG_VIEC.06", "TV.MENH.THAI_DUONG_THAI_AM.CONG_VIEC.02", "TV.MENH.THAI_AM.NGOAI_HINH.04", "TV.MENH.THAI_DUONG.NGOAI_HINH.01"]
+    rule_ids: [7874, 13720, 19276, 24041, 7875, 13721, 24141, 20741, 20742, 24090, 24091, 7984, 24025, 24028, 4285, 4253, 4275]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, sống khoan hòa, nhân hậu, yêu thích văn chương và sớm có cơ hội khẳng định năng lực ngay từ trẻ. Tuy nhiên, nội tâm bạn đôi lúc hơi giằng co khiến sức bật sự nghiệp khó đạt độ rực rỡ như kỳ vọng ban đầu. Điểm cần rèn thêm là thói quen hay hăng hái lúc mới bắt đầu nhưng lại dễ chán nản, bỏ dở khi việc kéo dài. Chọn một mục tiêu rõ ràng và giữ sự kiên trì đến cùng sẽ giúp bạn nâng tầm thành quả vững chắc hơn."
+  - id: "TV.MENH.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_CO.NGOAI_HINH.01", "TV.MENH.THIEN_CO.TAI_NANG.10", "TV.MENH.THIEN_CO.TIEN_BAC.04", "TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.THIEN_CO.TAI_NANG.06", "TV.MENH.THIEN_CO.TAI_NANG.07", "TV.MENH.THIEN_CO.TINH_CACH.11", "TV.MENH.THIEN_CO.TAI_NANG.01", "TV.MENH.THIEN_CO.CONG_VIEC.01", "TV.MENH.THIEN_CO.SUC_KHOE.03"]
+    rule_ids: [4318, 4328, 4331, 23622, 23623, 23624, 23625, 23626, 23627, 7920, 21427, 22073, 2549, 4329, 19176]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, khôn ngoan, đa tài, giỏi suy tính đường dài và biết ứng biến rất linh hoạt trước mọi thay đổi. Bên cạnh óc kinh doanh và tư duy chiến lược, bạn còn có đôi tay khéo léo, rất hợp với các công việc cần kỹ năng tinh xảo. Điều đáng quý là bạn sống nhân hậu, phúc hậu, có lòng thương người và luôn giữ cách cư xử chừng mực. Nhờ vừa có tài vừa có đức, bạn có nhiều thuận lợi để xây dựng cuộc sống khá giả và êm ấm lâu dài."
+  - id: "TV.MENH.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TAI_NANG.04", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THIEN_DONG.BAN_BE.01", "TV.MENH.THIEN_DONG.TAI_NANG.07", "TV.MENH.CU_MON.TINH_CACH.04", "TV.MENH.CU_MON.NGOAI_HINH.06", "TV.MENH.CU_MON.TINH_CACH.39", "TV.MENH.CU_MON.TINH_CACH.42", "TV.MENH.THIEN_DONG.NGOAI_HINH.01"]
+    rule_ids: [9773, 19557, 23724, 4152, 8117, 4144, 8105, 2649, 4384, 12255, 25662, 3020, 25663, 2645]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù bản chất vẫn có phần hiền hòa và thích không khí vui vẻ, bạn lại hay thay đổi tâm trạng và dễ thiếu kiên nhẫn. Cách ăn nói đôi lúc hơi sắc, thiếu cân nhắc dễ kéo theo hiểu lầm, lời qua tiếng lại khiến bạn ngại mở lòng. Nội tâm hay nghi ngại cùng thói quen do dự cũng làm công việc gặp nhiều trắc trở và dễ phải dựa vào người khác. Bạn nên tập nói chuyện mềm mỏng hơn, giữ lập trường rõ ràng và rèn tính tự chủ trong từng việc nhỏ. Khi làm chủ được cảm xúc và lời nói, cuộc sống cùng sức khỏe của bạn sẽ nhẹ nhàng hơn nhiều."
+  - id: "TV.MENH.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_LUONG.TAI_NANG.02", "TV.MENH.THIEN_LUONG.CONG_VIEC.14", "TV.MENH.THIEN_LUONG.SUC_KHOE.07", "TV.MENH.THIEN_LUONG.TINH_CACH.06", "TV.MENH.THIEN_LUONG.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.02", "TV.MENH.THIEN_LUONG.TINH_CACH.01", "TV.MENH.THIEN_LUONG.PHUC_DUC.01", "TV.MENH.THIEN_LUONG.TIEN_BAC.05"]
+    rule_ids: [4407, 4410, 16746, 25679, 2711, 4404, 12280, 4406, 13001, 21331]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, sắc sảo, có trực giác tinh tế và luôn suy nghĩ thấu đáo trước khi đưa ra quyết định quan trọng. Tính cách bạn nhân hậu, kín đáo, khiêm nhường, trang nhã nhưng bên trong vẫn giữ được sự quyết liệt cần thiết. Bạn rất có duyên với các lĩnh vực chữ nghĩa, giảng dạy, tư vấn hoặc công việc liên quan đến chăm sóc sức khỏe. Nhờ sống tử tế và biết giữ gìn tiền bạc để giúp người, bạn dễ tạo dựng uy tín tốt cùng cuộc sống êm ấm lâu dài. Khi gặp chuyện bất trắc hay lúc sức khỏe sa sút, bạn thường có độ bền tốt để sớm vượt qua."
+  - id: "TV.MENH.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.THIEN_PHU.SUC_KHOE.01", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02", "TV.MENH.THIEN_PHU.CONG_VIEC.07", "TV.MENH.CHI.SUC_KHOE.02", "TV.MENH.CHI.CONG_VIEC.13"]
+    rule_ids: [4445, 7951, 12764, 12190, 4448, 19427, 12765, 11542, 14068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính cách khoan hòa, nhân hậu, ngay thẳng, ưa làm việc thiện và biết cách suy tính gỡ rối những việc khó. Nền tảng của bạn rất thuận trong việc tích lũy tiền bạc, nhà đất để hướng tới cuộc sống sung túc, êm ấm. Trong công việc, bạn làm mọi thứ khá cẩn thận nhưng lại hợp vai trò điều phối, sắp xếp hơn là tự tay làm từng việc nhỏ. Tuy vậy, đường tiến thân thường đòi hỏi nhiều nỗ lực, sức khỏe đôi lúc hay mệt vặt nhưng bạn ít muốn làm phiền ai. Chăm sóc thể lực đều đặn và sẵn sàng xắn tay làm cùng mọi người sẽ giúp vị thế của bạn càng vững chắc."
+  - id: "TV.MENH.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.TAI_NANG.13", "TV.MENH.THIEN_TUONG.TINH_CACH.01", "TV.MENH.THIEN_TUONG.TAI_NANG.09", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04", "TV.MENH.THIEN_TUONG.NGOAI_HINH.01", "TV.MENH.THIEN_TUONG.NGOAI_HINH.02", "TV.MENH.CHI.SUC_KHOE.02", "TV.MENH.CHI.CONG_VIEC.13"]
+    rule_ids: [4463, 4465, 8170, 12267, 19611, 19621, 25668, 11542, 14068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, đứng đắn, trung trực, ăn nói thành thực chắc chắn và thấy chuyện bất công thường không nhịn được. Tính cách bạn vừa cứng cỏi, can đảm vừa có lòng trắc ẩn, sẵn sàng bênh vực những người yếu thế xung quanh. Trong công việc quản lý hay buôn bán, bạn đều có duyên tạo dựng vị thế tốt và tích lũy nguồn thu nhập khá giả. Tuy vậy, chặng đầu thường cần nhiều bền bỉ, sức khỏe đôi lúc dễ mệt vặt và gu hưởng thụ của bạn cũng khá cao. Chú ý giữ gìn thể lực và tiết chế sở thích cá nhân sẽ giúp cuộc sống của bạn êm ấm lâu dài."
+  - id: "TV.MENH.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.PHA_QUAN.TAI_NANG.03", "TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.TU_VI_PHA_QUAN.TINH_CACH.02", "TV.MENH.PHA_QUAN.CONG_VIEC.41", "TV.MENH.PHA_QUAN.NGOAI_HINH.01", "TV.MENH.TU_VI.NGOAI_HINH.01", "TV.MENH.TU_VI.NGOAI_HINH.02", "TV.MENH.PHA_QUAN.CONG_VIEC.11", "TV.MENH.TU_VI.TINH_CACH.04"]
+    rule_ids: [8249, 4488, 4489, 6095, 23305, 4199, 12183, 25625, 14470, 19854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, bản lĩnh, có tài lãnh đạo, tổ chức và rất dám xông pha trong những hoàn cảnh nhiều biến động. Nét mạnh mẽ, quyết đoán giúp bạn hợp với các vị trí điều hành, lực lượng chuyên trách hoặc môi trường đòi hỏi tính kỷ luật cao. Đổi lại, cá tính cứng cỏi đôi lúc trở nên bướng bỉnh, hiếu thắng và dễ phản ứng gắt khi gặp chuyện trái ý. Biết tiết chế sự nóng nảy và lắng nghe góp ý nhiều hơn sẽ giúp bạn biến sức bật mạnh mẽ thành sự nghiệp bền vững."
+  - id: "TV.MENH.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VU_KHUC.CONG_VIEC.06", "TV.MENH.VU_KHUC.CONG_VIEC.08", "TV.MENH.THAM_LANG_VU_KHUC.TIEN_BAC.06", "TV.MENH.THAM_LANG_VU_KHUC.TIEN_BAC.07", "TV.MENH.THAM_LANG_VU_KHUC.TINH_CACH.08", "TV.MENH.VU_KHUC_THAM_LANG.TIEN_BAC.02", "TV.MENH.VU_KHUC_THAM_LANG.TIEN_BAC.03", "TV.MENH.THAM_LANG_VU_KHUC.TIEN_BAC.09", "TV.MENH.THAM_LANG.TIEN_BAC.02", "TV.MENH.VU_KHUC.TINH_CACH.03"]
+    rule_ids: [15357, 15358, 15359, 15360, 22125, 22126, 8047, 8048, 15312, 15313, 8049, 8050, 13783, 13784, 22089, 22090, 17669, 17670, 8011, 14699]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Hành trình của bạn thường vất vả lúc trẻ nhưng càng về sau càng vững, đặc biệt khởi sắc rõ từ ngoài ba mươi tuổi. Bạn có duyên lớn với thương mại, kinh doanh và dễ tạo dựng uy tín, vị thế cao khi bước vào trung niên và hậu vận. Vì trải qua giai đoạn chật vật sớm, bạn rất biết quý trọng tiền bạc và quản lý chi tiêu cực kỳ chặt chẽ. Đôi lúc sự chặt chẽ ấy hơi quá mức khiến người xung quanh cảm thấy bạn khó gần. Giữ sự kiên trì ở chặng đầu và cởi mở hơn khi đã vững vàng sẽ giúp hậu vận thật sự sung túc, an nhàn."
+  - id: "TV.MENH.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH.TINH_CACH.01", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.LIEM_TRINH.NGOAI_HINH.01", "TV.MENH.LIEM_TRINH.NGOAI_HINH.02", "TV.MENH.LIEM_TRINH.TINH_CAM.02", "TV.MENH.LIEM_TRINH.TINH_CAM.04", "TV.MENH.LIEM_TRINH.TINH_CACH.11", "TV.MENH.LIEM_TRINH.TINH_CACH.52"]
+    rule_ids: [17632, 21680, 13838, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 4178, 12236, 13836, 19358, 23342, 23383]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bản chất bạn là người thẳng thắn, trong sạch, có nét thâm trầm ít nói, sức khỏe dồi dào và luôn chủ động trong tình cảm. Tuy vậy, bên trong bạn lại ẩn chứa sự táo bạo, ưa cạnh tranh và đôi lúc có phần đề cao bản thân. Nét cuốn hút tự nhiên cùng tâm lý thích hưởng thụ dễ kéo bạn vào những thú vui tốn kém nếu thiếu điểm dừng. Khi buông thả, bạn cũng dễ vướng vào chuyện tình cảm phức tạp hoặc rắc rối giấy tờ ảnh hưởng đến uy tín. Biết đặt giới hạn cho sở thích cá nhân và giữ sự điềm tĩnh sẽ giúp đường đi của bạn an toàn hơn."
+  - id: "TV.MENH.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.PHA_QUAN.TINH_CACH.01", "TV.MENH.PHA_QUAN.TINH_CACH.02", "TV.MENH.PHA_QUAN.CONG_VIEC.05", "TV.MENH.PHA_QUAN.CONG_VIEC.06", "TV.MENH.PHA_QUAN.CONG_VIEC.07", "TV.MENH.PHA_QUAN.TINH_CACH.11", "TV.MENH.PHA_QUAN.TINH_CACH.12", "TV.MENH.PHA_QUAN.TIEN_BAC.04", "TV.MENH.PHA_QUAN.CONG_VIEC.21", "TV.MENH.PHA_QUAN.CONG_VIEC.29"]
+    rule_ids: [4201, 23318, 8226, 8259, 13051, 19938, 23265, 21837, 23201, 13114]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có óc kinh doanh, đôi tay khéo léo và thường hợp sớm rời xa gia đình để tự lập ở môi trường mới. Bạn biết xoay xở nhiều việc khác nhau nhưng dễ rơi vào cảnh làm dàn trải, chưa đủ sâu để tinh thông một nghề. Tính cách cứng cỏi đôi lúc hóa thành bướng bỉnh, nóng vội và dễ mềm lòng trước những lời khen khéo xung quanh. Do đó, con đường sự nghiệp và tiền bạc thường chật vật nếu bạn thiếu sự tính toán thấu đáo hoặc hay bỏ dở. Tập trung rèn thật giỏi một tay nghề cốt lõi và giữ sự bền bỉ sẽ giúp cuộc sống dần ổn định."
+  - id: "TV.MENH.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_DUONG.TINH_CACH.27", "TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON_THAI_DUONG.TIEN_BAC.02", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THAI_DUONG.TIEN_BAC.22", "TV.MENH.THAI_DUONG.TAI_NANG.07", "TV.MENH.THAI_DUONG.NGOAI_HINH.16", "TV.MENH.CU_MON_THAI_DUONG.TINH_CACH.01", "TV.MENH.CU_MON_THAI_DUONG.TINH_CACH.02", "TV.MENH.CU_MON.TAI_NANG.02"]
+    rule_ids: [7874, 13720, 19276, 24041, 7875, 13721, 9773, 19557, 23724, 8139, 23730, 4144, 8105, 7855, 7856, 4277, 24145, 24146, 24147, 24148, 24149, 9767, 9768, 23735, 23736, 4146]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, nhân hậu, có khả năng phân tích sắc sảo và tài ăn nói thuyết phục, đủ sức gây dựng cuộc sống khá giả. Tuy vậy, tâm trạng bạn đôi lúc hơi trầm lắng và hay hăng hái lúc đầu nhưng lại dễ chán nản, bỏ dở giữa chừng. Lời nói thẳng thắn khi thiếu mềm mỏng cũng dễ kéo theo hiểu lầm hoặc lời qua tiếng lại không đáng có. Bạn nên chú ý chăm sóc sức khỏe tim mạch, hô hấp khi làm việc áp lực và rèn thói quen đi đến cuối mục tiêu. Giữ sự bền bỉ cùng cách giao tiếp chừng mực sẽ giúp danh tiếng và thu nhập của bạn ổn định hơn."
+  - id: "TV.MENH.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAM_LANG.NGOAI_HINH.05", "TV.MENH.THAM_LANG.TAI_NANG.01", "TV.MENH.THAM_LANG.TIEN_BAC.04", "TV.MENH.THAM_LANG.TINH_CACH.25", "TV.MENH.THAM_LANG.TINH_CACH.26", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAM_LANG.NGOAI_HINH.03", "TV.MENH.THAM_LANG.NGOAI_HINH.04", "TV.MENH.THAM_LANG.CONG_VIEC.12"]
+    rule_ids: [12840, 12889, 4226, 8013, 22088, 23460, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 4224, 12252, 12841]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn nhanh nhẹn, tháo vát, có đầu óc tổ chức kinh doanh tốt, thể lực dồi dào và luôn chủ động trong tình cảm. Thời trẻ bạn thường hơi lãng đãng, ham vui, dễ hăng hái lúc đầu rồi chóng chán hoặc hay nói quá thực tế. Nhờ bản chất trung hậu và biết xoay xở, bạn thường đi vào guồng ổn định hơn khi bắt đầu đứng tuổi. Khi đó, sự kiên trì tăng lên giúp bạn có nhiều cơ hội đạt được cuộc sống khá giả và vững vàng. Bớt phô trương và rèn thói quen làm việc đến nơi đến chốn từ sớm sẽ giúp bạn rút ngắn thời gian thử thách."
+  - id: "TV.MENH.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAT_SAT.TIEN_BAC.08", "TV.MENH.THAT_SAT.TINH_CACH.22", "TV.MENH.THAT_SAT.CONG_VIEC.20", "TV.MENH.THAT_SAT.CONG_VIEC.24", "TV.MENH.THAT_SAT.TINH_CACH.19", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAT_SAT.NGOAI_HINH.02", "TV.MENH.THAT_SAT.NGOAI_HINH.03", "TV.MENH.THAT_SAT.TINH_CACH.08"]
+    rule_ids: [15512, 23194, 15513, 23195, 15514, 23196, 14713, 21814, 21815, 21816, 21817, 8194, 8195, 19727, 19728, 19729, 19730, 4308, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 4295, 12296, 13049]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có bản lĩnh mạnh mẽ, sự nhanh nhạy, thể lực dồi dào và luôn giữ thế chủ động trong tình cảm. Nhờ tư duy linh hoạt cùng tinh thần dám làm, bạn có nhiều thuận lợi để đạt vị thế cao, uy tín lớn và cuộc sống khá giả. Bạn cũng rất sắc bén trong việc nắm bắt cơ hội và biến nguồn lực xung quanh thành lợi thế của mình. Tuy nhiên, lòng tự hào cao đôi lúc khiến bạn hơi thích phô trương hoặc tạo áp lực cho người bên cạnh. Giữ sự điềm tĩnh và khiêm nhường sẽ giúp uy tín của bạn bền vững lâu dài."
+  - id: "TV.MENH.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.THIEN_CO.TAI_NANG.04", "TV.MENH.THIEN_CO.TAI_NANG.05", "TV.MENH.THAI_AM.TAI_NANG.03", "TV.MENH.THAI_AM.TIEN_BAC.14", "TV.MENH.THAI_AM.NGOAI_HINH.13", "TV.MENH.THIEN_CO.CONG_VIEC.15", "TV.MENH.THIEN_CO.TINH_CACH.13", "TV.MENH.THAI_AM.CONG_VIEC.05", "TV.MENH.THIEN_CO_THAI_AM.CONG_VIEC.03"]
+    rule_ids: [23622, 23623, 23624, 23625, 23626, 23627, 7919, 23635, 7983, 19469, 22929, 23633, 23922, 24027, 2557]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, khoan hòa, vui vẻ, nhân hậu và sở hữu nhiều tài năng nổi bật cùng tư duy linh hoạt. Nhờ đầu óc nhạy bén và đôi tay khéo léo, bạn rất hợp với thương mại, buôn bán hoặc các nghề thủ công mỹ nghệ tinh xảo. Ngay từ tuổi trẻ, bạn đã sớm có cơ hội khẳng định vị trí và tạo dựng nền tảng tài chính vững vàng. Với tâm tính lành và cách sống chừng mực, bạn có nhiều thuận lợi để hưởng cuộc sống khá giả, êm ấm lâu dài."
+  - id: "TV.MENH.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_DONG.TINH_CACH.11", "TV.MENH.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.MENH.THIEN_DONG.TIEN_BAC.13", "TV.MENH.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.02", "TV.MENH.THIEN_LUONG.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.01"]
+    rule_ids: [23852, 23919, 23932, 23933, 23894, 4387, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 2645, 12228, 2711, 4404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính cách vui vẻ, hiền từ, sống phúc hậu, thích làm việc thiện và sở hữu nền tảng sức khỏe rất dồi dào. Nhờ sự nhanh nhạy, đảm đang cùng khiếu tự nhiên về giảng dạy hay chăm sóc sức khỏe, bạn dễ tạo dựng uy tín tốt. Bạn có khả năng tự tay gây dựng cuộc sống khá giả, sung túc và luôn giữ thế chủ động trong chuyện tình cảm. Dù đôi lúc có chút tự hào về bản thân, sự điềm đạm và lòng nhân hậu vẫn giúp bạn luôn được mọi người quý mến."
+  - id: "TV.MENH.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.TU_VI_THIEN_PHU.CONG_VIEC.02", "TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.TU_VI_THIEN_PHU.TINH_CACH.10", "TV.MENH.TU_VI_THIEN_PHU.BAN_BE.02", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.TU_VI_THIEN_PHU.TINH_CACH.01", "TV.MENH.THIEN_PHU.NGOAI_HINH.02"]
+    rule_ids: [4445, 7951, 9603, 4488, 4489, 6746, 12065, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 875, 12190]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang cốt cách đôn hậu, ngay thẳng, trọng nghĩa khí, có tài lãnh đạo và khả năng gỡ rối những việc khó. Nền tảng sức khỏe của bạn khá dồi dào, chuyện tình cảm giữ được thế chủ động và hợp môi trường ổn định hơn buôn bán mạo hiểm. Xung quanh bạn thường có cả người thân lẫn cộng sự giỏi giang, nhưng hai phía đôi lúc dễ nảy sinh tâm lý không phục nhau. Giữ sự khiêm tốn, tránh tự mãn và khéo léo dung hòa các mối quan hệ sẽ giúp bạn sống sung túc, bình an lâu dài."
+  - id: "TV.MENH.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.NGOAI_HINH.07", "TV.MENH.THIEN_TUONG.TAI_NANG.07", "TV.MENH.VU_KHUC.TINH_CACH.04", "TV.MENH.VU_KHUC.NGOAI_HINH.02", "TV.MENH.VU_KHUC.TIEN_BAC.11", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VU_KHUC.TINH_CAM.01", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04"]
+    rule_ids: [631, 8168, 14700, 4528, 4531, 11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 4532, 12267, 19611]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn đứng đắn, ngay thẳng, ăn nói đoan chính, phong thái ung dung và có lòng nhân từ, hay bênh vực người yếu thế. Nhờ sức khỏe tốt, khả năng giữ tiền sắc bén và sự chủ động trong tình cảm, bạn dễ gây dựng sự nghiệp lớn, sống khá giả. Đổi lại, sâu bên trong bạn đôi lúc vẫn thấy hơi cô đơn, ít bạn bè thật sự thân thiết hoặc có khoảng cách với người thân. Sự tự hào cao cùng gu hưởng thụ mạnh cũng dễ khiến bạn hơi cầu toàn trong các mối quan hệ. Chủ động mở lòng chia sẻ với gia đình sẽ giúp cuộc sống của bạn thêm ấm áp."
+  - id: "TV.MENH.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH.CONG_VIEC.11", "TV.MENH.LIEM_TRINH.CONG_VIEC.01", "TV.MENH.PHA_QUAN.TINH_CACH.01", "TV.MENH.PHA_QUAN.TINH_CACH.02", "TV.MENH.PHA_QUAN.CONG_VIEC.05", "TV.MENH.PHA_QUAN.CONG_VIEC.06", "TV.MENH.PHA_QUAN.CONG_VIEC.07", "TV.MENH.PHA_QUAN.TIEN_BAC.04", "TV.MENH.PHA_QUAN.CONG_VIEC.21"]
+    rule_ids: [17632, 21680, 21303, 21304, 4181, 4201, 23318, 8226, 8259, 13051, 21837, 23201]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có đầu óc thực tế, đôi tay khéo léo, hợp với nghề kỹ thuật hoặc các công việc thiên về bảo vệ, kiểm soát kỷ luật. Bạn thường phải sớm tự lập, rời xa gia đình tìm hướng đi riêng và dễ trải qua nhiều lần đổi việc trước khi ổn định. Tính khí nóng nảy, bướng bỉnh, thích đua chen cùng xu hướng ham vui đôi lúc khiến bạn khó giữ các mối quan hệ bền lâu. Vì làm nhiều việc cùng lúc mà chưa thật sâu, chuyện tiền bạc thời gian đầu thường khá chật vật. Học cách kìm nóng giận, sống chân thành và rèn vững một tay nghề sẽ giúp cuộc sống dần khởi sắc."
+  - id: "TV.MENH.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM.PHUC_DUC.09", "TV.MENH.THAI_AM.PHUC_DUC.10", "TV.MENH.THAI_AM.TAI_NANG.02", "TV.MENH.THAI_AM.TINH_CACH.08", "TV.MENH.THAI_AM.TIEN_BAC.13", "TV.MENH.THAI_AM.NGOAI_HINH.12", "TV.MENH.THAI_AM.CONG_VIEC.04", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THAI_AM.NGOAI_HINH.04"]
+    rule_ids: [17092, 17227, 22067, 22068, 22069, 7982, 12799, 19468, 22928, 24026, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 4253]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, khoan hòa, nhân hậu, yêu thích văn chương nghệ thuật và sở hữu nền tảng sức khỏe cùng tinh thần rất vững. Ngay từ tuổi trẻ, bạn đã sớm có cơ hội khẳng định vị trí, hướng tới cuộc sống khá giả, nhàn nhã và nhiều niềm vui. Trong chuyện tình cảm, bạn luôn giữ được sự chủ động và hiếm khi để người khác lấn át mình. Tuy vậy, bạn lại có thiên hướng thích sự thoải mái, dễ ngại những công việc quá gian khổ đòi hỏi sức bền kéo dài. Rèn thêm chút kiên trì trước áp lực sẽ giúp thành quả của bạn càng vững chắc hơn."
+  - id: "TV.MENH.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_LUONG.TAI_NANG.03", "TV.MENH.THIEN_LUONG.NGOAI_HINH.03", "TV.MENH.THAI_DUONG.NGOAI_HINH.16", "TV.MENH.THAI_DUONG.NGOAI_HINH.03", "TV.MENH.THAI_DUONG.CONG_VIEC.05", "TV.MENH.THIEN_LUONG.SUC_KHOE.05", "TV.MENH.THAI_DUONG.TINH_CACH.25", "TV.MENH.THIEN_LUONG.TINH_CACH.07", "TV.MENH.THIEN_LUONG_THAI_DUONG.CONG_VIEC.01", "TV.MENH.THAI_DUONG_THIEN_LUONG.CONG_VIEC.01"]
+    rule_ids: [4409, 4411, 24145, 24146, 24147, 24148, 24149, 7879, 13722, 23949, 25635, 25680, 4412, 25602]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bề ngoài bạn mang nét đôn hậu, tâm chất ngay thẳng chân thực và có sức bền tuổi thọ khá tốt. Tuy nhiên, đường sự nghiệp đôi lúc rơi vào cảnh có danh tiếng bên ngoài nhưng giá trị thực tế thu về chưa thật sự tương xứng. Bạn dễ hăng hái lúc mới bắt đầu rồi nhanh chán nản, hay đổi nghề hoặc cảm thấy bỏ nhiều công sức mà kết quả chậm. Rời xa môi trường cũ để lập nghiệp phương xa và rèn tính bền bỉ sẽ giúp bạn cải thiện rõ rệt tình thế. Sống thực tế, tiết chế chi tiêu và giữ lòng điềm tĩnh sẽ giúp cuộc sống dần vững vàng hơn."
+  - id: "TV.MENH.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TINH_CACH.34", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.CU_MON_THIEN_CO.TINH_CACH.09", "TV.MENH.THIEN_CO_CU_MON.CONG_VIEC.01", "TV.MENH.CU_MON_THIEN_CO.CONG_VIEC.15", "TV.MENH.CU_MON_THIEN_CO.TIEN_BAC.08", "TV.MENH.CU_MON_THIEN_CO.TINH_CACH.17", "TV.MENH.THIEN_CO.TAI_NANG.02"]
+    rule_ids: [9773, 19557, 23724, 23851, 25584, 4144, 8105, 23622, 23623, 23624, 23625, 23626, 23627, 10714, 10716, 13708, 13709, 23805, 23806, 25665, 25664, 23786, 23787, 7918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, nhanh nhạy, mưu trí, đảm đang và có khả năng xoay chuyển tình huống rất linh hoạt trong công việc. Tâm tính bạn vốn nhân hậu, thích giúp người và có nhiều thuận lợi để đạt vị trí tốt trong môi trường quản lý. Tuy nhiên, bạn thường hợp rời xa nền tảng cũ để tự lập ở nơi khác thì sự nghiệp và tiền bạc mới bật lên rõ. Mặt cần giữ là thói quen chi tiêu rộng tay, dễ ham vui và lời nói sắc bén đôi lúc kéo theo hiểu lầm, lời qua tiếng lại. Biết kiểm soát chi tiêu và tiết chế ngôn từ sẽ giúp bạn giữ trọn uy tín lẫn thành quả."
+  - id: "TV.MENH.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_DONG.BAN_BE.01", "TV.MENH.THIEN_DONG.TAI_NANG.07", "TV.MENH.THIEN_DONG.TINH_CACH.15", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_DONG.NGOAI_HINH.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.02", "TV.MENH.THIEN_DONG.TINH_CACH.08", "TV.MENH.THIEN_DONG.TINH_CACH.10", "TV.MENH.THIEN_DONG.TINH_CACH.12"]
+    rule_ids: [2649, 4384, 25700, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 2645, 12228, 19321, 21509, 23891]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bản chất bạn vốn ôn hòa, khiêm tốn, có nền thể lực tốt và luôn giữ sự chủ động trong chuyện tình cảm. Tuy vậy, bạn lại hay thay đổi tâm trạng, thiếu lập trường cố định nên dễ đổi công việc, chỗ ở hoặc bỏ dở kế hoạch. Cách nói chuyện đôi lúc thiếu cẩn trọng dễ kéo theo hiểu lầm, lời qua tiếng lại và tạo cảm giác chán nản, muốn buông xuôi. Bạn cũng có xu hướng hơi trông chờ vào người khác khi gặp việc khó, khiến hành trình tự lập mất nhiều thời gian hơn. Rèn tính kiên nhẫn, giữ lời nói chừng mực và tự quyết từng việc nhỏ sẽ giúp cuộc sống dần ổn định."
+  - id: "TV.MENH.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.THIEN_PHU.SUC_KHOE.01", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02", "TV.MENH.THIEN_PHU.CONG_VIEC.07"]
+    rule_ids: [4445, 7951, 12764, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 12190, 4448, 19427, 12765]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính cách khoan hòa, nhân hậu, ngay thẳng, ưa làm việc thiện và biết cách suy tính gỡ rối việc khó. Với sức khỏe dồi dào, tinh thần kiên quyết và sự chủ động trong tình cảm, bạn rất thuận trong việc tích lũy tài sản, nhà đất. Trong công việc, bạn làm mọi thứ khá cẩn thận nhưng thường hợp vai trò điều phối hơn là tự tay làm từng việc nhỏ. Bề ngoài bạn tỏ ra khiêm nhường nhưng bên trong vẫn có chủ kiến riêng và nét phong lưu khá rõ. Sẵn sàng xắn tay làm cùng mọi người khi cần sẽ giúp uy tín và thành quả của bạn càng bền vững."
+  - id: "TV.MENH.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.TINH_CACH.10", "TV.MENH.THIEN_TUONG.TAI_NANG.10", "TV.MENH.THIEN_TUONG.NGOAI_HINH.04", "TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04", "TV.MENH.THIEN_TUONG.NGOAI_HINH.01", "TV.MENH.THIEN_TUONG.NGOAI_HINH.02"]
+    rule_ids: [4464, 8171, 25669, 11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 12267, 19611, 19621, 25668]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bản chất bạn đứng đắn, trung trực, ăn nói chắc chắn, giàu lòng trắc ẩn và có nền tảng sức khỏe rất ổn định. Trong chuyện tình cảm, bạn luôn giữ được sự chủ động và hiếm khi để người khác lấn át mình. Tuy vậy, bạn đôi lúc dễ sa vào sở thích vui chơi nhất thời, thiếu tính toán đường dài nên cảm thấy cuộc sống chưa thật như ý. Dù hay gặp vài đoạn không trọn vẹn, bạn vẫn giữ được mức sống đủ đầy và êm ấm về lâu dài. Tập lập kế hoạch rõ ràng và bớt nóng vội sẽ giúp bạn biến nền tảng tốt thành thành quả vững chắc."
+  - id: "TV.MENH.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAM_LANG.CONG_VIEC.29", "TV.MENH.THAM_LANG.CONG_VIEC.28", "TV.MENH.THAM_LANG.TINH_CACH.41", "TV.MENH.THAM_LANG.PHUC_DUC.02", "TV.MENH.THAM_LANG.PHUC_DUC.03", "TV.MENH.THAM_LANG.TINH_CACH.01", "TV.MENH.THAM_LANG.TINH_CACH.02", "TV.MENH.THAM_LANG.TINH_CACH.03", "TV.MENH.THAM_LANG.TINH_CACH.04", "TV.MENH.THAM_LANG.CONG_VIEC.02"]
+    rule_ids: [8021, 8022, 19532, 19533, 19534, 19535, 23493, 23494, 23495, 23496, 8095, 8096, 23534, 23533, 4228, 8042, 10769, 25652, 4231]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có óc kinh doanh thực tế và hợp với các ngành kỹ nghệ, thương mại hay thủ công tinh xảo. Tuy vậy, nội tâm bạn dễ dao động giữa mong muốn hưởng thụ và cảm giác chán nản, muốn lùi khỏi chuyện ồn ào bên ngoài. Nếu thiếu kiên định, hay nói quá thực tế hoặc theo đuổi thú vui nhất thời, đường tài chính và sự nghiệp sẽ khá chật vật. Điều đáng chú ý là bạn lại có duyên đặc biệt với đời sống tinh thần, đạo lý và sự tĩnh lặng bên trong. Giữ kỷ luật bản thân, làm việc thực chất và nuôi dưỡng sự an tĩnh sẽ giúp bạn đứng vững hơn nhiều."
+  - id: "TV.MENH.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VU_KHUC.TAI_NANG.03", "TV.MENH.VU_KHUC.PHUC_DUC.05", "TV.MENH.THAT_SAT.TINH_CACH.05", "TV.MENH.THAT_SAT.TINH_CACH.06", "TV.MENH.THAT_SAT.CONG_VIEC.10", "TV.MENH.THAT_SAT.CONG_VIEC.11", "TV.MENH.THAT_SAT.DI_XA.01", "TV.MENH.THAT_SAT.CONG_VIEC.18", "TV.MENH.VU_KHUC.NGOAI_HINH.02", "TV.MENH.VU_KHUC.TIEN_BAC.11"]
+    rule_ids: [4529, 4534, 4298, 25683, 8225, 13050, 12290, 23200, 4528, 4531]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, thẳng thắn, có chí lớn, nhạy bén với kinh doanh và sở hữu nền tảng khá vững về tiền bạc. Tuy nhiên, bạn thường phải sớm rời xa gia đình lập nghiệp nơi khác và dễ biết nhiều nghề nhưng chưa thật sự tinh thông sâu. Tính cách mạnh mẽ, hiếu thắng đôi lúc trở nên nóng nảy, liều lĩnh hoặc tâm trạng hay thay đổi thất thường, trầm ngâm khó đoán. Rèn sự điềm tĩnh, tránh hành động vội vàng và đào sâu một chuyên môn sẽ giúp bạn giữ thành quả bền vững hơn."
+  - id: "TV.MENH.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TAI_NANG.04", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.CU_MON.CONG_VIEC.18", "TV.MENH.CU_MON.TINH_CACH.43", "TV.MENH.CU_MON.TINH_CACH.41", "TV.MENH.CU_MON.TINH_CACH.04", "TV.MENH.CU_MON.NGOAI_HINH.06", "TV.MENH.CU_MON.TINH_CACH.42", "TV.MENH.CHI.TINH_CACH.13"]
+    rule_ids: [9773, 19557, 23724, 4152, 8117, 4144, 8105, 21281, 21282, 8131, 8132, 23829, 23837, 23830, 23838, 12255, 25662, 25663, 11251, 11252]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có xu hướng hay đa nghi, nói nhiều và dễ vướng vào hiểu lầm, lời qua tiếng lại vì cách diễn đạt thiếu khéo léo. Điều này đôi lúc khiến bạn ngại giao thiệp rộng, ít bạn bè thân và hay có cảm giác bị hoàn cảnh bó buộc. Nếu để cảm xúc tiêu cực dẫn dắt hoặc làm việc thiếu nhất quán, cuộc sống dễ thêm phần vất vả và áp lực. Rèn cách nói chuyện chân thành, chừng mực và kiên trì theo đuổi một hướng đi rõ ràng sẽ giúp bạn tháo gỡ nhiều cản trở."
+  - id: "TV.MENH.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.THIEN_PHU.TIEN_BAC.09", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.LIEM_TRINH.NGOAI_HINH.01", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02", "TV.MENH.LIEM_TRINH.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.CONG_VIEC.07"]
+    rule_ids: [4445, 7951, 17632, 21680, 21891, 11251, 11252, 4178, 12190, 4448, 19427, 12236, 12765]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng rất thuận để tích lũy tiền bạc, nhà đất và đặc biệt hợp với con đường kinh doanh, buôn bán thực tế. Tính cách bạn kết hợp giữa sự khoan hòa, ngay thẳng, biết tính toán với nét táo bạo, thích cạnh tranh và gu hưởng thụ mạnh. Trong công việc, bạn làm mọi thứ khá cẩn thận nhưng thường hợp vai trò điều phối hơn là tự tay làm từng việc nhỏ. Mặt cần lưu ý là dễ rơi vào cảnh thu nhập khá nhưng danh tiếng chưa thật sự tương xứng, hoặc đôi lúc thấy bị gò bó. Tiết chế chi tiêu cho thú vui cá nhân và chú trọng giá trị thực chất sẽ giúp vị thế của bạn ngày càng vững chắc."
+  - id: "TV.MENH.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.PHA_QUAN.CONG_VIEC.25", "TV.MENH.PHA_QUAN.TINH_CACH.36", "TV.MENH.PHA_QUAN.TIEN_BAC.01", "TV.MENH.PHA_QUAN.TAI_NANG.04", "TV.MENH.PHA_QUAN.TINH_CACH.04", "TV.MENH.PHA_QUAN.TINH_CACH.11", "TV.MENH.PHA_QUAN.TINH_CACH.12", "TV.MENH.PHA_QUAN.CONG_VIEC.41", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.PHA_QUAN.NGOAI_HINH.01"]
+    rule_ids: [652, 23280, 23281, 4203, 8250, 8252, 19938, 23265, 23305, 11251, 11252, 4199]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, can đảm, suy tính sâu và thường hợp với những môi trường nhiều biến động, thử thách. Bạn dễ phải rời xa nền tảng cũ của gia đình để tự lập phương xa thì mới tạo dựng được sự nghiệp riêng. Dù có khả năng kiếm tiền và đạt vị thế khá, đường đời vẫn hay gặp bước thăng trầm, được rồi lại hao nếu thiếu thận trọng. Tính cách cứng cỏi cùng thói quen mềm lòng trước lời khen khéo đôi lúc khiến bạn chọn nhầm người đồng hành. Giữ sự công tâm, tỉnh táo và biết tích lũy phòng xa sẽ giúp thành quả của bạn bền vững hơn nhiều."
+  - id: "TV.MENH.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM.PHUC_DUC.10", "TV.MENH.THAI_AM.TAI_NANG.02", "TV.MENH.THAI_AM.TINH_CACH.08", "TV.MENH.THAI_AM.TIEN_BAC.13", "TV.MENH.THAI_AM.NGOAI_HINH.12", "TV.MENH.THAI_AM.CONG_VIEC.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THAI_AM.NGOAI_HINH.04", "TV.MENH.THAI_AM.NGOAI_HINH.08", "TV.MENH.CHI.SUC_KHOE.02"]
+    rule_ids: [22067, 22068, 22069, 7982, 12799, 19468, 22928, 24026, 11251, 11252, 4253, 12215, 11542]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, hiếu hòa, nhân hậu, yêu thích văn chương nghệ thuật và sớm có cơ hội khẳng định vị trí. Nền tảng của bạn rất thuận để hướng tới cuộc sống khá giả, nhàn nhã và nhiều niềm vui về lâu dài. Tuy nhiên, bạn lại thích sự thoải mái, dễ ngại những công việc quá gian khổ và sức khỏe đôi lúc hay mệt vặt. Nhờ tính cách mềm dẻo, không muốn làm phiền ai, bạn thường giữ được các mối quan hệ khá êm ấm. Chú ý chăm sóc thể lực và rèn thêm chút sức bền sẽ giúp thành quả của bạn càng vững chắc."
+  - id: "TV.MENH.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_DUONG.TIEN_BAC.22", "TV.MENH.THAI_DUONG.NGOAI_HINH.16", "TV.MENH.THAI_DUONG.NGOAI_HINH.03", "TV.MENH.THAI_DUONG.CONG_VIEC.05", "TV.MENH.THAI_DUONG.TINH_CACH.25", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THAI_DUONG.NGOAI_HINH.01", "TV.MENH.THAI_DUONG.TAI_NANG.05", "TV.MENH.THAI_DUONG.TAI_NANG.06", "TV.MENH.CHI.SUC_KHOE.02"]
+    rule_ids: [7855, 7856, 24145, 24146, 24147, 24148, 24149, 7879, 13722, 25635, 11251, 11252, 4275, 19248, 25634, 11542]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bản chất bạn thông minh, nhân hậu, ngay thẳng chân thực và nhìn chung vẫn giữ được cuộc sống đủ đầy, no ấm. Tuy vậy, vẻ ngoài bạn hay mang nét trầm tư, đôi lúc hơi cả tin và dễ cảm thấy bị hoàn cảnh bó buộc. Trong công việc, bạn thường hăng hái lúc mới bắt đầu nhưng dễ chán nản khi gặp cảnh bỏ nhiều công sức mà kết quả chậm. Sức khỏe đôi lúc hay mệt vặt nhưng tính bạn mềm dẻo, ít muốn làm phiền người xung quanh. Mạnh dạn bước ra môi trường mới và giữ sự bền bỉ sẽ giúp bạn mở ra nhiều cơ hội tốt hơn."
+  - id: "TV.MENH.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAM_LANG.TIEN_BAC.03", "TV.MENH.THAM_LANG.TINH_CACH.25", "TV.MENH.THAM_LANG.TINH_CACH.26", "TV.MENH.THAM_LANG.TINH_CACH.43", "TV.MENH.THAM_LANG.TINH_CACH.45", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THAM_LANG.NGOAI_HINH.03", "TV.MENH.THAM_LANG.NGOAI_HINH.04", "TV.MENH.THAM_LANG.CONG_VIEC.12", "TV.MENH.THAM_LANG.TINH_CACH.32"]
+    rule_ids: [8012, 22088, 23460, 8051, 23515, 11251, 11252, 4224, 12252, 12841, 23465]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng rất tốt để gây dựng cuộc sống khá giả và vững vàng, nhưng thành quả rõ rệt thường đến từ ngoài ba mươi tuổi. Thời trẻ bạn có phần lãng đãng, ham vui, dễ nói nhiều hơn làm hoặc hay phóng đại khả năng thực tế khi giao tiếp. Khi bước vào giai đoạn chín chắn hơn, sự kiên trì và bản lĩnh giúp bạn vượt qua cảm giác gò bó ban đầu để bứt phá. Sống chân thành, bớt phô trương và kiên nhẫn tích lũy từ sớm sẽ giúp đường đi của bạn càng thêm thuận lợi."
+  - id: "TV.MENH.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAT_SAT.TINH_CACH.05", "TV.MENH.THAT_SAT.TINH_CACH.06", "TV.MENH.THAT_SAT.CONG_VIEC.10", "TV.MENH.THAT_SAT.CONG_VIEC.11", "TV.MENH.THAT_SAT.DI_XA.01", "TV.MENH.THAT_SAT.CONG_VIEC.18", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THAT_SAT.NGOAI_HINH.02", "TV.MENH.THAT_SAT.NGOAI_HINH.03", "TV.MENH.THAT_SAT.TINH_CACH.08"]
+    rule_ids: [4298, 25683, 8225, 13050, 12290, 23200, 11251, 11252, 4295, 12296, 13049]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn nhanh nhạy, độc lập, biết xoay xở nhiều việc nhưng thường phải sớm rời xa gia đình để lập nghiệp ở nơi khác. Vì làm nhiều thứ cùng lúc, bạn dễ rơi vào cảnh biết nhiều nghề mà chưa thật sự tinh thông sâu một mảng. Nội tâm bạn đôi lúc khá thất thường, khi trầm ngâm ít nói, lúc lại nóng nảy nên dễ gặp va chạm không đáng có. Cảm giác bị hoàn cảnh bó buộc cũng dễ đẩy bạn đến những quyết định vội vàng nếu thiếu tỉnh táo. Chọn một nghề cốt lõi để rèn thật vững và tập kìm nóng giận sẽ giúp cuộc sống dần ổn định hơn."
+  - id: "TV.MENH.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_CO_THIEN_LUONG.TAI_NANG.03", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.12", "TV.MENH.THIEN_CO.TINH_CACH.16", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.03", "TV.MENH.THIEN_CO.TAI_NANG.12", "TV.MENH.THIEN_CO.TINH_CACH.21", "TV.MENH.THIEN_CO_THIEN_LUONG.TAI_NANG.04", "TV.MENH.THIEN_CO_THIEN_LUONG.CONG_VIEC.05", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.10", "TV.MENH.THIEN_CO.TAI_NANG.02"]
+    rule_ids: [7944, 23662, 7945, 21856, 23695, 23696, 7933, 7934, 23650, 4332, 23622, 23623, 23624, 23625, 23626, 23627, 23654, 23663, 13710, 13711, 20676, 20677, 7918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, học rộng, có năng khiếu chữ nghĩa sắc sảo cùng tư duy chiến lược và khả năng ứng biến rất linh hoạt. Tâm tính bạn nhân hậu, phúc hậu, có lòng từ thiện và thường sở hữu một chuyên môn giỏi để tự lập vững vàng. Nhờ vừa có tài vừa có đức, bạn có nhiều thuận lợi để gây dựng cuộc sống khá giả, êm ấm và được kính trọng. Dù đôi lúc suy nghĩ sâu xa quá mức hoặc gặp vài giai đoạn thử thách, sự điềm đạm luôn giúp bạn vượt qua nhẹ nhàng."
+  - id: "TV.MENH.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_DONG.BAN_BE.01", "TV.MENH.THIEN_DONG.TAI_NANG.07", "TV.MENH.THIEN_DONG.TINH_CACH.15", "TV.MENH.THIEN_DONG.TINH_CACH.16", "TV.MENH.THIEN_DONG.TINH_CACH.17", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.THIEN_DONG.NGOAI_HINH.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.02", "TV.MENH.THIEN_DONG.TINH_CACH.08", "TV.MENH.THIEN_DONG.TINH_CACH.10"]
+    rule_ids: [2649, 4384, 25700, 13812, 23917, 11251, 11252, 2645, 12228, 19321, 21509]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bản chất bạn vốn hiền hòa, khiêm tốn, có lòng thiện lành và vẫn giữ được nét tinh tế trong chuyện chữ nghĩa. Tuy vậy, bạn lại hay thay đổi tâm trạng, thiếu lập trường cố định nên dễ đổi công việc, chỗ ở hoặc bỏ dở kế hoạch. Cách nói chuyện đôi lúc thiếu cẩn trọng dễ kéo theo hiểu lầm, lời qua tiếng lại và tạo cảm giác muốn buông xuôi. Bạn cũng có xu hướng hơi trông chờ vào người khác khi gặp việc khó, khiến hành trình tự lập mất nhiều thời gian hơn. Rèn tính kiên nhẫn, giữ lời nói chừng mực và tự quyết từng việc nhỏ sẽ giúp cuộc sống dần vào guồng ổn định."
+  - id: "TV.MENH.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.CONG_VIEC.09", "TV.MENH.TU_VI.CONG_VIEC.18", "TV.MENH.THIEN_TUONG.TAI_NANG.08", "TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.TU_VI_THIEN_TUONG.CONG_VIEC.01", "TV.MENH.TU_VI.NGOAI_HINH.01", "TV.MENH.TU_VI.NGOAI_HINH.02", "TV.MENH.THIEN_TUONG.TINH_CACH.03"]
+    rule_ids: [17708, 19638, 17709, 19639, 16357, 16358, 8169, 4488, 4489, 11251, 11252, 4492, 12183, 25625, 12267]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, đôn hậu, đứng đắn, giàu lòng nhân từ và có phong thái uy nghiêm nên rất dễ tạo được sự tin cậy. Nhờ tài lãnh đạo, tổ chức cùng tư duy mưu lược, bạn có nhiều thuận lợi phát triển sự nghiệp và tích lũy khá giả. Dù đôi lúc gặp cảm giác bị hoàn cảnh gò bó, bản lĩnh của bạn vẫn đủ sức xoay chuyển tình thế theo hướng tích cực. Điểm cần để ý là gu hưởng thụ khá cao và đôi khi thu nhập tốt nhưng danh tiếng lại lên chậm hơn kỳ vọng. Giữ sự khiêm nhường và theo đuổi giá trị thực chất sẽ giúp cả tài chính lẫn uy tín cùng vững mạnh."
+  - id: "TV.MENH.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VU_KHUC.CONG_VIEC.06", "TV.MENH.VU_KHUC.CONG_VIEC.07", "TV.MENH.VU_KHUC.TINH_CACH.03", "TV.MENH.VU_KHUC.NGOAI_HINH.02", "TV.MENH.VU_KHUC.TIEN_BAC.11", "TV.MENH.VU_KHUC.TINH_CACH.15", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.VU_KHUC.TINH_CAM.01", "TV.MENH.VU_KHUC.TINH_CACH.08", "TV.MENH.VU_KHUC.TINH_CACH.09"]
+    rule_ids: [15357, 15358, 15359, 15360, 22123, 22124, 14699, 4528, 4531, 8052, 11251, 11252, 4532, 17605, 19286]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn cương trực, ngay thẳng, quyết đoán, có đại lượng và năng lực rất mạnh trong việc kiếm tiền cũng như dựng sự nghiệp lớn. Đây là nền tảng rất thuận để tạo uy tín lẫy lừng và cuộc sống khá giả, đặc biệt khởi sắc mạnh từ ngoài ba mươi tuổi. Dù đôi lúc gặp cảm giác hoàn cảnh hơi gò bó lúc đầu, sự kiên cường giúp bạn tự mở lối đi riêng vững vàng. Đổi lại, sâu bên trong bạn dễ có cảm giác hơi cô đơn, ít bạn bè thật sự thân thiết hoặc xa cách người thân. Chủ động mở lòng chia sẻ với gia đình sẽ giúp bạn vừa giữ sự nghiệp vững vừa thấy ấm áp hơn."
+  - id: "TV.MENH.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.CU_MON.CONG_VIEC.20", "TV.MENH.CU_MON.TAI_NANG.02", "TV.MENH.CU_MON.TAI_NANG.03", "TV.MENH.CU_MON.CONG_VIEC.03", "TV.MENH.CU_MON.NGOAI_HINH.05", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.CU_MON.TINH_CACH.06", "TV.MENH.CU_MON.TINH_CACH.37"]
+    rule_ids: [9773, 19557, 23724, 4144, 8105, 3028, 4146, 8108, 4154, 25661, 11534, 11538, 12919, 25486]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, nhân hậu, có khả năng phân tích tinh vi và nổi bật nhất là tài ăn nói sắc sảo, thuyết phục. Với tinh thần can trường cùng sức khỏe dồi dào, bạn có nhiều thuận lợi để gây dựng sự nghiệp vững vàng và cuộc sống khá giả. Tuy nhiên, lòng tự hào đôi lúc hơi cao cùng lối nói thẳng thắn dễ kéo theo hiểu lầm, lời qua tiếng lại không đáng có. Giữ sự khiêm nhường và chọn cách diễn đạt mềm mỏng sẽ giúp tài ăn nói của bạn mang lại uy tín thật bền lâu."
+  - id: "TV.MENH.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH_THAM_LANG.TINH_CACH.05", "TV.MENH.THAM_LANG.NGOAI_HINH.08", "TV.MENH.THAM_LANG.TINH_CACH.38", "TV.MENH.THAM_LANG.TINH_CACH.39", "TV.MENH.LIEM_TRINH.GIA_DINH.02", "TV.MENH.THAM_LANG.TINH_CAM.05", "TV.MENH.LIEM_TRINH.CONG_VIEC.01", "TV.MENH.THAM_LANG.TINH_CACH.01", "TV.MENH.THAM_LANG.TINH_CACH.02"]
+    rule_ids: [17632, 21680, 23166, 23167, 606, 8043, 8044, 23541, 23542, 13844, 13845, 21391, 21392, 4181, 4228, 8042]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có óc kinh doanh, đôi tay khéo léo, hợp với nghề thủ công kỹ thuật hoặc buôn bán và thường phải tự lập sớm xa nhà. Tuy vậy, bạn lại dễ nóng nảy, bướng bỉnh, thích đua chen và thiếu kiên định khi theo đuổi những mục tiêu dài hạn. Tâm lý ham vui, thích hưởng thụ cùng sức hút tình cảm dễ khiến bạn tiêu hao năng lượng, tiền bạc vào chuyện không đáng. Nếu sống buông thả hoặc thiếu chân thực, bạn dễ gặp cảnh chật vật và áp lực về giấy tờ, quy định pháp lý. Giữ kỷ luật cá nhân, sống thẳng thắn và tập trung rèn một tay nghề cụ thể sẽ giúp cuộc sống bình an hơn."
+  - id: "TV.MENH.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_AM.CONG_VIEC.13", "TV.MENH.THAI_AM.PHUC_DUC.09", "TV.MENH.THAI_AM.TIEN_BAC.29", "TV.MENH.THAI_AM.PHUC_DUC.10", "TV.MENH.THAI_AM.TAI_NANG.02", "TV.MENH.THAI_AM.TINH_CACH.08", "TV.MENH.THAI_AM.TIEN_BAC.13", "TV.MENH.THAI_AM.NGOAI_HINH.12", "TV.MENH.THAI_AM.CONG_VIEC.04", "TV.MENH.THAI_AM.TIEN_BAC.26"]
+    rule_ids: [8001, 24289, 17092, 17227, 16361, 22067, 22068, 22069, 7982, 12799, 19468, 22928, 24026, 9780]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, khoan hòa, nhân hậu, yêu thích văn chương nghệ thuật và sở hữu một nền tảng rất sáng đẹp. Ngay từ tuổi trẻ, bạn đã sớm có cơ hội khẳng định vị trí, nắm giữ quyền điều hành và được nhiều người nể trọng. Đường tài chính lẫn cuộc sống của bạn nhìn chung khá suôn sẻ, sung túc, nhàn nhã và nhiều niềm vui. Điểm cần lưu ý là thiên hướng thích sự thoải mái khiến bạn dễ ngại những công việc quá gian khổ kéo dài. Rèn thêm chút sức bền trước áp lực sẽ giúp thành quả tốt đẹp của bạn càng vững chắc lâu dài."
+  - id: "TV.MENH.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THAI_DUONG.TAI_NANG.08", "TV.MENH.THAI_DUONG.NGOAI_HINH.16", "TV.MENH.THAI_DUONG.NGOAI_HINH.03", "TV.MENH.THAI_DUONG.CONG_VIEC.05", "TV.MENH.THAI_DUONG.TINH_CACH.25", "TV.MENH.THAI_DUONG.TINH_CACH.28", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAI_DUONG.NGOAI_HINH.01", "TV.MENH.THAI_DUONG.TAI_NANG.05", "TV.MENH.THAI_DUONG.TAI_NANG.06"]
+    rule_ids: [7853, 7854, 24145, 24146, 24147, 24148, 24149, 7879, 13722, 25635, 24167, 11534, 11538, 4275, 19248, 25634]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tâm tính cao khiết, ngay thẳng, nhân hậu, trọng đạo lý và thường yêu thích văn chương, triết lý sâu sắc. Bề ngoài bạn hay mang nét trầm tư, đôi lúc hơi cả tin hoặc có chút tự hào ngầm nhưng nền thể lực khá tốt. Trong công việc, bạn dễ gặp cảnh bỏ nhiều công sức mà kết quả chậm, lại hay hăng hái lúc đầu rồi chóng nản về sau. Mạnh dạn bước ra môi trường mới và giữ sự bền bỉ đến cùng sẽ giúp bạn dần khai mở được nhiều cơ hội thuận lợi hơn."
+  - id: "TV.MENH.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_CO.NGOAI_HINH.02", "TV.MENH.THIEN_CO.TAI_NANG.11", "TV.MENH.THIEN_CO.TAI_NANG.08", "TV.MENH.THIEN_CO.TAI_NANG.09", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_CO.TAI_NANG.01", "TV.MENH.THIEN_CO.CONG_VIEC.01", "TV.MENH.THIEN_CO.SUC_KHOE.03", "TV.MENH.THIEN_CO.TINH_CACH.15"]
+    rule_ids: [4319, 4330, 7929, 2558, 11534, 11538, 2549, 4329, 19176, 25629]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có đôi tay rất khéo léo, óc kinh doanh thực tế và đặc biệt hợp với các nghề kỹ thuật, máy móc hoặc thủ công. Bản chất bạn vẫn có nét thiện lương, thích sự yên tĩnh và sở hữu nền tảng sức khỏe khá dồi dào. Tuy vậy, bạn thường phải xoay xở ngược xuôi mới ổn định, đôi lúc dễ suy tính quá đà hoặc để lòng tự hào chi phối. Dù đường đi có phần vất vả, bạn vẫn giữ được cuộc sống đủ đầy nếu sống chân thành và tập trung vào tay nghề chuyên môn."
+  - id: "TV.MENH.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_DONG.CONG_VIEC.07", "TV.MENH.THIEN_DONG.NGOAI_HINH.04", "TV.MENH.THIEN_DONG.TAI_NANG.06", "TV.MENH.THIEN_DONG.TIEN_BAC.01", "TV.MENH.THIEN_DONG.CONG_VIEC.06", "TV.MENH.THIEN_DONG.TINH_CACH.15", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.02", "TV.MENH.THIEN_DONG.TINH_CACH.08"]
+    rule_ids: [2647, 4380, 4381, 4385, 21322, 25700, 11534, 11538, 2645, 12228, 19321]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sống ôn hòa, khiêm tốn, nhân hậu, hay làm việc thiện nên thường được người tốt giúp đỡ và tự gây dựng được sự nghiệp. Nền tảng thể lực của bạn khá dồi dào, có năng khiếu chữ nghĩa và nhiều thuận lợi để hướng tới cuộc sống khá giả. Tuy vậy, bạn lại thích đi đây đó, hay đổi chỗ làm, chỗ ở và dễ hành động theo cảm xúc hơn lý trí. Đôi lúc sự tự hào và tính khí thay đổi nhanh cũng khiến bạn khó giữ tiền bạc thật bền lâu. Tập giữ lập trường ổn định hơn sẽ giúp cuộc sống của bạn trọn vẹn và vững vàng hơn."
+  - id: "TV.MENH.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_LUONG.TINH_CAM.06", "TV.MENH.THIEN_LUONG.TAI_NANG.03", "TV.MENH.THIEN_LUONG.NGOAI_HINH.03", "TV.MENH.THIEN_LUONG.SUC_KHOE.05", "TV.MENH.THIEN_LUONG.TINH_CACH.07", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.SUC_KHOE.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.01", "TV.MENH.THIEN_LUONG.NGOAI_HINH.02", "TV.MENH.THIEN_LUONG.TINH_CACH.01"]
+    rule_ids: [641, 4409, 4411, 23949, 25680, 11534, 11538, 2711, 4404, 12280, 4406]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bề ngoài bạn mang nét đôn hậu, nhân hậu, xử thế mềm mỏng, có nền sức khỏe tốt và độ bền tuổi thọ khá. Tuy nhiên, bên trong lại có tính phiêu lãng, thích tự do nên hay đổi chí hướng và dễ đổi nghề nhiều lần. Vì thích ăn tiêu rộng rãi và ngại ràng buộc, bạn thường phải lập nghiệp xa gia đình, tiền bạc cũng khó tụ bền lúc đầu. Chuyện tình cảm cũng cần giữ sự tỉnh táo, chừng mực để tránh vướng vào những mối quan hệ phức tạp. Rèn tính kiên định và tìm sự cân bằng nội tâm sẽ giúp cuộc sống của bạn dần yên ổn hơn."
+  - id: "TV.MENH.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_PHU.NGOAI_HINH.01", "TV.MENH.THIEN_PHU.SUC_KHOE.01", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_PHU.NGOAI_HINH.02", "TV.MENH.THIEN_PHU.TIEN_BAC.01", "TV.MENH.THIEN_PHU.TIEN_BAC.02", "TV.MENH.THIEN_PHU.CONG_VIEC.07"]
+    rule_ids: [4445, 7951, 12764, 11534, 11538, 12190, 4448, 19427, 12765]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn khoan hòa, nhân hậu, ngay thẳng, biết tính toán gỡ rối việc khó và có nền tảng rất tốt để tích lũy tài sản. Nhờ sức khỏe dồi dào cùng tầm nhìn thực tế, bạn có nhiều thuận lợi để hướng tới cuộc sống sung túc, êm ấm lâu dài. Trong công việc, bạn làm mọi thứ khá cẩn thận nhưng thường hợp vai trò điều phối hơn là tự tay làm từng việc nhỏ. Bề ngoài bạn tỏ ra khiêm nhường nhưng bên trong vẫn có lòng tự hào cao và nét phong lưu khá rõ. Giữ sự gần gũi, bớt phô trương sẽ giúp uy tín và thành quả của bạn càng vững chắc."
+  - id: "TV.MENH.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.THIEN_TUONG.TAI_NANG.13", "TV.MENH.THIEN_TUONG.TINH_CACH.01", "TV.MENH.THIEN_TUONG.TAI_NANG.09", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THIEN_TUONG.TINH_CACH.03", "TV.MENH.THIEN_TUONG.TINH_CACH.04", "TV.MENH.THIEN_TUONG.NGOAI_HINH.01", "TV.MENH.THIEN_TUONG.NGOAI_HINH.02"]
+    rule_ids: [4463, 4465, 8170, 11534, 11538, 12267, 19611, 19621, 25668]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, đứng đắn, trung trực, ăn nói chắc chắn và giàu lòng trắc ẩn, thấy chuyện bất công thường không nhịn được. Tính cách bạn vừa can đảm, cứng cỏi vừa đôn hậu, lại có nền tảng sức khỏe dồi dào để gánh vác việc lớn. Bạn rất có duyên với công việc quản lý hay buôn bán, dễ tạo dựng vị thế tốt cùng nguồn thu nhập khá giả. Điểm cần giữ là lòng tự hào hơi cao, gu hưởng thụ mạnh và sự coi trọng hình thức bề ngoài. Biết tiết chế sở thích cá nhân và sống khiêm nhường sẽ giúp cuộc sống của bạn êm ấm lâu dài."
+  - id: "TV.MENH.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.TU_VI.NGOAI_HINH.04", "TV.MENH.TU_VI.TAI_NANG.01", "TV.MENH.TU_VI_THAT_SAT.CONG_VIEC.02", "TV.MENH.TU_VI_THAT_SAT.CONG_VIEC.03", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.THAT_SAT.NGOAI_HINH.02", "TV.MENH.THAT_SAT.NGOAI_HINH.03", "TV.MENH.TU_VI_THAT_SAT.CONG_VIEC.01", "TV.MENH.TU_VI.NGOAI_HINH.01", "TV.MENH.TU_VI.NGOAI_HINH.02"]
+    rule_ids: [4488, 4489, 4873, 6093, 11534, 11538, 4295, 12296, 4490, 12183, 25625]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang bản lĩnh mạnh mẽ, tư duy tổ chức tốt, sức khỏe dồi dào và tinh thần dám xông pha mở đường xa. Nền tảng này rất hợp để bạn bứt phá ở những môi trường thử thách, tạo dựng uy tín lớn và cuộc sống khá giả. Tuy nhiên, hành trình của bạn thường gắn với việc đi lại nhiều và lòng tự hào đôi lúc hơi cao. Nếu thiếu người đồng hành phù hợp hoặc nóng vội, bạn dễ phải trải qua quãng đường khá vất vả mới ổn định. Giữ sự điềm tĩnh, khiêm nhường và chọn đúng cộng sự sẽ giúp sự nghiệp của bạn vững vàng lâu dài."
+  - id: "TV.MENH.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VU_KHUC.TAI_NANG.04", "TV.MENH.VU_KHUC_PHA_QUAN.TAI_NANG.01", "TV.MENH.VU_KHUC.TAI_NANG.05", "TV.MENH.VU_KHUC_PHA_QUAN.CONG_VIEC.02", "TV.MENH.PHA_QUAN.TINH_CACH.01", "TV.MENH.PHA_QUAN.TINH_CACH.02", "TV.MENH.PHA_QUAN.CONG_VIEC.05", "TV.MENH.PHA_QUAN.CONG_VIEC.06", "TV.MENH.PHA_QUAN.CONG_VIEC.07", "TV.MENH.VU_KHUC.NGOAI_HINH.01"]
+    rule_ids: [4530, 9613, 9614, 13775, 13776, 13788, 13789, 4201, 23318, 8226, 8259, 13051, 12221]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có đôi tay rất khéo léo, đầu óc thực tế và hợp lập thân bằng các nghề thủ công, kỹ thuật hoặc công nghệ. Bạn thường phải sớm rời xa gia đình để tự lập phương xa, dễ biết nhiều việc nhưng khó đi thật sâu một nghề. Đường sự nghiệp hay gặp trắc trở phần nhiều do tính khí bướng bỉnh, hiếu thắng, nóng nảy và đôi lúc hơi chi li. Nếu thiếu sự chân thành và kiên nhẫn, bạn dễ tự làm mất lòng tin của người xung quanh. Tập trung rèn thật giỏi một tay nghề cụ thể và sống cởi mở hơn sẽ giúp cuộc sống dần ổn định."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.THAI_AM.TINH_CACH.26", "TV.MENH.THIEN_DONG.CONG_VIEC.08", "TV.MENH.THIEN_DONG.TAI_NANG.07", "TV.MENH.THAI_AM.TAI_NANG.05", "TV.MENH.THAI_AM.TINH_CACH.07"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 11809, 22024, 11810, 601, 2648, 4384, 7990, 8000]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn thường mượn từ môi trường bên ngoài và những người bạn tiếp xúc hằng ngày. Trên nền sức khỏe ổn định và sự chủ động trong tình cảm, bạn vẫn có óc kinh doanh nhỏ cùng niềm yêu thích văn chương. Tuy vậy, do dễ chịu tác động từ xung quanh, bạn hay thiếu kiên nhẫn, thích rong chơi và dễ đổi hướng giữa chừng. Tâm tính đôi lúc hơi bướng bỉnh hoặc muốn buông xuôi khiến đường sự nghiệp lúc đầu khó ổn định vững chắc. Chọn môi trường sống lành mạnh và giữ vài nguyên tắc riêng sẽ giúp bạn đứng vững hơn nhiều."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.07", "TV.MENH.THAI_DUONG.TINH_CACH.27", "TV.MENH.THAI_AM_THAI_DUONG.CONG_VIEC.01", "TV.MENH.THAI_AM.TAI_NANG.04", "TV.MENH.THAI_DUONG.CONG_VIEC.17", "TV.MENH.THAI_AM.CONG_VIEC.06"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11809, 22024, 11810, 16449, 7874, 13720, 19276, 24041, 7875, 13721, 24141, 7984, 24025, 24028]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét tính cách nổi bật của bạn chủ yếu mượn từ môi trường bên ngoài và những người tiếp xúc hằng ngày. Nhờ đón nhận ảnh hưởng tích cực từ xung quanh, bạn thông minh, nhân hậu, yêu văn chương và sớm có cơ hội đạt vị trí tốt. Trong chuyện tình cảm, bạn vẫn giữ được sự chủ động và không dễ để người khác lấn át mình. Tuy nhiên, bạn lại hay hăng hái lúc mới bắt đầu nhưng dễ chán nản, bỏ dở khi công việc kéo dài. Giữ định hướng riêng rõ ràng và rèn sự bền bỉ sẽ giúp bạn biến cơ hội thành cuộc sống khá giả, vững vàng."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TAI_NANG.04", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THIEN_DONG.BAN_BE.01", "TV.MENH.THIEN_DONG.TAI_NANG.07", "TV.MENH.CU_MON.TINH_CACH.04"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11809, 22024, 11810, 9773, 19557, 23724, 4152, 8117, 4144, 8105, 2649, 4384, 12255]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nét tính cách mượn từ môi trường bên ngoài với xu hướng thay đổi thất thường và thiếu kiên nhẫn. Bản thân thường xuyên gặp trắc trở hoặc bị hiểu lầm do lời ăn tiếng nói không cẩn trọng. Bạn có vóc dáng đẫy đà nhưng đôi khi tâm tính đa nghi và thiếu định kiến rõ ràng. Cuộc sống thường phải nương tựa vào người khác mới có thể làm nên việc."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.THAM_LANG.TIEN_BAC.02", "TV.MENH.VU_KHUC.TINH_CACH.03", "TV.MENH.THAM_LANG.SUC_KHOE.04", "TV.MENH.THAM_LANG_VU_KHUC.CONG_VIEC.06", "TV.MENH.THAM_LANG.TINH_CACH.34", "TV.MENH.VU_KHUC.CONG_VIEC.06"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11809, 22024, 11810, 8011, 14699, 23462, 23512, 25583, 15357, 15358, 15359, 15360]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang nét tính cách mượn từ môi trường bên ngoài giúp bản thân luôn kiên định và có sự tự chủ cao trong gia đình. Dù thời trẻ gặp nhiều thử thách nhưng từ sau ba mươi tuổi bạn sẽ đạt được sự thành đạt và uy tín lớn. Với phong thái của một người dẫn dắt tài ba, bạn có lòng nhân hậu, cuộc sống về già thường an nhàn và sức khỏe bền bỉ."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.07", "TV.MENH.THAI_DUONG.TINH_CACH.27", "TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON_THAI_DUONG.TIEN_BAC.02", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THAI_DUONG.TAI_NANG.07"]
+    rule_ids: [11534, 11538, 11809, 22024, 11810, 16449, 7874, 13720, 19276, 24041, 7875, 13721, 9773, 19557, 23724, 8139, 23730, 4144, 8105, 4277]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn thường mượn từ môi trường bên ngoài và những người tiếp xúc hằng ngày, trên nền thể lực dồi dào. Bạn có cơ hội tạo dựng cuộc sống khá giả nhưng cũng dễ vướng hiểu lầm, lời qua tiếng lại nếu nói năng thiếu khéo léo. Do chịu ảnh hưởng từ hoàn cảnh, bạn dễ hăng hái lúc đầu rồi chóng nản, đôi lúc lại hơi đề cao bản thân. Chọn tập thể tích cực, giao tiếp mềm mỏng và theo việc đến cùng sẽ giúp bạn ổn định, vững vàng hơn."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.THIEN_CO.TAI_NANG.04", "TV.MENH.THIEN_CO.TAI_NANG.05", "TV.MENH.THAI_AM.TAI_NANG.03", "TV.MENH.THAI_AM.TIEN_BAC.14", "TV.MENH.THAI_AM.NGOAI_HINH.13", "TV.MENH.THIEN_CO.CONG_VIEC.15"]
+    rule_ids: [11534, 11538, 11809, 22024, 11810, 7919, 23635, 7983, 19469, 22929, 23633]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sở hữu nét nổi bật mượn từ môi trường bên ngoài với sự thông minh, mưu trí và lòng nhân hậu. Bản thân có nhiều tài năng cùng nghề nghiệp tinh xảo hơn người nhờ sự khôn ngoan và quyền biến. Bạn có vóc dáng cao ráo, tính tình khoan hòa và luôn ưa thích các hoạt động văn chương mỹ thuật. Sức khỏe của bạn dồi dào nhưng cần tránh tâm lý ưa phô trương quá mức."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.THIEN_DONG.TINH_CACH.11", "TV.MENH.THIEN_DONG.TIEN_BAC.13", "TV.MENH.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.MENH.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.02"]
+    rule_ids: [11534, 11538, 11809, 22024, 11810, 23852, 23919, 23894, 4387, 23932, 23933, 2645, 12228]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn mượn từ hoàn cảnh tiếp xúc hằng ngày giúp bạn luôn mạnh khỏe, vui vẻ và có lòng hiền từ. Bạn sở hữu trí tuệ sắc bén, đặc biệt có khiếu trong các lĩnh vực y khoa hoặc giáo dục. Dù bắt đầu từ hai bàn tay trắng nhưng bạn vẫn có khả năng gây dựng sự nghiệp rạng rỡ và giàu sang. Bạn thường có vóc dáng đầy đặn, gương mặt sáng cùng tính cách nhân hậu, luôn được mọi người quý mến."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.07", "TV.MENH.THIEN_LUONG.TAI_NANG.03", "TV.MENH.THIEN_LUONG.NGOAI_HINH.03", "TV.MENH.THAI_DUONG.NGOAI_HINH.03", "TV.MENH.THAI_DUONG.CONG_VIEC.05", "TV.MENH.THIEN_LUONG.SUC_KHOE.05"]
+    rule_ids: [11535, 11540, 11809, 22024, 11810, 16449, 4409, 4411, 7879, 13722, 23949]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét tính cách nổi bật của bạn chủ yếu mượn từ môi trường bên ngoài và những người bạn gặp gỡ hằng ngày. Dù có nền sức khỏe và tinh thần khá vững, bạn lại dễ bị cuốn theo hoàn cảnh nên hay đổi nghề, thiếu bền chí. Đôi lúc tâm trạng hơi trầm lắng, dễ chi tiêu rộng tay hoặc thấy bỏ nhiều công sức mà kết quả đến chậm. Bạn thường hợp bước ra môi trường mới xa gia đình để tự lập và tìm hướng đi phù hợp hơn. Rèn lập trường riêng, chọn bạn đồng hành đáng tin sẽ giúp cuộc sống của bạn dần yên ổn, vững vàng."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TINH_CACH.34", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THIEN_CO.TAI_NANG.02", "TV.MENH.THIEN_CO.TAI_NANG.03", "TV.MENH.THIEN_CO.TINH_CACH.02"]
+    rule_ids: [11535, 11540, 11809, 22024, 11810, 9773, 19557, 23724, 23851, 25584, 4144, 8105, 7918, 23634, 7941]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn mượn từ môi trường bên ngoài mang lại sự thông minh, mưu trí cùng tinh thần kiên quyết trong mọi việc. Bạn là người đa tài, đảm đang và luôn sẵn lòng làm việc thiện giúp đỡ người khác. Tuy nhiên, bạn cần thận trọng trong giao tiếp để tránh những lời qua tiếng lại hoặc hiểu lầm không đáng có từ bạn bè. Với sức khỏe dồi dào và khả năng ứng biến linh hoạt, bạn dễ dàng đạt được sự ổn định trong cuộc sống."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.THAM_LANG.CONG_VIEC.29", "TV.MENH.THAM_LANG.TINH_CACH.01", "TV.MENH.THAM_LANG.TINH_CACH.02", "TV.MENH.THAM_LANG.TINH_CACH.03", "TV.MENH.THAM_LANG.TINH_CACH.04", "TV.MENH.THAM_LANG.CONG_VIEC.02"]
+    rule_ids: [11535, 11540, 11809, 22024, 11810, 8021, 8022, 4228, 8042, 10769, 25652, 4231]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nét nổi bật mượn từ hoàn cảnh tiếp xúc hằng ngày với tâm lý dễ chán nản và yếm thế. Bản thân đôi khi thiếu bền chí, hay ghen tuông hoặc sa đà vào những thú vui hưởng lạc nhất thời. Trong công việc, bạn thường gặp khó khăn và dễ đối mặt với những sự chẳng lành nếu không kiên định. Vóc dáng thường nhỏ bé cùng tính tình có phần bướng bỉnh, khó lòng thỏa mãn với thực tại."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.TINH_CACH.13", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.THIEN_CO_THIEN_LUONG.TAI_NANG.03", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.12", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.03", "TV.MENH.THIEN_CO.TAI_NANG.12", "TV.MENH.THIEN_CO.TINH_CACH.16"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11251, 11252, 11809, 22024, 11810, 7944, 23662, 7945, 21856, 23695, 23696, 23650, 4332, 7933, 7934]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn thường mượn từ môi trường bên ngoài và những người bạn tiếp xúc hằng ngày. Khi ở trong tập thể giàu tri thức, bạn bộc lộ rõ sự nhân hậu, học rộng, có tư duy chiến lược và ứng biến linh hoạt. Trong chuyện tình cảm, bạn vẫn giữ được sự chủ động dù đôi lúc có cảm giác hơi bị hoàn cảnh gò bó. Chủ động gắn bó với môi trường tử tế và giữ lập trường vững vàng sẽ giúp bạn sống êm ấm lâu dài."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH_THAM_LANG.TINH_CACH.05", "TV.MENH.THAM_LANG.NGOAI_HINH.08", "TV.MENH.LIEM_TRINH.CONG_VIEC.01", "TV.MENH.THAM_LANG.TINH_CACH.01"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 11809, 22024, 11810, 17632, 21680, 23166, 23167, 606, 4181, 4228]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét tính cách nổi bật của bạn chủ yếu mượn từ môi trường bên ngoài và những người tiếp xúc hằng ngày. Bạn có nền thể lực tốt, chủ động trong tình cảm, có óc kinh doanh và đôi tay khéo léo với nghề thủ công. Tuy vậy, bạn lại dễ bị hoàn cảnh kéo vào sự nóng nảy, thích đua chen hoặc sa vào thú vui hưởng thụ quá đà. Lòng tự hào cao cùng sự thiếu kiên định khiến bạn dễ tiêu hao sức lực nếu không đặt ra ranh giới rõ ràng. Chọn môi trường sống lành mạnh và rèn một tay nghề vững sẽ giúp bạn tránh được nhiều rắc rối không đáng có."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.07", "TV.MENH.THAI_AM.CONG_VIEC.14", "TV.MENH.THAI_AM.TAI_NANG.03", "TV.MENH.THAI_AM.TIEN_BAC.14", "TV.MENH.THAI_AM.NGOAI_HINH.13", "TV.MENH.THIEN_DONG.TIEN_BAC.14"]
+    rule_ids: [11535, 11540, 11809, 22024, 11810, 16449, 8002, 24313, 7983, 19469, 22929, 23895]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn thường mượn từ môi trường bên ngoài và những người bạn tiếp xúc hằng ngày. Trên nền sức khỏe dồi dào và tinh thần kiên quyết, bạn bộc lộ sự thông minh, khoan hòa, nhân hậu cùng tài góp ý sáng suốt. Bạn có khả năng tự tay gây dựng cuộc sống khá giả và đạt vị thế tốt khi chọn đúng tập thể phù hợp. Giữ vững một vài nguyên tắc riêng rõ ràng sẽ giúp bạn không bị lung lay trước ý kiến xung quanh và bền vững hơn."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.07", "TV.MENH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.MENH.THAI_AM_THAI_DUONG.CONG_VIEC.01", "TV.MENH.THAI_AM.TAI_NANG.04", "TV.MENH.THAI_DUONG.CONG_VIEC.17", "TV.MENH.THAI_AM.CONG_VIEC.06", "TV.MENH.THAI_DUONG_THAI_AM.CONG_VIEC.02"]
+    rule_ids: [11809, 22024, 11810, 16449, 13657, 24141, 7984, 24025, 24028, 4285]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét tính cách nổi bật của bạn chủ yếu mượn từ môi trường bên ngoài và những người bạn gắn bó hằng ngày. Khi được đặt vào tập thể tốt, bạn sớm bộc lộ sự thông minh, nhân hậu, yêu thích văn chương và có cơ hội đạt vị thế cao. Tuy nhiên, vì nền tảng ban đầu dễ nhạy với hoàn cảnh, bạn rất cần sự nâng đỡ từ gia đình, thầy bạn và môi trường ổn định. Chủ động xây dựng thói quen kỷ luật và giữ lập trường riêng sẽ giúp bạn đứng vững, hướng tới cuộc sống khá giả lâu dài."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.07", "TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TAI_NANG.04", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THIEN_DONG.BAN_BE.01", "TV.MENH.THIEN_DONG.TAI_NANG.07", "TV.MENH.CU_MON.TINH_CACH.04"]
+    rule_ids: [11809, 22024, 11810, 16449, 9773, 19557, 23724, 4152, 8117, 4144, 8105, 2649, 4384, 12255]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn mượn từ hoàn cảnh tiếp xúc hằng ngày khiến tính nết đôi khi thay đổi thất thường và thiếu kiên nhẫn. Bạn dễ gặp phải những lời qua tiếng lại hoặc hiểu lầm do cách ăn nói chưa được khéo léo. Trong công việc, bạn thường có xu hướng nương tựa vào người khác thay vì tự mình quyết định mọi chuyện. Để cuộc sống ổn định hơn, bạn cần học cách kiềm chế sự nóng nảy và rèn luyện tính kiên trì trong mọi kế hoạch."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.07", "TV.MENH.THAM_LANG.TIEN_BAC.02", "TV.MENH.VU_KHUC.TINH_CACH.03", "TV.MENH.THAM_LANG.SUC_KHOE.04", "TV.MENH.THAM_LANG_VU_KHUC.CONG_VIEC.06", "TV.MENH.THAM_LANG.TINH_CACH.34", "TV.MENH.VU_KHUC.CONG_VIEC.06"]
+    rule_ids: [11809, 22024, 11810, 16449, 8011, 14699, 23462, 23512, 25583, 15357, 15358, 15359, 15360]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang những đặc điểm mượn từ hoàn cảnh tiếp xúc hằng ngày với phong thái đĩnh đạc và uy danh hách dịch. Dù thời trẻ phải trải qua nhiều thử thách nhưng sau tuổi ba mươi bạn sẽ đạt được vinh hiển. Bản thân là người có năng lực lãnh đạo, khiến nhiều người nể phục và không mang tâm địa hung ác. Cuộc đời bạn về sau sẽ hưởng phúc đức, sống lâu và vô cùng sung sướng."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON_THAI_DUONG.TIEN_BAC.01", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.CU_MON.TAI_NANG.07", "TV.MENH.THAI_DUONG.CONG_VIEC.16", "TV.MENH.CU_MON_THAI_DUONG.TINH_CACH.01"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 11809, 22024, 9773, 19557, 23724, 8138, 19589, 4144, 8105, 8107, 24024, 9767, 9768]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn mượn từ môi trường bên ngoài giúp bạn sớm đạt được vị trí vững chắc trong sự nghiệp ngay từ khi còn trẻ. Bạn là người thông minh, có khả năng xét đoán sáng suốt và luôn giữ được lòng nhân hậu, vui vẻ. Dù có danh tiếng và tiền bạc dồi dào nhưng bạn vẫn giữ lối sống điềm đạm, không để người phối ngẫu lấn lướt. Bạn nên chú ý giữ gìn sức khỏe và đề phòng các bệnh về tim phổi khi bước vào giai đoạn khó khăn."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.THAI_AM.TINH_CACH.26", "TV.MENH.THAI_AM.TAI_NANG.06", "TV.MENH.THIEN_CO.NGOAI_HINH.02", "TV.MENH.THIEN_CO.TAI_NANG.11", "TV.MENH.THIEN_CO.TAI_NANG.08", "TV.MENH.THAI_AM.TAI_NANG.05"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 11809, 22024, 601, 4255, 4319, 4330, 7929, 7990]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang những đặc điểm mượn từ hoàn cảnh tiếp xúc hằng ngày với tâm tính ương ngạnh và hay mơ mộng viển vông. Bản thân thường đa sầu đa cảm, dễ nản lòng và không mặn mà với việc tranh giành danh lợi. Dù có óc kinh doanh nhưng đôi khi bạn lại thiếu sự thông minh sắc sảo hoặc có tính gian xảo. Đời sống tinh thần của bạn thường không được toại nguyện như ý muốn."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.THIEN_DONG.TINH_CACH.11", "TV.MENH.THIEN_DONG.TIEN_BAC.13", "TV.MENH.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.MENH.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.MENH.THIEN_DONG.NGOAI_HINH.01"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11534, 11538, 11809, 22024, 11810, 23852, 23919, 23894, 4387, 23932, 23933, 2645]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn thường mượn từ môi trường bên ngoài và những người tiếp xúc hằng ngày. Với thể lực dồi dào và sự chủ động trong tình cảm, bạn vui vẻ, hiền từ, đảm đang, có khiếu giảng dạy hay chăm sóc sức khỏe. Bạn đủ sức tự tay gây dựng cuộc sống khá giả, nhưng đôi lúc lòng tự hào hơi cao hoặc dễ thay đổi theo cảm xúc xung quanh. Chọn môi trường làm việc nhân văn và giữ mục tiêu nhất quán sẽ giúp bạn tạo dựng uy tín bền vững lâu dài."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.THAI_DUONG.TIEN_BAC.23", "TV.MENH.THAI_DUONG.CONG_VIEC.16", "TV.MENH.THIEN_LUONG_THAI_DUONG.CONG_VIEC.01", "TV.MENH.THAI_DUONG.TIEN_BAC.24", "TV.MENH.THIEN_LUONG_THAI_DUONG.TIEN_BAC.01", "TV.MENH.THAI_DUONG.TINH_CACH.30"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 11809, 22024, 7865, 13729, 24049, 24024, 4412, 24045, 24046, 24047, 8185, 10724]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn mượn từ hoàn cảnh tiếp xúc hằng ngày mang lại cho bạn một cuộc đời hanh thông và nhiều may mắn. Bạn sở hữu tinh thần kiên quyết, sức khỏe tốt cùng gương mặt vuông vắn đầy đặn toát lên vẻ tươi nhuận. Sự nghiệp của bạn thường khởi sắc sớm, giúp bạn đạt được vị thế cao và cuộc sống khá giả hơn người. Bạn luôn giữ được sự tự chủ trong tình cảm, đảm bảo mối quan hệ gia đình luôn ở thế cân bằng."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.CU_MON.BAN_BE.01", "TV.MENH.CU_MON.TINH_CACH.34", "TV.MENH.CU_MON.NGOAI_HINH.03", "TV.MENH.THIEN_CO.TAI_NANG.02", "TV.MENH.THIEN_CO.TAI_NANG.03"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 11809, 22024, 11810, 9773, 19557, 23724, 23851, 25584, 4144, 8105, 7918, 23634]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét tính cách nổi bật của bạn chủ yếu mượn từ môi trường bên ngoài và những người tiếp xúc hằng ngày. Trên nền sức khỏe tốt và tinh thần kiên quyết, bạn thông minh, đa tài, đảm đang, có óc kinh doanh và chủ động trong tình cảm. Đổi lại, vì chịu tác động mạnh từ môi trường giao tiếp, bạn đôi lúc dễ vướng hiểu lầm hoặc lời qua tiếng lại nếu nói quá thẳng. Rèn cách diễn đạt mềm mỏng và giữ vững nguyên tắc cá nhân sẽ giúp bạn tận dụng tốt năng lực để sống khá giả, êm ấm."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CAM.04", "TV.MENH.CHI.SUC_KHOE.03", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.TU_VI_THAM_LANG.TINH_CACH.05", "TV.MENH.THAM_LANG.CONG_VIEC.29", "TV.MENH.THAM_LANG.TINH_CACH.01", "TV.MENH.THAM_LANG.TINH_CACH.02", "TV.MENH.THAM_LANG.TINH_CACH.03", "TV.MENH.THAM_LANG.TINH_CACH.04"]
+    rule_ids: [11896, 11897, 11898, 11899, 11900, 11901, 11535, 11540, 11809, 22024, 13688, 14723, 8021, 8022, 4228, 8042, 10769, 25652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sở hữu nét nổi bật mượn từ hoàn cảnh tiếp xúc hằng ngày với tâm lý dễ chán đời và hay gặp thất bại. Bản thân thường có nhiều dục vọng, tính tình ích kỷ hoặc thiếu quyết đoán trong những thời điểm quan trọng. Bạn dễ sa đà vào lối sống phóng đãng, ham chơi bời và thường cảm thấy bất mãn với cuộc đời. Vóc dáng nhỏ bé đi kèm với sự bướng bỉnh khiến công việc gặp nhiều khó khăn."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.TINH_CACH.13", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.07", "TV.MENH.THIEN_CO_THIEN_LUONG.TAI_NANG.03", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.12", "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.03", "TV.MENH.THIEN_CO.TAI_NANG.12", "TV.MENH.THIEN_CO.TINH_CACH.16"]
+    rule_ids: [11251, 11252, 11809, 22024, 11810, 16449, 7944, 23662, 7945, 21856, 23695, 23696, 23650, 4332, 7933, 7934]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét nổi bật của bạn thường mượn từ môi trường bên ngoài và những người bạn gặp gỡ hằng ngày. Khi hòa nhập tập thể giàu tri thức, bạn dễ bộc lộ sự nhân hậu, học rộng, tư duy chiến lược và ứng biến linh hoạt. Dù đôi lúc thấy bị hoàn cảnh gò bó hoặc dễ dao động lúc đầu, bạn vẫn có nền tảng thuận để sống êm ấm. Chủ động chọn bạn đồng hành tử tế và giữ lập trường vững vàng sẽ giúp bạn vượt qua giới hạn cũ để tiến xa hơn."
+  - id: "TV.MENH.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.MENH.CHI.SUC_KHOE.01", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.04", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.05", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.06", "TV.MENH.VO_CHINH_DIEU.TINH_CACH.07", "TV.MENH.LIEM_TRINH.TINH_CAM.03", "TV.MENH.LIEM_TRINH_THAM_LANG.TINH_CACH.05", "TV.MENH.THAM_LANG.NGOAI_HINH.08", "TV.MENH.LIEM_TRINH.CONG_VIEC.01", "TV.MENH.THAM_LANG.TINH_CACH.01"]
+    rule_ids: [11534, 11538, 11809, 22024, 11810, 16449, 17632, 21680, 23166, 23167, 606, 4181, 4228]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nét tính cách nổi bật của bạn chủ yếu mượn từ môi trường bên ngoài và những người tiếp xúc hằng ngày. Bạn có thể lực tốt, óc kinh doanh và tay nghề thủ công khéo nhưng dễ bị hoàn cảnh kéo vào sự nóng nảy, đua chen. Lòng tự hào cao cùng tâm lý thích hưởng thụ khiến bạn dễ tiêu hao sức lực vào thú vui nhất thời nếu thiếu điểm dừng. Chọn môi trường tích cực, giữ kỷ luật và kiên trì một tay nghề rõ ràng sẽ giúp cuộc sống của bạn vững vàng hơn."

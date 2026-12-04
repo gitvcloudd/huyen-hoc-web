@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Tật Ách (WP6, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.TAT_ACH.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06"]
+    rule_ids: [5782, 18445, 4145, 22567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ thuở nhỏ đến tuổi trẻ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ nổi mẩn hoặc tích nhiệt bên trong. Trên cơ thể, vùng miệng và hệ cơ quan sinh sản là những nơi dễ chịu tác động và cần được quan tâm chăm sóc sớm. Bạn hợp duy trì thói quen uống đủ nước, ăn uống thanh đạm và giữ vệ sinh cá nhân sạch sẽ hằng ngày."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.02", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH_THIEN_TUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05"]
+    rule_ids: [18449, 9328, 18431, 22542, 18450, 18511, 22573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Từ thuở còn ẵm ngửa, bạn đã dễ nổi mụn nhọt và hay gặp các trục trặc nhỏ về sức khỏe. Lớn lên, bạn ít vướng phải biến cố lớn về thể chất, nhưng sắc mặt và làn da dễ bị vàng phù. Ngoài ra, vùng lưng cùng tay chân của bạn thường dễ có tì vết hoặc gặp bất ổn."
+  - id: "TV.TAT_ACH.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02"]
+    rule_ids: [18455, 22587]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong giai đoạn thơ ấu, làn da và hệ tuần hoàn máu của bạn khá nhạy cảm, dễ bị kích ứng hoặc nổi mẩn đỏ. Cơ thể khi nhỏ thường dễ tích nhiệt, khiến da dẻ dễ viêm nhẹ và sắc vóc bên ngoài kém phần tươi tắn. Việc giữ vệ sinh da dịu nhẹ, mặc trang phục thoáng mát và bổ sung nhiều rau xanh sẽ giúp thể trạng ổn định hơn."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.06", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [18424, 22528, 18425, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Thể trạng của bạn nhìn chung hơi nhạy cảm, dễ gặp các vấn đề vặt trong sinh hoạt hằng ngày. Bạn thường hay bị đau đầu hoặc dễ mệt mỏi, cảm lạnh, nóng sốt mỗi khi thời tiết thay đổi. Thị lực và đôi mắt cũng là vùng cần lưu tâm giữ gìn vì dễ mỏi hoặc suy giảm độ tinh anh. Bạn nên ngủ đủ giấc, giữ ấm khi giao mùa và hạn chế dùng thiết bị điện tử quá lâu."
+  - id: "TV.TAT_ACH.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAM_LANG.SUC_KHOE.10", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.09", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.06"]
+    rule_ids: [9377, 9378, 2528, 18442]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sức bền thể chất của bạn chịu ảnh hưởng rất lớn từ nếp sinh hoạt hằng ngày. Nếu thiếu tiết chế, thức khuya hoặc dùng nhiều chất kích thích, thể lực của bạn dễ suy giảm nhanh. Bạn cũng cần giữ thói quen ăn ngủ điều độ để tránh phát sinh bất ổn sức khỏe đột ngột. Ngoài ra, trong đời sống thường ngày bạn nên cẩn trọng giữ gìn đồ đạc, phòng chuyện mất trộm hay bị lừa."
+  - id: "TV.TAT_ACH.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT.SUC_KHOE.02"]
+    rule_ids: [18454, 22580]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường sức khỏe của bạn có sự chuyển biến khá rõ giữa giai đoạn đầu đời và lúc trưởng thành. Thuở nhỏ bạn dễ gặp va chạm hay té ngã, nên việc đi đứng và vận động luôn cần sự cẩn trọng. Khi lớn lên, đường ruột và hệ tiêu hóa trở nên nhạy cảm hơn, đòi hỏi bạn tránh ngồi quá lâu và tăng cường chất xơ mỗi ngày."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03"]
+    rule_ids: [4320, 9354, 18421, 22519]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ thuở nhỏ, thể trạng của bạn đã khá nhạy cảm và dễ chịu tác động khi thời tiết thay đổi. Khi trưởng thành, làn da dễ kích ứng cùng vùng xương khớp, gân cơ là những nơi cần được chú ý nhiều hơn. Bạn nên giữ môi trường sống khô thoáng, vận động giãn cơ đều đặn và hạn chế thực phẩm dễ gây nóng trong người. Riêng với phụ nữ trong giai đoạn thai kỳ, việc thăm khám định kỳ và theo dõi sát sao là thói quen rất cần thiết."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_AM.SUC_KHOE.07", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG_THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [18435, 22558, 4376, 5784, 9336, 9338, 9366, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ vị thế thuận lợi, nền tảng thể chất của bạn khá vững vàng và ít khi gặp biến cố nặng về sức khỏe. Dù hệ tiêu hóa vẫn là vùng nhạy cảm cần chú ý trong ăn uống hằng ngày, mức độ đau yếu thường được giảm nhẹ đáng kể. Bạn chỉ cần giữ nếp sinh hoạt điều độ thì cơ thể sẽ duy trì được sự ổn định."
+  - id: "TV.TAT_ACH.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [13002, 18452, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn sở hữu nền tảng thể lực khá yên ổn, ít khi gặp rủi ro lớn và thường chuyển từ nguy sang an. Sức đề kháng cùng khả năng phục hồi tự nhiên của cơ thể giúp giảm nhẹ nhiều vấn đề sức khỏe. Nếu có lúc không may mệt mỏi hay đau ốm, bạn cũng thường mau khỏe lại hoặc dễ gặp thầy thuốc giỏi kịp thời."
+  - id: "TV.TAT_ACH.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.TU_VI.SUC_KHOE.15", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06"]
+    rule_ids: [9312, 9313, 18418, 22510, 19858, 25854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sức khỏe của bạn được nâng đỡ khá tốt, ít khi gặp phải tai nạn hay những bất ổn nặng kéo dài. Dù đôi lúc cơ thể vẫn dễ mệt vặt, bạn thường sớm tìm được cách chăm sóc đúng hướng và gặp thầy thuốc giỏi. Nhờ khả năng phục hồi ổn định, thể trạng của bạn dễ lấy lại nhịp cân bằng sau mỗi đợt đau yếu."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03", "TV.TAT_ACH.VU_KHUC_THIEN_PHU.SUC_KHOE.01"]
+    rule_ids: [4457, 21295, 22547, 9341, 18426, 4552, 18433, 22530, 18495]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thể trạng của bạn có sức đề kháng nền tảng khá tốt, thường nhận được sự hỗ trợ kịp thời khi sức khỏe bất ổn. Tuy vậy, làn da và vùng đầu mặt, tay chân vẫn khá nhạy cảm nên dễ để lại dấu vết nhỏ khi va chạm. Người hợp hành Kim hoặc Thủy thường giữ được khí huyết ổn định, trong khi hành Mộc hay Hỏa cần chú ý hơn. Bạn nên chăm sóc vùng xương khớp, gân cơ lẫn hệ tiêu hóa dưới bằng cách vận động nhẹ nhàng và tránh ngồi lâu."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT_LIEM_TRINH.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH_THAT_SAT.SUC_KHOE.01", "TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.LIEM_TRINH_THAT_SAT.SUC_KHOE.03"]
+    rule_ids: [5785, 22582, 9333, 18513, 18454, 22580, 9328, 18431, 22542, 22544]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Ngay từ thuở nhỏ, bạn đã dễ gặp những va chạm khi đi lại hoặc trầy xước ở vùng lưng và tay chân. Khi trưởng thành, bạn cần thận trọng lúc lái xe hay thao tác với các vật sắc nhọn. Thị lực và đôi mắt khá nhạy cảm, nên bạn cần cho mắt nghỉ ngơi điều độ khi làm việc lâu. Ngoài ra, đường ruột và hệ tiêu hóa cũng dễ khó chịu nếu bạn ít vận động hoặc ngồi liên tục."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG_THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [18424, 22528, 9348, 9366, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Thể trạng của bạn nhìn chung kém ổn định khi các vấn đề sức khỏe vặt dễ nối tiếp nhau kéo dài. Bạn thường hay bị đau đầu hoặc dễ cảm lạnh, nóng sốt mỗi lúc thời tiết chuyển mùa. Bên cạnh đó, vùng bụng và hệ tiêu hóa cũng khá nhạy cảm, dễ gây cảm giác khó chịu âm ỉ. Bạn nên giữ ấm cơ thể, ăn uống thanh đạm và nghỉ ngơi đều đặn để giữ sức bền."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03"]
+    rule_ids: [4320, 9354, 18421, 22519]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ những ngày còn nhỏ, sức khỏe của bạn đã có phần mong manh và dễ phản ứng trước sự thay đổi thời tiết. Theo thời gian, làn da dễ kích ứng cùng hệ xương khớp, gân cơ dễ nhức mỏi là những vùng cần được chăm sóc kỹ. Bạn hợp duy trì thói quen giữ ấm khớp vào mùa lạnh, ăn uống thanh mát và tránh để cơ thể tích tụ ẩm thấp. Riêng phụ nữ khi bước vào thời kỳ mang thai cần theo dõi sức khỏe sát sao và đi kiểm tra định kỳ đầy đủ."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_DONG_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [9337, 18505, 22538, 5782, 18445, 4145, 22567, 4376, 5784, 9336, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Thuở nhỏ, thể trạng của bạn dễ gặp tình trạng nóng trong người và hay nổi nhiều mụn nhọt trên da. Bạn cũng dễ mệt mỏi về tinh thần khi suy nghĩ nhiều, kéo theo hệ tiêu hóa hoạt động kém ổn định. Trên cơ thể, vùng miệng và vùng kín là những khu vực nhạy cảm cần được chú ý giữ gìn vệ sinh. Việc giữ tâm lý thư giãn, uống đủ nước và ăn uống sạch sẽ giúp bạn hạn chế nhiều phiền toái."
+  - id: "TV.TAT_ACH.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [13002, 18452, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể trạng của bạn có nền tảng an ổn và ít khi phải gánh chịu những biến cố sức khỏe nặng nề. Bản chất cơ địa của bạn không thiên về bệnh lý kéo dài mà lại có sức chống chọi, tự hồi phục rất tốt. Dù có lúc gặp chứng đau ốm bất ngờ, bạn vẫn thường nhanh chóng khỏe lại hoặc gặp đúng thầy thuốc giỏi giúp đỡ kịp thời."
+  - id: "TV.TAT_ACH.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02"]
+    rule_ids: [4457, 21295, 22547, 18433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu sức khỏe tương đối vững vàng và có khả năng né tránh được nhiều biến cố hay bệnh nặng. Những trục trặc về thể chất thường được giảm nhẹ đáng kể nên ít gây trở ngại lớn cho cuộc sống của bạn. Ngay cả khi không may vướng vào sự cố sức khỏe, bạn vẫn luôn có người kịp thời xuất hiện giúp đỡ và đưa qua khỏi."
+  - id: "TV.TAT_ACH.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05"]
+    rule_ids: [18450, 22573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn ít khi gặp phải những va chạm bất ngờ hay chấn thương đột ngột lên cơ thể trong sinh hoạt hằng ngày. Tuy vậy, hệ tuần hoàn khí huyết và làn da lại khá nhạy cảm, dễ khiến sắc mặt kém tươi hoặc giữ nước nhẹ. Bạn nên duy trì thói quen vận động ra mồ hôi vừa phải, ngủ đủ giấc và hạn chế đồ ăn quá mặn."
+  - id: "TV.TAT_ACH.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02", "TV.TAT_ACH.TU_VI_PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06", "TV.TAT_ACH.TU_VI_PHA_QUAN.SUC_KHOE.02"]
+    rule_ids: [18418, 22510, 18455, 22587, 18485, 19858, 25854, 22512]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong giai đoạn thơ ấu, làn da và hệ tuần hoàn máu của bạn khá nhạy cảm, dễ bị kích ứng hoặc nổi mẩn. Càng về sau, sức khỏe từng bước vững vàng hơn và khi có trục trặc nhẹ bạn cũng dễ gặp người hỗ trợ phù hợp. Dù vậy, bạn vẫn nên chú ý điều hòa khí huyết bằng chế độ nghỉ ngơi hợp lý và ăn uống cân bằng mỗi ngày."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.04", "TV.TAT_ACH.VU_KHUC_THAM_LANG.SUC_KHOE.04", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.08", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03"]
+    rule_ids: [9341, 18426, 18496, 4552, 18440, 22534, 2529, 22530]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Ở thế cân bằng này, thể trạng của bạn khá vững vàng và rất ít gặp phải những va chạm hay sự cố bất ngờ. Tuy nhiên, làn da vẫn khá nhạy cảm và vùng đầu mặt, tay chân dễ để lại dấu vết nhỏ nếu thiếu cẩn trọng. Người hợp hành Kim hoặc Thủy thường có khí huyết ổn định, trong khi hành Mộc hay Hỏa cần chăm sóc cơ thể kỹ hơn. Bạn nên giữ thói quen vận động giãn cơ đều đặn và tránh ngồi quá lâu để bảo vệ khớp cùng đường ruột và hệ tiêu hóa."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.CHI.SUC_KHOE.01"]
+    rule_ids: [9328, 18431, 22542, 2531]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ngay từ thuở còn nhỏ đang bú sữa, bạn đã hay gặp các trục trặc vặt và dễ nổi mụn nhọt. Khi lớn lên, vùng lưng cùng tay chân của bạn khá nhạy cảm, thường dễ để lại tì vết. Đây cũng là những vị trí dễ phát sinh bất ổn khiến bạn cần giữ gìn cẩn thận hơn."
+  - id: "TV.TAT_ACH.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.01"]
+    rule_ids: [18455, 22587, 2531]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thuở thơ ấu, làn da và hệ tuần hoàn của bạn khá nhạy cảm, dễ bị kích ứng hoặc nổi mẩn khó chịu. Khi trưởng thành, vùng chân và khớp gối trở thành điểm nhạy cảm dễ mỏi hoặc tổn thương nếu vận động quá sức. Trong sinh hoạt và di chuyển hằng ngày, bạn cần đi đứng cẩn thận để tránh trượt ngã, va chạm hay tiếp xúc vật nuôi lạ. Bên cạnh đó, việc ăn uống điều độ và hạn chế đồ uống có cồn sẽ giúp thể trạng của bạn giữ được sự ổn định."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05", "TV.TAT_ACH.THAI_DUONG_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON_THAI_DUONG.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.01"]
+    rule_ids: [5782, 18445, 18424, 22528, 4145, 22567, 25855, 18492, 22568, 2531]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi còn trẻ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây kích ứng ngoài da. Trong sinh hoạt hằng ngày, vùng đầu và khả năng thích nghi thời tiết dễ bị ảnh hưởng lúc trái gió trở trời. Trên cơ thể, vùng miệng và hệ cơ quan sinh sản cũng là những khu vực cần được bạn quan tâm giữ gìn sớm. Bạn nên giữ ấm vùng đầu cổ khi thay đổi thời tiết, ngủ đủ giấc và duy trì chế độ ăn uống thanh đạm."
+  - id: "TV.TAT_ACH.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAM_LANG.SUC_KHOE.12", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.11", "TV.TAT_ACH.CHI.SUC_KHOE.01"]
+    rule_ids: [9370, 9371, 5787, 2531]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đôi chân và khớp gối là điểm yếu rõ rệt trên cơ thể, khiến bạn dễ gặp nhức mỏi hoặc chấn thương ở chân. Khi đi lại và sinh hoạt hằng ngày, bạn cần thận trọng để tránh va chạm xe cộ, té ngã hay bị thú nuôi cắn. Bên cạnh đó, bạn nên tiết chế rượu bia và tránh ăn uống quá độ để giữ thể lực ổn định."
+  - id: "TV.TAT_ACH.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.01"]
+    rule_ids: [18454, 22580, 2531]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thuở nhỏ, bạn dễ gặp va chạm hay trầy xước ngoài ý muốn trong lúc vui chơi và vận động. Khi trưởng thành, đường ruột và hệ tiêu hóa cùng đôi chân trở thành những khu vực nhạy cảm cần được chăm sóc kỹ. Trong lúc di chuyển hằng ngày, bạn cần chú ý quan sát để tránh trượt ngã, va chạm giao thông hay thú vật lạ. Bên cạnh đó, việc ăn uống điều độ, tăng cường chất xơ, tránh ngồi lâu và hạn chế đồ uống có cồn rất có lợi."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO_THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.06", "TV.TAT_ACH.THIEN_CO.NGOAI_HINH.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [4323, 9357, 18486, 22523, 5783, 22559, 4320, 9354, 18422, 22520, 18421, 22519, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Làn da và cơ thể của bạn khá nhạy cảm, dễ nổi mẩn kích ứng hoặc nhức mỏi ở vùng xương khớp, gân cơ. Ở trạng thái thể lực thuận lợi, bạn thường duy trì được nền tảng khỏe khoắn và ít khi gặp sự cố lớn. Ngược lại, khi cơ thể mệt mỏi, hệ tiêu hóa vùng bụng và đường hô hấp dễ trở nên nhạy cảm hơn. Bạn nên giữ môi trường sống thoáng sạch, bảo vệ vùng đầu mặt khi vận động và ăn uống ấm bụng, điều độ."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.07", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG_THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [13002, 18452, 18429, 4376, 4405, 5784, 9336, 18508, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nền tảng thể chất khá an toàn, ít khi phải đối mặt với rủi ro lớn hay bất ổn nghiêm trọng. Hệ tiêu hóa là vùng gắn liền với thể trạng của bạn, nhưng nhìn chung vẫn giữ được nhịp ổn định nếu ăn uống điều độ. Khi cơ thể có lúc mệt mỏi hay đau yếu, bạn thường mau hồi phục và dễ gặp người hỗ trợ đúng lúc."
+  - id: "TV.TAT_ACH.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.TU_VI_THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06", "TV.TAT_ACH.THIEN_PHU_TU_VI.SUC_KHOE.01"]
+    rule_ids: [4457, 21295, 22547, 18480, 22511, 18433, 18418, 22510, 19858, 25854, 22548]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng sức khỏe của bạn được bảo vệ rất vững vàng, giúp hạn chế tối đa các rủi ro bất ngờ lẫn bệnh nặng. Trong suốt cuộc sống, bạn ít khi bị bệnh tật đeo bám dai dẳng hay gặp biến cố nguy hiểm về thể chất. Khi không may cơ thể gặp bất ổn, bạn thường có người kịp thời nâng đỡ và dễ tìm được thầy thuốc giỏi chữa trị."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03", "TV.TAT_ACH.VU_KHUC_THIEN_TUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05", "TV.TAT_ACH.CHI.SUC_KHOE.01"]
+    rule_ids: [9341, 18426, 4552, 18448, 22530, 9342, 18450, 22573, 2531]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường ít gặp những chấn thương đột ngột, nhưng làn da và tay chân lại nhạy cảm, dễ để lại dấu vết nhỏ. Sắc mặt và hệ tuần hoàn khí huyết đôi lúc dễ lộ vẻ mệt mỏi hoặc giữ nước nhẹ nếu sinh hoạt thiếu điều độ. Người hợp hành Kim hoặc Thủy thường giữ thể trạng ổn định, trong khi hành Mộc hay Hỏa cần chăm sóc kỹ hơn. Bạn nên duy trì thói quen vận động nhẹ cho khớp gân cơ, tránh ngồi lâu để bảo vệ đường ruột và hệ tiêu hóa."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.LIEM_TRINH_PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02", "TV.TAT_ACH.PHA_QUAN_LIEM_TRINH.SUC_KHOE.01"]
+    rule_ids: [18515, 22545, 9328, 18431, 22542, 18455, 22587, 22590]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ngay từ thuở còn ẵm ngửa, bạn đã hay nổi mụn nhọt và gặp nhiều trục trặc nhỏ về sức khỏe. Về tổng thể, bạn ít khi vướng phải các biến cố lớn hay tai nạn nghiêm trọng lên cơ thể. Điểm yếu đáng lưu ý nhất nằm ở vùng lưng cùng tay chân vốn dễ để lại tì vết hoặc phát sinh bất ổn."
+  - id: "TV.TAT_ACH.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [5783, 22559, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Điểm nhạy cảm rõ nét trên cơ thể bạn tập trung ở vùng bụng và hệ hô hấp. Trong sinh hoạt thường ngày, bạn rất dễ gặp những cơn đau bụng bất chợt hoặc cảm giác khó chịu kéo dài ở đường tiêu hóa. Bên cạnh đó, phổi và đường thở cũng có phần kém bền nên bạn cần giữ gìn đều đặn."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [13002, 18452, 18424, 22528, 4405, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sức khỏe của bạn có hai mặt song song giữa khả năng hồi phục nhanh và sự nhạy cảm với các vấn đề vặt. Bạn dễ bị đau đầu hoặc mệt mỏi, cảm lạnh, nóng sốt mỗi khi thời tiết thay đổi. Bù lại, thể trạng của bạn có sức đề kháng tốt giúp hạn chế các biến cố lớn. Mỗi lúc đau ốm, bạn thường mau khỏe lại hoặc dễ gặp thầy thuốc giỏi hỗ trợ kịp thời."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03", "TV.TAT_ACH.THIEN_CO_CU_MON.SUC_KHOE.02"]
+    rule_ids: [4321, 9355, 18487, 5782, 18445, 4320, 9354, 4145, 22567, 18421, 22519, 22521]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi còn nhỏ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt và nổi mẩn ngoài da. Theo thời gian, vùng xương khớp, gân cơ cùng sự ổn định của trạng thái tinh thần cần được bạn quan tâm nhiều hơn. Trên cơ thể, vùng miệng và hệ cơ quan sinh sản cũng là những khu vực nhạy cảm cần giữ gìn vệ sinh cẩn thận. Thói quen ngủ đủ giấc, thư giãn đầu óc và vận động giãn cơ nhẹ nhàng sẽ giúp khí huyết lưu thông tốt hơn."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [4376, 5784, 9336, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Điểm nhạy cảm đặc trưng trên cơ thể bạn nằm ở toàn bộ hệ thống tiêu hóa vốn kém ổn định từ bản chất. Bạn rất dễ bị đau bụng hoặc gặp các rối loạn liên quan đến đường ăn uống hằng ngày. Tuy nhiên, nếu rơi vào thế thuận lợi thì mức độ đau yếu cũng được giảm nhẹ đi đáng kể."
+  - id: "TV.TAT_ACH.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02"]
+    rule_ids: [4457, 21295, 22547, 18433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể trạng của bạn có sức che chở tốt nên rất ít khi bị những căn bệnh nặng hay sự cố lớn làm phiền. Nhiều vấn đề sức khỏe nếu phát sinh cũng thường được giảm nhẹ, giúp bạn tránh bớt ảnh hưởng nghiêm trọng. Khi không may vướng vào bất ổn thể chất, bạn luôn dễ có người kịp thời hỗ trợ để nhanh chóng vượt qua."
+  - id: "TV.TAT_ACH.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05"]
+    rule_ids: [18451, 18450, 22573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dù ít khi gặp va chạm bất ngờ, thể trạng của bạn ở giai đoạn kém thuận lại dễ suy giảm sức bền vận động. Làn da và hệ tuần hoàn thường là vùng nhạy cảm, dễ khiến sắc mặt kém tươi hoặc có dấu hiệu giữ nước. Bạn nên duy trì thói quen vận động vừa sức, giữ chế độ ăn nhạt vừa phải và kiểm tra sức khỏe định kỳ."
+  - id: "TV.TAT_ACH.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAM_LANG.SUC_KHOE.06", "TV.TAT_ACH.TU_VI.SUC_KHOE.13", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06"]
+    rule_ids: [18442, 2532, 18418, 22510, 18482, 19858, 25854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sức khỏe của bạn ít gặp tai nạn quá lớn, nhưng lại dễ vướng các vấn đề lặt vặt kéo dài khá dai dẳng. Thể lực và sức bền đôi lúc hơi yếu, trong sinh hoạt vẫn cần đề phòng va chạm bất ngờ. Bên cạnh đó, tâm lý dễ căng thẳng vì những chuyện lúng túng về tiền bạc hay tình cảm. Dù vậy, khi đau ốm bạn vẫn thường gặp thầy thuốc giỏi và nên nghỉ ngơi đều đặn."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC_THAT_SAT.SUC_KHOE.01", "TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03"]
+    rule_ids: [9341, 18426, 9344, 18500, 18454, 22580, 4552, 22530]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Ngay từ thuở nhỏ, bạn đã dễ trải qua nhiều va chạm khi chạy nhảy hoặc trầy xước ở tay chân. Theo thời gian, làn da của bạn khá nhạy cảm và cần được giữ vệ sinh và chăm sóc kỹ để tránh kích ứng kéo dài. Khi trưởng thành, điểm yếu sức khỏe tập trung chủ yếu ở hệ tiêu hóa và đường ruột và hệ tiêu hóa. Bạn nên giữ thói quen ăn chậm nhai kỹ, tăng cường rau xanh uống đủ nước và tránh ngồi lâu."
+  - id: "TV.TAT_ACH.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06"]
+    rule_ids: [5782, 18445, 4145, 22567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ thuở nhỏ đến tuổi trẻ, hệ tuần hoàn máu và làn da của bạn dễ tích nhiệt, nhạy cảm và hay nổi mẩn. Trên cơ thể, vùng miệng là điểm dễ phản ứng khi mệt mỏi, đồng thời hệ cơ quan sinh sản cũng cần được giữ gìn. Bạn nên duy trì thói quen ăn uống thanh mát, uống đủ nước và chú trọng vệ sinh cá nhân sạch sẽ mỗi ngày."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.LIEM_TRINH_THIEN_PHU.SUC_KHOE.01"]
+    rule_ids: [4457, 21295, 22547, 18433, 9328, 18431, 22542, 22546]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe của bạn được bảo vệ khá tốt nên ít khi vướng phải bệnh nặng hay biến cố nguy hiểm. Nếu không may gặp sự cố bất ngờ về thể chất, bạn cũng thường có người kịp thời giúp đỡ. Dù vậy, vùng lưng cùng tay chân của bạn vẫn dễ để lại tì vết cần lưu ý giữ gìn."
+  - id: "TV.TAT_ACH.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02"]
+    rule_ids: [18455, 22587]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong những năm tháng thơ ấu, làn da và hệ tuần hoàn máu của bạn còn non yếu nên khá dễ kích ứng. Cơ thể khi nhỏ thường dễ nổi mẩn đỏ do tích nhiệt, khiến sắc vóc bên ngoài đôi lúc kém tươi nhuận. Thói quen tắm rửa dịu nhẹ, giữ da khô thoáng và bổ sung thực phẩm giàu vitamin sẽ giúp thể trạng khỏe khoắn hơn."
+  - id: "TV.TAT_ACH.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [5783, 22559, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe của bạn có hai điểm nhạy cảm cần theo dõi sát sao là vùng bụng và hệ thống hô hấp. Trong đời sống thường ngày, bạn rất hay gặp những cơn đau bụng bất chợt hoặc tình trạng khó chịu kéo dài ở đường tiêu hóa. Song song đó, phổi và đường thở của bạn cũng kém bền vững, dễ bị suy yếu nếu thiếu sự chăm sóc."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [18424, 22528, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nền tảng thể chất của bạn tương đối nhạy cảm và dễ phát sinh nhiều vấn đề vặt qua từng giai đoạn. Bạn rất hay gặp tình trạng đau đầu hoặc dễ cảm lạnh, nóng sốt mỗi khi thời tiết thay đổi. Vì sức đề kháng không thật sự ổn định, bạn nên ngủ đủ giấc và giữ ấm cơ thể để tránh mệt mỏi lặp lại."
+  - id: "TV.TAT_ACH.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAM_LANG.SUC_KHOE.05"]
+    rule_ids: [18441]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Xét về mức độ an toàn cho cơ thể, bạn sở hữu nền tảng khá yên ổn và ít khi gặp phải những tai nạn bất ngờ. Các hoạt động di chuyển hay sinh hoạt hằng ngày của bạn thường diễn ra suôn sẻ, hạn chế được nhiều va chạm đáng tiếc. Nhờ sự vững vàng này, thể chất của bạn giữ được trạng thái bình an và ít chịu tổn thương đột ngột."
+  - id: "TV.TAT_ACH.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT.SUC_KHOE.02"]
+    rule_ids: [18454, 22580]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường sức khỏe của bạn mang hai dấu hiệu khá rõ chia theo từng giai đoạn trưởng thành của cơ thể. Khi còn bé, bạn dễ gặp va chạm hay té ngã ngoài ý muốn nên cần được chú ý lúc vui chơi. Bước sang tuổi trưởng thành, đường ruột và hệ tiêu hóa nhạy cảm hơn, đòi hỏi bạn tránh ngồi lâu và ăn nhiều chất xơ."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO_THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [4322, 9356, 18488, 22522, 4320, 9354, 13002, 18452, 18421, 22519, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù thể trạng đôi lúc gặp các trục trặc nhỏ, cơ thể bạn vẫn có sức đề kháng tốt giúp giảm nhẹ biến cố lớn. Những vùng cần lưu tâm chăm sóc thường là làn da dễ kích ứng, xương khớp gân cơ và khu vực vùng bụng dưới. Bạn nên giữ môi trường sống khô thoáng, vận động điều độ và ưu tiên thực phẩm thanh mát để giảm tích nhiệt. Riêng với phụ nữ trong giai đoạn thai kỳ, việc thăm khám và theo dõi định kỳ là thói quen rất cần thiết."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [4376, 5784, 9336, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Điểm yếu đặc trưng trên cơ thể bạn tập trung ở bộ máy tiêu hóa vốn kém lành mạnh từ bản chất. Bạn rất dễ bị đau bụng hoặc gặp các rối loạn liên quan đến đường ăn uống hằng ngày. Nếu gặp vị thế thuận lợi thì bạn sẽ ít đau yếu, ngược lại khi bất lợi đường tiêu hóa càng nhạy cảm hơn."
+  - id: "TV.TAT_ACH.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.TU_VI_THIEN_TUONG.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05"]
+    rule_ids: [18449, 18418, 22510, 18450, 18483, 19858, 25854, 22573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng thể trạng của bạn được che chở rất tốt nên ít khi gặp phải biến cố lớn hay bệnh nặng. Nếu không may có lúc đau yếu, bạn cũng thường gặp đúng thầy thuốc giỏi để kịp thời chữa trị. Tuy vậy, sắc mặt và làn da của bạn lại thường dễ bị vàng phù."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03"]
+    rule_ids: [9341, 18426, 4552, 22530]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ thuở nhỏ, bạn dễ gặp va chạm khiến vùng đầu mặt hoặc tay chân đôi khi để lại dấu vết nhỏ. Khi trưởng thành, làn da vẫn khá nhạy cảm và cần được bảo vệ kỹ trước các tác nhân dễ gây kích ứng. Người hợp hành Kim hoặc Thủy thường có khí huyết ổn định, trong khi hành Mộc hay Hỏa cần giữ gìn nhiều hơn. Thói quen vận động giãn cơ đều đặn và hạn chế ngồi liên tục sẽ hỗ trợ tốt cho khớp cùng tiêu hóa dưới."
+  - id: "TV.TAT_ACH.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06"]
+    rule_ids: [5782, 18445, 4145, 22567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ thuở nhỏ đến tuổi trẻ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây nổi mẩn. Trên cơ thể, vùng miệng và hệ cơ quan sinh sản là những bộ phận cần được bạn quan tâm giữ gìn cẩn thận. Bạn hợp duy trì chế độ ăn uống thanh đạm, uống đủ nước và giữ thói quen sinh hoạt sạch sẽ, điều độ."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.02", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.06", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04"]
+    rule_ids: [18510, 18442, 22543, 9328, 9329, 18431, 22542]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ thuở nhỏ, làn da của bạn đã khá nhạy cảm và dễ nổi mẩn, để lại dấu vết ở lưng hay tay chân. Trong sinh hoạt hằng ngày, bạn cần thận trọng khi đi lại hoặc làm việc để tránh các va chạm bất ngờ. Đặc biệt, vùng mắt và thị lực là khu vực dễ mỏi hoặc suy giảm nên cần được bảo vệ và nghỉ ngơi hợp lý. Bạn nên hạn chế nhìn màn hình quá lâu, bổ sung thực phẩm tốt cho mắt và giữ nếp sinh hoạt điều độ."
+  - id: "TV.TAT_ACH.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [5783, 22559, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Hai khu vực dễ phát sinh bất ổn nhất trên cơ thể bạn tập trung vào vùng bụng và hệ hô hấp. Trong sinh hoạt thường ngày, bạn hay bị những cơn đau bụng làm phiền, khiến đường tiêu hóa kém thoải mái. Bên cạnh đó, chức năng phổi và đường hô hấp của bạn cũng có phần nhạy cảm, dễ bị suy yếu khi thời tiết bất lợi."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [18424, 22528, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Thể trạng của bạn nhìn chung chưa thật vững nên dễ vướng những trục trặc sức khỏe lặt vặt trong sinh hoạt. Bạn hay bị đau đầu, nhức mỏi hoặc dễ cảm mạo mỗi lúc trái gió trở trời. Việc duy trì nếp sinh hoạt đều đặn, uống đủ nước và tránh thức khuya sẽ giúp sức bền của bạn ổn định hơn."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03"]
+    rule_ids: [4320, 9354, 18421, 22519]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ thuở nhỏ, sức khỏe của bạn đã khá nhạy cảm và dễ phản ứng khi thời tiết thay đổi thất thường. Khi trưởng thành, làn da dễ kích ứng cùng vùng xương khớp, gân cơ là những nơi cần được quan tâm chăm sóc kỹ. Bạn nên giữ không gian sinh hoạt thoáng mát, tránh ẩm thấp và duy trì thói quen vận động giãn cơ mỗi ngày. Riêng phụ nữ khi bước vào thai kỳ cần chủ động đi khám định kỳ và theo dõi thể trạng thật sát sao."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [4376, 5784, 9336, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe tổng quát của bạn có nền tảng khá tốt khi ít phải đối mặt với những căn bệnh lớn hay biến cố bất ngờ. Tuy vậy, điểm yếu đặc trưng trên cơ thể bạn lại nằm ở toàn bộ hệ thống tiêu hóa vốn kém lành mạnh. Bạn dễ bị đau bụng hoặc rối loạn đường ăn uống trong sinh hoạt hằng ngày. Dù vậy, ở vị thế thuận lợi này, tần suất đau yếu của bạn vẫn được giảm nhẹ đi đáng kể."
+  - id: "TV.TAT_ACH.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [13002, 18452, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể trạng của bạn sở hữu khả năng tự bảo vệ rất cao, giúp hạn chế tối đa các biến cố sức khỏe và chuyển từ nguy sang an. Bạn không thường mang sẵn những bệnh lý nặng nề hay chịu đựng chứng đau yếu dai dẳng. Ngay cả lúc không may đau ốm, cơ thể bạn cũng thường mau bình phục hoặc gặp được thầy thuốc giỏi tận tình cứu chữa."
+  - id: "TV.TAT_ACH.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02"]
+    rule_ids: [4457, 21295, 22547, 18433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sức khỏe của bạn được che chở khá vững chắc, giúp né tránh hoặc giảm nhẹ phần lớn các vấn đề nghiêm trọng. Trong cuộc sống thường ngày, bạn ít khi gặp phải biến cố lớn hay tổn thương nặng về thể chất. Nếu chẳng may có lúc đau yếu bất ngờ, bạn vẫn dễ gặp được người hỗ trợ kịp thời để mau bình phục."
+  - id: "TV.TAT_ACH.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05"]
+    rule_ids: [18450, 22573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong sinh hoạt hằng ngày, bạn ít khi gặp phải những va chạm bất ngờ hay chấn thương đột ngột lên cơ thể. Ngược lại, hệ tuần hoàn khí huyết và làn da lại khá nhạy cảm, dễ có biểu hiện kém tươi hoặc giữ nước nhẹ. Bạn nên duy trì thói quen vận động đều đặn, hạn chế ăn quá mặn và ngủ nghỉ đúng giờ để khí huyết lưu thông."
+  - id: "TV.TAT_ACH.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.TU_VI_THAT_SAT.SUC_KHOE.01", "TV.TAT_ACH.TU_VI_THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06"]
+    rule_ids: [18454, 22580, 4517, 18484, 18418, 22510, 19858, 25854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nền tảng sức khỏe của bạn có sức đề kháng tốt, giúp giảm nhẹ phần lớn các biến cố hay trục trặc nghiêm trọng. Nhờ sự ổn định vững vàng này, ngay cả khi hay va chạm lúc nhỏ, mức độ rủi ro vẫn được hạn chế nhiều. Khi lớn lên, bạn nên chăm sóc đường ruột và hệ tiêu hóa bằng cách ăn nhiều chất xơ và tránh ngồi yên quá lâu. Nếu có lúc cơ thể mệt mỏi, bạn cũng thường dễ tìm được người hướng dẫn chăm sóc sức khỏe phù hợp."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC_PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN_VU_KHUC.SUC_KHOE.01"]
+    rule_ids: [9341, 18426, 22530, 18455, 22587, 18502, 22588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thuở nhỏ của bạn dễ gặp nhiều va chạm khiến vùng đầu mặt hoặc tay chân đôi lúc để lại dấu vết nhỏ. Làn da và hệ tuần hoàn khi bé cũng khá nhạy cảm, dễ tích nhiệt gây kích ứng ngoài da. Khi trưởng thành, làn da vẫn cần giữ vệ sinh và chăm sóc kỹ, đồng thời vùng mắt và thị lực rất dễ mỏi hoặc nhạy cảm. Bạn nên bảo vệ mắt khi làm việc với ánh sáng mạnh, cho mắt nghỉ ngơi và giữ vệ sinh da sạch thoáng."
+  - id: "TV.TAT_ACH.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06"]
+    rule_ids: [5782, 18445, 2537, 2541, 4145, 22567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi còn nhỏ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây kích ứng nhẹ. Trên cơ thể, vùng miệng, vùng chân và hệ cơ quan sinh sản là những khu vực cần được giữ gìn cẩn thận. Khi di chuyển, bạn cần chú ý quan sát để tránh va chạm giao thông, trượt ngã hoặc tiếp xúc thú vật lạ. Bên cạnh đó, việc ăn uống điều độ và hạn chế đồ uống có cồn sẽ giúp bạn bảo vệ sức khỏe bền lâu."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH_THIEN_TUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05"]
+    rule_ids: [18449, 2537, 2541, 9328, 18431, 22542, 18450, 18511, 22573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe của bạn tuy ít gặp phải biến cố quá nghiêm trọng nhưng sắc mặt và làn da lại dễ bị vàng phù. Vùng lưng cùng tay chân rất nhạy cảm, dễ để lại tì vết hoặc phát sinh các vấn đề ở phần chân. Khi đi lại, bạn cần đề phòng va chạm xe cộ, té ngã hay bị súc vật cắn. Ngoài ra, thói quen ăn uống và rượu chè quá độ cũng dễ khiến bạn sinh bệnh."
+  - id: "TV.TAT_ACH.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02"]
+    rule_ids: [2537, 2541, 18455, 22587]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thuở thơ ấu, làn da và hệ tuần hoàn máu của bạn khá non yếu nên dễ kích ứng hoặc nổi mẩn. Khi trưởng thành, vùng chân và khớp gối trở thành điểm nhạy cảm dễ mỏi nếu bạn đi lại hoặc đứng quá lâu. Lúc tham gia giao thông, bạn cần giữ sự tập trung để phòng tránh trượt ngã, va chạm hay bị vật nuôi cắn. Đồng thời, chế độ ăn uống chừng mực và tránh lạm dụng đồ uống có cồn sẽ rất tốt cho thể trạng của bạn."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [18424, 22528, 2537, 2541, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nền tảng sức khỏe của bạn khá nhạy cảm, dễ gặp những trục trặc vặt trong đời sống hằng ngày. Bạn hay bị đau đầu, dễ cảm lạnh khi đổi mùa và vùng chân cũng dễ bị nhức mỏi hoặc chấn thương. Khi đi lại bên ngoài, bạn cần chú ý phòng tránh tai nạn xe cộ, té ngã hay bị động vật cắn. Ngoài ra, bạn nên tiết chế ăn uống và rượu bia để giữ thể lực lâu dài."
+  - id: "TV.TAT_ACH.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAM_LANG.SUC_KHOE.10", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.06", "TV.TAT_ACH.CHI.SUC_KHOE.02"]
+    rule_ids: [9377, 9378, 18442, 2537, 2541]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sức khỏe của bạn chịu tác động rất lớn từ nếp sinh hoạt và sự tiết chế trong ăn uống hằng ngày. Nếu thiếu điều độ, hay tiệc tùng hoặc dùng nhiều rượu bia, thể lực của bạn sẽ nhanh chóng suy giảm. Khi di chuyển ngoài đường, bạn cũng dễ gặp va chạm xe cộ, té ngã hay bị động vật cắn. Bên cạnh đó, vùng chân và khớp gối là nơi bạn cần giữ gìn cẩn thận khi vận động."
+  - id: "TV.TAT_ACH.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.02"]
+    rule_ids: [18454, 22580, 2537, 2541]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ lúc còn nhỏ, bạn đã dễ trải qua nhiều va chạm hay té ngã ngoài ý muốn trong sinh hoạt hằng ngày. Lớn lên, đường ruột và hệ tiêu hóa cùng đôi chân trở thành những điểm nhạy cảm cần được bạn quan tâm chăm sóc kỹ. Khi tham gia giao thông hay hoạt động ngoài trời, bạn cần cẩn thận tránh trượt ngã, va chạm hoặc thú vật lạ. Thói quen ăn uống điều độ, tránh ngồi lâu và hạn chế rượu bia sẽ giúp cơ thể duy trì sự khỏe khoắn."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03"]
+    rule_ids: [4320, 9354, 2537, 2541, 18421, 22519]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thể trạng của bạn dễ chịu tác động bởi thời tiết nóng ẩm, khiến làn da dễ kích ứng và xương khớp hay mỏi. Trong sinh hoạt hằng ngày, bạn cần giữ gìn đôi chân, đồng thời cẩn trọng khi đi lại để tránh trượt ngã hay va chạm. Thói quen ăn uống thanh đạm và hạn chế đồ uống có cồn sẽ giúp cơ thể giảm bớt cảm giác nặng nề. Riêng phụ nữ trong giai đoạn thai kỳ cần chủ động thăm khám định kỳ để theo dõi sức khỏe được chu đáo."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG_THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [5783, 22559, 2537, 2541, 4376, 5784, 9336, 9338, 9366, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Điểm yếu rõ rệt trên cơ thể bạn nằm ở hệ thống tiêu hóa kém ổn định, khiến bạn dễ bị đau bụng hay rối loạn ăn uống. Bên cạnh đó, phổi và đường hô hấp cũng có phần nhạy cảm, dễ suy yếu khi thiếu chăm sóc. Trong sinh hoạt hằng ngày, bạn cần giữ gìn vùng chân, phòng tránh tai nạn xe cộ, té ngã hay bị súc vật cắn. Việc ăn uống và rượu chè quá độ cũng dễ làm bạn sinh bệnh."
+  - id: "TV.TAT_ACH.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [13002, 18452, 2537, 2541, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể chất của bạn có sức đề kháng và khả năng giảm nhẹ bệnh tật rất hiệu quả, giúp hạn chế nhiều biến cố lớn. Khi không may đau ốm, bạn thường mau bình phục hoặc gặp được thầy thuốc giỏi tận tâm chữa trị. Dù vậy, trong sinh hoạt hằng ngày bạn vẫn cần đề phòng va chạm xe cộ, té ngã, động vật cắn và các vấn đề ở phần chân. Ngoài ra, việc ăn uống hay rượu chè quá độ cũng dễ làm phát sinh bệnh tật cho bạn."
+  - id: "TV.TAT_ACH.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.TU_VI.SUC_KHOE.15", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06"]
+    rule_ids: [9312, 9313, 2537, 2541, 18418, 22510, 19858, 25854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe của bạn được bảo vệ khá tốt, giúp giảm bớt nhiều căn bệnh nặng nề hay các rủi ro nghiêm trọng. Nếu cơ thể có lúc đau yếu, bạn cũng thường gặp may mắn tìm được thầy thuốc giỏi giúp mau chóng vượt qua. Tuy nhiên, trong đời sống hằng ngày bạn vẫn cần thận trọng phòng tránh tai nạn xe cộ, té ngã, động vật cắn và bệnh ở chân. Thói quen ăn uống, rượu chè quá độ cũng là yếu tố dễ khiến bạn sinh bệnh."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03", "TV.TAT_ACH.VU_KHUC_THIEN_PHU.SUC_KHOE.01"]
+    rule_ids: [4457, 21295, 22547, 9341, 18426, 4552, 2537, 2541, 18433, 22530, 18495]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có nền tảng sức khỏe ổn định giúp giảm nhẹ nguy cơ gặp trục trặc lớn, nhưng làn da và tay chân khá nhạy cảm. Người hợp hành Kim hoặc Thủy thường có khí huyết tốt, trong khi hành Mộc hay Hỏa cần chú ý khớp và tiêu hóa dưới. Khi di chuyển hoặc vận động, bạn nên giữ gìn đôi chân, tránh trượt ngã và hạn chế đồ uống có cồn. Thói quen vận động giãn cơ đều đặn và tránh ngồi quá lâu sẽ giúp cơ thể bạn thêm dẻo dai, nhẹ nhàng."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT_LIEM_TRINH.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH_THAT_SAT.SUC_KHOE.01", "TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.LIEM_TRINH_THAT_SAT.SUC_KHOE.03"]
+    rule_ids: [5785, 22582, 9333, 18513, 18454, 22580, 9328, 18431, 22542, 22544]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Thuở còn bé, bạn dễ trải qua những va chạm khi vui chơi hoặc trầy xước nhẹ ở vùng lưng và tay chân. Khi trưởng thành, đường ruột và hệ tiêu hóa nhạy cảm hơn nên bạn cần tránh ngồi lâu và ăn thêm nhiều chất xơ. Đôi mắt và thị lực cũng là khu vực dễ mỏi, đòi hỏi bạn cho mắt nghỉ ngơi hợp lý mỗi ngày. Ngoài ra, lúc đi lại hay dùng vật sắc nhọn, bạn nên giữ thói quen làm chậm và cẩn thận."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG_THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [18424, 22528, 9348, 9366, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sức khỏe của bạn khá nhạy cảm và thường dễ phát sinh những đợt mệt mỏi nhỏ nối tiếp nhau kéo dài. Bạn hay bị đau đầu hoặc dễ cảm lạnh, nóng sốt mỗi khi thời tiết thay đổi thất thường. Bên cạnh đó, vùng bụng và đường tiêu hóa cũng dễ có cảm giác đau âm ỉ gây khó chịu. Duy trì giờ giấc nghỉ ngơi đều đặn và ăn chín uống sôi sẽ giúp bạn cải thiện thể lực."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03"]
+    rule_ids: [4320, 9354, 18421, 22519]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ thuở còn nhỏ, thể trạng của bạn đã khá nhạy cảm và dễ phản ứng trước thay đổi của môi trường. Về sau, làn da dễ kích ứng cùng vùng xương khớp, gân cơ là những khu vực cần được bạn chăm sóc kỹ. Bạn nên giữ không gian sống khô thoáng, ăn uống thanh mát và vận động giãn cơ đều đặn mỗi ngày. Riêng phụ nữ khi bước vào thời kỳ mang thai cần đi kiểm tra định kỳ và theo dõi sức khỏe sát sao."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_DONG_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [9337, 18505, 22538, 5782, 18445, 4145, 22567, 4376, 5784, 9336, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi còn nhỏ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây kích ứng nhẹ. Ngoài ra, trạng thái tinh thần và hệ tiêu hóa cũng dễ mệt mỏi khi bạn chịu áp lực kéo dài. Trên cơ thể, vùng miệng, khu vực vùng bụng dưới và cơ quan sinh sản là những nơi cần giữ gìn vệ sinh kỹ. Bạn nên giữ tâm lý thư giãn, ăn uống nhẹ bụng đúng giờ và tránh thức khuya để cơ thể phục hồi tốt."
+  - id: "TV.TAT_ACH.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [13002, 18452, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể trạng của bạn có nền tảng vững vàng, ít khi gặp rủi ro lớn và thường chuyển từ nguy sang an. Bản chất cơ địa của bạn không mang sẵn mầm bệnh đặc thù mà lại có khả năng tự phục hồi rất hiệu quả. Nếu có lúc không may đau ốm, bạn cũng thường mau chóng bình phục hoặc gặp được thầy thuốc giỏi giúp đỡ kịp thời."
+  - id: "TV.TAT_ACH.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02"]
+    rule_ids: [4457, 21295, 22547, 18433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe của bạn được bảo vệ rất tốt nên ít khi phải đối mặt với những căn bệnh nặng hay biến cố nguy hiểm. Những trục trặc thể chất nếu có phát sinh cũng thường được giảm nhẹ đáng kể, giúp bạn tránh bớt ảnh hưởng xấu. Ngay cả khi vướng vào sự cố sức khỏe bất ngờ, bạn vẫn luôn có người kịp thời ra tay hỗ trợ."
+  - id: "TV.TAT_ACH.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05"]
+    rule_ids: [18450, 22573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn ít khi vướng phải va chạm bất ngờ hay những chấn thương đột ngột trong đời sống sinh hoạt thường ngày. Tuy nhiên, thể chất của bạn dễ bộc lộ điểm nhạy cảm ở hệ tuần hoàn khí huyết và làn da giữ nước nhẹ. Bạn hợp duy trì chế độ ăn giảm mặn, ngủ đủ giấc và vận động vừa sức để sắc mặt thêm tươi tỉnh."
+  - id: "TV.TAT_ACH.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02", "TV.TAT_ACH.TU_VI_PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06", "TV.TAT_ACH.TU_VI_PHA_QUAN.SUC_KHOE.02"]
+    rule_ids: [18418, 22510, 18455, 22587, 18485, 19858, 25854, 22512]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong giai đoạn thơ ấu, làn da và hệ tuần hoàn máu của bạn khá nhạy cảm, dễ nổi mẩn do tích nhiệt. Càng trưởng thành, sức khỏe từng bước ổn định hơn và khi có trục trặc bạn dễ gặp người hỗ trợ phù hợp. Dù vậy, bạn vẫn nên duy trì chế độ nghỉ ngơi hợp lý và ăn uống cân bằng để điều hòa khí huyết."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.04", "TV.TAT_ACH.VU_KHUC_THAM_LANG.SUC_KHOE.04", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.09", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03"]
+    rule_ids: [9341, 18426, 18496, 4552, 18440, 22534, 2538, 22530]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Ở vị thế thuận lợi này, bạn rất ít khi phải đối mặt với va chạm hay biến cố bất ngờ lên cơ thể. Tuy vậy, làn da vẫn khá nhạy cảm và vùng tay chân dễ để lại dấu vết nhỏ nếu thiếu sự bảo vệ. Người hợp hành Kim hoặc Thủy thường giữ khí huyết khỏe khoắn, trong khi hành Mộc hay Hỏa cần chú ý hơn. Bạn nên tập giãn cơ đều đặn và hạn chế ngồi quá lâu để bảo vệ vùng khớp cùng tiêu hóa dưới."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.CHI.SUC_KHOE.03"]
+    rule_ids: [9328, 18431, 22542, 2539]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ngay từ thuở còn nhỏ đang bú sữa, bạn đã hay nổi mụn nhọt và gặp nhiều trục trặc nhỏ về thể chất. Vùng lưng cùng tay chân của bạn rất nhạy cảm, dễ để lại tì vết ngoài da. Đây cũng là những bộ phận dễ phát sinh bất ổn khiến bạn cần giữ gìn cẩn thận."
+  - id: "TV.TAT_ACH.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.03"]
+    rule_ids: [18455, 22587, 2539]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thuở thơ ấu, làn da và hệ tuần hoàn máu của bạn khá nhạy cảm, dễ kích ứng hoặc nổi mẩn đỏ. Khi trưởng thành, đôi chân và khớp cổ chân trở thành vùng nhạy cảm dễ mỏi nếu vận động quá sức. Lúc tham gia giao thông hay hoạt động ngoài trời, bạn cần cẩn thận tránh trượt ngã, va chạm hay thú vật lạ. Ngoài ra, thói quen ăn uống điều độ và hạn chế đồ uống có cồn sẽ giúp bạn giữ thể trạng ổn định."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.06", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05", "TV.TAT_ACH.THAI_DUONG_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON_THAI_DUONG.SUC_KHOE.01"]
+    rule_ids: [5782, 18445, 18424, 22528, 18425, 4145, 22567, 25855, 18492, 22568]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ thời niên thiếu, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây kích ứng nhẹ. Trong sinh hoạt thường ngày, vùng đầu và khả năng thích nghi thời tiết dễ bị ảnh hưởng lúc giao mùa. Vùng mắt, thị lực cùng khu vực miệng và hệ cơ quan sinh sản là những nơi cần được chăm sóc kỹ. Bạn nên giữ ấm vùng đầu cổ, cho mắt nghỉ ngơi điều độ và duy trì chế độ ăn uống thanh đạm."
+  - id: "TV.TAT_ACH.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAM_LANG.SUC_KHOE.12", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.11", "TV.TAT_ACH.CHI.SUC_KHOE.03"]
+    rule_ids: [9370, 9371, 5787, 2539]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đôi chân là khu vực dễ tổn thương nhất trên cơ thể bạn, rất hay phát sinh bệnh lý hoặc chấn thương kéo dài. Trong lúc di chuyển và sinh hoạt hằng ngày, bạn cần hết sức thận trọng để phòng ngừa tai nạn xe cộ, té ngã hay bị súc vật cắn. Bên cạnh đó, thói quen ăn nhậu và dùng nhiều rượu chè cũng rất dễ trở thành nguyên nhân khiến thể trạng bạn sinh bệnh."
+  - id: "TV.TAT_ACH.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.03"]
+    rule_ids: [18454, 22580, 2539]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thuở còn bé, bạn dễ gặp va chạm hay trầy xước ngoài ý muốn trong lúc vui chơi và di chuyển. Khi trưởng thành, đường ruột và hệ tiêu hóa cùng đôi chân là những khu vực nhạy cảm cần được quan tâm giữ gìn. Lúc đi lại hằng ngày, bạn cần chú ý quan sát để phòng tránh trượt ngã, va chạm giao thông hay thú vật lạ. Thói quen tăng cường chất xơ, tránh ngồi lâu và hạn chế đồ uống có cồn sẽ hỗ trợ rất tốt cho sức khỏe."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO_THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.07", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.03"]
+    rule_ids: [4323, 9357, 18486, 22523, 18435, 22558, 4320, 9354, 18421, 22519, 9366, 2539]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thể trạng của bạn có nền tảng khá vững vàng nên ít khi gặp phải những biến cố sức khỏe nghiêm trọng. Tuy vậy, làn da dễ kích ứng cùng vùng xương khớp, gân cơ là những nơi nhạy cảm cần chú ý chăm sóc. Bạn nên giữ vệ sinh da sạch thoáng, tập giãn cơ nhẹ nhàng mỗi ngày và duy trì sinh hoạt điều độ."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.07", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG_THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [13002, 18452, 18429, 4376, 4405, 5784, 9336, 18508, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng sức khỏe của bạn rất an toàn, ít khi phải đối mặt với những biến cố bất ngờ hay bệnh nặng kéo dài. Tuy hệ thống tiêu hóa là điểm cần lưu tâm trên cơ thể bạn, nhưng ở trạng thái thuận lợi này nó vẫn vận hành khá ổn định. Nếu có lúc không may đau ốm, bạn thường mau chóng hồi phục hoặc gặp được thầy thuốc giỏi tận tình hỗ trợ."
+  - id: "TV.TAT_ACH.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.TU_VI_THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06", "TV.TAT_ACH.THIEN_PHU_TU_VI.SUC_KHOE.01"]
+    rule_ids: [4457, 21295, 22547, 18480, 22511, 18433, 18418, 22510, 19858, 25854, 22548]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu nền tảng thể chất vững chắc với khả năng phòng tránh và giảm nhẹ đáng kể nhiều bệnh tật nghiêm trọng. Trong cuộc sống hằng ngày, bạn rất ít khi gặp phải biến cố lớn hay đau ốm dai dẳng. Ngay cả lúc bất chợt có trục trặc sức khỏe, bạn luôn có người kịp thời giúp đỡ và dễ tìm được thầy thuốc giỏi điều trị."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03", "TV.TAT_ACH.VU_KHUC_THIEN_TUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05", "TV.TAT_ACH.CHI.SUC_KHOE.03"]
+    rule_ids: [9341, 18426, 4552, 18448, 22530, 9342, 18450, 22573, 2539]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn ít khi gặp phải biến cố lớn về thể chất, nhưng sắc mặt, làn da và tay chân khá nhạy cảm. Cơ thể đôi lúc dễ lộ vẻ kém tươi hoặc giữ nước nhẹ, đồng thời vùng da tay chân dễ có dấu vết nhỏ. Người hợp hành Kim hoặc Thủy thường có khí huyết ổn định, trong khi hành Mộc hay Hỏa cần giữ gìn hơn. Bạn nên vận động nhẹ đều đặn, ăn giảm mặn và tránh ngồi quá lâu để bảo vệ khớp cùng tiêu hóa dưới."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.LIEM_TRINH_PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02", "TV.TAT_ACH.PHA_QUAN_LIEM_TRINH.SUC_KHOE.01"]
+    rule_ids: [18515, 22545, 9328, 18431, 22542, 18455, 22587, 22590]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Từ thuở còn ẵm ngửa, thể trạng của bạn đã khá nhạy cảm khi hay nổi mụn nhọt và gặp các chứng vặt. Về tổng thể, bạn lại ít khi phải đối mặt với những biến cố hay tai nạn nghiêm trọng. Điểm dễ gặp trục trặc nhất là vùng lưng cùng tay chân thường hay có tì vết hoặc bất ổn."
+  - id: "TV.TAT_ACH.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_AM.SUC_KHOE.06", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [18434, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng sức khỏe của bạn khá an ổn nên ít phải đối mặt với các căn bệnh nặng hay biến cố bất ngờ. Tuy vậy, vùng bụng lại là điểm nhạy cảm nhất trên cơ thể bạn. Trong sinh hoạt hằng ngày, bạn vẫn dễ gặp những cơn đau bụng làm ảnh hưởng đến sự thoải mái."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.06", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [13002, 18452, 18424, 22528, 18425, 4405, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cơ thể bạn tuy dễ gặp những trục trặc vặt hằng ngày nhưng lại có sức phục hồi rất tốt. Bạn hay bị đau đầu, dễ cảm mạo khi đổi mùa, đồng thời thị lực và đôi mắt cũng cần được giữ gìn kỹ. Bù lại, bạn ít khi gặp phải biến cố lớn làm ảnh hưởng nặng đến thể chất. Mỗi lúc đau ốm, bạn thường mau khỏe lại hoặc dễ gặp được thầy thuốc giỏi hỗ trợ."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03", "TV.TAT_ACH.THIEN_CO_CU_MON.SUC_KHOE.02"]
+    rule_ids: [4321, 9355, 18487, 5782, 18445, 4320, 9354, 4145, 22567, 18421, 22519, 22521]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ thuở nhỏ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt và nổi mẩn nhẹ. Theo thời gian, vùng xương khớp, gân cơ cùng hệ tuần hoàn khí huyết là những nơi cần được chăm sóc đều đặn. Trên cơ thể, vùng miệng và hệ cơ quan sinh sản cũng cần giữ gìn vệ sinh sạch sẽ hằng ngày. Ngoài ra, bạn nên chú trọng nghỉ ngơi hợp lý và thư giãn đầu óc để giữ sự cân bằng tinh thần."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [4376, 5784, 9336, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Điểm yếu nổi bật trên cơ thể bạn nằm ở toàn bộ hệ thống tiêu hóa vốn kém lành mạnh từ bản chất. Bạn rất dễ bị đau bụng hoặc gặp các chứng rối loạn liên quan đến đường ăn uống hằng ngày. Nếu ở vị thế thuận lợi thì mức độ đau yếu sẽ ít đi, còn khi bất lợi đường tiêu hóa càng dễ tổn thương hơn."
+  - id: "TV.TAT_ACH.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02"]
+    rule_ids: [4457, 21295, 22547, 18433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng sức khỏe tương đối vững vàng và khả năng né tránh được nhiều căn bệnh nghiêm trọng. Trong cuộc sống hằng ngày, các trục trặc về thể chất thường được giảm nhẹ nên ít khi trở thành gánh nặng lớn cho bạn. Nếu chẳng may gặp phải sự cố sức khỏe bất ngờ, bạn luôn có người kịp thời hỗ trợ để nhanh chóng vượt qua."
+  - id: "TV.TAT_ACH.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05"]
+    rule_ids: [18451, 18450, 22573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tuy ít gặp va chạm bất ngờ, thể trạng của bạn ở giai đoạn kém thuận lại dễ suy giảm sức bền vận động. Những vùng nhạy cảm thường nằm ở hệ tuần hoàn và làn da, khiến sắc mặt đôi lúc kém tươi hoặc dễ sưng nề nhẹ. Bạn nên tập luyện vừa sức, ăn nhạt hơn trong bữa cơm hằng ngày và khám sức khỏe định kỳ."
+  - id: "TV.TAT_ACH.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAM_LANG.SUC_KHOE.06", "TV.TAT_ACH.TU_VI.SUC_KHOE.14", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06"]
+    rule_ids: [18442, 2540, 18418, 22510, 18482, 19858, 25854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sức khỏe của bạn ít gặp tai nạn quá lớn, nhưng lại dễ vướng những vấn đề rườm rà và kéo dài khó dứt. Thể lực của bạn có phần suy giảm, trong sinh hoạt vẫn cần lưu ý các va chạm bất ngờ. Ngoài ra, áp lực từ chuyện tiền bạc hay tình cảm cũng dễ làm tinh thần thêm mệt. Dù vậy, khi đau ốm bạn thường gặp thầy thuốc giỏi giúp việc hồi phục thuận lợi hơn."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC_THAT_SAT.SUC_KHOE.01", "TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03"]
+    rule_ids: [9341, 18426, 9344, 18500, 18454, 22580, 4552, 22530]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Từ thuở còn bé, bạn đã dễ gặp những va chạm lúc nô đùa hoặc trầy xước nhẹ ở vùng tay chân. Theo thời gian, làn da của bạn khá nhạy cảm và cần được giữ vệ sinh và chăm sóc kỹ để hạn chế kích ứng. Khi trưởng thành, điểm nhạy cảm trên cơ thể tập trung chủ yếu ở hệ tiêu hóa và đường ruột và hệ tiêu hóa. Bạn nên ăn uống đúng giờ, bổ sung chất xơ và tránh ngồi làm việc liên tục nhiều giờ."
+  - id: "TV.TAT_ACH.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06"]
+    rule_ids: [5782, 18445, 2537, 2541, 4145, 22567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi còn nhỏ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây kích ứng nhẹ. Trên cơ thể, vùng miệng, đôi chân và hệ cơ quan sinh sản là những khu vực cần được giữ gìn cẩn thận. Lúc di chuyển hằng ngày, bạn cần chú ý phòng tránh va chạm giao thông, trượt ngã hoặc thú vật lạ. Thói quen ăn uống chừng mực và hạn chế đồ uống có cồn sẽ giúp thể trạng của bạn thêm ổn định."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04", "TV.TAT_ACH.LIEM_TRINH_THIEN_PHU.SUC_KHOE.01"]
+    rule_ids: [4457, 21295, 22547, 2537, 2541, 18433, 9328, 18431, 22542, 22546]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe của bạn được bảo vệ khá tốt trước các căn bệnh nặng, và khi gặp sự cố bạn cũng thường có người kịp thời cứu giúp. Dù vậy, phần chân của bạn lại dễ phát sinh bất ổn cần lưu ý giữ gìn. Trong sinh hoạt và đi lại, bạn cần đề phòng tai nạn xe cộ, té ngã hay bị súc vật cắn. Bên cạnh đó, việc ăn uống và rượu chè quá độ cũng dễ làm bạn sinh bệnh."
+  - id: "TV.TAT_ACH.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02"]
+    rule_ids: [2537, 2541, 18455, 22587]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong những năm tháng thơ ấu, làn da và hệ tuần hoàn máu của bạn khá nhạy cảm, dễ nổi mẩn đỏ. Lớn lên, vùng chân và khớp cổ chân trở thành điểm dễ mỏi nếu bạn đi lại hoặc đứng lâu. Lúc tham gia giao thông hay sinh hoạt ngoài trời, bạn cần cẩn thận tránh trượt ngã, va chạm hay thú vật lạ. Ngoài ra, việc ăn uống điều độ và tránh lạm dụng đồ uống có cồn sẽ bảo vệ sức khỏe tốt hơn."
+  - id: "TV.TAT_ACH.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_AM.SUC_KHOE.06", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [18434, 2537, 2541, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể trạng của bạn nhìn chung ít vướng phải các biến cố bệnh tật nặng nề nhờ nền tảng sức khỏe khá vững. Tuy vậy, vùng bụng lại là điểm nhạy cảm khiến bạn thường dễ bị những cơn đau bụng làm phiền. Trong sinh hoạt và đi lại, bạn cũng cần giữ gìn phần chân, đồng thời đề phòng tai nạn xe cộ, té ngã hay bị động vật cắn. Việc ăn uống và rượu chè quá độ cũng rất dễ khiến bạn sinh bệnh."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.06", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [18424, 22528, 18425, 2537, 2541, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sức khỏe của bạn kém ổn định khi dễ gặp nhiều trục trặc lặt vặt trong sinh hoạt hằng ngày. Bạn thường hay bị đau đầu, cảm lạnh khi đổi mùa, đồng thời thị lực và vùng chân dễ gặp bất ổn. Lúc đi lại bên ngoài, bạn cần thận trọng phòng tránh tai nạn xe cộ, té ngã hay bị động vật cắn. Ngoài ra, việc hạn chế ăn uống quá độ và rượu bia sẽ giúp bạn giữ thể lực tốt hơn."
+  - id: "TV.TAT_ACH.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAM_LANG.SUC_KHOE.05", "TV.TAT_ACH.CHI.SUC_KHOE.02"]
+    rule_ids: [18441, 2537, 2541]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng khá vững vàng giúp giảm thiểu nguy cơ gặp phải những tai nạn lớn bất ngờ. Dù vậy, khi di chuyển và sinh hoạt, bạn vẫn cần phòng tránh va chạm xe cộ, té ngã hay bị súc vật cắn. Bên cạnh vùng chân dễ có bất ổn, việc ăn uống và rượu chè quá độ cũng dễ làm bạn sinh bệnh."
+  - id: "TV.TAT_ACH.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.02"]
+    rule_ids: [18454, 22580, 2537, 2541]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thuở còn bé, bạn thường dễ gặp va chạm hay trầy xước ngoài ý muốn trong sinh hoạt và vui chơi. Khi trưởng thành, đường ruột và hệ tiêu hóa cùng đôi chân trở thành những điểm nhạy cảm cần được chăm sóc kỹ. Trong lúc di chuyển hằng ngày, bạn nên cẩn thận phòng ngừa trượt ngã, va chạm giao thông hay thú vật lạ. Thói quen bổ sung chất xơ, tránh ngồi quá lâu và hạn chế rượu bia sẽ giúp cơ thể khỏe khoắn hơn."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO_THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [4322, 9356, 18488, 22522, 4320, 9354, 13002, 18452, 2537, 2541, 18421, 22519, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thể chất của bạn có sức đề kháng tốt giúp giảm nhẹ các biến cố lớn, nhưng vẫn có vài vùng nhạy cảm. Bạn nên chú ý chăm sóc làn da dễ kích ứng, vùng xương khớp gân cơ, đôi chân và khu vực vùng bụng dưới. Trong sinh hoạt hằng ngày, hãy cẩn thận khi đi lại, hạn chế đồ uống có cồn và giữ không gian thoáng mát. Riêng phụ nữ khi bước vào thời kỳ mang thai cần chủ động đi khám định kỳ để theo dõi sức khỏe."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [2537, 2541, 4376, 5784, 9336, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Điểm nhạy cảm trên cơ thể bạn nằm ở toàn bộ bộ máy tiêu hóa vốn kém ổn định. Nếu ở thế thuận lợi thì bạn ít đau yếu, ngược lại khi bất lợi dễ rối loạn tiêu hóa. Ngoài ra, vùng chân cũng dễ gặp trục trặc và việc dùng nhiều rượu chè dễ làm bạn sinh bệnh. Khi đi lại, bạn cần đề phòng tai nạn xe cộ, té ngã hay bị súc vật cắn."
+  - id: "TV.TAT_ACH.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.02", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.TU_VI_THIEN_TUONG.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06"]
+    rule_ids: [18449, 2537, 2541, 18418, 22510, 18450, 18483, 19858, 25854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng thể chất của bạn được che chở tốt nên ít gặp bệnh nặng, và khi đau ốm bạn cũng thường gặp thầy thuốc giỏi. Tuy vậy, sắc mặt cùng làn da của bạn lại dễ có dấu hiệu vàng phù, đồng thời phần chân hay gặp bất ổn. Trong lúc di chuyển và hoạt động bên ngoài, bạn cần đề phòng tai nạn xe cộ, té ngã, chấn thương hay bị động vật cắn. Việc ăn uống và rượu chè quá độ cũng dễ khiến bạn sinh bệnh."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03"]
+    rule_ids: [9341, 18426, 4552, 2537, 2541, 22530]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Làn da của bạn khá nhạy cảm và vùng tay chân dễ để lại dấu vết nhỏ nếu thiếu sự bảo vệ. Người hợp hành Kim hoặc Thủy thường có khí huyết ổn định, trong khi hành Mộc hay Hỏa cần chú ý khớp và tiêu hóa dưới. Khi di chuyển ngoài đường, bạn nên giữ gìn đôi chân, chú ý quan sát để tránh trượt ngã hay va chạm. Thói quen vận động giãn cơ nhẹ, tránh ngồi quá lâu và hạn chế rượu bia sẽ rất có lợi cho bạn."
+  - id: "TV.TAT_ACH.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06"]
+    rule_ids: [5782, 18445, 4145, 22567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ thuở nhỏ đến tuổi trẻ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây kích ứng. Trên cơ thể, vùng miệng là điểm dễ phản ứng khi mệt mỏi và hệ cơ quan sinh sản cũng cần được giữ gìn. Bạn nên duy trì chế độ ăn thanh đạm, uống đủ nước và giữ vệ sinh cá nhân sạch sẽ hằng ngày."
+  - id: "TV.TAT_ACH.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.02", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.06", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.04"]
+    rule_ids: [18510, 18442, 22543, 9328, 9329, 18431, 22542]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ thuở nhỏ, làn da của bạn đã khá nhạy cảm, dễ nổi mẩn và lưu lại dấu vết ở lưng hay tay chân. Ở thế dễ tổn thương này, bạn cần chú ý bảo vệ cơ thể để phòng tránh những va chạm bất ngờ. Điểm nhạy cảm đáng lưu tâm trên cơ thể chính là vùng mắt và thị lực rất dễ mỏi hoặc suy giảm. Bạn nên cho mắt nghỉ ngơi hợp lý khi nhìn màn hình, ăn thêm rau quả giàu vitamin và đi lại cẩn thận."
+  - id: "TV.TAT_ACH.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_AM.SUC_KHOE.06", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [18434, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể trạng tổng quát của bạn nhìn chung khá yên ổn nên ít phải đối mặt với các biến cố bệnh tật nặng. Tuy vậy, điểm nhạy cảm nhất trên cơ thể bạn lại tập trung ở vùng bụng. Trong đời sống hằng ngày, bạn vẫn hay gặp những cơn đau bụng bất chợt làm ảnh hưởng đến sinh hoạt."
+  - id: "TV.TAT_ACH.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.06", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [18424, 22528, 18425, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nền tảng sức khỏe của bạn hơi nhạy cảm và dễ phát sinh nhiều bất ổn vặt qua từng giai đoạn. Bạn thường hay bị đau đầu hoặc dễ cảm lạnh, nóng sốt mỗi khi thời tiết thay đổi. Đặc biệt, đôi mắt và thị lực là vùng dễ mỏi hoặc suy giảm, nên bạn cần nghỉ ngơi hợp lý và giữ gìn sớm."
+  - id: "TV.TAT_ACH.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.06", "TV.TAT_ACH.THIEN_CO.NGOAI_HINH.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03"]
+    rule_ids: [4320, 9354, 18422, 22520, 18421, 22519]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ thuở nhỏ, thể trạng của bạn đã khá nhạy cảm và dễ phản ứng khi thời tiết thay đổi. Làn da dễ kích ứng cùng vùng xương khớp, gân cơ là những khu vực bạn cần quan tâm chăm sóc đều đặn. Khi vận động, bạn nên chú ý bảo vệ vùng đầu mặt để tránh va chạm để lại dấu vết ngoài ý muốn. Riêng với phụ nữ trong giai đoạn thai kỳ, việc thăm khám định kỳ và theo dõi sát sao là rất cần thiết."
+  - id: "TV.TAT_ACH.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.09"]
+    rule_ids: [4376, 5784, 9336, 22537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe tổng thể của bạn khá an toàn nên ít vướng phải các biến cố lớn hay bệnh nặng. Tuy vậy, điểm yếu đặc trưng trên cơ thể bạn lại nằm ở toàn bộ hệ thống tiêu hóa vốn kém lành mạnh. Bạn dễ bị đau bụng hoặc gặp các rối loạn đường ăn uống. Nhờ vị thế thuận lợi, tần suất đau yếu thường ngày của bạn cũng được giảm bớt phần nào."
+  - id: "TV.TAT_ACH.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [13002, 18452, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể chất của bạn có khả năng tự bảo vệ và chuyển dữ thành lành rất tốt, giúp hạn chế tối đa các biến cố sức khỏe. Cơ địa của bạn không mang sẵn mầm bệnh đặc thù mà thiên về sức hồi phục bền bỉ. Nếu chẳng may đau ốm, bạn cũng thường mau khỏe lại hoặc gặp được thầy thuốc giỏi tận tình hỗ trợ."
+  - id: "TV.TAT_ACH.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.02"]
+    rule_ids: [4457, 21295, 22547, 18433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn sở hữu nền tảng thể trạng khá vững vàng với khả năng giảm nhẹ đáng kể nhiều vấn đề sức khỏe nặng. Trong sinh hoạt thường ngày, bạn ít khi phải đối mặt với rủi ro lớn làm ảnh hưởng sức bền. Ngay cả lúc bất ngờ gặp sự cố đau yếu, bạn vẫn thường có người xuất hiện hỗ trợ kịp thời."
+  - id: "TV.TAT_ACH.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.03", "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.05"]
+    rule_ids: [18450, 22573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong đời sống hằng ngày, bạn ít khi gặp phải va chạm bất ngờ hay những chấn thương đột ngột lên cơ thể. Ngược lại, thể chất của bạn dễ bộc lộ điểm nhạy cảm ở hệ tuần hoàn khí huyết và làn da giữ nước nhẹ. Bạn nên duy trì thói quen vận động nhẹ, ngủ đủ giấc và hạn chế món ăn quá mặn để sắc mặt tươi tắn."
+  - id: "TV.TAT_ACH.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.TU_VI_THAT_SAT.SUC_KHOE.01", "TV.TAT_ACH.TU_VI_THAT_SAT.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI.SUC_KHOE.05", "TV.TAT_ACH.TU_VI.SUC_KHOE.06"]
+    rule_ids: [18454, 22580, 4517, 18484, 18418, 22510, 19858, 25854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Sức khỏe của bạn có sức đề kháng nền tảng vững vàng, giúp giảm nhẹ đáng kể nhiều biến cố hay trục trặc nặng. Nhờ lớp bảo vệ tự nhiên này, dù thuở nhỏ dễ va chạm, mức độ rủi ro vẫn được tiết chế phần nào. Khi trưởng thành, bạn nên chăm sóc đường ruột và hệ tiêu hóa bằng cách bổ sung chất xơ và tránh ngồi yên quá lâu. Nếu có lúc mệt mỏi, bạn cũng thường dễ gặp được người hỗ trợ chăm sóc sức khỏe phù hợp giúp mau hồi phục."
+  - id: "TV.TAT_ACH.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.03", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC_PHA_QUAN.SUC_KHOE.01", "TV.TAT_ACH.PHA_QUAN_VU_KHUC.SUC_KHOE.01"]
+    rule_ids: [9341, 18426, 22530, 18455, 22587, 18502, 22588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ thuở nhỏ, bạn dễ trải qua những va vấp khiến tay chân hoặc đầu mặt đôi lúc để lại dấu vết. Thời thơ ấu, làn da và hệ tuần hoàn cũng khá nhạy cảm, dễ tích nhiệt gây kích ứng ngoài da. Khi lớn lên, ngoài việc chăm sóc làn da dịu nhẹ, bạn cần chú ý giữ gìn vùng mắt và thị lực. Thói quen để mắt nghỉ ngơi hợp lý và bảo vệ cơ thể khi vận động sẽ giúp bạn hạn chế rủi ro."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG_THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [12099, 5783, 22559, 4376, 5784, 9336, 9338, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể trạng của bạn được bảo vệ tốt hơn khi bạn biết lấy lối sống hiền hòa, thiện lành để giảm nhẹ cường độ bất ổn. Điểm yếu dễ thấy trên cơ thể tập trung ở toàn bộ hệ thống tiêu hóa vốn kém ổn định, khiến bạn dễ bị đau bụng. Ngoài ra, phổi và đường hô hấp cũng là vùng nhạy cảm bạn cần theo dõi sát."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG_THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [12099, 18424, 22528, 9348, 9366, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Việc giữ lối sống điềm đạm và thiện lành sẽ giúp bạn giảm nhẹ bớt mức độ dai dẳng của các vấn đề sức khỏe. Tuy vậy, thể trạng của bạn vẫn dễ gặp nhiều đợt mệt mỏi nhỏ nối tiếp nhau liên miên. Bạn thường hay bị đau đầu, cảm mạo khi đổi mùa và đôi lúc đau bụng, rối loạn tiêu hóa. Giữ giờ giấc ăn ngủ điều độ và giữ ấm cơ thể sẽ giúp bạn bớt mệt mỏi."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04"]
+    rule_ids: [12099, 9337, 18505, 22538, 5782, 18445, 4145, 22567, 4376, 5784]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc nuôi dưỡng lối sống hiền hòa, thiện lành sẽ giúp bạn làm dịu bớt cường độ các trục trặc sức khỏe. Từ thuở nhỏ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây kích ứng nhẹ. Bên cạnh đó, trạng thái tinh thần cùng vùng miệng và khu vực vùng bụng dưới cũng là những nơi dễ mệt mỏi. Bạn nên giữ tâm lý thư giãn, ăn uống thanh đạm và giữ vệ sinh cơ thể sạch thoáng mỗi ngày."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.04", "TV.TAT_ACH.VU_KHUC_THAM_LANG.SUC_KHOE.04", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.09"]
+    rule_ids: [12099, 9341, 18426, 18496, 4552, 18440, 22534, 2538]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhờ lối sống thiện lành và nền tảng thể lực tốt, bạn rất ít khi gặp phải biến cố hay va chạm bất ngờ. Tuy vậy, làn da của bạn vẫn khá nhạy cảm và vùng tay chân đôi lúc dễ lưu lại dấu vết nhỏ. Bạn nên chăm sóc da dịu nhẹ, giữ thói quen vận động điều độ để duy trì thể trạng khỏe khoắn lâu dài."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.06", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [12099, 2531, 5782, 18445, 18424, 22528, 18425, 4145, 22567, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Lối sống hiền hòa, thiện lành sẽ giúp bạn giảm nhẹ bớt cường độ của những bất ổn thể chất. Thuở nhỏ làn da dễ kích ứng, còn khi trưởng thành bạn cần giữ gìn vùng đầu và đôi chân nhạy cảm. Lúc đi lại hằng ngày, bạn nên cẩn thận phòng tránh trượt ngã, va chạm giao thông hay tiếp xúc thú vật lạ. Bên cạnh đó, việc giữ ấm khi giao mùa và hạn chế đồ uống có cồn sẽ rất tốt cho bạn."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO_THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.07", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [12099, 2531, 4323, 9357, 18486, 22523, 18435, 22558, 4320, 9354, 18421, 22519, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc giữ lối sống hiền hòa, thiện lành giúp bạn tiết chế bớt cường độ các trục trặc về sức khỏe. Dù vậy, làn da của bạn vẫn dễ nổi nhiều mụn nhọt và vùng chân cần được giữ gìn cẩn thận. Khi đi lại, bạn cũng cần đề phòng xe cộ, té ngã, súc vật cắn và hạn chế rượu chè quá độ."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.07", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05"]
+    rule_ids: [12099, 2531, 13002, 18452, 18429, 4376, 4405, 5784, 9336]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Lối sống thiện lành kết hợp với khả năng chuyển dữ thành lành giúp bạn ít gặp biến cố lớn và giảm nhẹ bệnh tật hiệu quả. Dù vậy, vùng chân của bạn vẫn cần được lưu ý giữ gìn trong sinh hoạt hằng ngày. Khi di chuyển, bạn cần đề phòng xe cộ, té ngã, súc vật cắn và tránh lạm dụng rượu chè."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.06", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [12099, 13002, 18452, 18424, 22528, 18425, 4405, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ giữ lối sống thiện lành cùng khả năng chuyển nguy sang an, bạn ít khi gặp phải các biến cố lớn về thể chất. Khi không may gặp trục trặc sức khỏe, mức độ nặng cũng sớm được giảm nhẹ. Dù vậy, bạn vẫn cần chú ý giữ gìn vì dễ bị đau đầu và cảm nhiễm nóng lạnh."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02"]
+    rule_ids: [12099, 4321, 9355, 18487, 5782, 18445, 4320, 9354, 4145, 22567, 18421]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc giữ nếp sống hiền hòa, thiện lành sẽ giúp bạn làm dịu bớt cường độ của những trục trặc thể chất. Từ thuở nhỏ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây kích ứng nhẹ. Theo thời gian, vùng xương khớp, gân cơ cùng hệ tuần hoàn khí huyết là những nơi cần được chăm sóc kỹ. Bạn nên kết hợp nghỉ ngơi hợp lý, giữ tinh thần thư thái và vận động nhẹ nhàng để cơ thể cân bằng."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.06", "TV.TAT_ACH.TU_VI.SUC_KHOE.14", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.TU_VI.SUC_KHOE.05"]
+    rule_ids: [12099, 18442, 2540, 18418, 22510, 18482, 19858]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Lối sống thiện lành giúp bạn tiết chế bớt cường độ bất ổn, nên tai nạn lớn ít xảy ra nhưng bệnh vặt dễ kéo dài rườm rà, khó chữa. Khí huyết của bạn có phần suy kém, đồng thời trong sinh hoạt vẫn tiềm ẩn các va chạm bất ngờ. Ngoài ra, bạn cũng dễ gặp những tình huống lúng túng trong đời sống."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO_THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [12099, 4322, 9356, 18488, 22522, 4320, 9354, 13002, 18452, 18421, 22519, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc giữ lối sống hiền hòa và lấy điều thiện làm gốc giúp bạn giảm nhẹ đáng kể cường độ bất ổn sức khỏe. Tuy nhiên, làn da dễ kích ứng cùng vùng xương khớp, gân cơ là những điểm nhạy cảm cần bạn chú ý. Bên cạnh đó, khu vực vùng bụng dưới cũng đòi hỏi bạn giữ gìn vệ sinh sạch sẽ và sinh hoạt điều độ. Bạn nên giữ môi trường sống khô thoáng, vận động giãn cơ đều đặn và ưu tiên thực phẩm thanh mát."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.02", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.06", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03"]
+    rule_ids: [12099, 18510, 18442, 22543, 9328, 9329, 18431]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù lối sống hiền hòa giúp giảm nhẹ phần nào rủi ro, bạn vẫn cần cẩn trọng để tránh các va chạm bất ngờ. Đặc biệt, vùng mắt và thị lực là điểm nhạy cảm hàng đầu dễ bị mỏi hoặc suy giảm nếu làm việc quá sức. Việc bảo vệ mắt, cho mắt nghỉ ngơi hợp lý và đi lại cẩn thận hằng ngày là thói quen rất cần thiết."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.07", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05", "TV.TAT_ACH.THIEN_DONG_THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02"]
+    rule_ids: [2537, 2541, 12099, 18435, 22558, 4376, 5784, 9336, 9338, 9366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ lối sống hiền hòa và nền tảng bảo vệ tốt, bạn ít khi vướng phải tai họa hay bệnh tật quá nặng nề. Tuy vậy, vùng chân của bạn vẫn khá nhạy cảm và dễ phát sinh trục trặc. Khi đi lại hằng ngày, bạn cần đề phòng tai nạn xe cộ, té ngã, súc vật cắn và tránh ăn uống rượu chè quá độ."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THAI_DUONG_THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THAI_AM.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [12099, 18424, 22528, 9348, 9366, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sống hiền hòa và giữ tâm thế điềm tĩnh giúp bạn tiết chế bớt sự khó chịu của các đợt đau ốm. Dù vậy, cơ thể bạn vẫn dễ gặp những bất ổn vặt kéo dài nối tiếp nhau trong sinh hoạt. Bạn hay bị đau đầu, cảm lạnh khi giao mùa, đồng thời vùng bụng và tiêu hóa cũng hơi nhạy cảm. Duy trì nếp ăn uống thanh đạm và nghỉ ngơi đều đặn sẽ giúp thể lực ổn định hơn."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04"]
+    rule_ids: [12099, 9337, 18505, 22538, 5782, 18445, 4145, 22567, 4376, 5784]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếp sống hiền hòa, thiện lành giúp bạn tiết chế bớt mức độ khó chịu từ các nhạy cảm dễ phát sinh. Từ thuở nhỏ, hệ tuần hoàn máu và làn da của bạn khá dễ tích nhiệt, gây nổi mẩn ngoài da. Ngoài ra, trạng thái tinh thần cùng vùng miệng và khu vực vùng bụng dưới cũng dễ mệt mỏi khi bạn căng thẳng. Bạn nên giữ tinh thần thư giãn, ăn uống thanh đạm và giữ vệ sinh cá nhân sạch thoáng mỗi ngày."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.02", "TV.TAT_ACH.VU_KHUC_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.01", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.04", "TV.TAT_ACH.VU_KHUC_THAM_LANG.SUC_KHOE.04", "TV.TAT_ACH.VU_KHUC.SUC_KHOE.08"]
+    rule_ids: [12099, 9341, 18426, 18496, 4552, 18440, 22534, 2529]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Cùng với lối sống thiện lành và thể trạng vững vàng, bạn ít khi gặp phải biến cố lớn hay va chạm bất ngờ. Dù vậy, làn da của bạn vẫn khá nhạy cảm và vùng tay chân đôi lúc dễ để lại dấu vết nhỏ. Nhìn chung, các trở ngại sức khỏe chỉ ở mức nhẹ nếu bạn duy trì sinh hoạt điều độ và chăm sóc da kỹ."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.03", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05", "TV.TAT_ACH.THAI_DUONG_CU_MON.SUC_KHOE.01"]
+    rule_ids: [12099, 2539, 5782, 18445, 18424, 22528, 4145, 22567, 25855, 18492]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù lối sống hiền hòa, thiện lành giúp giảm nhẹ mức độ bất ổn, thuở nhỏ làn da bạn vẫn dễ kích ứng. Vùng đầu và đôi chân là những điểm nhạy cảm, nhất là khi thời tiết thay đổi hoặc lúc vận động nhiều. Khi đi lại hằng ngày, bạn cần chú ý quan sát để phòng tránh trượt ngã, va chạm giao thông hay thú vật lạ. Ngoài ra, thói quen ăn uống điều độ và hạn chế đồ uống có cồn sẽ giúp bảo vệ sức khỏe lâu dài."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.03", "TV.TAT_ACH.THIEN_CO_THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THAI_AM.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.06", "TV.TAT_ACH.THIEN_CO.NGOAI_HINH.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02"]
+    rule_ids: [12099, 2539, 4323, 9357, 18486, 22523, 5783, 22559, 4320, 9354, 18422, 22520, 18421]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc giữ nếp sống thiện lành giúp bạn làm dịu bớt cường độ các trục trặc về sức khỏe. Tuy nhiên, làn da của bạn vẫn dễ nổi nhiều mụn nhọt và vùng chân khá nhạy cảm. Khi đi lại, bạn cần đề phòng tai nạn xe cộ, té ngã hay bị súc vật cắn, đồng thời tránh ăn nhậu và dùng nhiều rượu chè."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.CHI.SUC_KHOE.03", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.07", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.05"]
+    rule_ids: [12099, 2539, 13002, 18452, 18429, 4376, 4405, 5784, 9336]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Lối sống thiện lành kết hợp với khả năng chuyển dữ thành lành giúp bạn ít khi gặp phải các bệnh tật nặng nề. Tuy nhiên, vùng chân của bạn vẫn dễ gặp trục trặc và khi đi lại cần phòng tránh xe cộ, té ngã hay súc vật cắn. Ngoài ra, việc ăn nhậu và uống nhiều rượu chè cũng dễ sinh bệnh cho bạn."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.04", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.05"]
+    rule_ids: [12099, 13002, 18452, 18424, 22528, 4405, 25855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ lối sống thiện lành và khả năng chuyển nguy sang an, bạn ít khi gặp phải biến cố lớn về thể chất. Khi không may gặp trục trặc sức khỏe, mức độ nặng cũng thường sớm được giảm nhẹ. Dù vậy, bạn vẫn cần chú ý giữ gìn vì dễ bị đau đầu và cảm nhiễm nóng lạnh."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO_CU_MON.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.05", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.CU_MON.SUC_KHOE.04", "TV.TAT_ACH.CU_MON.SUC_KHOE.06", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02"]
+    rule_ids: [12099, 4321, 9355, 18487, 5782, 18445, 4320, 9354, 4145, 22567, 18421]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc giữ lối sống hiền hòa, thiện lành giúp bạn giảm nhẹ bớt phần nào cường độ những trục trặc thể chất. Từ thuở nhỏ, hệ tuần hoàn máu và làn da của bạn khá nhạy cảm, dễ tích nhiệt gây kích ứng nhẹ. Theo thời gian, vùng xương khớp, gân cơ cùng hệ tuần hoàn khí huyết là những nơi cần được chăm sóc kỹ. Bạn nên duy trì nếp sinh hoạt điều độ, ngủ đủ giấc và thư giãn đầu óc để giữ cân bằng tinh thần."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.06", "TV.TAT_ACH.TU_VI.SUC_KHOE.13", "TV.TAT_ACH.TU_VI.SUC_KHOE.02", "TV.TAT_ACH.TU_VI.SUC_KHOE.03", "TV.TAT_ACH.TU_VI_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.TU_VI.SUC_KHOE.05"]
+    rule_ids: [12099, 18442, 2532, 18418, 22510, 18482, 19858]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ lối sống thiện lành tiết chế phần nào bất ổn, bạn ít vướng tai nạn quá lớn nhưng bệnh vặt dễ rườm rà và kéo dài khó chữa. Khí huyết của bạn có phần suy kém, dễ gặp va chạm bất ngờ và đôi lúc lúng túng trong đời sống. Dù vậy, cường độ rủi ro nhìn chung vẫn được giảm bớt."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.CHI.SUC_KHOE.02", "TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO_THIEN_LUONG.SUC_KHOE.01", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.01", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.02", "TV.TAT_ACH.THIEN_CO.SUC_KHOE.03", "TV.TAT_ACH.THIEN_LUONG.SUC_KHOE.01"]
+    rule_ids: [2537, 2541, 12099, 4322, 9356, 18488, 22522, 4320, 9354, 13002, 18452, 18421, 22519, 4405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Lối sống hiền hòa, thiện lành giúp bạn giảm nhẹ bớt cường độ bệnh tật, nhưng bạn vẫn dễ gặp bất ổn ở vùng bụng dưới. Phần chân cũng khá nhạy cảm, đồng thời khi đi lại bạn cần đề phòng tai nạn xe cộ, té ngã hay bị súc vật cắn. Việc ăn uống và rượu chè quá độ cũng rất dễ sinh bệnh."
+  - id: "TV.TAT_ACH.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAT_ACH.VO_CHINH_DIEU.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.02", "TV.TAT_ACH.THAM_LANG.SUC_KHOE.06", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.03", "TV.TAT_ACH.LIEM_TRINH.NGOAI_HINH.01", "TV.TAT_ACH.LIEM_TRINH_THAM_LANG.SUC_KHOE.01", "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.03"]
+    rule_ids: [12099, 18510, 18442, 22543, 9328, 9329, 18431]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù lối sống thiện lành giúp giảm nhẹ mức độ rủi ro, bạn vẫn cần cẩn trọng để tránh các va chạm bất ngờ. Đặc biệt, vùng mắt và thị lực là điểm nhạy cảm cần giữ gìn kỹ vì dễ bị mỏi hoặc suy giảm. Bạn nên cho mắt nghỉ ngơi hợp lý khi làm việc với màn hình và chú ý an toàn lúc di chuyển hằng ngày."

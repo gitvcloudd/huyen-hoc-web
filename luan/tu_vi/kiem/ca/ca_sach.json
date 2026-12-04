@@ -1,0 +1,1786 @@
+{
+  "phien_ban": "1.0",
+  "nguon": "tuvi_kb.sqlite:cases",
+  "so_ca": 31,
+  "ca": [
+    {
+      "case_id": 14,
+      "doc_id": 1602,
+      "tieu_de": "Lá số mẫu ca sĩ Ái Vân (cách bênh hiểm nghèo Bệnh - Bệnh Phù - Hổ - Cơ - KK Kị)",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nữ",
+        "nam_am": null,
+        "gio_chi": "Tỵ",
+        "cung_menh_sao": "Cự Môn"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Phu Thê",
+          "chu_de": "tinh_cam",
+          "cuc": "xau",
+          "tom_y": "Hôn nhân trắc trở, dễ gặp người chồng tệ bạc, khổ vì chồng và có thể trải qua nhiều lần kết hôn.",
+          "tu_khoa": ["hôn nhân trắc trở", "khổ vì chồng", "nhiều lần cưới", "tình duyên lận đận"],
+          "trich_ngan": "Lá giờ Tị, Thân cư Phu có Thái Âm + Kiếp Quả ở Thìn thì nữ mệnh lấy chồng bất nhân."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tai_nang",
+          "cuc": "tot",
+          "tom_y": "Có giọng nói hay và năng khiếu nghệ thuật, phù hợp theo nghề ca hát.",
+          "tu_khoa": ["giọng nói hay", "năng khiếu âm nhạc", "ca hát", "nghệ thuật"],
+          "trich_ngan": "Mệnh Cự – Tuế, Thân có Xương Khúc Tấu Hồng + Long Phượng = nói hay, làm ca sĩ."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Dễ mắc bệnh hiểm nghèo nặng như ung thư.",
+          "tu_khoa": ["bệnh hiểm nghèo", "ung thư", "sức khỏe yếu"],
+          "trich_ngan": "Mệnh có Bệnh – Bệnh Phù – Hổ – Cơ – Kiếp Kị = ung thư."
+        },
+        {
+          "cung": "Thiên Di",
+          "chu_de": "di_xa",
+          "cuc": "hai_mat",
+          "tom_y": "Ra ngoài xã hội có danh tiếng nhưng cuộc đời trước vất vả sau mới khá giả.",
+          "tu_khoa": ["ra ngoài nổi tiếng", "tiền bần hậu phú", "lập nghiệp xa"],
+          "trich_ngan": "Di có Khốc Hư tý ngọ = ra ngoài được tiếng tăm, tiền bần hậu phú."
+        },
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Sự nghiệp có lúc thất bại và vướng tai tiếng, nhưng sau khi ra nước ngoài sẽ tỏa sáng, có vị trí và giàu có.",
+          "tu_khoa": ["thất bại ban đầu", "tai tiếng", "ra nước ngoài tỏa sáng", "thành công muộn"],
+          "trich_ngan": "Quan có Thái Dương hóa Kị lại phản bối, sự nghiệp có lần thất bại, bị tai tiếng, sau khi ra nước ngoài sẽ tỏa sáng có vị trí và giàu có cùng Thai Tọa + Tướng Ấn Lộc – Long Phượng."
+        },
+        {
+          "cung": "Phúc Đức",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Đến năm 30 tuổi gặp vận xấu khiến gia đình ly tán, phải ra tòa ly dị và hao tán tiền của.",
+          "tu_khoa": ["ly dị", "gia đình tan vỡ", "kiện tụng", "hao tán tiền bạc"],
+          "trich_ngan": "LNDH 30t cung Thân (Phúc Đức): Nhập hạn Hỏa Linh hãm nên phá Đồng Lương, trong nhà ly tán, quan tai kiện tụng (ra tòa ly dị), bại gia phá tài."
+        }
+      ]
+    },
+    {
+      "case_id": 15,
+      "doc_id": 1603,
+      "tieu_de": "Lá số mẫu cụ Hà Uyên (nhà huyền học tài năng đất Việt)",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Thiên Cơ"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Thông minh, tháo vát, khéo tay, thích đổi mới và luôn tự học hỏi, nhưng cuộc đời thăng trầm từng trải qua tù đày.",
+          "tu_khoa": ["tháo vát", "ưa đổi mới", "ham học hỏi", "thăng trầm tù đày"],
+          "trich_ngan": "Là người có tài cán, hoạt bát, khéo tay. Theo nghiệp chính trị thì hiển vinh, thỉnh thoảng phạm sai lầm nên có lầm bị khiển trách. Là người ưa cải cách vì không thích những cái cũ, những cái lỗi thời, luôn tự cập nhật thông tin, nâng cấp tầm kiến thức và năng lực."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "gia_dinh",
+          "cuc": "tot",
+          "tom_y": "Cha mẹ khá giả, tài giỏi, giúp đỡ nhiều, để lại thừa kế và truyền dạy nhiều điều tốt.",
+          "tu_khoa": ["cha mẹ khá giả", "được giúp đỡ", "thừa kế tài sản", "gia đình nền nếp"],
+          "trich_ngan": "Cha mẹ: Khá giả, tài cán và giúp đỡ nhiều và có cho thừa kế kha khá. Học hỏi được nhiều điều tốt, giúp ích cho cuộc sống từ cha mẹ."
+        },
+        {
+          "cung": "Phúc Đức",
+          "chu_de": "phuc_duc",
+          "cuc": "hai_mat",
+          "tom_y": "Mọi việc ban đầu thường gian nan rồi mới thuận lợi; họ hàng khá giả, có người đi xa phát đạt nhưng không nhờ cậy được nhiều.",
+          "tu_khoa": ["khởi đầu gian nan", "họ hàng khá giả", "tự lập", "ít nhờ họ hàng"],
+          "trich_ngan": "Phúc đức: Vạn sự luôn khởi đầu là Nan. Sau đó mới thuận chèo, mát mái. Họ hàng khá giả và có người xuất ngoại hoặc làm ăn xa phát đạt. Nhưng cũng không giúp được gì đáng kể cho đương số."
+        },
+        {
+          "cung": "Điền Trạch",
+          "chu_de": "nha_cua",
+          "cuc": "tot",
+          "tom_y": "Đất đai nhà cửa tốt, ở ổn định lâu dài và về sau nhờ vào con cái.",
+          "tu_khoa": ["đất ở tốt", "an cư lâu dài", "nhờ con cái"],
+          "trich_ngan": "Điền trạch: Đất ở tốt, ở lâu dài, trăm sự nhờ con cái."
+        },
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Có chức quyền cao và uy tín lớn, ăn nói đanh thép, nhưng đôi khi đắn đo giữa sự nghiệp và gia đình và tốn tiền cho quan hệ.",
+          "tu_khoa": ["chức trọng quyền cao", "ăn nói đanh thép", "suy luận tốt", "tốn tiền quan hệ"],
+          "trich_ngan": "Quan lộc: Có danh cao chức trọng, Có oai và có uy. Lời lẽ đanh thép, chắc nịch, hùng dũng đúng là Lệnh xuống nặng như núi."
+        },
+        {
+          "cung": "Nô Bộc",
+          "chu_de": "ban_be",
+          "cuc": "hai_mat",
+          "tom_y": "Biết dùng người và có cộng sự giỏi hậu thuẫn, nhưng hay làm ơn mắc oán với kẻ dưới và đôi khi nóng vội với cấp dưới.",
+          "tu_khoa": ["biết dùng người", "cộng sự đắc lực", "làm ơn mắc oán", "nóng vội"],
+          "trich_ngan": "Hay giúp đỡ kẻ dưới, nhưng kẻ biết điều thì ít mà kẻ chẳng hiểu biết thì nhiều, đôi lần làm ơn mắc oán Tuy nhiên luôn có bạn bè tốt hậu thuẫn trong công việc, cộng sự tài giỏi đắc lực, trung thành nhưng đôi khi vượt mặt hành sự cũng chỉ vì bản thân có lúc nóng vội trong ứng sử với cấp dưới."
+        },
+        {
+          "cung": "Thiên Di",
+          "chu_de": "di_xa",
+          "cuc": "hai_mat",
+          "tom_y": "Số hay di chuyển, ra ngoài gặp quý nhân giúp đỡ, càng đi xa càng thăng tiến và kiếm tiền, dù thỉnh thoảng gặp điều tiếng hoặc hao tiền.",
+          "tu_khoa": ["hay đi lại", "gặp quý nhân", "đi xa phát tài", "vướng điều tiếng"],
+          "trich_ngan": "Thân cư Thiên di, số phận hay đi lại, nhưng ra khỏi Lều là gặp Quý nhân. Thỉnh thoảng gặp điều tiếng hoặc cháy túi. Thường xuyên kiếm được tiền và thăng quan phát tài cũng nhờ năng đi lại."
+        },
+        {
+          "cung": "Tật Ách",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Có bệnh kinh niên ở nội tạng và đầu mặt làm khí huyết kém, sức khỏe yếu rõ sau tuổi 30 nhưng hay giấu đau.",
+          "tu_khoa": ["bệnh kinh niên", "nội tạng yếu", "khí huyết kém", "hay giấu bệnh"],
+          "trich_ngan": "Vì vậy sức khỏe có thể nói là luôn ở trạng thái Yếu (sau tuổi 30 bệnh tình rõ rệt) Thường cố giấu niềm đau, chỉ mình mình biết, ít khi thổ lộ cùng ai."
+        },
+        {
+          "cung": "Tài Bạch",
+          "chu_de": "tien_bac",
+          "cuc": "hai_mat",
+          "tom_y": "Có điều kiện thuận lợi kiếm tiền, càng đi xa càng kiếm tốt, nhưng không nên tham vì kiếm nhiều cũng tiêu lớn.",
+          "tu_khoa": ["dễ kiếm tiền", "kiếm tiền phương xa", "không nên tham", "kiếm nhiều tiêu nhiều"],
+          "trich_ngan": "Tiền bạc không phải nghĩ ngợi nhiều, thậm trí còn được tạo điều kiện tốt để kiếm tiền. Nhưng không được phép tham, vì kiếm nhiều thì phải tiêu lắm nên cứ làng nhàng thì lại hay, như gà mổ thóc, từng hạt mà đầy Diều."
+        }
+      ]
+    },
+    {
+      "case_id": 18,
+      "doc_id": 1606,
+      "tieu_de": "Lá số mẫu Tướng Nguyễn Cao Kỳ (Nhật Lệ Trung Thiên cách và Liêm Sát Sửu Mùi)",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Thái Dương tại Ngọ"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "suc_khoe",
+          "cuc": "tot",
+          "tom_y": "Khí thế ban đầu quá vượng nhưng nhờ sự tiết chế đúng lúc nên tránh được cực đoan và sống thọ tới 81 tuổi.",
+          "tu_khoa": ["được tiết chế", "tránh thái quá", "sống thọ"],
+          "trich_ngan": "Triệt (ý nghĩa tháo bớt, xì hơi) ở đây thành đắc dụng giữ cho đương số không bị “cùng tắc biến” mà luôn ở trên đỉnh cao. Chính nhờ Triệt này mà đương số mới thọ đến 81 tuổi."
+        },
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Công danh rực rỡ nhưng bị bó buộc không lên được tột đỉnh, hay bị điều tiếng và dễ bị coi là chuyên quyền.",
+          "tu_khoa": ["công danh rực rỡ", "bị bó buộc", "hay bị điều tiếng", "chuyên quyền"],
+          "trich_ngan": "Về danh vọng Thái Dương cư Ngọ mặc dù cực tốt cho công danh (Nhật Lệ trung thiên, ví như mặt trời giữa trưa) nhưng cơ bản có tì vết vì là số chuyên quyền, tức là khi nắm quyền khó được tính chính thống (bị người đời coi là chuyên quyền)."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "xau",
+          "tom_y": "Tính cách kiêu ngạo nên trong đời phải chịu lúc khuất tất, đau đớn, công danh khó giữ vẹn toàn mãi.",
+          "tu_khoa": ["kiêu ngạo", "chịu khuất tất", "công danh không bền"],
+          "trich_ngan": "Mệnh Phục Binh mà kiêu ngạo (đế tinh Nhật thêm Thái Tuế) thì trong đời có lúc phải chịu điều khuất tất đau đớn, chẳng thể nào công danh tốt đẹp mãi được."
+        },
+        {
+          "cung": "Nô Bộc",
+          "chu_de": "ban_be",
+          "cuc": "xau",
+          "tom_y": "Cuộc đời phải đối mặt với thử thách lớn đến từ chính người dưới quyền hoặc dưới cơ mình.",
+          "tu_khoa": ["thử thách lớn", "kẻ dưới quyền", "đối thủ đáng ngại"],
+          "trich_ngan": "Thiên Phúc tại mệnh hội tài quan, Thiên Quan tại nô thì đời phải trải qua thử thách trọng đại, mà thử thách ở ngay tại nô là kẻ dưới quyền hoặc dưới cơ mình."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "hai_mat",
+          "tom_y": "Giai đoạn 33–42 tuổi biến động dữ dội, phát nhanh nhưng cũng tiềm ẩn mầm mống tan rã và mơ mộng lãng mạn thái quá.",
+          "tu_khoa": ["biến động lớn", "bộc phát rồi suy", "mơ mộng lãng mạn"],
+          "trich_ngan": "Ít lá số nào có nhiều cung rõ nét. Riêng lá số này lại có đến mấy cung. Một trong những cung đó là Dậu, chính là cung đại hạn 33-42 tuổi, ứng thời gian 1962-71."
+        },
+        {
+          "cung": "Tật Ách",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Hạn tuổi già 73–82 hội nhiều yếu tố bất lợi nên qua đời nơi đất khách xa quê hương nhưng không quá đột ngột.",
+          "tu_khoa": ["tuổi già nhiều bệnh", "mất nơi xa quê", "qua đời từ từ"],
+          "trich_ngan": "Năm Tân Mão Xương hóa Kị nên di của hạn cũng là di của tật thành cách song Kị giáp Đà, chính là một loại ứng kỳ, thành thử qua đời ở nơi xa (tức là xa 2 quê hương Việt Nam và Hoa Kỳ) nhưng không phải là chết quá đột ngột (vì ứng với tính chậm của Đà)."
+        }
+      ]
+    },
+    {
+      "case_id": 19,
+      "doc_id": 1607,
+      "tieu_de": "Lá số mẫu tướng ZZZ (một bí ấn năm 1967)",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Vũ Khúc Thiên Tướng"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Có quyền lực lớn trong giới binh nghiệp và được lòng người dưới quyền, nhưng cũng ẩn chứa nguy cơ bị ám hại.",
+          "tu_khoa": ["quyền lực cao", "nghiệp binh đao", "được lòng cấp dưới", "nguy cơ bị hại"],
+          "trich_ngan": "với bô sao phụ Tướng phục hình cũng khá hợp với Tử vi đi kèm hàng loạt sao quý văn tinh cũng như đắc ngộ tả hữu chứng tỏ người này có quyền lực , lại nhị hợp Nô cung toàn sao tốt hổ trợ nói trên nên được lòng người dưới quyền"
+        },
+        {
+          "cung": "Thiên Di",
+          "chu_de": "di_xa",
+          "cuc": "xau",
+          "tom_y": "Nửa đời sau phải bôn ba vất vả và luôn rình rập nguy hiểm hình thương, tai nạn đao súng hoặc xe cộ.",
+          "tu_khoa": ["bôn ba vất vả", "nguy hiểm tính mạng", "tai nạn đao súng", "tai nạn xe cộ"],
+          "trich_ngan": "Thân cứ di Phá hãm , mã triệt sát tinh đi kèm trong đời luôn có sự bôn ba và nguy hiểm ."
+        },
+        {
+          "cung": "Phúc Đức",
+          "chu_de": "phuc_duc",
+          "cuc": "xau",
+          "tom_y": "Phúc khí mang nhiều sát khí nên cuộc đời gắn với chinh chiến và dễ làm suy bại phúc phần đời sau.",
+          "tu_khoa": ["phúc khí kém", "cuộc đời chinh chiến", "ảnh hưởng đời sau"],
+          "trich_ngan": "Phúc cung người này không xấu, khi Thất sát không phải là chủ cung, chỉ có tác dụng khiến cho Phúc khí đầy sát khí, thì cuộc đời chinh chiến đã ứng rồi. Tất nhiên, Thất sát làm phúc khí suy bại, nhưng với bố cục tinh đẩu như thế này, chỉ có thể gây suy bại cho đời sau mà thôi."
+        },
+        {
+          "cung": "Nô Bộc",
+          "chu_de": "ban_be",
+          "cuc": "tot",
+          "tom_y": "Có sự nâng đỡ, che chở mạnh mẽ từ phía bạn bè, người xung quanh giúp giải trừ phần nào tai họa.",
+          "tu_khoa": ["bạn bè hỗ trợ", "được che chở", "giải trừ tai họa"],
+          "trich_ngan": "Nô cung ở thế giáp có Ân quang Thiên quý , đây là bộ sao giải hạn cực mạnh với cả cung Nô ở thế Giáp Thân ( Di )"
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Bước vào hậu vận và năm 1967 gặp nhiều xung phá dồn dập nên gặp nạn sinh tử bất ngờ.",
+          "tu_khoa": ["hậu vận suy yếu", "tai họa bất ngờ", "gặp nạn sinh tử"],
+          "trich_ngan": "Người này bị hại chết ( hoặc suýt chết )vào năm đinh Mùi 1967 tháng 6 AL , tức mạng chuyển qua Thân : đúng"
+        }
+      ]
+    },
+    {
+      "case_id": 20,
+      "doc_id": 1614,
+      "tieu_de": "Lá số Tân Mão (dịch 60 năm - lá số của phi thường nhân)",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": "Tân Mão",
+        "gio_chi": null,
+        "cung_menh_sao": "Tử Vi Thiên Tướng"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Tổng quan",
+          "chu_de": "thoi_van",
+          "cuc": "hai_mat",
+          "tom_y": "Lá số thoạt nhìn bình thường nhưng nhờ liên kết tốt với cung nhà cửa nên tạo thành cách cục quyền lực lớn dù trải qua nhiều giai đoạn lao đao.",
+          "tu_khoa": ["bề ngoài bình thường", "quyền lực lớn", "nhiều giai đoạn lao đao"],
+          "trich_ngan": "Đây là 1 cách Quyền khuynh thiên hạ , nhưng vì Mệnh /Cục không tương ứng nên nhiều giai đoạn lao đao ."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Tính rất nóng nảy bên trong nhưng vẻ ngoài tỏ ra hòa nhã, làm việc vất vả lo toan không ngừng nghỉ suốt đời.",
+          "tu_khoa": ["nóng tính ngầm", "bề ngoài hòa nhã", "lo toan không nghỉ", "cả đời vất vả"],
+          "trich_ngan": "Về tính lý Thất sát -Hỏa cư Ngọ địa rất nóng tính , có Tuần- Khoa thì hóa ra hòa nhã bên ngoài nhưng bên tong vẫn âm ỷ , nhất là Thân có Phá – Kình vô hóa giải .. Thất sát cũng chủ về đa quản chi thần , công việc lo toan không nghỉ"
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tai_nang",
+          "cuc": "xau",
+          "tom_y": "Con đường học hành, thi cử gặp nhiều trắc trở và gian khổ.",
+          "tu_khoa": ["học hành trắc trở", "vất vả đường học", "thi cử gian nan"],
+          "trich_ngan": "Xương – Khúc – Kỵ = cầu học khó khăn ."
+        },
+        {
+          "cung": "Phúc Đức",
+          "chu_de": "gia_dinh",
+          "cuc": "hai_mat",
+          "tom_y": "Dòng họ trưởng không phát mà phát ở người thứ ba cho ba đời, trong họ có người làm nghề thầy thuốc.",
+          "tu_khoa": ["con thứ phát đạt", "truyền ba đời", "họ hàng làm thầy thuốc"],
+          "trich_ngan": "Dòng Trưởng bị Tuần ( Khôi – Tuần ) coi như không phát , mà phát cho Quan đới là người thứ ba , Ô. TM là thứ 3 và sẽ phát cho 3 đời ."
+        },
+        {
+          "cung": "Điền Trạch",
+          "chu_de": "nha_cua",
+          "cuc": "tot",
+          "tom_y": "Nhà cửa và phần mộ tổ tiên có địa thế đẹp, thoáng rộng, tạo nền tảng phúc khí nâng đỡ cho bản thân.",
+          "tu_khoa": ["địa thế nhà đẹp", "mồ mả tốt", "nền tảng vững"],
+          "trich_ngan": "Điền cung ở đây chính là minh đường và là tay Long của Phúc cung , có Xương – Khúc – Khoa , Long – Phụng – Trì – Cát .v.v một lũ Trung Cát tinh và nhất là Khoa-Quyền – Lộc ."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "gia_dinh",
+          "cuc": "xau",
+          "tom_y": "Gia đình từng gặp biến cố hình phạt nặng khiến người cha phải lưu lạc, ẩn danh đi nơi khác.",
+          "tu_khoa": ["biến cố gia đình", "cha lưu lạc", "án phạt nặng"],
+          "trich_ngan": "Ngoài ra 1 bộ nổi bật nên nhắc đến , đó là Sát -Hỏa- Khôi – Hình , nếu đọc lại tiểu sử sẽ thấy có 2 cái án Trảm và hậu trảm , là lý do mà người Cha phải lưu lạc , ẩn danh vào Nam ."
+        }
+      ]
+    },
+    {
+      "case_id": 22,
+      "doc_id": 1825,
+      "tieu_de": "Luận giải lá số có cách Thiên Đồng ngộ Không Kiếp",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Thái Dương Thái Âm"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tai_nang",
+          "cuc": "tot",
+          "tom_y": "Rất thông minh, học hành đỗ đạt cao tới bậc thạc sĩ ở nước ngoài.",
+          "tu_khoa": ["thông minh", "học vấn cao", "du học thành tài"],
+          "trich_ngan": "MỆNH thuộc cách Nhật Nguyệt Tinh Minh đắc Hóa Khoa thêm TẢ HỮU, THAI TỌA mộ cung ngồi nơi tôn quý, lại thêm QUANG QUÝ vẽ vang. Đáng tiếc không có KHÔI VIỆT hoặc PHƯỢNG CÁC. Lá số thuộc cách rất thông minh."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "gia_dinh",
+          "cuc": "hai_mat",
+          "tom_y": "Gia cảnh thuở nhỏ khó khăn phải phụ cha sửa xe kiếm tiền ăn học, là người con rất chí hiếu.",
+          "tu_khoa": ["tuổi thơ vất vả", "chí hiếu với cha", "tự lực ăn học"],
+          "trich_ngan": "Thuở bé từng sửa xe đạp giúp cha kiếm tiền ăn học. Là một người con rất chí hiếu."
+        },
+        {
+          "cung": "Phúc Đức",
+          "chu_de": "phuc_duc",
+          "cuc": "xau",
+          "tom_y": "Phúc đức bị tổn hại, lại dễ lâm vào cảnh bất đồng chí hướng nên bị người khác loại trừ.",
+          "tu_khoa": ["phúc đức kém", "bất đồng chí hướng", "bị loại trừ"],
+          "trich_ngan": "ĐỊA KIẾP ở tại cung Phúc Đức, dễ thấy cảnh “ĐỊA KIẾP lâm Phúc Đức nhi hữu tai”. Đáng tiếc là một người có tài, người con có hiếu lâm vào cảnh bất đồng (ĐỒNG ngộ KHÔNG) và bị giết đi vì không đi cùng chung chí hướng."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Vận 35–44 tuổi khi hồi hương gặp đại nạn bất ngờ, không thể chống đỡ dù mệnh gốc sáng sủa.",
+          "tu_khoa": ["hồi hương gặp nạn", "tai họa bất ngờ", "không qua khỏi"],
+          "trich_ngan": "Và đáng nói hơn, đại hạn đi qua THẤT SÁT, cũng vào thời điểm này ông quay trở lại (KHÔI PHỤC lợi cho hồi hương). Hạn THẤT SÁT lại có LINH HÌNH VIỆT biến thành Lịnh xé xác."
+        },
+        {
+          "cung": "Tiểu vận",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Năm 1971 ở tuổi 43 gặp hung họa chí mạng từ vụ nổ lựu đạn khi đi đường.",
+          "tu_khoa": ["tai nạn chí mạng", "bị sát hại", "chết bất ngờ"],
+          "trich_ngan": "Đại hạn 35- 44 về nước. Chưa tham gia cho chính quyền Miền Nam thì đã bị giết. Bởi một quả lựu đạn ném dưới gầm xe khi đến ngã tư đèn đỏ, gây thương vong thêm một số người, trong đó có vệ sỹ ngồi cùng xe. Đó là một ngày vào mùa đông năm Tân Hợi 1971, lúc đó ông ấy mới 43 tuổi."
+        }
+      ]
+    },
+    {
+      "case_id": 23,
+      "doc_id": 1826,
+      "tieu_de": "Luận giải lá số tổng thống Hoa Kỳ Ronald Reagan",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": "Tân Hợi (1911)",
+        "gio_chi": "Dần",
+        "cung_menh_sao": "Thiên Đồng Thái Âm tại Tý"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Tổng quan",
+          "chu_de": "thoi_van",
+          "cuc": "tot",
+          "tom_y": "Khắp các cung quan trọng đều có yếu tố hóa giải hung sát và mang lại cơ hội, tạo nên cuộc đời may mắn lạ thường.",
+          "tu_khoa": ["may mắn lạ thường", "hóa giải tai họa", "nhiều cơ hội"],
+          "trich_ngan": "Hóa Khoa có danh “đệ nhất giải thần” đại biểu may mắn, hóa Lộc là cơ hội trời cho; có bốn Khoa ba Lộc nên đặc điểm của lá số này là may mắn lạ thường."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "gia_dinh",
+          "cuc": "hai_mat",
+          "tom_y": "Người cha nghiện rượu khiến gia đình khổ sở, nhưng người mẹ dịu dàng, sùng đạo và khuyến khích con theo nghệ thuật.",
+          "tu_khoa": ["cha nghiện rượu", "mẹ hiền dịu", "được mẹ nâng đỡ", "tiếp xúc nghệ thuật sớm"],
+          "trich_ngan": "Người cha, John Reagan, là một ông thợ đóng giày có tật chè chén say sưa làm vợ con khổ sở không ít. Thật ứng hợp với cung phụ mẫu, bởi cung này có Tham Riêu, thêm Bệnh Phù Không Kiếp."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Bản mệnh có nét đào hoa, văn nghệ nhưng cũng có xung khắc tự thân cần nhờ yếu tố giải trừ mới vững vàng.",
+          "tu_khoa": ["có duyên nghệ thuật", "tự hóa giải", "tâm tính ôn hòa"],
+          "trich_ngan": "Mệnh ông Reagan cư Tý có Đồng Âm Đào Không có Hồng Việt Tả Xương Khúc hội họp; thân cư quan Cơ Lương ngộ phụ Triệt có Tả Hữu Xương Kình Đà hội họp; mặc dù không phải là hạ cách vẫn thật khó kết luận là đặc sắc nếu xem theo cách cũ."
+        },
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Từ diễn viên hạng B bước sang chính trường muộn màng nhưng hai lần làm thống đốc và hai nhiệm kỳ tổng thống ở tuổi đã quá hưu.",
+          "tu_khoa": ["chuyển nghề thành công", "lãnh đạo cao nhất", "thành đạt tuổi già"],
+          "trich_ngan": "Yếu tố nào đã khiến anh tài tử hạng B này trở thành thống đốc tiểu bang lớn nhất nước Mỹ là California hai nhiệm kỳ (từ 1967 đến 1974) và rồi ở tuổi đáng lẽ phải về hưu lại được bầu làm tổng thống toàn thể nước Mỹ cũng hai nhiệm kỳ (từ 1981 đến 1988)?"
+        },
+        {
+          "cung": "Tật Ách",
+          "chu_de": "suc_khoe",
+          "cuc": "hai_mat",
+          "tom_y": "Sống rất thọ nhưng những năm cuối đời phải chống chọi hơn 9 năm với bệnh suy giảm trí nhớ tuổi già.",
+          "tu_khoa": ["sống thọ", "bệnh tuổi già", "suy giảm trí nhớ"],
+          "trich_ngan": "Đúng 1:09 giờ California chiều thứ bảy 5 tháng 6, 2004 vừa qua cựu tổng thống Hoa Kỳ Ronald Reagan đã trút hơi thở cuối cùng sau 9 năm rưỡi trời đấu tranh với bệnh lẫn của người già (Alzheimer)."
+        }
+      ]
+    },
+    {
+      "case_id": 24,
+      "doc_id": 1827,
+      "tieu_de": "Luận giải lá số tử vi của bà Từ Dũ",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nữ",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": null
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Tử Tức",
+          "chu_de": "con_cai",
+          "cuc": "hai_mat",
+          "tom_y": "Cung con cái là trọng điểm hội tụ cực quý lẫn sát khí: sinh con làm hoàng đế nhưng con mắc bệnh đậu mùa nên vô sinh.",
+          "tu_khoa": ["sinh con quý hiển", "con làm vua", "con không có hậu duệ", "cát hung đan xen"],
+          "trich_ngan": "Lá số này, tinh hoa không hội tụ ở mệnh như Nam Phương Hoàng Hậu, mà hội tụ ở cung Tử Tức. Lịch sử cho biết bà là mẹ vua Tự Đức, vua số 4 của triều đại nhà Nguyễn. Sau khi con trai lên ngôi thì bà mới có “giá” và được tôn vinh."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tai_nang",
+          "cuc": "tot",
+          "tom_y": "Bản thân là người có tài năng, xuất thân gia đình quan lại và có cốt cách cao quý.",
+          "tu_khoa": ["có tài năng", "xuất thân danh giá", "cốt cách cao quý"],
+          "trich_ngan": "Thì bản thân là người tài năng, và có số vượng phu lấy vua cũng đúng."
+        },
+        {
+          "cung": "Phu Thê",
+          "chu_de": "tinh_cam",
+          "cuc": "tot",
+          "tom_y": "Có số vượng phu, kết duyên với bậc đế vương và hưởng vinh hoa tột đỉnh.",
+          "tu_khoa": ["vượng phu", "lấy chồng danh giá", "vinh hoa"],
+          "trich_ngan": "Phu có Cự Nhật Lộc Thanh Long Lưu Hà, Long Phượng Hổ Cái. Thì bản thân là người tài năng, và có số vượng phu lấy vua cũng đúng."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "tot",
+          "tom_y": "Năm 38 tuổi chồng qua đời nhưng con trai lên ngôi vua, giúp bà trở thành Hoàng Thái Hậu quyền uy nhất.",
+          "tu_khoa": ["chồng mất", "con lên ngôi", "thăng tiến địa vị", "quyền uy tối cao"],
+          "trich_ngan": "Thái tử thì lên ngôi, còn mẹ thái tử vốn chỉ là phi thì bây giờ thành Hoàng Thái Hậu."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Năm 74 tuổi con trai băng hà khiến điểm tựa lớn nhất mất đi và thời kỳ huy hoàng cũng chấm dứt.",
+          "tu_khoa": ["mất con", "mất điểm tựa", "vận suy"],
+          "trich_ngan": "Cung trọng điểm là tử tức, con chết thì mẹ cũng mất điểm tựa."
+        },
+        {
+          "cung": "Tổng quan",
+          "chu_de": "suc_khoe",
+          "cuc": "tot",
+          "tom_y": "Cuộc đời ít gặp bạo bệnh hay đại họa như nhiều người cùng cảnh, hưởng phúc thọ đến năm 93 tuổi mới qua đời.",
+          "tu_khoa": ["sống rất thọ", "ít đại họa", "viên mãn tuổi già"],
+          "trich_ngan": "Nhưng ngoài ra, thì bà Từ Dũ và vua Tự Đức đều khá viên mãn không gặp đại họa hay bạo bệnh gì như Nam Phương Hoàng Hậu."
+        }
+      ]
+    },
+    {
+      "case_id": 27,
+      "doc_id": 1830,
+      "tieu_de": "Luận giải lá số tử vi của nhà khoa học ALAN TURING",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Thái Âm tại Tỵ"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tai_nang",
+          "cuc": "tot",
+          "tom_y": "Trí tuệ kiệt xuất về toán học và khoa học máy tính, 16 tuổi đã thấu hiểu tư tưởng bác học, không cần học đều vẫn thành thiên tài.",
+          "tu_khoa": ["trí tuệ kiệt xuất", "thiên tài toán học", "tư duy logic", "sáng tạo vượt trội"],
+          "trich_ngan": "Mệnh Thái Âm hãm ở tị, thuộc cách cục Nhật Nguyệt song Lộc Xương Khúc Khôi Việt nên thông minh tuyệt đỉnh, phạm Hỏa Linh Hình Riêu nên ông là người có nét quái dị, nhưng Hỏa Linh hợp Nhật Nguyệt nên đốt cho Nhật Nguyệt phát huy rực rỡ."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Tính cách có nét lập dị khác người, sống thuần tự nhiên và không chịu sự gò bó của khuôn phép trường lớp thông thường.",
+          "tu_khoa": ["tính cách lập dị", "khác người", "phá cách", "tự do tư duy"],
+          "trich_ngan": "Nói chung tôi nghĩ đối với thiên tài thì trường lớp chỉ là chỗ đến cho vui thôi, và bằng cấp là giấy dán tường, nội lực thực sự nằm ở bên trong, nhất là những môn nặng về logic."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cam",
+          "cuc": "xau",
+          "tom_y": "Xu hướng tình cảm đồng giới khiến ông bị xã hội đương thời kỳ thị, xét xử và chịu hình phạt nặng nề.",
+          "tu_khoa": ["đồng tính", "bị xã hội kỳ thị", "chịu bất công", "bi kịch tình cảm"],
+          "trich_ngan": "nhưng mệnh Thái Âm Riêu, Đào Hồng Riêu Hỏa nên ông là người đồng tính tức lỗi phần mềm."
+        },
+        {
+          "cung": "Tổng quan",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Bố cục cuộc đời thuộc dạng bùng phát rực rỡ rồi suy tàn ngắn ngủi, ra đi quá sớm.",
+          "tu_khoa": ["bùng phát ngắn ngủi", "sớm suy tàn", "chết trẻ"],
+          "trich_ngan": "Đặc trưng của những người thuộc tam hợp Thiên Không là bùng phát ngắn ngủi."
+        },
+        {
+          "cung": "Tật Ách",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Chịu tổn thương nặng nề về thân thể và tinh thần do bị cưỡng bức điều trị bằng nội tiết tố rồi mất sớm.",
+          "tu_khoa": ["tổn thương thân thể", "áp lực tinh thần", "mất sớm"],
+          "trich_ngan": "Cho nên Alan bị xét xử và bị thiến bằng hoocmon."
+        }
+      ]
+    },
+    {
+      "case_id": 29,
+      "doc_id": 1832,
+      "tieu_de": "Luận giải lá số tử vi của tổng thống Donald Trump",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": "Tỵ",
+        "cung_menh_sao": "Liêm Trinh Thất Sát tại Sửu"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "thoi_van",
+          "cuc": "hai_mat",
+          "tom_y": "Bản thân và hậu vận ở thế đối kháng nên trong cuộc đời chắc chắn trải qua nhiều bước ngoặt thay đổi rất lớn.",
+          "tu_khoa": ["thay đổi lớn", "bước ngoặt cuộc đời", "biến động mạnh"],
+          "trich_ngan": "Mệnh thân đối kháng: Mệnh cư Sửu, thân cư Hợi là mệnh thân ở thế kình chống nhau, nhất là sinh giờ Tị khiến Hình cư mệnh, Riêu cư quan; thành thử trong đời phải có tối thiểu một thay đổi hết sức to lớn."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Trong làm ăn rất can đảm, liều lĩnh và giỏi toan tính quyền biến, thành bại đa đoan nhưng có những thành công ngoài sức tưởng tượng.",
+          "tu_khoa": ["liều lĩnh", "giỏi toan tính", "thành bại thất thường", "thành công lớn"],
+          "trich_ngan": "Sát can đảm liều lĩnh nhưng giỏi toan tính. Sự thật trong lãnh vực làm ăn ông Trump nổi tiếng quyền biến và sẵn sàng làm những chuyện táo bạo người khác không dám động đến."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Ngôn ngữ lúc rất lễ độ khéo léo, lúc lại đốp chát sống sượng và có biệt tài đặt biệt danh hạ nhục đối thủ.",
+          "tu_khoa": ["ăn nói đốp chát", "lúc khéo lúc thẳng", "công kích đối thủ"],
+          "trich_ngan": "Liêm Trinh Hình Kị đắc Xương Khúc ứng với sự kiện là ngôn ngữ có khi đốp chát sống sượng khiến người ta tưởng là bất cẩn, có khi lễ độ khiến người ta tưởng là uốn lưỡi bảy lần."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cam",
+          "cuc": "xau",
+          "tom_y": "Đường hôn nhân gặp nhiều vấn đề trắc trở nghiêm trọng.",
+          "tu_khoa": ["hôn nhân trắc trở", "vấn đề tình cảm", "tình duyên rắc rối"],
+          "trich_ngan": "Thế nhưng Liêm Trinh là thứ đào hoa nên khi cư mệnh lại hóa Kị thì hôn nhân phải có vấn đề nghiêm trọng, quả ứng trong trường hợp ông Trump."
+        },
+        {
+          "cung": "Thiên Di",
+          "chu_de": "di_xa",
+          "cuc": "tot",
+          "tom_y": "Ra ngoài có khả năng xoay chuyển khó khăn, trở ngại thành cơ hội lớn.",
+          "tu_khoa": ["biến nguy thành cơ", "vượt trở ngại", "may mắn bên ngoài"],
+          "trich_ngan": "nhất là lại đắc cách Thanh Long Lưu Hà đồng cung (rất mạnh) ở di, nên có khả năng biến khó khăn, trở ngại thành cơ hội."
+        },
+        {
+          "cung": "Thân",
+          "chu_de": "tien_bac",
+          "cuc": "tot",
+          "tom_y": "Tài vận dồi dào, hay gặp may mắn về tiền bạc và rất hợp với con đường thương mại, bất động sản.",
+          "tu_khoa": ["may mắn tài chính", "giàu có lớn", "hợp kinh doanh"],
+          "trich_ngan": "Lộc Tồn “hậu trọng đa y thực” cư Tị chiếu về mệnh, thân nên dễ gặp may mắn hơn người, nhất là may mắn về tài chính."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "gia_dinh",
+          "cuc": "hai_mat",
+          "tom_y": "Thuở nhỏ ngỗ nghịch bị cha đưa vào trường kỷ luật, nhưng sau khi tốt nghiệp lại thay đổi hẳn để theo cha lập nghiệp bất động sản.",
+          "tu_khoa": ["tuổi thơ ngỗ nghịch", "bị rèn kỷ luật", "nối nghiệp cha"],
+          "trich_ngan": "Theo dữ kiện chính xác được ghi lại thì thuở ấu thơ ông Trump ngỗ nghịch đến nỗi cha ông phải quyết định bắt ông vào thiếu sinh quân để bị khép vào kỷ luật."
+        }
+      ]
+    },
+    {
+      "case_id": 37,
+      "doc_id": 2302,
+      "tieu_de": "Phân tích lá số mẫu- Tham Vũ thìn tuất",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": "Bính Dần",
+        "gio_chi": null,
+        "cung_menh_sao": "Tham Lang tại Tuất"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "thoi_van",
+          "cuc": "hai_mat",
+          "tom_y": "Tuổi trẻ vất vả, lo toan và ít khi hài lòng, phải từ trung niên ngoài 33 tuổi trở đi mới bắt đầu khấm khá.",
+          "tu_khoa": ["tuổi trẻ vất vả", "muộn phát", "tiền bần hậu phú"],
+          "trich_ngan": "tuy nhiên Mệnh có Tuần nên tuổi trẻ đến trung niên ngoài 33 tuổi trở ra mới bắt đầu tốt hơn được, vì cách Tham – Vũ chủ tiền bần hậu phú."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Năng động, tinh thông nghiệp vụ, làm ăn táo bạo và theo đuổi mục tiêu đến cùng, nhưng khó hợp tác với người khác.",
+          "tu_khoa": ["tinh thông nghiệp vụ", "kinh doanh táo bạo", "kiên trì", "khó cộng tác"],
+          "trich_ngan": "Ưu điểm của đương số là thường tinh thông về nghiệp vụ, có nghị lực, thường làm cái gì thì theo đuổi đến cùng, có cách kinh doanh rất táo bạo, có cách nói năng hợp lý, dễ được ngưỡng mộ, nhưng bản thân đương sô lại khó cộng tác với người khác."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Tính cách hào sảng, ăn nói to rõ và thuyết phục, thích giúp bạn bè, nhưng nội tâm phức tạp, hay thấy cô độc và dễ nóng giận rồi mau nguôi.",
+          "tu_khoa": ["hào sảng", "giao tiếp giỏi", "nội tâm cô độc", "nóng giận mau nguôi"],
+          "trich_ngan": "Tính cách mạnh mẽ, ăn nói lớn, thuộc mẫu người hào sảng. Kể cả chấp nhận thua thiệt về mình trong mọi cuộc chơi. Ham giúp đỡ bạn bè, thích lắng nghe , chia sẻ và đưa ra quan điểm chủ quan để giúp người khác."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tien_bac",
+          "cuc": "tot",
+          "tom_y": "Có nhạy bén về tiền bạc ngay từ nhỏ và dễ chấp nhận thiệt thòi vì bạn bè.",
+          "tu_khoa": ["nhạy bén tiền bạc", "hào phóng", "chi tiêu rộng rãi"],
+          "trich_ngan": "Nên thuộc mẫu người có cảm nhận về tiền ngay từ bé."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tai_nang",
+          "cuc": "tot",
+          "tom_y": "Có khiếu thẩm mỹ và cảm nhận nghệ thuật âm nhạc rất tốt, học hỏi nhanh trong nhiều ngành nghề.",
+          "tu_khoa": ["khiếu thẩm mỹ", "cảm nhận âm nhạc", "tiếp thu nhanh"],
+          "trich_ngan": "Có cảm nhận về nghệ thuật như âm nhạc rất tốt, trong mọi ngành ngề, chỉ cần nhìn qua , cũng có thể tiến sâu học được."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cam",
+          "cuc": "hai_mat",
+          "tom_y": "Ưa chiều chuộng và hưởng thụ phong lưu, chỉ hợp yêu người phụ nữ thông minh, gan dạ, từ tâm và biết hy sinh tha thứ.",
+          "tu_khoa": ["phong lưu", "ưa chiều chuộng", "cần bạn đời bao dung"],
+          "trich_ngan": "Chỉ yêu được người phụ nữ biết hy sinh, thông minh nhưng gan dạ, từ tâm, biết tha thứ."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "suc_khoe",
+          "cuc": "tot",
+          "tom_y": "Trong khoảng 5 đến 15 tuổi được cha mẹ chăm sóc tốt nên sức khỏe đi lên.",
+          "tu_khoa": ["được cha mẹ chăm", "tuổi nhỏ khỏe mạnh", "được nuôi dưỡng tốt"],
+          "trich_ngan": "Trong 30 năm đầu, thì vẫn có 15 năm tính từ 5-15 tuổi được cha mẹ chăm sóc tốt, sức khoẻ đi lên."
+        }
+      ]
+    },
+    {
+      "case_id": 42,
+      "doc_id": 287,
+      "tieu_de": "Bàn mệnh số tử vi cụ Hà Uyên với Sát cách",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": "1928",
+        "gio_chi": "Mão",
+        "cung_menh_sao": "Thiên Cơ"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Tính cách chủ động, quyết đoán, có tinh thần phản kháng nghịch cảnh và nghị lực vượt khó cao, hay vướng tranh luận thị phi.",
+          "tu_khoa": ["chủ động", "phản kháng nghịch cảnh", "nghị lực cao", "ưa tranh luận"],
+          "trich_ngan": "Đây cũng là nói lên tính cách con người cụ, CNĐL ngộ Kình Hao mang tính chủ động, phản kháng với hoàn cảnh, tính bộc phát cao nhưng được sự ủng hộ, ngưỡng mộ của Phượng Khốc, sự đồng lòng của hoàn cảnh xung quanh"
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "suc_khoe",
+          "cuc": "tot",
+          "tom_y": "Sức khỏe nền tảng tốt, dù cuộc đời thăng trầm vất vả nhưng khí lực bền bỉ không phải mệnh yểu.",
+          "tu_khoa": ["sức khỏe tốt", "khí lực bền", "sống thọ"],
+          "trich_ngan": "Sức khỏe cụ cũng rất tốt (Sinh Vượng)"
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "hai_mat",
+          "tom_y": "Đại vận đầu đời không êm đềm vì khó khăn tài chính tác động, khiến cụ sớm có ý chí phản kháng và 14 tuổi bỏ nhà đi làm cách mạng.",
+          "tu_khoa": ["tuổi trẻ sóng gió", "ý chí phản kháng", "thoát ly gia đình"],
+          "trich_ngan": "Cái khó khăn lớn đến từ cung Tài (ĐẠI KIẾP) dù được cát hóa bởi Sinh Vượng cũng ảnh hưởng đến cung Mệnh, khiến bản Mệnh có ý chí phản kháng, chống lại."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Đại vận thứ hai dù nhiều mâu thuẫn nội tâm nhưng tài năng nổi trội giúp cụ giữ vai trò lãnh đạo cấp phó trong thời chiến.",
+          "tu_khoa": ["làm lãnh đạo", "tài năng nổi trội", "thành công thời chiến"],
+          "trich_ngan": "Tử Phá là 2 sao lãnh đạo trong Tử Vi, lại có Khôi Khoa Tuần Hồng nên cụ cũng được làm lãnh đạo, làm phó cho cụ Sùng Lãm."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Đại vận thứ ba trong bối cảnh thời cuộc rối ren dễ bị lộ, bị phản bội và rơi vào cảnh tù đày.",
+          "tu_khoa": ["bị phản bội", "tù đày", "thời cuộc rối ren"],
+          "trich_ngan": "Cự Môn ngộ Triệt lại đóng giữa Cự Tướng, đây là cách bị lộ, bi phản bội."
+        },
+        {
+          "cung": "Tổng quan",
+          "chu_de": "tai_nang",
+          "cuc": "tot",
+          "tom_y": "Biết lấy việc nghiên cứu huyền học và văn hóa để chế hóa tính xung sát dữ dội trong lá số, nếu làm kinh thương thời bình cũng rất phát đạt.",
+          "tu_khoa": ["giỏi huyền học", "chế hóa hung sát", "hợp kinh thương"],
+          "trich_ngan": "Bố cục này đã chế hóa Kỵ Kình Cơ bởi huyền học thuộc Văn Cách."
+        }
+      ]
+    },
+    {
+      "case_id": 51,
+      "doc_id": 1598,
+      "tieu_de": "Lá Số Bill &amp; Hillary Clinton, Tình Yêu Và Phản Bội",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": "Bính Tuất (1946)",
+        "gio_chi": "Thìn",
+        "cung_menh_sao": "Liêm Trinh Thiên Phủ"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "gia_dinh",
+          "cuc": "xau",
+          "tom_y": "Cha ruột mất sớm trước khi ông chào đời; mẹ vất vả nhưng biết xoay xở và có nghề nghiệp y tá.",
+          "tu_khoa": ["cha mất sớm", "mẹ vất vả", "mẹ tự lập có nghề"],
+          "trich_ngan": "Thái Âm (tượng mẹ) chính cung hãm địa, may được Triệt hóa giải, được tự hóa Khoa nên mẹ biết xoay xở trong khó khăn và có nghề nghiệp. Trong khi đó Thái Dương (tượng cha) hãm địa -không có gì cứu giải- từ Dậu chiếu về; thêm Hỏa Tinh (lửa dương) ngộ Tuyệt rất xấu, cộng với Lộc Tồn hết sức bất lợi cho mọi cung liên quan đến thân nhân; chuyện cha chết sớm xét cũng hợp lý thôi."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "thoi_van",
+          "cuc": "hai_mat",
+          "tom_y": "Năm 15 tuổi gặp hạn tốt giúp ông có bản lĩnh đứng lên chống lại cha dượng nghiện rượu và thoát cảnh bị hành hạ.",
+          "tu_khoa": ["tuổi thơ bị hành hạ", "vượt nghịch cảnh", "bản lĩnh tuổi trẻ"],
+          "trich_ngan": "Năm 15 tuổi đại hạn ở phụ mẫu nên được cách Thái Âm tự Khoa khôn ngoan, thêm tiểu hạn ở cung phúc đức có Kình Hổ (liều lĩnh) cộng với Xương Thai Cáo Khoa (khéo léo), nhờ đó mà thoát được cảnh địa ngục trần gian như đã kể để thành tựu lớn sau này."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "tot",
+          "tom_y": "Suy tính thâm trầm, biết cách tránh họa và dễ xây dựng được vây cánh hỗ trợ mạnh mẽ.",
+          "tu_khoa": ["suy tính thâm trầm", "biết tránh họa", "vây cánh mạnh"],
+          "trich_ngan": "thêm nhờ Đà La đắc địa nên suy tính thâm trầm biết tránh họa, nhất là được cả cặp Tả Hữu một chính một xung dễ có vây cánh mạnh mẽ. Tóm lại, mệnh phải coi là tốt."
+        },
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Đường quan lộ thuận lợi, rất giỏi nắm bắt thời cơ bất ngờ để đoạt thắng lợi từ tay đối thủ.",
+          "tu_khoa": ["quan lộ thuận lợi", "nắm bắt thời cơ", "thắng lợi bất ngờ"],
+          "trich_ngan": "Quan Lộc được cách Vũ Tướng có Hữu chiếu về đã dễ thở rồi, lại thêm Mã Khốc Khách ngộ Tràng Sinh Song Hao đắc địa đúng là cách của kẻ may mắn giật được thời cơ trong tay kẻ khác."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "tot",
+          "tom_y": "Năm 47 tuổi (1992) vận nhập cung Quan gặp yếu tố bất ngờ từ đối thủ chia phiếu nên thắng cử tổng thống.",
+          "tu_khoa": ["gặp vận may", "thắng cử tổng thống", "thời cơ bất ngờ"],
+          "trich_ngan": "Run rủi làm sao năm 47 tuổi (1992) đại hạn ở cung quan lộc, do đó tiểu hạn Nhâm Thân đến cung Dần (hung hăng nhưng không mấy tốt đẹp) mà vẫn thắng lợi, bởi ngoài chuyện kinh tế lụn bại ra, có ai ngờ đến chuyện Ross Perot chia phiếu đảng Cộng Hòa”"
+        }
+      ]
+    },
+    {
+      "case_id": 52,
+      "doc_id": 1599,
+      "tieu_de": "Lá số đặc biệt để làm quen với phương pháp giải đoán",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nữ",
+        "nam_am": "Tuổi Hợi",
+        "gio_chi": "Mùi",
+        "cung_menh_sao": "Thiên Tướng tại Hợi"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "tot",
+          "tom_y": "Tính tình thanh cao, đứng đắn, gan dạ, cứng rắn, có tinh thần trách nhiệm và rất đảm đang.",
+          "tu_khoa": ["thanh cao", "đứng đắn", "gan dạ", "đảm đang"],
+          "trich_ngan": "Có Thiên Tướng tại Hợi là người thanh cao, đứng đắn. Tướng ngộ Hổ, Kình, còn là người gan dạ, cứng rắn, bất khuất đam mê (nghề nghiệp), có tinh thần trách nhiệm."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tai_nang",
+          "cuc": "hai_mat",
+          "tom_y": "Có văn tài, sớm thành danh, hợp ngành y dược hoặc sản khoa nhưng không quá nổi tiếng vì thiếu trợ lực.",
+          "tu_khoa": ["văn tài", "hợp ngành y dược", "sớm thành danh", "không quá nổi tiếng"],
+          "trich_ngan": "Các trung tinh tốt khiến cho đương số là người có văn tài, sớm thành danh. Cộng với hai cách tốt trên cùng, đương số phải thuộc vào hạng thượng lưu hoặc bán thượng lưu."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Thể trạng không thật khỏe mạnh, dễ vấp phải bệnh tật hoặc đau ốm đúng lúc thi cử.",
+          "tu_khoa": ["sức khỏe kém", "hay ốm đau", "ốm khi thi cử"],
+          "trich_ngan": "Chính tinh không sinh Mệnh cho nên không thấy khỏe mạnh. Trong cung số, lại có Tướng ngộ Tuần và Triệt (từ xa chiếu về) thêm song Bệnh, có thể vấp phải những tai nạn hoặc bệnh tật"
+        },
+        {
+          "cung": "Phúc Đức",
+          "chu_de": "suc_khoe",
+          "cuc": "hai_mat",
+          "tom_y": "Nửa đời sau cần đề phòng tai nạn xe cộ đường xá, nhưng theo nghề y có dao kéo mổ xẻ sẽ hóa giải được.",
+          "tu_khoa": ["cẩn thận tai nạn", "nghề y hóa giải", "phòng đường xá"],
+          "trich_ngan": "Trong đời, nên cẩn thận tai nạn xảy ra ở đường xá. Tuy nhiên, nếu đương số theo đuổi nghề y sĩ, thì có thể tránh được các nạn vì Hình tượng trưng cho con dao mổ xẻ."
+        },
+        {
+          "cung": "Phu Thê",
+          "chu_de": "tinh_cam",
+          "cuc": "hai_mat",
+          "tom_y": "Người chồng dễ ghen tuông hoặc hay bất hòa, nên kết hôn muộn mới tránh được cảnh chia ly.",
+          "tu_khoa": ["chồng hay ghen", "vợ chồng bất hòa", "nên kết hôn muộn"],
+          "trich_ngan": "Đoán là người hôn phối hay ghen tuông hoặc hay bất hòa. Lại có Đại, Tiểu Hao thì nên lập gia đình trễ, mới tránh được ly tán"
+        },
+        {
+          "cung": "Tử Tức",
+          "chu_de": "con_cai",
+          "cuc": "hai_mat",
+          "tom_y": "Đông con, con cái có tài đức nhưng khó nuôi, nhất là đứa con đầu lòng.",
+          "tu_khoa": ["đông con", "con quý tử", "khó nuôi con đầu"],
+          "trich_ngan": "Có con quý tử, vì có Khoa, Quyền, Lộc và tam Đức. Nhưng phải cẩn thận vì Cơ, Nguyệt ngộ Lưỡng Kiếp thì khó nuôi con, nhất là con đầu lòng."
+        },
+        {
+          "cung": "Tài Bạch",
+          "chu_de": "tien_bac",
+          "cuc": "hai_mat",
+          "tom_y": "Có tiền bạc nhưng bị cản trở nên không đến mức đại phú, tiền tuy nhiều nhưng lúc tụ lúc tán thất thường.",
+          "tu_khoa": ["có tiền bạc", "lúc tụ lúc tán", "không quá giàu"],
+          "trich_ngan": "cho nên đoán là có tiền mà không được giầu lắm, hoặc là tiền tuy nhiều, nhưng lúc tán, lúc tụ, bất thường."
+        }
+      ]
+    },
+    {
+      "case_id": 53,
+      "doc_id": 1600,
+      "tieu_de": "Lá số Hồng Tiêm",
+      "la_so_tom_tat": {
+        "gioi_tinh": null,
+        "nam_am": "Mão (2011)",
+        "gio_chi": "Mão",
+        "cung_menh_sao": "Liêm Trinh tại Thân"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "thoi_van",
+          "cuc": "hai_mat",
+          "tom_y": "Số ít may mắn tự nhiên nên phải nỗ lực tự thân, cuộc đời có một giai đoạn phú quý nhưng dễ tàn lụi về sau.",
+          "tu_khoa": ["tự lực cánh sinh", "ít may mắn sẵn", "phú quý rồi suy"],
+          "trich_ngan": "Mệnh cục tọa bệnh tuyệt thuận hành thì đời ít may mắn mà phải do nỗ lực bản thân mà sống. Chính tinh thủ miếu thì cũng không e ngại sát tinh nhưng miệng nam mô bụng một bồ dao găm. Cuộc đời sẽ có một hồi phú quý rồi tàn lụi khó đỡ."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "gia_dinh",
+          "cuc": "xau",
+          "tom_y": "Cha mẹ ruột mang thai ngoài giá thú phải giấu giếm và từng toan bỏ thai, khiến mới lọt lòng đã xa cha mẹ đẻ.",
+          "tu_khoa": ["cha mẹ giấu giếm", "toan bỏ thai", "xa cha mẹ ruột", "làm con nuôi"],
+          "trich_ngan": "Cung Cha Mẹ có Đẩu Quân Lưu Hà là cách dấu diếm, cũng có nghĩa tính toán ráo riết nhưng kết quả đôi khi ngược lai."
+        },
+        {
+          "cung": "Tật Ách",
+          "chu_de": "suc_khoe",
+          "cuc": "hai_mat",
+          "tom_y": "Thai nhi gặp hiểm họa suýt chết non nhưng nhờ mệnh sáng và có người cứu giúp nên sống sót khỏe mạnh.",
+          "tu_khoa": ["thai nhi gặp nạn", "thoát hiểm", "được cứu sống"],
+          "trich_ngan": "– Hung Sát tinh cư Mệnh và Tật đều sáng sủa bao gồm Liêm Trinh và Cự Cơ ."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "phuc_duc",
+          "cuc": "tot",
+          "tom_y": "Nhờ ân tình sâu dày và các nữ bác sĩ có tâm làm cầu nối nên nhận được cha mẹ nuôi yêu thương.",
+          "tu_khoa": ["gặp ân nhân nữ", "bác sĩ cứu giúp", "cha mẹ nuôi thương yêu"],
+          "trich_ngan": "Quang Quý là ân tình, bảo dưỡng, tức mẹ nuôi, có cả Quan Phúc liên quan đến hoạ, cũng là bác sĩ vì vậy mới liên quan đến bà bác sĩ trợ giúp ."
+        },
+        {
+          "cung": "Thiên Di",
+          "chu_de": "ban_be",
+          "cuc": "hai_mat",
+          "tom_y": "Ra ngoài hay gặp phụ nữ giúp đỡ, cuộc đời dễ vướng thị phi tranh cãi nhưng bản chất vẫn giữ được lòng nhân hậu.",
+          "tu_khoa": ["ra ngoài được phụ nữ giúp", "vướng thị phi", "lòng nhân hậu"],
+          "trich_ngan": "Thân giáp Tả Hữu có THái Âm và Nguyệt Đức tức ra ngoài có đàn bà giup . Giáp Cơ Cự = CỰ là thị phi nên mình sinh đời cũng gây tranh cãi nhưng CƠ được Lộc ủng hộ lại là nhân hậu ."
+        }
+      ]
+    },
+    {
+      "case_id": 54,
+      "doc_id": 1608,
+      "tieu_de": "Lá số mệnh Thất Sát đắc cách (phần 2)",
+      "la_so_tom_tat": {
+        "gioi_tinh": null,
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Thất Sát"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Thân",
+          "chu_de": "thoi_van",
+          "cuc": "hai_mat",
+          "tom_y": "Cung Thân mang tính bạo phát bạo phá thất thường, tiềm ẩn tai họa lớn từ bên ngoài nhưng có yếu tố nhận ra nguy cơ để tránh mất mạng.",
+          "tu_khoa": ["bạo phát bạo phá", "tai họa rình rập", "thoát hiểm"],
+          "trich_ngan": "Cách cục này được đánh giá mang tính hoạch phát hoạch phá rất lớn."
+        },
+        {
+          "cung": "Thân",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Từng phải mổ khối u lành nhờ phát hiện sớm và có nguy cơ mắc bệnh ung thư giai đoạn đầu tích tụ trong cơ thể.",
+          "tu_khoa": ["mổ khối u", "nguy cơ ung thư", "bệnh tích tụ"],
+          "trich_ngan": "Bản thân dương số đã có lần mổ xẻ do khối u lành may không gặp nguy hiểm tới tính mạng do phát hiện sớm tình cờ."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "tai_nang",
+          "cuc": "tot",
+          "tom_y": "Từ đại vận đầu tiên đã sớm bộc lộ tài năng, được khen ngợi là thiếu niên tài giỏi và có hứng thú kinh doanh.",
+          "tu_khoa": ["tài năng sớm", "thích kinh doanh", "gặp thời cơ"],
+          "trich_ngan": "Bước sang hạn này được khen ngợi thiếu niên nhưng tài năng lớn. Mệnh Thất Sát bấy giờ đã có hứng thú với việc kinh doanh, buôn bán trao đổi."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "tien_bac",
+          "cuc": "tot",
+          "tom_y": "Sớm nhìn ra cơ hội đất đai nên mua đất gần khu dân cư, tích lũy tài sản lớn và trở nên giàu có kín tiếng.",
+          "tu_khoa": ["mua bán đất đai", "tích lũy tài sản", "giàu có kín tiếng"],
+          "trich_ngan": "Thất Sát đi tiên phong nhìn thấy cơ hội của việc đất đai nên dùng tiền mua các vị trí đất gần khu dân cư sau này khi chuẩn bị sang đại hạn thứ ba đã trở thành người giàu có, có vị trí cao trong xã hội tuy nhiên không công khai."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Thành công và tài sản có được trong hạn này phải đánh đổi phần lớn bằng chính sức khỏe bản thân.",
+          "tu_khoa": ["đổi sức khỏe lấy tiền", "lao lực", "suy giảm thể lực"],
+          "trich_ngan": "Hạn này cũng một phần lớn lấy sức khỏe đổi lấy thành công."
+        }
+      ]
+    },
+    {
+      "case_id": 55,
+      "doc_id": 1609,
+      "tieu_de": "Lá số mệnh Thất Sát đắc cách (phần 3)",
+      "la_so_tom_tat": {
+        "gioi_tinh": null,
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Thất Sát"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Đại vận",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Vừa bước vào đại vận thứ ba phải phẫu thuật khối u ở vùng bụng dạ dày.",
+          "tu_khoa": ["phẫu thuật vùng bụng", "bệnh dạ dày", "khối u"],
+          "trich_ngan": "Vừa nhập hạn Vũ Khúc tuy được Hóa Khoa nhưng khi gặp tiểu hạn trùng phùng với cách Tử Phủ Vũ Tướng Liêm xấu bản thân đương số phải mổ xẻ khối u ở vùng bụng phần dạ dày."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "tien_bac",
+          "cuc": "hai_mat",
+          "tom_y": "Trong vận này tài sản có thành bại xen lẫn, từng làm ăn với giới giang hồ bị lừa mất tiền và suýt mất mạng.",
+          "tu_khoa": ["tiền bạc thất thường", "bị lừa mất tiền", "suýt mất mạng"],
+          "trich_ngan": "Cũng trong hạn này đương số suýt mất mạng vì làm ăn với giang hồ và bị lừa tại đây không lấy lại được tiền."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Xin vào cơ quan nhà nước, trải qua đấu đá cạnh tranh khốc liệt rồi thăng tiến nhanh lên chức vụ lớn.",
+          "tu_khoa": ["vào nhà nước", "cạnh tranh khốc liệt", "thăng chức nhanh", "chức vụ lớn"],
+          "trich_ngan": "Cuối hạn đương số leo nhanh hoạch phát như lôi giữ chức vụ lớn trong một cơ quan lớn."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Cuối hạn năm Mậu Tý gặp tai nạn giao thông nặng khiến không đủ sức khỏe tiếp tục công việc và công danh đổ vỡ.",
+          "tu_khoa": ["tai nạn giao thông", "đổ vỡ công danh", "còn tính mạng"],
+          "trich_ngan": "Tới đây chữ danh tưởng như vững bền năm cuối hạn bỗng nhiên gặp phải tai nạn giao thông vào năm Mậu Tí khiến không đủ sức khỏe để tiếp tục công việc."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "suc_khoe",
+          "cuc": "hai_mat",
+          "tom_y": "Đầu đại vận sau phát bệnh ung thư nhưng may mắn gặp được thầy giỏi và theo tôn giáo hóa giải nên qua khỏi hiểm nghèo.",
+          "tu_khoa": ["mắc ung thư", "gặp thầy thuốc giỏi", "theo tôn giáo", "qua khỏi nguy hiểm"],
+          "trich_ngan": "Hạn này đương số bị ung thư ngay khi nhập hạn. May mắn là sao Thiên Lương, ở đây Lương có Việt chủ sự phát khởi sự che chở, may mắn gặp được thầy giỏi và bệnh không còn nguy hiểm tới tính mạng."
+        }
+      ]
+    },
+    {
+      "case_id": 56,
+      "doc_id": 1610,
+      "tieu_de": "Lá số mệnh Thiên Tướng bạo phát phú cách",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": "Tý",
+        "cung_menh_sao": "Thiên Tướng tại Sửu"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Mệnh và Thân hợp nhất nhưng chịu thế đối nghịch nên dễ gặp giai đoạn vất vả, khó khăn.",
+          "tu_khoa": ["cuộc sống vất vả", "nhiều mâu thuẫn", "khó khăn ban đầu"],
+          "trich_ngan": "Mệnh Thiên Tướng ở đây có cung an Thân đồng độ nên Mệnh và Thân luận hợp nhất. Ở đây cách cục mâu thuẫn giữa Tử Vũ Liêm và Sát Phá Tham không mấy hay, chủ cuộc sống vất vả, khó khăn khi nhập cung đại vận này."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "tinh_cam",
+          "cuc": "xau",
+          "tom_y": "Ở đại vận thứ hai có khát vọng làm giàu lớn nhưng vì nghe lời người khác mà đi sai hướng, vướng rắc rối trong gia đình và xa cách tình cảm.",
+          "tu_khoa": ["nghe lời sai lầm", "rắc rối gia đình", "tình cảm xa cách"],
+          "trich_ngan": "Tuy nhiên do hình thành cách cục Linh Xương Đà Khốc có Địa Võng thì mệnh cách qua vận này phải chịu nhiều cay đắng, một phần do nghe theo, tin theo lời người khác nên có hướng đi sai lầm, ở đây liên quan tới trong gia đình và việc tình cảm."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "cong_viec",
+          "cuc": "xau",
+          "tom_y": "Trong vận này hay bị cản trở thận trọng thái quá nên lỡ mất cơ hội kinh doanh.",
+          "tu_khoa": ["lỡ cơ hội", "bị can ngăn", "kinh doanh chậm trễ"],
+          "trich_ngan": "đại vận này gặp nhiều khó khăn trong việc kinh thương, hay gặp những lời can ngăn mang tính thận trọng, lỡ cơ hội tại đây."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "tien_bac",
+          "cuc": "tot",
+          "tom_y": "Vừa sang đại vận thứ ba tại cung Phúc Đức chỉ sau 2 năm đã bạo phát từ hai bàn tay trắng, mở cửa hàng linh kiện lớn và kiếm nhiều tiền.",
+          "tu_khoa": ["bạo phát tài lộc", "tay trắng làm nên", "mở cửa hàng lớn", "giàu nhanh"],
+          "trich_ngan": "Đương số nhập cung vận này chỉ sau 2 năm từ buôn bán nhỏ trở nên hoạch phát tay trắng có một cửa hàng lớn về linh kiện, tiền bạc rất nhiều"
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Lá số phát huy tốt nhất theo đường kinh doanh buôn bán, nếu theo đường quan chức tuy có lúc lên nhanh nhưng sẽ thăng trầm và xuống nhanh.",
+          "tu_khoa": ["hợp kinh doanh", "quan chức thăng trầm", "tính chất ổn định"],
+          "trich_ngan": "mệnh cách ở đây đắc dụng vì theo hướng kinh thương, nếu theo quan cách thì cũng đạt hoạch phát như trên, tuy nhiên sẽ thăng trầm xuống nhanh."
+        }
+      ]
+    },
+    {
+      "case_id": 60,
+      "doc_id": 1615,
+      "tieu_de": "Lá số Thái Dương cư Tí (phần 1)",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": "Giáp Dần",
+        "gio_chi": "Tỵ",
+        "cung_menh_sao": "Thái Dương tại Tý"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "xau",
+          "tom_y": "Tính cách dễ vi phạm khuôn phép hành vi, làm việc hay bỏ dở chóng chán và thường lo âu buồn khổ.",
+          "tu_khoa": ["làm việc chóng chán", "hay bỏ dở", "lo âu buồn khổ"],
+          "trich_ngan": "Về bản tính luận từ khuyết điểm của Thái Dương khi gặp bàng tinh xấu như Kỵ Hình là sự vi phạm về hành vi, làm việc hay bỏ dở chóng chán"
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Thế mệnh yếu lại gặp nhiều yếu tố cản trở nên cuộc sống chật vật, thua thiệt và vất vả.",
+          "tu_khoa": ["cuộc sống chật vật", "thua thiệt", "vất vả"],
+          "trich_ngan": "Thái Dương ở đây lạc hãm chủ sự khó khăn lại gặp phải bộ Kỵ Hình tại bản cung khiến sự khó khăn tăng lên, cuôc sống vất vả, chật vật với lo âu là điểm nhấn của cách cục này."
+        },
+        {
+          "cung": "Tật Ách",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Khi mới sinh đôi mắt đã rất kém và việc nuôi nấng thuở nhỏ hết sức khó khăn, vất vả.",
+          "tu_khoa": ["mắt kém bẩm sinh", "khó nuôi thuở nhỏ", "sức khỏe yếu"],
+          "trich_ngan": "Thực chất mệnh này khi sinh ra mắt đã rất kém, nuôi nấng là một sự khó khăn, vất vả."
+        },
+        {
+          "cung": "Tật Ách",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Thuở nhỏ từng nhiều lần thoát chết trong gang tấc, trong đó có tai nạn nặng liên quan đến sông nước.",
+          "tu_khoa": ["thoát chết nhiều lần", "tai nạn sông nước", "nguy hiểm thuở nhỏ"],
+          "trich_ngan": "Thưở nhỏ thoát chết nhiều lần, có lần nặng liên quan tới tai nạn sông nước"
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Tinh thần thường rơi vào trạng thái trầm cảm, chán nản và bất mãn với cuộc sống.",
+          "tu_khoa": ["trầm cảm", "chán nản", "bất mãn cuộc đời"],
+          "trich_ngan": "mệnh tạo luôn thường ở trong trạng thái trầm cảm, chán nản do Thái Dương là sao chủ tinh thần xấu, thường có những bất mãn về cuộc sống, cuộc đời khiến đương số sống khổ sở về mặt tinh thần"
+        }
+      ]
+    },
+    {
+      "case_id": 61,
+      "doc_id": 1616,
+      "tieu_de": "Lá số Thái Dương cư Tí (phần 2)",
+      "la_so_tom_tat": {
+        "gioi_tinh": null,
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Thái Dương tại Tý"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Thiên Di",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Càng lớn tuổi càng sâu sắc, thâm mưu nhờ trải nghiệm mâu thuẫn và vượt qua bất mãn.",
+          "tu_khoa": ["càng lớn càng thâm mưu", "từng trải", "vượt qua bất mãn"],
+          "trich_ngan": "Trường hợp ở đây Cự Thanh có tính biến hóa, cũng chủ là cách Lão Bạng Sanh Châu càng lớn tuổi càng thâm mưu, ở đây là do tiếp thu các mâu thuẫn và có kinh nghiệm từng trải vượt qua các bất mãn nhờ tài năng của Cự Mion nên luận là hay."
+        },
+        {
+          "cung": "Thân",
+          "chu_de": "tai_nang",
+          "cuc": "hai_mat",
+          "tom_y": "Có khả năng linh cảm, trực giác nhạy bén đoán biết trước chuyện tốt xấu nhưng dễ gặp áp lực và nguy cơ tổn thọ nếu hạn xấu.",
+          "tu_khoa": ["linh tính nhạy bén", "trực giác mạnh", "nguy cơ yểu nếu hạn xấu"],
+          "trich_ngan": "tuy ở đây có cách Đồng Linh chủ dễ linh ứng, khả năng linh tính trước tốt xấu mạnh"
+        },
+        {
+          "cung": "Phúc Đức",
+          "chu_de": "di_xa",
+          "cuc": "hai_mat",
+          "tom_y": "Phúc đức có yếu tố cứu giải nhưng khi ra ngoài vẫn dễ vướng tai họa xe cộ hoặc chuyện không may trên đường.",
+          "tu_khoa": ["tai nạn đi đường", "có phúc cứu giải", "ra ngoài cẩn thận"],
+          "trich_ngan": "cung Phúc Đức gặp tai họa do Thiên Lươmg tại Thiên Di, tai họa do ra bên ngoài gặp điều không may"
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "tot",
+          "tom_y": "Từ đại vận thứ hai cuộc sống cải thiện rõ rệt so với tuổi thơ, tinh thần khá hơn và được nhiều người trợ giúp.",
+          "tu_khoa": ["vận tốt dần lên", "được người giúp", "tinh thần ổn định"],
+          "trich_ngan": "Lúc nhỏ gặp nhiều tai ương họa ách và trầy trật trong cuộc sống khiến đương số cảm thấy bi quan, tự ti với cuộc sống nhưng đi đến đại hạn thứ hai cuộc sống đã trở nên tốt đẹp trở lại so với lúc thuở nhỏ."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Sang đại vận thứ ba gặp tai họa đi đường vào năm Tuất và năm Dần nhưng may mắn giữ được tính mạng.",
+          "tu_khoa": ["tai nạn giao thông", "thoát chết", "hạn năm Tuất Dần"],
+          "trich_ngan": "Tới đại hạn thứ ba tại cung Phúc Đức gặp Cơ Âm ngộ Lộc Tuế tại bản cung có Không Hỏa đi với Thiên Lương tam hợp gặp tai họa khi đi đường, tuy nhiên không chết."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "tien_bac",
+          "cuc": "tot",
+          "tom_y": "Đến đại vận tiếp theo ở cung Điền Trạch gặp thời cơ bạo phát rất mạnh về tiền bạc và sự nghiệp.",
+          "tu_khoa": ["bạo phát mạnh", "thời cơ lớn", "hậu vận phát đạt"],
+          "trich_ngan": "Sang đại hạn thứ 3 vào cung Điền Trạch được đánh giá tốt nhất khi có Tử Tham tọa thủ ngộ Khoa Quyền Lộc giao hội thêm Đại Kình Việt Tả Hữu Thai Tọa có tính bạo phát rất mạnh, đương số phát nhanh vào hạn nà"
+        }
+      ]
+    },
+    {
+      "case_id": 62,
+      "doc_id": 1617,
+      "tieu_de": "Lá số Thiên Lương cư Hợi khá tốt",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nữ",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Thiên Lương tại Hợi"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Tinh thần khá bất ổn, có chuyện gì thường nói thẳng ra chứ không giữ trong lòng, dễ chịu thiệt khi ra ngoài tiếp xúc.",
+          "tu_khoa": ["tinh thần bất ổn", "nói thẳng", "không giữ trong bụng"],
+          "trich_ngan": "Mệnh Thiên Lương này khả măng bộc bạch, bộc lộ những quan điểm của bản thân khá lớn. Trong khi bên ngoài cái ta tiếp xúc có tính thâm trầm, sâu xa vì vậy ra ngoài đường dễ bị cảnh gặp nhiều những điều không được như ý với cách của mệnh."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Rất hợp làm nghề chăm sóc sức khỏe, đặc biệt theo hướng y học cổ truyền, lương y hoặc giảng dạy, nghiên cứu.",
+          "tu_khoa": ["hợp nghề y học cổ", "làm thầy giáo", "nghiên cứu", "có uy tín"],
+          "trich_ngan": "Mệnh Thiên Lương gặp Lộc Tướng Ấn tức Tướng Bệnh là cách chăm sóc cho người khác, xưa là lương y, nay là bác sĩ."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "suc_khoe",
+          "cuc": "tot",
+          "tom_y": "Có phúc khí bảo bọc và tuổi thọ cao, khi gặp tai nạn hoạn nạn thường có sự che chở may mắn khó tin.",
+          "tu_khoa": ["sống thọ", "gặp may lúc nguy", "có quý nhân che chở"],
+          "trich_ngan": "Mệnh tạo như vậy trong ba chữ Phúc, Lộc, Thọ được chữ Thọ, trong điều kiện đại vận không quá xấu và vận nước không đột nhiên thay đổi. Tuy vậy nếu có tai họa tới thì mệnh tạo đa phần vẫn là người may mắn hơn người khác."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "hai_mat",
+          "tom_y": "Đại vận 25–34 tuổi rất biến động và bạo phát bạo phá thất thường, có thể đạt học vị cao và uy tín nhưng tiền bạc dễ thất bại.",
+          "tu_khoa": ["biến động mạnh", "học vấn khả quan", "tiền bạc thất thường", "uy tín tăng"],
+          "trich_ngan": "Đại vận Cự Cơ này vào 25 tới 34 rất thất thường và chắc chắn sẽ gặp hoạch phát hoạch phá rất mạnh, bố cục này lại liên quan theo lệnh tức Thiên Lương. Sao này theo đường y học thì sẽ lên cao, tất nhiên đại vận này tuy thăng trầm thất thường, khi lên sẽ được uy tín lớn, tức cái danh sẽ có."
+        },
+        {
+          "cung": "Điền Trạch",
+          "chu_de": "tien_bac",
+          "cuc": "tot",
+          "tom_y": "Ngoài lương từ nghề nghiệp, có thể kiếm thêm tốt từ bất động sản nếu cho thuê, mua đi bán lại nhanh hoặc mở phòng khám tại nhà.",
+          "tu_khoa": ["kiếm tiền nhà đất", "cho thuê bất động sản", "mở phòng khám"],
+          "trich_ngan": "Tiền có được nhờ công việc là thứ nhất, kế đến là do tài sản về điền sản cũng mang lại kết quả tốt, nếu kiếm tiền thêm bằng cách này thì nên cho thuê điền sản hoặc mua đi bán lại thay đổi nhanh chóng thì tốt hơn cứ ôm giữ vì cách cục ở đây rất động."
+        },
+        {
+          "cung": "Phu Thê",
+          "chu_de": "tinh_cam",
+          "cuc": "xau",
+          "tom_y": "Đường tình duyên trắc trở, vợ chồng dễ cãi lý, có khuynh hướng muốn quản lý chồng nên cần biết kiềm chế.",
+          "tu_khoa": ["tình duyên trắc trở", "vợ chồng cãi lý", "muốn quản lý chồng"],
+          "trich_ngan": "Ở đây dễ thấu việc phối cung có khả năng quản lý chồng, khả năng cự cãi, tức cãi lý dẫn tới mâu thuẫn trong cuộc sống hôn nhân, tuy vậy Thiên Lương dù nông nổi cũng nên kiềm chế vì Cự bao giờ cũng thắng Lương."
+        }
+      ]
+    },
+    {
+      "case_id": 63,
+      "doc_id": 1618,
+      "tieu_de": "Lá số Thiên Lương cư Ngọ",
+      "la_so_tom_tat": {
+        "gioi_tinh": null,
+        "nam_am": null,
+        "gio_chi": "Dậu",
+        "cung_menh_sao": "Thiên Lương tại Ngọ"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "tot",
+          "tom_y": "Tính thích ban phát, che chở giải nạn cho người khác và từ nhỏ đã có ước mơ học ngành y dược cứu người.",
+          "tu_khoa": ["ưa giúp đỡ", "ước mơ làm y dược", "tâm thiện"],
+          "trich_ngan": "Thiên Lương độc tọa tại cung Ngọ tính chất ban đầu ưa sự ban phát. Thiên Lương có đặc tính ưa việc giải nạn, che chở cho người khác, thường có sự hiểu biết trong y học. Bản thân đương số học ngành nghề y dược."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tien_bac",
+          "cuc": "hai_mat",
+          "tom_y": "Cuộc đời nhìn chung bình ổn nhưng có nguy cơ tiền bạc bạo phát rồi lại trở về tay trắng.",
+          "tu_khoa": ["bạo phát bạo phá", "nguy cơ mất trắng", "cần giữ tiền"],
+          "trich_ngan": "Cuộc đời Thiên Lương này cũng tương đối bình ổn không phải chịu nhiều khó khăn nếu không có cách sao Thiên Không đi với Lộc Tồn gây ra cách hoạch phát hoạch phá không ngờ."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Ở đại vận đầu tiên dù không học đại học cao đẳng vẫn được người quen nâng đỡ lên làm quản lý qua các lần thử việc.",
+          "tu_khoa": ["được người quen giúp", "làm quản lý", "không cần bằng cấp"],
+          "trich_ngan": "Được người quen giúp đỡ trong công việc do không học ở các trường đại học, cao đẳng. Tuy nhiên được lên vị trí quản lí qua một số lần thử việc."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "tien_bac",
+          "cuc": "tot",
+          "tom_y": "Trong đại vận tuổi trẻ nhận được khoản tiền lớn từ cha mẹ khi gia đình khấm khá, làm việc mạo hiểm thu lợi lớn.",
+          "tu_khoa": ["cha mẹ cho tiền", "gia đình khá giả", "mạo hiểm thu lợi"],
+          "trich_ngan": "Cũng trong đại hạn này được nhận khoản tiền lớn từ phía cha mẹ cấp cho từ khi sinh ra mệnh gia đình làm ăn khấm khá lên và trở nên giàu có, đương số làm việc mạo kiểm thu về khá lớn."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "trung",
+          "tom_y": "Sang đại vận thứ hai ở cung Phúc Đức cuộc sống không mấy khó khăn nhưng không đạt được thành tựu nổi bật.",
+          "tu_khoa": ["bình yên", "ít thành tựu", "chậm phát triển"],
+          "trich_ngan": "Thiên Lương qua đại hạn này không mấy khó khăn nhưng không đạt được thành tựu."
+        }
+      ]
+    },
+    {
+      "case_id": 64,
+      "doc_id": 1619,
+      "tieu_de": "Lá số Thiên Lương tuổi Nhâm Tuất",
+      "la_so_tom_tat": {
+        "gioi_tinh": null,
+        "nam_am": "Nhâm Tuất",
+        "gio_chi": null,
+        "cung_menh_sao": "Thiên Lương tại Ngọ"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Bản chất gốc hiền lương nhân từ, hay cho người khác đồ của mình nhưng dễ bộc lộ tính nóng nảy, nông nổi và chóng chán.",
+          "tu_khoa": ["bản chất nhân từ", "nóng nảy", "nông nổi chóng chán", "tâm trạng thất thường"],
+          "trich_ngan": "Bố cục mệnh có sao Thiên Lương ý nghĩa cơ bản là sự nhân từ, ưa làm việc nhân đứa cho người khác, thường cho người khác những vật của bản thân."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Tâm lý bất thường, nội tâm luôn ở trạng thái động nhưng may mắn có sức nhẫn nhịn lớn nên kìm được bộc phát tai họa.",
+          "tu_khoa": ["tâm lý bất thường", "có sức nhẫn nhịn", "kiềm chế nóng giận"],
+          "trich_ngan": "May mắn là ở đây gặp cách Đà Hỏa Hình Không nên không xuất hiện việc bộc phát sự nóng giận gây nên tai họa mà có tính nhẫn nhinh lớn."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "phuc_duc",
+          "cuc": "xau",
+          "tom_y": "Bị mất đi sự may mắn và hạnh phúc tự nhiên của người hiền lương, dễ trở thành nạn nhân của những biến cố bất thường.",
+          "tu_khoa": ["kém may mắn", "thiếu hạnh phúc", "gặp biến cố bất ngờ"],
+          "trich_ngan": "Các bàng tinh gia hội khiến tính chất của cách Thiên Lương cư Ngọ hoàn toàn biến đổi và theo chiều hướng xấu, tuy nhiên mệnh tạo mất đi sự may mắn và hạnh phúc nhưng phần công danh tài lộc khá hợp cách."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Dù thiếu may mắn và tâm trạng bất ổn nhưng phần công danh sự nghiệp và tài lộc vẫn khá thuận lợi.",
+          "tu_khoa": ["công danh thuận lợi", "tài lộc ổn", "sự nghiệp hợp cách"],
+          "trich_ngan": "tuy nhiên mệnh tạo mất đi sự may mắn và hạnh phúc nhưng phần công danh tài lộc khá hợp cách."
+        }
+      ]
+    },
+    {
+      "case_id": 65,
+      "doc_id": 1622,
+      "tieu_de": "Lá số tử vi giáo sư Ngô Bảo Châu",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": "Mùi",
+        "cung_menh_sao": "Cự Môn tại Hợi"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tai_nang",
+          "cuc": "tot",
+          "tom_y": "Là người tài năng, có tư duy nghiên cứu học thuật sâu sắc, sâu rộng nhờ tinh thần phản biện và tìm tòi đến cùng.",
+          "tu_khoa": ["tài năng nghiên cứu", "học thuật sâu rộng", "tư duy phản biện"],
+          "trich_ngan": "Đương số mệnh cách Cự Môn là ngôi sao tài năng, tuy nhiên bản cung mệnh có cách Cự Ấn ngộ Xương Khúc ở thời nay do khí hình ban đầu của đương số rất tốt đẹp, theo trợ cách khuynh hướng Văn Cách nghiên cứu của Cự Môn thì được luận ở chữ sâu sắc, nghiên cứu sâu rộng cũng chính do tính chất bất mãn của Cự Môn."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Mang tâm lý hay bất mãn và phản biện; nếu hướng sang phát ngôn chính trị thì rất dễ vướng thị phi lớn.",
+          "tu_khoa": ["hay bất mãn", "dễ vướng thị phi", "thẳng thắn"],
+          "trich_ngan": "Ở đây mệnh cách của giáo sư Ngô Bảo Châu khi cách cục trợ cách hướng tới chính trị khiến tai họa rất lớn, cơ bản thể hiện bố cục của Cự Tồn biểu hiện ở thực tế khi các phát biểu của đương số về chính trị gây nên thị phi lớn."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Không hợp đi theo con đường kinh doanh tài chính hay làm việc gò bó trong tổ chức, mà rất đắc cách với nghiên cứu khoa học.",
+          "tu_khoa": ["không hợp kinh doanh", "hợp nghiên cứu", "khó ở tổ chức gò bó"],
+          "trich_ngan": "Ở đây cách Cự Môn độc tọa tăng mâu thuẫn bất mãn khi Lộc Tồn tức bộ Tồn Bác đồng độ tại bản cung khiến đương số càng khó khăn nếu theo khuy h hướng tài cách, cũng con đường học thuật là cách càng nghiên cứu càng mắc thêm vấn đề, ở đây gặp vấn đề bất mãn trong học thuật có phần hay hơn là trong cuộc sống hay công việc trong một tổ chức với Cự Môn."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "di_xa",
+          "cuc": "tot",
+          "tom_y": "Sớm muộn rời xa quê hương ra nước ngoài sinh sống làm việc nhưng vẫn để lại dấu ấn lớn ở quê nhà.",
+          "tu_khoa": ["rời xa quê hương", "ra nước ngoài", "lưu dấu ấn"],
+          "trich_ngan": "Với mệnh tạo Cự Ấn thì đương số sớm muộn rời khỏi đất nước, hoặc tùy cách cục mà rời xa quê hương, để lại các dấu ấn ở lại."
+        },
+        {
+          "cung": "Thiên Di",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Ra bên ngoài rất rạng danh, được thiên hạ trọng vọng nhờ nền tảng giáo dục trí thức của cha mẹ định hướng đúng vào khoa học.",
+          "tu_khoa": ["danh tiếng vang xa", "gia đình trí thức", "cha mẹ định hướng đúng"],
+          "trich_ngan": "Thực chất lá số này được danh rất lớn do bố cục của Vòng Trường Sinh ở cung an Thân có Thiên Lương, đặc biệt cung độ Thiên Di có Thái Dương sáng nhập vị trí Trường Sinh nên cát hóa mệnh cách ở vị dương lên khi ra bên ngoài."
+        }
+      ]
+    },
+    {
+      "case_id": 66,
+      "doc_id": 1623,
+      "tieu_de": "Lá sô tử vi Natalie Wood- hồng nhan bạc mệnh",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nữ",
+        "nam_am": null,
+        "gio_chi": "Ngọ",
+        "cung_menh_sao": null
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "ngoai_hinh",
+          "cuc": "tot",
+          "tom_y": "Sở hữu nhan sắc xinh đẹp thu hút người khác.",
+          "tu_khoa": ["nhan sắc xinh đẹp", "ngoại hình nổi bật", "duyên dáng"],
+          "trich_ngan": "Natalie nhập quái tại Dần : Cơ Âm đẹp gái, trúng Hoả Linh Lưu Hà chết sớm vì thuỷ nạn ."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Ngay từ nhỏ đã được mẹ định hướng và đưa vào con đường diễn viên điện ảnh, nổi danh rất sớm.",
+          "tu_khoa": ["nổi tiếng sớm", "mẹ định hướng", "nghề diễn viên"],
+          "trich_ngan": "– Được mẹ định hướng theo nghề diễn viên ngay từ nhỏ"
+        },
+        {
+          "cung": "Phu Thê",
+          "chu_de": "tinh_cam",
+          "cuc": "xau",
+          "tom_y": "Tính tình hay cãi vã, trêu chọc chồng và trong đời sống tình cảm có sự giao du phức tạp giữa chồng và người tình.",
+          "tu_khoa": ["hay cãi vã với chồng", "tình cảm phức tạp", "tai họa hôn nhân"],
+          "trich_ngan": "Tính tình hay cãi, nghịch với người chồng đẹp trai Robert Wagner . Trên du thuyền vào đêm định mệnh tử vong, lúc đó có cả người tình Chirstopher Walken cùng chồng, tư”c 2 nguời đàn ông giao du thân mật với mình ."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Năm 1981 gặp hạn xấu hội tụ xung phá khiến tử vong sớm do tai nạn đuối nước.",
+          "tu_khoa": ["chết đuối", "tai nạn sông nước", "hồng nhan bạc mệnh"],
+          "trich_ngan": "Năm 1981, DH vào cung Dậu, tam hạn trùng phùng: Hoả Linh KK Kỵ Lưu Hà đánh nát tam hợp mệnh thân ."
+        }
+      ]
+    },
+    {
+      "case_id": 72,
+      "doc_id": 2018,
+      "tieu_de": "Một lá số Hạn xấu khiến bị bệnh nan y",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Vô Chính Diệu tại Dậu"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "thoi_van",
+          "cuc": "trung",
+          "tom_y": "Bản mệnh không có chính tinh nên chịu ảnh hưởng rất mạnh từ cung đối diện và các cung hỗ trợ xung quanh, nhìn riêng mệnh không quá xấu.",
+          "tu_khoa": ["mệnh bình ổn", "chịu ảnh hưởng ngoài", "tùy hoàn cảnh"],
+          "trich_ngan": "Xét riêng cung Mệnh và tổ hợp Mệnh Tài Quan không quá xấu, việc quan trọng là cung an Thân bị vây chiếu bởi cách cục xấu."
+        },
+        {
+          "cung": "Thân",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Cung Thân dù tốt nhưng bị cách cục sát khí vây chiếu nên khi vận xấu kéo tới dễ mắc bệnh nan y hiểm nghèo.",
+          "tu_khoa": ["mắc bệnh nan y", "sức khỏe nguy hiểm", "bị vây chiếu xấu"],
+          "trich_ngan": "Đáo hạn xấu vào bộ Liêm Sát ngay bản cung có Xương Khúc Kỵ Hình Kình Tang như đã nêu ở trên mà mắc bệnh nan y."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "thoi_van",
+          "cuc": "xau",
+          "tom_y": "Cả đại vận lẫn tiểu hạn năm Đinh Dậu đều tụ hội hung tinh trùng trùng vào cùng một trục cung nên tai họa phát tác rất nhanh.",
+          "tu_khoa": ["đại tiểu hạn xấu", "tai họa dồn dập", "phát bệnh nhanh"],
+          "trich_ngan": "Ở đây Mệnh tốt đẹp, cung an Thân hơi xấu nhưng Đại Tiểu hạn năm nay rất xấu vì cùng một tổ hợp ở cung Hợi Mão Mùi vì vậy họa đến khó tránh mới bước qua năm chưa được bao lâu bị bệnh."
+        },
+        {
+          "cung": "Tổng quan",
+          "chu_de": "phuc_duc",
+          "cuc": "hai_mat",
+          "tom_y": "Việc làm điều thiện, giữ tâm phúc hậu có thể giúp giảm bớt tai họa, nhưng bản tính con người khó đổi nên dễ tự chiêu lấy nghiệp bệnh.",
+          "tu_khoa": ["làm việc thiện giải họa", "tướng tùy tâm sinh", "bản tính khó đổi"],
+          "trich_ngan": "Có cách giải họa nhưng bản tính liệu có thay đổi hay như câu phú ” Giang sơn dễ đổi bản tính khó dời”."
+        }
+      ]
+    },
+    {
+      "case_id": 73,
+      "doc_id": 2040,
+      "tieu_de": "Một số tính chất qua lá số Thiên Đồng",
+      "la_so_tom_tat": {
+        "gioi_tinh": null,
+        "nam_am": "Đinh Dậu",
+        "gio_chi": null,
+        "cung_menh_sao": "Thiên Đồng tại Hợi"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Từ nhỏ đầu óc đã khác thường, tính tình lạnh lùng thâm sâu và thất thường khó đoán, nhưng bên trong vẫn có lòng phúc hậu giúp đời.",
+          "tu_khoa": ["lạnh lùng thâm sâu", "khó đoán", "ngoài ác trong thiện", "biết đồng cảm"],
+          "trich_ngan": "Đương số từ nhỏ đã có đầu óc khác thường, tính tình lạnh lẽo chứa những ý tưởng chứa tính Sát."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Có quyền sinh sát lớn và thích quyền lực ngầm, ưa lấy việc chung làm việc riêng, giỏi nắm thời cơ và bộc lộ tài năng từ nhỏ.",
+          "tu_khoa": ["quyền lực ngầm", "nắm bắt thời cơ", "tài năng từ nhỏ", "ưa quyền lực"],
+          "trich_ngan": "Mệnh tạo có tính quyền sát rất lớn, ưa lây việc chung làm việc riêng, tính tình thâm sâu nhưng thực bản chất có sự phúc hậu. Có quyền ngầm, quyền sinh sát lớn do chức vị và tính cách cũng biểu hiện việc thích quyền lực ngầm."
+        },
+        {
+          "cung": "Tật Ách",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Thuở nhỏ từng phải phẫu thuật viêm ruột thừa, lớn lên thỉnh thoảng bị xuất huyết dạ dày và dễ mang bệnh mãn tính khó chữa.",
+          "tu_khoa": ["mổ ruột thừa", "xuất huyết dạ dày", "bệnh mãn tính"],
+          "trich_ngan": "Thuở nhỏ khi nhập hạn xấu phải mổ xẻ vùng bụng là bệnh viêm ruột thừa. Lớn lên thỉnh thoảng chảy máu vùng bụng do xuất huyết dạ dày và nghi ở đây có khối u nhưng hiện tại đi khám không có dấu hiệu."
+        },
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Công việc mang tính tranh đấu cao nhưng được người xung quanh ủng hộ, tuy vậy sự nghiệp vẫn thăng trầm bất ổn.",
+          "tu_khoa": ["tranh đấu cao", "được ủng hộ", "sự nghiệp thăng trầm"],
+          "trich_ngan": "Tính chất của bản cung Quan Lộc chủ sự tranh đấu, được ủng hộ do Thai Tọa, thuộc bộ Kình Thai Tọa mang tính võ cách."
+        },
+        {
+          "cung": "Tổng quan",
+          "chu_de": "tien_bac",
+          "cuc": "xau",
+          "tom_y": "Dù mang tính phúc nhưng cả đời bôn ba lao lực, về vận xấu cuối cùng có thể trắng tay và mang bệnh kéo dài.",
+          "tu_khoa": ["bôn ba lao lực", "có lúc trắng tay", "sự nghiệp lên xuống"],
+          "trich_ngan": "Thiên Đồng chủ phúc nhưng trường hợp này đương số không được hưởng phúc mà bôn ba lao lực, cuối cùng sự nghiệp lên xuống thất thường mà hạn xấu khi đến cung độ Liêm Trinh cư Thân phải trắng tay và mang bệnh tật mãn tính khó chữa."
+        }
+      ]
+    },
+    {
+      "case_id": 74,
+      "doc_id": 2202,
+      "tieu_de": "Nữ mệnh lá số Vũ Sát cư Mão luận tổng quan ( Phần cuối )",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nữ",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Vũ Khúc Thất Sát tại Mão"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "ngoai_hinh",
+          "cuc": "tot",
+          "tom_y": "Ngoại hình tương đối có duyên, da trắng, mắt màu nâu rõ và khuôn mặt hơi xương chứ không bầu bĩnh.",
+          "tu_khoa": ["có duyên", "da trắng", "mắt nâu", "mặt hơi xương"],
+          "trich_ngan": "Vũ Sát có Đào Hoa nữ mệnh không được sắc đẹp thì được chữ duyên, ngoại hình tương đối, da trắng, mắt rõ màu nâu, mặt khá xương không bầu bĩnh."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Thông minh, hài hước, tự lập và thích tự làm mọi việc, hay chia sẻ dạy bảo người khác nhưng tâm lý hay bất ổn và hơi cao ngạo.",
+          "tu_khoa": ["thông minh hài hước", "độc lập", "cao ngạo", "tâm lý bất ổn"],
+          "trich_ngan": "có phần cao ngạo và ưa độc hành độc lập thích tự làm lấy mọi việc. Mệnh thuộc chữ nhanh trong công việc, trong yêu đương là cách nhanh yêu nhưng cũng nhanh ghét. Mệnh tạo sở hữu một điểm mạnh là có sự thông minh, nhìn nhiều khía cạnh của vấn đề và theo chiều hướng hài hước."
+        },
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "xau",
+          "tom_y": "Công việc thường xuyên thay đổi vì lúc đầu làm tốt nhưng về sau dễ bất đồng quan điểm và bất mãn.",
+          "tu_khoa": ["hay đổi việc", "làm tốt ban đầu", "bất đồng quan điểm"],
+          "trich_ngan": "Cách cục này cư Quan Lộc có ý nghĩa thường xuyên thay đổi công việc vì Tử Phá xung đột, Phá Quân liên hệ với Cự Môn nên bản chất của việc thay đổi là sự bất đồng giữa quan điểm, sự bất mãn trong những công việc ở giai đoạn sau."
+        },
+        {
+          "cung": "Tài Bạch",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Bản tính khá liều lĩnh trong kinh doanh, cuộc đời không biến động quá lớn nhưng tâm trí luôn bất an.",
+          "tu_khoa": ["liều lĩnh kinh doanh", "ít biến động lớn", "tâm trí bất ổn"],
+          "trich_ngan": "tính thăng trầm của cuộc đời ít biến động ở mức độ lớn tuy nhiên trong tâm trí lại tương đối bất ổn. Nếu mắc bệnh phần nhiều liên quan tới khí huyết và thần kinh, bản tính khá liều lĩnh đặc biệt trong kinh doanh."
+        },
+        {
+          "cung": "Tật Ách",
+          "chu_de": "suc_khoe",
+          "cuc": "xau",
+          "tom_y": "Dễ gặp di chứng huyết áp cao, các bệnh liên quan đến khí huyết và thần kinh.",
+          "tu_khoa": ["huyết áp cao", "bệnh khí huyết", "thần kinh căng thẳng"],
+          "trich_ngan": "có thể vẫn còn di chứng là huyết áp cao do cách Khôi Hỏa"
+        },
+        {
+          "cung": "Phúc Đức",
+          "chu_de": "di_xa",
+          "cuc": "xau",
+          "tom_y": "Khi ra ngoài đường dễ gặp tai nạn xe cộ hoặc sự cố bất ngờ.",
+          "tu_khoa": ["cẩn thận xe cộ", "tai nạn đi đường", "ra ngoài bất lợi"],
+          "trich_ngan": "Việc tình duyên không tốt xái xấu bắt nguồn lại từ bộ Không Kiếp đồng độ định cư tại cung Phúc Đức, với khả năng cao xảy ra là việc Thiên Di bị xấu theo do Địa Kiếp cư Phúc Đức thì hữu tai, khả năng hay bị tai nạn xe cộ."
+        },
+        {
+          "cung": "Phu Thê",
+          "chu_de": "tinh_cam",
+          "cuc": "xau",
+          "tom_y": "Tình duyên éo le trắc trở, nhanh yêu nhanh ghét và phải kết hôn muộn, dễ rơi vào cảnh chờ đợi làm khổ nhau.",
+          "tu_khoa": ["kết hôn muộn", "tình duyên éo le", "nhanh yêu nhanh ghét", "làm khổ nhau"],
+          "trich_ngan": "Thực ra lá số có Vũ Sát đã lấy chồng muộn, mà Vũ Sát gặp Hữu Bật càng muộn hơn và quan trọng là có Không Kiếp tại Phúc."
+        }
+      ]
+    },
+    {
+      "case_id": 75,
+      "doc_id": 2204,
+      "tieu_de": "Nữ mệnh lá số Vũ Sát cư Mão ( phần 2)",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nữ",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": "Vũ Khúc Thất Sát tại Mão"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Cá tính mạnh mẽ, cương quyết, không yếu đuối nhưng đôi khi quá thẳng hoặc liều lĩnh dẫn đến sai lầm.",
+          "tu_khoa": ["cá tính mạnh", "cương quyết", "dễ sai lầm do nóng vội"],
+          "trich_ngan": "Nhìn qua lá số có thể luận cung Mệnh có cá tính khá mạnh mẽ, với cách cục này mệnh tạo không thể là người yếu đuối, có tính cương quyết khi thực hiện một quyết định và tất nhiên sai lầm cũng đầy rẫy khi mà sao thủ mệnh lại có ý nghĩa là mất."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "ngoai_hinh",
+          "cuc": "tot",
+          "tom_y": "Khuôn mặt có nét khả ái, bề ngoài ăn nói có duyên và dịu dàng.",
+          "tu_khoa": ["khuôn mặt khả ái", "ăn nói có duyên", "vẻ ngoài dịu dàng"],
+          "trich_ngan": "Bộ Vũ Sát có Đào Hoa thường ngoài ăn nói có duyên, dịu dàng nhưng trong nội tâm bản ngã lớn, yêu cầu nghiêm túc với bản thân."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Bên ngoài mềm mỏng nhưng nội tâm bản ngã lớn, có tính dò xét soi mói và cảm giác cô độc trong tâm trí dù không thiếu bạn bè.",
+          "tu_khoa": ["bản ngã lớn", "cô độc nội tâm", "hay dò xét", "nghiêm khắc với bản thân"],
+          "trich_ngan": "Lưu ý tính cô độc của Vũ Sát không thể hiện ở số lượng bạn bè mà chủ yếu ở tại trong tâm trí trống rỗng của bản thân."
+        },
+        {
+          "cung": "Thân",
+          "chu_de": "cong_viec",
+          "cuc": "hai_mat",
+          "tom_y": "Cuộc sống nhiều áp lực và đòi hỏi chọn đúng nghề nghiệp có tính khoa học hoặc giải trí để tiết chế bớt cái tôi mạnh bạo.",
+          "tu_khoa": ["nhiều áp lực", "cần chọn đúng nghề", "nên giảm nhiệt huyết thái quá"],
+          "trich_ngan": "Một sao Hóa Khoa là cứu mệnh cho mệnh Vũ Sát là Khoa Đào giúp cho nhiều cái công việc giải trí trở nên có tác dụng tốt mang tính khoa học."
+        },
+        {
+          "cung": "Phu Thê",
+          "chu_de": "tinh_cam",
+          "cuc": "xau",
+          "tom_y": "Đòi hỏi sự nghiêm túc trong tình yêu nên dễ lập gia đình muộn và gặp nhiều khó khăn trắc trở trong tình cảm.",
+          "tu_khoa": ["lập gia đình muộn", "khó khăn tình cảm", "yêu cầu cao"],
+          "trich_ngan": "Nữ mệnh Vũ Sát thường lập gia đình muộn, có trường hợp rất muộn trung niên mới lập gia đình. Một lá số trước người viết có nghiệm lý lập gia đình muộn 32 tuổi vì trong tình yêu đòi hỏi sự nghiêm túc."
+        }
+      ]
+    },
+    {
+      "case_id": 78,
+      "doc_id": 3957,
+      "tieu_de": "Tôn Dật Tiên Lưu Danh Thiên Cổ",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": "Bính Dần",
+        "gio_chi": "Dần",
+        "cung_menh_sao": "Thiên Đồng tại Dậu"
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Mệnh",
+          "chu_de": "thoi_van",
+          "cuc": "tot",
+          "tom_y": "Tuy cả bản mệnh lẫn hậu vận thoạt nhìn đều rơi vào thế yếu nhưng được chuyển hóa thành kỳ cách nên bột phát uy danh hiển hách.",
+          "tu_khoa": ["chuyển nguy thành an", "uy danh hiển hách", "bột phát mạnh"],
+          "trich_ngan": "Thế nhưng nhìn kỹ lại, nhờ sinh năm Bính Thiên Đồng ở mệnh hóa Lộc, Thiên Cơ ở thân (tức cung quan) hóa Quyền; nên mệnh thân đều đắc cách “tuyệt xứ phùng sinh” trở thành kỳ cách."
+        },
+        {
+          "cung": "Mệnh",
+          "chu_de": "tinh_cach",
+          "cuc": "hai_mat",
+          "tom_y": "Có tư duy táo bạo, dám theo đuổi lý tưởng tưởng như không tưởng và bất chấp hậu quả để làm cách mạng lật đổ triều đại.",
+          "tu_khoa": ["lý tưởng táo bạo", "bất chấp hậu quả", "dám nghĩ dám làm"],
+          "trich_ngan": "Nhưng nói gì mặc lòng, điểm quan trọng nhất là họ Tôn đã dám bất chấp hậu quả, nhất định theo đuổi lý tưởng có vẻ hết sức viển vông của mình."
+        },
+        {
+          "cung": "Phụ Mẫu",
+          "chu_de": "gia_dinh",
+          "cuc": "xau",
+          "tom_y": "Sinh ra trong gia đình nghèo khó, thuở nhỏ phải đi kiếm củi, chăn bò và 11 tuổi mới được đi học.",
+          "tu_khoa": ["gia đình nghèo", "tuổi thơ vất vả", "đi học muộn"],
+          "trich_ngan": "Người ta bảo cậu bé Tôn Văn sinh ra trong một gia đình nghèo ở huyện Thúy Hanh thuộc tỉnh Quảng Đông. Lên 6, 7 tuổi đã phải vào rừng lên núi kiếm củi với chị. Lớn hơn chút nữa thì phải làm trẻ chăn bò."
+        },
+        {
+          "cung": "Huynh Đệ",
+          "chu_de": "gia_dinh",
+          "cuc": "tot",
+          "tom_y": "Có anh em xuất ngoại tha phương cầu thực và tự lập làm ăn từ hai bàn tay trắng thành công.",
+          "tu_khoa": ["anh em đi xa", "tay trắng lập nghiệp", "thành công nơi xứ người"],
+          "trich_ngan": "Cung huynh đệ thì có Sát Phá Tham Mã Khốc Khách Xương Khoa song Hao đắc địa, đúng là cách có anh em xuất ngoại tay trắng làm nên."
+        },
+        {
+          "cung": "Đại vận",
+          "chu_de": "di_xa",
+          "cuc": "tot",
+          "tom_y": "Năm 13 tuổi ở đại vận đầu tiên có cơ hội theo mẹ sang quần đảo Hạ Uy Di sống với anh, mở mang tư tưởng phương Tây.",
+          "tu_khoa": ["xuất ngoại sớm", "đi xa đắc chí", "mở mang tư tưởng"],
+          "trich_ngan": "Năm 1978, mới ở tuổi 13, cậu có một cơ hội hết sức đặc biệt là cùng mẹ sang quần đảo Hạ Uy Di sống chung với người Anh đã tha phương cầu thực ở đó nhiều năm trước và may mắn trở thành một ông chủ nhỏ. Thật ứng hợp làm sao, vì đây vẫn thuộc đại hạn đầu tiên ở Dậu có Thiên Đồng."
+        },
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Quyền lực và uy tín đều quy tụ mạnh mẽ về công danh sự nghiệp, trở thành nhà cách mạng lưu danh lịch sử.",
+          "tu_khoa": ["uy danh lớn", "lãnh đạo cách mạng", "lưu danh hậu thế"],
+          "trich_ngan": "Vậy là thân và tam phương triều về đều có quyền; lại thêm Tả Hữu Hồng Hỉ Quang Quý; bảo sao số không bột phát kinh khủng”"
+        }
+      ]
+    },
+    {
+      "case_id": 81,
+      "doc_id": 4647,
+      "tieu_de": "Yếu Tố Phúc Đức Giúp Arnold Thắng Cử Thống Đốc",
+      "la_so_tom_tat": {
+        "gioi_tinh": "Nam",
+        "nam_am": null,
+        "gio_chi": null,
+        "cung_menh_sao": null
+      },
+      "y_tac_gia": [
+        {
+          "cung": "Phúc Đức",
+          "chu_de": "tinh_cach",
+          "cuc": "tot",
+          "tom_y": "Có tham vọng chính trị lớn và rất hợp với việc nắm giữ quyền lực hành chính.",
+          "tu_khoa": ["tham vọng lớn", "nắm quyền hành chính", "ý chí mạnh"],
+          "trich_ngan": "cung phúc đức (cũng là cung thân) của ông Arnold vô chính diệu có Hỏa Tinh độc thủ, hợp có hai Kỵ (hóa Kỵ của Cự Môn và tự Kỵ của Thái Dương), thêm Hóa Quyền xung chiếu nên hiển nhiên là người có tham vọng lớn. Thêm phúc (tức cung thân) và tài đều có Binh Hình Tướng Ấn, rất hợp cho việc nắm quyền hành chánh."
+        },
+        {
+          "cung": "Quan Lộc",
+          "chu_de": "cong_viec",
+          "cuc": "tot",
+          "tom_y": "Cung sự nghiệp hội tụ thế sáng sủa và nhiều yếu tố quyền lực, tài lộc nên công danh cực kỳ rạng rỡ.",
+          "tu_khoa": ["sự nghiệp rạng rỡ", "quyền lực cao", "danh tiếng lớn"],
+          "trich_ngan": "Quan lộc ở Tuất thì có Thái Âm miếu thủ, xung chiếu là Thái Dương miếu chính là cảnh Nhật Nguyệt tịnh minh; lại hội đủ tứ hóa (Lộc và tự Khoa ở quan, Quyền ở tài, tự Quyền và Khoa ở mệnh, tự Kỵ ở thê)."
+        },
+        {
+          "cung": "Phu Thê",
+          "chu_de": "tinh_cam",
+          "cuc": "tot",
+          "tom_y": "Dù vướng tai tiếng sách nhiễu phụ nữ trước bầu cử nhưng được vợ đứng ra bênh vực, cứu giải ngoạn mục.",
+          "tu_khoa": ["vợ bênh vực", "vượt qua tai tiếng", "hôn nhân trợ lực"],
+          "trich_ngan": "Thảo nào khi lời buộc tội ông Arnold sách nhiễu phái nữ vừa lộ ra, bà Maria Shriver tức thì lên tiếng cứu giải cho chồng. Người ta bảo bà là “vũ khí bí mật” trong cuộc chạy đua đến dinh thống đốc của ông Arnold."
+        },
+        {
+          "cung": "Tiểu vận",
+          "chu_de": "tien_bac",
+          "cuc": "hai_mat",
+          "tom_y": "Trong năm tranh cử chịu cảnh hao tài lớn khi tự bỏ 12 triệu USD tiền túi ra vận động nhưng lại giúp kích hoạt vận may.",
+          "tu_khoa": ["chi tiền lớn", "bỏ tiền tranh cử", "đổi lấy cơ hội"],
+          "trich_ngan": "Xét tiểu hạn của ông Arnold ta thấy Thiên Phủ gặp Đại Tiểu Hao; lẽ thường xấu lắm; nhưng Đại Tiểu Hao này đắc địa, ông Arnold lại tự bỏ 12 triệu Mỹ Kim tiền túi ra tranh cử là đã ứng rồi; nhờ đó hai cặp Tả Hữu Xương Khúc có cơ hội phát huy tốt đẹp."
+        },
+        {
+          "cung": "Nô Bộc",
+          "chu_de": "phuc_duc",
+          "cuc": "hai_mat",
+          "tom_y": "Gặp thử thách lớn từ scandal sách nhiễu phụ nữ nhưng nhờ tích cực làm từ thiện giúp trẻ em nghèo mà phúc đức thắng thế, thắng cử áp đảo.",
+          "tu_khoa": ["làm nhiều việc thiện", "vượt qua scandal", "thắng cử áp đảo", "phúc đức cứu giải"],
+          "trich_ngan": "Danh sách công đức của ông Arnold còn dài dằng đặc, nhưng bấy nhiêu đủ cho ta thấy rõ rằng ông đã sống rất đúng với đòi hỏi của sao Thiên Phúc ở nô bộc."
+        }
+      ]
+    }
+  ]
+}

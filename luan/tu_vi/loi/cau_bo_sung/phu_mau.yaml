@@ -1,0 +1,1906 @@
+# Thư viện câu bổ sung cung Phụ Mẫu (WP6, Nam phái)
+muc_loi:
+  - id: "TV.PHU_MAU.TUAN_HOAC_TRIET.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25380]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếu rời xa gia đình từ sớm để lập nghiệp ở nơi khác, bạn dễ tạo dựng được tên tuổi riêng."
+      - "Con đường sự nghiệp của bạn thường rộng mở hơn khi bạn sớm rời vòng tay gia đình. Ra ngoài tự lập ở phương xa giúp bạn dễ gây dựng được vị thế vững vàng."
+  - id: "TV.PHU_MAU.CHIEU.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [19031, 22284]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn đều sống bình an, tinh thần an vui và ít phải lo toan khi về tuổi già."
+      - "Nền gia đình của bạn thêm êm ấm vì cha mẹ giữ được sự khỏe mạnh, thảnh thơi và nhiều niềm vui."
+  - id: "TV.PHU_MAU.CHIEU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [12094]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ giữa bạn và cha mẹ dễ phát sinh nhiều chuyện không êm xuôi hoặc khúc mắc kéo dài."
+      - "Bầu không khí trong gia đình của bạn thường thiếu đi sự phẳng lặng cần thiết. Giữa bạn và cha mẹ dễ nảy sinh những chuyện kém thuận hoặc hiểu lầm khó gỡ."
+  - id: "TV.PHU_MAU.HOA_TINH.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18996, 22280]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù ban đầu có chút căng thẳng với cha mẹ, tình cảm gia đình bạn vẫn giữ được mức ôn hòa."
+      - "Những va chạm giữa bạn và cha mẹ thường được làm dịu lại theo thời gian. Nhờ vậy, bầu không khí gia đình vẫn duy trì được sự chừng mực và dễ chịu."
+  - id: "TV.PHU_MAU.TRIET.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [8720]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ có duyên mỏng với một trong hai đấng sinh thành hoặc phải sớm sống xa cha mẹ. Một số trường hợp còn gắn với hoàn cảnh làm con nuôi ở gia đình khác."
+      - "Ngay từ nhỏ, bạn dễ sớm xa cách cha mẹ, khó gần gũi đủ cả hai người hoặc có duyên làm con nuôi họ khác."
+  - id: "TV.PHU_MAU.TRIET.DI_XA.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "di_xa"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [26019]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường hợp rời quê hương đi làm ăn xa để mở ra cơ hội thành công và tạo dựng tên tuổi."
+      - "Ở lại quê nhà ít khi mang tới bước ngoặt lớn cho con đường của bạn. Việc đi xa lập nghiệp lại giúp bạn dễ làm nên chuyện và được nhiều người biết đến."
+  - id: "TV.PHU_MAU.THAI_AM_THAI_DUONG.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [19030, 22283]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên gần gũi giữa bạn và cha mẹ dễ ngắn ngủi, khó có sự đồng hành trọn vẹn lâu dài."
+      - "Bạn dễ trải qua cảm giác sớm vắng bóng cha mẹ, khiến thời gian sum vầy cùng hai người không được dài lâu."
+  - id: "TV.PHU_MAU.THAI_AM_THAI_DUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [12824]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn bó trực tiếp giữa bạn và cha mẹ thường khó kéo dài, dễ sớm có khoảng trống lớn trong gia đình."
+      - "Hoàn cảnh gia đình của bạn dễ có biến cố khiến thời gian bên cha mẹ bị rút ngắn. Nỗi thiếu vắng này thường đến khá sớm trong chặng đường của bạn."
+  - id: "TV.PHU_MAU.TUAN.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [8719]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ sớm tách khỏi gia đình, ít có điều kiện ở gần đủ cả cha lẫn mẹ hoặc có duyên làm con nuôi."
+      - "Giữa bạn và một trong hai người sinh thành dễ sớm nảy sinh khoảng cách khó trọn vẹn. Nếu không sống xa nhà từ nhỏ, bạn cũng dễ gắn bó với gia đình nuôi họ khác."
+  - id: "TV.PHU_MAU.TUAN.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [26018]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự nghiệp của bạn thường bật lên rõ rệt khi bạn rời quê hương hoặc ra nước ngoài gây dựng tên tuổi."
+      - "Việc đi xa khỏi nơi sinh trưởng là hướng thuận giúp bạn tạo dựng chỗ đứng vững chắc. Càng mạnh dạn vươn ra môi trường bên ngoài, bạn càng dễ thành danh."
+  - id: "TV.PHU_MAU.THAI_DUONG.GIA_DINH.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22174]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ giai đoạn đầu đời, mối gắn kết giữa bạn với cả cha lẫn mẹ đều dễ gặp nhiều trắc trở."
+      - "Bạn và cả hai đấng sinh thành dễ sớm phát sinh khoảng cách hoặc bất hòa khó dung hòa. Duyên gần gũi với gia đình vì thế thường kém êm ấm từ sớm."
+  - id: "TV.PHU_MAU.TA_PHU.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18977, 22271]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ được hưởng nền tảng tốt đẹp từ cha mẹ và giữ được mối quan hệ khá thuận hòa."
+      - "Cha mẹ thường là chỗ dựa đáng tin cậy mang lại nhiều điều tốt lành cho bạn. Giữa bạn và gia đình cũng ít xảy ra va chạm nặng nề."
+  - id: "TV.PHU_MAU.TA_PHU.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [8702]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn dễ gặp cảnh xa cách, bất hòa hoặc những biến cố và rắc rối khó tránh trong đời sống."
+      - "Đời sống của cha mẹ bạn thường tiềm ẩn nhiều rủi ro và chuyện kém may bất ngờ. Mối gắn kết trong gia đình cũng dễ chịu cảnh chia xa hoặc va chạm."
+  - id: "TV.PHU_MAU.CU_MON.GIA_DINH.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22246]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Hoàn cảnh của cha mẹ bạn dễ có chỗ thiếu trọn vẹn, khó giữ được sự đủ đầy và êm ả dài lâu."
+      - "Chuyện gia đình của cha mẹ bạn thường khó được vuông tròn như mong muốn. Một vài khía cạnh trong đời sống của hai người dễ gặp điều thiếu hụt hoặc bất ổn."
+  - id: "TV.PHU_MAU.VAN_KHUC.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22269]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống của cha mẹ bạn dễ vướng những khoảng thiếu hụt khiến mọi việc khó được chu toàn trọn vẹn."
+      - "Gia cảnh bên phía cha mẹ có lúc gặp trục trặc khiến sự êm ấm, đủ đầy bị giảm sút phần nào."
+  - id: "TV.PHU_MAU.THAI_DUONG.GIA_DINH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22172]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình cảm giữa bạn và cả cha lẫn mẹ dễ sớm có độ vênh hoặc khoảng cách từ những năm đầu."
+      - "Bạn khó tránh được những va chạm sớm với cả hai đấng sinh thành trong quá trình lớn lên. Mối liên hệ với gia đình dễ kém phần hòa hợp ngay từ nhỏ."
+  - id: "TV.PHU_MAU.TA_PHU.GIA_DINH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22272]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giữa bạn và cha mẹ dễ xảy ra cảnh xa cách hoặc bất đồng khó giữ được sự gần gũi lâu dài."
+      - "Mối quan hệ với cha mẹ bạn thường thiếu sự gắn bó liền mạch theo năm tháng. Bạn dễ sớm sống xa gia đình hoặc hay nảy sinh va chạm với hai người."
+  - id: "TV.PHU_MAU.TA_PHU.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18979]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường nhận được sự nâng đỡ thiết thực từ cha mẹ trong không khí gia đình sum vầy."
+      - "Cha mẹ luôn sẵn lòng dìu dắt bạn, giữ cho nếp nhà được đông đủ, quây quần và đầm ấm."
+  - id: "TV.PHU_MAU.TU_VI.GIA_DINH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22152]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn và cha mẹ dễ nảy sinh va chạm hoặc khoảng cách ngầm, làm giảm đi sự hòa thuận vốn có."
+      - "Mối quan hệ giữa bạn với cha mẹ thường khó giữ được vẻ êm xuôi hoàn toàn. Đôi bên dễ gặp những bất đồng khiến tình cảm có lúc trở nên căng thẳng."
+  - id: "TV.PHU_MAU.CU_MON.GIA_DINH.15"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22249]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống bên phía cha mẹ bạn dễ gặp vài trắc trở khiến hoàn cảnh gia đình khó được vẹn tròn."
+      - "Cha mẹ bạn thường khó giữ được mọi mặt trong cuộc sống đều suôn sẻ và đủ đầy. Những thiếu hụt bất ngờ có thể khiến gia đình chịu nhiều bận tâm."
+  - id: "TV.PHU_MAU.GAP_HOA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8705]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn thường có nền tảng kinh tế vững và tích lũy được tài sản đáng kể."
+      - "Gia đình của bạn có điều kiện tài chính khá ổn định. Cha mẹ thường sở hữu một phần tài sản riêng làm chỗ dựa lâu dài."
+  - id: "TV.PHU_MAU.GAP_HOA.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18987]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cha mẹ bạn dễ có vị thế đáng nể và chung sống hòa thuận, quây quần bên con cái."
+      - "Nền nếp gia đình bạn khá vững vàng khi cha mẹ có tiếng tăm, sống khá giả và gần gũi với con."
+  - id: "TV.PHU_MAU.LOC_TON.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18989, 22275]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giữa bạn và cha mẹ thường giữ được sự hòa hợp, ít khi xảy ra va chạm hay xung đột nặng."
+      - "Mối quan hệ giữa bạn với hai đấng sinh thành nhìn chung khá êm ấm. Đôi bên dễ duy trì sự gắn kết ổn định mà không vướng nhiều bất hòa."
+  - id: "TV.PHU_MAU.THAT_SAT.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [19705]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nền tảng tài sản của gia đình dễ suy giảm và mối quan hệ với cha mẹ cũng hay căng thẳng."
+      - "Gia cảnh ban đầu của bạn dễ trải qua biến động lớn khiến cơ nghiệp tích lũy khó giữ nguyên. Giữa bạn và cha mẹ cũng thường phát sinh nhiều va chạm khó êm xuôi."
+  - id: "TV.PHU_MAU.TU_VI.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22150]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ giữa bạn và cha mẹ dễ xảy ra bất đồng trực diện, khó giữ được sự mềm mỏng khi trao đổi."
+      - "Bạn và cha mẹ thường dễ va chạm nhau về quan điểm hoặc cách xử lý việc nhà. Sự thiếu ăn ý này khiến tình cảm đôi bên đôi lúc xa cách."
+  - id: "TV.PHU_MAU.TU_VI.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22151]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giữa bạn và cha mẹ dễ tồn tại những khúc mắc âm ỉ khiến hai bên khó thật sự gần gũi."
+      - "Tình cảm giữa bạn với gia đình thường có những điểm lệch nhịp kéo dài. Những bất hòa nhỏ nếu không nói rõ dễ tạo thành khoảng cách giữa đôi bên."
+  - id: "TV.PHU_MAU.THIEN_DONG.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22201]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trên đường lớn lên, bạn dễ có duyên gắn bó thêm với cha mẹ nuôi bên cạnh gia đình."
+      - "Hoàn cảnh gia đình của bạn dễ gắn với mối nhân duyên có thêm cha mẹ nuôi. Người lớn bên ngoài có thể đóng vai trò gần gũi trong quãng đời trưởng thành của bạn."
+  - id: "TV.PHU_MAU.THIEN_PHU.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22225]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù gia đình có nền tảng, giữa bạn và cha mẹ vẫn dễ phát sinh sự thiếu hòa hợp kéo dài."
+      - "Bạn và cha mẹ thường có những khác biệt khiến đôi bên khó tìm được tiếng nói chung. Tình cảm gia đình vì thế đôi lúc trầm lắng hoặc thiếu gắn kết."
+  - id: "TV.PHU_MAU.THIEN_PHU.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22226]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ giữa bạn và cha mẹ dễ xuất hiện những khoảng cách ngầm, khiến sự gắn bó kém trọn vẹn."
+      - "Giữa bạn và hai đấng sinh thành dễ nảy sinh vài bất đồng khó nói hết thành lời. Điều này làm không khí gia đình đôi lúc kém phần ấm áp."
+  - id: "TV.PHU_MAU.THIEN_PHU.GIA_DINH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22229]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối liên hệ giữa bạn và cha mẹ dễ chịu tác động từ những va chạm bất ngờ hoặc sự xa cách."
+      - "Bạn và cha mẹ khó duy trì sự đồng điệu hoàn toàn trong cách sống lẫn suy nghĩ. Những khúc mắc đột ngột đôi khi làm tình cảm đôi bên chùng xuống."
+  - id: "TV.PHU_MAU.THAI_AM.GIA_DINH.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22236]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giữa bạn và cha mẹ dễ thiếu đi sự đồng điệu bền chặt, đôi lúc cảm thấy xa cách về mặt tình cảm."
+      - "Bạn thường khó giữ được sự êm ả lâu dài trong mối quan hệ với gia đình. Đôi bên dễ phát sinh bất hòa hoặc ít có dịp gần gũi thường xuyên."
+  - id: "TV.PHU_MAU.THAI_AM.GIA_DINH.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22237]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ giữa bạn và cha mẹ dễ gặp biến động bất ngờ, tạo ra sự rạn nứt hoặc khoảng cách khó gỡ."
+      - "Sự gắn bó giữa bạn với cha mẹ thường khó tránh khỏi những giai đoạn trục trặc. Các va chạm nảy sinh dễ khiến đôi bên dần ít chia sẻ với nhau hơn."
+  - id: "TV.PHU_MAU.CU_MON.GIA_DINH.14"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22248]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cuộc sống của cha mẹ bạn dễ có những mảng thiếu hụt khiến mọi việc khó được chu toàn trọn vẹn."
+      - "Phía cha mẹ bạn thường gặp vài trắc trở làm cuộc sống khó giữ được vẻ tròn đầy. Gia đình đôi lúc phải đối mặt với những điều chưa được như ý."
+  - id: "TV.PHU_MAU.VAN_XUONG.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22261]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Từ nhỏ, bạn dễ có cha mẹ nuôi hoặc sớm sống xa cha mẹ ruột để nương tựa nơi khác."
+      - "Hoàn cảnh thuở nhỏ thường đưa đẩy bạn gắn bó với gia đình nhận nuôi hoặc sống tách khỏi cha mẹ ruột."
+  - id: "TV.PHU_MAU.GAP_HOA.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8706]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn thường có vị trí tốt, có tiếng nói và tầm ảnh hưởng nhất định trong công việc hoặc xã hội."
+      - "Gia đình của bạn có lợi thế về uy tín và vị thế bên ngoài. Cha mẹ dễ là người nắm giữ vai trò quan trọng hoặc có quyền quyết định trong lĩnh vực của mình."
+  - id: "TV.PHU_MAU.GAP_HOA.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18988]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cha mẹ bạn thường được nhiều người nể trọng và tận hưởng cuộc sống sum vầy, đông đủ cùng con cái."
+      - "Bạn dễ lớn lên trong gia đình có danh tiếng, nơi cha mẹ và con cái luôn gắn bó thuận hòa."
+  - id: "TV.PHU_MAU.TANG_MON.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [1746, 3694]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quanh thời điểm bạn chào đời, gia đình dễ có chuyện buồn tang chế hoặc cha mẹ hay đau yếu, chật vật. Nhà cửa và nơi ăn chốn ở của gia đình cũng dễ phải thay đổi nhiều lần."
+      - "Gia đình của bạn dễ trải qua giai đoạn khó khăn về kinh tế, sức khỏe cha mẹ yếu hoặc có việc hiếu. Hoàn cảnh sống cũng hay xáo trộn, buộc gia đình phải chuyển dời chỗ ở."
+  - id: "TV.PHU_MAU.KINH_DUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3489, 8680]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn và cha mẹ thường khác nhau khá rõ về tính cách nên đôi bên khó hợp ý khi ở gần."
+      - "Giữa bạn và cha mẹ dễ xảy ra lệch pha trong cách nghĩ lẫn cách phản ứng hằng ngày. Sự khác biệt tính cách khiến hai phía ít khi tìm được sự đồng thuận ngay."
+  - id: "TV.PHU_MAU.KINH_DUONG.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18991, 22277]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ những năm đầu đời, mối quan hệ giữa bạn và cha mẹ đã dễ có nhiều va chạm hoặc xa cách."
+      - "Bạn và cha mẹ thường sớm phát sinh sự bất hòa khi bạn còn nhỏ. Khoảng cách giữa hai thế hệ vì thế dễ lộ rõ từ khá sớm."
+  - id: "TV.PHU_MAU.DA_LA.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [3522, 8681]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tính cách của bạn và cha mẹ có nhiều điểm trái ngược nên khi trao đổi thường khó ăn khớp."
+      - "Bạn dễ cảm thấy cách suy nghĩ của mình không thật sự đồng điệu với cha mẹ. Những khác biệt về tính nết khiến đôi bên khó tránh khỏi cảm giác gượng gạo khi ở chung."
+  - id: "TV.PHU_MAU.DA_LA.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18993, 22278]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ tuổi nhỏ, bạn và cha mẹ đã dễ xảy ra va chạm hoặc thiếu sự hòa hợp."
+      - "Tình cảm giữa bạn với cha mẹ thường sớm nảy sinh bất đồng, khó gần gũi ngay từ thuở trẻ."
+  - id: "TV.PHU_MAU.HUU_BAT.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [8703]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn khó tránh khỏi cảnh bất hòa, chia cách hoặc vướng phải những biến cố chẳng lành."
+      - "Trong gia đình của bạn, cha mẹ dễ rơi vào cảnh xa cách lẫn nhau hoặc gặp rủi ro đáng lo."
+  - id: "TV.PHU_MAU.THIEN_MA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [8711]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn có điều kiện kinh tế rất khá giả, nhưng bạn ở xa cha mẹ lại hợp hơn."
+      - "Gia đình bạn có nền tảng tiền bạc rất vững vàng. Dù vậy, việc sống tách riêng xa cha mẹ lại thuận với bạn hơn."
+  - id: "TV.PHU_MAU.VU_KHUC.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14496]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn không những bớt va chạm với cha mẹ mà còn lớn lên trong một gia đình có tiếng tăm."
+      - "Sự bất đồng giữa bạn và cha mẹ giảm đi đáng kể. Gia đình của bạn cũng có uy tín và danh tiếng riêng."
+  - id: "TV.PHU_MAU.HUU_BAT.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18982]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường nhận được sự che chở và nâng đỡ chu đáo từ phía cha mẹ."
+      - "Cha mẹ bạn luôn sẵn lòng đứng ra bảo bọc, hỗ trợ cho bạn khi cần thiết."
+  - id: "TV.PHU_MAU.TU_VI.GIA_DINH.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22153]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn và cha mẹ dễ xảy ra bất hòa, va chạm mạnh khiến bầu không khí gia đình căng thẳng."
+      - "Quan hệ giữa bạn với cha mẹ khó giữ được sự êm ấm, rất dễ nảy sinh xung đột."
+  - id: "TV.PHU_MAU.TU_VI.GIA_DINH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22154]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giữa bạn và cha mẹ dễ nảy sinh khoảng cách, va chạm khiến tình cảm khó trọn vẹn."
+      - "Bạn dễ gặp cảnh bất đồng hoặc thiếu hòa thuận với cha mẹ trong quá trình chung sống."
+  - id: "TV.PHU_MAU.TU_VI.GIA_DINH.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22155]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối liên hệ giữa bạn và cha mẹ dễ vướng nhiều trắc trở, khó tránh va chạm."
+      - "Bạn và cha mẹ thường khó tìm được tiếng nói chung, dễ phát sinh bất hòa."
+  - id: "TV.PHU_MAU.VU_KHUC_THAM_LANG.GIA_DINH.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22185]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự xa cách và bất đồng giữa bạn với cha mẹ thường biểu hiện nặng nề hơn."
+      - "Bạn càng dễ rơi vào cảnh ly tán hoặc va chạm sâu hơn trong quan hệ với cha mẹ."
+  - id: "TV.PHU_MAU.VU_KHUC_THAM_LANG.GIA_DINH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22186]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Khoảng cách giữa bạn và cha mẹ càng rõ rệt, cảnh bất hòa hay xa cách cũng nặng hơn."
+      - "Tình cảm với cha mẹ của bạn dễ vướng va chạm gay gắt hơn, khó tránh cảnh sớm xa nhau."
+  - id: "TV.PHU_MAU.THIEN_PHU.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22224]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ giữa bạn với cha mẹ dễ xảy ra bất đồng, thiếu sự êm ả vốn có."
+      - "Bạn và cha mẹ thường khó tránh khỏi những va chạm hoặc khoảng cách trong đời sống."
+  - id: "TV.PHU_MAU.THIEN_PHU.GIA_DINH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp cảnh va chạm hoặc thiếu hòa hợp với cha mẹ khi ở gần nhau."
+      - "Bầu không khí giữa bạn và cha mẹ dễ trở nên căng thẳng, khó giữ được sự thuận hòa."
+  - id: "TV.PHU_MAU.THIEN_PHU.GIA_DINH.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22228]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn kết giữa bạn và cha mẹ dễ bị sứt mẻ, khó tránh cảnh bất đồng."
+      - "Bạn và cha mẹ thường ít hòa hợp, dễ nảy sinh va chạm hoặc xa cách."
+  - id: "TV.PHU_MAU.THAI_AM.GIA_DINH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22234]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ nảy sinh bất hòa với cha mẹ, tình cảm trong nhà cũng kém phần êm ấm."
+      - "Mối quan hệ giữa bạn và cha mẹ thường vướng va chạm, khó giữ được sự hài hòa."
+  - id: "TV.PHU_MAU.THAI_AM.GIA_DINH.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22235]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giữa bạn với cha mẹ dễ xảy ra xung đột, khiến tình thân khó được vẹn tròn."
+      - "Bạn và cha mẹ thường không hợp ý, dễ vướng vào những bất đồng khó tránh."
+  - id: "TV.PHU_MAU.CU_MON.GIA_DINH.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22244]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn khó giữ được sự vẹn toàn, đời sống hoặc tình cảm dễ có phần khiếm khuyết."
+      - "Gia đình của bạn khó được đầy đủ, trọn vẹn từ phía cả cha lẫn mẹ."
+  - id: "TV.PHU_MAU.CU_MON.GIA_DINH.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22245]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn dễ gặp chuyện không trọn vẹn, khó giữ cảnh đủ đầy êm ấm bên nhau."
+      - "Ở phía cha mẹ bạn, cuộc sống chung hoặc sức khỏe thường thiếu đi sự chu toàn."
+  - id: "TV.PHU_MAU.CU_MON.GIA_DINH.13"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22247]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống của cha mẹ bạn khó được trọn vẹn, dễ phát sinh thiếu sót hoặc trục trặc."
+      - "Cha mẹ bạn thường gặp trở ngại khiến gia đạo khó giữ được sự đầy đủ, vẹn toàn."
+  - id: "TV.PHU_MAU.THIEN_TUONG.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22253]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối quan hệ với cha mẹ của bạn gặp nhiều điểm bất lợi, thiếu sự thuận hòa."
+      - "Chuyện gia đình và tình cảm với cha mẹ của bạn dễ vướng nhiều điều không thuận."
+  - id: "TV.PHU_MAU.VAN_XUONG.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22262]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ có cha mẹ nuôi hoặc sớm sống xa cha mẹ ruột trong những năm tháng đầu đời."
+      - "Hoàn cảnh gia đình khiến bạn có thể nhận thêm cha mẹ nuôi thay vì chỉ lớn lên cùng cha mẹ ruột."
+  - id: "TV.PHU_MAU.VAN_XUONG.GIA_DINH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22263]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong quá trình trưởng thành, bạn dễ có cha mẹ nuôi hoặc sớm sống xa cha mẹ ruột."
+      - "Đời sống thuở nhỏ của bạn dễ gắn với sự chăm sóc từ cha mẹ nuôi hoặc một mái ấm khác."
+  - id: "TV.PHU_MAU.VAN_XUONG.GIA_DINH.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22264]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ có cha mẹ nuôi hoặc sớm sống xa cha mẹ ruột khi còn ở tuổi nhỏ."
+      - "Quá trình khôn lớn của bạn thường gắn với gia đình nhận nuôi hoặc việc phải rời xa cha mẹ đẻ sớm."
+  - id: "TV.PHU_MAU.VAN_KHUC.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8697]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn là người có chức vị hoặc tên tuổi rõ ràng trong công việc."
+      - "Gia đình của bạn có nền nếp tốt, cha mẹ thường nắm giữ vị trí đáng nể."
+  - id: "TV.PHU_MAU.TU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14059]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn và người nhà dễ xa cách nhau, nếu gặp thêm trở ngại thì càng khó nhận được sự che chở từ cha mẹ."
+      - "Tình cảm gia đình có phần thưa nhạt, thậm chí có lúc bạn phải tự lập sớm mà thiếu vòng tay bảo bọc."
+  - id: "TV.PHU_MAU.THAI_DUONG_THAI_AM.GIA_DINH.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22175]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn có nền tảng song toàn, giữ được sự đầy đủ và yên ổn bên nhau."
+      - "Bạn có điều kiện thuận lợi khi cả cha lẫn mẹ đều đủ đầy, ít gặp cảnh thiếu vắng."
+  - id: "TV.PHU_MAU.DIA_KHONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3555]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn dễ gặp biến cố nặng, vướng rắc rối pháp lý hoặc sớm xa cách nhau. Bạn khó nhờ vả gia đình mà đôi khi còn phải gánh nợ nần cha mẹ để lại."
+      - "Gia đình của bạn dễ trải qua cảnh ly tán hoặc trắc trở lớn. Thay vì được cha mẹ nâng đỡ, bạn có lúc phải đứng ra gánh vác khoản nợ từ phía cha mẹ."
+  - id: "TV.PHU_MAU.DIA_KHONG.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8694]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn thường phải chịu nhiều vất vả hoặc hay bất hòa. Giữa bạn và cha mẹ cũng khó hợp tính nhau."
+      - "Đời sống của cha mẹ bạn khá nhọc nhằn, trong nhà dễ thiếu hòa khí. Bạn và cha mẹ thường lệch nhau về tính cách."
+  - id: "TV.PHU_MAU.HOA_TINH.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3621]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn hay khắc khẩu và sức khỏe kém bền. Dù điều kiện kinh tế khá giả, cha mẹ vẫn dễ vướng ốm đau hoặc rủi ro bất ngờ."
+      - "Bầu không khí giữa cha mẹ bạn dễ căng thẳng vì hay trái ý. Ngay cả khi khá giả, sức khỏe của cha mẹ vẫn đáng lo và dễ gặp tai nạn."
+  - id: "TV.PHU_MAU.HOA_TINH.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22279]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giữa bạn và cha mẹ dễ xảy ra va chạm, bất đồng khiến không khí gia đình kém êm ấm."
+      - "Quan hệ giữa bạn với cha mẹ có nét lệch nhịp, dễ phát sinh xung đột khi ở gần."
+  - id: "TV.PHU_MAU.HOA_TINH.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8688]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sức khỏe của cha mẹ bạn dễ suy yếu sớm, không khí trong nhà cũng thiếu đi sự hòa thuận."
+      - "Gia đình của bạn thường thiếu hòa khí, thể trạng của cha mẹ cũng kém bền theo thời gian."
+  - id: "TV.PHU_MAU.LOC_TON.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8704]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn có tài sản tích lũy, nhưng bạn dễ tiêu hao đi khá nhiều. Vì hai bên không hợp tính, bạn ở xa cha mẹ sẽ êm hơn."
+      - "Gia đình bạn có nền tảng tiền bạc nhưng khó giữ trọn trong tay bạn. Bạn và cha mẹ ít hợp tính nhau, sống tách riêng sẽ thuận lợi hơn."
+  - id: "TV.PHU_MAU.THIEN_MA.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8710]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn là người có danh tiếng, vị thế, nhưng hai người lại thường xuyên phải ở xa nhau."
+      - "Dù cha mẹ bạn có uy tín ngoài xã hội, hoàn cảnh lại khiến hai người hay sống xa cách."
+  - id: "TV.PHU_MAU.THIEN_THO.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [12496]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện gia đình rất thuận hòa, cha mẹ khỏe mạnh, an vui và càng yên ấm hơn khi có thêm người giúp đỡ."
+      - "Cha mẹ bạn có sức khỏe tốt cùng tinh thần nhẹ nhàng, lại thêm phần an lành nếu gặp may mắn nâng đỡ."
+  - id: "TV.PHU_MAU.GAP_HOA.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18986]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cha mẹ bạn có vị thế đáng quý và giữ được cảnh chung sống hòa thuận, đông đủ bên con."
+      - "Gia đình của bạn thường có tiếng tăm tốt, cha mẹ và con cái luôn quây quần, êm ấm."
+  - id: "TV.PHU_MAU.THAI_TUE.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3793, 8714]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Không khí trong nhà bạn thường thiếu hòa thuận, dễ nảy sinh tranh cãi. Giữa bạn và cha mẹ cũng khó hợp tính nhau."
+      - "Bạn và cha mẹ ít hợp tính nên chuyện lớn nhỏ trong nhà hay xảy ra tranh chấp, kém hòa khí."
+  - id: "TV.PHU_MAU.DA_LA.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [24661]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếu không phải sớm thiếu vắng cha mẹ, bạn cũng dễ mang nhiều nỗi buồn lo xoay quanh gia đình."
+      - "Bạn dễ gặp cảnh sớm xa cha mẹ hoặc thường phải suy nghĩ, buồn rầu vì chuyện của hai người."
+  - id: "TV.PHU_MAU.LINH_TINH.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3656]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn dễ khắc khẩu, bất hòa và sức khỏe kém bền. Dù kinh tế khá giả, cha mẹ vẫn hay ốm đau hoặc gặp tai nạn."
+      - "Đời sống của cha mẹ bạn hay thiếu hòa hợp, thể trạng dễ suy giảm. Ngay cả lúc khá giả, hai người vẫn dễ vướng bệnh tật hay rủi ro."
+  - id: "TV.PHU_MAU.LINH_TINH.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18997]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ cảm thấy đơn độc trong nhà, dễ có cha mẹ nuôi hoặc sớm sống xa cha mẹ ruột."
+      - "Tình cảm với cha mẹ đẻ dễ gặp trắc trở khiến bạn phải nương nhờ gia đình khác hoặc tự lập sớm."
+  - id: "TV.PHU_MAU.LINH_TINH.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22281]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giữa bạn và cha mẹ tồn tại nét bất đồng, dễ xảy ra va chạm trong cách nghĩ."
+      - "Bạn và cha mẹ thường khó giữ được sự thuận hòa trọn vẹn, dễ phát sinh xung đột."
+  - id: "TV.PHU_MAU.DE_VUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3897]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn có điều kiện kinh tế khá giả, đời sống vật chất sung túc và đủ đầy."
+      - "Gia đình của bạn thường vững vàng về tài chính, cha mẹ sống trong cảnh dư dả."
+  - id: "TV.PHU_MAU.LINH_TINH.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8689]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sức khỏe của cha mẹ bạn dễ suy giảm sớm, còn không khí trong nhà lại hay thiếu sự êm ấm."
+      - "Gia đình của bạn thường kém hòa khí, đồng thời thể trạng hai cha mẹ cũng dễ yếu đi sớm."
+  - id: "TV.PHU_MAU.TA_PHU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8700]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn có kinh tế khá giả, sẵn lòng nâng đỡ bạn trong nhiều việc và giữ được không khí gia đình êm ấm."
+      - "Trong gia đình của bạn luôn có sự hòa thuận, cha mẹ vừa vững tài chính vừa nhiệt tình hỗ trợ con cái."
+  - id: "TV.PHU_MAU.GAP_HOA.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8707]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn dễ xảy ra bất hòa trong đời sống chung, hoặc giữa bạn với hai người khó hợp tính nhau."
+      - "Không khí giữa cha mẹ bạn đôi lúc hay căng thẳng, nếu không thì cách nghĩ giữa bạn và cha mẹ cũng dễ lệch nhịp."
+  - id: "TV.PHU_MAU.HUU_BAT.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3172, 8701]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn khá giả, có khả năng riêng và luôn nâng đỡ con cái trong bầu không khí gia đình hòa thuận. Ra ngoài, bạn cũng hay được người lớn tuổi quý mến hoặc có thêm cha mẹ đỡ đầu."
+      - "Gia đình của bạn êm ấm, cha mẹ vững kinh tế lại giỏi nghề nên hỗ trợ bạn rất nhiều việc. Bạn còn dễ gặp người tốt giúp đỡ lớn tuổi đứng ra che chở khi bước ra xã hội."
+  - id: "TV.PHU_MAU.THIEN_MA_DA_LA.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [3260, 8712]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn dễ vất vả ngược xuôi, hay bất hòa xung đột hoặc phải sống xa cách nhau. Giữa bạn và cha mẹ cũng khó hợp tính, ở xa nhau thường dễ chịu hơn."
+      - "Cuộc sống của cha mẹ bạn hay đi lại vất vả, không khí trong nhà cũng dễ nảy sinh va chạm. Vì khác tính với gia đình, bạn sống xa cha mẹ sẽ giữ được sự yên ổn hơn."
+  - id: "TV.PHU_MAU.HOA_TINH.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18995]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ sớm thiếu vắng sự đồng hành của cha mẹ, phải đổi tên gọi hoặc sang họ khác mới thuận đường mưu sinh."
+      - "Duyên gần gũi với gia đình của bạn khá mỏng từ nhỏ, đôi khi cần thay đổi tên họ để việc làm ăn dễ dàng hơn."
+  - id: "TV.PHU_MAU.VAN_XUONG.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8696]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha mẹ bạn thường có vị trí công việc rõ ràng, nắm giữ chức vụ hoặc tiếng tăm nhất định."
+      - "Trong công việc ngoài xã hội, cha mẹ bạn dễ đạt được danh chức và có uy tín với mọi người."
+  - id: "TV.PHU_MAU.THIEN_KHOI.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8698]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha bạn thường là con trưởng trong họ, nếu không cũng gánh vác vai trò như trưởng nam và có danh chức."
+      - "Trong gia tộc, cha bạn hay đứng ở vị trí con trưởng hoặc đảm đương trọng trách thay trưởng, đồng thời có địa vị rõ ràng."
+  - id: "TV.PHU_MAU.THIEN_KHOI.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18984]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cha mẹ bạn có vị thế tốt ngoài xã hội, gia đình lại thường xuyên sum vầy bên con cái."
+      - "Bạn dễ hưởng không khí nếp nhà danh giá, nơi cha mẹ và con cái gắn bó vui vầy, đủ đầy."
+  - id: "TV.PHU_MAU.SUY.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14048]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình cảm giữa bạn và cha mẹ dễ dần trở nên nhạt nhẽo, ít còn sự gần gũi thân thiết như trước."
+      - "Mối liên hệ giữa bạn với gia đình thường nguội lạnh và tạo ra khoảng cách theo thời gian."
+  - id: "TV.PHU_MAU.DAI_HAO.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [26008]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn và gia đình dễ rơi vào cảnh xa cách, chia lìa hoặc thiếu đi sự thừa nhận trọn vẹn từ cha mẹ."
+      - "Tình thân trong nhà bạn khó giữ trọn vẹn gần nhau, dễ gặp chuyện ly tán hoặc cha mẹ khó công nhận con cái."
+  - id: "TV.PHU_MAU.TUYET.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3944]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sức khỏe của cha mẹ bạn dễ suy yếu, hay đau ốm kéo dài. Nếu không, bạn cũng dễ sớm xa cách hoặc ít có dịp sống gần hai cha mẹ."
+      - "Duyên ở gần cha mẹ của bạn khá mỏng, dễ gặp cảnh chia xa từ sớm hoặc thiếu vắng sự đồng hành trọn vẹn. Thể trạng cha mẹ bạn cũng thường kém bền và dễ đau yếu."
+  - id: "TV.PHU_MAU.TUYET.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14069]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối quan hệ giữa bạn và cha mẹ dễ nảy sinh khoảng cách, song mức độ nặng nhẹ còn tùy thuộc tổng thể lá số."
+      - "Chuyện tình cảm với cha mẹ tuy có điểm trắc trở nhưng vẫn cần xét chung nhiều khía cạnh khác mới kết luận đủ."
+  - id: "TV.PHU_MAU.THAM_LANG_KINH_DUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [8686]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha hoặc mẹ bạn dễ có lối sống phóng khoáng, ham vui chơi nên ít toàn tâm cho gia đình. Bạn cũng thường sớm xa cách một trong hai người."
+      - "Một trong hai cha mẹ của bạn thường chuộng hưởng thụ, khó giữ nếp sinh hoạt chừng mực. Điều này dễ dẫn đến cảnh bạn sớm sống xa cha hoặc mẹ."
+  - id: "TV.PHU_MAU.THIEN_VIET.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [8699]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha bạn thường giữ vai trò con trưởng trong nhà, hoặc đảm nhận vị trí thay trưởng và có chức vị rõ ràng."
+      - "Trong dòng họ, cha bạn hay là trưởng nam hoặc gánh vác việc lớn như con trưởng, lại có danh chức ngoài xã hội."
+  - id: "TV.PHU_MAU.THIEN_VIET.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18985]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cha mẹ bạn có địa vị vững vàng, đời sống gia đình lại êm ấm và sum họp quây quần bên con."
+      - "Mái ấm của bạn vừa có uy tín bên ngoài vừa giữ được sự hòa thuận, gắn bó giữa các thế hệ."
+  - id: "TV.PHU_MAU.TRANG_SINH.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14020]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ được thừa hưởng đời sống êm ấm từ cha mẹ để lại, đồng thời hay gặp người tốt sẵn lòng giúp đỡ."
+      - "Nền tảng gia đình mang lại cho bạn nhiều đời sống êm ấm, ra ngoài lại thường có người tốt đứng ra nâng đỡ đúng lúc."
+  - id: "TV.PHU_MAU.PHA_QUAN_HOA_TINH.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [8692]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ sớm va chạm hoặc phải sống xa cha mẹ để lập nghiệp nơi đất khách quê người. Sự an toàn đi lại của cha mẹ cũng dễ gặp rủi ro bất ngờ."
+      - "Giữa bạn và gia đình dễ có cảnh sớm chia xa, lập thân ở phương xa. Bên cạnh đó, cha mẹ bạn hay đối mặt với những sự cố bất ngờ đáng lo ngại."
+  - id: "TV.PHU_MAU.DAO_HOA_HONG_LOAN.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [8716]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cha hoặc mẹ bạn thường là người có khiếu thẩm mỹ, tài hoa và mang tính cách khá phóng khoáng."
+      - "Một trong hai cha mẹ của bạn dễ nổi bật bởi sự khéo léo, đa tài nhưng cũng chuộng lối sống tự do, ít khuôn phép."
+  - id: "TV.PHU_MAU.NHOM.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [19025]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối liên hệ giữa bạn và cha mẹ ruột dễ xảy ra va chạm nặng nề hoặc nhiều bất lợi. Làm con nuôi cho gia đình khác thường giúp giảm bớt ảnh hưởng xấu đến hai cha mẹ."
+      - "Bạn và cha mẹ ruột khó giữ được sự êm xuôi trọn vẹn khi ở gần nhau lâu dài. Việc được người khác nhận làm con thừa tự thường giúp tình hình nhẹ nhàng hơn."
+  - id: "TV.PHU_MAU.THIEN_CO.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18950]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường lớn lên cùng cha mẹ nuôi hoặc gắn bó với gia đình đã nhận mình làm con thừa tự."
+      - "Đường gia đình của bạn dễ chuyển hướng sang việc sống chung với cha mẹ nuôi, thậm chí mang danh hai họ."
+  - id: "TV.PHU_MAU.TU_VI.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18947]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giữa bạn và cha mẹ dễ nảy sinh va chạm, bất hòa lớn nên tình cảm khó được yên ổn trọn vẹn."
+      - "Mối quan hệ giữa bạn với hai cha mẹ hay gặp xung khắc trong cách sống, khó tránh khỏi những giai đoạn căng thẳng."
+  - id: "TV.PHU_MAU.LIEM_TRINH.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18954]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn khó có được sự đồng hành đầy đủ, trọn vẹn của cả cha lẫn mẹ trong một chặng đường dài."
+      - "Gia đình của bạn dễ gặp cảnh thiếu khuyết, cha mẹ khó được song toàn bên nhau cùng con cái."
+  - id: "TV.PHU_MAU.THIEN_PHU.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18956]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối liên hệ giữa bạn và cha mẹ dễ phát sinh tổn thương, ảnh hưởng bất lợi đến sức khỏe hoặc tinh thần của hai người."
+      - "Khi sống quá gần nhau, chuyện gia đình của bạn dễ gây ra nhiều trắc trở và tổn hại cho phía cha mẹ."
+  - id: "TV.PHU_MAU.CU_MON.GIA_DINH.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18963]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên gần gũi giữa bạn với cả cha lẫn mẹ đều khá mỏng, dễ sớm thiếu vắng sự đồng hành của hai người."
+      - "Bạn thường sớm phải tự lập trong đời vì ít có điều kiện sống trọn vẹn bên cạnh cả cha lẫn mẹ."
+  - id: "TV.PHU_MAU.THIEN_TUONG.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18966]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Ngay từ giai đoạn đầu đời, mối quan hệ giữa bạn và cha mẹ đã dễ nảy sinh va chạm hoặc xa cách."
+      - "Bạn và gia đình sớm gặp nhiều bất đồng, khó giữ được sự gắn bó êm ấm như mong đợi."
+  - id: "TV.PHU_MAU.VAN_KHUC.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18976]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Hoàn cảnh gia đình của bạn dễ thiếu đi sự trọn vẹn, khó giữ được cảnh cả cha lẫn mẹ song hành lâu dài."
+      - "Cha mẹ bạn khó ở bên nhau đủ đầy suốt chặng đường lớn lên của bạn, dễ có giai đoạn khuyết thiếu một phía."
+  - id: "TV.PHU_MAU.TU_VI_THAT_SAT.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [19002]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình cảnh gia đình của bạn dễ rơi vào sự thiếu trọn vẹn, cha mẹ khó cùng đồng hành đầy đủ bên bạn."
+      - "Bạn ít có điều kiện tận hưởng trọn vẹn sự có mặt của cả cha lẫn mẹ trong thời gian dài."
+  - id: "TV.PHU_MAU.THAI_DUONG_THIEN_LUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [19011]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình cảm giữa bạn và cha mẹ dễ sớm gặp cảnh bất hòa, xa cách hoặc thiếu sự hòa hợp từ nhỏ."
+      - "Từ những năm đầu đời, bạn và hai cha mẹ đã dễ nảy sinh xung khắc, khó gần gũi dài lâu."
+  - id: "TV.PHU_MAU.VU_KHUC_THIEN_TUONG.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [19016]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đạo nhà bạn dễ chịu những vết rạn lớn, khiến tình nghĩa giữa các thành viên bị tổn thương đáng kể."
+      - "Quan hệ giữa bạn và cha mẹ khó tránh khỏi va chạm sâu sắc, dễ làm sứt mẻ tình cảm gắn kết trong gia đình."
+  - id: "TV.PHU_MAU.THAI_AM.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18958]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối liên hệ giữa bạn và mẹ dễ có nhiều va chạm hoặc xa cách, bạn cũng khó thừa hưởng tài sản nhà đất từ phía cha nuôi."
+      - "Tình cảm với mẹ của bạn thường kém thuận hòa, đồng thời nếu có cha nuôi thì bạn cũng ít nhận được cơ ngơi để lại."
+  - id: "TV.PHU_MAU.THIEN_LUONG.GIA_DINH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18969]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ sớm thiếu vắng vòng tay chăm sóc của cha mẹ và phải học cách tự đứng vững từ khi còn nhỏ."
+      - "Quãng thời gian được ở gần và nương tựa vào cha mẹ của bạn khá ngắn ngủi, dễ sớm chịu cảnh xa vắng gia đình."
+  - id: "TV.PHU_MAU.THAI_DUONG.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18952]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong đời, bạn dễ có duyên nhận thêm cha mẹ nuôi hoặc trải qua hai lần gắn bó với hai cha mẹ khác nhau."
+      - "Hoàn cảnh gia đình khiến bạn thường phải hai lần nhận cha mẹ, chẳng hạn thêm cha mẹ đỡ đầu hoặc cha mẹ nuôi."
+  - id: "TV.PHU_MAU.VAN_XUONG.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18974]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn và cha mẹ dễ xảy ra bất hòa, xa cách, hoặc cuộc sống đưa đẩy bạn phải rời xa quê hương và đổi tên gọi."
+      - "Duyên ở gần gia đình của bạn khá trắc trở, nhiều khi cần lập nghiệp phương xa hoặc thay đổi tên họ cho êm xuôi."
+  - id: "TV.PHU_MAU.TA_PHU.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18980]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường phải rời xa quê hương bản quán, thậm chí thay đổi tên họ trong quá trình trưởng thành và lập thân."
+      - "Cuộc sống dễ đưa bạn rời khỏi nơi chôn nhau cắt rốn, đồng thời đổi danh xưng hoặc họ tên mới yên ổn làm ăn."
+  - id: "TV.PHU_MAU.HUU_BAT.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18983]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường khó yên ổn nếu ở mãi quê nhà, nhưng khi rời xa quê hương và đổi tên họ thì lại dễ an cư lạc nghiệp."
+      - "Việc chuyển đi lập nghiệp phương xa kết hợp thay đổi danh xưng hay họ tên sẽ mở ra cơ hội ổn định cuộc sống cho bạn."
+  - id: "TV.PHU_MAU.LOC_TON.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18990]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giai đoạn đầu đời, bạn dễ làm hao hụt tài sản cha mẹ để lại khiến tình cảm gia đình bị tổn thương. Phải bước sang tuổi trung niên, bạn mới tự tay gây dựng được cơ nghiệp riêng."
+      - "Bạn khó giữ được nền tảng vật chất từ gia đình lúc trẻ và dễ gây rạn nứt tình thân. Tuy vậy, từ trung vận trở đi, bạn vẫn tự lập và tạo dựng được sự nghiệp vững vàng."
+  - id: "TV.PHU_MAU.VAN_KHUC.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18975, 22266]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối quan hệ giữa bạn và cha mẹ khá êm thuận, ít xảy ra va chạm hay xung khắc lớn trong gia đình."
+      - "Bạn và hai cha mẹ dễ giữ được sự hòa hợp, không vướng cảnh bất hòa hay xa cách đáng ngại."
+  - id: "TV.PHU_MAU.THAI_AM_THAI_DUONG.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [19029, 22282]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên gắn bó lâu dài giữa bạn và cha mẹ khá mỏng, sức khỏe của hai cha mẹ cần được quan tâm từ sớm."
+      - "Thời gian bạn được chung sống đủ đầy bên cả cha lẫn mẹ dễ ngắn ngủi, hoàn cảnh gia đình sớm thiếu vắng hai người."

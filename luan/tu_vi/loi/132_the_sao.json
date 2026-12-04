@@ -1,0 +1,2537 @@
+{
+  "count": 132,
+  "the_sao": [
+    {
+      "id": "TV.MENH.LOI.CU_MON.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_THIEN_TUONG.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.PHA_QUAN.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAM_LANG.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAT_SAT.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG_THAI_AM.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_LUONG.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Bình"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_THIEN_PHU.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_THAT_SAT.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG_THAI_AM.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG_CU_MON.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_LUONG.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_PHU.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Bình"
+        }
+      ],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_TUONG.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_PHA_QUAN.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_THAM_LANG.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.PHA_QUAN.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG_CU_MON.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THAM_LANG.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAT_SAT.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO_THAI_AM.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG_THIEN_LUONG.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_THIEN_PHU.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_THIEN_TUONG.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_PHA_QUAN.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_AM.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG_THIEN_LUONG.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO_CU_MON.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_PHU.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Bình"
+        }
+      ],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_TUONG.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_THAM_LANG.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Bình"
+        },
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_THAT_SAT.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Bình"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.CU_MON.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_THIEN_PHU.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.PHA_QUAN.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_AM.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAM_LANG.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAT_SAT.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO_THIEN_LUONG.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_THIEN_TUONG.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.CU_MON.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_THAM_LANG.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_AM.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_LUONG.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_PHU.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Bình"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_TUONG.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_THAT_SAT.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_PHA_QUAN.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.CU_MON.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_THIEN_TUONG.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.PHA_QUAN.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAM_LANG.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Bình"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAT_SAT.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG_THAI_AM.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_LUONG.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_THIEN_PHU.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_THAT_SAT.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Bình"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG_THAI_AM.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG_CU_MON.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_LUONG.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_PHU.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_TUONG.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_PHA_QUAN.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_THAM_LANG.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.PHA_QUAN.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG_CU_MON.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THAM_LANG.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAT_SAT.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO_THAI_AM.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG_THIEN_LUONG.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_THIEN_PHU.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_THIEN_TUONG.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_PHA_QUAN.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_AM.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG_THIEN_LUONG.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO_CU_MON.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_PHU.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Bình"
+        }
+      ],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_TUONG.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_THAM_LANG.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Bình"
+        },
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_THAT_SAT.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Bình"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.CU_MON.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_THIEN_PHU.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.PHA_QUAN.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_AM.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAM_LANG.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAT_SAT.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO_THIEN_LUONG.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_THIEN_TUONG.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.CU_MON.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.LIEM_TRINH_THAM_LANG.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": []
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_AM.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Miếu"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THAI_DUONG.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_CO.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_DONG.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_LUONG.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_PHU.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.THIEN_TUONG.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Đắc"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.TU_VI_THAT_SAT.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Tử Vi",
+          "trang_thai": "Bình"
+        },
+        {
+          "ten": "Thất Sát",
+          "trang_thai": "Vượng"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Phủ",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VU_KHUC_PHA_QUAN.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": false,
+      "chinh_tinh": [
+        {
+          "ten": "Vũ Khúc",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Phá Quân",
+          "trang_thai": "Hãm"
+        }
+      ],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Tướng",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.TY",
+      "chi": "Tý",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Ngọ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.SUU",
+      "chi": "Sửu",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Mùi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.DAN",
+      "chi": "Dần",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Thân",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.MAO",
+      "chi": "Mão",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Dậu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.THIN",
+      "chi": "Thìn",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Tuất",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.TY_RAN",
+      "chi": "Tỵ",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Hợi",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.NGO",
+      "chi": "Ngọ",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Tý",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Vượng"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.MUI",
+      "chi": "Mùi",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Sửu",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thái Dương",
+          "trang_thai": "Đắc"
+        },
+        {
+          "ten": "Thái Âm",
+          "trang_thai": "Đắc"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.THAN",
+      "chi": "Thân",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Dần",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Đồng",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Vượng"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.DAU",
+      "chi": "Dậu",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Mão",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Cự Môn",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.TUAT",
+      "chi": "Tuất",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Thìn",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Thiên Cơ",
+          "trang_thai": "Miếu"
+        },
+        {
+          "ten": "Thiên Lương",
+          "trang_thai": "Miếu"
+        }
+      ]
+    },
+    {
+      "id": "TV.MENH.LOI.VO_CHINH_DIEU.HOI",
+      "chi": "Hợi",
+      "vo_chinh_dieu": true,
+      "chinh_tinh": [],
+      "doi_cung_chi": "Tỵ",
+      "doi_cung_chinh_tinh": [
+        {
+          "ten": "Liêm Trinh",
+          "trang_thai": "Hãm"
+        },
+        {
+          "ten": "Tham Lang",
+          "trang_thai": "Hãm"
+        }
+      ]
+    }
+  ]
+}

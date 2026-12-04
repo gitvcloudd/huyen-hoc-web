@@ -1,0 +1,755 @@
+# Từ điển thay từ cho lời người đọc (WP2).
+# Nguồn: docs/chuyen_giao/05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 3,
+#        soát pa4_luan.js và 300 claim_text ngẫu nhiên từ tuvi_kb.sqlite.
+# Lỗi chặn trong lint_chu.py áp dụng cho nhóm `muc: chan`;
+# nhóm `muc: canh_bao` nhắc người viết cân nhắc diễn đạt lại.
+
+muc_thay:
+  # --- Từ bảng 05 mục 3 (chặn) ---
+  - tranh: "chủ về"
+    dung: "(bỏ, nói thẳng ý)"
+    nguon: "05_muc_3"
+    muc: chan
+    ghi_chu: "Ví dụ: Chủ về giàu có -> Bạn dễ tích lũy được của cải"
+  - tranh: "tọa thủ"
+    dung: "(bỏ)"
+    nguon: "05_muc_3"
+    muc: chan
+    ghi_chu: "Chỉ để ở tab căn cứ"
+  - tranh: "đóng ở"
+    dung: "(bỏ)"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "thủ Mệnh"
+    dung: "(bỏ)"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "cho thấy"
+    dung: "(bỏ, nói thẳng)"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "thể hiện"
+    dung: "(bỏ, nói thẳng)"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "phản ánh"
+    dung: "(bỏ, nói thẳng)"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "miếu địa"
+    dung: "rõ, mạnh (hoặc tăng mức độ ở câu)"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "vượng địa"
+    dung: "rõ, mạnh (hoặc tăng mức độ ở câu)"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "hãm địa"
+    dung: "yếu, dễ lệch (hoặc giảm mức độ ở câu)"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "đắc địa"
+    dung: "khá rõ, thuận"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "bình hòa"
+    dung: "chừng mực, trung bình"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "trợ lực"
+    dung: "người giúp, thuận lợi"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "trở lực"
+    dung: "cản trở"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "hình khắc"
+    dung: "va chạm, bất hòa"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "tài lộc dồi dào"
+    dung: "dễ có tiền, rủng rỉnh"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "đương số"
+    dung: "bạn"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "mệnh chủ"
+    dung: "bạn"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "phát huy"
+    dung: "dùng được, có đất"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "giữ nhịp"
+    dung: "làm từng bước, không vội"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "tức là"
+    dung: "(cắt thành câu mới)"
+    nguon: "05_muc_3"
+    muc: chan
+  - tranh: "nghĩa là"
+    dung: "(cắt thành câu mới)"
+    nguon: "05_muc_3"
+    muc: chan
+
+  # --- Bổ sung từ pa4_luan.js ---
+  - tranh: "chỗ sáng nhất"
+    dung: "nét rõ, mạnh"
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "chỗ sáng"
+    dung: "mặt thuận, dễ thấy"
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "chỗ tối"
+    dung: "mặt trái, dễ vướng"
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "nền đỡ khá dày"
+    dung: "có nhiều người giúp, việc thường xuôi"
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "đỡ lưng"
+    dung: "đứng sau hỗ trợ"
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "tốt xấu cân nhau"
+    dung: "có mặt được lẫn mặt cần giữ, tùy cách xử sự"
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "chiết giảm"
+    dung: "giảm bớt"
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "hội về"
+    dung: "gặp gỡ, quy tụ"
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "bình địa"
+    dung: "mức vừa phải"
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "về con người bạn"
+    dung: "bạn là người..."
+    nguon: "pa4_luan.js"
+    muc: chan
+  - tranh: "thế tốt nhỉnh hơn"
+    dung: "nhiều điểm thuận hơn"
+    nguon: "pa4_luan.js"
+    muc: chan
+
+  # --- Bổ sung từ 300 claim_text ngẫu nhiên ---
+  - tranh: "đồng cung"
+    dung: "đi cùng nhau"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "hội hợp"
+    dung: "gặp thêm"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "xung chiếu"
+    dung: "tác động trực diện (chỉ nói ở căn cứ)"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "tam hợp"
+    dung: "nâng đỡ xung quanh (chỉ nói ở căn cứ)"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "phú quý song toàn"
+    dung: "tiền bạc và vị thế đều khá"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "phú quý"
+    dung: "khá giả, có vị thế"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "phúc thọ song toàn"
+    dung: "đời sống êm ấm, ít biến cố nặng"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "bần hàn"
+    dung: "chật vật chuyện tiền bạc"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "bần tiện"
+    dung: "khó khăn kéo dài"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "cô quả"
+    dung: "dễ có quãng cô đơn, ít người san sẻ"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "lận đận"
+    dung: "hay gặp trắc trở, phải đổi nhiều lần"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "bôn ba"
+    dung: "đi lại nhiều, vất vả sớm"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "tai ương"
+    dung: "rủi ro, biến cố cần phòng"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "họa hoạn"
+    dung: "chuyện rắc rối cần tránh"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "tai ách"
+    dung: "trở ngại bất ngờ"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "thị phi"
+    dung: "lời qua tiếng lại, hiểu lầm"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "quan tang"
+    dung: "giấy tờ, kiện cáo cần cẩn thận"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "cát tường"
+    dung: "êm xuôi, thuận lợi"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "hung hại"
+    dung: "bất lợi, dễ vướng"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "hung bạo"
+    dung: "nóng nảy, dễ phản ứng gắt"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "hóa giải"
+    dung: "giảm bớt, gỡ dần"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "cứu giải"
+    dung: "đỡ lại, gỡ được phần khó"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "phù trì"
+    dung: "hỗ trợ, giúp đỡ"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "hiển đạt"
+    dung: "có tên tuổi, thăng tiến"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "công danh"
+    dung: "sự nghiệp, vị trí"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "khoa danh"
+    dung: "thi cử, học hành, bằng cấp"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "khoa giáp"
+    dung: "học hành, thi cử"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "của cải"
+    dung: "tiền bạc, tài sản"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "tiền tài"
+    dung: "tiền bạc"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "chuốc họa"
+    dung: "tự rước rắc rối"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "vinh xương"
+    dung: "thuận lợi, được nể"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "vinh hoa"
+    dung: "khá giả, sung túc"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "tối quý"
+    dung: "rất đáng quý, rất thuận"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "thượng cách"
+    dung: "nền tảng tốt"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "đắc cách"
+    dung: "vào guồng, hợp thế"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "dị bào"
+    dung: "anh chị em khác cha hoặc khác mẹ"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "nương bóng Phật"
+    dung: "tìm sự bình yên nơi tu tập"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "nho nhã"
+    dung: "nhẹ nhàng, lịch thiệp"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "thanh tú"
+    dung: "sáng sủa, ưa nhìn"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "truân chuyên"
+    dung: "nhiều chông gai lúc đầu"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "sảo trá"
+    dung: "khôn khéo quá mức, dễ mất lòng tin"
+    nguon: "claim_text_300"
+    muc: chan
+  - tranh: "cung này"
+    dung: "mảng này"
+    nguon: "claim_text_300"
+    muc: chan
+  # --- Siết bổ sung WP6: tên bệnh cụ thể (05 mục 6) & sách cổ/âm phần/dịch đen ---
+  - tranh: "bệnh trĩ"
+    dung: "vùng tiêu hóa dưới"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "chứng bệnh trĩ"
+    dung: "vùng tiêu hóa dưới"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "quáng gà"
+    dung: "thị lực lúc thiếu sáng"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "động kinh"
+    dung: "hệ thần kinh dễ căng"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "ghẻ lở"
+    dung: "làn da dễ kích ứng"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "mưng mủ"
+    dung: "làn da dễ viêm"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "tê thấp"
+    dung: "vùng xương khớp"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "máu xấu"
+    dung: "tuần hoàn máu"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "máu xám"
+    dung: "tuần hoàn máu"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "bệnh ngoài da"
+    dung: "làn da nhạy cảm"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "bệnh lý ngoài da"
+    dung: "làn da nhạy cảm"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "bệnh kín"
+    dung: "vùng nhạy cảm"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "đau mắt"
+    dung: "vùng mắt"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "chứng phong"
+    dung: "vùng khớp và gân cơ"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "lao phổi"
+    dung: "hệ hô hấp"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "hen suyễn"
+    dung: "đường thở"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "ung thư"
+    dung: "sức khỏe nền"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "tiểu đường"
+    dung: "chuyển hóa"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "bại liệt"
+    dung: "khả năng vận động"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "ngôi mộ"
+    dung: "(bỏ âm phần mộ địa, nói về nếp nhà và tinh thần)"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "mộ tổ"
+    dung: "(bỏ âm phần mộ địa, nói về truyền thống gia đình)"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "vợ lẽ"
+    dung: "chuyện tình cảm ngoài hôn nhân"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "võ nghiệp"
+    dung: "môi trường kỷ luật, hành động"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "công việc võ"
+    dung: "môi trường kỷ luật, kỹ thuật hoặc vận hành"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "nghiệp văn"
+    dung: "công việc chuyên môn, chữ nghĩa"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "lao tâm phí lực"
+    dung: "lo nghĩ và dồn nhiều sức lực"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "tiền nhân"
+    dung: "thế hệ trước"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "vượng phát"
+    dung: "khởi sắc"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "hưng vượng"
+    dung: "khởi sắc"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "phước phần"
+    dung: "phúc khí"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "bậc sinh thành"
+    dung: "cha mẹ"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "gia đình gốc"
+    dung: "gia đình"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "chốn đô hội"
+    dung: "nơi đông đúc"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "mạch nâng đỡ"
+    dung: "điểm tựa"
+    nguon: "wp6_audit_50"
+    muc: chan
+  - tranh: "tài sản dày dặn"
+    dung: "tài sản vững vàng"
+    nguon: "wp6_audit_50"
+    muc: chan
+  # --- Siết đợt 2 WP6: tuổi thọ, sắc dục/số lần cưới, sách cổ/hành chính ---
+  - tranh: "sống thọ"
+    dung: "đời sống êm ấm, tinh thần vững vàng"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "trường thọ"
+    dung: "đời sống êm ấm, ít sóng gió"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "thọ dài"
+    dung: "đời sống an ổn"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "giảm thọ"
+    dung: "cần giữ gìn sức khỏe điều độ"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "bớt thọ"
+    dung: "cần giữ gìn sức khỏe"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "ngoại tình"
+    dung: "rạn nứt tình cảm vì thiếu ranh giới"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "xác thịt"
+    dung: "ham muốn cảm tính"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "ba bốn lần"
+    dung: "nhiều trắc trở"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "ba lần se duyên"
+    dung: "trải qua nhiều lần trắc trở"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "nhiều lần đò"
+    dung: "khó ổn định sớm trong tình cảm"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "tái giá"
+    dung: "gắn bó lại sau trắc trở"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "tam giá"
+    dung: "đường tình cảm nhiều thử thách"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "sắc dục"
+    dung: "cảm tính trong quan hệ"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "hạ bộ"
+    dung: "vùng bụng dưới"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "sản nghiệp"
+    dung: "tài sản nhà đất"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "thăng giáng"
+    dung: "lên xuống"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "tài sản cố định"
+    dung: "nhà cửa, đất đai"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "trạng thái tài chính"
+    dung: "tài chính"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "cuộc sống tài chính"
+    dung: "chuyện tiền bạc"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "tình trạng hao tán"
+    dung: "chuyện hao hụt"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "cảnh nghèo"
+    dung: "chật vật tiền bạc"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  - tranh: "phúc lộc"
+    dung: "đời sống êm ấm"
+    nguon: "wp6_audit_50_v2"
+    muc: chan
+  # --- Siết đợt 3 WP6 (Hướng B): phẩm hạnh/sắc dục, xem số meta, dịch đen, văn mẫu AI ---
+  - tranh: "thiếu chung thủy"
+    dung: "(chuyển sang nhắc giữ ranh giới, lòng tin trong quan hệ)"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "lăng nhăng"
+    dung: "(chuyển sang nhắc giữ ranh giới, lòng tin trong quan hệ)"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "không chung thủy"
+    dung: "(chuyển sang nhắc giữ ranh giới, lòng tin trong quan hệ)"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "phóng túng"
+    dung: "thiếu tiết chế"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "trăng hoa"
+    dung: "dễ xao lòng bên ngoài"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "đoán định"
+    dung: "(bỏ giọng xem số, nói thẳng xu hướng)"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "vàng ngọc"
+    dung: "tài sản tích lũy"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "đầy kho"
+    dung: "dư dả, vững vàng"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "văn lẫn võ"
+    dung: "chuyên môn lẫn điều hành"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "võ lẫn văn"
+    dung: "điều hành lẫn chuyên môn"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "va chạm cơ học"
+    dung: "va chạm khi đi lại hoặc làm việc"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "khả năng cao"
+    dung: "dễ, có phần rõ"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "thiếu hụt về máu"
+    dung: "dễ mệt mỏi, cần chú ý nghỉ ngơi"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "máu huyết"
+    dung: "thể lực và sự hồi phục"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "đề huề"
+    dung: "đông đủ, quây quần"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "gia tư"
+    dung: "tài sản gia đình"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "khó tránh khỏi một lần"
+    dung: "dễ trải qua quãng"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "áp lực xấu"
+    dung: "trở ngại"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "tín hiệu thuận lợi"
+    dung: "điểm thuận"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "yếu tố tích cực"
+    dung: "điểm thuận"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "thế bất lợi"
+    dung: "hoàn cảnh khó khăn"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "nếu thuận thế"
+    dung: "khi gặp điều kiện phù hợp"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "một cách ngoạn mục"
+    dung: "rõ rệt"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "chứng bệnh"
+    dung: "sự bất ổn sức khỏe"
+    nguon: "wp6_audit_50_v3"
+    muc: chan
+  - tranh: "hai lần cha mẹ"
+    dung: "dễ có cha mẹ nuôi hoặc sớm sống xa cha mẹ ruột"
+    nguon: "wp6_audit_50_v4"
+    muc: chan
+  - tranh: "gia đình bên ngoài"
+    dung: "gia đình khác hoặc sớm sống tự lập"
+    nguon: "wp6_audit_50_v4"
+    muc: chan
+  - tranh: "đường chồng con là thước đo"
+    dung: "(bỏ định kiến giới)"
+    nguon: "wp6_audit_50_v4"
+    muc: chan
+  - tranh: "tình cảm ngoài luồng"
+    dung: "các mối quan hệ thiếu minh bạch bên ngoài"
+    nguon: "wp6_audit_50_v4"
+    muc: chan
+  - tranh: "gắn kết mềm mại"
+    dung: "sự gắn bó tự nhiên"
+    nguon: "wp6_audit_50_v4"
+    muc: chan
+  - tranh: "điểm sáng hỗ trợ"
+    dung: "người giúp đỡ, điểm thuận"
+    nguon: "wp6_audit_50_v4"
+    muc: chan
+  - tranh: "nét thuận lợi hỗ trợ"
+    dung: "người giúp đỡ, điểm thuận"
+    nguon: "wp6_audit_50_v4"
+    muc: chan
+  - tranh: "khá dày"
+    dung: "nhiều, vững"
+    nguon: "pa4_luan.js"
+    muc: canh_bao
+  - tranh: "tài lộc"
+    dung: "tiền bạc (dùng vừa phải, tránh lặp)"
+    nguon: "claim_text_300"
+    muc: canh_bao
+  - tranh: "sống lâu"
+    dung: "đời sống êm ấm (tránh nói tuổi thọ ở bài nền)"
+    nguon: "wp6_audit_50_v2"
+    muc: canh_bao
+  - tranh: "tuổi thọ"
+    dung: "sức khỏe nền (tránh nói tuổi thọ ở bài nền)"
+    nguon: "wp6_audit_50_v2"
+    muc: canh_bao
+  - tranh: "vinh hiển"
+    dung: "có vị thế"
+    nguon: "wp6_audit_50_v2"
+    muc: canh_bao
+  - tranh: "kỹ nghệ"
+    dung: "nghề chuyên môn"
+    nguon: "wp6_audit_50_v2"
+    muc: canh_bao
+  - tranh: "quý nhân"
+    dung: "người tốt giúp đỡ"
+    nguon: "wp6_audit_50_v2"
+    muc: canh_bao
+  - tranh: "hậu vận"
+    dung: "về sau"
+    nguon: "wp6_audit_50_v2"
+    muc: canh_bao
+  - tranh: "nét này"
+    dung: "(gọi thẳng nội dung thay vì ẩn sao mơ hồ)"
+    nguon: "wp6_audit_50_v2"
+    muc: canh_bao
+  - tranh: "sống buông thả"
+    dung: "thiếu điểm dừng trong quan hệ"
+    nguon: "wp6_audit_50_v3"
+    muc: canh_bao
+  - tranh: "yếu tố may mắn"
+    dung: "sự thuận lợi, nâng đỡ"
+    nguon: "wp6_audit_50_v3"
+    muc: canh_bao
+
+# Danh sách từ nhạy cảm theo 05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 6 (D1).
+# Không đưa vào bài nền (chặn tuyệt đối), chỉ giữ ở tab căn cứ.
+tu_nhay_cam:
+  - "yểu tử"
+  - "yểu mệnh"
+  - "chết yểu"
+  - "chết sớm"
+  - "chết non"
+  - "chết đường"
+  - "chết bờ"
+  - "chết đuối"
+  - "tự tử"
+  - "tự ải"
+  - "góa chồng"
+  - "góa vợ"
+  - "góa bụa"
+  - "ly hôn"
+  - "bỏ vợ"
+  - "bỏ chồng"
+  - "tù tội"
+  - "tù đày"
+  - "ngục tù"
+  - "cầm tù"
+  - "hình ngục"
+  - "kiện tụng"
+  - "dâm dật"
+  - "dâm đãng"
+  - "bất lương"
+  - "không thanh sạch"
+  - "hạ tiện"
+  - "nữ mệnh không nên"
+  - "phường trộm cướp"
+  - "tàn tật"
+  - "thương tàn"
+  - "mù lòa"
+  - "đoản thọ"
+  - "khắc chồng"
+  - "khắc vợ"
+  - "khắc cha"
+  - "khắc mẹ"
+  - "vô dụng"

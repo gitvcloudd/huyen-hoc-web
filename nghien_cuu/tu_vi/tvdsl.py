@@ -37,6 +37,7 @@ GROUPS = {
     "bại tinh": ["Thiên Khốc", "Thiên Hư", "Đại Hao", "Tiểu Hao", "Tang Môn", "Bạch Hổ"],
     "cát tinh": ["Văn Xương", "Văn Khúc", "Thiên Khôi", "Thiên Việt", "Tả Phù", "Hữu Bật"],  # quy ước Lục Cát
     "lục cát": ["Văn Xương", "Văn Khúc", "Thiên Khôi", "Thiên Việt", "Tả Phù", "Hữu Bật"],
+    "văn tinh": ["Văn Xương", "Văn Khúc", "Thiên Khôi", "Thiên Việt", "Hóa Khoa"],
 }
 # Đắc/hãm của một số phụ tinh theo Tân Biên Phần II (ngoài vị trí Đắc địa coi là Hãm địa)
 PHU_TINH_DAC = {
@@ -220,7 +221,20 @@ class Chart:
         if op == "toa_thu":
             return all(self.pos.get(s) == p for s in a["stars"])
         if op == "don_thu":
-            return self.pos.get(a["star"]) == p and len([s for s in CHINH_TINH if self.pos.get(s) == p]) == 1
+            st = a["star"]
+            if self.pos.get(st) != p:
+                return False
+            majors_at_p = [s for s in CHINH_TINH if self.pos.get(s) == p]
+            if st in CHINH_TINH:
+                return len(majors_at_p) == 1
+            if len(majors_at_p) != 0:
+                return False
+            if st == "Lộc Tồn":
+                if self.pos.get("Thiên Mã") == p:
+                    return False
+                if any(self.pos.get(s) == p and t == "Lộc" for s, t in self.hoa.items()):
+                    return False
+            return True
         if op == "vo_chinh_dieu":
             return not any(self.pos.get(s) == p for s in CHINH_TINH)
         if op == "chi":
@@ -240,7 +254,8 @@ class Chart:
             return set(got) == sides
         if op == "nhom":
             sc = {q % 12 for q in self.scope(p, a["kind"])}
-            return any(self.pos.get(s) in sc for s in GROUPS[a["group"]])
+            min_c = int(a.get("min_count", 1))
+            return sum(1 for s in GROUPS[a["group"]] if self.pos.get(s) in sc) >= min_c
         if op == "tuan":
             return p in self.tuan
         if op == "triet":

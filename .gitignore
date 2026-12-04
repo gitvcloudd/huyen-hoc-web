@@ -33,3 +33,10 @@ desktop.ini
 
 # Thư viện clone tạm để so sánh (nghien_cuu/tu_vi/compare.py)
 nghien_cuu/tu_vi/nn/
+
+# Tệp nháp trung gian, bộ đệm chạy API/Gemini web và đầu ra chấm tạm trong luan/
+*.sqlite
+*.sqlite-*
+luan/tu_vi/loi/_*/
+luan/tu_vi/kiem/bai_menh_50.json
+luan/tu_vi/kiem/bai_12_cung_50.json

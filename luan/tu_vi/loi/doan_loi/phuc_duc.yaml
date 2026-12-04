@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Phúc Đức (WP6, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.PHUC_DUC.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.09", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.04", "TV.PHUC_DUC.CU_MON.PHUC_DUC.05"]
+    rule_ids: [15795, 21198, 15798, 15799, 8881, 15804, 15939]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ rơi vào trạng thái hay suy nghĩ, lao lực và bận tâm nhiều việc nên khó thả lỏng. Dù nội tâm đôi lúc bất an, nền tảng phúc lành vẫn giúp bạn hưởng đầy đủ tài lộc và đời sống êm ấm, ít sóng gió. Trong gia tộc, họ hàng nhìn chung gặp nhiều may mắn và thuận lợi. Nhiều người thân thích làm ăn giàu có, giữ được vị thế quý hiển đáng trọng."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH_THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH_THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.03"]
+    rule_ids: [8731, 8873, 15762, 8882, 15936, 15756, 21203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn nhìn chung khá yên ả, có nền tảng phúc lành che chở nên dễ cảm thấy an lòng. Trong gia tộc, anh em họ hàng phần nhiều sống khá giả, vật chất dư dả nhưng số người trong họ lại khá thưa vắng. Nếp nhà tuy ít người quây quần nhưng vẫn giữ được sự đủ đầy và không khí sinh hoạt êm ấm, chừng mực."
+  - id: "TV.PHUC_DUC.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.09", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.11", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.07", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.05", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.06"]
+    rule_ids: [15827, 21213, 15832, 15833, 15903, 15904, 4222, 8885, 15838, 19916]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nội tâm của bạn hay bận rộn, dễ lao tâm tốn sức nên khó có cảm giác bình yên trọn vẹn. Bạn hợp rời xa quê hương và cơ nghiệp cũ để tự lập nhằm có đời sống êm ấm, ít sóng gió. Trong dòng họ thường có cảnh chia tách, sống phân tán nhiều nơi. Riêng nhánh trưởng dễ gánh nhiều vất vả, thiếu thốn để các nhánh khác làm ăn khá giả."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.08", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.09", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.03", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.05"]
+    rule_ids: [15735, 15931, 21245, 8757, 8758, 8759, 8760, 8761, 15724, 15725, 15726, 15727, 15728, 8876, 15718, 21171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ mang cảm giác hụt hẫng vì nhiều mong muốn khó được trọn vẹn như ý. Nền tảng phúc khí có phần mỏng, tinh thần hay gặp sóng gió nên bạn hợp rời xa quê hương để tự lập. Trong gia tộc, họ hàng dễ sa sút, sống ly tán và có người tính toán thiếu ngay thẳng hoặc gặp bất trắc. Dù vậy, giữa thử thách vẫn có cơ hội chuyển biến tốt đẹp nếu bạn giữ lòng ngay thẳng và lập nghiệp nơi xa."
+  - id: "TV.PHUC_DUC.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAM_LANG.PHUC_DUC.09", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.05", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.06"]
+    rule_ids: [15789, 15790, 8880, 15794, 15938, 15784, 21195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nguồn phúc sẵn có của bạn khá mỏng nên cuộc sống nơi quê nhà khó giữ được sự yên ổn dài lâu. Bạn cần sớm rời quê đi xa làm ăn mới mong đủ sống, an lòng và giữ gìn sức khỏe bền bỉ. Họ hàng quanh bạn có chiều hướng sa sút theo thời gian và dễ có người hay đau yếu. Dấu ấn tổ tiên sáu bảy đời trước gắn với gò đất cao tối màu như bùn, dáng chó ngồi và rậm cây cỏ."
+  - id: "TV.PHUC_DUC.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.12", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.06", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.10", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 15821, 15822, 21207, 4315, 15816]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn vẫn được đón nhận phần phúc trong đời sống tinh thần, song nguồn phúc này khá nhẹ và không quá dày dặn. Cuộc sống vì thế dễ rơi vào cảnh được mặt này lại thiếu mặt khác, khó giữ sự cân bằng trọn vẹn tại quê nhà. Bạn hợp sớm rời quê hương tự lập, dựa vào bản lĩnh và nếp sống kỷ luật để giữ cuộc sống đủ đầy, yên ổn. Họ hàng tuy ít gắn bó gần gũi nhưng nhiều người vẫn khá giả nhờ làm việc trong môi trường đòi hỏi sự quyết đoán."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_CO.PHUC_DUC.16", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.09", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.13", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.03"]
+    rule_ids: [8769, 8770, 8771, 15711, 15710, 2560, 4365, 8765, 8877, 15937, 15709]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thời trẻ thường vất vả, nhiều lo toan nhưng về sau lại dần trở nên thanh nhàn. Dù phúc khí ban đầu có phần mỏng, khi kiên trì vượt qua bạn vẫn có tiền bạc đủ đầy đến tuổi già. Trong họ hàng vừa có nhánh sống phân tán xa quê, vừa có nhánh làm ăn khấm khá và thịnh vượng. Truyền thống cội nguồn của gia tộc từ sáu đời trước cũng ảnh hưởng sâu sắc đến vận trình tinh thần của bạn."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_DONG_THAI_AM.PHUC_DUC.05", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.03"]
+    rule_ids: [15932, 21246, 15753, 2567, 2589, 4269, 8874, 15934, 21247, 8879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn rất an hòa, mang lại cuộc sống êm ấm, tinh thần vững vàng và ít sóng gió. Họ hàng hai bên gia tộc có nhiều người làm ăn giàu sang, giữ được danh giá và nếp nhà ổn định. Bạn còn thường nhận sự che chở ấm áp từ phía gia đình ngoại, mẹ cũng sống bình an và ít lo toan. Nhờ nền tảng tốt đẹp ấy, con cháu nhiều đời sau dễ tiếp nối cuộc sống sung túc."
+  - id: "TV.PHUC_DUC.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.10", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.12", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.06"]
+    rule_ids: [15806, 15807, 15810, 15811, 8883, 15815, 15940, 12275, 15805, 15918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống tinh thần của bạn hướng về sự thanh nhàn, an lạc và ít khi phải bận tâm lo âu. Bạn dễ đón nhận cuộc sống êm ấm, tâm lý vững vàng và ít gặp sóng gió trước biến động bên ngoài. Trong họ hàng thường có nhiều người đạt địa vị đáng kính, góp phần làm rạng rỡ nề nếp gia tộc. Nhờ vậy, tâm thế của bạn thường giữ được nét thư thái và tinh thần nhẹ nhàng."
+  - id: "TV.PHUC_DUC.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.TU_VI.PHUC_DUC.08", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06"]
+    rule_ids: [8722, 19857, 21166, 5980, 8872, 15708]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn khá an lạc, trong cuộc sống thường xuyên gặp được nhiều điều may mắn và thuận lợi. Nguồn phúc tốt đẹp tự nhiên giúp bạn giữ được sự hanh thông và điềm tĩnh mỗi ngày. Họ hàng của bạn tuy số lượng thành viên không đông nhưng nhìn chung kinh tế đều khá giả, vững vàng."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.02", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC_THIEN_PHU.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC_THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03"]
+    rule_ids: [15763, 21190, 25976, 8745, 8748, 15742, 8875, 15744, 15935]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn mang nét an tĩnh, vững vàng và dễ đón nhận nguồn phúc ổn định dài lâu. Gia đình thường có tinh thần hăng hái, mạnh mẽ, nổi bật những người có năng khiếu về kỷ luật, kỹ thuật hoặc vận hành. Dù số lượng người trong họ hàng không quá đông đúc, các thành viên trong ngoài nhìn chung vẫn làm ăn khá giả. Nền nếp gia phong vững chãi giúp bạn giữ được sự yên ổn và sung túc cho đến tuổi xế chiều."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH_THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02", "TV.PHUC_DUC.THAT_SAT_LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT_LIEM_TRINH.PHUC_DUC.02"]
+    rule_ids: [8734, 15761, 8884, 15826, 8873, 15762, 15816, 15824, 21210]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ chịu nhiều áp lực và đối mặt với không ít thử thách, sóng gió. Bạn cần sớm rời quê hương lập nghiệp ở phương xa thì mới mong giữ được sự bình yên và an toàn. Trong cuộc sống, bạn phải đặc biệt thận trọng trước rủi ro pháp lý và chú ý chăm sóc sức khỏe bản thân. Cội nguồn gia tộc gắn với vùng đất khô nóng, gồ ghề, sắc đỏ vàng và dáng tựa khúc gỗ nằm ngang."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG_THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG_THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.03"]
+    rule_ids: [15735, 15931, 21245, 15932, 21246, 2567, 2589, 4269, 8762, 15729, 8876, 8879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn đôi lúc dễ gặp trắc trở vì nền tảng phúc khí sẵn có không quá dồi dào. Bạn hợp rời xa quê hương để tự lập, nhờ vậy cuộc sống sẽ bớt vướng bận và mở ra hướng đi mới. Trong gia tộc, họ hàng phần nhiều làm ăn khá giả nhưng thường sống phân tán, ít quây quần gần gũi. Bù lại, bạn nhận được sự che chở ấm áp từ gia đình ngoại và mẹ sống bình an, ít lo toan."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_CO.PHUC_DUC.16", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.13", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.04"]
+    rule_ids: [8769, 8770, 8771, 2564, 4365, 8765, 8877, 15937, 15709, 15717]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn ở giai đoạn đầu dễ chịu nhiều vất vả, long đong trước khi đạt được thành tựu. Nguồn phúc ban đầu còn mỏng nên tâm trạng phải về giai đoạn sau mới thư thái và thanh nhàn hơn. Bà con trong họ hàng thường sống phân tán mỗi người một phương, ít có dịp quây quần gần gũi. Dấu ấn cội nguồn gia tộc gắn với mồ mả tổ tiên từ sáu đời trước."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG_CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG_CU_MON.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03"]
+    rule_ids: [15795, 21198, 4171, 8741, 21183, 8874, 15934, 21247, 8881]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nội tâm của bạn dễ rơi vào trạng thái lao lực và bất an, khiến cuộc sống thường có nhiều nỗi buồn hơn niềm vui. Đường đời có phần chật vật, tinh thần dễ gặp sóng gió nếu bạn cứ bám trụ mãi nơi quê cũ. Bạn cần giữ hòa khí và thận trọng trong giao tiếp để tránh lời qua tiếng lại hay tranh chấp trong họ hàng. Việc chủ động rời xa quê hương lập nghiệp sẽ giúp bạn giảm bớt rắc rối và yên ổn hơn."
+  - id: "TV.PHUC_DUC.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.11", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.07", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.09", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.05"]
+    rule_ids: [15808, 15809, 2905, 4440, 8883, 15815, 15940, 12275, 15805]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn nhìn chung êm ả, thanh nhàn và dễ giữ được sự bình yên trong nhịp sống hằng ngày. Nhờ tâm thế an hòa, bạn có đời sống êm ấm, tinh thần vững vàng và ít sóng gió. Tiền bạc tuy không quá dư dả nhưng luôn ở mức vừa vặn, đủ chi tiêu ổn định. Mối quan hệ với họ hàng xung quanh giữ ở mức ôn hòa, bình lặng và ít xáo trộn."
+  - id: "TV.PHUC_DUC.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.01"]
+    rule_ids: [15763, 21190, 15766, 15767, 15768, 15769, 8878]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn thiên về sự trầm tĩnh, ưa nét an yên và biết tự tận hưởng niềm vui giản dị. Tuy vậy, phần phúc ban đầu của bạn lại khá mỏng, chưa thật sự dư dả. Khi rời quê hương đi xa lập nghiệp, bạn sẽ có cuộc sống đủ dùng và giữ được sự yên ổn. Xét về nguồn cội, nếp mộ phần tổ tiên khoảng năm đời ở thế đất lớn gần núi đồi, đón khí tụ từ bên phải."
+  - id: "TV.PHUC_DUC.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.03"]
+    rule_ids: [8882, 15936, 21203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thiên về sự nhàn nhã, thư thái và ít khi bị cuốn vào những lo âu nặng nề. Bạn biết cách tận hưởng niềm vui êm đềm, giữ cho tâm trí luôn nhẹ nhàng trước nhịp sống hằng ngày. Nhờ tâm thế an hòa ấy, bạn có được đời sống êm ấm, tinh thần vững vàng và ít sóng gió theo năm tháng."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.TU_VI_PHA_QUAN.PHUC_DUC.02", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_PHA_QUAN.PHUC_DUC.03", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01"]
+    rule_ids: [8726, 15705, 15827, 21213, 19857, 21166, 5980, 21168, 8872, 15708, 8885]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Tâm trí của bạn thường xuyên bận rộn, dễ rơi vào trạng thái lo nghĩ và hao tổn nhiều tâm sức. Trong sinh hoạt thường nhật, bạn khó giữ được sự yên ổn, còn họ hàng lại dễ rơi vào cảnh phân tán xa nhau. Bạn cần rời xa quê hương lập nghiệp để có cuộc sống khá giả và tinh thần vững vàng hơn. Khi tự lập nơi đất khách, bạn mới từng bước xây dựng được đời sống êm ấm, ít sóng gió."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VU_KHUC.PHUC_DUC.06", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03"]
+    rule_ids: [21176, 8745, 8875, 15744, 15935, 8880, 15794, 15938]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn nhìn chung khá ung dung, giữ được nét an nhiên để đón nhận phần phúc của riêng mình. Nhờ tâm thế điềm tĩnh ấy, bạn dễ tìm thấy sự thư thái nội tâm mà không quá phụ thuộc vào sự náo nhiệt bên ngoài. Tuy vậy, trong gia tộc và họ hàng của bạn lại có phần thưa vắng, ít người qua lại hay sum họp đông đúc."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.07", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.04", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02"]
+    rule_ids: [8728, 8729, 15755, 8873, 15762]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn vẫn được hưởng phần phúc trong đời sống tinh thần, thậm chí ngay giữa những giai đoạn thiếu thốn lại nảy sinh điều lành. Nhờ vậy, tâm thế của bạn có thêm chỗ dựa để vượt qua lúc eo hẹp mà không đánh mất sự bình an bên trong. Tuy nhiên, điều kiện vật chất của gia tộc có phần khiêm tốn và số người trong họ hàng cũng khá thưa vắng."
+  - id: "TV.PHUC_DUC.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.10", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.07", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.05", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.06"]
+    rule_ids: [15827, 21213, 15830, 15831, 4222, 8885, 15838, 19916]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn dễ chịu áp lực vì hay phải lao tâm phí sức và ít khi yên ả. Phần phúc sẵn có khá mỏng, lại dễ vướng rủi ro bất ngờ nên bạn cần chú ý giữ gìn sức khỏe. Họ hàng của bạn dễ gặp cảnh sa sút, thiếu thốn và sống chia xa nhau mỗi người một nơi. Việc sớm rời quê lập nghiệp phương xa sẽ giúp bạn kiếm sống yên ổn hơn."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.07", "TV.PHUC_DUC.CU_MON_THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.CU_MON_THAI_DUONG.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.04"]
+    rule_ids: [15735, 15931, 21245, 15795, 21198, 8752, 8753, 8754, 8755, 8756, 15802, 6761, 8876, 8881, 15804]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có nền tảng tinh thần tốt đẹp, dễ đón nhận đời sống êm ấm, sung sướng và ít sóng gió theo năm tháng. Dù vậy, tâm trí bạn đôi lúc vẫn hay suy nghĩ, vất vả lo toan nên khó tránh cảm giác bất an bên trong. Chỗ dựa gia tộc rất vững vàng vì họ hàng có nhiều người giàu sang. Nhiều thế hệ trong họ còn giữ được danh giá và uy quyền đáng trọng."
+  - id: "TV.PHUC_DUC.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAM_LANG.PHUC_DUC.07", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.05", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.06"]
+    rule_ids: [15785, 15786, 8880, 15794, 15938, 15784, 21195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn nhìn chung nhận được sự nâng đỡ nhẹ nhàng từ nền nếp gia đình. Phần phúc khí này tuy không quá dày dặn nhưng vẫn giúp bạn giữ được tinh thần vững vàng và cuộc sống ít sóng gió. Dẫu vậy, tâm trí bạn vẫn hay bận tâm, dồn nhiều sức lực suy nghĩ cho mọi việc xung quanh. Vì thế, bạn đôi lúc khó tránh khỏi cảm giác bất an trong lòng."
+  - id: "TV.PHUC_DUC.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.11", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.06", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.10", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 15817, 15818, 21207, 4315, 15816]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn vẫn được hưởng phần phúc tốt đẹp, nhưng cần rời xa quê hương và cơ nghiệp cũ để tự lập mới trọn vẹn. Trong họ hàng thường có nhiều người thành danh ở môi trường kỷ luật, kỹ thuật hoặc vận hành và có uy tín riêng. Nếp nhà coi trọng tính kỷ cương ấy cũng dễ được thế hệ con cái tiếp nối một cách tự nhiên theo truyền thống gia đình."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.14", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.07", "TV.PHUC_DUC.THAI_AM_THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01"]
+    rule_ids: [15932, 21246, 15933, 2566, 8775, 4368, 15716, 15782, 2567, 2589]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn dễ nhiều trăn trở vì phần phúc ban đầu khá mỏng và kém thuận lợi. Thuở nhỏ bạn dễ sớm xa gia đình hoặc phải nương tựa nơi nhà họ hàng. Dù khởi đầu thiếu điểm tựa, sự rèn giũa từ sớm lại giúp bạn thêm cứng cỏi khi trưởng thành. Cội nguồn gia tộc gắn với phần mộ bà tổ khoảng đời thứ ba hoặc thứ tư."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_DONG_THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.04"]
+    rule_ids: [8742, 15752, 21184, 8874, 15934, 21247, 8883, 15815, 15940, 12227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn suốt đời thanh nhàn, mang lại cuộc sống êm ấm, vững vàng và ít sóng gió. Trong họ hàng có nhiều người sống giàu sang, đạt vị thế đáng kính và thường có duyên gặp may mắn che chở. Nhờ nền tảng yên ổn ấy, tâm thế của bạn dễ giữ được sự thư thái lâu bền. Bạn cũng ít khi phải vướng bận những lo âu nặng nề trong cuộc sống."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.06", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.03", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.04"]
+    rule_ids: [15763, 21190, 6314, 19857, 21166, 5980, 8723, 15702, 15920, 21167]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn mang nét an yên, tĩnh tại và được hưởng nguồn phúc ổn định. Nền tảng vững chãi giúp cuộc sống của bạn dễ gặp điều thuận lợi, hanh thông và ít biến động. Nhờ tâm thế điềm tĩnh từ bên trong, bạn dễ giữ được sự hài hòa và thoải mái lâu dài."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VU_KHUC_THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.02", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02"]
+    rule_ids: [8749, 15743, 25976, 8745, 8875, 15744, 15935, 8882, 15936]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn ngập tràn nét an vui, mang lại cuộc sống êm ấm, vững vàng và ít sóng gió. Gia đình mang tinh thần hăng hái, nổi bật những người có bản lĩnh kỷ luật, kỹ thuật hoặc chỉ huy. Tuy số lượng người trong họ hàng khá thưa vắng, bạn vẫn thường gặp nhiều may mắn trong cuộc sống. Gia tộc cũng có nhiều bậc giàu sang, giữ được vị thế đáng kính."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH_PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH_PHA_QUAN.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH_PHA_QUAN.PHUC_DUC.03"]
+    rule_ids: [15827, 21213, 8917, 8732, 21189, 8873, 15762, 8885, 15758]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ bất an, thường xuyên phải lo nghĩ và tốn nhiều tâm sức cho cuộc sống hằng ngày. Bạn cũng hay trải qua cảnh vất vả, xoay xở nhiều nơi để giữ được nhịp sống ổn định. Họ hàng dễ rơi vào cảnh phân tán nên việc rời xa quê hương sẽ giúp bạn có đời sống êm ấm và ít sóng gió hơn. Cội nguồn gia tộc gắn với vùng đồi núi trơ trọi, đất khô nóng và dễ sạt lở."
+  - id: "TV.PHUC_DUC.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.08", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.06", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.03"]
+    rule_ids: [15932, 21246, 15775, 15776, 15777, 15933, 2567, 2589, 4269, 8879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn có phần phúc khá mỏng nên dễ gặp những rủi ro hoặc biến cố bất ngờ. Nếu là nữ giới, bạn càng dễ gặp nhiều nét trắc trở và vất vả trong chuyện chồng con. Việc chủ động giữ tâm an và tích lũy điều thiện lành giúp bạn giảm bớt trở ngại, bảo toàn sức khỏe. Dấu ấn cội nguồn ứng với phần mộ bà tổ đời thứ ba hoặc đời thứ tư."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.07", "TV.PHUC_DUC.THIEN_LUONG_THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.04"]
+    rule_ids: [15735, 15931, 21245, 8752, 8753, 8754, 8755, 8756, 12276, 8876, 8883, 15815, 15940, 12275]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống tinh thần của bạn rất êm ấm, mang lại cuộc sống sung túc, khỏe mạnh và ít sóng gió. Họ hàng trong gia tộc có nhiều người giàu sang, giữ được danh giá cùng uy quyền qua nhiều thế hệ. Nhờ nền tảng gắn kết tốt đẹp ấy, các thành viên trong họ cũng thường bình an và ít lo toan."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON_THIEN_CO.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON_THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01"]
+    rule_ids: [15909, 21231, 15910, 21232, 15795, 21198, 2573, 2595, 4170, 8765, 8772, 15712, 8877]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn có nền tảng phúc lành nâng đỡ, nhưng quãng đầu đời thường hay phải suy nghĩ nhiều. Sự lo toan dễ khiến nội tâm đôi lúc bất an và mệt mỏi trước khi bạn chạm tới sự vững vàng. Bước sang nửa đời sau, mọi việc thuận lợi hơn giúp bạn gầy dựng sự nghiệp và cảm thấy nhẹ lòng hơn. Trong họ hàng tuy số người không quá đông đúc, nhiều thành viên vẫn tạo dựng được cuộc sống giàu có và danh giá."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.09", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.15", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.06"]
+    rule_ids: [8735, 15746, 8874, 15934, 21247, 12227, 15745, 21182]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có đời sống tinh thần an ổn, dễ gặp nhiều may mắn, giữ được sự êm ấm và ít sóng gió theo năm tháng. Tuy nhiên, tâm tính và chí hướng của bạn hay thay đổi nên công việc dễ có nhiều lần điều chỉnh. Khi chủ động rời xa quê hương và cơ nghiệp cũ để tự lập, cuộc sống của bạn càng thêm khá giả. Họ hàng tuy sống phân tán nhiều nơi nhưng dễ xuất hiện những người rất thông minh."
+  - id: "TV.PHUC_DUC.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.01"]
+    rule_ids: [15763, 21190, 15766, 15767, 15768, 15769, 8878]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thiên về sự trầm tĩnh, ưa nét an yên và biết giữ thái độ điềm đạm. Dù vậy, nguồn phúc sẵn có ban đầu chưa thật sự dư dả nên bạn dễ phải tự xoay xở nhiều hơn. Khi chọn rời quê lập nghiệp ở phương xa, bạn sẽ có cuộc sống đủ dùng và giữ được sự yên ổn."
+  - id: "TV.PHUC_DUC.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.03"]
+    rule_ids: [8882, 15936, 21203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn nhìn chung êm ả, ít xáo trộn và thiên về sự an nhàn, thư thái. Bạn biết giữ lòng bình tĩnh trước nhịp sống xung quanh nên tâm trí ít bị cuốn vào lo âu nặng nề. Nhờ nếp sống ung dung ấy, bạn đón nhận trọn vẹn đời sống êm ấm, tinh thần vững vàng và ít sóng gió."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02"]
+    rule_ids: [19857, 21166, 5980, 8727, 15706, 8872, 15708, 8880, 15794]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn tuy có vài khoảng lặng tốt đẹp nhưng nhìn chung vẫn khó thật sự vừa ý như mong đợi. Phúc khí gia tộc có phần mỏng nên bạn cần giữ gìn sức khỏe để duy trì sự bền bỉ lâu dài. Bà con trong họ hàng dễ sống phân tán mỗi người một nơi. Ngay cả những người làm ăn khá giả trong họ cũng cần sớm chú ý chăm sóc thể trạng."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.08", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC_THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC_THAT_SAT.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC_THAT_SAT.PHUC_DUC.03", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 25529, 8745, 8751, 15739, 21179, 8875, 15744]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Tâm trạng của bạn dễ rơi vào trạng thái căng thẳng vì nguồn phúc khá mỏng và cuộc sống có nhiều trắc trở. Dù đi xa hay ở gần, bạn vẫn hay phải suy nghĩ vất vả và cần giữ gìn sức khỏe thật điều độ. Trong họ hàng vốn ít người qua lại, các thành viên cũng dễ sống ly tán hoặc gặp nhiều khó khăn trong cuộc sống."
+  - id: "TV.PHUC_DUC.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.08", "TV.PHUC_DUC.CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.04", "TV.PHUC_DUC.CU_MON.PHUC_DUC.05"]
+    rule_ids: [15795, 21198, 15796, 15797, 4171, 8881, 15804, 15939]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn dễ bất an vì phải suy nghĩ nhiều, thường cảm thấy chật vật và ít khi được toại nguyện. Bạn cũng dễ vướng vào chuyện lời qua tiếng lại, hiểu lầm hoặc rắc rối giấy tờ khiến tâm trí thêm mệt mỏi. Trong gia tộc dễ xảy ra bất hòa, tranh cãi và nhiều người phải rời đi nơi khác để tìm cuộc sống ổn định hơn. Việc chủ động lập nghiệp xa quê hương và thận trọng lời nói, giấy tờ giúp bạn giảm bớt áp lực và giữ gìn sức khỏe."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH_THIEN_PHU.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH_THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_PHU_LIEM_TRINH.PHUC_DUC.01"]
+    rule_ids: [8730, 15757, 15763, 21190, 21188, 8873, 15762, 8878, 21192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn sở hữu nền tảng tinh thần rất vững vàng với cuộc sống sung túc, an lạc, êm ấm và ít sóng gió. Họ hàng quanh bạn cũng có nhiều người giàu sang, giữ được vị thế tốt trong xã hội. Nhờ phúc khí dày dặn ấy, nhịp sống của bạn thường tĩnh tại và nhẹ nhàng. Bạn cũng ít khi phải bận tâm lo toan vất vả trong suốt chặng đường dài."
+  - id: "TV.PHUC_DUC.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.08", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.07", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.05", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.06"]
+    rule_ids: [15827, 21213, 15828, 15829, 4222, 8885, 15838, 19916]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thường trải qua nhiều trăn trở, dễ phải suy tính nhiều và dồn sức lo toan. Nguồn phúc dành cho riêng bạn chỉ ở mức vừa phải nên bạn khó tìm thấy điểm tựa vững vàng nơi quê cũ. Họ hàng trong gia tộc dễ sống phân tán nhiều nơi, dù vẫn có những người đạt được vị thế đáng kính. Việc chủ động rời xa quê hương lập nghiệp giúp bạn tìm thấy sự yên ổn và giảm bớt những xáo trộn."
+  - id: "TV.PHUC_DUC.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.08", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.06", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.03"]
+    rule_ids: [15932, 21246, 15775, 15776, 15777, 15933, 2567, 2589, 4269, 8879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tâm trạng bên trong của bạn dễ mang nhiều nỗi niềm vì phần phúc mỏng nên hay gặp chuyện trắc trở bất ngờ. Nếu là nữ giới, bạn càng dễ phải bận tâm và vất vả hơn trong chuyện chồng con. Việc chủ động làm nhiều điều thiện lành giúp bạn giữ tâm an và bảo toàn sức khỏe. Dấu ấn cội nguồn ứng với phần mộ bà tổ đời thứ ba hoặc đời thứ tư."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.10", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.07", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.03", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.05"]
+    rule_ids: [15735, 15931, 21245, 15719, 15720, 15721, 15722, 15723, 8752, 8753, 8754, 8755, 8756, 8876, 15718, 21171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có nền tảng tinh thần sáng sủa, dễ hưởng cuộc sống sung sướng, êm ấm và ít sóng gió. Gia tộc quanh bạn thường có nhiều người giàu sang, giữ được danh tiếng cùng vị thế vững chắc trong xã hội. Nhờ nếp nhà tốt đẹp và vững vàng ấy, đời sống vật chất lẫn tinh thần đều rất đủ đầy. Con cháu nhiều thế hệ sau vẫn tiếp nối nhau đón nhận nhiều điều thuận lợi."
+  - id: "TV.PHUC_DUC.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAM_LANG.PHUC_DUC.08", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.05", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.06"]
+    rule_ids: [15787, 15788, 8880, 15794, 15938, 15784, 21195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn trong giai đoạn đầu còn nhiều lo âu, vất vả suy tính nên khó thấy thật sự thư thái. Bước sang nửa đời sau, hoàn cảnh từng bước thuận lợi hơn giúp bạn hưởng sự sung túc và nhẹ lòng rõ rệt. Trong họ hàng có nhiều người đi lập nghiệp phương xa và tự tay gây dựng được cơ nghiệp khá giả, vững vàng."
+  - id: "TV.PHUC_DUC.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.13", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.08", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.10", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 15819, 15820, 25529, 4315, 15816]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn chịu nhiều áp lực vì nguồn phúc khá mỏng và cuộc sống thường thiếu sự yên ổn. Bạn cần thận trọng trước các va chạm hằng ngày, giấy tờ pháp lý và chú ý giữ gìn sức khỏe điều độ. Việc rời xa quê hương lập nghiệp giúp bạn giảm bớt rủi ro khi họ hàng quanh nhà cũng gặp nhiều chật vật."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO_THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO_THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03"]
+    rule_ids: [8765, 8773, 15713, 8877, 15937, 8883, 15815, 15940]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có đời sống tinh thần viên mãn, dễ tìm thấy sự an nhàn, êm ấm và ít sóng gió. Họ hàng tuy không quá đông đúc nhưng vẫn có người giàu sang và giữ vị thế đáng kính. Nền tảng gia tộc mang lại cho bạn cảm giác được che chở sâu sắc về mặt tinh thần. Nhờ vậy, tâm trí bạn thường thanh thản và nhẹ nhõm trước những thay đổi bên ngoài."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.12", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.13", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.06"]
+    rule_ids: [8739, 8740, 15750, 15751, 8874, 15934, 21247, 12227, 15745, 21182]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn có phần trầm lắng, dễ rơi vào tâm trạng vui ít buồn nhiều và suy nghĩ nặng lòng. Cuộc sống dễ phát sinh những chuyện ngoài ý muốn hoặc lời qua tiếng lại, thậm chí trong họ hàng cũng hay bất hòa. Khi chủ động rời xa quê hương lập nghiệp, bạn sẽ giảm bớt rắc rối và giữ gìn sức khỏe được bền hơn."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02"]
+    rule_ids: [19857, 21166, 5980, 8724, 15703, 8872, 15708, 8882, 15936]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nền tảng tinh thần vững vàng, dễ cảm thấy hài lòng và tận hưởng niềm vui an lạc. Phúc khí tốt đẹp giúp cuộc sống ít gặp rủi ro bất ngờ, mọi việc thường suôn sẻ và êm ấm. Bạn cũng có nhiều cơ hội đón nhận đời sống vật chất sung túc và vừa ý với mình. Bên cạnh đó, họ hàng của bạn phần nhiều khá giả, tạo nên chỗ dựa tinh thần đáng quý."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VU_KHUC.PHUC_DUC.05", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.06", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.04"]
+    rule_ids: [15737, 21176, 8745, 8875, 15744, 15935, 15736]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống tinh thần của bạn hướng về sự an nhiên, càng về giai đoạn sau càng thêm êm ấm. Nhờ tâm lý ổn định, cuộc sống của bạn thường bình yên, khỏe mạnh và đủ đầy theo năm tháng. Dòng họ tuy có phần ít người nhưng vẫn có bậc giàu có và làm ăn khấm khá. Trong gia tộc cũng có người thành đạt ở những ngành đòi hỏi kỷ luật hoặc kỹ thuật."
+  - id: "TV.PHUC_DUC.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.04", "TV.PHUC_DUC.CU_MON.PHUC_DUC.05"]
+    rule_ids: [15795, 21198, 4171, 8881, 15804, 15939]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nội tâm của bạn dễ rơi vào trạng thái suy nghĩ nhiều, mệt mỏi và thường xuyên cảm thấy thiếu sự bình an. Đường đời có phần chật vật, khó toại ý nên bạn cần thận trọng trước những va chạm hay tranh chấp giấy tờ. Việc chủ động đi xa lập nghiệp kết hợp giữ gìn sức khỏe điều độ sẽ giúp bạn giảm bớt nhiều hao tổn."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH_THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.05", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.06"]
+    rule_ids: [8733, 15760, 8873, 15762, 8880, 15794, 15938, 15784, 21195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ vướng nhiều lo âu vì thường gặp những biến cố bất ngờ làm xáo trộn nhịp sống. Bạn cần chú ý giữ gìn sức khỏe và tiết chế căng thẳng để tránh làm hao tổn thể trạng về lâu dài. Trong họ hàng có phần thiếu thốn, nhiều người phải lập nghiệp xa quê và cần hết sức cẩn trọng chuyện pháp lý."
+  - id: "TV.PHUC_DUC.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.08", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.06", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.03"]
+    rule_ids: [15932, 21246, 15775, 15776, 15777, 15933, 2567, 2589, 4269, 8879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nguồn phúc sẵn có của bạn khá mỏng nên cảm giác an yên dễ bị xáo trộn bởi những biến cố bất ngờ. Bạn cần chú trọng giữ gìn sức khỏe, sống hướng thiện và tích lũy thêm điều lành để giảm bớt rủi ro. Với phụ nữ, chuyện gia đạo và tình cảm vợ chồng con cái dễ gặp nhiều trắc trở, vất vả hơn bình thường."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.10", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.07", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.03", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.05"]
+    rule_ids: [15735, 15931, 21245, 15719, 15720, 15721, 15722, 15723, 8752, 8753, 8754, 8755, 8756, 8876, 15718, 21171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn tràn đầy sinh khí, dễ đón nhận cuộc sống êm ấm, vững vàng, sung sướng và ít sóng gió. Gia tộc có nền tảng vững chắc với nhiều người giàu sang, giữ được danh giá cùng uy tín lớn. Nhờ nếp nhà tốt đẹp ấy, mọi người trong họ dễ duy trì sự thịnh vượng lâu dài. Con cháu các thế hệ sau cũng tiếp nối nhau gặt hái nhiều điều thuận lợi."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_CO.PHUC_DUC.15", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.07", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.11", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.04"]
+    rule_ids: [8766, 8767, 8768, 2582, 4366, 8765, 8877, 15937, 15709, 15717]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn đi theo nhịp trước vất vả sau thanh nhàn, càng về sau càng êm ấm, vững vàng và ít sóng gió. Thời gian đầu tâm trí có thể bận rộn nhiều bề, nhưng dần dần bạn sẽ tìm được sự bình yên. Dòng họ tuy không quá đông người song làm ăn khá giả, tạo nên điểm tựa tinh thần tốt đẹp. Truyền thống cội nguồn gia tộc từ sáu đời trước để lại nhiều ảnh hưởng tốt đẹp cho tinh thần của bạn."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.14", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.06"]
+    rule_ids: [8737, 8738, 15749, 8874, 15934, 21247, 12227, 15745, 21182]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Về mặt tinh thần, bạn dễ có cuộc sống an nhàn, thoải mái và ít phải bận tâm quá nhiều trước sóng gió. Tuy nhiên sức khỏe dễ hao tổn nếu cứ ở yên một chỗ, việc đi xa lập nghiệp giúp bạn bền sức hơn. Dòng họ có phần phân tán nhiều nơi, nếp sinh hoạt của một số người trẻ dễ phóng khoáng và thiếu chừng mực."
+  - id: "TV.PHUC_DUC.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.09", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.06"]
+    rule_ids: [4440, 8883, 15815, 15940, 12275, 15805, 15918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù trong tâm luôn hướng đến sự thanh nhàn, đời sống tinh thần của bạn dễ chịu tác động bởi nhiều biến động gia tộc. Họ hàng thường sống phân tán, nhiều người phải xa quê lập nghiệp và đối mặt với không ít trở ngại bất ngờ. Nếp sinh hoạt trong họ có phần buông thả, thiếu ổn định và chuyện gia đạo của phụ nữ cũng nhiều trắc trở."
+  - id: "TV.PHUC_DUC.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.01"]
+    rule_ids: [15763, 21190, 8776, 8777, 8878]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn mang nét an tĩnh, điềm đạm, dễ tìm thấy sự bình yên sâu sắc từ bên trong. Bạn thường có đời sống êm ấm, tinh thần vững vàng và ít sóng gió trước những đổi thay của cuộc sống. Gia tộc của bạn đông đảo, gắn bó thuận hòa và tương trợ lẫn nhau. Trong họ hàng cũng có nhiều người xây dựng được nền tảng kinh tế khá giả."
+  - id: "TV.PHUC_DUC.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.03"]
+    rule_ids: [8882, 15936, 21203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thiên về sự an nhàn, thư thái, tâm tính ít bị xáo trộn bởi lo toan vụn vặt. Bạn biết giữ vẻ ung dung và điềm tĩnh trước áp lực thường ngày nên nội tâm dễ duy trì cân bằng. Nhờ vậy, bạn có được đời sống êm ấm, tinh thần vững vàng và ít sóng gió qua từng chặng đường."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAT_SAT.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 19857, 21166, 5980, 8725, 15704, 8872, 15708, 15816]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn hướng đến sự an lạc, tự chủ và biết nỗ lực để giữ sự hanh thông trong cuộc sống. Tuy nhiên, bạn hợp rời xa quê hương tự lập thì mới có được đời sống êm ấm, ít sóng gió và thành quả bền lâu. Trong họ hàng cũng có nhiều người sinh sống ở phương xa. Họ làm ăn giàu sang và thành công nổi bật trong các lĩnh vực đòi hỏi kỷ luật hoặc kỹ thuật."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.07", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC_PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC_PHA_QUAN.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03"]
+    rule_ids: [15827, 21213, 21177, 8745, 8750, 15738, 8875, 15744, 15935]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn dễ vướng nhiều lo phiền, hay phải lao tâm bỏ sức để xoay xở trong cuộc sống. Bạn cũng dễ trải qua cảnh phân ly, ít có dịp gắn bó gần gũi bên gia đình từ sớm. Trong dòng họ của bạn số lượng người khá thưa vắng và các nhánh dễ sống phân tán xa nhau."
+  - id: "TV.PHUC_DUC.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.09", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.04", "TV.PHUC_DUC.CU_MON.PHUC_DUC.05"]
+    rule_ids: [15795, 21198, 15798, 15799, 8881, 15804, 15939]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nội tâm của bạn đôi khi vẫn hay suy tư, dồn nhiều tâm sức nên khó tránh cảm giác bồn chồn, thiếu yên tĩnh. Bù lại, vận khí tinh thần rất vững giúp bạn hưởng đời sống sung túc, êm ấm và ít sóng gió. Dòng họ của bạn có nền tảng khởi sắc, nhiều người gặp may mắn, làm ăn giàu có và giữ được danh vị đáng trọng. Phần mộ bậc bác nằm trên khu đất vuông vắn gần đình đài, bên dưới có tầng đất vàng."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH_THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH_THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.03"]
+    rule_ids: [8731, 8873, 15762, 8882, 15936, 15756, 21203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn nhìn chung yên ả và được đón nhận nguồn phúc lành khá trọn vẹn, ít sóng gió. Gia tộc có điều kiện kinh tế khá giả, vật chất dư dả nhưng số lượng thành viên trong họ lại khá thưa vắng. Dù không khí sum họp không quá đông đúc, nếp sống chung của gia đình vẫn giữ được sự ổn định và đủ đầy."
+  - id: "TV.PHUC_DUC.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.09", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.11", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.07", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.05", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.06"]
+    rule_ids: [15827, 21213, 15832, 15833, 15903, 15904, 4222, 8885, 15838, 19916]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn hay vướng cảm giác bận rộn, lao tâm tốn sức và khó gắn bó lâu dài với nếp cũ. Việc rời xa quê hương, cơ nghiệp gia đình từ sớm sẽ giúp bạn có đời sống êm ấm, tinh thần vững vàng và ít sóng gió. Trong dòng họ dễ có sự phân tán mỗi người một nơi. Riêng nhánh trưởng thường phải gánh nhiều vất vả, thiếu thốn để các nhánh khác làm ăn khá giả."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.10", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.07", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.03", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.05"]
+    rule_ids: [15735, 15931, 21245, 15719, 15720, 15721, 15722, 15723, 8752, 8753, 8754, 8755, 8756, 8876, 15718, 21171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn sáng sủa, mang lại cuộc sống êm ấm, sung sướng, vững vàng và ít sóng gió. Dòng họ có nhiều người giàu sang, giữ được vị thế danh giá và uy quyền truyền qua nhiều đời. Nhờ nền tảng vững chắc ấy, đời sống vật chất lẫn tinh thần của gia tộc luôn đủ đầy. Các thế hệ con cháu sau này cũng dễ nối tiếp nhau phát triển xứng tầm."
+  - id: "TV.PHUC_DUC.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAM_LANG.PHUC_DUC.09", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.05", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.06"]
+    rule_ids: [15789, 15790, 8880, 15794, 15938, 15784, 21195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nguồn phúc và sức khỏe của bạn dễ hao hụt nếu cứ bó hẹp cuộc sống ở quê nhà mà thiếu sự bứt phá. Bạn cần sớm rời quê lập nghiệp phương xa mới mong giữ được cuộc sống đủ đầy, yên ổn và bền sức lâu dài. Chỗ dựa gia tộc không mấy vững vàng khi họ hàng ngày càng sa sút và dễ có người hay đau yếu, mệt mỏi."
+  - id: "TV.PHUC_DUC.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.12", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.06", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.10", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 15821, 15822, 21207, 4315, 15816]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn vẫn được đón nhận phần phúc trong đời sống tinh thần nhưng nguồn phúc này khá nhẹ, không thật sự dày dặn. Cuộc sống vì thế dễ rơi vào cảnh được mặt này lại thiếu hụt mặt khác nếu bạn chỉ quanh quẩn một chỗ. Bạn cần sớm rời xa quê hương lập nghiệp mới mong đủ đầy, trong khi họ hàng cũng sống phân tán nhiều nơi."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_CO.PHUC_DUC.15", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.09", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.08", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.11", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.03"]
+    rule_ids: [8766, 8767, 8768, 15711, 15710, 2583, 4366, 8765, 8877, 15937, 15709]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có đời sống êm ấm, tinh thần vững vàng và ít sóng gió, càng về sau lại càng thanh nhàn, dễ chịu. Dù quãng đầu đời có phần vất vả, về sau bạn vẫn có tiền bạc dồi dào để an hưởng tuổi già. Họ hàng quanh bạn làm ăn khá giả và thịnh vượng, tạo nên chỗ dựa tinh thần tốt đẹp. Truyền thống gia đình và cội nguồn gia tộc từ sáu đời trước góp phần bồi đắp nền tảng tốt đẹp cho bạn."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_DONG_THAI_AM.PHUC_DUC.06", "TV.PHUC_DUC.THAI_AM_THIEN_DONG.GIA_DINH.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02"]
+    rule_ids: [15932, 21246, 15933, 15754, 15779, 2567, 2589, 4269, 8874, 15934]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nền phúc khí sẵn có của bạn suy giảm đôi chút, tinh thần dễ gặp sóng gió và thiếu sự an nhàn trọn vẹn. Trong gia đình đôi lúc hay nảy sinh bất hòa, hoặc tình cảm gắn bó với cha mẹ không được trọn vẹn từ sớm. Nếu chỉ bám trụ một chỗ, bạn khó mở mang được cơ nghiệp và thiếu điểm tựa. Khi chủ động rời xa quê hương, chịu khó xoay xở nhiều nơi, bạn vẫn lập nghiệp vững vàng."
+  - id: "TV.PHUC_DUC.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.10", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.06"]
+    rule_ids: [15806, 15807, 8883, 15815, 15940, 12275, 15805, 15918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có được đời sống êm ấm, tinh thần vững vàng và ít sóng gió, tâm trí luôn thanh nhàn và ít phải bận tâm lo âu. Nhờ nếp phúc lành của gia đình, bạn cũng tránh được nhiều rủi ro bất ngờ trong cuộc sống. Trong họ hàng có nhiều người thành đạt và giữ vị thế đáng trọng. Chính sự rạng rỡ ấy góp phần làm nề nếp gia tộc thêm bền chặt."
+  - id: "TV.PHUC_DUC.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.TU_VI.PHUC_DUC.07", "TV.PHUC_DUC.TU_VI.PHUC_DUC.09", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06"]
+    rule_ids: [8721, 15700, 19857, 21166, 5980, 8872, 15708]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sinh trưởng trong nếp nhà danh gia, phúc hậu nên đời sống tinh thần thường an lạc và hưởng đời sống êm ấm bền lâu. Nền tảng vững chắc ấy giúp bạn tránh được nhiều rủi ro lớn và giữ cho cuộc sống hanh thông mỗi ngày. Trong họ hàng gần xa có nhiều người danh giá, tạo thành chỗ dựa tinh thần đáng tự hào cho gia tộc."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.02", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC_THIEN_PHU.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC_THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03"]
+    rule_ids: [15763, 21190, 25976, 8745, 8748, 15742, 8875, 15744, 15935]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn mang nét điềm tĩnh, an nhiên và dễ đón nhận nguồn phúc ổn định dài lâu. Gia đình mang tinh thần hăng hái, mạnh mẽ, nổi bật những người có năng khiếu về kỷ luật, kỹ thuật hoặc vận hành. Dù số lượng thành viên trong họ hàng có phần ít người, các gia đình trong ngoài vẫn làm ăn khá giả, vững vàng."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH_THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02", "TV.PHUC_DUC.THAT_SAT_LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT_LIEM_TRINH.PHUC_DUC.02"]
+    rule_ids: [8734, 15761, 8884, 15826, 8873, 15762, 15816, 15824, 21210]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ trải qua nhiều áp lực, hay lo nghĩ và cần thận trọng trước những rủi ro bất ngờ. Để giữ sự bình an, tránh va chạm hay rắc rối pháp lý, bạn hợp sớm rời xa quê hương tự lập. Gia tộc kém phần vững chãi khi nhiều người trong họ hàng chật vật kinh tế hoặc sức khỏe suy yếu, khó bền."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG_THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG_THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.03"]
+    rule_ids: [15735, 15931, 21245, 15932, 21246, 2567, 2589, 4269, 8762, 15729, 8876, 8879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn đôi lúc dễ gặp trắc trở vì nền tảng phúc khí chưa thật sự dồi dào. Bạn hợp rời xa quê hương để tự lập, nhờ vậy cuộc sống sẽ bớt vướng bận và dễ ổn định hơn. Trong gia tộc, họ hàng phần nhiều làm ăn khá giả nhưng thường sống phân tán, ít quây quần gần gũi. Bù lại, bạn có điểm tựa tinh thần ấm áp từ gia đình bên ngoại và mẹ sống bình an, ít lo toan."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_CO.PHUC_DUC.15", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.10", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.11", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.04"]
+    rule_ids: [8766, 8767, 8768, 2584, 4366, 8765, 8877, 15937, 15709, 15717]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có được đời sống êm ấm, tinh thần vững vàng và ít sóng gió, tinh thần nhìn chung thanh nhàn và dễ chịu. Dù thời gian đầu có chút vất vả, càng về sau bạn càng cảm thấy nhẹ nhõm và an yên hơn. Dòng họ của bạn làm ăn sung túc, giàu sang và thịnh vượng, tạo nên điểm tựa vững vàng. Cội nguồn gia tộc gắn với phần mộ của tổ tiên từ sáu đời trước."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG_CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG_CU_MON.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03"]
+    rule_ids: [15795, 21198, 4171, 8741, 21183, 8874, 15934, 21247, 8881]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn dễ rơi vào cảnh lao lực, bất an và thường có nỗi buồn nhiều hơn niềm vui. Cuộc sống có phần chật vật, khó toại ý nên dễ vướng chuyện lời qua tiếng lại hoặc rắc rối giấy tờ. Trong họ hàng hay xảy ra tranh chấp, đòi hỏi bạn rời quê tự lập mới giữ được bình yên và bảo toàn sức khỏe."
+  - id: "TV.PHUC_DUC.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.11", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.08", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.09", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.05"]
+    rule_ids: [15808, 15809, 2926, 4440, 8883, 15815, 15940, 12275, 15805]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn nhìn chung êm ấm, an lạc và ít vướng bận lo âu nên tinh thần luôn vững vàng. Bạn giữ được nhịp sống ít sóng gió cùng mức tiền bạc đủ dùng, tuy không quá dư dả nhưng luôn ổn định. Gia tộc và họ hàng xung quanh cũng giữ ở mức bình thường, ôn hòa. Mối quan hệ giữa các thành viên nhìn chung bình lặng và ít biến động lớn."
+  - id: "TV.PHUC_DUC.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.01"]
+    rule_ids: [15763, 21190, 15766, 15767, 15768, 15769, 8878]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thiên về sự an tĩnh, biết tự bằng lòng và giữ cho tâm trí ổn định. Tuy nhiên, nguồn phúc sẵn có không quá dư dả nên bạn khó mở mang nhiều nếu chỉ ở yên chỗ cũ. Khi chọn rời quê lập nghiệp ở nơi khác, bạn sẽ dễ dàng có cuộc sống đủ dùng và yên ổn lâu dài."
+  - id: "TV.PHUC_DUC.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.03"]
+    rule_ids: [8882, 15936, 21203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thiên về sự ung dung, thư thái và dễ tìm thấy cảm giác an nhàn, nhẹ nhõm. Bạn biết giữ lòng bình yên trước nhịp sống xung quanh, nhờ vậy tránh được nhiều lo nghĩ không đáng có. Nền tảng tinh thần ổn định ấy mang lại cho bạn đời sống êm ấm, tinh thần vững vàng và ít sóng gió."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.TU_VI_PHA_QUAN.PHUC_DUC.02", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_PHA_QUAN.PHUC_DUC.03", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01"]
+    rule_ids: [8726, 15705, 15827, 21213, 19857, 21166, 5980, 21168, 8872, 15708, 8885]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ rơi vào trạng thái lao tâm khổ tứ, hay lo nghĩ và khó giữ sự yên ổn. Công việc ban đầu cũng có phần tốn sức, khiến tâm trí nhiều lúc cảm thấy bất an. Họ hàng thường sống phân tán mỗi người một nơi. Bạn cần rời xa quê hương lập nghiệp để từng bước gây dựng cuộc sống khá giả, êm ấm và ít sóng gió."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VU_KHUC.PHUC_DUC.06", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03"]
+    rule_ids: [21176, 8745, 8875, 15744, 15935, 8880, 15794, 15938]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thường an nhiên, tự tại và dễ đón nhận nguồn phúc nhẹ nhõm cho riêng mình. Nhờ tâm tính điềm đạm, bạn biết tự tạo sự bình yên nội tâm mà không phụ thuộc nhiều vào bên ngoài. Tuy vậy, trong gia tộc và họ hàng của bạn lại có phần ít người, ít có dịp sum vầy đông đúc."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.07", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.04", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02"]
+    rule_ids: [8728, 8729, 15755, 8873, 15762]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn nhìn chung vẫn có điểm tựa phúc lành, thậm chí từ lúc thiếu thốn lại nảy sinh điều may. Chính thái độ vững vàng giúp bạn giữ được sự bình an bên trong ngay cả khi hoàn cảnh còn nhiều thử thách. Tuy nhiên, trong gia tộc của bạn, số lượng người khá thưa vắng và điều kiện tài sản chung cũng ở mức khiêm tốn."
+  - id: "TV.PHUC_DUC.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.10", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.07", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.05", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.06"]
+    rule_ids: [15827, 21213, 15830, 15831, 4222, 8885, 15838, 19916]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tâm trí của bạn dễ rơi vào trạng thái lao tâm, vất vả và ít khi tìm được sự thư thái trọn vẹn. Vì phần phúc mỏng và dễ vướng rủi ro ngoài ý muốn, bạn cần chú ý giữ gìn sức khỏe. Họ hàng thường phân tán, kinh tế sa sút, nên việc rời quê hương lập nghiệp sẽ giúp bạn yên ổn hơn."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.08", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.09", "TV.PHUC_DUC.CU_MON_THAI_DUONG.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON_THAI_DUONG.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03"]
+    rule_ids: [15735, 15931, 21245, 15795, 21198, 8757, 8758, 8759, 8760, 8761, 15724, 15725, 15726, 15727, 15728, 15803, 6761, 8876, 8881]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ vướng nhiều lo âu, vất vả suy nghĩ và ít khi thấy thật sự vừa ý. Nguồn phúc sẵn có khá mỏng nên tinh thần hay gặp sóng gió, khó giữ được sự an ổn trọn vẹn. Bạn cần chú ý giữ gìn sức khỏe điều độ và sớm rời xa quê hương để tự lập. Trong gia tộc, họ hàng có phần sa sút, dễ xuất hiện người tính toán thiếu ngay thẳng hoặc gặp nhiều bất trắc."
+  - id: "TV.PHUC_DUC.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAM_LANG.PHUC_DUC.07", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.05", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.06"]
+    rule_ids: [15785, 15786, 8880, 15794, 15938, 15784, 21195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn vẫn có sự nâng đỡ nhẹ nhàng từ nền nếp tốt đẹp trong gia đình. Phần phúc khí này tuy không quá dày dặn nhưng vẫn giúp bạn giữ được đời sống êm ấm và ít sóng gió. Dù vậy, tâm trí bạn vẫn hay bận tâm, suy tính nhiều việc trong cuộc sống. Vì thế, bạn đôi lúc khó tránh khỏi cảm giác mệt mỏi và bất an bên trong."
+  - id: "TV.PHUC_DUC.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.11", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.06", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.10", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 15817, 15818, 21207, 4315, 15816]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có thể đón nhận phần phúc trọn vẹn trong đời sống tinh thần khi rời quê hương và cơ nghiệp cũ tự lập. Trong gia tộc có nhiều người thành danh ở môi trường kỷ luật, kỹ thuật hoặc vận hành và có uy tín vững vàng. Nếp nhà coi trọng sự kiên cường ấy cũng dễ được thế hệ con cái tiếp nối một cách tự nhiên và bền bỉ."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.05", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02"]
+    rule_ids: [15932, 21246, 2588, 8774, 2567, 2589, 4269, 8765, 8877, 15937]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn khá êm ấm, vững vàng và ít sóng gió, càng về sau càng thảnh thơi sau giai đoạn vất vả ban đầu. Trong dòng họ có người gây dựng được sự nghiệp lớn, sống giàu sang đáng trọng. Xét trong gia tộc, phụ nữ thường có phần khá giả và thuận lợi hơn nam giới. Cội nguồn gia đình gắn với phần mộ bà tổ đời thứ ba cùng tổ tiên sáu đời."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_DONG_THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.04"]
+    rule_ids: [8742, 15752, 21184, 8874, 15934, 21247, 8883, 15815, 15940, 12227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Tâm trạng của bạn thường hướng về sự thanh nhàn, nhẹ nhàng và ít bị cuốn vào những lo toan nặng nề. Nhờ nền tảng phúc khí dày dặn, bạn dễ có đời sống êm ấm, tinh thần vững vàng và ít sóng gió. Họ hàng quanh bạn có nhiều người giàu sang, đạt vị thế đáng kính. Gia tộc cũng thường đón nhận sự che chở bình an trong cuộc sống."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.06", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.03", "TV.PHUC_DUC.TU_VI_THIEN_PHU.PHUC_DUC.04"]
+    rule_ids: [15763, 21190, 6314, 19857, 21166, 5980, 8723, 15702, 15920, 21167]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn rất vững vàng, tĩnh tại và được hưởng nguồn phúc an yên. Nền tảng tốt đẹp ấy giúp cuộc sống của bạn dễ gặp điều thuận lợi, hanh thông và ít biến động lớn. Nhờ giữ tâm thế điềm đạm từ bên trong, bạn luôn cảm thấy vừa ý và thoải mái."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VU_KHUC_THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.02", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02"]
+    rule_ids: [8749, 15743, 25976, 8745, 8875, 15744, 15935, 8882, 15936]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thừa hưởng nền tảng tinh thần nhiều phúc lành, mang lại đời sống êm ấm, vững vàng và ít sóng gió. Nhờ vậy, cuộc sống của bạn thường gặp nhiều điều may mắn và suôn sẻ. Dù số người trong họ hàng không quá đông đúc, gia tộc lại có nhiều bậc giàu sang và giữ vị thế đáng kính. Không khí gia đình mang nét hăng hái, mạnh mẽ với những người giỏi kỷ luật hoặc kỹ thuật."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH_PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH_PHA_QUAN.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH_PHA_QUAN.PHUC_DUC.03"]
+    rule_ids: [15827, 21213, 8917, 8732, 21189, 8873, 15762, 8885, 15758]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn thường phải trải qua nhiều nhọc nhằn, đầu óc hay căng thẳng và khó giữ được sự tĩnh tại. Bạn thường ngược xuôi vất vả, phải tự mình bươn chải và tốn nhiều tâm sức mới đủ trang trải nhịp sống hằng ngày. Nếu đi xa quê hương lập nghiệp, tinh thần và sức khỏe của bạn sẽ ổn định hơn dù họ hàng dễ phân tán. Phần mộ dòng họ thường gắn với vùng đồi núi khô nóng hoặc nơi đất dễ bị xói lở."
+  - id: "TV.PHUC_DUC.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.07", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.03"]
+    rule_ids: [15932, 21246, 15772, 15773, 15774, 2567, 2589, 4269, 8879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thế giới nội tâm của bạn êm ả, dễ cảm thấy đủ đầy với đời sống êm ấm, tinh thần vững vàng và ít sóng gió. Gia tộc quanh bạn có nhiều người làm ăn giàu sang, kinh tế sung túc và đạt vị thế đáng nể. Bạn còn nhận được điểm tựa tinh thần ấm áp từ họ hàng bên ngoại. Đồng thời, người mẹ cũng sống bình an, khỏe mạnh và ít lo toan."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.08", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.09", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.04"]
+    rule_ids: [15735, 15931, 21245, 8757, 8758, 8759, 8760, 8761, 15724, 15725, 15726, 15727, 15728, 8876, 8883, 15815, 15940, 12275]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ gặp nhiều trắc trở khiến tâm trí ít khi được vừa ý, toại lòng. Nền tảng phúc khí có phần mỏng, tinh thần hay chịu nhiều sóng gió nếu không sớm thay đổi môi trường sống. Bạn hợp sớm rời xa quê hương tự lập và chú ý giữ gìn sức khỏe điều độ. Họ hàng quanh bạn cũng có phần sa sút, dễ xuất hiện người tính toán thiếu ngay thẳng hoặc gặp bất trắc."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON_THIEN_CO.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON_THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01"]
+    rule_ids: [15909, 21231, 15910, 21232, 15795, 21198, 2573, 2595, 4170, 8765, 8772, 15712, 8877]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thời trẻ bạn thường phải lo nghĩ nhiều, dễ lao tâm và có lúc cảm thấy bất an trong lòng. Tuy nhiên, nền tảng phúc phần của bạn lại khá tốt, giúp sự nghiệp vững vàng từ nửa đời sau. Khi vượt qua giai đoạn vất vả ban đầu, cuộc sống sẽ từng bước an vui và vừa ý hơn. Cội nguồn gia tộc gắn với mồ mả tổ tiên từ sáu đời trước."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.10", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.11", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.06"]
+    rule_ids: [8736, 15747, 8874, 15934, 21247, 12227, 15745, 21182]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Tâm trí bạn dễ rơi vào trạng thái bất an, phải suy nghĩ vất vả và thường thay đổi công việc lẫn định hướng. Vì khó an lòng với hiện tại, bạn ít thấy toại nguyện và cần quan tâm giữ gìn sức khỏe lâu dài. Việc rời xa quê hương lập nghiệp giúp bạn ổn định chuyện cơm áo, trong khi họ hàng cũng sống phân tán nhiều nơi."
+  - id: "TV.PHUC_DUC.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.01"]
+    rule_ids: [15763, 21190, 15766, 15767, 15768, 15769, 8878]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bên trong bạn có nhu cầu hướng tới sự tĩnh lặng và bình ổn trong đời sống tinh thần hằng ngày. Tuy vậy, nguồn phúc sẵn có không quá dồi dào nên bạn khó dựa hoàn toàn vào nền tảng cũ của gia đình. Nếu chủ động rời quê hương tự lập ở phương xa, bạn sẽ có cuộc sống đủ dùng và yên ổn lâu dài."
+  - id: "TV.PHUC_DUC.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.03"]
+    rule_ids: [8882, 15936, 21203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thiên về sự ung dung, an nhàn và ít phải bận tâm lo nghĩ quá nhiều. Bạn giữ được thái độ bình thản trước những biến động xung quanh nên tâm trí thường xuyên nhẹ nhàng, thư thái. Nhờ nền tảng ổn định ấy, bạn tận hưởng đời sống êm ấm, tinh thần vững vàng và ít sóng gió."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02"]
+    rule_ids: [19857, 21166, 5980, 8727, 15706, 8872, 15708, 8880, 15794]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn có nền tảng hướng về sự an lạc, nhưng thực tế lại dễ gặp chuyện chưa vừa ý. Phần phúc không thật dày nên bạn cần giữ gìn sức khỏe để duy trì sự bền bỉ lâu dài. Họ hàng dễ phân tán mỗi người một nơi, ngay cả người làm ăn khá giả cũng cần sớm chăm lo thể trạng."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.08", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC_THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC_THAT_SAT.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC_THAT_SAT.PHUC_DUC.03", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 25529, 8745, 8751, 15739, 21179, 8875, 15744]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ nặng nề bởi nhiều trắc trở và nỗi lo phiền, khiến tâm trạng khó yên ổn. Bạn hay phải suy nghĩ vất vả, dễ gặp chuyện bất ngờ nên cần giữ gìn sức khỏe và sống chừng mực. Trong họ hàng thường ít người qua lại, các thành viên cũng dễ phân tán hoặc gặp nhiều vất vả trong cuộc sống."
+  - id: "TV.PHUC_DUC.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.08", "TV.PHUC_DUC.CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.04", "TV.PHUC_DUC.CU_MON.PHUC_DUC.05"]
+    rule_ids: [15795, 21198, 15796, 15797, 4171, 8881, 15804, 15939]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tâm trạng của bạn thường bất an vì hay lao lực, khiến cuộc sống dễ gặp cảnh chật vật, khó được như ý. Bạn dễ vướng lời qua tiếng lại, tranh chấp giấy tờ và cần chú trọng chăm lo sức khỏe lâu dài. Việc sớm rời quê lập nghiệp xa giúp bạn bớt phiền muộn, bởi họ hàng dễ bất hòa hoặc nảy sinh tranh chấp."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH_THIEN_PHU.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH_THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_PHU_LIEM_TRINH.PHUC_DUC.01"]
+    rule_ids: [8730, 15757, 15763, 21190, 21188, 8873, 15762, 8878, 21192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường đón nhận cuộc sống sung sướng, an lạc với đời sống êm ấm, tinh thần vững vàng và ít sóng gió. Nhịp sống nội tâm của bạn giữ được sự nhàn hạ, tĩnh tại và ít khi phải lo toan vất vả. Trong dòng họ của bạn có nhiều người làm ăn giàu sang, vững vàng về kinh tế. Sự ổn định của gia tộc cũng góp phần giúp tâm trí bạn thêm phần nhẹ nhõm."
+  - id: "TV.PHUC_DUC.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.08", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.07", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.05", "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.06"]
+    rule_ids: [15827, 21213, 15828, 15829, 4222, 8885, 15838, 19916]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ phải suy tính nhiều, dồn tâm sức lo toan và ít giữ được sự thảnh thơi. Bạn chỉ hưởng được một phần phúc ấm sẵn có, nên việc rời xa quê hương lập nghiệp sẽ giúp tâm thế yên ổn hơn. Trong dòng họ, mọi người thường sống phân tán mỗi người một nơi, dù vẫn có người tạo dựng được vị thế đáng kính."
+  - id: "TV.PHUC_DUC.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.07", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.03"]
+    rule_ids: [15932, 21246, 15772, 15773, 15774, 2567, 2589, 4269, 8879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn rất ấm áp, mang lại cuộc sống êm ấm, tinh thần vững vàng và ít sóng gió. Trong dòng tộc có nhiều người giàu có, thành đạt và giữ được vị thế đáng trọng trong xã hội. Bạn còn có thêm điểm tựa tinh thần vững chắc từ họ hàng bên ngoại. Nhờ nếp phúc lành ấy, người mẹ cũng sống bình an, vui vầy và ít lo toan."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.08", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.09", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.03", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.05"]
+    rule_ids: [15735, 15931, 21245, 8757, 8758, 8759, 8760, 8761, 15724, 15725, 15726, 15727, 15728, 8876, 15718, 21171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ mang cảm giác hụt hẫng, khó được toại nguyện như mong muốn ban đầu. Nền phúc khí có phần mỏng, cuộc sống ít gặp may mắn trọn vẹn nên tinh thần hay gặp sóng gió. Bạn hợp sớm rời xa quê hương để tự lập và chú ý giữ gìn sức khỏe điều độ. Trong dòng họ có phần sa sút, dễ xuất hiện người tính toán thiếu ngay thẳng hoặc gặp chuyện bất trắc."
+  - id: "TV.PHUC_DUC.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAM_LANG.PHUC_DUC.08", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.05", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.06"]
+    rule_ids: [15787, 15788, 8880, 15794, 15938, 15784, 21195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Giai đoạn đầu đời bạn thường phải trải qua nhiều vất vả, lo âu nên tinh thần khó thật sự thảnh thơi. Tuy vậy, càng bước vào nửa đời sau bạn càng có cơ hội tận hưởng cuộc sống sung sướng, nhẹ lòng hơn. Trong dòng họ có nhiều người đi làm ăn xa và tự tay gây dựng được cơ nghiệp giàu có, vững vàng."
+  - id: "TV.PHUC_DUC.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.13", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.08", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.10", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 15819, 15820, 25529, 4315, 15816]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thường khó yên ổn, hay phải lo toan và chịu nhiều trắc trở bất ngờ. Vì phần phúc mỏng, bạn dễ gặp va chạm hoặc rắc rối pháp lý và cần chú ý giữ gìn sức khỏe. Việc sớm rời xa quê hương lập nghiệp sẽ giúp bạn giảm bớt rủi ro trong bối cảnh họ hàng cũng nhiều chật vật."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO_THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO_THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03"]
+    rule_ids: [8765, 8773, 15713, 8877, 15937, 8883, 15815, 15940]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn rất an nhàn, sung sướng với cuộc sống êm ấm, vững vàng và ít sóng gió. Bạn dễ đón nhận sự che chở bình an, giúp tâm trí luôn nhẹ nhõm và cuộc sống giàu sang, đủ đầy. Trong họ hàng tuy có phần ít người nhưng vẫn có những bậc thành đạt. Gia tộc nhiều người giữ được vị thế đáng kính và ổn định lâu dài."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.12", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.13", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.06"]
+    rule_ids: [8739, 8740, 15750, 15751, 8874, 15934, 21247, 12227, 15745, 21182]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù vốn có nền tảng hiền hòa hướng về sự an ổn, đời sống tinh thần thực tế của bạn lại dễ rơi vào cảnh vui ít buồn nhiều. Bạn ít gặp may mắn, dễ vướng lời qua tiếng lại hay tranh chấp giấy tờ nên rời quê xa gia đình sẽ giúp lòng nhẹ hơn. Trong họ hàng thường thiếu sự gắn kết, dễ phân tán và phát sinh mâu thuẫn, đồng thời bạn cần chú trọng giữ gìn sức khỏe lâu dài. Mộ phần tổ tiên ba đến bốn đời thường được đặt tại vùng đất trũng, xung quanh có nhiều nguồn nước."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02"]
+    rule_ids: [19857, 21166, 5980, 8724, 15703, 8872, 15708, 8882, 15936]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn rất hanh thông và an lạc, suốt đời dễ gặp điều vừa ý, ít vướng rủi ro. Bạn được hưởng đời sống êm ấm, tinh thần vững vàng và ít sóng gió theo năm tháng. Bà con trong dòng họ phần nhiều đều làm ăn giàu sang, có vị thế tốt. Điều này tạo nên nền tảng cuộc sống ổn định và sung túc cho bạn."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VU_KHUC.PHUC_DUC.05", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.06", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.04"]
+    rule_ids: [15737, 21176, 8745, 8875, 15744, 15935, 15736]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn giữ được nét an nhiên, ổn định và ít bị xáo trộn bởi ngoại cảnh xung quanh. Bạn đón nhận cuộc sống êm ấm, tinh thần vững vàng và ít sóng gió, càng về sau càng thêm tốt đẹp. Trong dòng họ tuy số người không đông đúc nhưng lại có người làm ăn giàu có. Gia tộc cũng có bậc thành đạt trong các môi trường kỷ luật hoặc kỹ thuật."
+  - id: "TV.PHUC_DUC.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.04", "TV.PHUC_DUC.CU_MON.PHUC_DUC.05"]
+    rule_ids: [15795, 21198, 8881, 15804, 15939]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn dễ rơi vào trạng thái bất an, tâm trí ít khi được thư giãn trọn vẹn. Bạn thường phải lao tâm và dồn nhiều công sức cho lo toan thường nhật, khiến tinh thần dễ mệt mỏi. Về âm phần, mộ bác, ông bác hoặc bậc chú tổ thường nằm ở khu đất vuông vắn. Khu đất ấy ở gần đình sở, đền đài hay thành cổ, bên dưới có lớp đất màu vàng."
+  - id: "TV.PHUC_DUC.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.LIEM_TRINH_THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.05", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.06"]
+    rule_ids: [8733, 15760, 8873, 15762, 8880, 15794, 15938, 15784, 21195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ gặp nhiều trở ngại, hay vướng vào những rủi ro ngoài ý muốn làm tâm trạng bất an. Vì sức khỏe dễ bị ảnh hưởng bởi áp lực, bạn cần chăm lo thể trạng và sớm rời quê tìm sự yên ổn. Họ hàng có nhiều người thiếu thốn, phải lập nghiệp xa quê và cần cẩn trọng trước rắc rối pháp lý."
+  - id: "TV.PHUC_DUC.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.07", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.03"]
+    rule_ids: [15932, 21246, 15772, 15773, 15774, 2567, 2589, 4269, 8879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn rất an hòa, mang lại cuộc sống êm ấm, tinh thần vững vàng và ít sóng gió. Trong dòng họ có nhiều người làm ăn giàu sang, thành đạt và tạo dựng được tiếng tăm vững vàng. Bạn còn nhận được sự che chở ấm áp từ gia đình bên ngoại. Nhờ vậy, người mẹ cũng sống bình an, khỏe mạnh và ít lo toan."
+  - id: "TV.PHUC_DUC.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.08", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.09", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.03", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.05"]
+    rule_ids: [15735, 15931, 21245, 8757, 8758, 8759, 8760, 8761, 15724, 15725, 15726, 15727, 15728, 8876, 15718, 21171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ chịu cảm giác thiếu hụt, ít toại lòng và khó ổn định nếu ở mãi quê cũ. Vì nguồn phúc khí mỏng và tinh thần dễ gặp sóng gió, bạn hợp sớm rời quê hương để tự lập. Trong cuộc sống, bạn cũng cần chú ý giữ gìn sức khỏe đều đặn và tránh lao lực quá mức. Phía họ hàng có phần sa sút, dễ xuất hiện người tính toán thiếu ngay thẳng hoặc gặp chuyện bất trắc."
+  - id: "TV.PHUC_DUC.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_CO.PHUC_DUC.16", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.12", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.13", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.04"]
+    rule_ids: [8769, 8770, 8771, 2605, 4365, 8765, 8877, 15937, 15709, 15717]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Điểm tựa tinh thần từ gia tộc của bạn gắn với mồ mả tổ tiên từ sáu đời trước. Trong họ hàng, bà con thường sống ly tán nhiều nơi, ít có dịp sum vầy hay nâng đỡ gần gũi nhau. Nửa đầu cuộc đời bạn dễ trải qua nhiều vất vả, phần phúc ban đầu mỏng nên tâm trí ít khi thảnh thơi. Càng về giai đoạn sau, cuộc sống tinh thần của bạn sẽ ổn định và nhẹ nhàng hơn."
+  - id: "TV.PHUC_DUC.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.14", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.06"]
+    rule_ids: [8737, 8738, 15749, 8874, 15934, 21247, 12227, 15745, 21182]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nội tâm bạn thường hướng về sự sung sướng, dễ tìm thấy cảm giác thư thái và đời sống tinh thần khá nhàn nhã. Tuy nhiên, nếu sống quá buông thả hoặc chỉ ở yên một chỗ, bạn dễ gặp sóng gió và hao tổn sức bền. Phía họ hàng cũng hay phân tán nhiều nơi, nếp sống của một số người trẻ có phần phóng khoáng quá mức. Bạn hợp với việc đi xa hoặc thay đổi môi trường sống để giữ đời sống êm ấm và vững vàng hơn."
+  - id: "TV.PHUC_DUC.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.12", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.09", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.06"]
+    rule_ids: [15810, 15811, 4440, 8883, 15815, 15940, 12275, 15805, 15918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Từ sớm bạn dễ phải rời quê, thay đổi hướng mưu sinh và tự lập nhiều hơn vì cảm thấy điểm tựa gia đình khá mỏng. Cuộc sống có lúc phát sinh biến động bất ngờ khiến bạn phải xoay xở liên tục để giữ sự ổn định. Họ hàng thường sống phân tán, ít gắn kết, nếp sinh hoạt của một số người trẻ dễ phóng khoáng hoặc trắc trở gia đạo. Dù trải qua nhiều đổi thay, tâm thế của bạn vẫn hướng tới sự thanh nhàn, an lạc khi biết giữ nếp sống chừng mực."
+  - id: "TV.PHUC_DUC.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.01"]
+    rule_ids: [15763, 21190, 8776, 8777, 15765, 15764, 8878]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn thiên về sự an tĩnh, biết tận hưởng niềm vui bình dị và đón nhận nhiều điều lành. Nhờ nền tảng vững chắc ấy, bạn có đời sống êm ấm, tinh thần vững vàng và ít sóng gió. Dòng họ của bạn thường đông người, gắn bó và làm ăn khá giả. Không khí gia tộc sung túc giúp bạn luôn cảm thấy yên tâm về điểm tựa phía sau."
+  - id: "TV.PHUC_DUC.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_TUONG.PHUC_DUC.03"]
+    rule_ids: [8882, 15936, 21203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nền phúc của bạn gắn với truyền thống gia đình vững vàng từ năm đời trước, tạo điểm tựa tốt đẹp. Đời sống tinh thần của bạn thiên về sự an nhàn, dễ sống thong dong và giữ tâm thế bình yên. Nhờ sự điều độ và thư thái trong tâm trí, bạn có được đời sống êm ấm, tinh thần vững vàng và ít sóng gió."
+  - id: "TV.PHUC_DUC.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAT_SAT.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAT_SAT.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06", "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.02"]
+    rule_ids: [8884, 15826, 19857, 21166, 5980, 8725, 15704, 8872, 15708, 15816]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn hướng đến sự an lạc, tự chủ và có nền tảng vững vàng để giữ sự hanh thông. Tuy nhiên, bạn hợp rời xa quê hương để tự lập, trải nghiệm nhiều nơi mới có đời sống êm ấm và ít sóng gió. Trong họ hàng cũng có nhiều người lập nghiệp xa quê và sống khá giả. Họ thường thành công nổi bật trong các môi trường kỷ luật hoặc kỹ thuật."
+  - id: "TV.PHUC_DUC.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.04", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.07", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC_PHA_QUAN.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC_PHA_QUAN.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03"]
+    rule_ids: [15827, 21213, 21177, 8745, 8750, 15738, 8875, 15744, 15935]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nội tâm của bạn thường hay lo phiền, dễ phải lao tâm bỏ sức nhiều cho những việc phải nghĩ ngợi. Trong cuộc sống, bạn cũng dễ gặp cảnh phân ly, ít có được sự đông đúc và sum vầy bên gia đình. Trong dòng họ của bạn số lượng người khá thưa vắng và dễ sống xa cách nhau."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_DONG_THAI_AM.PHUC_DUC.06", "TV.PHUC_DUC.THAI_AM_THIEN_DONG.GIA_DINH.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 15932, 21246, 15933, 15754, 15779, 2567, 2589, 4269]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ chịu nhiều biến động, cần sự chủ động điều chỉnh để tìm lại cân bằng. Chỗ dựa tâm lý gắn nhiều với phía mẹ hoặc các bậc bà, song nền phúc chung của gia đình có phần suy giảm. Gia đình đôi lúc thiếu hòa khí hoặc sớm xa cách cha mẹ, khiến bạn phải sớm tự lập. Việc rời quê lập nghiệp ở nơi xa giúp bạn có đời sống ổn định hơn, dù tinh thần vẫn cần rèn luyện vững vàng trước sóng gió."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG_THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG_THAI_AM.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 15735, 15931, 21245, 15932, 21246, 2567, 2589, 4269, 8762, 15729]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn gắn nhiều với cội nguồn gia tiên ba đời và sự nâng đỡ từ phía mẹ hoặc bên nhà bạn đời. Tuy họ hàng làm ăn khá giả, bà con trong tộc lại thường sống phân tán nhiều nơi và ít quây quần gần gũi. Cuộc sống đôi khi gặp trở ngại khiến tâm trí bạn dễ bận lòng và lo nghĩ. Bạn hợp rời xa quê hương để tự lập, từ đó xây dựng được tinh thần vững vàng và cuộc sống ổn định hơn."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG_CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG_CU_MON.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 15795, 21198, 4171, 8741, 21183, 8874, 15934]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nội tâm của bạn dễ rơi vào trạng thái bất an, hay suy nghĩ vất vả và cảm thấy nỗi buồn nhiều hơn niềm vui. Trong gia tộc, họ hàng thường sống phân tán hoặc nảy sinh tranh chấp, khiến bạn khó tìm được sự yên tĩnh nơi quê cũ. Bạn cũng cần thận trọng trong giao tiếp và giấy tờ để tránh lời qua tiếng lại. Sớm rời xa quê hương lập nghiệp sẽ giúp bạn giảm bớt sóng gió và có đời sống êm ấm hơn."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.06", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01"]
+    rule_ids: [8862, 8939, 21176, 8745, 8875, 15744, 15935, 8880]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn với nhịp sinh hoạt vật chất cùng cách bạn cân bằng lo toan thường ngày. Chỗ dựa tinh thần của bạn gắn với dấu ấn tổ tiên năm đến bảy đời qua những khu đất cao ráo hoặc rậm cây cỏ. Dù số lượng người trong họ hàng không quá đông đúc, sự gắn kết ít ỏi ấy vẫn giữ được nét ổn định riêng. Đời sống nội tâm của bạn thiên về sự an nhiên, dễ tìm thấy cảm giác tự tại và hưởng trọn niềm vui tinh thần."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON_THAI_DUONG.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON_THAI_DUONG.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.08", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.09"]
+    rule_ids: [8862, 8939, 15735, 15931, 21245, 15795, 21198, 15803, 6761, 8757, 8758, 8759, 8760, 8761, 15724, 15725, 15726, 15727, 15728]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Tâm trí của bạn dễ mệt mỏi, bất an và thường phải suy nghĩ vất vả trong cuộc sống hằng ngày. Vì nền phúc ban đầu khá mỏng nên tinh thần hay gặp sóng gió và ít có được sự yên ổn trọn vẹn. Trong gia tộc, họ hàng có phần sa sút, sống phân tán nhiều nơi hoặc dễ gặp chuyện bất trắc về sức khỏe. Bạn hợp sớm rời xa quê hương tự lập để giảm bớt trắc trở và giữ gìn tinh thần vững vàng."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.05", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01"]
+    rule_ids: [8862, 8939, 15932, 21246, 2588, 8774, 2567, 2589, 4269, 8765]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn khá êm ấm, mang lại tâm thế vững vàng và cuộc sống ít sóng gió. Nền phúc gia đình gắn với cội nguồn các bậc bà và nhận được sự che chở ấm áp từ phía mẹ hoặc gia đình bạn đời. Dù dòng họ không quá đông người, trong gia tộc vẫn có người làm nên sự nghiệp lớn. Riêng phụ nữ trong họ thường có phần khá giả và thuận lợi hơn nam giới."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_DONG_THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 8742, 15752, 21184, 8874, 15934, 21247, 8883, 15815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn luôn hướng về sự thanh nhàn, nhẹ nhàng và ít phải lo toan nặng nề. Nhờ nền phúc lành ổn định, bạn có được cuộc sống êm ấm, tinh thần vững vàng và ít sóng gió theo năm tháng. Trong dòng họ có nhiều người thành đạt, sống giàu sang và giữ vị thế đáng kính. Sự vững vàng của gia tộc mang lại cho bạn cảm giác được che chở và nâng đỡ sâu sắc."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.08", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.09", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 15735, 15931, 21245, 8757, 8758, 8759, 8760, 8761, 15724, 15725, 15726, 15727, 15728, 8876, 8883, 15815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn dễ gặp nhiều trắc trở khiến tâm trí ít khi được vừa ý, toại lòng. Vì nền phúc khá mỏng, bạn dễ cảm thấy thiếu điểm tựa vững vàng và hay vướng nhiều sóng gió nếu ở mãi quê cũ. Họ hàng có phần sa sút, sống phân tán, dễ có người tính toán thiếu ngay thẳng hoặc gặp chuyện bất trắc. Bạn hợp sớm rời xa quê hương tự lập và chú ý giữ gìn sức khỏe điều độ."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.CU_MON_THIEN_CO.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON_THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.01"]
+    rule_ids: [8862, 8939, 15909, 21231, 15910, 21232, 15795, 21198, 2573, 2595, 4170, 8765, 8772]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn liền với nhịp sinh hoạt vật chất cùng cách tự cân bằng lo toan hằng ngày. Trong tâm bạn hay lo nghĩ, dễ mệt nhọc vì lắm chuyện phải bận lòng, nên thời trẻ ít khi thấy thật sự toại nguyện. Tuy vậy, nền phúc vẫn khá dày, càng về nửa đời sau và tuổi già bạn càng gặp nhiều may mắn, an vui hơn. Họ hàng tuy hiếm người nhưng nhiều bậc khá giả và có danh giá."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI_THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06"]
+    rule_ids: [8862, 8939, 5980, 19857, 21166, 8727, 15706, 8872, 15708]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn liền với nhịp sinh hoạt vật chất cùng cách tự cân bằng lo toan hằng ngày. Dù trong lòng luôn hướng tới sự an nhàn, thực tế bạn ít gặp may mắn và hiếm khi thấy mọi việc vừa ý mình. Phúc khí mỏng nên cuộc sống có nhiều trắc trở, bạn cần chú ý giữ gìn sức khỏe lâu dài. Họ hàng dễ ly tán mỗi người một nơi, người có điều kiện kinh tế trong gia tộc cũng khó giữ thể trạng bền bỉ."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO_THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO_THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01"]
+    rule_ids: [8862, 8939, 8765, 8773, 15713, 8877, 15937, 8883]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn rất an nhàn, sung sướng với cuộc sống êm ấm, vững vàng và ít sóng gió. Bạn dễ có được sự đủ đầy cả về vật chất lẫn tâm lý bình yên trong suốt chặng đường dài. Trong họ hàng tuy số người không đông đúc nhưng lại có những bậc giàu sang, danh giá. Gia tộc cũng có duyên gặp nhiều may mắn, như được tổ tiên âm thầm che chở và nâng đỡ."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.LIEM_TRINH_THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03"]
+    rule_ids: [8862, 8939, 8733, 15760, 8873, 15762, 8880, 15794, 15938]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn liền với nhịp sinh hoạt vật chất cùng cách tự cân bằng lo toan hằng ngày. Nội tâm bạn dễ bất an và vướng rủi ro từ những lựa chọn vội vàng, cần thận trọng giấy tờ cùng việc giữ gìn sức khỏe. Trong họ hàng nhiều người còn chật vật kinh tế, cuộc sống thiếu ổn định hoặc phải đi xa quê hương làm ăn sinh sống. Nếu chủ động rời xa cơ ngơi của gia đình để tự lập từ sớm, bạn sẽ giảm được nhiều phiền muộn trong đời sống."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THIEN_DONG_THAI_AM.PHUC_DUC.05", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 15932, 21246, 15753, 2567, 2589, 4269, 8874, 15934]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn rất thư thái, mang lại cuộc sống êm ấm, tinh thần vững vàng và ít sóng gió. Họ hàng tộc thuộc có nhiều người làm nên danh giá, giàu sang, tạo nền tảng sung túc cho con cháu nhiều đời sau. Bạn còn nhận được sự che chở ấm áp từ phía họ ngoại hoặc gia đình bên bạn đời. Nhờ nếp phúc lành ấy, người mẹ cũng sống bình an và ít lo toan."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG_THAI_AM.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG_THAI_AM.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 15735, 15931, 21245, 15932, 21246, 2567, 2589, 4269, 8762, 15729]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn được nâng đỡ phần nào nhờ tình cảm ấm áp từ phía họ ngoại hoặc gia đình bạn đời. Tuy vậy, nền phúc chung vẫn không quá dồi dào, dễ khiến bạn gặp nhiều trở ngại và bận lòng trên đường đời. Trong gia tộc, họ hàng phần nhiều làm ăn khá giả nhưng thường sống phân tán mỗi người một nơi. Bạn hợp đi lập nghiệp ở thật xa quê hương để có tinh thần vững vàng và cuộc sống ổn định hơn."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG_CU_MON.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG_CU_MON.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 15795, 21198, 4171, 8741, 21183, 8874, 15934]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn liền với nhịp sinh hoạt vật chất cùng cách tự cân bằng lo toan hằng ngày. Trong lòng bạn thường nhiều nỗi buồn hơn niềm vui, tâm trí hay bất an vì lao lực và ít thấy toại nguyện. Cuộc sống dễ chật vật, vướng lời qua tiếng lại hay rắc rối giấy tờ, cần giữ hòa khí và chăm lo sức khỏe. Họ hàng dễ ly tán, tranh chấp lẫn nhau, nên việc sống xa gia đình sẽ giúp bạn dễ yên ổn hơn."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.06", "TV.PHUC_DUC.VU_KHUC.GIA_DINH.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.01", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.02", "TV.PHUC_DUC.VU_KHUC.PHUC_DUC.03", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01"]
+    rule_ids: [8862, 8939, 21176, 8745, 8875, 15744, 15935, 8880]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn với nhịp sinh hoạt vật chất cùng cách tự cân bằng lo toan. Bạn thường giữ được tâm thế an nhiên, dễ tìm thấy sự thảnh thơi và tận hưởng phần phúc của riêng mình. Tuy vậy, xét về mặt dòng tộc thì số lượng thành viên trong họ hàng lại có phần thưa vắng, ít người qua lại."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.CU_MON_THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.CU_MON_THAI_DUONG.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.07", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01"]
+    rule_ids: [8862, 8939, 15735, 15931, 21245, 15795, 21198, 15802, 6761, 8752, 8753, 8754, 8755, 8756, 8876]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù đôi lúc bạn vẫn phải lao lực suy nghĩ và có chút bất an trong tâm, cuộc đời nhìn chung rất sung sướng, đủ đầy. Bạn có nền tảng tinh thần vững vàng, hưởng đời sống êm ấm và ít sóng gió. Nhiều thế hệ trong gia đình đều giữ được sự hanh thông và rạng rỡ. Họ hàng xung quanh thường giàu có, danh giá và có uy quyền kế tiếp nhau qua nhiều đời."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.04", "TV.PHUC_DUC.THAI_AM.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.14", "TV.PHUC_DUC.THIEN_CO_THAI_AM.PHUC_DUC.07"]
+    rule_ids: [8862, 8939, 15932, 21246, 15933, 2566, 8775, 4368, 15716]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn liền với nhịp sinh hoạt vật chất cùng cách tự cân bằng lo toan hằng ngày. Nguồn phúc sẵn có không dồi dào nên bạn ít gặp may mắn, nhiều mong muốn trong đời thường khó được toại lòng. Thuở nhỏ bạn dễ phải sống xa nhà hoặc nương nhờ họ hàng, ít có sự gắn bó quây quần trọn vẹn bên gia đình. Họ hàng nhìn chung bình thường, riêng phụ nữ trong họ dễ gặp trắc trở về duyên nợ, con cái hoặc sống đơn chiếc."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_DONG_THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.03", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 8742, 15752, 21184, 8874, 15934, 21247, 8883, 15815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống nội tâm của bạn thường thanh nhàn, an vui và ít khi phải vướng bận lo toan nặng nề. Nền phúc lành dày dặn giúp bạn có cuộc sống êm ấm, tinh thần vững vàng và ít sóng gió. Trong dòng họ có nhiều người giàu sang, danh giá, thường đón nhận sự che chở bình an. Truyền thống gia đình từ ba đến bốn đời trước tạo nên nền tảng cội nguồn vững chắc cho gia tộc."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.02", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.07", "TV.PHUC_DUC.THIEN_LUONG_THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.02"]
+    rule_ids: [8862, 8939, 15735, 15931, 21245, 8752, 8753, 8754, 8755, 8756, 12276, 8876, 8883, 15815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có nền tảng tinh thần tốt đẹp, dễ hưởng cuộc sống sung sướng, êm ấm và ít sóng gió. Họ hàng trong gia tộc có nhiều người giàu sang, danh giá và giữ được uy quyền truyền nối nhiều thế hệ. Nhờ nếp nhà gắn kết và hòa thuận, các thành viên trong họ cũng sống bình an, khỏe mạnh và ít lo toan. Phúc ấm gia tiên từ ba đến bốn đời trước tạo chỗ dựa vững chắc cho bạn."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.CU_MON_THIEN_CO.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON.PHUC_DUC.06", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.03", "TV.PHUC_DUC.CU_MON_THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO_CU_MON.PHUC_DUC.01"]
+    rule_ids: [8862, 8939, 15909, 21231, 15910, 21232, 15795, 21198, 2573, 2595, 4170, 8765, 8772]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn liền với nhịp sinh hoạt vật chất cùng cách tự cân bằng lo toan hằng ngày. Thời trẻ bạn thường hay phải lao tâm, lo nghĩ nhiều nên tâm trí dễ bất an và chưa thật sự được như ý nguyện. Dù vậy, từ nửa đời sau trở đi sự nghiệp mới thành tựu, tuổi già hay gặp may mắn và hưởng phúc lâu dài. Họ hàng tuy hiếm người nhưng phần lớn đều khá giả và có danh giá."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI_THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.TU_VI_THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.TU_VI.PHUC_DUC.05", "TV.PHUC_DUC.TU_VI.PHUC_DUC.06"]
+    rule_ids: [8862, 8939, 5980, 19857, 21166, 8727, 15706, 8872, 15708]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn liền với nhịp sinh hoạt vật chất cùng cách tự cân bằng lo toan hằng ngày. Dù trong lòng luôn hướng tới sự an lạc, bạn thường cảm thấy phúc phần mỏng manh và khó trọn vẹn ý nguyện. Cuộc sống có nhiều vất vả, nên bạn cần chú ý giữ gìn sức khỏe từ sớm. Trong họ hàng dễ mỗi người một ngả, những người khá giả trong gia tộc cũng thường khó giữ sức khỏe dài lâu."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.THIEN_CO.GIA_DINH.01", "TV.PHUC_DUC.THIEN_CO_THIEN_LUONG.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO_THIEN_LUONG.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.01", "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.02", "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.01"]
+    rule_ids: [8862, 8939, 8765, 8773, 15713, 8877, 15937, 8883]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có đời sống tinh thần an nhàn, sung sướng với cuộc sống êm ấm, vững vàng và ít sóng gió. Tuy trong dòng họ có nét ít người, gia tộc vẫn có những bậc giàu sang, danh giá và đạt vị thế cao. Bạn cũng dễ gặp may mắn và cảm nhận được sự nâng đỡ tinh thần từ nếp gia đình. Nguồn phúc dày từ gia tiên nhiều đời tạo nên điểm tựa bình an cho bạn."
+  - id: "TV.PHUC_DUC.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.01", "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.05", "TV.PHUC_DUC.LIEM_TRINH_THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.01", "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.01", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.02", "TV.PHUC_DUC.THAM_LANG.PHUC_DUC.03"]
+    rule_ids: [8862, 8939, 8733, 15760, 8873, 15762, 8880, 15794, 15938]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và cảm giác bình yên của bạn thường gắn liền với nhịp sinh hoạt vật chất cùng cách tự cân bằng lo toan hằng ngày. Tâm lý bạn dễ bất an và vướng rủi ro từ quyết định vội vàng, nên cần thận trọng chuyện giấy tờ cùng sức khỏe. Trong họ hàng có nhiều người chật vật kinh tế, cuộc sống thiếu ổn định hoặc phải đi xa làm ăn khắp nơi. Việc chủ động rời xa gia đình, cơ ngơi của gia đình để tự lập sẽ giúp bạn giảm bớt bất lợi và nhẹ lòng hơn."

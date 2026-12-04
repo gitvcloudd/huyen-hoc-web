@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Tài Bạch (WP6, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.TAI_BACH.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.15", "TV.TAI_BACH.CU_MON.TIEN_BAC.09", "TV.TAI_BACH.CU_MON.TIEN_BAC.17", "TV.TAI_BACH.CU_MON.TIEN_BAC.14", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06"]
+    rule_ids: [5807, 3031, 25810, 25811, 4175, 9479, 18327, 21039, 19561]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có khả năng tự tay gây dựng tài chính từ con số không và đạt được mức sống khá giả. Nguồn thu đôi khi có những khoản bất ngờ nhờ sự tính toán sắc sảo và khả năng cạnh tranh tốt. Tuy vậy, cách kiếm tiền dễ giằng co giữa lối làm ăn lương thiện với việc đầu cơ hay mánh khóe. Giữ sự ngay thẳng và cân đối cùng nền tảng công việc ổn định sẽ giúp bạn không phải lo thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.LIEM_TRINH_THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_TUONG_LIEM_TRINH.CONG_VIEC.01", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [9490, 18400, 21021, 18329, 21048, 18313, 9479, 25818, 21051, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nền tảng tiền bạc của bạn rất sung túc, vừa dễ làm giàu lớn vừa biết giữ thành quả bền vững. Việc buôn bán, thương mại hoặc làm ăn ở những nơi đông người rất thuận lợi để bạn mở rộng nguồn thu. Bạn kiếm tiền theo hướng trung thực, ngay thẳng nên tài chính ổn định, đủ đầy và ít phải lo cảnh thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.09", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.10", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.11", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.12", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.08", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.06"]
+    rule_ids: [5815, 18337, 18338, 21053, 21054, 25829, 25830, 4218, 9479, 18412, 19911]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên với những bước đi kinh doanh táo bạo, giúp việc kiếm tiền nhanh nhạy và dễ tạo bứt phá. Nhờ nhạy bén với thời cơ, bạn có lúc thu về khoản lợi nhuận lớn và tích lũy được nhiều giá trị. Tuy nhiên, dòng tiền cũng rất dễ bị hao hụt nhanh nếu không kiểm soát chặt chẽ ngay khi vừa thu vào."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.07"]
+    rule_ids: [18303, 21001]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện kiếm tiền của bạn thường nhiều vất vả, đòi hỏi bỏ ra lắm công sức mới có được thành quả. Đồng tiền đến tay không dễ dàng, dễ tạo cảm giác nặng gánh khi lo liệu cuộc sống hằng ngày. Nhìn chung, quá trình tích lũy đòi hỏi sự bền bỉ dài lâu vì tiền bạc khó dư dả nhanh chóng."
+  - id: "TV.TAI_BACH.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18325, 21036, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng tài chính tự lực của bạn thường khá eo hẹp, dễ rơi vào cảnh chật vật và khó tự mình gây dựng sự dư dả. Tuy nhiên, bạn lại thường có duyên nhận được sự hỗ trợ tiền bạc từ người khác giới hoặc những khoản thu riêng tư bên ngoài. Chính sự bù đắp bất ngờ từ các mối quan hệ và nguồn quỹ kín đáo này giúp tình hình chi tiêu của bạn bớt phần thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAT_SAT.TIEN_BAC.03", "TV.TAI_BACH.THAT_SAT.TIEN_BAC.04", "TV.TAI_BACH.THAT_SAT.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [5814, 18333, 18334, 18335, 18336, 4311, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có khả năng kiếm tiền rất nhanh nhạy, biết chớp thời cơ để tạo ra những khoản lợi nhuận lớn. Nguồn thu của bạn thường mang tính đột phá, dễ xuất hiện những khoản tiền bất ngờ ngoài dự tính thông thường. Dù vậy, dòng tiền vẫn hay lên xuống thất thường nên khi có nền tảng công việc ổn định, bạn mới bớt lo thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.05"]
+    rule_ids: [18300, 20995, 9479, 21641, 25813]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tiền bạc của bạn gắn liền với sự suy tính liên tục và tốn nhiều công sức hơn người khác. Bạn tự đi lên từ hai bàn tay trắng, kiếm tiền bằng chính khả năng và nỗ lực bản thân tạo ra. Thành quả tích lũy không đến sớm mà thường phải tới giai đoạn về sau mới rõ nét và vững vàng. Khi công việc và tinh thần đều ổn định, bạn vẫn có đủ nền tảng để không rơi vào cảnh thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.05", "TV.TAI_BACH.THIEN_DONG_THAI_AM.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG_THAI_AM.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THAI_AM_THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [18320, 9495, 9479, 18308, 18393, 21012, 21032, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phương diện tiền bạc của bạn rất thuận lợi, hướng tới cuộc sống sung túc và nguồn thu ổn định suốt đời. Bạn thường bắt đầu từ hai bàn tay trắng, tự mình gây dựng nền tảng mà không dựa vào sẵn có. Nhịp tích lũy ban đầu có phần chậm rãi và phát đạt hơi muộn, nhưng càng về sau tài sản càng nhiều."
+  - id: "TV.TAI_BACH.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.06", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [5813, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn kiếm tiền bằng con đường lương thiện và minh bạch, giữ nguyên tắc rõ ràng trong chuyện tài chính. Nhờ biết tính toán kỹ lưỡng và hoạch định hợp lý, bạn dễ tạo ra nguồn thu lớn và đạt mức sống giàu có. Cách làm ăn ngay thẳng giúp tài sản tích lũy vững vàng, không phải lo cảnh thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.TIEN_BAC.06", "TV.TAI_BACH.TU_VI.TIEN_BAC.08", "TV.TAI_BACH.TU_VI.DI_XA.01"]
+    rule_ids: [18297, 20989, 5801, 9482, 5980]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tình hình tiền bạc của bạn nhìn chung đầy đủ và sung túc, giúp đời sống vật chất có chỗ dựa vững vàng. Bạn tạo dựng sự khá giả qua con đường làm ăn chân chính, ngay thẳng và coi trọng chuẩn mực. Dù mức độ giàu có mang nét kín đáo, không quá phô trương ồn ào, nền tảng tài chính vẫn rất hanh thông."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THIEN_PHU.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.THIEN_PHU_VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.THIEN_PHU_VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.04"]
+    rule_ids: [9506, 18386, 19766, 21005, 1049, 25836, 9479, 12217, 19279, 25809]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên lớn với chuyện tiền bạc, dễ đạt cuộc sống giàu có và sung túc suốt đời. Công việc liên quan đến tài chính, ngân quỹ hoặc quản lý nguồn lực rất hợp để bạn phát triển lâu dài. Không chỉ giỏi kiếm tiền, bạn còn biết giữ gìn thành quả bền vững để tạo nền tảng cho nhiều thế hệ sau."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAT_SAT.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.LIEM_TRINH_THAT_SAT.TIEN_BAC.01", "TV.TAI_BACH.LIEM_TRINH_THAT_SAT.TIEN_BAC.02", "TV.TAI_BACH.LIEM_TRINH_THAT_SAT.TIEN_BAC.03", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [25819, 9479, 9492, 18401, 21020, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn rất giỏi xoay xở, dễ kiếm tiền nhanh trong môi trường cạnh tranh sôi động hoặc hoàn cảnh nhiều biến động. Việc buôn bán tại những nơi phố thị đông đúc, náo nhiệt giúp nguồn thu của bạn phát triển rõ rệt. Tuy nhiên, tiền bạc đến nhanh cũng hay đi kèm rủi ro thất thoát bất ngờ hoặc rắc rối phát sinh. Khi có cơ hội tăng thu nhập đột biến, bạn cần giữ sự minh bạch để tránh rước lấy hệ lụy về sau."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_DUONG_THAI_AM.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM_THAI_DUONG.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [9479, 9516, 21030, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tiền bạc của bạn thường diễn ra theo nhịp trước ít sau nhiều, càng tích lũy lâu càng thấy dư dả. Giai đoạn khởi đầu nguồn thu có thể còn khiêm tốn, nhưng nền tảng tài chính về sau lại rất thuận lợi. Ngay cả khi gặp trở ngại hay lực cản ban đầu, những thử thách ấy vẫn dễ trở thành bước đệm giúp bạn làm giàu."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.07", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.05"]
+    rule_ids: [18300, 20995, 23639, 9479, 21641, 25813]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tiền bạc của bạn được tạo ra từ quá trình suy tính cẩn trọng và tốn không ít tâm sức lao động. Bạn đi lên từ hai bàn tay trắng bằng chính năng lực chuyên môn và kinh nghiệm mình tự tích lũy. Dù phải vất vả lo toan mới sinh lời, nền tảng tài chính vẫn thuận lợi để ngày càng được bồi đắp. Thành tựu tiền bạc thường nở rộ muộn hơn ở chặng sau cuộc đời, khi sự tính toán đã đủ chín muồi."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_DONG_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.THIEN_DONG_CU_MON.TIEN_BAC.02", "TV.TAI_BACH.CU_MON.TIEN_BAC.06"]
+    rule_ids: [3035, 18309, 9503, 18308, 18327, 21039, 18394, 19561]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền của bạn thường tụ tán thất thường, kiếm được nhưng dễ tiêu hết nhanh nên rất khó tích lũy lâu bền. Việc kiếm sống đòi hỏi bạn phải cần kiệm và vất vả, đồng thời hay gặp cảnh cạnh tranh hoặc tranh chấp giấy tờ vì tiền bạc. Khi lập nghiệp xa nhà hoặc làm ăn tại nơi thị tứ đông đúc, bạn vẫn có cơ hội gặp may để xoay chuyển tình thế lúc khó khăn. Để giữ được thành quả, bạn cần tránh kỳ vọng quá cao hay chủ quan tính toán sơ sài dẫn đến chi tiêu hoang phí."
+  - id: "TV.TAI_BACH.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.07", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [24016, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nền tảng tài chính rất vững vàng, khả năng tích lũy cao giúp tài sản ngày càng đầy đặn. Việc kiếm tiền và giữ gìn nguồn dự trữ của bạn thường diễn ra thuận lợi, hướng tới cuộc sống sung túc. Khi công việc và đời sống tinh thần cùng hài hòa, bạn gần như không phải lo lắng chuyện thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05"]
+    rule_ids: [18317, 21024]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tiền bạc của bạn có nền tảng phong phú và nhiều dấu hiệu thịnh vượng. Nguồn thu nhập thường giữ được sự ổn định, giúp đời sống vật chất luôn no ấm và đầy đủ. Nhờ thế tài chính dễ dư dả theo thời gian, ít khi rơi vào cảnh thiếu trước hụt sau. Nhìn chung, bức tranh thu chi của bạn khá vững vàng và hướng về sự sung túc lâu dài."
+  - id: "TV.TAI_BACH.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02"]
+    rule_ids: [18329, 21048, 9479, 25818]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tài chính của bạn hướng tới sự đầy đủ, sung túc và giữ được độ ổn định dài lâu. Bạn thường kiếm tiền bằng con đường trung thực, thẳng thắn và coi trọng sự minh bạch trong giao dịch. Nhờ nếp làm ăn ngay thẳng đó, nguồn thu duy trì đều đặn và ít khi phải bận tâm chuyện thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI_PHA_QUAN.TIEN_BAC.03", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.TU_VI_PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.06", "TV.TAI_BACH.PHA_QUAN_TU_VI.TIEN_BAC.01"]
+    rule_ids: [18297, 20989, 18379, 20991, 5980, 9479, 9485, 18412, 19911, 21058]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Vận tiền bạc của bạn mang hai nhịp rõ rệt, buổi đầu thường chật vật và hay gặp khoản hao hụt. Tiền kiếm ra nhiều khi lên xuống thất thường, thậm chí vừa đến tay đã có việc phải chi ngay. Tuy vậy, về sau sức thu vào tốt hơn hẳn giúp bạn dễ kiếm tiền và tích lũy cuộc sống sung túc."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.06", "TV.TAI_BACH.THAM_LANG_VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.13", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01"]
+    rule_ids: [9507, 13785, 19303, 21009, 18323, 21034, 18305, 10686, 24017, 19766, 21005, 9479, 12217]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khả năng kiếm tiền và gây dựng cơ nghiệp của bạn rất sáng, hợp với việc làm kinh tế và tích lũy. Giai đoạn đầu chủ yếu là lúc chuẩn bị nền tảng, phải từ ngoài ba mươi tuổi trở đi mới thật sự phát đạt. Khi bước vào đúng thời điểm, tiền bạc có thể bật lên nhanh chóng, giúp bạn tạo dựng gia sản vững vàng. Càng về trung niên và về sau, tài chính càng dư dả, hướng tới cuộc sống giàu có bền lâu."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.16", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.15", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.13", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.14", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.03", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.12", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [9487, 9488, 5816, 21015, 21016, 25827, 25828, 18313, 4189, 9479, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường kiếm tiền của bạn đòi hỏi sự cạnh tranh ráo riết và nỗ lực bền bỉ mới có kết quả. Tính cách thẳng thắn và liêm khiết khiến bạn làm giàu hơi chậm lúc đầu, nhưng kiếm được là giữ của rất bền. Ở những nơi đông người hoặc lúc thị trường biến động, bạn biết nắm thời cơ để bật lên nhanh chóng và sinh lợi."
+  - id: "TV.TAI_BACH.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.03", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.08", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.06"]
+    rule_ids: [18339, 21055, 25610, 25820, 4218, 18412, 19911]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tiền bạc của bạn thường rơi vào thế khó kiếm mà lại dễ tiêu, khiến nguồn thu khó bù được khoản chi. Dòng tiền lên xuống thất thường như nước chảy, lúc có trong tay rất nhanh rồi lại hụt đi chóng vánh. Tiền vừa về tay đã dễ phát sinh việc phải chi ngay, nên khả năng tích lũy của bạn không cao. Nếu thiếu kế hoạch giữ tiền chặt chẽ, bạn dễ gặp cảnh thăng trầm tài chính, khi dư dả lúc lại túng thiếu."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.12", "TV.TAI_BACH.CU_MON.TIEN_BAC.14", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06", "TV.TAI_BACH.CU_MON_THAI_DUONG.TIEN_BAC.01"]
+    rule_ids: [18384, 21004, 9511, 9513, 4175, 9479, 18327, 21039, 19561, 21041]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có khả năng lập nghiệp từ hai bàn tay trắng tại chốn đông đúc, dễ kiếm tiền và tạo dựng mức sống sung túc. Tuy nhiên, tiền bạc những năm đầu đời thường lúc thành lúc bại thất thường, nên tránh đặt kỳ vọng quá cao sớm. Từ trung vận trở về sau, dòng tiền mới ổn định hơn và đưa tài chính của bạn vào giai đoạn sung mãn."
+  - id: "TV.TAI_BACH.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [9479, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tài chính của bạn thường có thêm nguồn hỗ trợ bất ngờ từ người khác giới hoặc các khoản thu riêng ngoài luồng chính. Nhờ những khoản thu phụ và sự giúp đỡ âm thầm này, túi tiền của bạn ít khi rơi vào cảnh cạn kiệt. Khi công việc, tinh thần và các mối quan hệ bên ngoài đều thuận, bạn càng không phải bận tâm chuyện thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAT_SAT.TIEN_BAC.03", "TV.TAI_BACH.THAT_SAT.TIEN_BAC.04", "TV.TAI_BACH.THAT_SAT.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [5814, 18333, 18334, 18335, 18336, 4311, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có khả năng kiếm tiền rất nhanh nhạy, biết chớp đúng thời cơ để mang về những khoản lợi nhuận lớn. Việc tạo thu nhập của bạn diễn ra khá thuận lợi, đặc biệt dễ dàng và rõ nét nhất từ giai đoạn trung niên. Khi công việc và các phương diện khác trong đời sống đều vững vàng, bạn càng yên tâm không lo cảnh thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.06", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO_THAI_AM.TIEN_BAC.03", "TV.TAI_BACH.THAI_AM.TIEN_BAC.08", "TV.TAI_BACH.THAI_AM.TIEN_BAC.10", "TV.TAI_BACH.THIEN_CO_THAI_AM.TIEN_BAC.05", "TV.TAI_BACH.THAI_AM_THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04"]
+    rule_ids: [18321, 21029, 18300, 20995, 20998, 24335, 25816, 9523, 21031, 21641]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường tài chính của bạn không dễ dàng mà phải bỏ nhiều công sức suy nghĩ, tính toán mới tạo ra tiền. Tiền bạc thường đến chậm, hay gặp cảnh thành bại thất thường nên khá khó tích tụ trong giai đoạn đầu. Dù dễ gặp trở ngại khi làm ăn và khó giàu thật lớn, bạn vẫn giữ được mức sống sung túc, thoải mái và không sợ nghèo. Từ hai bàn tay trắng, càng kiên trì đi đường dài đến tuổi lớn bạn càng có thành tựu vững vàng."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_LUONG_THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.06"]
+    rule_ids: [9501, 18395, 21014, 18310, 9479, 18308, 21012, 21045, 25815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường tự lực từ hai bàn tay trắng gây dựng nền tảng tài chính chứ không dựa vào nguồn lực sẵn có. Hoạt động buôn bán, kinh doanh càng về lâu dài càng phát đạt và mang lại nguồn thu lớn. Dù thời gian đầu tiến triển hơi chậm và phát đạt muộn, thành quả về sau lại rất sung túc, vượt xa thế hệ trước."
+  - id: "TV.TAI_BACH.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI_THIEN_PHU.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.TU_VI_THIEN_PHU.TIEN_BAC.02", "TV.TAI_BACH.TU_VI_THIEN_PHU.TIEN_BAC.03", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05"]
+    rule_ids: [9483, 18377, 18297, 20989, 5980, 9479, 20993, 25806, 18317, 21024]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phương diện tiền bạc của bạn rất vững vàng, có khả năng tích tụ tài sản lớn và giữ bền lâu suốt đời. Bạn khá có duyên với các vị trí quản lý tài chính, ngân quỹ hoặc trông coi nguồn lực kinh tế. Nhờ sức giữ tiền tốt kết hợp cùng nguồn thu ổn định, đời sống vật chất của bạn luôn đủ đầy và sung túc."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.04", "TV.TAI_BACH.VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [9508, 18388, 21007, 18329, 21048, 19766, 21005, 9479, 12217, 19279, 25809, 13778]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn rất có duyên với chuyện tiền bạc, dễ tạo dựng nguồn thu phong phú và tích lũy tài sản ngày càng nhiều. Trên đường làm ăn, bạn thường gặp được người nâng đỡ đúng lúc giúp việc tài chính thêm thuận lợi. Nhờ thế, đời sống vật chất hướng tới sự sung túc, dư dả và ít khi phải lo cảnh thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.LIEM_TRINH_PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.04", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.03", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.07", "TV.TAI_BACH.LIEM_TRINH_PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05"]
+    rule_ids: [18339, 21055, 9491, 18402, 18314, 25610, 25820, 21017, 12760, 18412]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền của bạn lên xuống rất thất thường, kiếm vào có khi nhiều nhưng tiêu tán cũng nhanh không kém. Buổi đầu chuyện tiền bạc khá chật vật, thậm chí dễ làm hao hụt nền tảng gia đình để lại và phải đi xa tự lập. Bạn thường phải dồn nhiều tâm sức mới kiếm ra tiền, lại hay chi tiêu phóng tay khiến tiền khó tụ. Bù lại, nét đặc trưng là tiền hết rồi lại có, về sau việc kiếm tiền dễ thở hơn và dần thành tựu."
+  - id: "TV.TAI_BACH.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.06", "TV.TAI_BACH.THAI_AM.TIEN_BAC.08", "TV.TAI_BACH.THAI_AM.TIEN_BAC.10", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [18321, 21029, 24335, 25816, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tiền bạc của bạn nhìn chung thuận lợi ở mức đủ dùng, nhưng khoản tích lũy lớn lại khó giữ được bền lâu. Dòng tiền có lúc thành lúc bại thất thường, khiến việc gom góp thành khối tài sản đồ sộ gặp nhiều hạn chế. Dù vậy, bạn vẫn giữ được nếp sống thoải mái, sung túc và ít khi phải lo rơi vào cảnh túng thiếu. Tài chính của bạn tuy không hướng đến mức giàu lớn nhưng luôn có sự êm ấm, vừa vặn để duy trì cuộc sống."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.13", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_DUONG_THIEN_LUONG.TIEN_BAC.01"]
+    rule_ids: [9512, 9479, 18385]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Triển vọng tài chính của bạn rất tốt và đủ sức hướng tới mức giàu có lớn. Tuy nhiên, tiền bạc không tự nhiên mà đến mà đòi hỏi bạn phải chủ động suy tính, lập kế hoạch kỹ lưỡng. Khi tính toán đúng hướng, khả năng sinh lời rất mạnh giúp bạn gây dựng cơ nghiệp sung túc và ít lo thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06", "TV.TAI_BACH.THIEN_CO_CU_MON.TIEN_BAC.02", "TV.TAI_BACH.CU_MON_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [18300, 20995, 9479, 9521, 18327, 21039, 19561, 20996, 21040]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường gây dựng tài chính từ hai bàn tay trắng bằng sự suy tính vất vả và xoay xở không ngừng. Môi trường kinh doanh cạnh tranh ráo riết tại nơi phố thị giúp bạn từng bước tạo dựng cơ nghiệp giàu có. Dù vậy, thành tựu thường đến muộn nên bạn cần giữ kỳ vọng thực tế thay vì đặt mục tiêu quá cao sớm. Khi đã dư dả, hãy tránh tâm lý tự mãn mà tính toán sơ sài dẫn tới chi tiêu hoang phí."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG.TIEN_BAC.08", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.09", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.06"]
+    rule_ids: [5812, 9494, 9479, 18308, 21012, 25815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn tự đi lên từ hai bàn tay trắng, từng bước gây dựng nền tảng tài chính cho riêng mình. Dù khởi đầu phát đạt hơi muộn, bạn lại hay gặp thời thuận lợi giúp việc tích lũy tiến triển hanh thông. Càng về sau, nguồn thu càng dày dặn và tài sản giữ được càng nhiều, mang lại cuộc sống giàu có."
+  - id: "TV.TAI_BACH.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05"]
+    rule_ids: [18317, 21024]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài chính của bạn có nền tảng vững vàng và ngày càng thịnh vượng. Nguồn thu phong phú giúp bạn luôn đủ đầy về vật chất, ít khi phải lo cảnh thiếu hụt. Nhờ vậy, đời sống sinh hoạt của bạn luôn no ấm, sung túc và ổn định."
+  - id: "TV.TAI_BACH.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02"]
+    rule_ids: [18329, 21048, 25818]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường kiếm tiền bằng con đường trung thực, rõ ràng và giữ nguyên tắc ngay thẳng trong mọi giao dịch. Nhờ cách làm ăn đàng hoàng ấy, tài chính của bạn đạt mức sung túc và đầy đủ về vật chất. Nguồn thu vững vàng bảo đảm tốt cho đời sống hàng ngày, giúp bạn duy trì nếp sống ổn định, dư dả."
+  - id: "TV.TAI_BACH.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.TU_VI_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG_TU_VI.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18325, 21036, 18297, 20989, 5980, 9486, 21037, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài chính của bạn nhìn chung ở mức trung bình, dù ban đầu có phần sung túc hoặc được hưởng tài sản thừa kế. Tuy nhiên, phần tích lũy ấy dễ suy kém dần theo thời gian, thậm chí có lúc rơi vào cảnh eo hẹp nếu không giữ chặt. Trong tiền bạc, bạn cũng thường nhận được khoản hỗ trợ riêng tư hoặc sự giúp đỡ từ người khác giới. Vì vậy, bạn nên giữ thế ổn định thay cho việc manh động mạo hiểm, tránh tự làm hao hụt nguồn vốn hiện có."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THAT_SAT.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.04", "TV.TAI_BACH.VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [9509, 18391, 21008, 19766, 21005, 12217, 19279, 25809, 13778]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên rất tốt với chuyện tiền bạc và khả năng tự gây dựng sự nghiệp từ hai bàn tay trắng. Giai đoạn đầu lập nghiệp thường nhiều vất vả, đòi hỏi bạn phải tự xoay xở vượt qua khó khăn. Về sau, việc kiếm tiền trở nên dễ dàng hơn hẳn, giúp bạn thu hút nguồn tiền mạnh và tích lũy tài sản lớn."
+  - id: "TV.TAI_BACH.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.16", "TV.TAI_BACH.CU_MON.TIEN_BAC.11", "TV.TAI_BACH.CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06", "TV.TAI_BACH.CU_MON.TIEN_BAC.08"]
+    rule_ids: [5808, 3038, 3035, 18327, 21039, 19561, 25826]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường kiếm tiền của bạn khá nhọc nhằn, thường phải tự tay trắng xoay xở tại chốn đông người và chịu nhiều cạnh tranh. Dòng tiền của bạn vào ra thất thường, kiếm được bao nhiêu dễ tiêu tán hết bấy nhiêu nên khó tích lũy lâu bền. Bạn cần thận trọng tránh lối làm ăn thiếu ngay thẳng hoặc đặt kỳ vọng quá cao kẻo vướng rủi ro và tranh chấp. Ngay cả khi có lúc tạo dựng được thành quả, sự chủ quan thiếu tính toán kỹ vẫn dễ kéo theo hao hụt."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.LIEM_TRINH_THIEN_PHU.TIEN_BAC.01", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [18312, 9479, 9489, 18317, 21024, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khả năng kiếm tiền của bạn phát triển rất tốt ở những nơi đông người, mang lại nguồn thu sung túc, ổn định. Bạn không chỉ dễ đạt mức sống no ấm, giàu có mà còn biết cách giữ gìn tài sản bền vững. Tuy vậy, khi cơ hội phát tài đến nhanh, bạn cần tỉnh táo trước cám dỗ kiếm lợi theo lối thiếu minh bạch."
+  - id: "TV.TAI_BACH.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.09", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.08", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.06"]
+    rule_ids: [5815, 4218, 9479, 18412, 19911]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có khả năng kiếm tiền khá nhanh, nhưng nguồn thu lại lên xuống thất thường như dòng nước chảy. Tiền bạc nhiều khi vừa về đến tay đã có việc phải chi ngay, khiến việc tích lũy lâu dài khá chật vật. Dù dòng tiền ra vào bấp bênh, nếu công việc và nền tảng cuộc sống vững vàng thì bạn vẫn không lo thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.06", "TV.TAI_BACH.THAI_AM.TIEN_BAC.08", "TV.TAI_BACH.THAI_AM.TIEN_BAC.10", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [18321, 21029, 24335, 25816, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài chính của bạn có nét biến động lúc thành lúc bại, nên tiền bạc dù kiếm được vẫn khó tích tụ bền lâu. Tuy không dễ trở nên giàu có lớn, bạn lại không phải lo rơi vào chật vật tiền bạc khó hay túng thiếu. Bức tranh vật chất của bạn vẫn duy trì được vẻ phong lưu, đủ đầy và sung túc trong sinh hoạt."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.11", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.12", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [5805, 9511, 9513, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường kiếm tiền của bạn rất thuận lợi, tạo nền tảng để hướng tới mức sống giàu có lớn. Hoạt động làm ăn kinh doanh dễ mở rộng quy mô và sinh lời mạnh mẽ, giúp nguồn thu ngày càng dồi dào. Nhờ thế tài chính sáng sủa, bạn có nhiều điều kiện tích lũy bền vững mà ít khi phải lo cảnh túng thiếu."
+  - id: "TV.TAI_BACH.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.03", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.10", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18324, 21035, 5817, 9479, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên kiếm tiền khá dễ dàng, ít khi phải chật vật quá nhiều để tạo ra nguồn thu. Trong đời còn hay xuất hiện những dịp phát tài bất ngờ, giúp tài sản tăng lên nhanh chóng. Ngoài khoản thu chính, bạn cũng dễ có nguồn tiền riêng hoặc nhận được sự hỗ trợ tài chính từ người khác giới. Đà tích lũy giữ được chiều hướng đi lên rõ nét, càng về sau cuộc sống càng sung túc."
+  - id: "TV.TAI_BACH.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAT_SAT.TIEN_BAC.02"]
+    rule_ids: [4311]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài chính của bạn dễ rơi vào cảnh thiếu thốn, làm việc xoay xở chi tiêu hàng ngày gặp nhiều áp lực. Khả năng kiếm tiền lẫn giữ tiền đều kém thuận lợi nên bạn khó tích lũy được khoản dư dả. Nhìn chung, đời sống vật chất khá eo hẹp và chật vật, rất khó đạt mức sung túc như mong muốn."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.03", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.04", "TV.TAI_BACH.THIEN_LUONG_THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04"]
+    rule_ids: [18300, 20995, 21043, 9479, 9520, 18382, 20997, 21046, 21641]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn đi lên từ hai bàn tay trắng, phải bỏ nhiều tâm sức tính toán và về sau mới thành tựu. Nguồn thu hay gắn với việc khéo xoay xở để có thêm khoản ngoài luồng bên cạnh thu nhập chính. Chuyện tiền bạc cũng mang hai mặt, có lúc làm giàu khá dễ nhưng cũng có chặng vất vả mà tích lũy chẳng được bao nhiêu. Đặc biệt, việc thay đổi chỗ ở hay môi trường làm việc thường giúp bạn ổn định cơ nghiệp vững vàng hơn."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG.TIEN_BAC.12", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.06"]
+    rule_ids: [9499, 9500, 18309, 18308, 21012, 25815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Giai đoạn đầu của bạn thường khá túng thiếu khi phải gây dựng từ hai bàn tay trắng. Tiền kiếm được cũng dễ hao tán nếu thiếu kiểm soát, buộc bạn phải chịu khó vất vả. Bạn cần giữ thói quen cần kiệm và chắt chiu từng bước mới bảo toàn được thành quả. Nhịp phát đạt đến khá muộn, nhưng bước sang về sau thì tài chính sẽ tốt lên."
+  - id: "TV.TAI_BACH.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.TU_VI_THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_TUONG_TU_VI.TIEN_BAC.02"]
+    rule_ids: [18297, 20989, 18329, 21048, 5980, 9479, 9481, 25818, 21049]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường kiếm tiền bằng con đường trung thực, giữ cách làm ăn ngay thẳng và rõ ràng. Vận tiền bạc khá mạnh mẽ, giúp nguồn thu đổ về đều đặn và tạo nên mức sống sung túc. Nhờ biết tích trữ tài sản vững vàng, đời sống vật chất của bạn ngày càng dư dả và giàu có lâu dài."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC.TIEN_BAC.10", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.11", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.06", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.04"]
+    rule_ids: [5803, 9504, 9505, 18305, 19766, 21005, 9479, 12217, 19279, 25809]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tài chính của bạn có thế rất đẹp, dễ gây dựng cơ nghiệp lớn và đạt cuộc sống giàu sang. Nguồn thu dồi dào giúp đời sống vật chất luôn đầy đủ, sung túc và dễ tích lũy lâu dài. Khi công việc và tinh thần cùng ổn định, bạn càng an tâm với nền tảng kinh tế vững vàng này."
+  - id: "TV.TAI_BACH.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.16", "TV.TAI_BACH.CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06", "TV.TAI_BACH.CU_MON.TIEN_BAC.08"]
+    rule_ids: [5808, 3035, 18327, 21039, 19561, 25826]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có khả năng tự lập từ tay trắng ở nơi đông đúc, nhưng con đường kiếm tiền dễ vướng cạnh tranh và tranh chấp. Nếu thiếu tỉnh táo, bạn dễ bị cuốn vào cách làm ăn khuất tất hoặc gặp rắc rối giấy tờ. Tiền bạc thường khó giữ bền, làm ra bao nhiêu lại tiêu tán bấy nhiêu nên tài chính hay rơi vào cảnh eo hẹp. Khi có chút thành quả, tâm lý chủ quan và thiếu tính toán kỹ cũng dễ khiến bạn hao hụt thêm."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.LIEM_TRINH_THAM_LANG.TIEN_BAC.02", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.04", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.07", "TV.TAI_BACH.LIEM_TRINH_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [18325, 21036, 18398, 21018, 18314, 21017, 9493, 25812, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tiền bạc của bạn thường nhiều thăng trầm, giai đoạn đầu chật vật và hay phải lo nghĩ vì thiếu thốn. Đôi lúc bạn có khoản thu bất ngờ từ nguồn riêng hoặc người khác giới, nhưng tiền đến nhanh lại dễ trôi đi nhanh. Cách kiếm tiền đôi khi nghiêng về lối mạo hiểm, thiếu minh bạch nên dễ kéo theo rắc rối giấy tờ. Bạn cần hết sức thận trọng trong giao dịch tài chính để tránh hệ lụy nặng nề về sau."
+  - id: "TV.TAI_BACH.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.06", "TV.TAI_BACH.THAI_AM.TIEN_BAC.08", "TV.TAI_BACH.THAI_AM.TIEN_BAC.10", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [18321, 21029, 24335, 25816, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền của bạn thường lên xuống thất thường, lúc thành lúc bại nên khá khó tích tụ lâu bền. Tuy vậy, phương diện tài chính vẫn có điểm tựa tốt, giúp bạn duy trì đời sống sung túc và không phải lo chật vật tiền bạc thiếu. Dù không dễ tạo dựng khối tài sản thật lớn, bạn vẫn giữ được mức sống đủ đầy và phong lưu."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.05", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.11", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.14", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.06", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [18302, 21000, 5805, 9514, 9515, 25814, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường tài chính của bạn rộng mở, việc kiếm tiền diễn ra trôi chảy và thuận lợi. Bạn có khả năng làm giàu rõ rệt, nhất là khi đẩy mạnh kinh doanh hoặc mở rộng quy mô làm ăn. Nguồn thu ổn định giúp đời sống vật chất no đủ, sung túc mà ít khi phải lo cảnh thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.06", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.05"]
+    rule_ids: [18300, 20995, 9517, 9518, 9519, 9479, 21641, 25813]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn là người tự tay gây dựng tiền bạc từ con số không dựa trên chính năng lực và trí óc của mình. Quá trình tạo ra thu nhập đòi hỏi bạn phải suy tính kỹ lưỡng và bỏ nhiều tâm sức chứ ít khi có sẵn. Dù vất vả lúc đầu, sự kiên trì xoay xở vẫn giúp tài chính của bạn ngày càng sung túc, càng về sau càng vững vàng."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG.TIEN_BAC.11", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.06"]
+    rule_ids: [9497, 9498, 9479, 18308, 21012, 25815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cách kiếm tiền của bạn thường gắn với sự dịch chuyển, nay đây mai đó và bắt đầu từ hai bàn tay trắng. Bạn dễ tạo ra thu nhập, nhưng tính chi tiêu phóng khoáng lại khiến tiền bạc hay hao hụt và khó giữ lâu. Đường tài chính cũng phát đạt hơi muộn, thường phải sang giai đoạn về sau mới ổn định hơn. Khi công việc và các mặt khác trong đời sống vững vàng, bạn vẫn tránh được cảnh túng thiếu."
+  - id: "TV.TAI_BACH.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.03", "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.05"]
+    rule_ids: [21044, 4433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc làm ăn của bạn thường khá vất vả, hay phải di chuyển đây đó để xoay xở nguồn thu. Dù có lúc kiếm được tiền khá dễ dàng, bạn lại tiêu xài nhanh nên rất khó tích lũy bền lâu. Dòng tiền cứ vào nhanh rồi ra vội, khiến bạn khó giữ được khoản dư đáng kể."
+  - id: "TV.TAI_BACH.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05"]
+    rule_ids: [9479, 18317, 21024]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tài chính của bạn khá phong phú và ổn định, tạo nên nền tảng đời sống no ấm, đầy đủ. Bạn biết cân đối giữa chi tiêu và tích lũy nên ít khi phải chật vật vì chuyện tiền nong. Khi công việc và tinh thần cùng thuận lợi, mức sống an tâm và dư dả này càng được giữ vững lâu dài."
+  - id: "TV.TAI_BACH.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02"]
+    rule_ids: [18329, 21048, 9479, 25818]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường tạo ra thu nhập bằng con đường trung thực, giữ nguyên tắc rõ ràng trong chuyện làm ăn. Nhờ cách kiếm tiền đàng hoàng ấy, nền tảng tài chính của bạn luôn ở mức sung túc và đầy đủ. Đời sống vật chất nhìn chung ổn định, đặc biệt khi công việc và tinh thần cùng thuận lợi thì càng ít lo thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI_THAT_SAT.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.THAT_SAT.TIEN_BAC.02", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [9484, 20994, 18297, 20989, 4311, 5980, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tài chính của bạn có sức bật rất mạnh, dễ kiếm tiền và có khả năng làm giàu nhanh chóng. Bên cạnh nguồn thu ổn định giúp cuộc sống luôn đầy đủ, bạn còn hay gặp những cơ hội phát tài bất ngờ. Khả năng tích lũy tốt kết hợp cùng nền tảng công việc hanh thông giúp bạn giữ được phần dự trữ vững vàng."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.PHA_QUAN_VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.03", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.VU_KHUC_PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC_PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC_PHA_QUAN.TIEN_BAC.03"]
+    rule_ids: [18339, 21055, 21056, 21057, 25610, 25820, 19766, 21005, 9510, 18392, 21006]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền của bạn thường biến động mạnh, lên xuống thất thường và rất dễ tiêu tán nhanh ngay khi vừa có. Tiền bạc hay rơi vào cảnh vào tay này lại ra tay kia, khiến bạn khó tích lũy ở giai đoạn đầu. Khi gắn bó với lĩnh vực nghề chuyên môn hoặc thương mại và chấp nhận đi lại nhiều, tình hình tài chính của bạn sẽ chuyển biến tích cực hơn. Từ cảnh chật vật ban đầu, bạn thường gây dựng được phần dư về sau."
+  - id: "TV.TAI_BACH.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.15", "TV.TAI_BACH.CU_MON.TIEN_BAC.10", "TV.TAI_BACH.CU_MON.TIEN_BAC.17", "TV.TAI_BACH.CU_MON.TIEN_BAC.14", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06"]
+    rule_ids: [5807, 3040, 25810, 25811, 4175, 9479, 18327, 21039, 19561]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có khả năng đi lên từ hai bàn tay trắng và gây dựng mức sống khá giả. Tiền bạc thường đến từ sự nhanh nhạy trong cạnh tranh, mưu lược hoặc biết nắm bắt cơ hội bất ngờ. Tuy vậy, nguồn thu dễ đi kèm chuyện giành giật quyền lợi hoặc cám dỗ đầu cơ, dùng mánh khóe. Giữ nếp làm ăn lương thiện và nền tảng công việc ổn định sẽ giúp bạn không phải lo thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.LIEM_TRINH_THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_TUONG_LIEM_TRINH.CONG_VIEC.01", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [9490, 18400, 21021, 18329, 21048, 18313, 9479, 25818, 21051, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn rất có duyên với việc kinh doanh buôn bán, dễ tạo nguồn thu lớn ở những nơi giao thương đông đúc. Không chỉ làm ăn phát đạt, bạn còn biết cách giữ gìn thành quả tích lũy một cách bền vững. Lối kiếm tiền trung thực giúp đời sống vật chất của bạn luôn đầy đủ, dư dả và an tâm lâu dài."
+  - id: "TV.TAI_BACH.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.09", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.10", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.11", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.12", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.08", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.06"]
+    rule_ids: [5815, 18337, 18338, 21053, 21054, 25829, 25830, 4218, 9479, 18412, 19911]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên làm giàu nhanh nhờ lối kinh doanh táo bạo và khả năng nắm bắt cơ hội rất bén. Những khoản lợi nhuận bất ngờ giúp bạn có lúc thu về rất khá và tích lũy được nhiều tài sản giá trị. Tuy vậy, dòng tiền lại lên xuống thất thường, lúc vào mạnh nhưng vừa đến tay cũng dễ hao hụt nhanh. Khi công việc và tinh thần vững vàng, bạn vẫn giữ được nền tảng ổn định mà không lo túng thiếu."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.05", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.11", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.14", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.06", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.15", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [18302, 21000, 5805, 9514, 9515, 25814, 10683, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nền tảng tài chính của bạn rất sáng sủa, việc tạo thu nhập diễn ra suôn sẻ và dễ gặt hái thành quả lớn. Bạn có thế mạnh rõ rệt trong kinh doanh, càng mở rộng quy mô càng dễ tích lũy để trở nên giàu có. Nhờ nguồn thu ổn định, đời sống vật chất của bạn giữ được mức no đủ và thoải mái lâu dài."
+  - id: "TV.TAI_BACH.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18325, 21036, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Về tiền bạc, bạn dễ đối mặt với cảnh chật vật và thiếu thốn kéo dài trong đời sống. Tuy nhiên, bạn lại thường có người khác giới âm thầm đứng ra hỗ trợ hoặc san sẻ gánh nặng tài chính. Nguồn tiền đến với bạn cũng hay gắn liền với các khoản chi thu kín đáo hoặc phần quỹ riêng không công khai. Nhờ vậy, dù nền tảng tích lũy vốn kém thuận lợi, bạn vẫn có thêm chỗ xoay xở khi cần thiết."
+  - id: "TV.TAI_BACH.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAT_SAT.TIEN_BAC.03", "TV.TAI_BACH.THAT_SAT.TIEN_BAC.04", "TV.TAI_BACH.THAT_SAT.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [5814, 18333, 18334, 18335, 18336, 4311, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có khả năng kiếm tiền rất nhanh nhạy, biết chớp thời cơ để mang về những khoản lợi nhuận lớn. Dòng tiền thường có những cú bứt phá mạnh kèm theo các khoản thu bất ngờ ít ai lường trước. Tuy nhiên, nhịp thu nhập lại lên xuống thất thường chứ không đều đặn qua từng giai đoạn. Khi công việc và các mặt khác trong đời sống ổn định, bạn vẫn tránh được nỗi lo thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.06", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.05"]
+    rule_ids: [18300, 20995, 9517, 9518, 9519, 9479, 21641, 25813]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn kiếm tiền bằng chính năng lực và công sức tự mình gây dựng, chứ không nhờ vào may mắn có sẵn. Để sinh ra lợi nhuận, bạn phải dồn nhiều tâm trí suy tính và chấp nhận vất vả trong thời gian dài. Dù khởi đầu từ hai bàn tay trắng và tích lũy chậm, càng về sau tài chính của bạn càng sung túc."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.06", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.02", "TV.TAI_BACH.THAI_AM.TIEN_BAC.08", "TV.TAI_BACH.THAI_AM.TIEN_BAC.10", "TV.TAI_BACH.THIEN_DONG_THAI_AM.TIEN_BAC.04", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG_THAI_AM.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05"]
+    rule_ids: [18321, 21029, 18309, 24335, 25816, 9502, 18308, 18393, 21012]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Quá trình kiếm tiền của bạn bắt đầu từ hai bàn tay trắng, phải cần kiệm và vất vả mới tạo dựng được thành quả. Dòng tiền trong giai đoạn đầu dễ lên xuống thất thường, tiền bạc khó tụ lại lâu và hay bị hao hụt. Dù vậy, cuộc sống của bạn vẫn giữ được nét phong lưu, đủ đầy và không rơi vào chật vật tiền bạc túng. Càng về sau, khả năng tích lũy của bạn càng ổn định và vững vàng hơn trước."
+  - id: "TV.TAI_BACH.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.06", "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [5813, 21043, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cách kiếm tiền của bạn gắn liền với sự ngay thẳng, lương thiện và lối làm ăn minh bạch. Bạn có đầu óc tính toán kỹ lưỡng, biết sắp xếp và trù liệu kế hoạch dài hạn rất chặt chẽ. Nhờ nền tảng vững vàng ấy, bạn dễ đạt tới mức sống sung túc lớn và tích lũy được tài sản đáng kể. Khi công việc và đời sống tinh thần thuận hòa, chuyện tiền bạc của bạn càng ít khi phải bận tâm thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.TIEN_BAC.06", "TV.TAI_BACH.TU_VI.TIEN_BAC.07", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [18297, 20989, 5801, 9480, 5980, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nền tảng tài chính rất đầy đủ, nguồn thu ổn định giúp cuộc sống luôn ấm no và sung túc. Con đường làm giàu của bạn đi theo hướng lương thiện, chân chính nhưng vẫn đạt được mức dư dả nổi bật. Nhờ khả năng giữ tiền và tích trữ vững vàng, nguồn dự trữ vật chất của bạn ngày càng dồi dào theo năm tháng."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THIEN_PHU.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.THIEN_PHU_VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.THIEN_PHU_VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.04"]
+    rule_ids: [9506, 18386, 19766, 21005, 1049, 25836, 9479, 12217, 19279, 25809]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nền tảng tiền bạc của bạn rất vững mạnh, dễ đạt được cuộc sống giàu có và sung túc suốt nhiều chặng đường. Bạn rất có duyên với công việc quản lý tài chính, nắm giữ ngân quỹ hoặc điều hành các nguồn vốn lớn. Không chỉ kiếm tiền tốt mà còn giữ của bền, bạn đủ sức tạo dựng cơ nghiệp lâu dài cho nhiều thế hệ sau."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAT_SAT.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.LIEM_TRINH_THAT_SAT.TIEN_BAC.01", "TV.TAI_BACH.LIEM_TRINH_THAT_SAT.TIEN_BAC.02", "TV.TAI_BACH.LIEM_TRINH_THAT_SAT.TIEN_BAC.03", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [25819, 9479, 9492, 18401, 21020, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn rất giỏi xoay xở tài chính và thường kiếm được tiền nhanh ở những nơi đông đúc, cạnh tranh sôi động. Dòng tiền có thể bùng lên mạnh mẽ khi gặp thời, nhưng cũng dễ thất thoát đột ngột nếu thiếu kiểm soát. Đôi lúc bạn dễ bị cuốn vào cách kiếm tiền thiếu minh bạch, khiến rủi ro và rắc rối bám theo lợi nhuận. Giữ vững nguyên tắc trong công việc và lối sống sẽ giúp bạn tránh bớt cảnh hao hụt bất ngờ."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_DUONG_THAI_AM.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM_THAI_DUONG.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [9479, 9516, 21030, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phương diện tiền bạc của bạn nhìn chung rất thuận lợi, đi theo nhịp khởi đầu khiêm tốn nhưng càng về sau càng đầy đặn. Quá trình tích lũy tăng dần từ ít đến nhiều, tạo nên nền tảng vật chất vững vàng theo thời gian. Ngay cả khi gặp vật cản hay trắc trở ban đầu, những thử thách đó vẫn dễ giúp bạn bứt lên làm giàu."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.06", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.05"]
+    rule_ids: [18300, 20995, 9517, 9518, 9519, 9479, 21641, 25813]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn tạo dựng tiền bạc từ hai bàn tay trắng, hoàn toàn dựa vào năng lực và công sức của chính mình. Con đường kiếm tiền đòi hỏi nhiều suy tính, tốn tâm sức mới sinh ra kết quả rõ rệt. Dù giai đoạn đầu khá vất vả, về sau tài chính của bạn vẫn đạt độ thành tựu và sung túc."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_DONG_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.THIEN_DONG_CU_MON.TIEN_BAC.02", "TV.TAI_BACH.CU_MON.TIEN_BAC.06"]
+    rule_ids: [3035, 18309, 9503, 18308, 18327, 21039, 18394, 19561]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn khởi đầu từ hai bàn tay trắng, tiền bạc kiếm được dễ rơi vào cảnh tụ tán thất thường, có vào rồi lại tiêu hết. Trong chuyện làm ăn, bạn hay gặp cạnh tranh, dễ vướng điều tiếng hoặc tranh chấp giấy tờ và phải cần kiệm mới giữ được đồng vốn. Thói quen chủ quan thiếu tính toán dễ khiến bạn chi tiêu quá tay, còn việc lập nghiệp xa quê nơi thị tứ lại giúp mở ra cơ hội. Dù trải qua nhiều lúc trôi nổi túng thiếu, bạn vẫn thường gặp may khi bế tắc và dần ổn định hơn về sau."
+  - id: "TV.TAI_BACH.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự vững vàng trong chuyện chi tiêu của bạn gắn chặt với nền tảng công việc, tinh thần và các mối quan hệ bên ngoài. Nếu những phương diện này giữ được sự ổn định và thuận lợi, bạn sẽ không đáng lo về chuyện tiền bạc. Khi ấy, ngay cả lúc dòng tiền có phần chậm lại, bạn vẫn tránh được cảnh túng thiếu hay quẫn bách."
+  - id: "TV.TAI_BACH.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05"]
+    rule_ids: [9479, 18317, 21024]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tình hình tiền bạc của bạn thường phong phú và dễ duy trì sự ổn định lâu dài. Nhờ nguồn thu vững vàng, đời sống vật chất của bạn giữ được sự no ấm, đầy đủ. Khi công việc, tinh thần và các mối quan hệ bên ngoài cùng thuận lợi, bạn càng không phải lo chuyện thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02"]
+    rule_ids: [18329, 21048, 9479, 25818]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn kiếm tiền bằng con đường trung thực, luôn giữ sự rõ ràng và ngay thẳng trong chuyện làm ăn. Nguồn thu nhờ vậy đạt mức sung túc, bảo đảm đời sống vật chất đủ đầy cho cuộc sống. Cùng với sự ổn định trong công việc và tinh thần, bạn càng ít phải bận tâm đến cảnh túng thiếu."
+  - id: "TV.TAI_BACH.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI_PHA_QUAN.TIEN_BAC.03", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.TU_VI_PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.06", "TV.TAI_BACH.PHA_QUAN_TU_VI.TIEN_BAC.01"]
+    rule_ids: [18297, 20989, 18379, 20991, 5980, 9479, 9485, 18412, 19911, 21058]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dòng tiền của bạn ban đầu hay lên xuống thất thường, lúc mới nhận về đã dễ phát sinh khoản hao hụt. Giai đoạn đầu làm ăn khá chật vật, nhưng sang chặng sau bạn lại kiếm tiền rất thoáng tay. Khi vượt qua thử thách buổi đầu, cuộc sống sẽ tiến tới mức sung túc, đầy đủ và ít lo túng thiếu."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.06", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.04"]
+    rule_ids: [9507, 13785, 19303, 21009, 18323, 21034, 18305, 19766, 21005, 9479, 12217, 19279, 25809]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phương diện tiền bạc của bạn rất thuận lợi, hợp với việc gây dựng cơ nghiệp và tích lũy tài sản lớn. Giai đoạn đầu cần thời gian bồi đắp nền tảng, phải từ ngoài ba mươi tuổi trở đi mới thật sự giàu có. Khi gặp đúng thời cơ, bạn dễ có bước tiến tài chính nhanh chóng giúp đời sống sung túc và ít lo thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.16", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.15", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.13", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.14", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.03", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.12", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [9487, 9488, 5816, 21015, 21016, 25827, 25828, 18313, 4189, 9479, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn kiếm tiền trong môi trường cạnh tranh ráo riết, thường thuận lợi hơn khi làm ăn tại những nơi đông người. Tính cách thẳng thắn và liêm khiết khiến việc làm giàu diễn ra chậm rãi, nhưng tài sản bạn giữ lại rất bền vững. Khi thị trường có biến động bất ngờ, bạn vẫn đủ nhạy bén để nắm thời cơ và thu lợi nhanh chóng."
+  - id: "TV.TAI_BACH.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.03", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.08", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.06"]
+    rule_ids: [18339, 21055, 25610, 25820, 4218, 18412, 19911]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tài chính của bạn thường rơi vào cảnh khó kiếm, thu vào ít hơn chi ra nên tiền bạc rất khó tụ. Dòng tiền lên xuống thất thường như nước chảy, có lúc kiếm được nhanh nhưng lại trôi tuột đi rất vội. Tiền vừa cầm đến tay đã dễ tiêu tán hết, chẳng khác nào nước sôi đổ vào tuyết khiến việc tích lũy gặp nhiều khó khăn."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.07", "TV.TAI_BACH.THAI_DUONG_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06", "TV.TAI_BACH.CU_MON_THAI_DUONG.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.08"]
+    rule_ids: [18303, 21001, 18384, 21004, 18327, 21039, 19561, 21041, 25826]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường tự gây dựng từ hai bàn tay trắng tại chốn đông đúc, nhưng quá trình kiếm tiền khá vất vả và hay gặp cạnh tranh. Giai đoạn đầu tài chính dễ lúc thành lúc bại thất thường, đòi hỏi bạn giữ kỳ vọng vừa phải thay vì đặt mục tiêu quá cao. Từ trung vận trở về sau nguồn thu dần tích tụ sung túc hơn, song bạn dễ vì tự cao, thiếu tính toán kỹ mà hoang phí."
+  - id: "TV.TAI_BACH.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [9479, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Về chuyện tiền bạc, bạn thường có duyên nhận được sự hỗ trợ tài chính từ người khác giới. Ngoài nguồn thu chính, bạn cũng hay có thêm những khoản tiền riêng tư hoặc nguồn thu kín đáo. Khi công việc, tinh thần và các mối quan hệ bên ngoài đều thuận lợi, bạn không đáng lo cảnh thiếu thốn hay quẫn bách."
+  - id: "TV.TAI_BACH.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAT_SAT.TIEN_BAC.03", "TV.TAI_BACH.THAT_SAT.TIEN_BAC.04", "TV.TAI_BACH.THAT_SAT.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [5814, 18333, 18334, 18335, 18336, 4311, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có tài kiếm tiền rất nhanh nhạy, biết chớp thời cơ để thu về những khoản lợi nhuận lớn. Dòng tiền thường có bước tiến mau lẹ và tương đối suôn sẻ, đặc biệt thuận lợi từ giai đoạn trung niên trở đi. Khi công việc, tinh thần và các mặt khác trong đời sống ổn định, bạn càng yên tâm không lo thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO_THAI_AM.TIEN_BAC.04", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.05", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_AM_THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.05"]
+    rule_ids: [4355, 9522, 18300, 20995, 18320, 9479, 21031, 21641, 25807, 25813]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn đi lên từ hai bàn tay trắng, tự gây dựng cơ nghiệp bằng chính năng lực và công sức của mình. Việc kiếm tiền đòi hỏi bạn phải suy tính kỹ lưỡng và bỏ nhiều tâm sức mới thu được kết quả. Dù khởi đầu khá vất vả, thành quả về sau vẫn rõ nét và giúp bạn đạt cuộc sống khá giả, sung túc."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_LUONG_THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.06"]
+    rule_ids: [9501, 18395, 21014, 18310, 9479, 18308, 21012, 21045, 25815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn đi lên từ hai bàn tay trắng, tự làm ra tiền và gây dựng cơ nghiệp giàu có vượt xa thế hệ trước. Nhịp phát đạt thường đến muộn hơn vào giai đoạn về sau chứ không vội vàng ngay từ buổi đầu. Hoạt động buôn bán kinh doanh càng về lâu dài càng phát triển, mang lại cuộc sống sung túc và ít lo thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI_THIEN_PHU.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.TU_VI_THIEN_PHU.TIEN_BAC.02", "TV.TAI_BACH.TU_VI_THIEN_PHU.TIEN_BAC.03", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05"]
+    rule_ids: [9483, 18377, 18297, 20989, 5980, 9479, 20993, 25806, 18317, 21024]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường tài chính của bạn rất vững vàng với nguồn thu ổn định, giúp đời sống vật chất no đủ suốt đời. Bạn có khả năng tích tụ tiền bạc bền bỉ theo năm tháng và giữ cho nguồn dự trữ luôn đầy đặn. Công việc liên quan đến tài chính, quản lý ngân sách hoặc giữ gìn kho quỹ rất phù hợp với bạn. Khi các phương diện lớn trong đời sống cùng thuận lợi, tài vận của bạn càng thêm hanh thông."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.04", "TV.TAI_BACH.VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [9508, 18388, 21007, 18329, 21048, 19766, 21005, 9479, 12217, 19279, 25809, 13778]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên lớn với tiền bạc nên cuộc sống vật chất thường sung túc, dễ tích lũy tài sản vững vàng. Trên đường làm ăn, bạn hay gặp người tốt hỗ trợ đúng lúc giúp nguồn thu ngày càng thêm dồi dào. Nhờ thế tài chính ổn định cùng công việc và tinh thần thuận lợi, bạn ít phải bận tâm chuyện thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.LIEM_TRINH_PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.04", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.03", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.07", "TV.TAI_BACH.LIEM_TRINH_PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05"]
+    rule_ids: [18339, 21055, 9491, 18402, 18314, 25610, 25820, 21017, 12760, 18412]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tiền bạc của bạn thường biến động thất thường như dòng nước chảy, ban đầu rất chật vật và phải lao tâm mới kiếm được. Bạn dễ rơi vào cảnh phá tán nền tảng gia đình để lại, thường phải rời xa quê hương đi lập nghiệp phương xa. Tiền bạc kiếm vào cũng hay bị hoang phí hoặc tiêu tán nhanh như nước sôi đổ vào tuyết nên rất khó giữ lâu. Dù vậy, dòng tiền của bạn mang tính hết rồi lại có, trải qua giai đoạn đầu gian nan thì về sau mới dần ổn hơn."
+  - id: "TV.TAI_BACH.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.04", "TV.TAI_BACH.THAI_AM.TIEN_BAC.11", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [18319, 21028, 5811, 9479, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phương diện tiền bạc của bạn rất thuận lợi, khả năng tích lũy cao giúp tài sản ngày càng đầy đặn. Bạn kiếm tiền bằng con đường làm ăn chân chính, lương thiện và hay gặp những cơ hội tốt bất ngờ. Nhờ nền tảng vững vàng cùng vận may đó, bạn dễ gây dựng mức sống giàu có và sung túc lâu dài."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.07", "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.03", "TV.TAI_BACH.THIEN_LUONG_THAI_DUONG.TIEN_BAC.02", "TV.TAI_BACH.THAI_DUONG_THIEN_LUONG.TIEN_BAC.01"]
+    rule_ids: [18303, 21001, 21044, 4434, 18385]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thời gian đầu, chuyện làm ăn và kiếm tiền của bạn diễn ra rất chật vật, phải trải qua nhiều vất vả khốn khó. Nguồn thu không tự đến dễ dàng mà đòi hỏi bạn phải chịu khó tính toán, mưu lược kỹ càng mới tạo ra tiền bạc. Bù lại, càng về sau tài chính của bạn càng khởi sắc, dần trở nên khá giả và thậm chí có thể đạt mức giàu có lớn."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06", "TV.TAI_BACH.THIEN_CO_CU_MON.TIEN_BAC.02", "TV.TAI_BACH.CU_MON_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [18300, 20995, 9479, 9521, 18327, 21039, 19561, 20996, 21040]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn khởi nghiệp từ hai bàn tay trắng nơi phố thị, phải suy tính vất vả và lao lực nhiều mới sinh lời. Việc làm ăn buôn bán đòi hỏi bạn xông xáo trong môi trường cạnh tranh ráo riết, song đừng đặt kỳ vọng quá cao sớm. Nhờ bền bỉ nỗ lực, bạn vẫn trở nên giàu có và đạt thành tựu rõ nét hơn khi bước sang tuổi xế chiều. Tuy nhiên, lúc đã dư dả bạn cần tránh tâm lý tự mãn mà tính toán sơ sài dẫn đến chi tiêu hoang phí."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG.TIEN_BAC.10", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.06"]
+    rule_ids: [9496, 18309, 18308, 21012, 25815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nguồn tiền của bạn thường rơi vào trạng thái tụ tán thất thường và dễ bị hao phá. Bạn phải tự gây dựng cơ đồ từ hai bàn tay trắng, chịu khó lao lực cần kiệm mới kiếm ra tiền. Nhịp tích lũy trong giai đoạn đầu khá chậm vì tài vận của bạn thường phát đạt muộn màng. Càng về sau và lúc tuổi cao, tình hình tiền bạc của bạn mới dần trở nên tốt đẹp hơn."
+  - id: "TV.TAI_BACH.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05"]
+    rule_ids: [18317, 21024]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tài chính của bạn nhìn chung khá vững vàng với nguồn tiền bạc phong phú và thường ngày càng thịnh vượng. Nhờ nguồn thu ổn định và sung túc, khả năng đáp ứng các nhu cầu vật chất của bạn luôn ở mức đầy đủ. Cuộc sống thường ngày của bạn gắn liền với sự no ấm, ít khi phải rơi vào cảnh thiếu thốn hay chật vật chuyện chi tiêu."
+  - id: "TV.TAI_BACH.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02"]
+    rule_ids: [18329, 21048, 25818]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài chính của bạn nhìn chung giữ được mức phong túc, đủ đầy cho các nhu cầu sinh hoạt và tích lũy thường ngày. Trong chuyện làm ăn, bạn luôn chọn cách kiếm tiền bằng con đường trung thực, ngay thẳng và rõ ràng. Nhờ giữ vững sự ngay thật ấy trong cách tạo ra thu nhập, đời sống tiền bạc của bạn duy trì được vẻ sung túc ổn định."
+  - id: "TV.TAI_BACH.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.TU_VI_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG_TU_VI.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18325, 21036, 18297, 20989, 5980, 9486, 21037, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Vận tiền bạc của bạn ở mức trung bình, ban đầu có sự đầy đủ và đôi khi được thừa hưởng tài sản gia đình để lại. Tuy nhiên, khả năng giữ gìn nguồn tích lũy về sau thường suy giảm và dễ rơi vào cảnh eo hẹp nếu thiếu tính toán. Trong chuyện thu chi, bạn thường nhận được sự hỗ trợ tài chính từ người khác giới hoặc từ những khoản tiền riêng kín đáo. Bạn hợp với cách giữ thế ổn định, tránh manh động hay mạo hiểm để không làm hao hụt phần vốn đang có."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THAT_SAT.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.04", "TV.TAI_BACH.VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [9509, 18391, 21008, 19766, 21005, 12217, 19279, 25809, 13778]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường khởi đầu từ hai bàn tay trắng, trải qua giai đoạn đầu khá vất vả để tự lập sự nghiệp. Khi vượt qua chặng khó khăn ban đầu, việc kiếm tiền trở nên dễ dàng và thuận lợi hơn hẳn. Năng lực nắm giữ và quản lý tiền bạc giúp bạn thu hút nguồn thu mạnh, tích tụ tài sản lớn về lâu dài."
+  - id: "TV.TAI_BACH.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.16", "TV.TAI_BACH.CU_MON.TIEN_BAC.12", "TV.TAI_BACH.CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06", "TV.TAI_BACH.CU_MON.TIEN_BAC.08"]
+    rule_ids: [5808, 3045, 3035, 18327, 21039, 19561, 25826]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc kiếm tiền từ tay trắng nơi đông đúc thường khá vất vả, dòng tiền vào ra thất thường và nhiều rủi ro. Bạn dễ gặp cạnh tranh, tranh chấp hay rắc rối giấy tờ nếu theo lối làm ăn thiếu ngay thẳng. Tiền bạc cũng khó giữ lâu bền vì thói quen chi tiêu thiếu tính toán hoặc tâm lý cao ngạo. Do đó, bạn nên tránh đặt kỳ vọng phát nhanh quá cao để khỏi rơi vào cảnh kiếm bao nhiêu tiêu hết bấy nhiêu."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.LIEM_TRINH_THIEN_PHU.TIEN_BAC.01", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [18312, 9479, 9489, 18317, 21024, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nền tảng tiền bạc phong phú và ổn định, vừa dễ làm giàu lớn vừa biết giữ tài sản bền vững. Những nơi đông người qua lại là môi trường giúp bạn kiếm tiền thuận lợi, mang lại cuộc sống no ấm lâu dài. Dù đôi lúc có thể phát nhanh, bạn vẫn cần tỉnh táo trước cám dỗ kiếm tiền theo lối tắt thiếu minh bạch."
+  - id: "TV.TAI_BACH.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.09", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.08", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.05", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.06"]
+    rule_ids: [5815, 4218, 9479, 18412, 19911]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn kiếm tiền khá nhanh nhưng nguồn thu lại lên xuống thất thường như dòng nước chảy. Tiền bạc dễ rơi vào cảnh vào rồi lại ra, có lúc vừa đến tay đã phải chi tiêu hết. Do khó giữ tiền lâu dài nên mức độ dư dả ít khi ổn định qua từng giai đoạn. Tuy vậy, nếu công việc và đời sống tinh thần vững vàng, bạn cũng không quá lo cảnh thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.04", "TV.TAI_BACH.THAI_AM.TIEN_BAC.11", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [18319, 21028, 5811, 9479, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phương diện tiền bạc của bạn rất thuận lợi, dễ đạt cuộc sống sung túc với nguồn tích lũy vững vàng. Bạn luôn chọn cách làm ăn chân chính, lương thiện chứ không chạy theo những khoản lợi thiếu ngay thẳng. Nhờ hay gặp thời thuận lợi trong quá trình mưu sinh, bạn có khả năng gây dựng cơ nghiệp giàu có lớn."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.07"]
+    rule_ids: [18303, 21001]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường kiếm tiền của bạn khá vất vả, đòi hỏi phải bỏ ra rất nhiều công sức mới thu được kết quả. Dòng tiền ít khi đến nhẹ nhàng mà luôn gắn với sự lao lực thường xuyên. Vì vậy, việc tích lũy cũng dễ gặp cảnh eo hẹp, khiến cuộc sống khó dư dả."
+  - id: "TV.TAI_BACH.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.03", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.10", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18324, 21035, 5817, 9479, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Việc kiếm tiền của bạn diễn ra khá dễ dàng, thường có những đợt phát tài nhanh chóng và bất ngờ. Ngoài nguồn thu công khai, bạn còn hay nhận được sự hỗ trợ tài chính từ người khác giới hoặc các khoản quỹ riêng. Càng về sau, mức độ giàu có và khả năng tích lũy của bạn càng tăng lên rõ rệt."
+  - id: "TV.TAI_BACH.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAT_SAT.TIEN_BAC.02"]
+    rule_ids: [4311]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Phương diện tiền bạc của bạn thường khá chật vật, dễ rơi vào cảnh túng thiếu và khó đạt được sự dư dả. Quá trình kiếm tiền diễn ra không mấy thuận lợi, nguồn thu thường eo hẹp so với công sức bạn phải bỏ ra. Khả năng tích lũy tài sản nhìn chung còn hạn chế, khiến cuộc sống vật chất khó duy trì được sự sung túc lâu dài."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.03", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.04", "TV.TAI_BACH.THIEN_LUONG_THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04"]
+    rule_ids: [18300, 20995, 21043, 9479, 9520, 18382, 20997, 21046, 21641]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường tự lập từ hai bàn tay trắng, phải suy tính nhiều mới tạo ra nguồn thu nhập. Bên cạnh phần thu chính, bạn hay phải xoay xở khôn khéo để kiếm thêm các khoản ngoài luồng. Tiền bạc có hai mặt thất thường, lúc làm giàu khá dễ nhưng cũng có chặng bỏ nhiều công sức mà kết quả chưa tương xứng. Việc thay đổi nơi ở hay môi trường làm ăn thường giúp bạn ổn định cơ nghiệp vững hơn về sau."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG.TIEN_BAC.12", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.06"]
+    rule_ids: [9499, 9500, 18309, 18308, 21012, 25815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thời gian đầu, chuyện tiền bạc của bạn thường khá túng thiếu và dễ gặp cảnh hao hụt ngoài ý muốn. Bạn phải tự lập từ hai bàn tay trắng, dốc sức làm lụng và giữ nếp sống cần kiệm mới kiếm được tiền. Thành quả tài chính của bạn không đến sớm mà thường phát đạt muộn màng theo năm tháng. Nhờ bền bỉ gây dựng, bước vào giai đoạn về sau, kinh tế của bạn mới dần ổn định và tốt lên."
+  - id: "TV.TAI_BACH.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.TU_VI_THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_TUONG_TU_VI.TIEN_BAC.02"]
+    rule_ids: [18297, 20989, 18329, 21048, 5980, 9479, 9481, 25818, 21049]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phương diện tiền bạc của bạn rất sung túc, dễ đạt mức giàu có với nguồn tích lũy vững vàng. Bạn luôn kiếm tiền bằng con đường trung thực, ngay thẳng và giữ sự minh bạch trong các giao dịch. Nhờ vận tài chính có sức bật tốt cùng công việc thuận lợi, đời sống vật chất của bạn luôn đủ đầy lâu dài."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC.TIEN_BAC.10", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.11", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.06", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.04"]
+    rule_ids: [5803, 9504, 9505, 18305, 19766, 21005, 9479, 12217, 19279, 25809]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phương diện tiền bạc của bạn rất sáng, dễ đạt tới mức giàu có lớn cùng cơ nghiệp sung túc. Bạn đặc biệt hợp với việc tạo dựng và nắm giữ tài sản, giúp nguồn thu duy trì ổn định và phong phú. Nhờ khả năng tích lũy mạnh mẽ, bạn có thể gây dựng khối tài sản đồ sộ và vững vàng lâu dài."
+  - id: "TV.TAI_BACH.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.15", "TV.TAI_BACH.CU_MON.TIEN_BAC.13", "TV.TAI_BACH.CU_MON.TIEN_BAC.14", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06", "TV.TAI_BACH.CU_MON.TIEN_BAC.08"]
+    rule_ids: [5807, 3046, 4175, 9479, 18327, 21039, 19561, 25826]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có thể đi lên từ hai bàn tay trắng, dựng nên cơ nghiệp khá giả nhờ lối làm ăn lương thiện. Bằng sự khôn khéo và nhạy bén, bạn hay gặp những khoản thu bất ngờ dù phải đối mặt với nhiều cạnh tranh. Tuy vậy, bạn vẫn cần tính toán kỹ càng và giữ thái độ khiêm tốn, tránh đặt kỳ vọng quá cao kẻo dễ sinh hoang phí."
+  - id: "TV.TAI_BACH.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.LIEM_TRINH_THAM_LANG.TIEN_BAC.02", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.04", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.07", "TV.TAI_BACH.LIEM_TRINH_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.11"]
+    rule_ids: [18325, 21036, 18398, 21018, 18314, 21017, 9493, 25812, 25817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc của bạn thường biến động mạnh theo kiểu đến rất nhanh nhưng cũng rất dễ hao tán và rơi vào cảnh túng thiếu. Giai đoạn đầu việc kiếm tiền khá chật vật, về sau mới thuận lợi hơn và đôi khi được người khác giới hỗ trợ hoặc có quỹ riêng. Tuy nhiên, bạn dễ nảy sinh xu hướng tìm kiếm nguồn thu thiếu minh bạch để phát nhanh. Vì vậy, bạn cần đặc biệt thận trọng trong giấy tờ và giao dịch tài chính để tránh các tranh chấp hay rắc rối pháp lý."
+  - id: "TV.TAI_BACH.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.04", "TV.TAI_BACH.THAI_AM.TIEN_BAC.11", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [18319, 21028, 5811, 9479, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nền tảng tài chính rất tốt, dễ đạt đến sự giàu có lớn với lượng tiền bạc tích lũy dồi dào. Trong chuyện làm ăn, bạn luôn giữ thái độ lương thiện, chân chính và kiếm tiền từ những nguồn rõ ràng. Nhờ hay gặp thời thuận lợi, con đường gây dựng tài sản của bạn diễn ra suôn sẻ và bền vững lâu dài."
+  - id: "TV.TAI_BACH.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.07"]
+    rule_ids: [18303, 21001]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường kiếm tiền của bạn thường khá vất vả và đòi hỏi bạn phải bỏ ra nhiều công sức. Tiền bạc ít khi đến một cách nhẹ nhàng, dễ rơi vào cảnh lao lực mà thu về chẳng tương xứng. Khả năng tích lũy của bạn khó đạt mức sung túc, thường xuyên phải chật vật xoay xở để vượt qua những lúc thiếu hụt. Mọi đồng tiền làm ra đều gắn liền với sự nhọc nhằn và nỗ lực không ngừng của chính bạn."
+  - id: "TV.TAI_BACH.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.05"]
+    rule_ids: [18300, 20995, 21641, 25813]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cách kiếm tiền của bạn gắn liền với việc phải lao tâm khổ trí và tính toán kỹ lưỡng từng bước. Bạn tạo ra thu nhập bằng chính năng lực, trí óc và công sức do mình tự tay gây dựng. Quá trình tích lũy ban đầu thường đi từ hai bàn tay trắng và tốn rất nhiều tâm sức vất vả. Nhờ bền bỉ tính toán, càng về giai đoạn tuổi già bạn mới gặt hái được thành tựu vững vàng."
+  - id: "TV.TAI_BACH.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG.TIEN_BAC.11", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.06"]
+    rule_ids: [9497, 9498, 9479, 18308, 21012, 25815]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dòng tiền của bạn thường gắn với nhịp sống di chuyển nay đây mai đó, việc kiếm tiền không quá khó. Tuy vậy, thói quen chi tiêu phóng tay khiến tiền bạc dễ hao hụt và khó giữ được lâu trong tay. Bạn đi lên từ hai bàn tay trắng, việc gây dựng nền tảng tài chính thường phát đạt hơi muộn. Sang tuổi xế chiều tài chính của bạn mới vững, nhất là khi công việc và tinh thần đều ổn định."
+  - id: "TV.TAI_BACH.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.03", "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.05"]
+    rule_ids: [21044, 4433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cách mưu sinh của bạn thường gắn với việc di chuyển lưu động và làm ăn khá vất vả. Bạn có khả năng kiếm tiền tương đối dễ dàng nhưng tốc độ chi tiêu cũng diễn ra rất nhanh chóng. Tiền bạc thường vừa vào tay đã lại tiêu tán theo nhiều khoản, khiến việc tích lũy trở nên khó khăn. Dù dòng thu không quá tắc nghẽn, bạn vẫn khó giữ được số dư lâu dài bên mình."
+  - id: "TV.TAI_BACH.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.04", "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.05"]
+    rule_ids: [9479, 18317, 21024]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nền tảng tiền bạc của bạn khá phong phú, dễ đạt được cuộc sống no ấm và đầy đủ. Dòng tiền ổn định giúp bạn duy trì mức sống an tâm, thoải mái qua nhiều giai đoạn khác nhau. Khi công việc, tinh thần và các mối quan hệ bên ngoài thuận lợi, bạn càng không phải lo cảnh thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.02"]
+    rule_ids: [18329, 21048, 9479, 25818]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường kiếm tiền bằng con đường trung thực, giữ sự ngay thẳng trong công việc và các giao dịch hằng ngày. Nhờ nền tảng đó, tình hình tài chính của bạn hướng tới sự sung túc, đầy đủ và ít gặp cảnh quẫn bách. Đặc biệt khi công việc, tinh thần và các mối quan hệ bên ngoài tốt đẹp, bạn không đáng lo chuyện thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.TU_VI_THAT_SAT.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.DI_XA.01"]
+    rule_ids: [9484, 20994, 18297, 20989, 5980]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khả năng kiếm tiền của bạn có tốc độ rất nhanh, dễ nắm bắt cơ hội để tạo bước tiến tài chính bất ngờ. Dòng tiền thường tăng trưởng mạnh mẽ, giúp bạn sớm đạt đến trạng thái đầy đủ và sung túc. Khoản tích lũy dư dả giúp cuộc sống luôn vững vàng, đồng thời hòa nhịp thuận lợi cùng công việc và tinh thần."
+  - id: "TV.TAI_BACH.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.PHA_QUAN_VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.03", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.03", "TV.TAI_BACH.VU_KHUC_PHA_QUAN.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC_PHA_QUAN.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC_PHA_QUAN.TIEN_BAC.03"]
+    rule_ids: [18339, 21055, 21056, 21057, 25610, 25820, 19766, 21005, 9510, 18392, 21006]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dòng tiền của bạn biến động rất mạnh, lúc lên cao lúc xuống thấp và thường vào tay phải lại ra tay trái. Tiền bạc kiếm được có thể không ít nhưng lại tiêu tán rất nhanh, khó tụ lại thành khoản tích lũy lâu dài. Dù nền tảng vẫn có khả năng tạo ra tài sản lớn, bạn cần kiểm soát chi tiêu thật chặt để tiền khỏi trôi mất."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.06", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.02", "TV.TAI_BACH.THAI_AM.TIEN_BAC.08", "TV.TAI_BACH.THAI_AM.TIEN_BAC.10", "TV.TAI_BACH.THIEN_DONG_THAI_AM.TIEN_BAC.04", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01"]
+    rule_ids: [18321, 21029, 18309, 24335, 25816, 9502, 18308]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền và cách chi tiêu của bạn không đóng khung cố định, thường biến động theo người thân cận hoặc hoàn cảnh sống xung quanh. Bạn phải đi lên từ hai bàn tay trắng, vất vả cần kiệm và chịu nhiều lúc thành bại khó bền. Tiền bạc ban đầu dễ hao hụt và khó tích tụ, đòi hỏi bạn kiên nhẫn lao lực mới tạo ra nguồn thu. Dù không giàu lớn, cuộc sống của bạn vẫn giữ được nét phong lưu, sung túc và về tuổi già mới thật sự có dư."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_DUONG_THAI_AM.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM_THAI_DUONG.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [9479, 9516, 21030, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cách kiếm tiền và chi tiêu của bạn khá linh hoạt, dễ điều chỉnh theo hoàn cảnh sống và những người xung quanh. Nhìn chung chuyện tài chính rất thuận lợi, giai đoạn đầu còn khiêm tốn nhưng càng về sau tích lũy càng nhiều. Ngay cả khi gặp trở ngại hay lực cản ban đầu, những thử thách đó lại dễ giúp bạn bứt lên làm giàu. Khi công việc và tinh thần ổn định, bạn không đáng lo cảnh thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_DONG_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04"]
+    rule_ids: [3035, 18309, 9503, 18308, 18327, 21039]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền và cách chi tiêu của bạn không đóng khung cố định, thường biến động theo người thân cận hoặc hoàn cảnh sống xung quanh. Bạn tự lập từ hai bàn tay trắng, phải chắt chiu vất vả nơi phố thị hoặc đi làm ăn xa quê mới phát đạt được. Tiền bạc hay tụ tán thất thường, lúc kiếm được bao nhiêu tiêu hết bấy nhiêu và dễ vướng điều tiếng, tranh chấp vì tiền. Bạn cũng cần giữ mình trước tâm lý kỳ vọng quá cao hay chủ quan phóng tay lúc khấm khá, chờ về sau mới ổn định."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.06", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.01", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.02"]
+    rule_ids: [9507, 13785, 19303, 21009, 18323, 21034, 18305, 9479, 12217, 19279]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tiền bạc của bạn không bó buộc theo một khuôn cứng nhắc mà dễ xoay chuyển theo thời thế xung quanh. Bạn có nền tảng tài chính sung túc, dễ gây dựng cơ nghiệp giàu sang và có những bước bứt phá bất ngờ. Từ ngoài ba mươi tuổi trở đi, tài chính phát triển rõ rệt giúp bạn củng cố tài sản ngày càng vững chắc. Khi công việc và tinh thần cùng thuận lợi, bạn hoàn toàn yên tâm không lo thiếu thốn."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.07", "TV.TAI_BACH.THAI_DUONG_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06", "TV.TAI_BACH.CU_MON_THAI_DUONG.TIEN_BAC.01"]
+    rule_ids: [18303, 21001, 18384, 21004, 18327, 21039, 19561, 21041]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền và cách chi tiêu của bạn không đóng khung cố định, thường biến động theo người thân cận hoặc hoàn cảnh sống xung quanh. Những năm đầu kiếm tiền khá vất vả, dễ gặp cảnh cạnh tranh, tranh chấp khiến thành quả tài chính lúc được lúc mất. Bạn có khả năng lập nghiệp từ tay trắng tại chốn thị tứ, nhưng dễ hao tán khi tự mãn hoặc thiếu tính toán. Dù không nên đặt kỳ vọng quá cao ban đầu, từ trung vận trở đi nguồn tiền của bạn sẽ tích tụ sung mãn hơn."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO_THAI_AM.TIEN_BAC.04", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.05", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_AM_THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.04"]
+    rule_ids: [4355, 9522, 18300, 20995, 18320, 9479, 21031, 21641]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nguồn thu và cách chi tiêu của bạn thường uyển chuyển theo hoàn cảnh sống và sự tác động của môi trường xung quanh. Bạn tự lực lập nghiệp từ hai bàn tay trắng, phải suy tính nhiều và dồn nhiều tâm sức mới tạo ra tiền. Dù quá trình kiếm sống khá vất vả, bạn vẫn gây dựng được cơ nghiệp khá giả và cuộc sống sung túc. Càng về sau thành quả càng rõ nét, nhất là khi công việc và tinh thần đều ổn định."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_LUONG_THIEN_DONG.TIEN_BAC.01"]
+    rule_ids: [9501, 18395, 21014, 18310, 9479, 18308, 21012, 21045]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhịp tiền bạc của bạn thường linh hoạt theo hoàn cảnh và sự gắn kết với những người gần gũi. Bạn đi lên từ hai bàn tay trắng, nhưng đủ sức tạo dựng sự giàu có vượt trội so với thế hệ trước. Hoạt động buôn bán kinh doanh càng về lâu dài càng phát đạt, mang lại nền tảng tài chính sung túc. Dù thời điểm phát đạt đến hơi muộn, bạn ít phải lo thiếu thốn khi công việc và tinh thần thuận lợi."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.07", "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.03", "TV.TAI_BACH.THIEN_LUONG_THAI_DUONG.TIEN_BAC.02", "TV.TAI_BACH.THAI_DUONG_THIEN_LUONG.TIEN_BAC.01"]
+    rule_ids: [18303, 21001, 21044, 4434, 18385]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền và cách chi tiêu của bạn không đóng khung cố định, thường biến động theo người thân cận hoặc hoàn cảnh sống xung quanh. Thời gian đầu, việc làm ăn và kiếm tiền của bạn thường khá chật vật, nhiều vất vả và dễ gặp lúc khốn khó. Nguồn thu của bạn không đến dễ dàng mà đòi hỏi phải mưu tính kỹ lưỡng mới tạo ra tiền bạc. Nhờ bền bỉ tính toán, càng về sau tài chính của bạn càng khá giả và đủ sức vươn tới mức giàu lớn."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06"]
+    rule_ids: [18300, 20995, 9479, 9521, 18327, 21039, 19561]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dòng tiền và thói quen chi tiêu của bạn thường biến chuyển theo môi trường sống và người đồng hành. Bạn lập nghiệp từ tay trắng nơi phố thị, phải bỏ nhiều tâm sức tính toán và cạnh tranh quyết liệt mới sinh lời. Nhờ xông xáo trong kinh doanh, bạn vẫn có cơ hội làm giàu dù nguồn thu chịu nhiều sức ép ganh đua. Tuy vậy, hãy tránh đặt kỳ vọng quá cao hay chủ quan lúc dư dả kẻo dễ chi tiêu hoang phí."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.TU_VI_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG_TU_VI.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18325, 21036, 18297, 20989, 5980, 9486, 21037, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cách quản lý tiền bạc của bạn thường xoay chuyển theo hoàn cảnh xung quanh thay vì theo khuôn mẫu cố định. Nền tài chính nhìn chung ở mức vừa đủ, có thể được hưởng phần thừa kế ban đầu nhưng về sau dễ suy giảm. Do khả năng tích lũy khó bứt phá và có lúc dễ rơi vào cảnh túng thiếu, bạn nên giữ thế ổn định thay vì mạo hiểm."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.03", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.04"]
+    rule_ids: [18300, 20995, 21043, 9479, 9520, 18382, 20997]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tiền bạc của bạn dễ đổi hướng theo hoàn cảnh và môi trường sống chứ không đứng yên một chỗ. Bạn tự lập từ hai bàn tay trắng, phải tính toán nhiều và khéo xoay xở mới có thêm khoản thu ngoài luồng. Dù vẫn có cơ hội làm giàu, đôi lúc công sức bỏ ra nhiều mà khoản dư thực tế lại chưa tương xứng. Việc thay đổi chỗ ở hoặc chuyển môi trường làm ăn thường giúp bạn dựng cơ nghiệp vững hơn ở giai đoạn muộn."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.LIEM_TRINH_THAM_LANG.TIEN_BAC.02", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.04", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.07", "TV.TAI_BACH.LIEM_TRINH_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18325, 21036, 18398, 21018, 18314, 21017, 9493, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền và cách chi tiêu của bạn không đóng khung cố định, thường biến động theo người thân cận hoặc hoàn cảnh sống xung quanh. Tiền bạc dễ rơi vào cảnh lên nhanh rồi hao hụt gấp, khiến bạn nhiều lúc chật vật và áp lực trước các khoản chi tiêu. Dù thỉnh thoảng có người khác giới hoặc nguồn thu kín đáo hỗ trợ, giai đoạn đầu bạn vẫn gặp nhiều trở ngại tài chính. Về sau việc kiếm tiền mới dễ thở hơn, nhưng bạn cần giữ giấy tờ và giao dịch thật chặt chẽ để tránh rắc rối."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.05", "TV.TAI_BACH.THIEN_DONG_THAI_AM.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG_THAI_AM.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05"]
+    rule_ids: [18320, 9495, 9479, 18308, 18393, 21012]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cách kiếm tiền và chi tiêu của bạn khá uyển chuyển, dễ thay đổi theo hoàn cảnh sống cùng những người xung quanh. Bạn tự lập từ hai bàn tay trắng, từng bước gây dựng thu nhập và tích lũy bền bỉ theo năm tháng. Giai đoạn đầu có thể tiến triển hơi chậm, nhưng càng về sau nguồn thu càng dư dả và giữ được sự sung túc suốt đời."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_DUONG_THAI_AM.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM_THAI_DUONG.TIEN_BAC.01", "TV.TAI_BACH.THAI_AM.TIEN_BAC.09"]
+    rule_ids: [9479, 9516, 21030, 25807]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dòng tiền của bạn không đi theo một khuôn cố định mà thường biến chuyển theo môi trường sống xung quanh. Nhìn chung phương diện tài chính rất thuận lợi, khởi đầu còn khiêm tốn nhưng càng về sau tích lũy càng nhiều. Ngay cả khi có vật cản hay sức ép kìm hãm đi cùng, cơ hội làm giàu của bạn lại càng rộng mở. Khi công việc và tinh thần cùng ổn định, bạn không phải lo cảnh thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.CU_MON.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_DONG_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04"]
+    rule_ids: [3035, 18309, 9503, 18308, 18327, 21039]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền và cách chi tiêu của bạn không đóng khung cố định, thường biến động theo người thân cận hoặc hoàn cảnh sống xung quanh. Tiền bạc hay tụ tán thất thường, lúc kiếm được bao nhiêu dễ tiêu hết bấy nhiêu nên bạn phải cần kiệm mới giữ được. Chuyện thu chi cũng dễ vướng điều tiếng, tranh chấp, đồng thời cần tránh tâm lý chủ quan thiếu tính toán kẻo chi tiêu hoang phí. Tự lập làm ăn xa quê hoặc nơi phố thị sẽ giúp tài chính của bạn ổn định hơn về sau."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.VU_KHUC_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.06", "TV.TAI_BACH.THAM_LANG_VU_KHUC.TIEN_BAC.02", "TV.TAI_BACH.VU_KHUC.TIEN_BAC.13", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01"]
+    rule_ids: [9507, 13785, 19303, 21009, 18323, 21034, 18305, 10686, 24017, 9479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Thói quen thu chi của bạn linh hoạt theo hoàn cảnh và ảnh hưởng từ những người gần gũi. Dù vậy, sức bật tài chính của bạn rất mạnh, dễ có cơ hội phát đạt bất ngờ để dựng nên cơ nghiệp giàu sang. Từ ngoài ba mươi tuổi trở đi, nguồn thu mở rộng rõ rệt giúp bạn tích lũy tài sản vững vàng và sống đủ đầy."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.14", "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.12", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04"]
+    rule_ids: [18384, 21004, 4175, 9511, 9513, 9479, 18327, 21039]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nguồn thu và cách quản lý tiền của bạn dễ xoay chuyển theo hoàn cảnh sống và môi trường làm việc. Bạn tự lập làm ăn nơi phố thị với khả năng kiếm tiền tốt, song giai đoạn đầu thu nhập hay lên xuống thất thường. Bước sang trung vận trở đi, tài chính mới ổn định và bước vào giai đoạn sung mãn, đủ đầy hơn. Dù vậy, bạn tránh đặt kỳ vọng quá cao hay tính toán sơ sài khi thuận lợi kẻo dễ hao hụt vốn."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_AM.TIEN_BAC.06", "TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_CO_THAI_AM.TIEN_BAC.03", "TV.TAI_BACH.THAI_AM.TIEN_BAC.08", "TV.TAI_BACH.THAI_AM.TIEN_BAC.10", "TV.TAI_BACH.THIEN_CO_THAI_AM.TIEN_BAC.05"]
+    rule_ids: [18321, 21029, 18300, 20995, 20998, 24335, 25816, 9523]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền và cách chi tiêu của bạn không đóng khung cố định, thường biến động theo người thân cận hoặc hoàn cảnh sống xung quanh. Việc kiếm tiền diễn ra khá chậm chạp và vất vả, đòi hỏi bạn phải lao tâm tính toán nhiều nhưng làm ăn vẫn dễ gặp trắc trở. Tiền bạc kiếm được thường khó tích tụ bền vững, lúc được lúc mất nên bạn khó tạo bước nhảy vọt để giàu lớn. Dù vậy, bạn vẫn có thể giữ mức chi tiêu đủ dùng và tránh được cảnh túng quẫn nếu kiên trì về sau."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.03", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.01", "TV.TAI_BACH.THIEN_DONG.TIEN_BAC.05", "TV.TAI_BACH.THIEN_LUONG_THIEN_DONG.TIEN_BAC.01"]
+    rule_ids: [9501, 18395, 21014, 18310, 9479, 18308, 21012, 21045]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cách kiếm tiền của bạn không đóng khung cứng nhắc mà thích nghi linh hoạt theo thời thế xung quanh. Bạn tự lập từ hai bàn tay trắng nhưng có khả năng gây dựng mức sống sung túc vượt xa thế hệ trước. Hoạt động buôn bán, giao thương càng làm lâu năm càng mở mang thuận lợi, giúp nguồn thu tăng đều. Dù thành quả lớn đến hơi muộn, nền tảng tích lũy khi bước về sau lại rất vững chắc."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAI_DUONG.TIEN_BAC.13", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THAI_DUONG_THIEN_LUONG.TIEN_BAC.01"]
+    rule_ids: [9512, 9479, 18385]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tiền bạc của bạn thường uyển chuyển theo hoàn cảnh sống và sự kết nối với người xung quanh. Con đường kiếm tiền khá sáng sủa, mở ra nền tảng để bạn hướng tới mức sống giàu có lớn. Tuy vậy, thành quả đi liền với sự tính toán và sắp xếp kế hoạch khéo léo mới đạt tới độ sung túc vượt trội. Khi công việc và đời sống tinh thần ổn định, bạn không phải lo chuyện thiếu hụt."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO_CU_MON.TIEN_BAC.01", "TV.TAI_BACH.CU_MON.TIEN_BAC.03", "TV.TAI_BACH.CU_MON.TIEN_BAC.04", "TV.TAI_BACH.CU_MON.TIEN_BAC.06"]
+    rule_ids: [18300, 20995, 9479, 9521, 18327, 21039, 19561]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dòng tiền và thói quen chi tiêu của bạn dễ đổi hướng theo môi trường sống xung quanh. Bạn gây dựng tài chính từ hai bàn tay trắng nơi phố thị, phải suy tính nhiều và cạnh tranh gay gắt mới sinh lời. Sự xông xáo trong kinh doanh vẫn giúp bạn có cơ hội khá giả giữa môi trường buôn bán nhiều ganh đua. Tuy nhiên, bạn tránh đặt kỳ vọng quá cao hay chủ quan lúc dư dả kẻo dễ tiêu xài hoang phí."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.TU_VI.TIEN_BAC.01", "TV.TAI_BACH.TU_VI.DI_XA.01", "TV.TAI_BACH.TU_VI_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG_TU_VI.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18325, 21036, 18297, 20989, 5980, 9486, 21037, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cách kiếm và giữ tiền của bạn dễ biến động theo hoàn cảnh và những người thân cận xung quanh. Nền tài chính thường ở mức trung bình, có thể hưởng phần thừa kế ban đầu nhưng về sau dễ suy giảm. Nếu không cẩn trọng, túi tiền vẫn có lúc rơi vào cảnh chật vật khó giữ tụ lâu dài. Vì vậy, cách tốt nhất là giữ thế ổn định và tránh mạo hiểm liều lĩnh kẻo hao hụt vốn."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THIEN_CO.TIEN_BAC.01", "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.02", "TV.TAI_BACH.SANG_SUA_CHINH_TINH.DI_XA.01", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.02", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.03", "TV.TAI_BACH.THIEN_CO_THIEN_LUONG.TIEN_BAC.04"]
+    rule_ids: [18300, 20995, 21043, 9479, 9520, 18382, 20997]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phương diện tiền bạc của bạn không bó hẹp theo khuôn cố định mà xoay chuyển theo môi trường sống. Bạn tự mình gây dựng từ đầu, phải tính toán nhiều và khéo xoay xở mới có thêm khoản thu ngoài luồng. Khả năng đạt mức sung túc vẫn hiện hữu, nhất là khi bạn thay đổi chỗ ở hay môi trường làm ăn. Dù vậy, công sức bỏ ra khá nặng nề mà kết quả đôi lúc chưa tương xứng, phải chờ đến tuổi muộn mới thành tựu."
+  - id: "TV.TAI_BACH.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.TAI_BACH.THAM_LANG.TIEN_BAC.04", "TV.TAI_BACH.LIEM_TRINH_THAM_LANG.TIEN_BAC.02", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.04", "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.07", "TV.TAI_BACH.LIEM_TRINH_THAM_LANG.TIEN_BAC.01", "TV.TAI_BACH.THAM_LANG.TIEN_BAC.09"]
+    rule_ids: [18325, 21036, 18398, 21018, 18314, 21017, 9493, 25812]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng tiền và cách chi tiêu của bạn không đóng khung cố định, thường biến động theo người thân cận hoặc hoàn cảnh sống xung quanh. Nguồn tiền dễ rơi vào trạng thái đến nhanh rồi hao hụt gấp, khiến bạn hay phải lo âu, vất vả xoay xở vì chuyện chi tiêu. Giai đoạn đầu làm ăn gặp nhiều trắc trở dù đôi khi vẫn có người khác giới hoặc khoản thu kín đáo đứng sau hỗ trợ. Về sau việc kiếm tiền tuy dễ thở hơn trước, nhưng bạn cần giữ gìn giấy tờ và giao dịch minh bạch để tránh vướng rắc rối."

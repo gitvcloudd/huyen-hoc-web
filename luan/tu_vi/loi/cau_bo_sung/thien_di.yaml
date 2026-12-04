@@ -1,0 +1,1922 @@
+# Thư viện câu bổ sung cung Thiên Di (WP6, Nam phái)
+muc_loi:
+  - id: "TV.THIEN_DI.THIEN_LUONG.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19699, 23983]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài làm ăn, bạn dễ gặp nhiều điểm thuận hỗ trợ để trở thành người buôn bán lớn."
+      - "Môi trường bên ngoài có nhiều yếu tố tốt nâng đỡ, giúp bạn rộng đường kinh doanh quy mô lớn và gặt hái thành quả."
+  - id: "TV.THIEN_DI.PHA_QUAN.DI_XA.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "di_xa"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20854]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài xã hội với nhiều điểm thuận nâng đỡ, bạn dễ trở thành người rất tháo vát."
+      - "Nhờ những yếu tố tốt hỗ trợ từ môi trường bên ngoài, bạn xoay xở rất tháo vát mỗi khi đi xa."
+  - id: "TV.THIEN_DI.LOC_TON.TIEN_BAC.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13619, 20146, 24534, 13620, 20147, 24535]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn ra ngoài kiếm tiền khá dễ dàng, lợi lộc thu về nhiều vô kể."
+      - "Môi trường bên ngoài mang lại cho bạn nguồn lợi lớn, giúp việc tích lũy lâu dài luôn thuận lợi và sung túc."
+  - id: "TV.THIEN_DI.DA_LA.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20887]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài gặp nhiều va chạm bất lợi, bạn dễ vướng điều tiếng và phải chịu cảnh làm việc dưới quyền người khác."
+      - "Nếu thiếu thuận lợi trong giao tiếp bên ngoài, bạn dễ gặp nhiều lời bàn tán và khó tránh thế lép vế trước người khác."
+  - id: "TV.THIEN_DI.THIEN_LUONG.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13025]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù vốn không quá hợp chuyện thương trường, khi ra ngoài gặp nhiều điểm thuận bạn lại buôn bán phất lên bất ngờ."
+      - "Vốn ít có duyên với kinh doanh, nhưng khi ra ngoài gặp nhiều yếu tố nâng đỡ, việc buôn bán của bạn lại khởi sắc bất ngờ."
+  - id: "TV.THIEN_DI.GAP_HOA.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [5562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp thời khi ra ngoài, thường lui tới chốn quyền quý và có vị thế lớn được mọi người kính trọng."
+      - "Ngoài xã hội, bạn nắm giữ tiếng nói có trọng lượng, hay giao du với giới quyền quý và thường được tin cậy."
+  - id: "TV.THIEN_DI.GAP_HOA.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9290]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài xã hội, bạn hay lui tới những nơi quyền quý và giữ được danh giá đáng nể."
+      - "Bạn dễ kết giao với người có địa vị cao, đồng thời nhận được sự kính trọng từ nhiều người xung quanh."
+  - id: "TV.THIEN_DI.GAP_HOA.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18571]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Mỗi khi đi xa hay ra nước ngoài, mọi công việc của bạn đều diễn ra suôn sẻ và rất thuận lợi."
+      - "Chuyến đi xa mang lại nhiều may mắn lớn, giúp bạn giải quyết các việc bên ngoài hết sức hanh thông."
+  - id: "TV.THIEN_DI.CHIEU.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [12114]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi đối phương bên ngoài nắm được thế chính nghĩa, sớm muộn bạn cũng chịu thua thiệt về tiền bạc hoặc tinh thần kèm tai tiếng."
+      - "Nếu phía đối diện chiếm ưu thế về lẽ phải, bạn khó tránh khỏi tổn thất vật chất lẫn điều tiếng kéo dài."
+  - id: "TV.THIEN_DI.THAI_DUONG.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14427]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Những bất lợi nơi xứ người đã được giảm bớt phần nào, bạn rất hợp rời xa quê hương để phát triển sự nghiệp."
+      - "Đi xa khỏi nơi chôn rau cắt rốn mở ra hướng tiến tốt hơn cho bạn, bởi các cản trở lớn đã vơi bớt."
+  - id: "TV.THIEN_DI.THIEN_KHOI.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13301, 18567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi đi xa hay ra nước ngoài, bạn dễ gặp người có vị thế nâng đỡ và mọi việc đều rất hanh thông."
+      - "Bước chân ra ngoài xã hội, bạn thường có duyên gặp gỡ giới quyền quý giúp mọi sự đi xa đều suôn sẻ."
+  - id: "TV.THIEN_DI.KINH_DUONG.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18575]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi ra ngoài gặp may mắn và được nhiều người giúp đỡ, bạn đến nơi phố thị đông đúc mới dễ phát tài."
+      - "Môi trường thành thị sầm uất cùng sự hỗ trợ từ xung quanh là nơi giúp bạn làm ăn khấm khá."
+  - id: "TV.THIEN_DI.DA_LA.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18577]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi ra ngoài làm ăn, bạn dễ gặp may mắn, có người tốt nâng đỡ và kiếm được tiền bạc."
+      - "Bước ra xã hội, bạn thường được nhiều người giúp đỡ đúng lúc nên công việc làm ăn dễ phát tài."
+  - id: "TV.THIEN_DI.TA_PHU.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20869]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi giao thiệp bên ngoài, bạn dễ vướng phải điều tiếng và những lời bàn tán không hay."
+      - "Mối quan hệ xã giao bên ngoài đôi lúc kéo theo tai tiếng, khiến bạn phải bận tâm trước lời ra tiếng vào."
+  - id: "TV.THIEN_DI.TA_PHU.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20870]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài giao du, bạn dễ vướng vào chuyện tai tiếng và những lời dị nghị quanh mình."
+      - "Môi trường bên ngoài có lúc khiến bạn mang điều tiếng không đáng có trong các mối quan hệ."
+  - id: "TV.THIEN_DI.DA_LA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20886]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi làm ăn ở bên ngoài với nhiều điều kiện thuận lợi, bạn gặp được người tốt giúp đỡ và thu về nguồn tiền tốt."
+      - "Nhờ nhiều yếu tố tốt hỗ trợ lúc xa nhà, bạn dễ gặp người nâng đỡ và gặt hái lợi nhuận."
+  - id: "TV.THIEN_DI.GAP_HOA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9289]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài làm ăn, bạn kiếm tiền khá dễ dàng, hay gặp may mắn và buôn bán phát tài."
+      - "Vận may thường đồng hành với bạn ngoài xã hội, giúp việc kinh doanh buôn bán diễn ra thuận lợi và sinh lời."
+  - id: "TV.THIEN_DI.GAP_HOA.BAN_BE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18570]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Những chuyến xuất ngoại hay đi xa của bạn thường gặp nhiều thuận lợi lớn trong mọi mặt."
+      - "Ra nước ngoài hoặc đi làm ăn xa, bạn đều có được sự hanh thông và nhiều kết quả tốt đẹp."
+  - id: "TV.THIEN_DI.TA_PHU.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18563, 20867]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn càng năng động khi ra ngoài thì càng dễ có người tốt giúp đỡ nâng đỡ, lúc gặp việc lại thêm may mắn."
+      - "Sự xông xáo ngoài xã hội giúp bạn dễ gặp người tốt giúp đỡ nâng đỡ, ngay cả khi có việc vẫn đón nhiều may mắn."
+  - id: "TV.THIEN_DI.HOA_TINH.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18581]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi ra ngoài gặp may mắn, bạn nên chọn nơi náo nhiệt, đông vui để làm ăn mới dễ phát tài."
+      - "Môi trường sôi động kết hợp cùng việc được nhiều người giúp đỡ sẽ giúp bạn kiếm tiền thuận lợi hơn."
+  - id: "TV.THIEN_DI.LINH_TINH.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18583]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ có thêm nhiều điểm thuận lợi đi cùng khi ra ngoài, bạn hay gặp may mắn và mọi việc dễ hanh thông."
+      - "Khi ra ngoài trong bối cảnh nhiều thuận lợi nâng đỡ, bạn dễ gặp vận may và mọi sự đều hanh thông."
+  - id: "TV.THIEN_DI.HOA_TINH.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20889]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi ra ngoài và có người tốt nâng đỡ, bạn dễ gặp những khoản thu bất ngờ ngoài dự tính."
+      - "Nhờ nhiều điều kiện thuận lợi hỗ trợ lúc đi xa, bạn hay bất ngờ có được những khoản tiền bạc đáng kể."
+  - id: "TV.THIEN_DI.GAP_HOA.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9291]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn hay có dịp lui tới những nơi quyền thế, ra ngoài có danh giá và được nhiều người kính trọng."
+      - "Bước ra xã hội, bạn thường tiếp xúc với người có uy quyền, giữ được danh giá và sự nể trọng từ xung quanh."
+  - id: "TV.THIEN_DI.GAP_HOA.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18569]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi đi xa hoặc ra nước ngoài, mọi dự tính và công việc của bạn thường diễn ra rất suôn sẻ, thuận lợi lớn."
+      - "Những chuyến xuất ngoại hứa hẹn mang lại cho bạn sự hanh thông rõ rệt, hầu như việc gì cũng gặp nhiều may mắn."
+  - id: "TV.THIEN_DI.THIEN_VIET.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13300, 18568]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi ra ngoài xã hội, bạn giữ được tâm thế ung dung và thường nhờ cậy được bạn bè giúp đỡ."
+      - "Phong thái thong thả lúc giao tiếp bên ngoài giúp bạn dễ kết nối và có bạn bè sẵn sàng hỗ trợ."
+  - id: "TV.THIEN_DI.THIEN_MA.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18615]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài làm ăn, bạn dễ rơi vào cảnh long đong, phải chạy vạy ngược xuôi khá vất vả."
+      - "Cuộc sống bên ngoài của bạn thường gắn với sự di chuyển tất bật, lắm phen vất vả và ít được an nhàn."
+  - id: "TV.THIEN_DI.GIAP.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18617, 20894]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Suốt đời khi ra ngoài hay đi xa, bạn thường có nhiều người quyền thế ở bên nâng đỡ và che chở."
+      - "Cơ hội xuất ngoại và giao tiếp xã hội của bạn luôn có sự bảo bọc, giúp sức từ những người có vị thế cao."
+  - id: "TV.THIEN_DI.THAI_AM.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [12203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có duyên đi xa hoặc ra nước ngoài làm ăn để tự tay lập nên cơ nghiệp riêng."
+      - "Việc xuất ngoại mở ra cơ hội thuận lợi giúp bạn từng bước gây dựng và lập nên cơ nghiệp."
+  - id: "TV.THIEN_DI.VU_KHUC.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20781]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài giao tiếp, bạn dễ vướng phải những chuyện bàn tán và mang điều tiếng không hay."
+      - "Trong giao tiếp xã hội, bạn hay gặp chuyện lời ra tiếng vào khiến chính mình dễ mang tai tiếng."
+  - id: "TV.THIEN_DI.VU_KHUC.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20782]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài làm việc hay kết giao, bạn khá dễ bị cuốn vào những lời đàm tiếu và mang tiếng xấu."
+      - "Những va chạm khi ra ngoài xã hội dễ khiến bạn vướng vào điều tiếng và lời bàn tán không hay."
+  - id: "TV.THIEN_DI.VU_KHUC.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20783]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi tiếp xúc với môi trường bên ngoài, bạn dễ gặp cảnh mang tai tiếng từ những chuyện bàn tán xung quanh."
+      - "Các mối quan hệ bên ngoài dễ kéo theo lời qua tiếng lại khiến bạn phải mang điều tiếng."
+  - id: "TV.THIEN_DI.VU_KHUC.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20784]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài làm việc và giao tiếp, bạn dễ vướng chuyện bàn ra tán vào mà mang điều tiếng."
+      - "Bước chân ra ngoài xã hội, bạn dễ chịu nhiều lời xì xào và mang tai tiếng."
+  - id: "TV.THIEN_DI.TA_PHU.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20868]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong giao tiếp ngoài xã hội, bạn dễ vướng phải tai tiếng và những lời bàn tán không hay."
+      - "Bước ra môi trường bên ngoài, bạn có nguy cơ gặp cảnh lời ra tiếng vào dẫn đến mang tai tiếng."
+  - id: "TV.THIEN_DI.TA_PHU.BAN_BE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20871]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài làm việc hoặc kết nối mọi người, bạn rất dễ bị vướng vào chuyện điều tiếng."
+      - "Những lời đàm tiếu nơi môi trường bên ngoài có thể khiến bạn dễ mang tiếng xấu ngoài ý muốn."
+  - id: "TV.THIEN_DI.LOC_TON.TIEN_BAC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20880]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi ra ngoài giao dịch hay hợp tác, bạn thường dễ chịu phần thua thiệt về mình."
+      - "Bước ra môi trường bên ngoài, bạn hay rơi vào hoàn cảnh bất lợi và chịu thiệt thòi về tiền bạc."
+  - id: "TV.THIEN_DI.LOC_TON.TIEN_BAC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20881]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bước ra xã hội làm ăn, bạn hay gặp cảnh phải chịu phần thua thiệt so với người khác."
+      - "Trong các cuộc thương lượng hay chuyện tiền nong bên ngoài, phần thiệt thòi thường dễ nghiêng về phía bạn."
+  - id: "TV.THIEN_DI.THIEN_MA.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [5241, 5254]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn hay đi đây đi đó và làm những công việc mang tính lưu động. Cuộc sống cũng dễ mở ra dịp du lịch, xuất ngoại hoặc làm công vụ ở nước ngoài."
+      - "Công việc bên ngoài của bạn gắn với sự dịch chuyển, ít khi ngồi yên một chỗ. Bạn cũng thường xa nhà, hay đi du lịch hoặc công tác nơi xứ người."
+  - id: "TV.THIEN_DI.DAI_HAO.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1829]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài xã hội, bạn dễ bị hao tốn tiền bạc và phải đi xa quê hương để lập nghiệp. Chỗ ăn ở của bạn cũng thường xuyên thay đổi qua nhiều nơi."
+      - "Cuộc sống xa nhà và chuyện dời chuyển nơi cư trú nhiều lần là nét quen thuộc trong hành trình lập nghiệp của bạn. Ra ngoài chi tiêu hay phát sinh khoản tốn kém."
+  - id: "TV.THIEN_DI.THIEN_MA.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3265]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn rất có duyên với những chuyến đi xa, hay đi du lịch hoặc có dịp xuất ngoại. Công việc bên ngoài thường mang tính lưu động và có cơ hội phụ trách công vụ ở nước ngoài."
+      - "Nhịp sống bên ngoài của bạn năng động nhờ thường xuyên dịch chuyển và du lịch nhiều nơi. Bạn cũng dễ đảm nhận các công việc mang tính lưu động hoặc công tác tại nước ngoài."
+  - id: "TV.THIEN_DI.THIEN_KHOI.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9284]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài xã hội, bạn dễ gặp nhiều người tốt giúp đỡ và thường có cơ hội gần gũi những người quyền cao chức trọng."
+      - "Môi trường giao tiếp xung quanh hay mang đến cho bạn nhiều người sẵn lòng nâng đỡ, đồng thời dễ tiếp cận giới có chức vụ cao."
+  - id: "TV.THIEN_DI.LOC_TON.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18572, 20877]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài hay đi xa, bạn thường có nguồn thu và điều kiện ăn mặc đủ đầy, vừa ý."
+      - "Chuyện ăn mặc và tiền nong của bạn khá thuận lợi mỗi lúc rời nhà đi làm ăn xa."
+  - id: "TV.THIEN_DI.KINH_DUONG.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18576]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài giao tiếp, bạn dễ bất hòa và khó vừa lòng với mọi người quanh mình. Tiền bạc cũng hay lúc tụ lúc tán, khó giữ ổn định."
+      - "Mối quan hệ bên ngoài của bạn thường thiếu hòa khí, dễ gây cảm giác không ưng ý. Nguồn tiền cũng khá thất thường, lúc có trong tay rồi lại vơi đi."
+  - id: "TV.THIEN_DI.KINH_DUONG.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20885]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài lập nghiệp, bạn dễ rơi vào vai trò làm dưới quyền người khác với nhiều va chạm, xô xát."
+      - "Nếu thiếu định hướng rõ ràng, bạn dễ vướng vào những công việc nặng tính sai khiến và va chạm ngoài đời."
+  - id: "TV.THIEN_DI.KINH_DUONG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3497]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài buôn bán hay làm nghề kỹ thuật, bạn dễ phát đạt và gặp người tốt giúp đỡ nâng đỡ. Dù vậy vẫn có kẻ xấu dòm ngó, nếu gặp thêm bất lợi dễ vướng điều tiếng, tai nạn."
+      - "Đi ra ngoài làm ăn hoặc theo nghề khéo tay, bạn dễ phát đạt và có người tốt hỗ trợ. Tuy nhiên vẫn có người xấu dòm ngó, khi gặp thêm bất lợi dễ nảy sinh miệng tiếng và tai nạn."
+  - id: "TV.THIEN_DI.DIA_KIEP.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3595]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi đi xa nhà, bạn cần cẩn trọng giữ an toàn cho mình trước những biến cố bất ngờ. Đồng thời, hãy đề phòng người có hiềm khích tìm cách gây bất lợi."
+      - "Những chuyến đi xa dễ tiềm ẩn rủi ro đột ngột đòi hỏi bạn phải luôn đề cao cảnh giác. Bạn cũng nên tránh xung đột để phòng kẻ xấu ngầm tìm cơ hội gây hại."
+  - id: "TV.THIEN_DI.THAI_TUE.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3797]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong giao tiếp bên ngoài, bạn dễ vướng lời qua tiếng lại và điều tiếng không hay. Những bất đồng với người ngoài cũng dễ leo thang thành cãi vã hoặc thưa kiện."
+      - "Khi tiếp xúc xã hội, bạn hay gặp rắc rối về miệng tiếng và tranh cãi gay gắt. Mâu thuẫn với người ngoài cũng dễ nảy sinh cãi vã hay thưa kiện."
+  - id: "TV.THIEN_DI.VAN_XUONG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9282]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài xã hội, bạn hay gặp người tốt sẵn lòng nâng đỡ và thường được gần gũi giới có địa vị, quyền chức cao."
+      - "Môi trường bên ngoài mang đến cho bạn nhiều người tốt giúp đỡ hỗ trợ. Bạn cũng có dịp tiếp xúc, làm việc gần với những người nắm giữ vị thế cao trọng."
+  - id: "TV.THIEN_DI.TA_PHU.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9286]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Mỗi khi ra ngoài làm việc hay giao tiếp, bạn thường gặp nhiều người sẵn sàng hỗ trợ."
+      - "Bạn có duyên nhận được sự chung tay, giúp sức từ khá nhiều người xung quanh khi bước ra xã hội."
+  - id: "TV.THIEN_DI.GAP_HOA.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9292]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài giao thiệp, bạn hay vướng vào những lời đàm tiếu và nhiều chuyện gây phiền lòng."
+      - "Bạn dễ gặp cảnh bực bội, buồn phiền vì những chuyện miệng tiếng khi tiếp xúc với môi trường bên ngoài."
+  - id: "TV.THIEN_DI.GAP_HOA.BAN_BE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18620]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài, bạn dễ bị người khác để bụng thù ghét, oán giận nên rơi vào cảnh lẻ loi, không ai gần gũi."
+      - "Trong giao tiếp bên ngoài, bạn dễ gặp người thù oán khiến mình rơi vào cảnh đơn độc, chẳng có ai thân cận."
+  - id: "TV.THIEN_DI.VAN_XUONG.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18558]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài, bạn có duyên gặp người sang trọng và làm ăn ngày càng phát đạt. Dù vậy, vẫn có những kẻ ganh ghét, lòng dạ hẹp hòi không phục bạn."
+      - "Bạn dễ kết giao với người có vị thế tốt và thu được kết quả khấm khá khi ra ngoài. Tuy nhiên, sự thành công ấy lại khiến kẻ tiểu nhân ấm ức, không phục."
+  - id: "TV.THIEN_DI.VAN_XUONG.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [20855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi đi xa hoặc xuất ngoại, bạn dễ gặp được người tốt giúp đỡ nâng đỡ và làm ăn phát đạt."
+      - "Những chuyến đi xa hay ra nước ngoài giúp bạn có cơ hội gặp người sang trọng, từ đó phát triển thuận lợi."
+  - id: "TV.THIEN_DI.TUE_PHA.DI_XA.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "di_xa"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1772, 5346]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài tiếp xúc, bạn dễ có thói quen khích bác, châm chọc người khác. Tính thích trêu đùa, phá phách cũng khiến lời nói đôi lúc thiếu chừng mực."
+      - "Ra ngoài xã hội, bạn hay buông lời châm chọc, thích trêu ghẹo và phá đám người xung quanh, dễ tạo ấn tượng thiếu lễ độ."
+  - id: "TV.THIEN_DI.DAO_HOA.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3197]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Ra ngoài bạn dễ được người khác giới giúp về việc làm và tiền bạc, nhưng thiếu chừng mực lại sinh rắc rối tình cảm."
+      - "Sức hút cá nhân giúp bạn được người khác giới nâng đỡ trong công việc, song nếu gặp trắc trở lại dễ phiền lụy vì tình cảm."
+  - id: "TV.THIEN_DI.DIA_KHONG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài mưu sinh, bạn dễ phải bon chen cực nhọc, làm ăn lúc được lúc mất và hay xích mích gây gổ. Chuyện tình cảm cũng dễ nhạt phai, thường xa quê hoặc gia đình chia cách."
+      - "Bước ra xã hội, bạn thường phải làm việc nặng nhọc trong khi chuyện làm ăn lại bấp bênh. Tình cảm quanh bạn cũng dễ bạc bẽo, thường xa quê hoặc gia đình ly tán."
+  - id: "TV.THIEN_DI.TUYET.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3949]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cuộc sống bên ngoài của bạn thường gắn với cảnh phải đi xa nhà, nay đây mai đó khá vất vả."
+      - "Bạn thường di chuyển liên tục, ít khi được ở yên một chỗ và phải tự xoay xở nhiều ngoài xã hội."
+  - id: "TV.THIEN_DI.THIEN_VIET.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9285]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi giao thiệp bên ngoài, bạn dễ gặp nhiều người tốt giúp đỡ và có cơ hội ở gần những người giữ chức quyền lớn."
+      - "Bạn thường xuyên nhận được sự nâng đỡ từ người tốt lúc ra ngoài. Nhờ đó, bạn hay được kết nối với giới có vị thế và quyền hạn cao."
+  - id: "TV.THIEN_DI.THIEN_HINH.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9294]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi đi lại bên ngoài, bạn dễ gặp rủi ro về xe cộ hoặc bị thương tích do vật sắc nhọn gây ra."
+      - "Bạn cần đặc biệt cẩn trọng khi di chuyển bên ngoài để tránh va chạm giao thông hay xây xát từ dao kéo, kim khí."
+  - id: "TV.THIEN_DI.PHUC_BINH.DI_XA.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "di_xa"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [12554]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đây là thế thuận lợi khi bạn nắm vai trò chủ động bên trong, còn khâu ứng phó được đặt ở vòng ngoài."
+      - "Cách sắp đặt trong cầm trịch, ngoài ứng biến giúp bạn giữ được thế chủ động khi tiếp xúc với môi trường bên ngoài."
+  - id: "TV.THIEN_DI.HOA_TINH.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25593]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ở chặng đường đầu tiên khi bước ra xã hội, bạn thường ít nhận được sự giúp đỡ từ những người xung quanh."
+      - "Thời gian đầu tự lập bên ngoài, bạn dễ rơi vào cảnh ít người hỗ trợ và phần nhiều phải tự gánh vác."
+  - id: "TV.THIEN_DI.HOA_TINH.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18580]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi đi xa hoặc ra nước ngoài, bạn khó có được cảm giác yên ổn, dễ gặp nhiều xáo trộn."
+      - "Những chuyến đi xa của bạn thường thiếu sự bình yên và dễ phát sinh bất ổn bên ngoài."
+  - id: "TV.THIEN_DI.LOC_TON.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9288]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài xã hội, bạn khá dễ kiếm tiền và thường gặp may mắn trong chuyện buôn bán."
+      - "Môi trường bên ngoài mang lại cho bạn nhiều cơ hội thuận lợi để làm ăn phát đạt và thu nhập tốt."
+  - id: "TV.THIEN_DI.DA_LA.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18579]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn cần đi xa lập nghiệp mới thỏa được chí hướng của mình. Thời gian đầu bạn có thể chịu vài phần thua thiệt rồi mới vững vàng về sau."
+      - "Sự phát triển của bạn thường gắn với việc rời quê đi xa, chấp nhận thiệt thòi trước khi đạt được thành quả."
+  - id: "TV.THIEN_DI.LOC_TON.DI_XA.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "di_xa"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [20128]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện đi xa và giao tiếp với môi trường bên ngoài của bạn nhìn chung khá suôn sẻ, tốt đẹp."
+      - "Bạn thường gặp thuận lợi mỗi khi bước ra ngoài xã hội hay thực hiện các chuyến đi xa."
+  - id: "TV.THIEN_DI.TUE_PHA.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3452]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi giao tiếp bên ngoài, bạn dễ buông lời châm chọc, khích bác người khác. Thói quen trêu đùa quá trớn đôi khi khiến người xung quanh thấy thiếu chừng mực."
+      - "Bạn thường thích trêu chọc hoặc phá bĩnh trong các cuộc vui xã giao, dễ làm người khác khó chịu vì lời nói thiếu tế nhị."
+  - id: "TV.THIEN_DI.AN_QUANG_THIEN_QUY.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [4569]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn gặp thời khi bước ra ngoài xã hội và thường xuyên đón nhận nhiều may mắn. Xung quanh luôn có người sẵn lòng nâng đỡ giúp bạn gây dựng sự nghiệp."
+      - "Môi trường bên ngoài mang đến cho bạn nhiều vận may cùng sự hỗ trợ nhiệt tình từ bạn bè lẫn những người có vị thế."
+  - id: "TV.THIEN_DI.HOA_CAI.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13989]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi tiếp xúc với xã hội bên ngoài, bạn dễ nhận được sự yêu mến và kính trọng từ mọi người."
+      - "Bạn thường tạo được thiện cảm tốt đẹp, đi đến đâu cũng được người xung quanh nể trọng và quý mến."
+  - id: "TV.THIEN_DI.HOA_CAI.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25438]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong các mối quan hệ xã hội, bạn thường có cơ hội tiếp xúc và gắn bó với những người có địa vị cao."
+      - "Vòng tròn giao thiệp bên ngoài của bạn dễ kết nối với giới có quyền thế và vị trí đáng nể."
+  - id: "TV.THIEN_DI.DIA_KIEP_DIA_KHONG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18614]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện ra ngoài xã hội và đi xa của bạn gặp khá nhiều bất lợi, khó được suôn sẻ như ý."
+      - "Bạn thường không gặp thuận lợi khi bước chân ra môi trường bên ngoài, dễ đối mặt với nhiều cản trở."
+  - id: "TV.THIEN_DI.QUAN_PHU_THAT_SAT.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25556]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường rời xa quê hương để tự lập sự nghiệp và xây dựng gia đình riêng ở một nơi khác."
+      - "Cuộc sống gắn với việc lập nghiệp phương xa, đồng thời bạn cũng dễ kết hôn và an cư ngoài quê quán."
+  - id: "TV.THIEN_DI.DIA_KHONG_DIA_KIEP.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25917]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài xã hội, bạn dễ có cảm giác đơn độc và khó tìm được người quen biết để nương tựa."
+      - "Ở môi trường bên ngoài, bạn ít có người đồng hành thật sự gắn bó hay sẵn lòng giúp đỡ mình."
+  - id: "TV.THIEN_DI.THIEN_KHOC.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3405]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài làm ăn, giai đoạn đầu của bạn thường vất vả rồi mới thuận lợi hơn về sau. Tuy vậy, chuyện giao thiệp hay vướng phải phiền lòng và xích mích."
+      - "Bạn dễ gặp va chạm, cãi vã gây buồn phiền khi tiếp xúc với mọi người bên ngoài. Đổi lại, công việc mưu sinh xa nhà dù khởi đầu khó khăn nhưng sau này sẽ dễ thở hơn."
+  - id: "TV.THIEN_DI.HUU_BAT.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9287]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài, bạn thường xuyên gặp được nhiều người tốt sẵn lòng hỗ trợ mình."
+      - "Bạn có duyên nhận được sự giúp sức từ đông đảo mọi người trong các mối quan hệ xã hội."
+  - id: "TV.THIEN_DI.HUU_BAT.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18565]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài bạn dễ có người nâng đỡ giúp công việc làm ăn ngày càng phát đạt. Dù vậy, bạn nên giữ hòa khí và tránh tranh chấp với người khác."
+      - "Sự nghiệp bên ngoài của bạn thuận lợi nhờ được người có tâm giúp sức, miễn là bạn biết nhường nhịn và không gây gổ với ai."
+  - id: "TV.THIEN_DI.HONG_LOAN_DAO_HOA.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [12495]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Duyên vợ chồng của bạn thường nảy nở nơi đất khách, hai người đến với nhau dù quê quán cách xa."
+      - "Bạn dễ gặp gỡ và nên duyên cùng người bạn đời ở phương xa, tạo thành mối nhân duyên khác vùng miền."
+  - id: "TV.THIEN_DI.LIEM_TRINH_PHA_QUAN.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13856]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi di chuyển trên đường hoặc đi xa, bạn cần đặc biệt thận trọng vì dễ đối mặt với rủi ro nghiêm trọng ngoài ý muốn."
+      - "Môi trường giao thông bên ngoài tiềm ẩn nguy hiểm lớn khi bạn đi lại, đòi hỏi sự cẩn trọng tối đa mỗi khi ra đường."
+  - id: "TV.THIEN_DI.DAO_HOA_HONG_LOAN.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13964]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường lập nghiệp của bạn gắn liền với những chuyến đi xa hoặc ra nước ngoài làm việc."
+      - "Bạn thường rời quê hương đi xa, thậm chí ra nước ngoài để gây dựng sự nghiệp cho mình."
+  - id: "TV.THIEN_DI.DAO_HOA_HONG_LOAN.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13978]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường có duyên kết hôn với người ở một vùng đất xa quê hương của mình."
+      - "Chuyện lập gia đình của bạn dễ gắn với người bạn đời sống ở nơi xa xứ."
+  - id: "TV.THIEN_DI.DAO_HOA_HONG_LOAN.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25193]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong những năm tháng sống xa quê hương, bạn sẽ gặp người phù hợp rồi lập gia đình cùng họ."
+      - "Việc rời quê đi xa chính là cơ duyên giúp bạn gặp gỡ và nên nghĩa vợ chồng."
+  - id: "TV.THIEN_DI.THIEN_MA_DA_LA.DI_XA.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "di_xa"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18616]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có tâm hồn thích dịch chuyển, thường xuyên muốn đi đây đi đó để ngắm nhìn cảnh đẹp thiên nhiên."
+      - "Niềm vui của bạn khi bước ra ngoài là được rong ruổi du ngoạn khắp nơi và khám phá sông núi."
+  - id: "TV.THIEN_DI.HUU_BAT.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [20872]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài hoặc đi xa, bạn dễ gặp người nâng đỡ giúp công việc phát triển thuận lợi. Bạn hợp với sự chủ động xông xáo hơn là ngồi yên một chỗ."
+      - "Ở yên giữ thế ít mang lại bước tiến, trong khi việc đi xa lại giúp bạn gặp người tốt giúp đỡ và mở đường phát đạt."
+  - id: "TV.THIEN_DI.LOC_TON_THIEN_MA.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22098]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài xã hội, bạn rất dễ kiếm tiền và có sức tạo nguồn thu mạnh mẽ."
+      - "Khả năng kiếm tiền của bạn bộc lộ rõ nhất mỗi khi rời khỏi nhà, giúp việc tạo thu nhập trở nên thuận lợi."
+  - id: "TV.THIEN_DI.LOC_TON_THIEN_MA.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có duyên kiếm được tiền bạc và nhiều khoản thu từ phương xa."
+      - "Những cơ hội từ nơi xa thường mang đến cho bạn nguồn thu và tiền bạc thuận lợi."
+  - id: "TV.THIEN_DI.QUAN_PHU_KINH_DUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25555]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường phải rời quê hương để lập nghiệp và xây dựng gia đình ở nơi xa."
+      - "Việc gây dựng sự nghiệp lẫn chuyện lập gia đình của bạn thường phải diễn ra ở phương xa, tách khỏi quê nhà."
+  - id: "TV.THIEN_DI.HONG_LOAN_DAO_HOA.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25906]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình duyên của bạn thường gắn với người ở phương xa hoặc kết đôi nơi đất khách."
+      - "Bạn thường lấy vợ hoặc lấy chồng là người khác quê, lập gia đình ở nơi xa."
+  - id: "TV.THIEN_DI.CHIEU.DI_XA.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "di_xa"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25471]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn là người có lòng sùng đạo, tin vào những điều huyền bí và thích đi lễ chùa lễ Phật."
+      - "Đời sống tinh thần của bạn nghiêng về sự sùng đạo, tin vào chuyện huyền bí và thích viếng cảnh chùa."
+  - id: "TV.THIEN_DI.TU_VI.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18535]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài xã hội, cuộc sống của bạn khó giữ được sự yên ổn và tĩnh lặng."
+      - "Bạn khó tìm thấy sự an tĩnh trong cuộc sống mỗi khi ra ngoài tiếp xúc với xã hội."
+  - id: "TV.THIEN_DI.THAI_DUONG.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18539]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ở bên ngoài, cả sức lực lẫn tâm trí của bạn đều khó được thanh nhàn, thảnh thơi."
+      - "Môi trường bên ngoài ít khi cho bạn cảm giác thanh nhàn, cả tinh thần lẫn thể chất đều khó yên."
+  - id: "TV.THIEN_DI.THIEN_DONG.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18543]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài xã hội, bạn ít khi thực hiện được trọn vẹn ý nguyện của mình."
+      - "Môi trường bên ngoài ít mang lại cho bạn cảm giác toại chí như những gì bạn kỳ vọng."
+  - id: "TV.THIEN_DI.CU_MON.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18553]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi xuất ngoại hay ra ngoài xã hội, tình hình của bạn càng thêm khó khăn và nhiều áp lực hơn."
+      - "Chuyện đi xa vốn đã dễ khiến bạn lao tâm vất vả, lại gặp thêm trở ngại nên mọi việc càng tệ hơn."
+  - id: "TV.THIEN_DI.THAT_SAT.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18557]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài, lòng dạ bạn dễ khắc khoải bất an hoặc có lúc phải phiêu dạt tới những nơi xa xôi hẻo lánh."
+      - "Cảnh sống bên ngoài dễ đẩy bạn vào tâm trạng khắc khoải không yên, hoặc phải lang thang đến chốn hẻo lánh xa xôi."
+  - id: "TV.THIEN_DI.VAN_XUONG.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18559]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cuộc sống của bạn khi ở bên ngoài hầu như không lúc nào được bình yên."
+      - "Ở môi trường bên ngoài, bạn thường xuyên phải đối mặt với sự xáo trộn và hiếm khi được yên ổn."
+  - id: "TV.THIEN_DI.HUU_BAT.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài xã hội, bạn thường phải cạnh tranh với những người xung quanh."
+      - "Việc hòa nhập bên ngoài ít có sự nhường nhịn mà buộc bạn phải đứng vào thế cạnh tranh với người khác."
+  - id: "TV.THIEN_DI.CHIEU.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18611]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài, bạn rất dễ vướng vào chuyện điều tiếng và phải lao tâm khổ tứ nhiều. Dù vất vả như vậy, kết quả lại khó giúp bạn cảm thấy thảnh thơi hay toại chí."
+      - "Môi trường bên ngoài dễ làm nảy sinh lời ra tiếng vào khiến bạn tốn nhiều tâm sức mà vẫn không được như ý."
+  - id: "TV.THIEN_DI.VU_KHUC_THIEN_LUONG.CONG_VIEC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21422]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù có tố chất kinh doanh tốt khi ra ngoài, bạn vẫn gặp nhiều cản trở nên thành tựu chỉ ở mức bình thường."
+      - "Khả năng buôn bán bên ngoài của bạn bị vướng nhiều yếu tố gây bất lợi. Vì vậy, kết quả công việc khó bứt phá lớn mà chỉ giữ ở mức bình thường."
+  - id: "TV.THIEN_DI.VU_KHUC.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Vốn có cơ hội làm ăn lớn khi ra ngoài, nhưng vì vướng thêm nhiều rắc rối nên thu nhập của bạn chỉ dừng ở mức bình thường."
+      - "Tiềm năng gây dựng cơ ngơi lớn bên ngoài bị kìm hãm bởi nhiều trở ngại. Chuyện tiền bạc của bạn rốt cuộc vẫn ở mức bình thường."
+  - id: "TV.THIEN_DI.THIEN_LUONG.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13480]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có điều kiện mở mang buôn bán bên ngoài, song nhiều va vấp cản bước khiến chuyện tiền bạc chỉ ở mức bình thường."
+      - "Dù có đà phát triển cửa hàng lớn khi ra ngoài, những trở ngại đi kèm khiến tiền bạc của bạn chỉ ở mức bình thường."
+  - id: "TV.THIEN_DI.DA_LA.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18578]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài giao tiếp, bạn dễ tự kéo về nhiều lời ra tiếng vào và khó hòa hợp với mọi người."
+      - "Ở ngoài xã hội, bạn thường tự rước lấy chuyện điều tiếng và dễ rơi vào cảnh không được lòng mọi người."
+  - id: "TV.THIEN_DI.VU_KHUC_THIEN_LUONG.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21421]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài làm ăn, bạn bộc lộ tố chất của một nhà kinh doanh và buôn bán rất tài ba."
+      - "Con đường làm ăn bên ngoài mở ra cho bạn vị thế của một nhà kinh doanh buôn bán rất tài ba."
+  - id: "TV.THIEN_DI.VU_KHUC.CONG_VIEC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13538]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn toát lên phong thái oai phong như bậc võ tướng, khiến những đối thủ bên ngoài phải kiêng nể."
+      - "Ở môi trường bên ngoài, uy phong của bạn tựa như bậc võ tướng, khiến các đối thủ phải dè chừng kiêng sợ."
+  - id: "TV.THIEN_DI.CHIEU.CONG_VIEC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13848]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài xã hội, bạn mang dáng dấp của một người cầm quân bản lĩnh và có thực tài."
+      - "Năng lực của bạn khi hoạt động bên ngoài mang nét quyết đoán, sắc bén như một bậc võ tướng tài giỏi."
+  - id: "TV.THIEN_DI.THIEN_CO.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Lúc ở bên ngoài, bạn dễ vướng nhiều lời ra tiếng vào nên hiếm khi có được sự yên tĩnh."
+      - "Việc giao tiếp ngoài xã hội thường kéo theo lắm chuyện điều tiếng, khiến tâm trí bạn khó lòng bình yên."
+  - id: "TV.THIEN_DI.VU_KHUC.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18541]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Mỗi khi ra ngoài giao thiệp, bạn rất dễ vướng vào những chuyện điều tiếng không đáng có."
+      - "Các mối quan hệ bên ngoài xã hội không mang lại sự êm ả mà thường khiến bạn dính vào lời ra tiếng vào."
+  - id: "TV.THIEN_DI.VAN_KHUC.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi đi xa hay giao tiếp bên ngoài, mong muốn của bạn thường khó đạt được trọn vẹn như ý."
+      - "Con đường bên ngoài xã hội dễ gặp trắc trở, khiến bạn hiếm khi thấy thật sự thỏa nguyện với dự định."
+  - id: "TV.THIEN_DI.TA_PHU.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18564]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài làm việc, bạn hay vướng điều tiếng và dễ gặp cảnh người dưới quyền không hài lòng."
+      - "Lời bàn tán không hay từ xung quanh cùng sự bất mãn của cấp dưới là điều bạn dễ gặp khi giao thiệp bên ngoài."
+  - id: "TV.THIEN_DI.LOC_TON.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước chân ra ngoài xã hội, phần lớn mọi việc của bạn đều diễn ra khá vừa ý."
+      - "Bạn thường tìm thấy sự hài lòng và thuận lợi trong hầu hết các kế hoạch khi đi xa hoặc giao tiếp bên ngoài."
+  - id: "TV.THIEN_DI.HOA_TINH.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18582]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài xã hội, bạn vừa khó đạt được điều mình mong muốn lại vừa dễ tự kéo về nhiều điều tiếng."
+      - "Các dự định bên ngoài chẳng những khó thành như ý mà bạn còn tự rước thêm nhiều lời ra tiếng vào."
+  - id: "TV.THIEN_DI.LINH_TINH.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18584]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi ra ngoài, bạn không chỉ thiếu cơ hội gặp người tử tế mà còn dễ chịu cảnh tiếng bấc tiếng chì."
+      - "Môi trường bên ngoài ít mang đến cho bạn những người bạn tốt, trái lại còn khiến bạn chịu nhiều lời đàm tiếu."
+  - id: "TV.THIEN_DI.LIEM_TRINH_THAM_LANG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18606]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong thời gian sống và làm việc ở bên ngoài, bạn phải đối mặt với khá nhiều gian nan."
+      - "Chặng đường giao tiếp và xoay xở ở môi trường bên ngoài thường mang lại cho bạn không ít thử thách gian nan."
+  - id: "TV.THIEN_DI.LIEM_TRINH_THIEN_TUONG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18608]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ra ngoài xã hội, bạn dễ vướng vào lời ra tiếng vào và bị kẻ tiểu nhân ganh ghét."
+      - "Sự đố kỵ từ những người bụng dạ hẹp hòi cùng chuyện điều tiếng bên ngoài dễ gây phiền toái cho bạn."
+  - id: "TV.THIEN_DI.THAI_AM_LOC_TON.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [2638]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn sinh vào ban đêm, việc đi xa buôn bán hay giao thương bên ngoài rất dễ giúp bạn làm giàu lớn."
+      - "Cơ hội tạo dựng khối tài sản lớn qua con đường đi xa kinh doanh sẽ mở rộng với người sinh ban đêm."
+  - id: "TV.THIEN_DI.THAI_AM_THAI_DUONG.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [2626, 2636]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Với người sinh vào ban đêm, chuyện đi xa buôn bán bên ngoài thường phát tài và trở nên rất giàu có."
+      - "Nếu chào đời vào ban đêm, bạn dễ gặp vận may thương mại khi ra ngoài để gặt hái thành quả tài chính lớn."
+  - id: "TV.THIEN_DI.THIEN_LUONG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [1068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước ra ngoài xã hội, bạn có mạng lưới bạn bè đông đúc và dễ được người tốt giúp đỡ yêu mến, trọng dụng."
+      - "Khả năng giao thiệp rộng giúp bạn kết giao nhiều bằng hữu, đồng thời nhận được sự đề bạt từ những người có vị thế."
+  - id: "TV.THIEN_DI.THIEN_LUONG.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25904]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ở môi trường bên ngoài, bạn có nhiều bạn bè gần gũi và hay gặp được người tốt sẵn lòng giúp đỡ."
+      - "Sự rộng mở trong kết giao mang lại cho bạn lắm bạn hữu cùng sự hỗ trợ quý giá từ những người xung quanh."
+  - id: "TV.THIEN_DI.THIEN_LUONG.TIEN_BAC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23984]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù vốn có nền tảng buôn bán lớn khi ra ngoài, những trở ngại đi kèm khiến kết quả chỉ dừng ở mức bình thường."
+      - "Bạn có thuận lợi để làm ăn quy mô lớn bên ngoài, song các vướng mắc xen vào khiến việc kinh doanh chỉ ở mức bình thường."
+  - id: "TV.THIEN_DI.THAI_AM_THIEN_DONG.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [2625]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn sinh vào ban đêm, việc bước ra ngoài xã hội tạo điều kiện rất tốt để phát tài và làm giàu lớn."
+      - "Người chào đời vào ban đêm thường gặt hái thành công tài chính vượt trội khi hoạt động ở môi trường bên ngoài."
+  - id: "TV.THIEN_DI.THAI_AM_THIEN_CO.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [2627]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Với người sinh ban đêm, những khó khăn chung được giảm nhẹ phần nào. Bạn có thể vất vả buổi đầu khi xa quê làm ăn, nhưng càng lớn tuổi càng khá giả."
+      - "Nếu sinh vào ban đêm, hành trình lập nghiệp nơi xa của bạn ở giai đoạn đầu chậm hơn rồi ổn định dần. Càng lớn tuổi, cuộc sống của bạn càng thêm sung túc."
+  - id: "TV.THIEN_DI.THAI_AM_DIA_KIEP.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [2628]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu sinh ban ngày, bạn dễ gặp nhiều vất vả, thiếu chốn ổn định và khó dựng sự nghiệp khi ra ngoài. Thân thể cũng dễ gặp va chạm, cần giữ gìn cẩn thận."
+      - "Với người sinh ban ngày, đường làm ăn bên ngoài thường bấp bênh, cực nhọc và khó thành cơ nghiệp. Ngoài ra, bạn cần lưu tâm giữ gìn an toàn cho sức khỏe thân thể."
+  - id: "TV.THIEN_DI.THAI_AM_DIA_KIEP.CONG_VIEC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [2633]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Người sinh ban ngày khi đi xa dễ rơi vào cảnh lao đao, vất vả và thiếu nơi an cư vững vàng. Bạn cũng dễ gặp rủi ro va chạm ảnh hưởng đến thân thể."
+      - "Nếu chào đời ban ngày, chặng đường lập nghiệp bên ngoài nhiều gian nan và khó tìm được sự ổn định. Bên cạnh đó, thân thể cũng dễ hao tổn, cần chú ý phòng tránh va chạm."
+  - id: "TV.THIEN_DI.THAI_AM_DIA_KIEP.CONG_VIEC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [2641]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu sinh vào ban ngày, bạn dễ gặp cảnh cực nhọc, nay đây mai đó và khó gây dựng cơ nghiệp bên ngoài. Cơ thể cũng dễ gặp va chạm gây tổn hại sức khỏe khi đi lại."
+      - "Chuyện đi xa của người sinh ban ngày thường nhiều sóng gió, thiếu chỗ dừng chân ổn định để dựng nghiệp. Đồng thời, bạn cần thận trọng phòng tránh va chạm làm tổn hại thân thể."

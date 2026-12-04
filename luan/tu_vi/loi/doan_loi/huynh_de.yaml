@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Huynh Đệ (WP6, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.HUYNH_DE.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.BAN_BE.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.05", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [10572, 10573, 10574, 10514, 18076, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khoảng hai anh chị em, trong đó chị em gái thường nhiều hơn anh em trai. Tuy vậy, tình cảm giữa bạn và anh chị em lại dễ xảy ra bất hòa, thiếu sự thuận thảo khi sống gần nhau. Mối gắn kết trong nhà vì thế khá mỏng, khó có được sự thương yêu và chia sẻ sâu sắc. Khoảng cách về quan điểm khiến việc nương tựa hay đồng lòng giữa các thành viên gặp nhiều cản trở."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.03", "TV.HUYNH_DE.LIEM_TRINH_THIEN_TUONG.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THIEN_TUONG.GIA_DINH.02"]
+    rule_ids: [18062, 10539, 18150]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường chỉ có khoảng hai anh chị em, số lượng không đông nhưng nền tảng lại khá vững vàng. Điểm sáng đáng chú ý là các anh chị em của bạn đều có khả năng tạo dựng vị thế và tên tuổi riêng. Dù nhà ít người, mỗi thành viên đều có hướng đi rõ ràng và cuộc sống tương đối ổn định. Nhờ vậy, bầu không khí giữa bạn và anh chị em thường giữ được sự chừng mực, tôn trọng lẫn nhau."
+  - id: "TV.HUYNH_DE.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.PHA_QUAN.BAN_BE.02", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.03", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.07", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [10594, 10595, 10517, 18091, 4216, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khoảng ba anh chị em, với xu hướng chị em gái nhiều hơn anh em trai. Xét về điều kiện sống, anh chị em của bạn dễ đạt mức khá giả và tự lo liệu được cho bản thân. Tuy nhiên, tình cảm giữa các thành viên lại thiếu sự hòa thuận, dễ nảy sinh bất đồng khi ở gần nhau. Chính sự khác biệt này khiến anh chị em thường sớm xa cách, mỗi người tự lập ở một nơi."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.BAN_BE.02", "TV.HUYNH_DE.THAI_DUONG.GIA_DINH.03"]
+    rule_ids: [10563, 10564, 10565, 18051]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có nhiều nhất khoảng ba anh chị em, số lượng ở mức vừa phải chứ không quá đông. Điểm cần lưu ý là tình cảm giữa bạn và anh chị em dễ nảy sinh bất hòa, khó giữ sự êm ấm lâu dài. Những khác biệt trong cách nghĩ và cách ứng xử thường khiến đôi bên dễ xảy ra va chạm nhỏ. Khi thiếu sự nhường nhịn, không khí chung trong nhà dễ trở nên căng thẳng và xa cách hơn."
+  - id: "TV.HUYNH_DE.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.BAN_BE.05", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.06", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.04"]
+    rule_ids: [10570, 10571, 2515, 10513, 18073]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Anh chị em ruột của bạn thường rất ít, đôi khi có thêm anh chị em khác cha hoặc khác mẹ khá giả. Trong nhà, chị em gái thường nhiều hơn, và mỗi người dễ sống phân tán một nơi, khó quây quần gần gũi. Anh em trai dễ ham chơi, nay đây mai đó, còn chị em gái dễ gặp trắc trở tình cảm hoặc sức khỏe kém ổn định. Vì hoàn cảnh khác nhau, việc ở riêng và giữ khoảng cách là nét thường thấy ở nhà bạn."
+  - id: "TV.HUYNH_DE.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT.BAN_BE.08", "TV.HUYNH_DE.THAT_SAT.BAN_BE.01", "TV.HUYNH_DE.THAT_SAT.GIA_DINH.02"]
+    rule_ids: [10590, 10591, 2429, 18086, 18087, 18088, 18089]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn thường khá ít, nhiều khi chỉ có một người, hoặc khoảng ba người nhưng khó giữ hòa khí. Giữa bạn và anh chị em dễ khác tính do ai cũng mạnh mẽ, quyết đoán nên ít khi ở gần nhau. Trong nhà đôi khi còn có trường hợp anh chị em khác cha hoặc khác mẹ. Ngoài ra, sức khỏe và thể chất của anh chị em cũng dễ có phần thiệt thòi."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01"]
+    rule_ids: [4344, 5984]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn không cố định theo một khuôn mẫu rõ rệt, có thể ít hoặc đông tùy bối cảnh gia đình. Dù nhà ít hay nhiều người, mối quan hệ giữa bạn và anh chị em vẫn giữ sự gắn bó ở mức vừa phải. Mỗi người có nhịp sống và lựa chọn riêng nên sự chia sẻ trong nhà diễn ra tùy từng giai đoạn. Nhìn chung, không khí giữa các thành viên ở mức bình ổn, ít biến động lớn."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.01"]
+    rule_ids: [18058, 10550, 18145]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường khá đông đúc với khoảng bốn đến năm anh chị em, trong đó chị em gái nhiều hơn anh em trai. Điểm đáng mừng là tình cảm giữa bạn và các anh chị em rất thuận hòa, dễ gần gũi và sẻ chia với nhau. Không chỉ êm ấm về mặt tình cảm, điều kiện kinh tế của mọi người trong nhà cũng thường khá giả. Đây là nền tảng thuận lợi giúp anh chị em dễ nâng đỡ nhau trong cuộc sống."
+  - id: "TV.HUYNH_DE.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_LUONG.BAN_BE.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [10584, 10585, 18083, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khoảng hai đến ba anh chị em, với bầu không khí nhìn chung tốt lành và êm ấm. Các anh chị em của bạn dễ có cuộc sống khá giả, ổn định và giữ được sự thuận thảo với nhau. Tuy nhiên, sự hòa thuận này rõ nét nhất khi gia đình gọn người ở mức hai anh chị em. Nếu nhà đông người hơn mức đó, đôi bên lại dễ nảy sinh bất hòa và khó hợp nhau."
+  - id: "TV.HUYNH_DE.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.TU_VI.GIA_DINH.08", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI.GIA_DINH.05"]
+    rule_ids: [10530, 270, 5875, 18043]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong gia đình, bạn thường là người sinh sau nên phía trên có anh hoặc chị lớn che chở, bảo bọc. Mối quan hệ giữa các anh chị em nhìn chung thuận hòa, biết đùm bọc và nâng đỡ nhau. Về cuộc sống, mọi người trong nhà đều có nền tảng tốt để tạo dựng sự nghiệp vững vàng, giàu sang. Dù tình cảm gắn bó, anh chị em bạn lại thường phải sống xa cách nhau ngay từ thuở nhỏ."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC.GIA_DINH.03", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01", "TV.HUYNH_DE.VU_KHUC_THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC_THIEN_PHU.GIA_DINH.02"]
+    rule_ids: [12763, 18065, 18053, 10512, 10555, 18141]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có từ hai đến ba anh chị em, hoặc đông tới năm người, trong đó anh em trai nhiều hơn chị em gái. Đa phần các anh chị em đều có điều kiện giàu có và đạt vị thế đáng trọng. Tuy vậy, tình cảm giữa mọi người lại thiếu hòa thuận và dễ nảy sinh bất đồng. Vì khó hợp nhau trong sinh hoạt, mỗi người thường sớm giữ khoảng cách để tự lo phần việc riêng."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT_LIEM_TRINH.BAN_BE.01", "TV.HUYNH_DE.LIEM_TRINH_THAT_SAT.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THAT_SAT.GIA_DINH.02"]
+    rule_ids: [2431, 10541, 18151]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn thường rất ít, nhiều trường hợp chỉ có duy nhất một người. Tính tình giữa bạn và người anh chị em này dễ không hợp, hay bất hòa nên hai bên thường sống xa cách. Cuộc sống của họ cũng dễ gặp nhiều chật vật về kinh tế và chịu thiệt thòi nhất định về sức khỏe. Vì vậy, sự nương tựa qua lại trong gia đình bạn thường khá mỏng."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM_THAI_DUONG.GIA_DINH.01", "TV.HUYNH_DE.THAI_DUONG_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THAI_THAI_DUONG.GIA_DINH.01", "TV.HUYNH_DE.THAI_THAI_AM.GIA_DINH.01"]
+    rule_ids: [1004, 18137, 18134, 18145, 25723, 25724]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai đến ba anh chị em, hoặc đông từ bốn tới năm người khi gặp nhiều thuận lợi. Trong hàng anh chị em có khả năng xuất hiện người khác dòng mẹ, thậm chí có cặp sinh đôi. Chính vì hoàn cảnh gia đình có nhiều nhánh, mức độ thân thiết giữa bạn và từng người có sự khác biệt nhất định."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01"]
+    rule_ids: [4344, 5984]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn có thể ít hoặc đông tùy hoàn cảnh cụ thể của từng gia đình. Dù ít hay nhiều người, sự gắn bó giữa bạn và các thành viên nhìn chung ở mức vừa phải. Mỗi người thường sớm có công việc và mối bận tâm riêng nên ít xảy ra va chạm lớn. Tình cảm anh chị em vì thế thiên về sự nhẹ nhàng, chừng mực và tôn trọng nhau."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG_CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [12110, 18077, 18059, 10552, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường chỉ có khoảng hai anh chị em, đôi khi là anh chị em khác dòng, khác cha hoặc mẹ. Trong nhà dễ thiếu hòa khí, các thành viên hay nảy sinh bất hòa và dễ gặp những chuyện chẳng lành khi sống gần. Vì thế, anh chị em thường phải ở riêng và giữ khoảng cách thì quan hệ mới yên ổn. Ngoài ra, sức khỏe của anh chị em trong nhà cũng là điều cần lưu tâm chăm sóc."
+  - id: "TV.HUYNH_DE.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_LUONG.BAN_BE.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [10586, 10587, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường khá ít anh chị em, nhiều trường hợp chỉ có một người đồng hành cùng bạn trong gia đình. Dù số lượng thưa người, mối quan hệ giữa bạn và người anh chị em này lại mang nhiều nét tốt lành và hòa mục. Hai bên dễ giữ được sự tôn trọng, nhẹ nhàng và ít xảy ra tranh cãi gay gắt trong đời sống hằng ngày. Sự êm ấm này giúp bạn luôn cảm thấy yên tâm mỗi khi nhắc đến tình cảm gia đình."
+  - id: "TV.HUYNH_DE.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01"]
+    rule_ids: [12763, 18065, 10512]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thuộc nếp nhà đông anh chị em, số lượng thường vào khoảng năm người cùng lớn lên. Trong hàng anh chị em, số lượng anh em trai thường nhiều hơn so với chị em gái. Việc sinh trưởng giữa nhiều anh chị em tạo nên quy mô gia đình khá đông đúc."
+  - id: "TV.HUYNH_DE.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [10578, 10579, 10580, 10581]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có từ ba anh chị em trở lên, tạo nên một gia đình tương đối đông vui và đủ đầy. Với số lượng thành viên khá đông như vậy, bạn dễ có thêm người đồng hành để chia sẻ chuyện nhà khi trưởng thành. Bầu không khí giữa các anh chị em nhìn chung ổn định, ít gặp biến động lớn làm sứt mẻ tình cảm. Mỗi người đều có vai trò riêng, giúp việc chung trong gia đình dễ tìm được sự san sẻ."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05", "TV.HUYNH_DE.TU_VI_PHA_QUAN.GIA_DINH.02", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [270, 5875, 10534, 18043, 18133, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong nhà bạn thường có anh hoặc chị lớn hơn, tổng số nhiều nhất khoảng ba người, ngoài ra có thể thêm anh chị em khác mẹ. Dù nền tảng kinh tế của anh chị em vẫn có nét khá giả, vững vàng, tình cảm trong nhà lại dễ thiếu hòa khí. Các thành viên thường sớm xa cách nhau, mỗi người tự lập một hướng thay vì quây quần gần gũi."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC.GIA_DINH.02", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.02", "TV.HUYNH_DE.THAM_LANG_VU_KHUC.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC_THAM_LANG.GIA_DINH.01"]
+    rule_ids: [18052, 18071, 2516, 10557]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai đến ba anh chị em, về sau mọi người đều có điều kiện sống khá giả, vững vàng. Điểm thú vị là các chị em gái trong nhà thường tạo dựng sự nghiệp nổi trội và thành công hơn anh em trai. Tuy nhiên, tình cảm giữa bạn và anh chị em lại dễ thiếu sự hòa thuận khi ở quá gần nhau. Mỗi người thường sớm đi theo con đường riêng và sống phân tán mỗi người một nơi."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.06", "TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.03"]
+    rule_ids: [10536, 10537, 10515, 18062]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường không đông người, phổ biến ở mức hai anh chị em là nhiều nhất. Trong cơ cấu gia đình, chị em gái thường nhiều hơn so với anh em trai. Vì nhà ít người, nhịp sinh hoạt và mối quan hệ giữa bạn với anh chị em thường khá gọn gàng, rõ ràng. Mức độ gắn bó và hỗ trợ lẫn nhau giữ ở tầm vừa phải, mỗi người tự chủ phần việc của mình."
+  - id: "TV.HUYNH_DE.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.PHA_QUAN.BAN_BE.04", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.07", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [10598, 10599, 10517, 4216, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn thường rất hiếm, may mắn lắm mới có một người, và chị em gái dễ nhiều hơn. Tình cảm giữa bạn và anh chị em khó tránh khỏi bất hòa, dễ xa cách hoặc mỗi người sống một nơi. Người anh chị em trong nhà cũng dễ gặp thiệt thòi về sức khỏe, thể chất hoặc trải qua nhiều trắc trở. Vì vậy, sự nương tựa qua lại trong gia đình thường khá hạn chế."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.05", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [18050, 18076, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khoảng hai đến ba anh chị em, số lượng ở mức trung bình trong gia đình. Tuy nhiên, tình cảm giữa bạn và anh chị em lại dễ thiếu sự hòa thuận, khó giữ sự thân thiết lâu dài. Những bất đồng trong suy nghĩ và lời nói khiến các thành viên ít cảm nhận được sự yêu thương sâu sắc. Khi có việc chung, đôi bên cũng khó đồng lòng ngay mà thường phải bàn bạc khá nhiều."
+  - id: "TV.HUYNH_DE.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.BAN_BE.07", "TV.HUYNH_DE.THAM_LANG.BAN_BE.01", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.01"]
+    rule_ids: [10568, 10569, 2517, 10513]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường ít anh chị em, phổ biến khoảng một người, và chị em gái thường nhiều hơn anh em trai. Dù ban đầu nhà có đông hơn thì số người ở gần nhau cũng dễ giảm bớt hoặc sống phân tán mỗi người một nơi. Con đường sự nghiệp của anh chị em bạn thường lên xuống thất thường, khó duy trì sự ổn định kéo dài. Trong nhà cũng dễ có người sống khép kín, trải qua những quãng cô đơn, ít người san sẻ."
+  - id: "TV.HUYNH_DE.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT.BAN_BE.03", "TV.HUYNH_DE.THAT_SAT.BAN_BE.02", "TV.HUYNH_DE.THAT_SAT.GIA_DINH.02"]
+    rule_ids: [10588, 10589, 2432, 18086, 18087, 18088, 18089]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có ít anh chị em, phổ biến khoảng hai đến ba người, với điều kiện sống dễ đạt mức khá giả. Dù kinh tế không quá đáng lo, giữa bạn và anh chị em lại dễ bất hòa do ai cũng mạnh mẽ, quyết đoán. Các thành viên vì thế ít ở gần nhau và dễ giữ khoảng cách trong sinh hoạt. Khi hoàn cảnh gặp nhiều trở ngại, trong nhà cũng có thể xuất hiện thêm anh chị em khác cha hoặc mẹ."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.04", "TV.HUYNH_DE.THAI_AM.GIA_DINH.02", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.THIEN_CO_THAI_AM.GIA_DINH.01"]
+    rule_ids: [18047, 18068, 5984, 18134]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Gia đình bạn thường có khoảng hai đến ba anh chị em, đôi khi có thể đông hơn đôi chút. Giữa bạn và anh chị em dễ nảy sinh mâu thuẫn, hay trái ý kiến và khó đồng lòng với nhau. Mỗi người thường giữ quan điểm riêng khiến tình cảm trong nhà thiếu sự êm ấm và khó hỗ trợ nhau."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_DONG_THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18057, 18083, 10549, 18147, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khoảng hai đến ba anh chị em, đôi khi đông hơn, và mọi người đều dễ có cuộc sống khá giả. Tình cảm giữa bạn và anh chị em nhìn chung tốt lành, êm ấm và dễ tìm được sự đồng cảm. Khi số lượng anh chị em ở mức gọn gàng hai người, sự thuận thảo và gắn bó càng rõ nét hơn. Nếu nhà đông người hơn mức đó, đôi bên lại dễ nảy sinh bất hòa khi chung sống."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01", "TV.HUYNH_DE.TU_VI_THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.TU_VI_THIEN_PHU.GIA_DINH.02", "TV.HUYNH_DE.TU_VI.GIA_DINH.05"]
+    rule_ids: [12763, 18065, 270, 5875, 10512, 10531, 18128, 18043]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong gia đình, bạn thường là người sinh sau, phía trên có anh hoặc chị lớn che chở và bảo bọc. Nhà bạn khá đông, thường có từ ba đến năm anh chị em, trong đó anh em trai nhiều hơn chị em gái. Tình cảm anh chị em rất thuận hòa, biết đùm bọc lẫn nhau trong cuộc sống. Mọi người đều có triển vọng tạo dựng sự nghiệp vững vàng, giàu sang và vị thế đáng trọng."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC_THIEN_TUONG.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC.GIA_DINH.03", "TV.HUYNH_DE.THIEN_TUONG.GIA_DINH.01"]
+    rule_ids: [10556, 18142, 18053, 18079]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn thường dừng ở mức gọn gàng khoảng hai người, dù nền tảng gia đình vốn có thể đông hơn. Các anh chị em của bạn thường có tính cách độc lập và rõ ràng trong chuyện riêng của mình. Tuy vậy, khi ở gần nhau lâu ngày, tình cảm giữa bạn và anh chị em lại dễ thiếu sự hòa thuận. Sự khác biệt về cách nhìn khiến hai bên đôi lúc khó tìm được tiếng nói chung ngay lập tức."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.04", "TV.HUYNH_DE.LIEM_TRINH_PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_PHA_QUAN.GIA_DINH.02", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [18063, 10540, 18152, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất ít anh chị em, nhiều trường hợp chỉ có duy nhất một người hoặc không có anh chị em ruột. Nếu có anh chị em, mối quan hệ giữa hai bên cũng dễ nảy sinh bất hòa, khó gắn bó thân thiết. Người anh chị em này còn dễ gặp cảnh chật vật kinh tế và có phần thiệt thòi về thể chất, sức khỏe. Vì thế, việc nương tựa hay san sẻ gánh nặng giữa các thành viên trong nhà khá mỏng."
+  - id: "TV.HUYNH_DE.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM.GIA_DINH.02"]
+    rule_ids: [18068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Gia đình bạn thường có khoảng ba anh chị em cùng lớn lên dưới một mái nhà. Tuy nhiên, tình cảm giữa anh chị em lại ít hòa hợp và thiếu đi sự gắn bó tự nhiên. Khi bàn bạc hay giải quyết việc chung, mọi người dễ va chạm do không hợp cách nghĩ."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18050, 18083, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai đến ba anh chị em, với bầu không khí nhìn chung tốt lành và êm ấm. Giữa bạn và anh chị em dễ giữ được sự tôn trọng, thuận thảo và sẵn sàng quan tâm lẫn nhau. Nét hòa thuận này thường rõ ràng nhất khi gia đình gọn người ở mức hai anh chị em. Nếu nhà đông hơn mức đó, đôi bên lại dễ nảy sinh bất hòa trong sinh hoạt chung."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO_CU_MON.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.04", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [4343, 18135, 18045, 18075, 5984, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khoảng hai anh chị em, đôi khi có thêm anh chị em cùng mẹ khác cha trong gia đình. Điểm sáng là trong hàng anh chị em dễ có một người đạt được vị thế tốt và có tên tuổi riêng. Dù vậy, tình cảm giữa bạn và anh chị em lại dễ thiếu sự hòa thuận, nhất là khi nhà đông người hơn. Những khác biệt về lời nói và quan điểm khiến không khí trong nhà khó tránh khỏi va chạm."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.05"]
+    rule_ids: [10543]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường khá đông đúc, phổ biến từ bốn anh chị em trở lên cùng trưởng thành bên nhau. Nhờ nhà nhiều người, bạn dễ cảm nhận được không khí rộn ràng và có thêm người san sẻ chuyện gia đình. Mối quan hệ giữa bạn và các anh chị em nhìn chung ổn định, dễ gần gũi trong sinh hoạt hằng ngày. Khi có việc lớn nhỏ trong nhà, các thành viên cũng dễ có thêm người chung tay lo liệu."
+  - id: "TV.HUYNH_DE.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01"]
+    rule_ids: [12763, 18065, 10512]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn thường khá đông, phổ biến ở mức khoảng năm người cùng thế hệ. Xét trong hàng anh chị em, số anh em trai thường chiếm phần nhiều hơn so với chị em gái. Việc lớn lên cùng nhiều anh chị em giúp gia đình bạn có quy mô khá đông đủ."
+  - id: "TV.HUYNH_DE.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_TUONG.BAN_BE.02"]
+    rule_ids: [10582, 10583]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường không đông người, nhiều nhất là khoảng hai anh chị em cùng lớn lên trong gia đình. Vì số lượng thành viên khá ít, mối quan hệ giữa bạn và anh chị em thường đơn giản và ít chuyện phức tạp. Mỗi người thường tự lo liệu tốt phần cuộc sống của mình thay vì phụ thuộc nhiều vào nhau. Nhìn chung, tình cảm anh chị em ở mức chừng mực, nhẹ nhàng và ít biến động."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG_TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05", "TV.HUYNH_DE.TU_VI_THAM_LANG.GIA_DINH.02"]
+    rule_ids: [18073, 2518, 270, 5875, 10535, 18043, 18130]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong gia đình, bạn thường là người sinh sau nên phía trên có anh hoặc chị lớn che chở, bảo bọc. Dù vậy, anh chị em trong nhà lại khó quây quần gần gũi mà dễ sống phân tán mỗi người một nơi. Nhà cũng có thể có anh chị em khác cha hoặc khác mẹ nhưng vẫn phải ở riêng, tự lập cuộc sống. Riêng chị em gái trong nhà thường dễ gặp nhiều trắc trở về chuyện tình cảm, hôn nhân."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT_VU_KHUC.BAN_BE.01", "TV.HUYNH_DE.VU_KHUC_THAT_SAT.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC_THAT_SAT.GIA_DINH.02"]
+    rule_ids: [2433, 10559, 18143]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có rất ít anh chị em, nhiều khi chỉ có khoảng một người trong nhà. Tính cách mọi người đều mạnh mẽ và quyết đoán nên dễ khác biệt, khó hòa hợp khi sống chung lâu dài. Nếu không sớm ở riêng hoặc giữ khoảng cách hợp lý, quan hệ giữa các thành viên càng dễ va chạm gay gắt. Ngoài ra, sức khỏe của anh chị em trong nhà cũng cần lưu tâm vì dễ có phần thiệt thòi hoặc chấn thương."
+  - id: "TV.HUYNH_DE.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.BAN_BE.03", "TV.HUYNH_DE.CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.03", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [10575, 10576, 10577, 10514, 12110, 18077, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em ruột của bạn thường rất ít, nhiều khi chỉ có một người và không thuận để sống gần nhau. Nếu nhà đông người hơn, dễ có thêm anh chị em khác cha hoặc khác mẹ, và chị em gái thường nhiều hơn anh em trai. Tình cảm giữa các thành viên khó êm ấm, rất dễ nảy sinh bất hòa và những rắc rối không vui khi ở chung. Vì vậy, mỗi người sống riêng và giữ chừng mực trong giao tiếp sẽ đỡ va chạm hơn."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.02", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01", "TV.HUYNH_DE.LIEM_TRINH_THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THIEN_PHU.GIA_DINH.02"]
+    rule_ids: [12763, 18065, 18061, 10512, 10538, 18148]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có từ hai đến ba anh chị em, tối đa có thể đến năm người, trong đó anh em trai nhiều hơn chị em gái. Các anh chị em nhìn chung đều làm ăn khá giả và có đời sống kinh tế tương đối vững vàng. Tuy vậy, tính cách giữa mọi người lại không hợp nhau nên khó tìm được sự đồng điệu khi gần gũi. Mỗi người thường giữ nếp sống riêng thay vì gắn bó thân thiết hằng ngày."
+  - id: "TV.HUYNH_DE.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.PHA_QUAN.BAN_BE.03", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.07", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [10596, 10597, 10517, 4216, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường rất hiếm anh chị em, nhiều khi chỉ có một người trong gia đình. Nếu nhà có đông thành viên hơn, chị em gái thường chiếm số đông hơn anh em trai. Quan hệ giữa anh chị em ruột khó giữ được sự êm ấm, dễ nảy sinh bất hòa và không thể ở gần nhau lâu dài. Mỗi người thường sớm sống tách riêng để tránh va chạm và giữ sự yên ổn."
+  - id: "TV.HUYNH_DE.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM.GIA_DINH.02"]
+    rule_ids: [18068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhà bạn thường có khoảng ba anh chị em, nhưng sự gắn bó bên trong không thật sự bền chặt. Giữa mọi người dễ xảy ra bất hòa vì khác biệt suy nghĩ khiến tình cảm khó giữ được êm ấm. Khi có việc chung trong gia đình, anh chị em thường khó tìm được tiếng nói đồng thuận."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.BAN_BE.01", "TV.HUYNH_DE.THAI_DUONG.GIA_DINH.02"]
+    rule_ids: [10560, 10561, 10562, 18050]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có từ ba anh chị em trở lên, thậm chí khá đông người, trong đó anh em trai hay nhiều hơn chị em gái. Điểm đáng mừng là các thành viên đều có tương lai sáng sủa, dễ tạo dựng được tên tuổi và vị thế vững vàng ngoài xã hội. Nhờ nền tảng tốt này, không khí gia đình bạn mang nhiều nét thuận lợi và đầy sức sống."
+  - id: "TV.HUYNH_DE.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.BAN_BE.06", "TV.HUYNH_DE.THAM_LANG.BAN_BE.02", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.03"]
+    rule_ids: [10566, 10567, 2519, 10513, 18072]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong gia đình bạn thường khá ít, phổ biến vào khoảng hai người. Trong nhà, chị em gái thường chiếm số lượng nhiều hơn so với anh em trai. Bù lại nét thưa người, các thành viên đều có ý chí tự lập và biết lo cho tương lai. Con đường làm ăn của anh chị em thường cần sự kiên trì, đến tuổi trung niên trở đi mới gây dựng được sự nghiệp bền vững."
+  - id: "TV.HUYNH_DE.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT.BAN_BE.09", "TV.HUYNH_DE.THAT_SAT.BAN_BE.04"]
+    rule_ids: [10592, 10593, 2434]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất hiếm anh chị em, thậm chí có trường hợp bạn là con một trong nhà. Nếu có anh chị em, mỗi người lại mang cá tính mạnh mẽ và quyết đoán nên dễ khác ý, khó hợp tính nhau. Hoàn cảnh sống cũng khiến mọi người khó ở gần, tình cảm ít gắn bó và dễ phân tán mỗi người một nơi. Vì vậy, việc giữ khoảng cách vừa phải sẽ giúp quan hệ giữa các thành viên bớt căng thẳng."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.THIEN_CO_THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18045, 18082, 5984, 18136, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong gia đình bạn thường gọn gàng, đẹp nhất là khoảng hai người. Khi chỉ có hai anh chị em, tình cảm giữa mọi người rất êm ấm, hòa thuận và mang lại nhiều điều tốt lành cho gia đình. Trong số đó, thường có ít nhất một người tạo dựng được tên tuổi và vị thế đáng nể ngoài xã hội. Trường hợp nhà đông người hơn, sự gắn kết lại dễ giảm đi và phát sinh bất hòa giữa các thành viên."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.08", "TV.HUYNH_DE.THIEN_DONG.GIA_DINH.03"]
+    rule_ids: [10547, 10548, 18059]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có ít anh chị em, phổ biến chỉ khoảng một đến hai người trong nhà. Đường đời của anh chị em bạn lại không mấy bằng phẳng, dễ phải đi xa lập nghiệp hoặc sống nay đây mai đó. Cuộc sống của họ đôi lúc khá chật vật về kinh tế và dễ có những quãng cô đơn, ít người thân kề cạnh san sẻ."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_THIEN_TUONG.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05", "TV.HUYNH_DE.TU_VI_THIEN_TUONG.GIA_DINH.02"]
+    rule_ids: [270, 5875, 10532, 18043, 18131]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường đông đúc, từ bốn anh chị em trở lên, và bạn hay là người sinh sau nên có anh chị lớn. Các thành viên trong nhà đều có năng lực tự lập tốt và tạo dựng được cuộc sống khá giả, vững vàng. Tuy vậy, không khí chung lại hay phát sinh bất hòa vì ai cũng có cái tôi riêng, ít chịu nhường nhịn nhau. Nếu biết lắng nghe và bớt cứng nhắc, tình cảm gia đình sẽ giữ được sự gắn kết tốt hơn."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC.GIA_DINH.07", "TV.HUYNH_DE.VU_KHUC.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC.GIA_DINH.02"]
+    rule_ids: [10553, 10554, 10516, 18052]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai anh chị em, trong đó chị em gái hay nhiều hơn anh em trai. Về mặt đời sống, các thành viên đều khá tự chủ và có điều kiện kinh tế khá giả, không quá lo chuyện tiền bạc. Tuy nhiên, tính cách giữa bạn và anh chị em lại không thật sự hợp nhau nên không khí chung dễ thiếu đi sự hòa thuận."
+  - id: "TV.HUYNH_DE.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.BAN_BE.03", "TV.HUYNH_DE.CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.03", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [10575, 10576, 10577, 10514, 12110, 18077, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có rất ít anh chị em ruột, nhiều khi chỉ có một người và khó sống chung dưới một mái nhà. Nếu nhà đông hơn, phần nhiều là có thêm anh chị em khác cha hoặc khác mẹ, với chị em gái nhiều hơn anh em trai. Quan hệ giữa các thành viên vốn thiếu hòa khí, dễ nảy sinh va chạm và chuyện không vui khi ở gần nhau. Bởi thế, mỗi người ở riêng và giữ khoảng cách hợp lý là lựa chọn tự nhiên hơn."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG_LIEM_TRINH.BAN_BE.01", "TV.HUYNH_DE.LIEM_TRINH_THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THAM_LANG.GIA_DINH.02"]
+    rule_ids: [18063, 18073, 2520, 10542, 18149]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất ít anh chị em, nhiều khi không có hoặc chỉ khoảng một đến hai người. Tính cách mỗi người đều cứng cỏi, quyết đoán nên khó hòa hợp và thường phải sống xa nhau. Trong nhà dễ thiếu hòa khí, các thành viên không hợp tính và dễ giữ khoảng cách trong sinh hoạt. Một số trường hợp có thể xuất hiện anh chị em khác cha hoặc khác mẹ nhưng vẫn phải ở riêng."
+  - id: "TV.HUYNH_DE.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM.GIA_DINH.02"]
+    rule_ids: [18068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn thường vào khoảng ba người nhưng lại thiếu sự đồng điệu. Trong cách sống và suy nghĩ hằng ngày, bạn với anh chị em dễ nảy sinh bất hòa. Mối quan hệ vì thế thường có khoảng cách nhất định và ít khi chia sẻ sâu sắc với nhau."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.BAN_BE.01", "TV.HUYNH_DE.THAI_DUONG.GIA_DINH.01"]
+    rule_ids: [10560, 10561, 10562, 18049]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường sinh trưởng trong gia đình có khá đông anh chị em, phổ biến từ ba đến sáu người trở lên. Trong nhà, số lượng anh em trai thường nhiều hơn chị em gái và mọi người đều có chí hướng rõ ràng. Các thành viên đều dễ gặp thuận lợi trên đường đời, có khả năng gây dựng tên tuổi và đạt được vị thế tốt ngoài xã hội."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.GIA_DINH.03", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01"]
+    rule_ids: [4344, 18046, 5984]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn có thể dao động, nhưng phổ biến là mức vừa phải khoảng hai người. Dù nhà ít hay đông thành viên, điểm nổi bật là trong số anh chị em thường có một người rất nổi trội. Người này dễ tạo dựng được tên tuổi, sự nghiệp vững vàng và có vị thế đáng nể trong xã hội."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.07"]
+    rule_ids: [10545, 10546]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có tối đa khoảng hai anh chị em, không quá đông người trong nhà. Do hoàn cảnh cuộc sống, anh chị em bạn thường phải xa cách nhau từ khá sớm nên thời gian gắn bó lúc nhỏ không nhiều. Ngoài ra, trong số anh chị em dễ có người ham chơi, thích tự do và sống hơi buông thả, thiếu sự ổn định lâu dài."
+  - id: "TV.HUYNH_DE.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18084, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ anh chị em của bạn mang hai sắc thái đan xen khá rõ rệt trong đời sống gia đình. Nền tảng tình cảm vốn vẫn hướng đến sự thiện lành, biết nghĩ cho nhau và giữ gìn nếp hòa thuận chung. Tuy nhiên, gia đình dễ có anh chị em khác cha hoặc khác mẹ, và mọi người thường sống riêng mỗi người một nơi."
+  - id: "TV.HUYNH_DE.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01"]
+    rule_ids: [12763, 18065, 10512]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thuộc kiểu đông anh chị em, số lượng thường có thể lên tới khoảng năm người trong nhà. Xét về thành phần anh chị em, số anh em trai thường nhiều hơn so với chị em gái. Quy mô đông đủ này tạo nên nét gia đình nhiều anh chị em cùng thế hệ."
+  - id: "TV.HUYNH_DE.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [10578, 10579, 10580, 10581]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khá đông thành viên, phổ biến là từ ba anh chị em trở lên cùng chung một mái nhà. Nhờ không khí đông vui này, tuổi thơ và quá trình trưởng thành của bạn có nhiều người thân đồng trang lứa để qua lại. Đây là nền tảng thuận lợi để anh chị em có thêm bạn đồng hành và chia sẻ trong cuộc sống."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT_TU_VI.BAN_BE.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_THAT_SAT.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05", "TV.HUYNH_DE.TU_VI_THAT_SAT.GIA_DINH.02"]
+    rule_ids: [2435, 270, 5875, 10533, 18043, 18132]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường ít anh chị em, và bạn hay là người sinh sau nên có anh chị lớn che chở, bảo bọc. Các thành viên có nền tảng tốt, dễ tạo dựng cuộc sống khá giả và giữ nếp thuận hòa khi biết nâng đỡ nhau. Tuy vậy, ai cũng có cá tính mạnh và quyết đoán nên dễ khác ý, thường sống phân tán mỗi người một nơi."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC_PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC_PHA_QUAN.GIA_DINH.02", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [10558, 18144, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường chỉ có khoảng một đến ba anh chị em, không quá đông nhưng không khí lại thiếu sự êm ấm. Giữa các anh chị em ruột dễ xảy ra bất hòa, thậm chí nảy sinh xô xát khi bất đồng quan điểm trong sinh hoạt. Vì khó dung hòa lâu dài dưới một mái nhà, mọi người thường sớm phải sống xa cách mỗi người một nơi."
+  - id: "TV.HUYNH_DE.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.BAN_BE.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.05", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [10572, 10573, 10574, 10514, 18076, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai anh chị em, trong đó chị em gái hay nhiều hơn anh em trai. Dù số lượng thành viên không nhiều, tình cảm giữa anh chị em ruột lại khó giữ được sự gắn bó thân thiết. Mọi người thường xuyên nảy sinh bất hòa, dễ lời qua tiếng lại và thiếu sự nhường nhịn lẫn nhau. Sự lạnh nhạt này khiến quan hệ trong nhà dễ xa cách, ít có cảm giác ấm áp và sẻ chia."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.03", "TV.HUYNH_DE.LIEM_TRINH_THIEN_TUONG.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THIEN_TUONG.GIA_DINH.02"]
+    rule_ids: [18062, 10539, 18150]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường khá gọn gàng với khoảng hai anh chị em, không quá đông người nhưng chất lượng cuộc sống lại rất đáng mừng. Cả hai anh chị em đều có chí tiến thủ, dễ tạo dựng được sự nghiệp vững vàng và có tên tuổi ngoài xã hội. Nhờ ai cũng tự chủ và thành đạt, quan hệ gia đình bạn nhìn chung rất sáng sủa và đáng tự hào."
+  - id: "TV.HUYNH_DE.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.PHA_QUAN.BAN_BE.02", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.03", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.07", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [10594, 10595, 10517, 18091, 4216, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng ba anh chị em, trong đó chị em gái thường nhiều hơn anh em trai. Điểm thuận lợi là các thành viên đều có khả năng tự lập tốt và tạo dựng được cuộc sống khá giả. Tuy nhiên, tình cảm giữa anh chị em ruột lại thiếu hòa thuận, dễ nảy sinh mâu thuẫn khi sống gần nhau. Bởi vậy, mọi người thường sớm tách ra ở riêng và mỗi người đi một hướng khác nhau."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.BAN_BE.01", "TV.HUYNH_DE.THAI_DUONG.GIA_DINH.01"]
+    rule_ids: [10560, 10561, 10562, 18049]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có nhiều anh chị em trong nhà, phổ biến từ ba đến sáu người trở lên, với anh em trai nhiều hơn chị em gái. Điểm nổi bật nhất là các thành viên đều có tương lai rất sáng, dễ đạt được vị thế cao và cuộc sống sung túc. Gia đình đông người mà ai cũng vững vàng giúp không khí chung thêm phần rạng rỡ và thuận lợi."
+  - id: "TV.HUYNH_DE.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.BAN_BE.05", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.07", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.04"]
+    rule_ids: [10570, 10571, 2522, 10513, 18073]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có rất ít anh chị em ruột, nhiều khi chỉ có một người và người này hay thích rong chơi, đi đây đi đó. Nếu nhà có thêm anh chị em khác cha hoặc khác mẹ, họ có thể khá giả nhưng mọi người vẫn phải sống riêng. Xét về tỷ lệ trong nhà, chị em gái thường nhiều hơn anh em trai. Riêng chị em gái trong gia đình dễ gặp trắc trở về tình cảm, sức khỏe yếu hoặc có những quãng sống cô đơn."
+  - id: "TV.HUYNH_DE.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT.BAN_BE.08", "TV.HUYNH_DE.THAT_SAT.BAN_BE.05", "TV.HUYNH_DE.THAT_SAT.GIA_DINH.02"]
+    rule_ids: [10590, 10591, 2436, 18086, 18087, 18088, 18089]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em của bạn thường dao động từ một đến ba người, nhưng không khí gia đình lại thiếu hòa khí và dễ bất hòa. Các thành viên thường có tính cách mạnh mẽ, quyết đoán nên khó hợp tính và ít khi ở gần nhau. Trong nhà dễ có người từng bị thương hoặc gặp vấn đề về sức khỏe cần chú ý. Khi gặp thêm điều kiện bất lợi, gia đình cũng có thể xuất hiện anh chị em khác cha hoặc khác mẹ."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01"]
+    rule_ids: [4344, 5984]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong gia đình bạn không cố định theo một khuôn mẫu duy nhất mà thường tùy vào hoàn cảnh từng nhà. Có gia đình khá gọn gàng với ít anh chị em, nhưng cũng có trường hợp nhà đông người và nhộn nhịp. Nhìn chung, mảng tình cảm anh chị em của bạn ở mức chừng mực, không có biến động quá gay gắt hay trở ngại nặng nề."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.03", "TV.HUYNH_DE.THAI_AM.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.01"]
+    rule_ids: [18059, 18068, 10551, 18145]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Gia đình bạn thường khá ít người, phổ biến khoảng hai hoặc tối đa là ba anh chị em. Giữa các anh chị em dễ xảy ra bất hòa, ít hòa hợp nên khó gắn bó thân thiết lâu dài. Theo thời gian, mọi người thường chọn sống riêng và giữ khoảng cách thay vì quây quần gần gũi."
+  - id: "TV.HUYNH_DE.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_LUONG.BAN_BE.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [10584, 10585, 18082, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai đến ba anh chị em, số lượng vừa đẹp để mọi người dễ quan tâm đến nhau. Các thành viên trong nhà nhìn chung đều có cuộc sống khá giả, ổn định và không quá chật vật. Tình cảm giữa bạn và anh chị em rất thuận hòa, êm ấm, mang lại nhiều điều tốt lành cho gia đình. Chỉ khi nhà quá đông người hơn mức này, sự bất đồng nhỏ mới dễ phát sinh."
+  - id: "TV.HUYNH_DE.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.TU_VI.GIA_DINH.07", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI.GIA_DINH.05"]
+    rule_ids: [10529, 270, 5875, 18043]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường là người sinh sau nên phía trên có anh hoặc chị lớn che chở và nâng đỡ trong gia đình. Tình cảm giữa các anh chị em nhìn chung thuận hòa, biết đùm bọc và chia sẻ với nhau. Về mặt đời sống, các thành viên đều có nền tảng tốt để tạo dựng cuộc sống khá giả, giàu sang."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC.GIA_DINH.03", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01", "TV.HUYNH_DE.VU_KHUC_THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC_THIEN_PHU.GIA_DINH.02"]
+    rule_ids: [12763, 18065, 18053, 10512, 10555, 18141]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai đến ba anh chị em, hoặc đông tới năm người, trong đó anh em trai nhiều hơn chị em gái. Phần lớn anh chị em đều khá giả, giàu có và đạt được vị thế đáng trọng. Tuy nhiên, tình cảm giữa mọi người lại dễ xảy ra bất hòa và thiếu sự gắn kết. Vì khó đồng điệu trong cách sống, mỗi người thường sớm tách riêng để tránh va chạm."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT_LIEM_TRINH.BAN_BE.02", "TV.HUYNH_DE.LIEM_TRINH_THAT_SAT.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THAT_SAT.GIA_DINH.02"]
+    rule_ids: [2437, 10541, 18151]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất ít anh chị em, nhiều trường hợp chỉ có duy nhất một người trong nhà. Tính cách của mọi người dễ không hợp nhau, hay bất hòa và khó sống gần nhau lâu dài. Đường đời của người anh chị em này đôi lúc khá chật vật, đồng thời dễ gặp thiệt thòi về sức khỏe hoặc thương tích."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM_THAI_DUONG.GIA_DINH.01", "TV.HUYNH_DE.THAI_DUONG_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THAI_THAI_DUONG.GIA_DINH.01", "TV.HUYNH_DE.THAI_THAI_AM.GIA_DINH.01"]
+    rule_ids: [1004, 18137, 18134, 18145, 25723, 25724]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai đến ba anh chị em, hoặc đông từ bốn đến năm người khi gặp điều kiện thuận lợi. Trong hàng anh chị em đôi khi xuất hiện người khác dòng mẹ, hoặc có trường hợp sinh đôi. Vì gia đình có thể chia nhiều nhánh khác nhau, mức độ thân thiết giữa bạn với từng anh chị em cũng không giống nhau."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01"]
+    rule_ids: [4344, 5984]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn thường ở mức vừa phải hoặc hơi ít, không quá đông đúc như nhiều gia đình lớn. Dù nền tảng ban đầu vốn nghiêng về sự đông vui, thực tế nhà bạn vẫn dễ dừng lại ở vài người thân thiết. Nhờ số người không quá nhiều, mối quan hệ giữa bạn và anh chị em nhìn chung giữ được sự gọn gàng, nhẹ nhàng. Mọi người ít vướng vào cảnh phức tạp vì quá đông thành viên trong cùng một mái nhà."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG_CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [12110, 18077, 18059, 10552, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường ít anh chị em, phổ biến khoảng hai người hoặc có thêm anh chị em khác cha, khác mẹ. Không khí giữa bạn và anh chị em dễ thiếu hòa khí, hay xảy ra bất đồng và chuyện chẳng lành nếu sống quá gần. Thực tế, anh chị em sớm ra ở riêng hoặc sống xa nhau lại dễ giữ sự yên ổn hơn. Trong nhà cũng cần lưu tâm vì có người dễ gặp trở ngại kéo dài về sức khỏe."
+  - id: "TV.HUYNH_DE.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_LUONG.BAN_BE.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [10586, 10587, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường không đông anh chị em, nhiều trường hợp chỉ có một người anh, chị hoặc em thân cận bên cạnh bạn. Dù số lượng ít ỏi, tình cảm giữa bạn và người thân trong nhà lại mang nhiều nét êm ấm, thuận hòa. Không khí gia đình nhìn chung lành tính, ít xảy ra cảnh va chạm gay gắt hay chia rẽ kéo dài. Sự gắn bó nhẹ nhàng này giúp bạn luôn cảm thấy yên tâm mỗi khi nhắc đến người thân ruột thịt."
+  - id: "TV.HUYNH_DE.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01"]
+    rule_ids: [12763, 18065, 10512]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường đông anh chị em, số lượng phổ biến có thể lên đến khoảng năm người trong cùng một thế hệ. Xét về tỷ lệ trong nhà, số lượng anh em trai thường nhiều hơn so với chị em gái. Gia đình bạn vì thế có nhiều anh chị em cùng trưởng thành trong một thế hệ."
+  - id: "TV.HUYNH_DE.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [10578, 10579, 10580, 10581]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường khá đông đủ, số lượng anh chị em trong nhà thường từ ba người trở lên. Nhờ có nhiều anh chị em cùng lớn lên, bạn ít khi rơi vào cảm giác lẻ loi khi cần người chia sẻ chuyện nhà. Mỗi khi gia đình có việc chung, mọi người dễ có thêm tay chân phụ giúp và đỡ đần nhau. Nhìn chung, nền tảng anh chị em của bạn nghiêng về sự đông vui, đầy đặn và khá thuận lợi."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05", "TV.HUYNH_DE.TU_VI_PHA_QUAN.GIA_DINH.02", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [270, 5875, 10534, 18043, 18133, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường không phải con đầu mà có anh chị lớn hơn ở phía trên, số anh chị em ruột nhiều nhất khoảng ba người. Nếu nhà bạn đông hơn con số này thì thường có thêm anh chị em khác cha hoặc khác mẹ. Dù vẫn có nền tảng khá giả và sự che chở nhất định, anh chị em bạn lại dễ sớm xa cách và thiếu hòa khí."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC.GIA_DINH.02", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.02", "TV.HUYNH_DE.THAM_LANG_VU_KHUC.GIA_DINH.02", "TV.HUYNH_DE.VU_KHUC_THAM_LANG.GIA_DINH.01"]
+    rule_ids: [18052, 18071, 2523, 10557]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có hai hoặc nhiều nhất là ba anh chị em, và hầu hết mọi người về sau đều khá giả. Đáng chú ý là các chị em gái trong nhà bạn thường xây dựng sự nghiệp vững vàng, nổi trội hơn anh em trai. Tuy kinh tế tốt, tình cảm giữa anh chị em lại dễ thiếu hòa thuận và hay có khoảng cách về quan điểm. Mọi người thường sớm sống xa nhau, mỗi người lập nghiệp ở một nơi riêng biệt."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.06", "TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.03"]
+    rule_ids: [10536, 10537, 10515, 18062]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường không quá đông đúc, số lượng anh chị em trong nhà nhiều nhất chỉ khoảng hai người. Trong cơ cấu gia đình, số chị em gái bên cạnh bạn thường nhiều hơn so với anh em trai. Nhờ số người gọn gàng ở mức vừa đủ, bạn và người thân dễ hiểu rõ hoàn cảnh của nhau hơn. Mối quan hệ anh chị em nhìn chung giữ ở mức chừng mực, ổn định và không quá phức tạp."
+  - id: "TV.HUYNH_DE.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.PHA_QUAN.BAN_BE.04", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.07", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [10598, 10599, 10517, 4216, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất ít anh chị em, may mắn lắm mới có một người và nghiêng về chị em gái nhiều hơn. Giữa bạn và người thân ruột thịt dễ xảy ra bất hòa, khó giữ được sự êm ấm lâu dài nếu ở gần nhau. Anh chị em trong nhà cũng thường sống xa cách, mỗi người một ngả từ khá sớm. Ngoài ra, trong nhà dễ có người gặp bất lợi kéo dài về sức khỏe hoặc đường đời nhiều vất vả."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.GIA_DINH.03", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [18051, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình cảm giữa bạn và anh chị em trong nhà thường gặp nhiều trắc trở, rất dễ nảy sinh bất hòa. Mọi người khó tìm được tiếng nói chung nên sự gắn bó và thương yêu ruột thịt dễ bị sứt mẻ theo thời gian. Khi có chuyện cần bàn bạc, thái độ thiếu nhường nhịn dễ khiến đôi bên xa mặt cách lòng. Nếu không chủ động giữ khoảng cách hợp lý và nói chuyện mềm mỏng, quan hệ gia đình rất dễ trở nên lạnh nhạt."
+  - id: "TV.HUYNH_DE.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.BAN_BE.07", "TV.HUYNH_DE.THAM_LANG.BAN_BE.03", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.01"]
+    rule_ids: [10568, 10569, 2524, 10513]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường ít anh chị em, phổ biến chỉ có một người và chị em gái có phần nhiều hơn anh em trai. Ngay cả khi ban đầu nhà đông người, về sau anh chị em cũng khó quây quần mà dễ sống phân tán mỗi người một nơi. Bên cạnh đó, các thành viên trong nhà cũng cần chú ý giữ gìn sức khỏe và cẩn trọng khi đi lại."
+  - id: "TV.HUYNH_DE.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT.BAN_BE.03", "TV.HUYNH_DE.THAT_SAT.BAN_BE.06", "TV.HUYNH_DE.THAT_SAT.GIA_DINH.02"]
+    rule_ids: [10588, 10589, 2438, 18086, 18087, 18088, 18089]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khoảng hai đến ba anh chị em, phần lớn đều tự lập và có thể đạt mức khá giả. Tuy nhiên, anh chị em trong nhà bạn đều có cá tính mạnh mẽ, cương trực và quyết đoán nên khó hợp tính nhau. Vì cái tôi lớn, mọi người dễ xảy ra bất hòa và thường không sống gần nhau lâu dài. Trong một số hoàn cảnh, gia đình bạn còn có thể có thêm anh chị em khác cha hoặc khác mẹ."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.03", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.THIEN_CO_THAI_AM.GIA_DINH.01"]
+    rule_ids: [18046, 5984, 18134]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai đến ba anh chị em, tạo nên sự đông vui vừa phải và ấm cúng. Điểm đáng mừng là trong hàng anh chị em của bạn dễ có ít nhất một người thành đạt, có vị thế vững vàng. Mọi người trong nhà có nền tảng tốt để phát triển bản thân và mang lại niềm tự hào chung cho gia đình. Giữa bạn và anh chị em nhìn chung dễ giữ được sự hòa nhã, tôn trọng lẫn nhau."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_DONG_THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18057, 18083, 10549, 18147, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có từ hai đến ba anh chị em, đôi khi đông hơn, và mọi người đều thường khá giả. Nếu số người trong nhà gọn gàng khoảng hai anh chị em thì không khí gia đình rất thuận hòa, êm ấm. Trường hợp gia đình đông người hơn, giữa các thành viên đôi lúc dễ nảy sinh bất hòa. Nhìn chung, nền tảng tình cảm gia đình bạn vẫn nghiêng về sự tốt lành."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01", "TV.HUYNH_DE.TU_VI_THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.TU_VI_THIEN_PHU.GIA_DINH.02", "TV.HUYNH_DE.TU_VI.GIA_DINH.05"]
+    rule_ids: [12763, 18065, 270, 5875, 10512, 10531, 18128, 18043]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường đông anh chị em, từ ba đến năm người, trong đó anh em trai nhiều hơn chị em gái. Bạn hay là người sinh sau nên sớm nhận được sự che chở, bảo bọc từ anh chị lớn phía trên. Tình cảm giữa anh chị em rất thuận hòa, biết đùm bọc và hỗ trợ lẫn nhau. Về sau, anh chị em của bạn đều có triển vọng khá giả, giàu sang và giữ vị thế tốt."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC_THIEN_TUONG.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC.GIA_DINH.03", "TV.HUYNH_DE.THIEN_TUONG.GIA_DINH.01"]
+    rule_ids: [10556, 18142, 18053, 18079]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn phổ biến ở mức hai người, dù nền tảng chung đôi khi cũng có thể đông hơn. Giữa bạn và anh chị em vẫn có sự độc lập rõ ràng trong cách nghĩ và cách sống hằng ngày. Tuy vậy, tình cảm trong nhà đôi lúc lại thiếu sự hòa thuận, dễ nảy sinh khoảng cách vì khác quan điểm. Sự thẳng thắn nhưng biết lắng nghe nhau sẽ giúp bạn giữ quan hệ gia đình ổn thỏa hơn."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.04", "TV.HUYNH_DE.LIEM_TRINH_PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_PHA_QUAN.GIA_DINH.02", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [18063, 10540, 18152, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất hiếm anh chị em, nhiều trường hợp chỉ có duy nhất một người hoặc bạn lớn lên như con một. Nếu có anh chị em, tình cảm ruột thịt giữa hai bên cũng dễ xảy ra bất hòa, khó gần gũi sẻ chia. Người thân trong hàng anh chị em của bạn dễ phải trải qua cảnh chật vật, vất vả trong cuộc sống. Ngoài ra, gia đình cũng cần quan tâm nhiều hơn vì có người dễ gặp bất lợi về sức khỏe."
+  - id: "TV.HUYNH_DE.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM.GIA_DINH.01"]
+    rule_ids: [18067]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường đông anh chị em, trong điều kiện thuận lợi thì nhà có thể đông tới năm người. Sự đông đủ này mang lại bầu không khí sum vầy, nhiều người qua lại và chia sẻ chuyện lớn nhỏ cùng bạn. Khi cần bàn bạc việc gia đình, bạn dễ có thêm người đồng hành và đỡ đần thay vì tự gánh một mình. Nhìn chung, số lượng và nền tảng anh chị em của bạn khá đầy đặn, dễ tạo cảm giác ấm cúng."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18051, 18084, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong gia đình bạn dễ có anh chị em khác cha hoặc khác mẹ, khiến hoàn cảnh chung có phần phức tạp hơn. Nếu ở chung một mái nhà, bạn và anh chị em dễ xảy ra bất hòa do khác biệt trong nếp sinh hoạt. Vì thế, việc sớm ra ở riêng hoặc giữ khoảng cách địa lý lại giúp mọi người tránh được nhiều va chạm không đáng có. Khi mỗi người có không gian riêng, tình cảm gia đình vẫn có thể giữ được sự lành tính và yên ổn."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO_CU_MON.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.04", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [4343, 18135, 18045, 18075, 5984, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai anh chị em, hoặc có thêm anh chị em cùng mẹ khác cha trong nhà. Điểm sáng đáng chú ý là giữa các anh chị em dễ có một người thành đạt, tạo dựng được vị thế tốt. Dù vậy, tình cảm ruột thịt lại dễ thiếu hòa thuận, nhất là khi gia đình đông người hơn mức trung bình. Những khác biệt trong lời ăn tiếng nói dễ khiến anh chị em bạn nảy sinh bất đồng nếu thiếu sự nhường nhịn."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.06", "TV.HUYNH_DE.THIEN_DONG.GIA_DINH.03"]
+    rule_ids: [10544, 18059]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường không quá đông đúc, số lượng anh chị em phổ biến vào khoảng hai đến nhiều nhất là ba người. Dù không quá phức tạp về quan hệ, bạn và anh chị em lại thường sớm xa cách nhau. Mỗi người thường sớm rời nhà đi học, lập nghiệp hoặc xây dựng cuộc sống riêng ở những nơi khác nhau. Vì ít có điều kiện sống gần lâu dài, tình cảm gia đình càng cần được duy trì qua việc hỏi thăm đều đặn."
+  - id: "TV.HUYNH_DE.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01"]
+    rule_ids: [12763, 18065, 10512]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường đông anh chị em, số lượng có thể lên tới khoảng năm người cùng lớn lên bên nhau. Trong hàng anh chị em, số anh em trai thường chiếm phần nhiều hơn so với chị em gái. Quy mô này mang đến cho bạn môi trường lớn lên với nhiều anh chị em trong nhà."
+  - id: "TV.HUYNH_DE.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_TUONG.BAN_BE.02"]
+    rule_ids: [10582, 10583]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường ít anh chị em, số người trong nhà nhiều nhất cũng chỉ dừng lại ở khoảng hai người. Do quy mô gia đình gọn nhẹ, bạn không phải đối mặt với cảnh đông đúc hay nhiều mối bận tâm phức tạp. Bạn và anh chị em thường tự lập theo hướng riêng, giữ sự gắn kết ở mức vừa phải và chừng mực. Dù không quá đông vui, sự đơn giản này giúp các mối quan hệ trong nhà dễ giữ được nét yên ổn."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG_TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05", "TV.HUYNH_DE.TU_VI_THAM_LANG.GIA_DINH.02"]
+    rule_ids: [18073, 2525, 270, 5875, 10535, 18043, 18130]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có anh hoặc chị lớn hơn ở phía trên để che chở, bảo bọc. Dù vậy, anh chị em trong nhà lại khó quây quần gần gũi mà dễ sống xa cách, mỗi người một nơi. Nhà cũng có thể có thêm anh chị em khác cha hoặc khác mẹ nhưng vẫn phải ở riêng. Riêng các chị em gái trong gia đình thường dễ gặp trắc trở về chuyện tình cảm, hôn nhân."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT_VU_KHUC.BAN_BE.02", "TV.HUYNH_DE.VU_KHUC_THAT_SAT.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC_THAT_SAT.GIA_DINH.02"]
+    rule_ids: [2439, 10559, 18143]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường rất ít anh chị em, phổ biến chỉ có một người trong gia đình. Nếu có thêm điều kiện bất lợi, nhà cũng có thể có anh chị em nuôi hoặc người khác cha khác mẹ. Giữa bạn và anh chị em dễ không hợp tính nên cần sớm sống tách riêng để tránh va chạm. Trong nhà cũng cần để tâm nhiều hơn đến sức khỏe và sự an toàn để tránh thương tích."
+  - id: "TV.HUYNH_DE.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.BAN_BE.03", "TV.HUYNH_DE.CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.03", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [10575, 10576, 10577, 10514, 12110, 18077, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất ít anh chị em ruột, may mắn mới có một người và chị em gái có phần nhiều hơn. Tuy nhiên, trong một số trường hợp, nhà bạn lại có thể có thêm khá nhiều anh chị em khác cha hoặc khác mẹ. Tình cảm ruột thịt giữa mọi người dễ xảy ra bất hòa, lời qua tiếng lại nếu sống chung quá gần. Vì vậy, việc sớm ra ở riêng và giữ khoảng cách hợp lý là cách tốt nhất để giữ sự yên ổn."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.02", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01", "TV.HUYNH_DE.LIEM_TRINH_THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THIEN_PHU.GIA_DINH.02"]
+    rule_ids: [12763, 18065, 18061, 10512, 10538, 18148]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khoảng hai đến ba anh chị em, nhiều nhất có thể tới năm người, trong đó anh em trai nhiều hơn chị em gái. Các anh chị em đều có năng lực tự lập, làm ăn khá giả và kinh tế tương đối vững. Tuy vậy, tính tình giữa bạn và mọi người lại không hợp nhau nên khó thân thiết gắn bó. Vì thế, ai cũng thiên về việc giữ cuộc sống độc lập riêng."
+  - id: "TV.HUYNH_DE.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.PHA_QUAN.BAN_BE.03", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.07", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [10596, 10597, 10517, 4216, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất hiếm anh chị em, may mắn lắm mới có một người và thường nghiêng về chị em gái. Nếu sống chung một nơi, giữa bạn và người nhà dễ nảy sinh bất hòa, khó giữ được sự êm ấm. Vì vậy, anh chị em trong nhà hầu như không thể ở gần nhau lâu dài mà sớm sống tách riêng."
+  - id: "TV.HUYNH_DE.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM.GIA_DINH.01"]
+    rule_ids: [18067]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khá đông anh chị em, nếu gia đình thuận lợi thì con số có thể lên tới năm người. Lớn lên giữa nhiều anh chị em giúp bạn sớm quen với không khí đông vui và sự chia sẻ trong nhà. Mỗi khi gia đình có việc quan trọng, bạn dễ nhận được sự chung tay góp sức từ nhiều người thân ruột thịt. Nền tảng anh chị em của bạn nhìn chung mang nét đầy đặn, ấm áp và khá thuận lợi."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.BAN_BE.02", "TV.HUYNH_DE.THAI_DUONG.GIA_DINH.03"]
+    rule_ids: [10563, 10564, 10565, 18051]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong gia đình bạn nhiều nhất cũng chỉ khoảng ba người, không quá đông đúc. Tuy ít người, không khí giữa bạn và anh chị em lại thường xuyên xảy ra bất hòa, khó giữ sự êm ấm. Những khác biệt về suy nghĩ và cách xử sự dễ khiến đôi bên tranh cãi hoặc giữ khoảng cách với nhau. Để tránh căng thẳng kéo dài, bạn và người thân nên hạn chế can thiệp sâu vào việc riêng của nhau."
+  - id: "TV.HUYNH_DE.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.BAN_BE.06", "TV.HUYNH_DE.THAM_LANG.BAN_BE.04", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.03"]
+    rule_ids: [10566, 10567, 2526, 10513, 18072]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường ít anh chị em, phổ biến khoảng hai người và chị em gái thường nhiều hơn anh em trai. Về đường phát triển riêng, anh chị em trong nhà bạn thường khởi đầu chậm và ít gặp thuận lợi sớm. Phải đến khi lớn tuổi và bước vào trung niên, mọi người mới dần gây dựng được sự nghiệp vững vàng, bền lâu."
+  - id: "TV.HUYNH_DE.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT.BAN_BE.09", "TV.HUYNH_DE.THAT_SAT.BAN_BE.07"]
+    rule_ids: [10592, 10593, 2440]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất ít anh chị em, thậm chí nhiều trường hợp bạn là con một trong nhà. Nếu có anh chị em, mọi người đều có cá tính mạnh mẽ, quả quyết nên rất khó hợp ý nhau. Vì dễ va chạm, anh chị em bạn thường ít ở gần nhau trong sinh hoạt hằng ngày. Nếu gặp thêm nhiều trở ngại, nhà bạn cũng có thể xuất hiện thêm anh chị em khác cha hoặc khác mẹ."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.THIEN_CO_THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18045, 18082, 5984, 18136, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường gọn gàng, tối đa khoảng hai anh chị em dù nền tảng ban đầu vốn khá thuận lợi. Với số lượng vừa phải này, tình cảm giữa bạn và anh chị em rất dễ giữ được sự thuận hòa, êm ấm. Đáng quý là trong hàng anh chị em của bạn dễ có một người thành đạt, tạo dựng được vị thế đáng nể. Nếu gia đình đông hơn mức hai người, giữa các thành viên mới dễ nảy sinh chút bất đồng cần khéo dung hòa."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.08", "TV.HUYNH_DE.THIEN_DONG.GIA_DINH.03"]
+    rule_ids: [10547, 10548, 18059]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường ít anh chị em, phổ biến chỉ có từ một đến hai người trong nhà. Đường đời của anh chị em bạn dễ gặp nhiều vất vả, có người phải đi xa quê hương làm ăn tứ xứ. Vì mỗi người phải tự xoay xở trong hoàn cảnh riêng, anh chị em bạn đôi khi dễ rơi vào cảm giác cô đơn, thiếu chỗ dựa. Sự quan tâm hỏi thăm thường xuyên sẽ giúp giảm bớt khoảng cách giữa những người thân ruột thịt."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_THIEN_TUONG.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05", "TV.HUYNH_DE.TU_VI_THIEN_TUONG.GIA_DINH.02"]
+    rule_ids: [270, 5875, 10532, 18043, 18131]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường đông, từ bốn anh chị em trở lên, và bạn hay sinh sau nên có anh chị lớn che chở. Hầu hết anh chị em trong gia đình bạn đều có cuộc sống khá giả, kinh tế vững vàng. Dù điều kiện tốt và biết nâng đỡ nhau khi cần, trong nhà đôi lúc vẫn hay bất hòa vì thiếu sự nhường nhịn lẫn nhau."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC.GIA_DINH.07", "TV.HUYNH_DE.VU_KHUC.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC.GIA_DINH.02"]
+    rule_ids: [10553, 10554, 10516, 18052]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai anh chị em, trong đó chị em gái có phần nhiều hơn anh em trai. Về mặt đời sống, mọi người đều có điều kiện khá giả và tự lo được kinh tế vững vàng. Tuy vậy, tính cách giữa bạn và anh chị em lại không thật sự hợp nhau nên tình cảm dễ thiếu hòa thuận. Khi có việc chung, đôi bên thường khó tìm được tiếng nói đồng điệu."
+  - id: "TV.HUYNH_DE.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.BAN_BE.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [10572, 10573, 10574, 10514, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có khoảng hai anh chị em, với số chị em gái nhiều hơn anh em trai. Dù chung một mái nhà, tình cảm ruột thịt giữa bạn và anh chị em lại rất dễ nảy sinh bất hòa. Mọi người ít dành sự thương yêu hay gắn bó sâu sắc cho nhau trong đời sống hằng ngày. Những va chạm kéo dài khiến không khí gia đình dễ trở nên xa cách và lạnh nhạt."
+  - id: "TV.HUYNH_DE.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG_LIEM_TRINH.BAN_BE.02", "TV.HUYNH_DE.LIEM_TRINH_THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THAM_LANG.GIA_DINH.02"]
+    rule_ids: [18063, 18073, 2527, 10542, 18149]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường rất ít anh chị em, nhiều trường hợp không có hoặc may mắn lắm mới có hai người. Nếu trong nhà có thêm người, dễ là anh chị em khác cha hoặc khác mẹ và vẫn phải ở riêng. Tính cách mọi người đều cứng cỏi, khó hợp nhau nên dễ bất hòa và ít khi ở gần nhau lâu dài."
+  - id: "TV.HUYNH_DE.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM.GIA_DINH.01"]
+    rule_ids: [18067]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn có duyên đông anh chị em, thường rơi vào khoảng năm người cùng lớn lên dưới một mái nhà. Nhờ nhà đông người, từ nhỏ bạn đã quen với không khí quây quần và có nhiều thành viên bên cạnh. Mối quan hệ giữa các anh chị em nhìn chung có nền tảng thuận lợi, tạo cảm giác ấm cúng cho gia đình. Sự đông đúc này mang lại cho bạn thêm điểm tựa tình thân trong cuộc sống."
+  - id: "TV.HUYNH_DE.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.BAN_BE.02", "TV.HUYNH_DE.THAI_DUONG.GIA_DINH.03"]
+    rule_ids: [10563, 10564, 10565, 18051]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong gia đình bạn, số lượng anh chị em thường không quá đông, nhiều nhất cũng chỉ khoảng ba người. Điểm đáng lưu ý là mối quan hệ giữa bạn và anh chị em rất dễ xảy ra bất hòa. Khi tiếp xúc thường xuyên, đôi bên dễ bất đồng quan điểm và khó giữ được sự êm ấm lâu dài. Tình cảm gia đình vì thế dễ xuất hiện khoảng cách nếu không có sự nhường nhịn."
+  - id: "TV.HUYNH_DE.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.GIA_DINH.04", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01"]
+    rule_ids: [4344, 18047, 5984]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn có thể thay đổi tùy hoàn cảnh, lúc ít ỏi lúc lại khá đông người. Dù đông hay ít, nét nổi bật trong quan hệ của bạn với anh chị em là sự thiếu đồng lòng. Đôi bên dễ nảy sinh tâm lý chống đối, mỗi người giữ một ý riêng và khó hợp tác lâu dài. Không khí giữa các thành viên trong nhà bởi vậy khó đạt được sự nhất trí trọn vẹn."
+  - id: "TV.HUYNH_DE.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.07"]
+    rule_ids: [10545, 10546]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Gia đình bạn thường ít anh chị em, nhiều nhất cũng chỉ khoảng hai người. Ngay từ thuở nhỏ, bạn và anh chị em đã hay sống xa cách, ít có dịp gần gũi thường xuyên. Trong nhà cũng dễ có người thiếu tiết chế, tiêu xài phóng tay khiến tình cảm anh em khó gắn bó khăng khít."
+  - id: "TV.HUYNH_DE.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18084, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối quan hệ anh chị em của bạn có hai sắc thái khá rõ rệt trong cùng một gia đình. Một mặt, trong nhà dễ có anh chị em khác dòng và mọi người thường phải ở riêng, ít sống chung một chỗ. Mặt khác, tình thân vẫn giữ được phần tốt lành, mọi người nhìn chung vẫn đối xử hòa thuận với nhau. Khoảng cách địa lý giúp giảm va chạm mà vẫn giữ trọn tình nghĩa gia đình."
+  - id: "TV.HUYNH_DE.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_PHU.GIA_DINH.01", "TV.HUYNH_DE.THIEN_PHU.BAN_BE.01"]
+    rule_ids: [12763, 18065, 10512]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thuộc diện đông anh chị em, số lượng thường vào khoảng năm người trong cùng một thế hệ. Xét trong hàng anh chị em, số lượng anh em trai thường nhiều hơn so với chị em gái. Nhìn chung, quy mô gia đình bạn khá đông đúc với nhiều anh chị em."
+  - id: "TV.HUYNH_DE.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [10578, 10579, 10580, 10581]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhà bạn thường có từ ba anh chị em trở lên, tạo nên một gia đình tương đối đông người. Nhờ có nhiều anh chị em, bạn không rơi vào cảnh đơn độc khi lớn lên trong mái ấm gia đình. Sự hiện diện của nhiều thành viên giúp không khí trong nhà thêm phần rộn ràng và có người qua lại. Về số lượng, đây là nét khá thuận lợi trong chuyện anh chị em của bạn."
+  - id: "TV.HUYNH_DE.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAT_SAT_TU_VI.BAN_BE.02", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_THAT_SAT.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05", "TV.HUYNH_DE.TU_VI_THAT_SAT.GIA_DINH.02"]
+    rule_ids: [2441, 270, 5875, 10533, 18043, 18132]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường sinh sau nên có anh chị lớn che chở, và mọi người đều có nền tảng gây dựng cuộc sống khá giả. Tuy nhiên, số lượng anh chị em thường ít, chỉ khoảng hai đến ba người và hay sống xa nhau. Do tính cách ai cũng cứng cỏi, quả quyết nên đôi lúc khó hợp tính khi ở gần. Nếu hoàn cảnh gặp thêm nhiều biến động, gia đình dễ có anh em nuôi hoặc anh em khác cha khác mẹ."
+  - id: "TV.HUYNH_DE.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC_PHA_QUAN.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC_PHA_QUAN.GIA_DINH.02", "TV.HUYNH_DE.PHA_QUAN.GIA_DINH.05"]
+    rule_ids: [10558, 18144, 19908]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường không đông anh chị em, có khi chỉ một người hoặc nhiều nhất khoảng ba người. Dù ít người, tình cảm ruột thịt giữa bạn và anh chị em lại rất dễ xảy ra bất hòa. Trong nhà hay có chuyện xô xát, lời qua tiếng lại khiến không khí căng thẳng kéo dài. Cuối cùng, bạn và anh chị em thường phải sống xa cách nhau."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.03", "TV.HUYNH_DE.THAI_AM.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.01"]
+    rule_ids: [18059, 18068, 10551, 18145]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự gắn kết với anh chị em hay đổi theo công việc, bạn bè bên ngoài nhưng vẫn giữ tình thân. Về số lượng, gia đình bạn thường ít người, phổ biến khoảng hai hoặc tối đa ba anh chị em. Tuy vậy, tình cảm giữa anh chị em lại dễ nảy sinh bất hòa trong quá trình chung sống. Mọi người cũng thường sống xa cách nhau thay vì quây quần gần gũi một chỗ."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM_THAI_DUONG.GIA_DINH.01", "TV.HUYNH_DE.THAI_DUONG_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THAI_THAI_DUONG.GIA_DINH.01", "TV.HUYNH_DE.THAI_THAI_AM.GIA_DINH.01"]
+    rule_ids: [1004, 18137, 18134, 18145, 25723, 25724]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có khoảng hai đến ba anh chị em, hoặc đông từ bốn tới năm người khi gặp điều kiện thuận lợi. Trong hàng anh chị em đôi lúc có người khác dòng mẹ, thậm chí có khả năng xuất hiện cặp sinh đôi. Chính vì hoàn cảnh gia đình có nhiều nhánh, mức độ gần gũi giữa bạn và từng anh chị em cũng mang nét khác nhau."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG_CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [12110, 18077, 18059, 10552, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình cảm anh chị em của bạn hay đổi theo công việc, bạn bè bên ngoài, đôi khi mỗi người một ngả nhưng vẫn giữ tình thân. Nhà bạn thường ít người, may mắn mới có khoảng hai anh chị em và có thể khác dòng. Không khí trong nhà dễ thiếu hòa khí, anh chị em bất hòa nên sớm ở riêng sẽ giữ được sự yên ổn hơn. Trong gia đình cũng dễ có người gặp vấn đề sức khỏe kéo dài hoặc chuyện chẳng lành."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC.GIA_DINH.02", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.02", "TV.HUYNH_DE.THAM_LANG_VU_KHUC.GIA_DINH.02", "TV.HUYNH_DE.VU_KHUC_THAM_LANG.GIA_DINH.01"]
+    rule_ids: [18052, 18071, 2523, 10557]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gần gũi với anh chị em của bạn hay đổi theo việc làm ăn, bạn bè bên ngoài, mỗi người một hướng nhưng vẫn giữ tình thân. Nhà bạn thường có khoảng hai đến ba anh chị em và về sau đều tạo dựng được cuộc sống khá giả. Đặc biệt, người nữ trong hàng anh chị em thường có sự nghiệp phát triển nổi trội hơn người nam. Đổi lại, mọi người lại thiếu hòa thuận và sớm phải sống xa cách mỗi người một nơi."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.GIA_DINH.03", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [18051, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Độ thân thiết với anh chị em của bạn hay đổi theo công việc và bạn bè bên ngoài, đôi khi xa nhau nhưng vẫn giữ tình thân. Dù vậy, mối quan hệ ruột thịt giữa bạn và anh chị em lại rất dễ rơi vào cảnh bất hòa. Mọi người ít có sự thương yêu, quan tâm sâu sắc hay gắn bó tình nghĩa với nhau. Khi có va chạm nhỏ, đôi bên dễ lạnh nhạt và khó tìm lại sự ấm áp ban đầu."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.03", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.THIEN_CO_THAI_AM.GIA_DINH.01"]
+    rule_ids: [18046, 5984, 18134]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ anh chị em của bạn thường thay đổi theo công việc, bạn bè bên ngoài, có khi mỗi người một ngả nhưng vẫn trọng tình thân. Gia đình bạn thường có khoảng hai đến ba anh chị em, thậm chí có thể khá đông người. Điểm sáng đáng chú ý là trong số anh chị em dễ có một người thành đạt, đạt được vị thế đáng nể. Mảng tình cảm gia đình nhờ vậy có nhiều nét thuận lợi và sáng sủa."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_DONG_THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18057, 18083, 10549, 18147, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình thân anh chị em của bạn thường biến chuyển theo công việc, bạn bè bên ngoài, có lúc mỗi người một hướng nhưng vẫn giữ nghĩa. Gia đình bạn thường có khoảng hai đến ba anh chị em, có khi đông tới bốn năm người, đời sống nhìn chung khá giả. Nếu nhà ít người thì anh chị em sống rất thuận hòa, mang lại không khí tốt lành cho gia đình. Tuy nhiên, khi anh chị em quá đông thì lại dễ nảy sinh bất hòa."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18051, 18084, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn kết với anh chị em của bạn hay đổi theo công việc, bạn bè bên ngoài, mỗi người một hướng nhưng vẫn giữ tình thân. Trong gia đình, bạn và anh chị em dễ xảy ra bất hòa, thậm chí có trường hợp khác dòng và phải sống riêng. Bù lại, mối quan hệ gia đình vẫn còn phần tốt lành, giữ được nét hòa mục nhất định. Khi mỗi người có không gian sống riêng, tình cảm đôi bên thường dễ chịu hơn."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO_CU_MON.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.04", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [4343, 18135, 18045, 18075, 5984, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mức độ gắn bó với anh chị em của bạn hay đổi theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Gia đình bạn thường có khoảng hai anh chị em, có thể đông hơn, trong đó dễ có một người thành đạt và có vị thế. Tuy nhiên, nhà bạn cũng dễ có anh chị em cùng mẹ khác cha. Về tình cảm, anh chị em thường thiếu hòa thuận, nhất là khi trong nhà có đông người."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG_TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05"]
+    rule_ids: [18073, 2525, 270, 5875, 10535, 18043]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn kết với anh chị em của bạn hay biến chuyển theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Bạn thường có anh chị lớn trên mình che chở và bảo bọc trong gia đình. Dù vậy, nhà có thể có anh chị em khác cha khác mẹ, và mọi người hay phải sống phân tán xa cách nhau. Người nữ trong nhà cũng dễ gặp trắc trở chuyện tình cảm, hôn nhân."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.THIEN_CO_THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18045, 18082, 5984, 18136, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình thân giữa bạn và anh chị em hay đổi theo công việc, bạn bè bên ngoài, đôi khi mỗi người một nơi nhưng vẫn giữ tình cảm. Gia đình bạn thường có tối đa khoảng hai anh chị em, sống thuận hòa và mang lại không khí tốt lành cho mái ấm. Trong hai người thường có một người dễ thành đạt, tạo dựng được vị thế đáng nể. Nếu gia đình đông anh chị em hơn mức này thì lại dễ phát sinh bất hòa."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG_LIEM_TRINH.BAN_BE.02", "TV.HUYNH_DE.LIEM_TRINH_THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THAM_LANG.GIA_DINH.02"]
+    rule_ids: [18063, 18073, 2527, 10542, 18149]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn bó với anh chị em của bạn hay đổi theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Bạn thường rất ít anh chị em, nhiều khi không có hoặc may mắn mới có hai người, dễ có người khác cha khác mẹ. Tính cách đôi bên đều cứng cỏi, khó hợp nhau nên trong nhà thiếu hòa khí và dễ sống xa cách."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.01"]
+    rule_ids: [18058, 10550, 18145]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn kết với anh chị em của bạn hay linh hoạt theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Gia đình bạn thuộc diện đông đúc, thường có từ bốn đến năm anh chị em cùng lớn lên. Trong số đó, chị em gái thường chiếm số đông hơn so với anh em trai. Đáng mừng là mọi người trong nhà đều sống thuận hòa và có đời sống khá giả."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_AM_THAI_DUONG.GIA_DINH.01", "TV.HUYNH_DE.THAI_DUONG_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THIEN_DONG_THAI_AM.GIA_DINH.01", "TV.HUYNH_DE.THAI_THAI_DUONG.GIA_DINH.01", "TV.HUYNH_DE.THAI_THAI_AM.GIA_DINH.01"]
+    rule_ids: [1004, 18137, 18134, 18145, 25723, 25724]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng anh chị em trong nhà bạn khá linh hoạt, thường từ hai đến ba người hoặc đông từ bốn tới năm người khi thuận lợi. Trong hàng anh chị em có thể xuất hiện người khác dòng mẹ, hoặc có trường hợp sinh đôi. Vì gia đình có thể gồm nhiều nhánh riêng, sự gắn kết giữa bạn với mỗi người cũng có sự khác biệt."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.CU_MON.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG.GIA_DINH.03", "TV.HUYNH_DE.THIEN_DONG_CU_MON.GIA_DINH.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [12110, 18077, 18059, 10552, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối gắn bó giữa bạn và anh chị em hay biến đổi theo công việc, bạn bè bên ngoài, mỗi người một hướng nhưng vẫn giữ tình thân. Gia đình bạn thường ít anh em, may mắn mới có hai người và có thể khác dòng. Trong nhà dễ thiếu hòa khí, anh chị em bất hòa nên sớm sống tách riêng sẽ giữ được sự yên ổn hơn. Cũng cần lưu ý trong nhà dễ có người gặp trục trặc sức khỏe hoặc chuyện chẳng lành."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.VU_KHUC.GIA_DINH.02", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.02", "TV.HUYNH_DE.THAM_LANG_VU_KHUC.GIA_DINH.01", "TV.HUYNH_DE.VU_KHUC_THAM_LANG.GIA_DINH.01"]
+    rule_ids: [18052, 18071, 2516, 10557]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình cảm anh chị em của bạn hay đổi thay theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Gia đình bạn thường có khoảng hai đến ba anh chị em và sau này ai nấy đều khá giả. Người nữ trong nhà thường tạo dựng được sự nghiệp thành công nổi bật hơn so với người nam. Tuy vậy, tình cảm anh chị em lại thiếu hòa thuận và sớm sống phân tán mỗi người một nơi."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.05", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [18050, 18076, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn kết với anh chị em của bạn hay đổi theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Về số lượng, gia đình bạn thường có khoảng hai đến ba anh chị em. Tuy nhiên, tình cảm ruột thịt giữa mọi người lại thiếu hòa thuận và rất dễ nảy sinh bất hòa. Đôi bên thường ít thương yêu, thiếu sự gắn bó tình nghĩa sâu sắc với nhau."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.04", "TV.HUYNH_DE.THAI_AM.GIA_DINH.02", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.THIEN_CO_THAI_AM.GIA_DINH.01"]
+    rule_ids: [18047, 18068, 5984, 18134]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự gắn bó với anh chị em hay thay đổi theo công việc, bạn bè bên ngoài nhưng vẫn giữ tình thân. Nhà bạn thường có khoảng hai đến ba anh chị em, đôi khi cũng có thể đông hơn. Điểm đáng ngại là mọi người trong nhà dễ bất hòa, hay chống đối nhau và thiếu đồng lòng. Mỗi khi bàn bạc chuyện chung, các anh chị em thường khó đi đến sự thống nhất."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_DONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_DONG_THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_DONG_THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18057, 18083, 10549, 18147, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn bó với anh chị em của bạn thường thay đổi theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Gia đình bạn thường có khoảng hai đến ba anh chị em, có thể đông tới bốn năm người và đời sống đều khá giả. Khi số lượng vừa phải, anh chị em sống thuận hòa, đem lại không khí êm ấm và tốt lành cho cả nhà. Ngược lại, nếu nhà quá đông người thì dễ xảy ra bất hòa."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAI_DUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18050, 18083, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình cảm gắn bó với anh chị em của bạn hay đổi theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Gia đình bạn thường có khoảng hai đến ba anh chị em cùng chung sống. Nhìn chung, tình cảm trong nhà khá tốt lành, anh chị em thuận hòa và giữ được không khí ấm êm. Tuy nhiên, nếu số lượng anh chị em đông hơn mức này thì lại dễ nảy sinh bất hòa."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO_CU_MON.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.GIA_DINH.02", "TV.HUYNH_DE.CU_MON.GIA_DINH.04", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.CU_MON.GIA_DINH.07", "TV.HUYNH_DE.CU_MON.GIA_DINH.08"]
+    rule_ids: [4343, 18135, 18045, 18075, 5984, 19558, 25588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn kết với anh chị em của bạn hay đổi theo công việc, bạn bè bên ngoài, mỗi người một hướng nhưng vẫn giữ tình thân. Nhà bạn thường có khoảng hai anh chị em hoặc đông hơn, trong đó dễ có một người thành đạt, có vị thế tốt. Tuy vậy, trong gia đình có khả năng xuất hiện anh chị em cùng mẹ khác cha. Tình cảm ruột thịt cũng dễ thiếu hòa thuận, nhất là khi nhà có nhiều người."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THAM_LANG.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG_TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.02", "TV.HUYNH_DE.TU_VI_THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.TU_VI.GIA_DINH.05"]
+    rule_ids: [18073, 2518, 270, 5875, 10535, 18043]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mức độ gắn kết với anh chị em của bạn hay đổi theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Bạn thường có anh chị lớn trên mình che chở và bảo bọc. Tuy nhiên, nhà có thể có thêm anh chị em khác cha khác mẹ và mọi người dễ sống ly tán mỗi người một nơi. Người nữ trong nhà cũng hay gặp trắc trở về chuyện tình cảm, hôn nhân."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.THIEN_CO.GIA_DINH.02", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_CO.BAN_BE.01", "TV.HUYNH_DE.THIEN_CO_THIEN_LUONG.GIA_DINH.01", "TV.HUYNH_DE.THIEN_LUONG.GIA_DINH.05"]
+    rule_ids: [18045, 18082, 5984, 18136, 19666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự gắn kết với anh chị em của bạn hay đổi theo công việc, bạn bè xung quanh, mỗi người một nơi nhưng vẫn giữ tình thân. Gia đình bạn thường chỉ có khoảng hai anh chị em, sống thuận hòa và mang lại sự tốt lành cho cả nhà. Trong hai người dễ có một người thành đạt, tạo dựng được tên tuổi và vị thế. Nếu nhà đông anh chị em hơn mức này thì lại dễ xảy ra bất hòa."
+  - id: "TV.HUYNH_DE.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.HUYNH_DE.LIEM_TRINH.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG.GIA_DINH.04", "TV.HUYNH_DE.THAM_LANG_LIEM_TRINH.BAN_BE.01", "TV.HUYNH_DE.LIEM_TRINH_THAM_LANG.GIA_DINH.01", "TV.HUYNH_DE.LIEM_TRINH_THAM_LANG.GIA_DINH.02"]
+    rule_ids: [18063, 18073, 2520, 10542, 18149]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tình cảm gắn kết với anh chị em của bạn hay đổi theo công việc, bạn bè bên ngoài, mỗi người một ngả nhưng vẫn giữ tình thân. Bạn thường rất ít anh chị em, nhiều khi không có hoặc may mắn mới có hai người, dễ có người khác cha khác mẹ. Tính cách mọi người đều cứng cỏi, khó hợp nhau nên trong nhà dễ bất hòa và phải sống xa cách."

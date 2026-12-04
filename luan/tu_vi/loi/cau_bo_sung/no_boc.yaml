@@ -1,0 +1,1906 @@
+# Thư viện câu bổ sung cung Nô Bộc (WP6, Nam phái)
+muc_loi:
+  - id: "TV.NO_BOC.NHOM.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9174]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn bè và người hỗ trợ quanh bạn thường khá giỏi giang nhưng thiếu sự ngay thẳng. Họ dễ lừa gạt hoặc gây hại cho bạn, lúc đầu tụ họp đông vui nhưng sau lại chia lìa."
+      - "Dù người giúp việc và bạn bè có năng lực nổi bật, họ vẫn dễ phản bội hoặc làm hại bạn. Ban đầu mọi người quây quần rất đông, nhưng về sau lại dần tan rã."
+  - id: "TV.NO_BOC.NHOM.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9175]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường khó tìm được người giúp việc ưng ý để phụ giúp công việc hằng ngày. Bạn bè và cấp dưới quanh bạn dễ thiếu năng lực, lại cư xử kém phần tình nghĩa."
+      - "Việc tuyển chọn người hỗ trợ cho bạn hay gặp trắc trở vì ít người làm được việc. Những người xung quanh vừa kém khả năng chuyên môn, vừa thiếu sự chân thành và chữ tín."
+  - id: "TV.NO_BOC.CHIEU.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [24259]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người giúp việc hoặc nhân sự dưới quyền của bạn thường không ở cố định một chỗ. Họ hay thường rời đi một thời gian rồi sau đó lại quay về làm tiếp."
+      - "Đội ngũ hỗ trợ quanh bạn dễ rơi vào cảnh nay đi mai lại khá thất thường. Sự gắn bó của họ với bạn thường đứt quãng, lúc rời bỏ nhưng rồi lại tìm về."
+  - id: "TV.NO_BOC.THIEN_DONG.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18637]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong số những người giúp việc hoặc cấp dưới gần gũi, bạn dễ gặp người ngầm phản lại mình. Sự tin tưởng đặt nhầm chỗ có thể khiến bạn chịu thiệt thòi từ người trong nhà."
+      - "Bạn có nguy cơ gặp cảnh người giúp việc thân cận trở mặt, không giữ lòng trung thành. Việc quản lý nhân sự quanh bạn dễ nảy sinh chuyện người dưới làm trái ý, gây bất lợi."
+  - id: "TV.NO_BOC.CHIEU.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18715]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp những người cộng sự hoặc cấp dưới vừa kém năng lực vừa hay gây rắc rối. Họ không giúp được nhiều cho công việc mà còn có thể làm hại đến quyền lợi của bạn."
+      - "Người hỗ trợ quanh bạn thường làm việc thiếu hiệu quả và dễ mang lại phiền toái lớn. Thay vì đỡ đần, họ lại hay tạo ra những tổn hại trực tiếp cho chính bạn."
+  - id: "TV.NO_BOC.THIEN_KHOC.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3404, 9194]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn bè thân thiết quanh bạn thường không nhiều, người giúp việc cũng khó gắn bó lâu dài. Họ hay thay đổi chỗ làm và thường để lại lời oán trách sau lưng bạn."
+      - "Số lượng bạn bè gắn kết với bạn khá ít, còn cấp dưới thì nay ở mai đi. Dù bạn đối xử chu đáo, người hỗ trợ vẫn dễ sinh lòng bất mãn và trách móc."
+  - id: "TV.NO_BOC.TUAN.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [9201]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc tìm kiếm người hỗ trợ ban đầu khá chật vật nhưng về sau lại thuận lợi hơn. Dù vậy, sự hợp tác khó giữ được lâu dài và dễ phát sinh những điều thiếu minh bạch."
+      - "Giai đoạn đầu bạn hay gặp khó khi tuyển người, sau đó mọi việc mới dần dễ dàng. Tuy nhiên, mối quan hệ cộng tác không bền và các điểm tốt dễ bị che mờ đi."
+  - id: "TV.NO_BOC.LOC_TON.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18676]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có nhiều người hỗ trợ bên cạnh và nhận được sự giúp sức rất đắc lực từ họ. Chính những cộng sự hay cấp dưới này sẽ góp phần giúp bạn gây dựng sự nghiệp vững vàng."
+      - "Đội ngũ người làm và bạn bè đồng hành của bạn khá đông đảo, lại rất biết việc. Họ chính là chỗ dựa quan trọng giúp bạn từng bước tạo dựng nên cơ nghiệp của riêng mình."
+  - id: "TV.NO_BOC.THIEN_DONG.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18638]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cấp dưới và người làm quanh bạn dễ nảy sinh tâm lý bất mãn, oán trách bạn. Nghiêm trọng hơn, họ có thể rủ rê nhau nghỉ việc hoặc rời bỏ bạn cùng một lúc."
+      - "Trong tập thể dưới quyền của bạn dễ xuất hiện sự bất bình âm ỉ kéo dài. Khi mâu thuẫn dâng cao, nhiều người hỗ trợ thường lôi kéo nhau bỏ đi hàng loạt."
+  - id: "TV.NO_BOC.VAN_KHUC.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22362]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền của bạn dễ sinh lòng oán hận và tìm cách rời bỏ giữa chừng. Sự bất mãn tích tụ khiến họ có thể lặng lẽ bỏ trốn khỏi công việc chung."
+      - "Bạn dễ gặp cảnh nhân sự hỗ trợ không hài lòng rồi quay ra trách móc mình. Khi áp lực tăng lên, họ thường chọn cách bỏ đi đột ngột mà không báo trước."
+  - id: "TV.NO_BOC.GAP_HOA.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [1080, 25918]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong chuyện gia đạo, bạn dễ gặp tình huống người đến sau lấn át vai trò của người chính thức. Quyền quyết định trong nhà có thể bị đảo lộn nếu thứ bậc không được giữ rõ ràng."
+      - "Gia đình bạn dễ nảy sinh cảnh người ngoài hoặc người thứ hai lấn lướt quyền hành của người trên. Sự thiếu rạch ròi về vị trí dễ làm xáo trộn trật tự chung."
+  - id: "TV.NO_BOC.DAO_HOA.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18295, 23101]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, dù sống ngay thẳng vẫn dễ vướng lời đàm tiếu, nên cần giữ ranh giới rõ ràng để bảo vệ lòng tin."
+      - "Với bạn nữ, giao tiếp bên ngoài dễ gây hiểu lầm, nên cần giữ sự thẳng thắn, ranh giới rõ ràng để tránh rạn nứt."
+  - id: "TV.NO_BOC.TRIET.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [9202]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Ban đầu bạn khá vất vả mới tìm được người phụ việc, nhưng càng về sau càng dễ hơn. Tuy nhiên, sự gắn bó không lâu dài và những mặt tốt cũng bị mờ nhạt đi."
+      - "Quá trình tuyển người hỗ trợ của bạn thường trắc trở lúc mới bắt đầu rồi mới thông suốt dần. Dù vậy, mối quan hệ khó bền vững và dễ vướng nét thiếu rõ ràng."
+  - id: "TV.NO_BOC.TUYET.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3948]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn bè, đối tác và người giúp việc quanh bạn thường không mang lại sự hỗ trợ đáng kể. Khi gặp việc cần nhờ cậy, họ dễ quay lưng hoặc khó lòng đứng ra giúp sức."
+      - "Các mối quan hệ hợp tác và nhân sự dưới quyền của bạn ít khi được như mong đợi. Bạn khó trông cậy vào họ lúc khó khăn, thậm chí còn dễ gặp cảnh trở mặt."
+  - id: "TV.NO_BOC.GAP_HOA.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9191]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn rất dễ vướng vào chuyện điều tiếng do bạn bè hoặc người giúp việc bàn tán sau lưng. Dù cố gắng chu toàn, bạn vẫn hay bị họ chê trách và nói không hay."
+      - "Lời qua tiếng lại từ những người cộng sự hoặc cấp dưới thường khiến bạn phải phiền lòng. Họ dễ nảy sinh tâm lý oán trách và hay kể xấu về bạn với người khác."
+  - id: "TV.NO_BOC.LOC_TON.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [13353, 21602]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường phải tự mình đi lại ngược xuôi rất vất vả mới kiếm được tiền bạc. Thành quả tài chính chỉ đến khi bạn chịu khó xông xáo và tự tay gánh vác nhiều việc."
+      - "Con đường tạo ra tiền bạc của bạn đòi hỏi nhiều công sức di chuyển và lo toan. Bạn khó ngồi yên một chỗ mà hưởng lợi, thay vào đó phải tự mình bươn chải mới có dư."
+  - id: "TV.NO_BOC.LOC_TON.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18675, 22373]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có khá đông người hỗ trợ và cấp dưới sẵn sàng đứng ra bảo vệ quyền lợi cho mình. Sự trung thành của họ giúp bạn yên tâm hơn khi xử lý các công việc lớn."
+      - "Đội ngũ người làm quanh bạn không chỉ đông đảo mà còn rất có ý thức che chở cho bạn. Nhờ có họ kề vai sát cánh, bạn ít khi bị yếu thế trước người ngoài."
+  - id: "TV.NO_BOC.TU_VI.BAN_BE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22287]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn dễ quy tụ những người hay khoác lác, nói nhiều hơn làm và thiếu thật thà. Nếu không tỉnh táo sàng lọc, bạn rất dễ tin nhầm vào những lời hứa suông."
+      - "Bạn thường hay va phải những người bạn hoặc cộng sự thích phô trương, ăn nói thiếu chân thực. Họ dễ dùng lời khéo léo để che mắt khiến bạn khó nhìn ra bản chất thật."
+  - id: "TV.NO_BOC.THIEN_CO.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22295]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp phải những người cộng tác tính tình thất thường, hay thay lòng đổi dạ và rất khó chiều. Việc giữ hòa khí lâu dài với nhóm người này thường tốn nhiều công sức."
+      - "Người đồng hành quanh bạn thường hành xử thiếu nhất quán và dễ trở mặt bất ngờ. Sự phức tạp trong cách sống của họ khiến bạn khó lòng kết giao sâu sắc."
+  - id: "TV.NO_BOC.THIEN_CO.BAN_BE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22298]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Những người bạn hoặc người hỗ trợ bạn quen biết thường hay đổi ý và khó giữ chữ tín. Khi có xung đột quyền lợi, họ rất dễ quay lưng khiến bạn trở tay không kịp."
+      - "Bạn dễ rơi vào cảnh kết giao với những người tính khí khó đoán, trước sau bất nhất. Làm việc chung với họ thường mang lại cảm giác bất an vì sợ bị phản bội."
+  - id: "TV.NO_BOC.THIEN_CO.BAN_BE.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22300]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Các mối quan hệ xã giao của bạn dễ xuất hiện những người hay lật lọng, khó mà tin cậy. Sự thiếu chân thành từ họ khiến bạn phải dè chừng trong mọi cuộc hợp tác."
+      - "Bạn có nguy cơ gặp toàn người đồng hành hay thay đổi thái độ và khó chơi cùng. Dù bạn đối đãi hết lòng, họ vẫn dễ tìm cách quay lưng khi hết lợi ích."
+  - id: "TV.NO_BOC.THIEN_DONG.BAN_BE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22318]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền của bạn tuy ban đầu tỏ ra được việc nhưng về sau lại dễ phản bội. Bạn cần giữ khoảng cách an toàn, tránh giao hết quyền hành cho người làm thân cận."
+      - "Bạn dễ gặp tình huống cấp dưới đang hợp tác tốt bỗng quay sang chống đối hoặc phản lại mình. Sự tin cậy quá mức vào người hỗ trợ có thể dẫn đến hậu quả đáng tiếc."
+  - id: "TV.NO_BOC.LIEM_TRINH.BAN_BE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22322]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ bị cấp dưới hoặc người giúp việc dùng lời khéo léo để qua mặt và lừa dối. Những khoản thu chi hay công việc giao phó cho họ rất cần được kiểm tra kỹ."
+      - "Nguy cơ bị người dưới quyền gạt gẫm, che giấu sự thật luôn hiện hữu quanh công việc của bạn. Sự cả tin vào báo cáo một chiều dễ khiến bạn chịu thiệt hại ngầm."
+  - id: "TV.NO_BOC.THAT_SAT.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22338]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn phải hết sức đề phòng người giúp việc hoặc nhân sự dưới quyền trong vấn đề tài sản. Nếu lơ là quản lý, bạn rất dễ bị họ dòm ngó và làm thất thoát đồ đạc."
+      - "Chuyện người làm và cấp dưới đòi hỏi bạn phải theo dõi sát sao từng chi tiết nhỏ. Sự chủ quan có thể tạo cơ hội cho kẻ xấu lén lút lấy cắp tài sản của bạn."
+  - id: "TV.NO_BOC.THAT_SAT.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22339]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn cần đặc biệt thận trọng khi tuyển dụng và sử dụng người giúp việc trong nhà hay cơ quan. Họ dễ nảy sinh lòng tham ngầm nếu không có quy định giám sát chặt chẽ."
+      - "Mảng nhân sự hỗ trợ tiềm ẩn nhiều rủi ro khiến bạn không thể giao phó hoàn toàn. Giữ sự cảnh giác với người ăn kẻ ở sẽ giúp bạn tránh được tổn thất bất ngờ."
+  - id: "TV.NO_BOC.PHA_QUAN.BAN_BE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22348]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ giữa bạn và người dưới quyền tiềm ẩn nhiều nguy cơ xung đột hoặc gây hại lớn. Sự bất mãn của họ có thể bùng phát thành hành động liều lĩnh, khó kiểm soát."
+      - "Bạn dễ gặp phải những người hỗ trợ tính khí bướng bỉnh và sẵn sàng chống đối khi bất đồng. Nếu xử lý thiếu khéo léo, bạn có thể rơi vào tình huống nguy hiểm từ chính họ."
+  - id: "TV.NO_BOC.PHA_QUAN.BAN_BE.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22351]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cấp dưới quanh bạn dễ có phản ứng ngầm mang tính phá hoại khi bất mãn, nên bạn tránh dồn ép quá mức để khỏi gặp nguy hiểm."
+      - "Sự bất ổn và thiếu kiềm chế từ người làm hoặc cộng sự có thể gây ra rủi ro nặng nề khi nảy sinh mâu thuẫn."
+  - id: "TV.NO_BOC.HUU_BAT.BAN_BE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22369]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù xung quanh bạn có nhiều người phụ việc, vẫn dễ có kẻ quay lưng phản bội. Họ có thể lợi dụng sơ hở để lấy cắp tài sản của bạn rồi lặng lẽ bỏ trốn."
+      - "Bạn cần đề phòng cảnh người giúp việc thân cận nảy lòng tham, lấy đồ rồi cao chạy xa bay. Việc kiểm soát tài sản và tiền bạc nơi làm việc không nên giao phó tùy tiện."
+  - id: "TV.NO_BOC.HUU_BAT.BAN_BE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22370]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong số người hỗ trợ đông đảo, bạn vẫn có nguy cơ bị cấp dưới phản bội bất ngờ. Họ dễ nhân lúc bạn mất cảnh giác để cuỗm tài sản rồi trốn biệt tăm."
+      - "Người làm dưới quyền của bạn dễ nảy sinh ý định gian dối khi thấy có lợi trước mắt. Nếu không quản chặt, bạn rất dễ bị mất cắp đồ đạc rồi mất luôn dấu vết người lấy."
+  - id: "TV.NO_BOC.HUU_BAT.BAN_BE.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22372]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp phải người dưới quyền giả vờ tận tâm nhưng bên trong lại tính chuyện phản bội. Họ có thể chờ thời cơ lấy trộm tiền bạc của bạn rồi biến mất không tăm tích."
+      - "Sự tin tưởng thái quá vào người hỗ trợ dễ khiến bạn chịu cảnh vừa mất của vừa mất người. Kẻ xấu có thể lén lút lấy đồ quý giá rồi nhanh chóng bỏ trốn."
+  - id: "TV.NO_BOC.DIA_KIEP.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3594]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người hỗ trợ quanh bạn dễ phản bội, còn bạn bè xấu lại hay tham lam và lừa gạt. Ngay cả trong chuyện tình cảm riêng tư, bạn cũng dễ gặp người bòn rút tiền bạc và nói xấu mình."
+      - "Các mối quan hệ quanh bạn tiềm ẩn nhiều rủi ro từ cấp dưới cho đến bạn bè thân cận. Họ dễ lợi dụng lòng tin để hãm hại, nói xấu sau lưng hoặc trục lợi về vật chất."
+  - id: "TV.NO_BOC.LIEM_TRINH.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14565]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn và bạn bè xung quanh thường xuyên nảy sinh sự bất hòa, khó tìm được tiếng nói chung. Những cuộc trò chuyện dễ đi vào ngõ cụt vì đôi bên đều giữ chặt cái tôi."
+      - "Mối quan hệ bạn bè của bạn hay gặp cảnh bằng mặt nhưng không bằng lòng, dễ sinh xích mích. Sự khác biệt trong suy nghĩ khiến các bạn khó duy trì được hòa khí lâu dài."
+  - id: "TV.NO_BOC.THAM_LANG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14616]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Những người từng là tay chân thân tín của bạn rất dễ nảy sinh ý định phản bội. Thậm chí họ có thể quay sang cạnh tranh trực tiếp với quyền lợi và vị trí của bạn."
+      - "Bạn thường phải đối mặt với nguy cơ bị chính người dưới quyền qua mặt hoặc tranh giành phần hơn. Lòng trung thành của họ dễ lung lay khi thấy cơ hội thăng tiến."
+  - id: "TV.NO_BOC.TU_VI.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22286]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp toàn những người thích nói khoác, phóng đại sự thật và thiếu tinh thần trách nhiệm. Lời hứa của họ thường nghe rất hay nhưng hiếm khi đi đôi với hành động."
+      - "Môi trường giao tiếp quanh bạn hay xuất hiện những kẻ ba hoa, ăn nói thiếu căn cứ. Nếu đặt niềm tin vào lời họ nói, bạn rất dễ bị hụt hẫng khi vào việc thật."
+  - id: "TV.NO_BOC.TU_VI.BAN_BE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22288]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Những người tìm đến kết giao với bạn phần nhiều là hạng người khéo miệng nhưng dối trá. Họ thường dùng lời lẽ hoa mỹ để che giấu sự thiếu hụt về năng lực thực tế."
+      - "Bạn hay vướng vào nhóm bạn bè hoặc cộng sự chỉ giỏi nói suông mà chẳng làm được việc. Tính cách khoác lác của họ dễ làm bạn mất thời gian và lỡ dở kế hoạch."
+  - id: "TV.NO_BOC.TU_VI.BAN_BE.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22289]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn thường có nhiều người nói năng bốc đồng, thổi phồng mọi chuyện lên quá mức. Sự thiếu thành thật của họ khiến bạn khó tìm được một người bạn đáng tin."
+      - "Bạn thường hay tiếp xúc với những người ăn nói phô trương nhưng bên trong rỗng tuếch. Họ dễ hứa hẹn cho qua chuyện chứ ít khi giữ đúng cam kết với bạn."
+  - id: "TV.NO_BOC.TU_VI.BAN_BE.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22290]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong quan hệ với bạn bè và cấp dưới, bạn rất dễ vô tình tạo ra hiềm khích sâu sắc. Sự bất mãn kéo dài có thể dẫn đến cảnh họ quay lưng phản bội lại bạn."
+      - "Bạn dễ vướng vào những mối quan hệ hay nảy sinh oán giận rồi dẫn tới phản bội. Dù bạn có thiện chí giúp đỡ, đối phương vẫn có thể ghi hận vì những hiểu lầm nhỏ."
+  - id: "TV.NO_BOC.THIEN_CO.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22296]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn bè và người cộng tác quanh bạn hay có tính khí thất thường, dễ thay lòng đổi dạ. Họ thường gây khó dễ hoặc trở mặt khiến bạn rất mệt mỏi khi phải giữ quan hệ."
+      - "Bạn dễ gặp những người đồng hành có lối sống phức tạp, lúc thân thiết lúc lại xa cách. Tính cách hay phản phúc của họ làm bạn khó lòng mở lòng chia sẻ chuyện riêng."
+  - id: "TV.NO_BOC.THIEN_CO.BAN_BE.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22299]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Những người bạn giao du thường hay lật lọng, trước mặt nói tốt nhưng sau lưng lại khác. Việc kết thân với nhóm người này dễ mang đến cho bạn nhiều phiền muộn không đáng."
+      - "Môi trường xung quanh bạn dễ xuất hiện kiểu người khó chơi, hay tính toán và dễ phản bội. Bạn cần giữ thái độ chừng mực thay vì đặt hết niềm tin vào lời nói bên ngoài."
+  - id: "TV.NO_BOC.THAI_DUONG.BAN_BE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22305]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù bạn thường sống hết lòng và đối xử rất tử tế, bạn vẫn hay bị người khác phản bội. Sự tin cậy bạn dành cho bạn bè hoặc cấp dưới nhiều khi không được đền đáp xứng đáng."
+      - "Bạn rất dễ rơi vào cảnh bị người quen hoặc người hỗ trợ quay lưng lại với mình. Chuyện bị phản bội lặp đi lặp lại khiến bạn dần trở nên dè dặt hơn khi kết giao."
+  - id: "TV.NO_BOC.THAI_DUONG.BAN_BE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22306]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn bè hay người dưới quyền rất dễ quay lưng phản bội lại sự tin tưởng của bạn."
+      - "Trong chuyện hợp tác, bạn thường xuyên đối mặt với cảnh bị người thân cận phản lại."
+  - id: "TV.NO_BOC.THAI_DUONG.BAN_BE.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22308]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Những người xung quanh hoặc cấp dưới của bạn rất hay trở mặt và phản bội."
+      - "Quan hệ bạn bè, cộng sự dễ gặp cảnh người mình tin cậy luôn quay lưng lại."
+  - id: "TV.NO_BOC.THIEN_DONG.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22315]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền hoặc người làm việc cho bạn dễ nảy sinh ý định phản lại bạn."
+      - "Khi giao việc cho cấp dưới, bạn có nguy cơ bị chính người dưới phản bội."
+  - id: "TV.NO_BOC.THIEN_DONG.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22316]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cấp dưới hay người hỗ trợ của bạn dễ trở mặt, phản lại lòng tin ban đầu."
+      - "Bạn dễ gặp tình huống người dưới quyền quay sang phản bội sau khi được tin dùng."
+  - id: "TV.NO_BOC.THIEN_DONG.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22317]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc chung, người dưới quyền rất dễ quay lưng phản bội lại bạn."
+      - "Bạn cần dè chừng chuyện bị thuộc hạ hoặc người cộng tác dưới trướng phản lại."
+  - id: "TV.NO_BOC.LIEM_TRINH.BAN_BE.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22323]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn rất dễ bị người dưới quyền hoặc người giúp việc lừa gạt sau lưng."
+      - "Cấp dưới của bạn thiếu sự ngay thẳng, hay tìm cách qua mặt để lường gạt."
+  - id: "TV.NO_BOC.LIEM_TRINH.BAN_BE.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22324]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Những người làm việc dưới quyền bạn dễ giấu giếm sự thật để lừa gạt."
+      - "Bạn hay gặp rắc rối vì bị cấp dưới hoặc người giúp việc lường gạt."
+  - id: "TV.NO_BOC.THAT_SAT.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22340]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn cần hết sức cẩn thận khi thuê mướn hoặc giao việc cho người giúp việc."
+      - "Chuyện dùng người dưới quyền hay người làm công đòi hỏi bạn phải đề phòng thật kỹ."
+  - id: "TV.NO_BOC.THAT_SAT.BAN_BE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22342]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi tuyển người làm hay người hỗ trợ, bạn phải thật sự thận trọng và cảnh giác."
+      - "Người giúp việc hoặc cấp dưới dễ gây rắc rối nên bạn cần hết sức đề phòng."
+  - id: "TV.NO_BOC.PHA_QUAN.BAN_BE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22349]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ với người dưới quyền tiềm ẩn nhiều rủi ro và nguy hiểm cho bạn."
+      - "Bạn dễ gặp chuyện nguy hiểm, bất lợi xuất phát từ chính những người dưới trướng."
+  - id: "TV.NO_BOC.VAN_XUONG.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22357]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền của bạn dễ thay lòng đổi dạ rồi quay lại phản bội."
+      - "Bạn có nguy cơ bị cấp dưới hoặc người cộng tác dưới trướng phản lại mình."
+  - id: "TV.NO_BOC.HUU_BAT.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22368]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cấp dưới hoặc người giúp việc dễ phản bội, lấy trộm đồ đạc rồi bỏ trốn."
+      - "Bạn cần giữ chặt tài sản vì người dưới dễ trộm cắp, phản lại rồi trốn mất."
+  - id: "TV.NO_BOC.HUU_BAT.BAN_BE.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22371]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người làm công hay cấp dưới dễ nổi lòng tham, trộm đồ rồi bỏ đi biệt tăm."
+      - "Bạn dễ gặp cảnh bị người dưới phản bội, lấy mất tiền của rồi cao chạy xa bay."
+  - id: "TV.NO_BOC.LOC_TON.BAN_BE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22374]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền của bạn phần nhiều thiếu năng lực, không giúp được việc mà còn gây hại."
+      - "Bạn khó nhờ cậy được cấp dưới vì họ hay làm hỏng việc và gây hao tổn thêm."
+  - id: "TV.NO_BOC.TUONG_QUAN.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9196]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người giúp việc hoặc cấp dưới của bạn thường có thái độ lấn lướt, vượt quyền người trên."
+      - "Khi quản lý người dưới, bạn hay gặp cảnh cấp dưới lấn át và không chịu nghe lời."
+  - id: "TV.NO_BOC.GAP_HOA.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14633]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù bạn có nền tảng tốt nhưng con đường học hành, thi cử lại hay gặp nhiều trắc trở."
+      - "Việc học vấn và bằng cấp của bạn thường không được suôn sẻ, dễ vướng nhiều gian nan."
+  - id: "TV.NO_BOC.THIEN_VIET.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18671]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ có được những người hỗ trợ hay cấp dưới vừa giỏi giang vừa hết lòng giúp đỡ."
+      - "Xung quanh bạn thường có người làm việc đắc lực, tận tâm đứng sau phụ giúp mọi bề."
+  - id: "TV.NO_BOC.GAP_HOA.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18672]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường gặp may mắn khi có cộng sự và người dưới quyền tài giỏi, làm việc tận tụy."
+      - "Người giúp việc hoặc nhân sự của bạn có năng lực tốt và luôn hết lòng hỗ trợ bạn."
+  - id: "TV.NO_BOC.GAP_HOA.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18674]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bên cạnh bạn có những người dưới quyền tháo vát, giỏi việc và rất tận tâm phục vụ."
+      - "Bạn được nhiều người cộng tác có thực lực sẵn sàng dốc sức giúp đỡ trong công việc."
+  - id: "TV.NO_BOC.DAO_HOA.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22386, 25919]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong hôn nhân dễ nảy sinh điều tiếng gây ưu phiền, nên cần giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin."
+      - "Quan hệ vợ chồng có lúc vướng hiểu lầm từ các mối giao tiếp bên ngoài, đòi hỏi bạn đời cùng vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.NO_BOC.PHUC_BINH.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [9198]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn bè xung quanh dễ có người gian dối, thiếu tình nghĩa, còn người giúp việc hay lừa gạt."
+      - "Bạn rất dễ gặp phải bạn bè tính tình gian quyệt và người làm công tìm cách lừa hại."
+  - id: "TV.NO_BOC.HUU_BAT.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18667]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Người dưới quyền của bạn làm việc chu đáo, biết mang lại lợi ích cho công việc chung."
+      - "Bạn dễ giao việc cho cấp dưới vì họ thường làm tròn việc được giao và hỗ trợ tốt cho bạn."
+  - id: "TV.NO_BOC.HUU_BAT.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có đông người giúp việc, nhân sự hoặc người hỗ trợ xung quanh mình."
+      - "Số lượng người dưới quyền và người phụ giúp cho bạn trong đời sống khá đông đảo."
+  - id: "TV.NO_BOC.LINH_TINH.BAN_BE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22382]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện bạn bè, cộng sự và người dưới quyền của bạn nhìn chung không được tốt đẹp."
+      - "Mảng quan hệ xã giao và dùng người của bạn dễ gặp nhiều trục trặc, khó thành việc."
+  - id: "TV.NO_BOC.LOC_TON.CONG_VIEC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [21414, 23147]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù bạn có đạt được vị trí hay chức vụ tốt thì vẫn phải đi lại, lo toan vất vả."
+      - "Trong công việc, kể cả khi có chỗ đứng vững vàng, bạn vẫn phải tự mình ngược xuôi nhiều."
+  - id: "TV.NO_BOC.KINH_DUONG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3495]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường kết giao được với những người bạn và người giúp việc rất đắc lực."
+      - "Xung quanh bạn có những người cộng sự và người hỗ trợ làm việc hiệu quả, đáng tin."
+  - id: "TV.NO_BOC.LINH_TINH.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [3663]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Lúc thuận lợi bạn có bạn bè và cộng sự tốt, còn khi gặp hoàn cảnh khó khăn thì giao du càng rộng càng dễ vướng rắc rối."
+      - "Đồng nghiệp quanh bạn rất tốt khi mọi việc suôn sẻ, nhưng vào hoàn cảnh xấu thì kết giao rộng lại dễ kéo thêm rắc rối."
+  - id: "TV.NO_BOC.LOC_TON.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [5751]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường khá đơn độc trong các mối quan hệ, ít bạn bè thân thiết và khó tìm người giúp việc."
+      - "Số lượng bạn bè quanh bạn không có mấy người, chuyện thuê mướn người làm cũng rất khó khăn."
+  - id: "TV.NO_BOC.LOC_TON.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9190]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc tìm kiếm người làm hay người phụ giúp đối với bạn thường rất khó khăn, bạn bè cũng ít."
+      - "Bạn ít khi có đông bạn bè bên cạnh và cũng không dễ thuê mướn được người hỗ trợ."
+  - id: "TV.NO_BOC.LOC_TON.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ có vị trí vững vàng, tiền bạc rủng rỉnh và khả năng sắp xếp, tổ chức công việc tốt."
+      - "Năng lực tổ chức khéo léo giúp bạn có được chức vị ổn định cùng nguồn tài chính dồi dào."
+  - id: "TV.NO_BOC.LOC_TON.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [13467]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù bạn có gặt hái được vị thế trong sự nghiệp thì vẫn phải di chuyển, đi lại nhiều nơi."
+      - "Thành công trong công việc không giúp bạn nhàn nhã mà vẫn phải thường xuyên rong ruổi khắp chốn."
+  - id: "TV.NO_BOC.KINH_DUONG.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22377]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền không giúp được việc cho bạn mà còn dễ gây oán trách rồi phản bội."
+      - "Bạn dễ gặp cảnh cấp dưới làm việc kém hiệu quả, hay nảy sinh oán giận và quay lưng."
+  - id: "TV.NO_BOC.QUAN_PHU.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [1765, 3720]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn bè xung quanh dễ có người hay ganh ghét, còn người làm công thì thiếu trung thực và hay lấy cắp."
+      - "Bạn cần đề phòng bạn xấu bụng dạ hẹp hòi cũng như chuyện cấp dưới phản trắc, trộm cắp tài sản."
+  - id: "TV.NO_BOC.DAO_HOA.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [9199]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếu bạn là nam, bạn dễ mang lụy vì tình cảm và hay vướng bận nhiều mối duyên bên ngoài."
+      - "Với bạn nam, chuyện tình cảm dễ khiến bạn thích trăng gió, đa mang nhiều mối quan hệ ngoài luồng."
+  - id: "TV.NO_BOC.DA_LA.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18682]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người giúp việc của bạn thường làm việc vụng về, thiếu khéo léo lại hay sinh lòng oán trách."
+      - "Bạn dễ gặp người dưới quyền tay chân lóng ngóng nhưng lại hay trách móc ngược lại bạn."
+  - id: "TV.NO_BOC.DAU_QUAN.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3442]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn sống khá khép kín, có ít bạn bè và không mấy mặn mà với việc giao thiệp rộng rãi."
+      - "Vì ngại mở rộng quan hệ xã hội, vòng bạn bè của bạn thường thu hẹp và ít người thân."
+  - id: "TV.NO_BOC.DIA_KHONG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3559]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cấp dưới dễ phản bội, bạn bè hay lường gạt, còn người yêu bên ngoài dễ bêu xấu và bòn rút tiền của bạn."
+      - "Các mối quan hệ thiếu minh bạch bên ngoài dễ làm bạn mang tiếng và hao hụt tiền bạc, kèm rủi ro từ cấp dưới, bạn bè."
+  - id: "TV.NO_BOC.TIEU_HAO.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9193]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn khó tìm được người làm tử tế, dễ gặp người gian giảo và bạn bè hay tìm đến làm hao tiền."
+      - "Chuyện thuê người hỗ trợ thường trắc trở, còn bạn bè quanh bạn lại hay kéo tới gây tốn kém tiền bạc."
+  - id: "TV.NO_BOC.THIEN_HU.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường xuyên rơi vào cảnh bị người giúp việc hoặc cấp dưới phàn nàn, oán trách."
+      - "Người làm công hay người dưới quyền rất dễ nảy sinh tâm lý bất mãn và trách móc bạn."
+  - id: "TV.NO_BOC.GAP_HOA.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18673]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có được những người cộng sự hoặc cấp dưới giỏi giang và hết lòng hỗ trợ mình."
+      - "Xung quanh bạn dễ quy tụ nhiều người làm việc tháo vát, luôn tận tâm đỡ đần cho bạn."
+  - id: "TV.NO_BOC.DAO_HOA.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [9200]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu bạn là nữ, hãy giữ sự thẳng thắn và ranh giới rõ ràng với người ngoài để vun đắp lòng tin, tránh rạn nứt gia đình."
+      - "Với bạn nữ, sự cởi mở trong giao thiệp dễ gây hiểu lầm với bạn đời, nên rất cần minh bạch và giữ ranh giới rõ ràng."
+  - id: "TV.NO_BOC.VAN_XUONG.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18662]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường ít có duyên gắn bó lâu dài với cấp dưới hoặc người giúp việc cho mình."
+      - "Mối quan hệ giữa bạn và người dưới quyền hay thiếu sự hòa hợp, khó đồng hành bền lâu."
+  - id: "TV.NO_BOC.VAN_KHUC.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền hoặc người giúp việc cho bạn thường sống thiếu trước sau, ít nặng tình nghĩa."
+      - "Bạn khó trông cậy vào sự gắn bó chân thành từ cấp dưới vì họ dễ cư xử bạc bẽo."
+  - id: "TV.NO_BOC.KINH_DUONG.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18680]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người làm cho bạn dễ nảy sinh lòng oán trách rồi quay lưng phản bội. Dù có tuyển được người, họ cũng khó ở lại lâu dài."
+      - "Bạn dễ gặp cảnh cấp dưới làm việc không bền, thậm chí sinh oán hận và trở mặt với mình."
+  - id: "TV.NO_BOC.HOA_TINH.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18684]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Cấp dưới của bạn không những làm việc kém hiệu quả mà còn dễ sinh lòng oán hận."
+      - "Bạn khó nhờ vả được người dưới quyền vì họ vừa thiếu năng lực vừa hay trách móc bạn."
+  - id: "TV.NO_BOC.HOA_TINH.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22380]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong giao tiếp với bạn bè và người làm, bạn rất dễ vướng vào chuyện oán thù, hiềm khích."
+      - "Các mối quan hệ hợp tác quanh bạn dễ nảy sinh mâu thuẫn sâu sắc, khó giữ được hòa khí."
+  - id: "TV.NO_BOC.TA_PHU.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22364]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có uy tín lớn với người xung quanh, hễ lên tiếng là nhiều người hưởng ứng ngay."
+      - "Lời nói của bạn với bạn bè và cấp dưới rất có trọng lượng, dễ tập hợp được đông người."
+  - id: "TV.NO_BOC.DAO_HOA.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3197]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp may mắn về sự nghiệp và tiền bạc nhờ có người khác giới giúp đỡ. Tuy nhiên, nếu vướng thêm rắc rối xung quanh, bạn dễ gặp tai tiếng vì chuyện tình cảm."
+      - "Người khác giới thường mang lại cho bạn nhiều thuận lợi trong công việc và thu nhập. Đổi lại, khi gặp hoàn cảnh bất lợi, chuyện ái tình dễ kéo bạn vào rắc rối."
+  - id: "TV.NO_BOC.MO.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3934]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có tính cách rộng rãi, hay đứng ra che chở và nâng đỡ cho bạn bè lẫn cấp dưới."
+      - "Trong đối nhân xử thế, bạn thường bao bọc và lo lắng chu đáo cho người làm dưới quyền."
+  - id: "TV.NO_BOC.DAI_HAO.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn khó tìm người làm ưng ý vì họ dễ thiếu trung thực và mau đổi, còn bạn bè xung quanh hay ham vui quá độ."
+      - "Việc thuê người hỗ trợ hay trắc trở vì họ thiếu thật thà, trong khi bạn bè lại dễ ham chơi và hay làm bạn tốn kém."
+  - id: "TV.NO_BOC.THIEN_KHOI.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [18670]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ có được những người cộng sự hoặc nhân viên giỏi giang, hết lòng giúp sức cho mình."
+      - "Người làm dưới quyền của bạn thường có năng lực tốt và rất tận tụy trong công việc."
+  - id: "TV.NO_BOC.DA_LA.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22378]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền hoặc người giúp việc cho bạn dễ giữ lòng bất mãn và oán trách bạn."
+      - "Bạn dễ gặp cảnh cấp dưới âm thầm trách móc, không thật sự bằng lòng khi làm việc chung."
+  - id: "TV.NO_BOC.HOA_TINH.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [3631]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Lúc mọi việc thuận lợi bạn có đồng nghiệp tử tế, còn khi rơi vào cảnh hao tổn thì càng đông bạn càng dễ sinh rắc rối."
+      - "Cộng sự quanh bạn rất biết hỗ trợ khi hợp thời, nhưng vào hoàn cảnh khó khăn thì giao du rộng lại dễ kéo theo phiền toái."
+  - id: "TV.NO_BOC.DIA_KHONG_DIA_KIEP.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [5509]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ bị cấp dưới phản nghịch gây hại, bạn bè gian dối lừa gạt, còn nhân tình thì nói xấu và bòn rút tiền bạc."
+      - "Cấp dưới, bạn bè dễ lừa hại, thêm các mối quan hệ thiếu minh bạch bên ngoài dễ làm bạn mang tiếng và hao hụt tiền bạc."
+  - id: "TV.NO_BOC.DAO_HOA_HONG_LOAN.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [5466]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ xao lòng với bạn bè hoặc cấp dưới, nên cần giữ ranh giới rõ ràng và vun đắp lòng tin để tránh rạn nứt."
+      - "Sức hút cá nhân khiến bạn dễ phát sinh tình cảm bên ngoài với cộng sự, đòi hỏi sự thẳng thắn và ranh giới rõ ràng trong hôn nhân."
+  - id: "TV.NO_BOC.TA_PHU_HUU_BAT.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [5749]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi gặp nhiều yếu tố tốt, bạn có người giúp việc tài giỏi và bạn bè hay nâng đỡ. Nhưng nếu vướng nhiều điều bất lợi, chính họ lại dễ quay sang hãm hại bạn."
+      - "Thuận thế thì bạn được đồng nghiệp đỡ đần và có nhân sự làm việc rất được việc. Ngược lại, nếu môi trường xung quanh nhiều bất ổn, bạn dễ bị bạn bè và cấp dưới chơi xấu."
+  - id: "TV.NO_BOC.VAN_XUONG_VAN_KHUC.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9126]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự nghiệp của bạn dễ phát triển rạng rỡ nhờ khả năng viết lách và chữ nghĩa nổi bật."
+      - "Bạn có tài ăn nói, viết lách xuất sắc nên con đường thăng tiến và vị thế rất sáng."
+  - id: "TV.NO_BOC.TA_PHU_HUU_BAT.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [9128]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trên con đường xây dựng sự nghiệp, bạn thường được nhiều người xung quanh đứng ra nâng đỡ."
+      - "Bạn dễ gặp người tốt giúp đỡ là bạn bè, đồng nghiệp giúp sức để tiến xa hơn trong công việc."
+  - id: "TV.NO_BOC.HUU_BAT.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18668]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi gặp nhiều bất lợi và hao tổn, người làm cho bạn dễ phản bội, lấy cắp tiền bạc rồi bỏ đi."
+      - "Bạn cần đề phòng cấp dưới nảy sinh lòng tham, trộm cắp tài sản của bạn rồi trốn mất."
+  - id: "TV.NO_BOC.HUU_BAT.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18669]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếu xung quanh hội tụ nhiều rủi ro và tai tiếng, người giúp việc dễ quay lưng, lấy tiền rồi bỏ trốn."
+      - "Bạn dễ gặp cảnh nhân viên dưới quyền phản trắc, lén lấy tiền bạc của bạn xong liền biến mất."
+  - id: "TV.NO_BOC.THIEN_CO.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18629]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người làm dưới quyền của bạn dễ gây ra những rắc rối lớn khiến bạn phải gánh chịu."
+      - "Bạn dễ bị vạ lây hoặc gặp chuyện bất lợi do sự sai sót, quấy phá của cấp dưới."
+  - id: "TV.NO_BOC.THIEN_PHU.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18644]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù ban đầu có người hỗ trợ, cấp dưới của bạn rất dễ trở mặt phản bội và bỏ đi."
+      - "Bạn khó giữ chân được người làm lâu dài vì họ hay sinh lòng phản trắc rồi rời bỏ bạn."
+  - id: "TV.NO_BOC.THAI_AM.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18648]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn tuy có thuê được người làm việc nhưng họ cũng sớm bỏ đi, không gắn bó lâu dài."
+      - "Người giúp việc hoặc cộng sự có thể đến với bạn, song chỉ được một thời gian ngắn rồi lại rời đi."
+  - id: "TV.NO_BOC.THAM_LANG.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18650]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dù có người dưới quyền bên cạnh nhưng họ dễ là kiểu người phản thầy, sẵn sàng bỏ bạn."
+      - "Người làm cho bạn tuy có mặt nhưng thiếu trung thành, dễ quay lưng phản bội và rời bỏ bạn."
+  - id: "TV.NO_BOC.THIEN_TUONG.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18653]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người làm cho bạn vừa không đủ năng lực giải quyết công việc, vừa dễ bỏ bạn mà đi."
+      - "Bạn khó nhờ cậy được cấp dưới vì họ làm việc kém hiệu quả và sớm rời bỏ bạn."
+  - id: "TV.NO_BOC.THAT_SAT.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18657]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường gặp nhiều khó khăn trong việc tìm kiếm và thuê mướn người giúp việc cho mình."
+      - "Việc tuyển dụng nhân sự hay người hỗ trợ xung quanh bạn dễ rơi vào cảnh thiếu trước hụt sau."
+  - id: "TV.NO_BOC.PHA_QUAN.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18660]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn khó tìm được người làm việc chung hoặc người giúp việc ưng ý để san sẻ công việc."
+      - "Chuyện tìm người phụ giúp hay thuê mướn cấp dưới của bạn thường gặp nhiều trắc trở, khó thành."
+  - id: "TV.NO_BOC.VAN_XUONG.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18663]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn tuy có người làm việc dưới quyền nhưng lại dễ gặp phải người thiếu trung thành, hay phản bội."
+      - "Người hỗ trợ bên cạnh bạn dù có mặt nhưng không thật lòng, rất dễ quay lưng phản lại bạn."
+  - id: "TV.NO_BOC.VAN_KHUC.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người làm cho bạn dễ sinh lòng oán trách, bất mãn rồi tự ý bỏ đi."
+      - "Bạn dễ gặp cảnh cấp dưới hay trách móc cách đối xử của mình rồi rời bỏ công việc."
+  - id: "TV.NO_BOC.TU_VI.BAN_BE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18625]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Thuộc hạ hay người làm dưới quyền của bạn thường thiếu năng lực, không giúp ích được cho việc chung."
+      - "Bạn khó trông cậy vào sự hỗ trợ của cấp dưới vì họ hay lúng túng, làm không nên việc."
+  - id: "TV.NO_BOC.THAI_DUONG.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18633]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp cảnh người giúp việc hoặc nhân viên dưới quyền quay lưng phản bội lại mình."
+      - "Mối quan hệ với cấp dưới tiềm ẩn sự thiếu trung thực, dễ xảy ra chuyện bị phản bội."
+  - id: "TV.NO_BOC.LIEM_TRINH.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18642]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền không chỉ làm ảnh hưởng xấu đến bạn mà còn dễ rủ rê nhau cùng bỏ việc."
+      - "Bạn dễ gặp tình trạng cấp dưới gây thiệt hại cho mình rồi lôi kéo nhau rời bỏ bạn."
+  - id: "TV.NO_BOC.LOC_TON.BAN_BE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18677]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi gặp nhiều hao hụt và rắc rối, người giúp việc của bạn thường lúng túng, không đỡ đần được gì."
+      - "Bạn khó nhờ vào người làm lúc việc chung rối ren vì họ thiếu khả năng xoay xở."
+  - id: "TV.NO_BOC.LOC_TON.BAN_BE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18678]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong hoàn cảnh nhiều chuyện phiền toái và tốn kém, người phụ giúp bạn dễ tỏ ra bất lực, kém việc."
+      - "Cấp dưới của bạn thường không đủ sức gánh vác công việc khi tình hình xung quanh trở nên căng thẳng."
+  - id: "TV.NO_BOC.LINH_TINH.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18687]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi xung quanh nhiều hao tổn và tai tiếng, người làm dưới quyền chỉ khiến bạn chịu thêm thiệt hại."
+      - "Bạn dễ bị hao hụt tiền bạc hoặc mang thiệt vào mình bởi sự vụng về, phá hỏng việc của người làm."
+  - id: "TV.NO_BOC.LINH_TINH.BAN_BE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18688]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong bối cảnh nhiều bất ổn và hao hụt, người giúp việc dễ làm hỏng chuyện và gây thiệt cho bạn."
+      - "Bạn khó tránh khỏi cảnh bị người dưới quyền làm tổn thất công sức hay tiền bạc khi gặp lúc rối ren."
+  - id: "TV.NO_BOC.VAN_XUONG.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [18661, 22354]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có được những cộng sự hoặc người dưới quyền rất đắc lực, luôn hỗ trợ công việc trôi chảy."
+      - "Người làm việc dưới trướng của bạn thường nhanh nhẹn, tháo vát và giúp ích cho bạn rất nhiều."
+  - id: "TV.NO_BOC.GAP_HOA.BAN_BE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [5750]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn bè quanh bạn thường là người có vị thế, danh vọng và người dưới quyền cũng khá giả. Tuy vậy, bạn dễ gặp cảnh cấp dưới lấn quyền, muốn lấn át mình."
+      - "Bạn hay kết giao với những người có tên tuổi, giàu có và nhân sự bên cạnh cũng dư dả. Đổi lại, một số người làm việc chung đôi khi hơi lấn lướt quyền hạn của bạn."
+  - id: "TV.NO_BOC.GAP_HOA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [9130]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Tiền bạc của bạn thêm phần rủng rỉnh, đi kèm với uy tín vững vàng và vị thế lớn lao."
+      - "Bạn dễ đạt được sự sung túc về tài chính cùng quyền hạn và chức vụ đáng nể trong công việc."

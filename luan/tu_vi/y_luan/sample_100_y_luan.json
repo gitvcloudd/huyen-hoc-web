@@ -1,0 +1,5215 @@
+[
+  {
+    "id": "TV.MENH.BAC_SY.TAI_NANG.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Bác Sỹ"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Sao Bác Sĩ thủ Mệnh là người thông minh, suy xét kín kẽ thâm thúy, ngôn từ hoạt bát khoan hòa nhân hậu; đem lại may mắn thi cử học hành và cứu giải bệnh tật tốt đẹp.",
+    "luat": [
+      3785,
+      4574,
+      6519
+    ],
+    "so_sach": 3,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.585,
+    "_samples": [
+      {
+        "rule_id": 3785,
+        "claim_text": "Sao Bác Sĩ thủ Mệnh là người thông minh, suy xét kín kẽ thâm thúy, ngôn từ hoạt bát khoan hòa nhân hậu; đem lại may mắn thi cử học hành và cứu giải bệnh tật tốt đẹp.",
+        "exact_quote": "Ý Nghĩa Của Sao Bác Sĩ\nBác Sĩ là cát tinh, có nghĩa là thông minh, hay suy xét kín đáo, chủ sự thông đạt thâm thúy, ngôn ngữ\nhoạt bát, khoan"
+      },
+      {
+        "rule_id": 4574,
+        "claim_text": "Bác Sĩ là cát tinh chủ sự thông minh suy xét kín đáo thông đạt thâm thúy, ngôn ngữ hoạt bát, tính tình khoan hòa nhân hậu, rất có lợi cho thi cử học hành và cứu giải bệnh tật.",
+        "exact_quote": "1. Ý nghĩa của Bác sĩ:\nLà cát tinh, Bác Sĩ có nghĩa:\n- thông minh, hay suy xét kín đáo, chủ sự thông đạt thâm thúy (đặc tính như sao Tử)\n- n"
+      },
+      {
+        "rule_id": 6519,
+        "claim_text": "Bác Sĩ thuộc Thủy chủ về thông minh, nhân hậu; Mệnh có Bác Sĩ thì tính nết hiền lành, sáng dạ, rất thuận lợi cho việc học hành thi cử và có năng lực giải trừ bệnh tật nhỏ.",
+        "exact_quote": "Bác Sĩ\nBác sĩ thuộc Thủy, chủ thông minh, nhân hậu, Giu\nMệnh có Bác"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_THAI_AM.TINH_CACH.05",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ",
+            "Thái Âm"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Diêu",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Văn Xương",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân] Cung Mệnh tại Dần có Thiên Cơ, Thái Âm đồng cung gặp Thiên Riêu, Văn Xương hội hợp là người giỏi văn thơ nhưng mang tứ dâm tình.",
+    "luat": [
+      23713,
+      23714
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 23713,
+        "claim_text": "Cung Mệnh tại Dần có Thiên Cơ, Thái Âm đồng cung gặp Thiên Riêu, Văn Xương hội hợp là người giỏi văn thơ nhưng mang tứ dâm tình.",
+        "exact_quote": "31. CƠ NGUYỆT CẤN KHÔN NHI HỘI RIÊU XƯƠNG THI TỨ DÂM TÀNG\nCung Mệnh an tại Dần (CẤn), Thân (Khôn) có Cơ, Nguyệt tọa thủ đồng cung gặp\nRiêu, "
+      },
+      {
+        "rule_id": 23714,
+        "claim_text": "Cung Mệnh tại Thân có Thiên Cơ, Thái Âm đồng cung gặp Thiên Riêu, Văn Xương hội hợp là người giỏi văn thơ nhưng mang tứ dâm tình.",
+        "exact_quote": "31. CƠ NGUYỆT CẤN KHÔN NHI HỘI RIÊU XƯƠNG THI TỨ DÂM TÀNG\nCung Mệnh an tại Dần (CẤn), Thân (Khôn) có Cơ, Nguyệt tọa thủ đồng cung gặp\nRiêu, "
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG.TINH_CACH.17",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Đàn bà Mệnh tại Tỵ có Thiên Lương tọa thủ là người rất dâm đãng.",
+    "luat": [
+      23952,
+      24006,
+      23953,
+      24007
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 23952,
+        "claim_text": "Đàn bà Mệnh tại Tỵ có Thiên Lương tọa thủ là người rất dâm đãng.",
+        "exact_quote": "6. THIÊN LƯƠNG NGUYỆT DIỆU NỮ DÂM BẦN\nCung Mệnh an tại Tỵ, Hợi có thiên Lương tọa thủ hoặc an tại Dần, Thân có Thai\nÂm tọa thủ đàn bà có các"
+      },
+      {
+        "rule_id": 24006,
+        "claim_text": "Đàn bà Mệnh tại Tỵ có Thiên Lương tọa thủ là người dâm dật.",
+        "exact_quote": "17. LƯƠNG ĐỒNG TỴ, HỢI NAM ĐA LÃNG NỮ ĐA DÂM\nCung Mệnh an tại Tỵ, Hợi có Thiên Lương hoặc Thiên Đồng tọa chủ đàn ông là\nngười chơi bời phóng"
+      },
+      {
+        "rule_id": 23953,
+        "claim_text": "Đàn bà Mệnh tại Hợi có Thiên Lương tọa thủ là người rất dâm đãng.",
+        "exact_quote": "6. THIÊN LƯƠNG NGUYỆT DIỆU NỮ DÂM BẦN\nCung Mệnh an tại Tỵ, Hợi có thiên Lương tọa thủ hoặc an tại Dần, Thân có Thai\nÂm tọa thủ đàn bà có các"
+      },
+      {
+        "rule_id": 24007,
+        "claim_text": "Đàn bà Mệnh tại Hợi có Thiên Lương tọa thủ là người dâm dật.",
+        "exact_quote": "17. LƯƠNG ĐỒNG TỴ, HỢI NAM ĐA LÃNG NỮ ĐA DÂM\nCung Mệnh an tại Tỵ, Hợi có Thiên Lương hoặc Thiên Đồng tọa chủ đàn ông là\nngười chơi bời phóng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CU_MON.TAI_NANG.15",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Khoa",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Quyền",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Lộc",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Cách Thạch trung ẩn ngọc, học rộng tài cao, phú quý tột bậc, phúc thọ song toàn.",
+    "luat": [
+      8165,
+      8166
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 5.0,
+    "_samples": [
+      {
+        "rule_id": 8165,
+        "claim_text": "Cách Thạch trung ẩn ngọc, học rộng tài cao, phú quý tột bậc, phúc thọ song toàn.",
+        "exact_quote": "Cung Mệnh an tại Tý, Ngọ, có Cự tọa thủ, gặp Khoa, Quyền Lộc hội hợp, là người\nhọc rộng tài cao, có đức độ, ví như ngọc báu ẩn trong đá và c"
+      },
+      {
+        "rule_id": 8166,
+        "claim_text": "Cách Thạch trung ẩn ngọc, học rộng tài cao, phú quý tột bậc, phúc thọ song toàn.",
+        "exact_quote": "Cung Mệnh an tại Tý, Ngọ, có Cự tọa thủ, gặp Khoa, Quyền Lộc hội hợp, là người\nhọc rộng tài cao, có đức độ, ví như ngọc báu ẩn trong đá và c"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.HOA_TINH.TINH_CAM.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Hỏa Tinh"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        },
+        {
+          "op": "trang_thai",
+          "star": "Hỏa Tinh",
+          "in": [
+            "Hãm"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Người hạ tiện, dâm dật, thường khắc chồng hại con.",
+    "luat": [
+      8424,
+      20351
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 8424,
+        "claim_text": "Người hạ tiện, dâm dật, thường khắc chồng hại con.",
+        "exact_quote": "Hỏa, Linh Hãm địa, là người hạ tiện, dâm dật, dêm ngủ hay\nnằm mơ thấy đàn ông và thường khắc chồng hại con."
+      },
+      {
+        "rule_id": 20351,
+        "claim_text": "Nữ mệnh có Hỏa Tinh ở hãm địa thì tà dâm và hình khắc chồng con, vất vả hạ tiện.",
+        "exact_quote": "nếu hãm địa lại tà dâm và hình phu khắc tử."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.TIEN_BAC.07",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Hữu Bật",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Kình Dương",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Mệnh tại Tý có Phá Quân tọa thủ gặp Hữu Bật, Kình Dương hội hợp là người tài cán làm nên danh giá và hưởng phú quý song toàn.",
+    "luat": [
+      23278,
+      23279
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 23278,
+        "claim_text": "Mệnh tại Tý có Phá Quân tọa thủ gặp Hữu Bật, Kình Dương hội hợp là người tài cán làm nên danh giá và hưởng phú quý song toàn.",
+        "exact_quote": "5. PHÁ TOẠ KHẢM LY CÔ THÂN ĐỘC ẢNH BẬT KÌNH TOẠ CỦNG DỰ THỦ\nDANH GIA\nCung Mệnh an tại Tý, NGọ có Phá toạ thủ tất phải sớm xa gia đình nếu th"
+      },
+      {
+        "rule_id": 23279,
+        "claim_text": "Mệnh tại Ngọ có Phá Quân tọa thủ gặp Hữu Bật, Kình Dương hội hợp là người tài cán làm nên danh giá và hưởng phú quý song toàn.",
+        "exact_quote": "5. PHÁ TOẠ KHẢM LY CÔ THÂN ĐỘC ẢNH BẬT KÌNH TOẠ CỦNG DỰ THỦ\nDANH GIA\nCung Mệnh an tại Tý, NGọ có Phá toạ thủ tất phải sớm xa gia đình nếu th"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAM_LANG_LIEM_TRINH.TINH_CACH.09",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tham Lang",
+            "Liêm Trinh"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "triet"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Phản vi kỳ cách, trở thành người văn học, tính tình nghiêm cẩn và đoan chính.",
+    "luat": [
+      16401,
+      16403
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 16401,
+        "claim_text": "Phản vi kỳ cách, trở thành người văn học, tính tình nghiêm cẩn và đoan chính.",
+        "exact_quote": "Liêm Tham Tỵ Hợi rất cần gặp được Triệt Tuần giải cứu, gặp được Triệt Tuần là\nphản vi kỳ cách, thời trở lại là người văn học mà tính tình ng"
+      },
+      {
+        "rule_id": 16403,
+        "claim_text": "Phản vi kỳ cách, trở thành người văn học, tính tình nghiêm cẩn và đoan chính.",
+        "exact_quote": "Liêm Tham Tỵ Hợi rất cần gặp được Triệt Tuần giải cứu, gặp được Triệt Tuần là\nphản vi kỳ cách, thời trở lại là người văn học mà tính tình ng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG.TINH_CACH.09",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nam"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Là người phóng đãng và thích phiêu lưu nay đây mai đó.",
+    "luat": [
+      8188,
+      24002
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 8188,
+        "claim_text": "Là người phóng đãng và thích phiêu lưu nay đây mai đó.",
+        "exact_quote": "Đàn ông mà cung Mệnh an tại Tỵ, Hợi, có Lương hay Đồng tọa thủ, là người phóng đãng\nvà thích phiêu lưu nay đây mai đó."
+      },
+      {
+        "rule_id": 24002,
+        "claim_text": "Đàn ông Mệnh tại Tỵ có Thiên Lương tọa thủ là người chơi bời phóng đãng, nay đây mai đó.",
+        "exact_quote": "17. LƯƠNG ĐỒNG TỴ, HỢI NAM ĐA LÃNG NỮ ĐA DÂM\nCung Mệnh an tại Tỵ, Hợi có Thiên Lương hoặc Thiên Đồng tọa chủ đàn ông là\nngười chơi bời phóng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CHI.SUC_KHOE.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ",
+            "Mão",
+            "Dậu"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Mệnh ở Tứ Chính thì đầy đủ sức khỏe, tinh thần kiên quyết.",
+    "luat": [
+      11535,
+      11540
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 11535,
+        "claim_text": "Mệnh đóng ở cung Tứ Chính (Tý, Ngọ, Mão, Dậu) là người cương nghị, sức khỏe đầy đủ (Đế Vượng).",
+        "exact_quote": "Tí Ngọ Mão Dậu là phần danh dự lãnh vai trò chính xác của ngũ hành phải là\nngười cương nghị, sức khoẻ đầy đủ ( Đế vượng) ."
+      },
+      {
+        "rule_id": 11540,
+        "claim_text": "Mệnh ở Tứ Chính thì đầy đủ sức khỏe, tinh thần kiên quyết.",
+        "exact_quote": "b/- Mệnh Thân ở tứ Chính: Đầy đủ sức khoẻ, tinh thần kiên quyết."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CU_MON.TAI_NANG.04",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Cự Môn",
+          "in": [
+            "Hãm"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Kém thông minh, gian quyệt, tham lam, hay nói khoác, vất vả, nhiều bệnh tật, thị phi, kiện cáo, tù tội, yểu tử nếu không ly tổ.",
+    "luat": [
+      4152,
+      8117
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 4152,
+        "claim_text": "Cự Môn hãm địa tại Mệnh chủ về kém thông minh, dễ nhầm lẫn, ăn nói vụng về khoác lác hay gây thị phi cãi vã, tâm tính đa nghi, gian quyệt, tham lam và luôn bất đắc chí, nữ mệnh thì điêu ngoa lắm lời.",
+        "exact_quote": "b. Nếu Cự Môn hãm địa (Cự ám hay ám Không):\n- kém thông minh, hay nhầm lẫn\n- ăn nói vụng về, khoác lác nên hay bị miệng tiếng, cãi vã - đặc "
+      },
+      {
+        "rule_id": 8117,
+        "claim_text": "Kém thông minh, gian quyệt, tham lam, hay nói khoác, vất vả, nhiều bệnh tật, thị phi, kiện cáo, tù tội, yểu tử nếu không ly tổ.",
+        "exact_quote": "- Cự Hãm địa là người kém thông minh, gian quyệt, tham lam, khắc nghiệt, đa nghi,\nkhông cẩn ngôn, hay nói khoác lác, không thích giao thiệp "
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.LINH_TINH.GIA_DINH.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Linh Tinh"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Bản tính cương cường chống đối người thân, làm lụy chồng hại con.",
+    "luat": [
+      16259,
+      17863
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 16259,
+        "claim_text": "Bản tính cương cường chống đối người thân, làm lụy chồng hại con.",
+        "exact_quote": "- Tọa thủ Thân Mệnh là người bản tính cương cường chống đỗi mọi người thân, làm\nlụy chồng, hại con."
+      },
+      {
+        "rule_id": 17863,
+        "claim_text": "Nữ mệnh có Linh Tinh tính tình cương ngạnh, chống đối lục thân, hại chồng và khắc con.",
+        "exact_quote": "Nữ Mệnh tính tình cương ngạnh, kháng bối lục thân thương phu, khắc tử."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAI_TUE_VAN_XUONG.CONG_VIEC.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Tuế",
+            "Văn Xương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thất Sát",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Phá Quân",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Tả Phù",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hữu Bật",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Mộ",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Khoa",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Cung Mệnh tại Thìn có Thái Tuế, Văn Xương đồng cung gặp Sát, Phá, Tả, Hữu, Mộ, Khoa hội hợp thì có quyền cao chức trọng hàng quân sư, giỏi chiến lược và hoạnh đạt võ nghiệp.",
+    "luat": [
+      24579,
+      24580
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 8.0,
+    "_samples": [
+      {
+        "rule_id": 24579,
+        "claim_text": "Cung Mệnh tại Thìn có Thái Tuế, Văn Xương đồng cung gặp Sát, Phá, Tả, Hữu, Mộ, Khoa hội hợp thì có quyền cao chức trọng hàng quân sư, giỏi chiến lược và hoạnh đạt võ nghiệp.",
+        "exact_quote": "Cung Mệnh an tại Thìn, Tuất có Thái Tuế, Văn Xương tọa thủ đồng cung rất cần\ngặp Sát, Phá, Tả, Hữu, Mộ, Khoa hội hợp để trở thành tốt đẹp vì"
+      },
+      {
+        "rule_id": 24580,
+        "claim_text": "Cung Mệnh tại Tuất có Thái Tuế, Văn Xương đồng cung gặp Sát, Phá, Tả, Hữu, Mộ, Khoa hội hợp thì có quyền cao chức trọng hàng quân sư, giỏi chiến lược và hoạnh đạt võ nghiệp.",
+        "exact_quote": "Cung Mệnh an tại Thìn, Tuất có Thái Tuế, Văn Xương tọa thủ đồng cung rất cần\ngặp Sát, Phá, Tả, Hữu, Mộ, Khoa hội hợp để trở thành tốt đẹp vì"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.PHUC_DUC.02",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tham Lang"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dậu",
+            "Mão"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dậu, Mão] Là người thoát tục, có xu hướng tu hành.",
+    "luat": [
+      8095,
+      8096
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 8095,
+        "claim_text": "Là người thoát tục, có xu hướng tu hành.",
+        "exact_quote": "29 – Tham cư Đoài, Chấn, thoát tục vi tăng\nKỵ, Kiếp lai xâm trần hoàn đa trái\nCung Mệnh an tại Dậu (Đoài), Mão (Chấn) có Tham tọa thủ, là ng"
+      },
+      {
+        "rule_id": 8096,
+        "claim_text": "Là người thoát tục, có xu hướng tu hành.",
+        "exact_quote": "29 – Tham cư Đoài, Chấn, thoát tục vi tăng\nKỵ, Kiếp lai xâm trần hoàn đa trái\nCung Mệnh an tại Dậu (Đoài), Mão (Chấn) có Tham tọa thủ, là ng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_DONG.SUC_KHOE.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Đồng"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nam"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thiên Đồng tọa cung Mệnh thì tính tình ôn hòa tử tế, có phúc lộc và sống lâu đa thọ.",
+    "luat": [
+      11566,
+      20625
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 11566,
+        "claim_text": "Nam mệnh có Thiên Đồng tọa thủ tại Mệnh thì tính tình ôn hòa lương thiện, phúc lộc dồi dào dài lâu và tuổi thọ bền lâu.",
+        "exact_quote": "Thiên-đồng tọa mạnh tính ôn lương.\nPhúc lộc du du thọ cánh trường."
+      },
+      {
+        "rule_id": 20625,
+        "claim_text": "Thiên Đồng tọa cung Mệnh thì tính tình ôn hòa tử tế, có phúc lộc và sống lâu đa thọ.",
+        "exact_quote": "Thiên Đồng toạ mệnh cung, tính tình ôn hoà tử tế có phúc lộc và đa thọ."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.VU_KHUC_PHA_QUAN.CONG_VIEC.02",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Vũ Khúc và Phá Quân tọa thủ cung Mệnh tại Tỵ chủ đường công danh trắc trở, khó thành đạt.",
+    "luat": [
+      13788,
+      13789
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 13788,
+        "claim_text": "Vũ Khúc và Phá Quân tọa thủ cung Mệnh tại Tỵ chủ đường công danh trắc trở, khó thành đạt.",
+        "exact_quote": "− Sao Vũ-khúc và Phá-quân tọa thủ Mệnh viên tại cung Tỵ hoặc Hợi, chủ đường\ncông danh trắc trở, khó thành."
+      },
+      {
+        "rule_id": 13789,
+        "claim_text": "Vũ Khúc và Phá Quân tọa thủ cung Mệnh tại Hợi chủ đường công danh trắc trở, khó thành đạt.",
+        "exact_quote": "− Sao Vũ-khúc và Phá-quân tọa thủ Mệnh viên tại cung Tỵ hoặc Hợi, chủ đường\ncông danh trắc trở, khó thành."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.LIEM_TRINH_THAM_LANG.TINH_CACH.05",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Liêm Trinh",
+            "Tham Lang"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Liêm Trinh",
+          "in": [
+            "Hãm"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Tham Lang",
+          "in": [
+            "Hãm"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Liêm Trinh và Tham Lang đóng tại cung Tỵ rơi vào thế hãm địa.",
+    "luat": [
+      23166,
+      23167
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 23166,
+        "claim_text": "Liêm Trinh và Tham Lang đóng tại cung Tỵ rơi vào thế hãm địa.",
+        "exact_quote": "Rồi hai sao Liêm Tham\nTị Hợi cũng ở trường hợp tương tự. Liêm thuộc Hỏa cư Tị là Hỏa Địa, vẫn bị vào Hãm Địa,\nTham Lang thuộc Thủy Mộc cư Hợ"
+      },
+      {
+        "rule_id": 23167,
+        "claim_text": "Liêm Trinh và Tham Lang đóng tại cung Hợi rơi vào thế hãm địa.",
+        "exact_quote": "Rồi hai sao Liêm Tham\nTị Hợi cũng ở trường hợp tương tự. Liêm thuộc Hỏa cư Tị là Hỏa Địa, vẫn bị vào Hãm Địa,\nTham Lang thuộc Thủy Mộc cư Hợ"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAT_SAT.TINH_CACH.12",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thất Sát"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có Thất Sát thủ cung Mệnh tính thường lầm lì và không tốt.",
+    "luat": [
+      19879,
+      23080
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 19879,
+        "claim_text": "Nữ mệnh có Thất Sát thủ cung Mệnh tính thường lầm lì và không tốt.",
+        "exact_quote": "- Thất Sát trầm ngâm phúc bất vinh. (Thất Sát thủ mệnh thường lầm lì, con trai có uy\nquyền, nhưng con gái không tốt)."
+      },
+      {
+        "rule_id": 23080,
+        "claim_text": "Nữ mệnh không nên có sao Thất Sát vì dễ bị khắc hại.",
+        "exact_quote": "Hỏa Linh Dương Đà cặp Cự Môn\nThiên Không Địa Kiếp hựu tương làm\nTham Lang Thất Sát Liêm Trinh tú\nVũ Khúc gia lâm khắc hại xâm.\n(Nữ mệnh khôn"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.DAO_HOA_THIEN_DIEU.TINH_CAM.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Đào Hoa",
+            "Thiên Diêu"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có Đào Hoa Thiên Diêu tâm tính khó giữ gìn trinh bạch thanh cao.",
+    "luat": [
+      969,
+      23089
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 969,
+        "claim_text": "Nữ mệnh có Đào Hoa Thiên Diêu tâm tính khó giữ gìn trinh bạch thanh cao.",
+        "exact_quote": "Đào, Diêu số ấy trong lòng chẳng trinh;"
+      },
+      {
+        "rule_id": 23089,
+        "claim_text": "Nữ mệnh gặp Đào Hoa và Thiên Riêu thì trong lòng thiếu trinh chính, dễ ngoại tình phản bội chồng.",
+        "exact_quote": "Kìa người phượng chạ loan chung\nĐào Diêu số ấy trong lòng chẳng trinh\n- Đào Diêu số gái ai hay\nChồng ra khỏi cửa dắt ngay trai vào"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_DONG.TINH_CACH.18",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Đồng"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        },
+        {
+          "op": "can_nam",
+          "in": [
+            "Bính",
+            "Tân"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Bính, Tân] Nữ mệnh tuổi Bính có Thiên Đồng thủ Mệnh đạt mức trung cát, cuộc sống khá giả.",
+    "luat": [
+      13832,
+      13833
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 13832,
+        "claim_text": "Nữ mệnh tuổi Bính có Thiên Đồng thủ Mệnh đạt mức trung cát, cuộc sống khá giả.",
+        "exact_quote": "− Đàn bà mà gặp sao Thiên-đồng thủ mệnh, nói chung, là người hiền thục. Riêng\nngười tuổi Tý, mệnh lập tại Dần; người tuổi Tân mệnh lập tại M"
+      },
+      {
+        "rule_id": 13833,
+        "claim_text": "Nữ mệnh tuổi Tân có Thiên Đồng thủ Mệnh đạt mức trung cát, cuộc sống khá giả.",
+        "exact_quote": "− Đàn bà mà gặp sao Thiên-đồng thủ mệnh, nói chung, là người hiền thục. Riêng\nngười tuổi Tý, mệnh lập tại Dần; người tuổi Tân mệnh lập tại M"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CU_MON_THIEN_CO.TIEN_BAC.09",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn",
+            "Thiên Cơ"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Mão",
+            "Dậu"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        },
+        {
+          "op": "nhom",
+          "group": "cát tinh",
+          "kind": "gap"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Mão, Dậu] Nữ mệnh tại Mão có Cự, Cơ đồng cung được cát tinh hội hợp thì hưởng phú quý.",
+    "luat": [
+      23788,
+      23789
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 23788,
+        "claim_text": "Nữ mệnh tại Mão có Cự, Cơ đồng cung được cát tinh hội hợp thì hưởng phú quý.",
+        "exact_quote": "16. CỰ TÚ, THIÊN CƠ VI PHÁ ĐÃNG\nCung Mệnh an tại Mão, Dậu có Cự, Cơ tọa thủ đồng cung là người chơi hời, ăn tiêu\nrộng rãi ; nữ Mệnh được Cát"
+      },
+      {
+        "rule_id": 23789,
+        "claim_text": "Nữ mệnh tại Dậu có Cự, Cơ đồng cung được cát tinh hội hợp thì hưởng phú quý.",
+        "exact_quote": "16. CỰ TÚ, THIÊN CƠ VI PHÁ ĐÃNG\nCung Mệnh an tại Mão, Dậu có Cự, Cơ tọa thủ đồng cung là người chơi hời, ăn tiêu\nrộng rãi ; nữ Mệnh được Cát"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.HONG_LOAN_DAO_HOA.TAI_NANG.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Hồng Loan",
+            "Đào Hoa",
+            "Tấu Thư",
+            "Vũ Khúc"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có Hồng Loan, Đào Hoa, Tấu Thư, Vũ Khúc đóng ở cung Mệnh thì khéo léo nghề kim chỉ, thêu thùa.",
+    "luat": [
+      976,
+      23096
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 976,
+        "claim_text": "Mệnh cung hội tụ Hồng Đào Tấu Vũ là người khéo léo đường kim mũi chỉ thêu thùa nghệ thuật; nếu thêm Hỷ Thần thì làm nghề cầm ca xướng hát vang danh chốn quyền quý.",
+        "exact_quote": "Khéo nghề kim chỉ thêu thùa.\nHồng Đào, Tấu Vũ ở vừa mệnh cung.\nĐào Tấu Hỷ Vũ Hồng họp mặt,\nNgười xướng ca tiếng nức nhà quan."
+      },
+      {
+        "rule_id": 23096,
+        "claim_text": "Nữ mệnh có Hồng Loan, Đào Hoa, Tấu Thư, Vũ Khúc đóng ở cung Mệnh thì khéo léo nghề kim chỉ, thêu thùa.",
+        "exact_quote": "Khéo nghề kim chỉ thêu thùa\nHồng Đào tấu Vũ ở vừa Mệnh cung."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.VU_KHUC_THAM_LANG.TIEN_BAC.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Tham Lang"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Sửu",
+            "Mùi"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Sửu, Mùi] Vũ Khúc và Tham Lang đồng cung Mệnh tại Sửu chủ về tiền bần hậu phú, trước nghèo sau mới phú quý.",
+    "luat": [
+      22089,
+      22090
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 22089,
+        "claim_text": "Vũ Khúc và Tham Lang đồng cung Mệnh tại Sửu chủ về tiền bần hậu phú, trước nghèo sau mới phú quý.",
+        "exact_quote": "13. Tiên bần hậu phú Vũ Tham đồng thân mệnh chi cung.\n(Giả như lập mệnh sửu mùi, hai sao này đồng cung Vũ Khúc kim khắc Tham Lang mộc, mộc\ng"
+      },
+      {
+        "rule_id": 22090,
+        "claim_text": "Vũ Khúc và Tham Lang đồng cung Mệnh tại Mùi chủ về tiền bần hậu phú, trước nghèo sau mới phú quý.",
+        "exact_quote": "13. Tiên bần hậu phú Vũ Tham đồng thân mệnh chi cung.\n(Giả như lập mệnh sửu mùi, hai sao này đồng cung Vũ Khúc kim khắc Tham Lang mộc, mộc\ng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.VAN_XUONG_VAN_KHUC.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Văn Xương",
+            "Văn Khúc"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Sửu",
+            "Mùi"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Sửu, Mùi] Cung Mệnh tại Sửu có Văn Xương, Văn Khúc đồng cung thì rất tốt đẹp, làm nên vinh hiển và hưởng phú quý song toàn.",
+    "luat": [
+      25004,
+      25005
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 25004,
+        "claim_text": "Cung Mệnh tại Sửu có Văn Xương, Văn Khúc đồng cung thì rất tốt đẹp, làm nên vinh hiển và hưởng phú quý song toàn.",
+        "exact_quote": "Cung Mệnh an tại Sửu, Mùi có Xương, Khúc tọa thủ đồng cung nên rất tốt đẹp làm\nnên vinh hiển và được hưởng phú quý song toàn."
+      },
+      {
+        "rule_id": 25005,
+        "claim_text": "Cung Mệnh tại Mùi có Văn Xương, Văn Khúc đồng cung thì rất tốt đẹp, làm nên vinh hiển và hưởng phú quý song toàn.",
+        "exact_quote": "Cung Mệnh an tại Sửu, Mùi có Xương, Khúc tọa thủ đồng cung nên rất tốt đẹp làm\nnên vinh hiển và được hưởng phú quý song toàn."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.CONG_VIEC.40",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "khong",
+          "atom": {
+            "op": "nhom",
+            "group": "sát tinh",
+            "kind": "gap"
+          }
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Mệnh tại Tý có Phá Quân tọa thủ không gặp sát tinh hội hợp thì được vinh hiển, làm tới chức tam công.",
+    "luat": [
+      23270,
+      23271
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 23270,
+        "claim_text": "Mệnh tại Tý có Phá Quân tọa thủ không gặp sát tinh hội hợp thì được vinh hiển, làm tới chức tam công.",
+        "exact_quote": "4. PHÁ QUÂN TÝ NGỌ CUNG VÔ SÁT, QUAN TƯ THANH HIỂN CHÍ TAM\nCÔNG\nCung Mệnh an tại Tý, Ngọ có Phá toạ thủ không gặp Sát Tinh hội hợp tất được\n"
+      },
+      {
+        "rule_id": 23271,
+        "claim_text": "Mệnh tại Ngọ có Phá Quân tọa thủ không gặp sát tinh hội hợp thì được vinh hiển, làm tới chức tam công.",
+        "exact_quote": "4. PHÁ QUÂN TÝ NGỌ CUNG VÔ SÁT, QUAN TƯ THANH HIỂN CHÍ TAM\nCÔNG\nCung Mệnh an tại Tý, Ngọ có Phá toạ thủ không gặp Sát Tinh hội hợp tất được\n"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_TUONG_HONG_LOAN.TINH_CAM.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Tướng",
+            "Hồng Loan"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có cách Tướng Hồng thì lấy được chồng quý hiển.",
+    "luat": [
+      12273,
+      12492
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 12273,
+        "claim_text": "Nữ mệnh có Thiên Tướng, Hồng Loan là người mặt hoa da phấn, thế nào cũng lấy được chồng quyền quý.",
+        "exact_quote": "Nữ Mạnh có Tướng Hồng là người mặt hoa da phấn thế nào cũng lấy được chồng"
+      },
+      {
+        "rule_id": 12492,
+        "claim_text": "Nữ mệnh có cách Tướng Hồng thì lấy được chồng quý hiển.",
+        "exact_quote": "Nữ Mạnh có cách Tướng Hồng, là gặp chồng qúy hiển."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CU_MON.TINH_CACH.54",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Đại Hao",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Tiểu Hao",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "CAVEAT",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Cách Cự Môn tại Tý (Thạch Trung Ẩn Ngọc) có Song Hao hội hợp như nước chảy đá mòn để lộ ngọc mới đắc dụng.",
+    "luat": [
+      23777,
+      23778
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 23777,
+        "claim_text": "Cách Cự Môn tại Tý (Thạch Trung Ẩn Ngọc) có Song Hao hội hợp như nước chảy đá mòn để lộ ngọc mới đắc dụng.",
+        "exact_quote": "13. TÝ, NGỌ CỰ MÔN THẠCH TRUNG ẨN NGỌC\nCung Mệnh an tại Tý, Ngọc có Cự Môn tọa thủ như trong đá có ngọc nên rất tốt\nđẹp nhưng rất cần có Tuầ"
+      },
+      {
+        "rule_id": 23778,
+        "claim_text": "Cách Cự Môn tại Ngọ (Thạch Trung Ẩn Ngọc) có Song Hao hội hợp như nước chảy đá mòn để lộ ngọc mới đắc dụng.",
+        "exact_quote": "13. TÝ, NGỌ CỰ MÔN THẠCH TRUNG ẨN NGỌC\nCung Mệnh an tại Tý, Ngọc có Cự Môn tọa thủ như trong đá có ngọc nên rất tốt\nđẹp nhưng rất cần có Tuầ"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_HINH.TINH_CACH.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Hình"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân",
+            "Mão",
+            "Dậu"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân, Mão, Dậu] Là bậc anh hùng.",
+    "luat": [
+      25263,
+      25264,
+      25265,
+      25266
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 25263,
+        "claim_text": "Là bậc anh hùng.",
+        "exact_quote": "Cung Mệnh an tại Dần, Thân, Mão, Dậu có Thiên Hình toạ thù là người anh hùng ."
+      },
+      {
+        "rule_id": 25264,
+        "claim_text": "Là bậc anh hùng.",
+        "exact_quote": "Cung Mệnh an tại Dần, Thân, Mão, Dậu có Thiên Hình toạ thù là người anh hùng ."
+      },
+      {
+        "rule_id": 25265,
+        "claim_text": "Là bậc anh hùng.",
+        "exact_quote": "Cung Mệnh an tại Dần, Thân, Mão, Dậu có Thiên Hình toạ thù là người anh hùng ."
+      },
+      {
+        "rule_id": 25266,
+        "claim_text": "Là bậc anh hùng.",
+        "exact_quote": "Cung Mệnh an tại Dần, Thân, Mão, Dậu có Thiên Hình toạ thù là người anh hùng ."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_TUONG_HUU_BAT.PHUC_DUC.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Tướng",
+            "Hữu Bật"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Mệnh có Thiên Tướng, Hữu Bật đồng cung thì được hưởng phúc và sống lâu.",
+    "luat": [
+      361,
+      25122
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 361,
+        "claim_text": "Cung Mệnh có Thiên Tướng Hữu Bật đồng cung là cách phúc lai lâm hưởng nhiều phúc đức; nhưng nếu là phụ nữ tuổi Quý, Kỷ, Giáp, Canh đóng ở các cung Sửu Mùi Hợi hoặc Tý Ngọ Mão Dần thì phúc đức có phần giảm sút, nếu giàu sang cũng không được bền lâu.",
+        "exact_quote": "Cung Mệnh có Thiên Tướng, Hữu Bật toạ thủ đồng cung là người được hưởng phúc.\nĐàn bà tuổi Quí Mệnh an tại Tý, Tuổi Quý, Kỷ Mệnh an tại Dần, "
+      },
+      {
+        "rule_id": 25122,
+        "claim_text": "Cung Mệnh có Thiên Tướng, Hữu Bật đồng cung thì được hưởng phúc và sống lâu.",
+        "exact_quote": "Cung Mệnh có Thiên Tướng, Hữu Bật tọa thủ đồng cung tất được hưởng phúc sống\nlâu cung Mệnh an tại Tỵ, Hợi có cách này tất được hưởng giàu sa"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CU_MON.TINH_CACH.47",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        },
+        {
+          "op": "trang_thai",
+          "star": "Cự Môn",
+          "in": [
+            "Vượng"
+          ]
+        },
+        {
+          "op": "can_nam",
+          "in": [
+            "Quý",
+            "Tân"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Quý, Tân] Là người rất mực phúc hậu.",
+    "luat": [
+      16090,
+      16094
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 16090,
+        "claim_text": "Là người rất mực phúc hậu.",
+        "exact_quote": "- Thủ Thân Mệnh tại miếu vượng cung người tuổi Quý, tuổi Tân rất mực phúc hậu."
+      },
+      {
+        "rule_id": 16094,
+        "claim_text": "Là người rất mực phúc hậu.",
+        "exact_quote": "- Thủ Thân Mệnh tại miếu vượng cung người tuổi Quý, tuổi Tân rất mực phúc hậu."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TUE_PHA_THIEN_KHOC.NGOAI_HINH.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "ngoai_hinh",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tuế Phá",
+            "Thiên Khốc",
+            "Thiên Hư"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Tuế Phá tượng trưng cho bộ răng; gặp Khốc Hư hoặc ở Mệnh thì chủ về răng xấu, hay bị đau răng, sâu răng, răng hư hỏng.",
+    "luat": [
+      3447,
+      5342
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 3447,
+        "claim_text": "Tuế Phá tượng trưng cho bộ răng; gặp Thiên Khốc Thiên Hư thì răng hay bị sâu, đau nhức hư hỏng; ở Mệnh thì răng xấu hay đau.",
+        "exact_quote": "Tuế Phá là bộ răng. Tuế Phá gặp Thiên Khốc, Thiên Hư thì đau răng, sâu răng, hư răng. Ở cung Mệnh"
+      },
+      {
+        "rule_id": 5342,
+        "claim_text": "Tuế Phá tượng trưng cho bộ răng; gặp Khốc Hư hoặc ở Mệnh thì chủ về răng xấu, hay bị đau răng, sâu răng, răng hư hỏng.",
+        "exact_quote": "a. Về cơ thể: Tuế Phá là bộ răng\nTuế Phá gặp Khốc, Hư: đau răng, sâu răng, hư răng.\nMệnh có Tuế Phá thì răng xấu, hay đau."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.TINH_CACH.52",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tham Lang"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Hợi",
+            "Tý"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Hình",
+          "kind": "hoi"
+        },
+        {
+          "op": "gap_hoa",
+          "type": "Kỵ",
+          "kind": "gap"
+        },
+        {
+          "op": "gioi",
+          "is": "Nam"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "[Tại/Tuổi Hợi, Tý] Nam mệnh gặp cách Tham Lang ở cung Hợi tại Mệnh mà ngộ Thiên Hình và Hóa Kỵ chủ về cuộc đời phiêu đãng.",
+    "luat": [
+      13458,
+      13460
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 5.0,
+    "_samples": [
+      {
+        "rule_id": 13458,
+        "claim_text": "Nam mệnh gặp cách Tham Lang ở cung Hợi tại Mệnh mà ngộ Thiên Hình và Hóa Kỵ chủ về cuộc đời phiêu đãng.",
+        "exact_quote": "− Sao Tham-lang tọa thủ cung Hợi hoặc cung Tý gọi là cách: “hoa đào nổi trôi mặt\nnước” nếu Mệnh-viên có cách ấy và hội với cát tinh, có thể "
+      },
+      {
+        "rule_id": 13460,
+        "claim_text": "Nam mệnh gặp cách Tham Lang ở cung Tý tại Mệnh mà ngộ Thiên Hình và Hóa Kỵ chủ về cuộc đời phiêu đãng.",
+        "exact_quote": "− Sao Tham-lang tọa thủ cung Hợi hoặc cung Tý gọi là cách: “hoa đào nổi trôi mặt\nnước” nếu Mệnh-viên có cách ấy và hội với cát tinh, có thể "
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CU_MON_THIEN_CO.CONG_VIEC.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn",
+            "Thiên Cơ"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Mão"
+          ]
+        },
+        {
+          "op": "can_nam",
+          "in": [
+            "Ất"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Có quyền cao chức trọng, hiển đạt toàn mỹ.",
+    "luat": [
+      8148,
+      23780
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 8148,
+        "claim_text": "Có quyền cao chức trọng, hiển đạt toàn mỹ.",
+        "exact_quote": "Tuổi Ất, Tân, Kỷ, Bính mà cung Mệnh an tại Mão, Dậu, có, Cự, Cơ tọa thủ đồng\ncung, tất có quyền cao chức trọng. Các tuổi khác mà cung Mệnh a"
+      },
+      {
+        "rule_id": 23780,
+        "claim_text": "Người tuổi Ất Mệnh tại Mão có Cự, Cơ đồng cung tất được giàu sang vinh hiển và quyền cao chức trọng.",
+        "exact_quote": "14. CỰ CƠ CỰ MÃO, ẤT, TÂN, KỶ, BÍNH CHÍ CÔNG KHANH\nCung Mệnh an tại Mão có Cự, Cơ tọa thủ đồng cung người tuổi Ất, Tân, Kỳ, Bính\ntất được hư"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CAM.09",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ",
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Nữ mệnh gặp cách Thiên Cơ, Thiên Lương ở Thìn thì cô độc, khắc con và hình chồng.",
+    "luat": [
+      20680,
+      22966,
+      20681,
+      22967
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 20680,
+        "claim_text": "Nữ mệnh gặp cách Thiên Cơ, Thiên Lương ở Thìn thì cô độc, khắc con và hình chồng.",
+        "exact_quote": "Hai sao Cơ Lương, đóng tại Thìn, Tuất và sao Phá Quân ở Mão Dậu đều xấu. Nữ mệnh cô\nđộc khắc tử hình phu."
+      },
+      {
+        "rule_id": 22966,
+        "claim_text": "Nữ mệnh có Thiên Cơ, Thiên Lương ở cung Thìn là chỗ không tốt, chủ cô độc, hình chồng khắc con.",
+        "exact_quote": "<< Cơ Lương ở Thìn Tuất không phải là chỗ tốt, Phá Quân Mão Dậu chẳng phải số\nhay, nữ Mệnh mà như vậy là hình phu khắc tử, nằm một mình chăn"
+      },
+      {
+        "rule_id": 20681,
+        "claim_text": "Nữ mệnh gặp cách Thiên Cơ, Thiên Lương ở Tuất thì cô độc, khắc con và hình chồng.",
+        "exact_quote": "Hai sao Cơ Lương, đóng tại Thìn, Tuất và sao Phá Quân ở Mão Dậu đều xấu. Nữ mệnh cô\nđộc khắc tử hình phu."
+      },
+      {
+        "rule_id": 22967,
+        "claim_text": "Nữ mệnh có Thiên Cơ, Thiên Lương ở cung Tuất là chỗ không tốt, chủ cô độc, hình chồng khắc con.",
+        "exact_quote": "<< Cơ Lương ở Thìn Tuất không phải là chỗ tốt, Phá Quân Mão Dậu chẳng phải số\nhay, nữ Mệnh mà như vậy là hình phu khắc tử, nằm một mình chăn"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.GAP_HOA.TINH_CACH.06",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "gap_hoa",
+          "type": "Kỵ",
+          "kind": "toa"
+        },
+        {
+          "op": "gap_hoa",
+          "type": "Khoa",
+          "kind": "toa"
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Hợi",
+            "Tý"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Hợi, Tý] Cung Mệnh ở Hợi có Hóa Kỵ và Hóa Khoa đồng cung là người cẩn trọng lời nói, việc làm, trên thuận dưới nghe, được nhiều người kính trọng.",
+    "luat": [
+      24474,
+      24476
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 24474,
+        "claim_text": "Cung Mệnh ở Hợi có Hóa Kỵ và Hóa Khoa đồng cung là người cẩn trọng lời nói, việc làm, trên thuận dưới nghe, được nhiều người kính trọng.",
+        "exact_quote": "Cung Mệnh an tại Hợi, Tý có Kỵ tọa thủ gặp Khoa đồng cung hay xung chiếu là\nngười cẩn trọng từ lời nói tới việc làm khiến trên thuận dưới ng"
+      },
+      {
+        "rule_id": 24476,
+        "claim_text": "Cung Mệnh ở Tý có Hóa Kỵ và Hóa Khoa đồng cung là người cẩn trọng lời nói, việc làm, trên thuận dưới nghe, được nhiều người kính trọng.",
+        "exact_quote": "Cung Mệnh an tại Hợi, Tý có Kỵ tọa thủ gặp Khoa đồng cung hay xung chiếu là\nngười cẩn trọng từ lời nói tới việc làm khiến trên thuận dưới ng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CU_MON.TINH_CACH.51",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "tuan"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "CAVEAT",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Cách Cự Môn tại Tý (Thạch Trung Ẩn Ngọc) cần có Tuần để làm nứt đá cho ngọc lộ ra mới đắc dụng.",
+    "luat": [
+      23771,
+      23773
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 23771,
+        "claim_text": "Cách Cự Môn tại Tý (Thạch Trung Ẩn Ngọc) cần có Tuần để làm nứt đá cho ngọc lộ ra mới đắc dụng.",
+        "exact_quote": "13. TÝ, NGỌ CỰ MÔN THẠCH TRUNG ẨN NGỌC\nCung Mệnh an tại Tý, Ngọc có Cự Môn tọa thủ như trong đá có ngọc nên rất tốt\nđẹp nhưng rất cần có Tuầ"
+      },
+      {
+        "rule_id": 23773,
+        "claim_text": "Cách Cự Môn tại Ngọ (Thạch Trung Ẩn Ngọc) cần có Tuần để làm nứt đá cho ngọc lộ ra mới đắc dụng.",
+        "exact_quote": "13. TÝ, NGỌ CỰ MÔN THẠCH TRUNG ẨN NGỌC\nCung Mệnh an tại Tý, Ngọc có Cự Môn tọa thủ như trong đá có ngọc nên rất tốt\nđẹp nhưng rất cần có Tuầ"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAT_SAT.SUC_KHOE.06",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thất Sát"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân",
+            "Tỵ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Hình",
+          "kind": "hoi"
+        },
+        {
+          "op": "gap_hoa",
+          "type": "Kỵ",
+          "kind": "gap"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân, Tỵ, Hợi] Mệnh an tại Dần có Thất Sát tọa thủ gia Thiên Hình và Hóa Kỵ thì phải chết non.",
+    "luat": [
+      13481,
+      13482,
+      13483,
+      13484
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 13481,
+        "claim_text": "Mệnh an tại Dần có Thất Sát tọa thủ gia Thiên Hình và Hóa Kỵ thì phải chết non.",
+        "exact_quote": "− Cung Mệnh an tại Dần Thân Tỵ Hợi có Thất-sát toạ thủ, gia Hình Kỵ tất phải chết\nnon như thầy Nhan-Hồi."
+      },
+      {
+        "rule_id": 13482,
+        "claim_text": "Mệnh an tại Thân có Thất Sát tọa thủ gia Thiên Hình và Hóa Kỵ thì phải chết non.",
+        "exact_quote": "− Cung Mệnh an tại Dần Thân Tỵ Hợi có Thất-sát toạ thủ, gia Hình Kỵ tất phải chết\nnon như thầy Nhan-Hồi."
+      },
+      {
+        "rule_id": 13483,
+        "claim_text": "Mệnh an tại Tỵ có Thất Sát tọa thủ gia Thiên Hình và Hóa Kỵ thì phải chết non.",
+        "exact_quote": "− Cung Mệnh an tại Dần Thân Tỵ Hợi có Thất-sát toạ thủ, gia Hình Kỵ tất phải chết\nnon như thầy Nhan-Hồi."
+      },
+      {
+        "rule_id": 13484,
+        "claim_text": "Mệnh an tại Hợi có Thất Sát tọa thủ gia Thiên Hình và Hóa Kỵ thì phải chết non.",
+        "exact_quote": "− Cung Mệnh an tại Dần Thân Tỵ Hợi có Thất-sát toạ thủ, gia Hình Kỵ tất phải chết\nnon như thầy Nhan-Hồi."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.TINH_CACH.06",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tham Lang"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có Tham Lang thủ Mệnh thì tâm tính rất hay ghen tuông.",
+    "luat": [
+      8045,
+      12867,
+      23463,
+      25655
+    ],
+    "so_sach": 3,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 5.17,
+    "_samples": [
+      {
+        "rule_id": 8045,
+        "claim_text": "Là người hay ghen tuông.",
+        "exact_quote": "5 – Nữ Mệnh Tham Lang đa tật đố\nĐàn bà mà cung Mệnh có Tham tọa thủ là hay ghen tuông."
+      },
+      {
+        "rule_id": 12867,
+        "claim_text": "Nữ mệnh có Tham Lang thủ Mệnh thì tâm tính rất hay ghen tuông.",
+        "exact_quote": "*Nữ mệnh Tham Lang đa tật đó (Người nữ có sao\nTham Lang thủ Mệnh rất hay ghen, ghen đản năm trọn tháng\nchảy. Bởi sao Tham đóng ở tầy Mệnh cu"
+      },
+      {
+        "rule_id": 23463,
+        "claim_text": "Đàn bà cung Mệnh có Tham Lang tọa thủ là người hay cãi cọ và ghen tuông.",
+        "exact_quote": "3. NỮ MỆNH THAM LANG ĐA TẬT ĐỐ\nĐàn bà cung Mệnh có Tham Lang toạ thủ là người hay cải nhau và ghen tuông."
+      },
+      {
+        "rule_id": 25655,
+        "claim_text": "Lòng yêu ghét cực đoan, hay ghen tuông.",
+        "exact_quote": "Tham Lang vào nữ mạng lòng yêu ghét thường cực đoan bởi\nvậy cổ nhân nói sao này là sao ghen tuông."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TAU_THU.TAI_NANG.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tấu Thư"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Tấu Thư tại Mệnh là người có năng khiếu tài năng văn chương, phong thái sang trọng quý phái cốt cách thanh cao, tâm hồn hướng thượng thánh thiện.",
+    "luat": [
+      3813,
+      5673
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 3813,
+        "claim_text": "Tấu Thư tại Mệnh là người có năng khiếu tài năng văn chương, phong thái sang trọng quý phái cốt cách thanh cao, tâm hồn hướng thượng thánh thiện.",
+        "exact_quote": "Ý Nghĩa Tấu Thư Ở Cung Mệnh\n- Sao Tấu Thư ở Mệnh là người có năng khiếu, có tài, tướng mạo sang trọng, quý phái, có cốt cách, có"
+      },
+      {
+        "rule_id": 5673,
+        "claim_text": "Tấu Thư thủ Mệnh chủ về cốt cách sang quý, phong thái văn chất thanh cao, tâm hồn hướng thượng, có năng khiếu nghệ thuật, ăn nói khéo léo và giàu sức hấp dẫn.",
+        "exact_quote": "- Tấu Thư ở Mệnh: tướng sang, quý, có cốt cách, có văn chất thanh cao, tâm hồn hướng thượng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CHI.TINH_CACH.28",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "chi",
+          "in": [
+            "Thân",
+            "Dậu"
+          ]
+        },
+        {
+          "op": "ban_menh",
+          "is": "Thủy"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thân, Dậu] Độ số gia tăng vì cung Thân thuộc Kim tương sinh cho bản mệnh Thủy.",
+    "luat": [
+      25518,
+      25519
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 25518,
+        "claim_text": "Độ số gia tăng vì cung Thân thuộc Kim tương sinh cho bản mệnh Thủy.",
+        "exact_quote": "Ngược lại nếu an tại Cung Thân hay Dậu thuộc Kim độ số gia tăng vì Cung an\nMệnh thuộc Kim sinh Thủy Mệnh."
+      },
+      {
+        "rule_id": 25519,
+        "claim_text": "Độ số gia tăng vì cung Dậu thuộc Kim tương sinh cho bản mệnh Thủy.",
+        "exact_quote": "Ngược lại nếu an tại Cung Thân hay Dậu thuộc Kim độ số gia tăng vì Cung an\nMệnh thuộc Kim sinh Thủy Mệnh."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CHI.TINH_CACH.20",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân"
+          ]
+        },
+        {
+          "op": "vo_chinh_dieu"
+        },
+        {
+          "op": "chieu",
+          "star": "Cự Môn",
+          "kind": "xung"
+        },
+        {
+          "op": "chieu",
+          "star": "Thái Dương",
+          "kind": "xung"
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Cơ",
+          "kind": "tam_hop"
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Lương",
+          "kind": "tam_hop"
+        },
+        {
+          "op": "chieu",
+          "star": "Thái Âm",
+          "kind": "tam_hop"
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Đồng",
+          "kind": "tam_hop"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân] Mệnh tại Dần Vô Chính Diệu có Cự Nhật xung chiếu và tam hợp Cơ, Lương, Nguyệt, Đồng hội hợp thì rất tốt đẹp.",
+    "luat": [
+      23751,
+      23752
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 8.0,
+    "_samples": [
+      {
+        "rule_id": 23751,
+        "claim_text": "Mệnh tại Dần Vô Chính Diệu có Cự Nhật xung chiếu và tam hợp Cơ, Lương, Nguyệt, Đồng hội hợp thì rất tốt đẹp.",
+        "exact_quote": "11. CỰ TỬ ĐỒNG LƯƠNG XÂM THẢ HỢP\nCung Mệnh an tại Dần, Thân Vô Chính Diệu có Cự, Nhật tọa thủ đồng cung xung\nchiếu, tam hợp có Cơ, Lương, Ng"
+      },
+      {
+        "rule_id": 23752,
+        "claim_text": "Mệnh tại Thân Vô Chính Diệu có Cự Nhật xung chiếu và tam hợp Cơ, Lương, Nguyệt, Đồng hội hợp thì rất tốt đẹp.",
+        "exact_quote": "11. CỰ TỬ ĐỒNG LƯƠNG XÂM THẢ HỢP\nCung Mệnh an tại Dần, Thân Vô Chính Diệu có Cự, Nhật tọa thủ đồng cung xung\nchiếu, tam hợp có Cơ, Lương, Ng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.CONG_VIEC.33",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nam"
+        },
+        {
+          "op": "chieu",
+          "star": "Tham Lang",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Thất Sát",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Nam mệnh có Phá Quân thủ Mệnh ở cung Tý gặp Tham Lang, Thất Sát củng chiếu làm nên chức vị lớn.",
+    "luat": [
+      19900,
+      19901
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 5.0,
+    "_samples": [
+      {
+        "rule_id": 19900,
+        "claim_text": "Nam mệnh có Phá Quân thủ Mệnh ở cung Tý gặp Tham Lang, Thất Sát củng chiếu làm nên chức vị lớn.",
+        "exact_quote": "Nam mệnh Phá Quân thủ\nMệnh Thân ở cung Tí Ngọ có Tham Lang, Thất Sát củng chiếu cũng làm nên chức lớn."
+      },
+      {
+        "rule_id": 19901,
+        "claim_text": "Nam mệnh có Phá Quân thủ Mệnh ở cung Ngọ gặp Tham Lang, Thất Sát củng chiếu làm nên chức vị lớn.",
+        "exact_quote": "Nam mệnh Phá Quân thủ\nMệnh Thân ở cung Tí Ngọ có Tham Lang, Thất Sát củng chiếu cũng làm nên chức lớn."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.HONG_LOAN_BAT_TOA.CONG_VIEC.02",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Hồng Loan",
+            "Bát Tọa"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Mệnh có Hồng Loan và Bát Tọa tọa thủ thì từ trẻ đã có danh tiếng ghi chép.",
+    "luat": [
+      20739,
+      25711
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 20739,
+        "claim_text": "Hồng Loan và Bát Tọa đóng ở cung Mệnh thì từ thuở thiếu niên đã có công danh.",
+        "exact_quote": "a) Những người niên thiếu công danh\nHồng Loan Bát Toạ ở minh không sai."
+      },
+      {
+        "rule_id": 25711,
+        "claim_text": "Mệnh có Hồng Loan và Bát Tọa tọa thủ thì từ trẻ đã có danh tiếng ghi chép.",
+        "exact_quote": "Những người niên thiệu danh ghí\nHồng Loan Bát Tọa ở vì mệnh cung."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TU_VI.GIA_DINH.05",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử Vi"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Ngọ",
+            "Thân"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        },
+        {
+          "op": "nhom",
+          "group": "cát tinh",
+          "kind": "gap"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Ngọ, Thân] Làm tăng thêm phần quý hiển cho chồng con.",
+    "luat": [
+      15947,
+      15948,
+      15949
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 15947,
+        "claim_text": "Làm tăng thêm phần quý hiển cho chồng con.",
+        "exact_quote": "- Nếu Tử-vi thủ mện tại Dần, Ngọ, Thân cung và hội cát tinh, cũng tăng phần quý\nhiển cho chồng con."
+      },
+      {
+        "rule_id": 15948,
+        "claim_text": "Làm tăng thêm phần quý hiển cho chồng con.",
+        "exact_quote": "- Nếu Tử-vi thủ mện tại Dần, Ngọ, Thân cung và hội cát tinh, cũng tăng phần quý\nhiển cho chồng con."
+      },
+      {
+        "rule_id": 15949,
+        "claim_text": "Làm tăng thêm phần quý hiển cho chồng con.",
+        "exact_quote": "- Nếu Tử-vi thủ mện tại Dần, Ngọ, Thân cung và hội cát tinh, cũng tăng phần quý\nhiển cho chồng con."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TU_VI_THIEN_PHU.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử Vi",
+            "Thiên Phủ"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        },
+        {
+          "op": "chieu",
+          "star": "Tả Phù",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hữu Bật",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Được hưởng phú quý song toàn.",
+    "luat": [
+      15956,
+      15957
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 5.0,
+    "_samples": [
+      {
+        "rule_id": 15956,
+        "claim_text": "Được hưởng phú quý song toàn.",
+        "exact_quote": "- Cùng Thiên-phủ tại Ty, Hợi cung và được Tả, Hữu phù trì thành cát, tất được Phú,\nQúy song toàn."
+      },
+      {
+        "rule_id": 15957,
+        "claim_text": "Được hưởng phú quý song toàn.",
+        "exact_quote": "- Cùng Thiên-phủ tại Ty, Hợi cung và được Tả, Hữu phù trì thành cát, tất được Phú,\nQúy song toàn."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.CONG_VIEC.32",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tham Lang"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "nhom",
+          "group": "sát tinh",
+          "kind": "gap"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Chủ mệnh yểu hoặc làm nghề đồ tể.",
+    "luat": [
+      15530,
+      15531
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 15530,
+        "claim_text": "Chủ mệnh yểu hoặc làm nghề đồ tể.",
+        "exact_quote": "Sao Tham-lang thủ Mệnh tại Tỵ Hợi, gia sát tinh, chủ mệnh yểu, hoặc làm đồ\ntể (người mổ trâu, heo)."
+      },
+      {
+        "rule_id": 15531,
+        "claim_text": "Chủ mệnh yểu hoặc làm nghề đồ tể.",
+        "exact_quote": "Sao Tham-lang thủ Mệnh tại Tỵ Hợi, gia sát tinh, chủ mệnh yểu, hoặc làm đồ\ntể (người mổ trâu, heo)."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_PHU.TINH_CAM.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Phủ"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có Thiên Phủ ở Mệnh thì tính tình hiền hòa ngay thẳng, vượng phu ích tử.",
+    "luat": [
+      2861,
+      22922
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 2861,
+        "claim_text": "Nữ mệnh có Thiên Phủ thủ Mệnh mặt tươi như hoa, đoan trang thục hạnh, tính tình thảo ngay hiền hòa, vượng phu ích tử bậc nhất.",
+        "exact_quote": "Nữ mệnh có Phủ ai bì,\nVượng phu, ích tử thảo ngay hiền hoà\nNhị hạn (Đại, Tiểu hạn) gặp Phủ xem qua"
+      },
+      {
+        "rule_id": 22922,
+        "claim_text": "Nữ mệnh có Thiên Phủ ở Mệnh thì tính tình hiền hòa ngay thẳng, vượng phu ích tử.",
+        "exact_quote": "Nữ mệnh có Phủ ai bì\nVượng phu ích tử thao ngay hiền hòa"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.SANG_SUA_CHINH_TINH.TIEN_BAC.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "sang_sua_chinh_tinh"
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Khoa",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Quyền",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Lộc",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Sớm hiển đạt, phú quý song toàn và danh tiếng lừng lẫy.",
+    "luat": [
+      8508,
+      24401
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 8.0,
+    "_samples": [
+      {
+        "rule_id": 8508,
+        "claim_text": "Sớm hiển đạt, phú quý song toàn và danh tiếng lừng lẫy.",
+        "exact_quote": "Cung Mệnh sáng sủa tốt đẹp, lại có Khoa, Quyền, Lộc hội\nchiếu, nên sớm hiển đạt, dược hưởng phú quí song toàn và có danh\ntiếng lừng lẫy."
+      },
+      {
+        "rule_id": 24401,
+        "claim_text": "Suốt đời được hưởng giàu sang, phú quý song toàn.",
+        "exact_quote": "11. KHOA QUYỀN LỘC HỢP PHÚ QUÝ SONG TOÀN\nCung Mệnh sáng sủa tốt đẹp có Khoa, Quyền, Lộc hội hợp tất suốt đời được hưởng\ngiàu sang."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG.CONG_VIEC.37",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Mão",
+            "Thìn",
+            "Tỵ"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Văn Xương",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Văn Khúc",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Khôi",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Việt",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Mão, Thìn, Tỵ] Cách Đan Trì, thiếu niên sớm đỗ đạt kim bảng đề danh.",
+    "luat": [
+      15520,
+      15521,
+      15522
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 15520,
+        "claim_text": "Cách Đan Trì, thiếu niên sớm đỗ đạt kim bảng đề danh.",
+        "exact_quote": "− Sao Thái-dương cư Mão Thìn Tỵ (đan-trì) sao Thái-âm cư Dậu Tuất Hợi (quế trì)\nThân hoặc Mệnh an được tại một trong sáu cung ấy, và gia hội"
+      },
+      {
+        "rule_id": 15521,
+        "claim_text": "Cách Đan Trì, thiếu niên sớm đỗ đạt kim bảng đề danh.",
+        "exact_quote": "− Sao Thái-dương cư Mão Thìn Tỵ (đan-trì) sao Thái-âm cư Dậu Tuất Hợi (quế trì)\nThân hoặc Mệnh an được tại một trong sáu cung ấy, và gia hội"
+      },
+      {
+        "rule_id": 15522,
+        "claim_text": "Cách Đan Trì, thiếu niên sớm đỗ đạt kim bảng đề danh.",
+        "exact_quote": "− Sao Thái-dương cư Mão Thìn Tỵ (đan-trì) sao Thái-âm cư Dậu Tuất Hợi (quế trì)\nThân hoặc Mệnh an được tại một trong sáu cung ấy, và gia hội"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.LIEM_TRINH.TINH_CAM.24",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Liêm Trinh"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tuất",
+            "Sửu",
+            "Mùi"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tuất, Sửu, Mùi] Nữ mệnh có Liêm Trinh thủ Mệnh an ở cung Tuất thì lại rơi vào hạ tiện.",
+    "luat": [
+      19418,
+      19419,
+      19420
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 19418,
+        "claim_text": "Nữ mệnh có Liêm Trinh thủ Mệnh an ở cung Tuất thì lại rơi vào hạ tiện.",
+        "exact_quote": "nếu an mệnh ở Tuất, Sửu, Mùi lại là hạ\ntiện."
+      },
+      {
+        "rule_id": 19419,
+        "claim_text": "Nữ mệnh có Liêm Trinh thủ Mệnh an ở cung Sửu thì lại rơi vào hạ tiện.",
+        "exact_quote": "nếu an mệnh ở Tuất, Sửu, Mùi lại là hạ\ntiện."
+      },
+      {
+        "rule_id": 19420,
+        "claim_text": "Nữ mệnh có Liêm Trinh thủ Mệnh an ở cung Mùi thì lại rơi vào hạ tiện.",
+        "exact_quote": "nếu an mệnh ở Tuất, Sửu, Mùi lại là hạ\ntiện."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAM_LANG.SUC_KHOE.07",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tham Lang"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Tham Lang",
+          "in": [
+            "Hãm"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Người gian hiểm, tham lam, dâm dật, chơi bời hoang đãng, suốt đời lao khổ, nhiều bệnh tật và tai nạn.",
+    "luat": [
+      8019,
+      8020
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 8019,
+        "claim_text": "Người gian hiểm, tham lam, dâm dật, chơi bời hoang đãng, suốt đời lao khổ, nhiều bệnh tật và tai nạn.",
+        "exact_quote": "- Tham Hãm địa, Tý, Ngọ, Tỵ, Hợi là người gian hiểm, tham lam, có nhiều dục vọng,\ncũng có kinh doanh nhưng không quả quyết, không bền chí, t"
+      },
+      {
+        "rule_id": 8020,
+        "claim_text": "Người gian hiểm, tham lam, dâm dật, chơi bời hoang đãng, suốt đời lao khổ, nhiều bệnh tật và tai nạn.",
+        "exact_quote": "- Tham Hãm địa, Tý, Ngọ, Tỵ, Hợi là người gian hiểm, tham lam, có nhiều dục vọng,\ncũng có kinh doanh nhưng không quả quyết, không bền chí, t"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.TINH_CACH.31",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nam"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Đàn ông cung Mệnh an tại Thìn có Phá Quân tọa thủ là người bất nhân.",
+    "luat": [
+      23291,
+      23292
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 23291,
+        "claim_text": "Đàn ông cung Mệnh an tại Thìn có Phá Quân tọa thủ là người bất nhân.",
+        "exact_quote": "8. TRAI BẤT NHÂN PHÁ QUÂN THÌN TUẤT\nGÁI BẠC TÌNH THAM SÁT DẦN THÂN\nĐàn ông cung Mệnh an tại Thìn, Tuất có Phá Quân toạ thủ là người bất nhân"
+      },
+      {
+        "rule_id": 23292,
+        "claim_text": "Đàn ông cung Mệnh an tại Tuất có Phá Quân tọa thủ là người bất nhân.",
+        "exact_quote": "8. TRAI BẤT NHÂN PHÁ QUÂN THÌN TUẤT\nGÁI BẠC TÌNH THAM SÁT DẦN THÂN\nĐàn ông cung Mệnh an tại Thìn, Tuất có Phá Quân toạ thủ là người bất nhân"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.KINH_DUONG.NGOAI_HINH.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "ngoai_hinh",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Kình Dương"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Kình Dương"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Thân hình cao và thô, da xám, mặt choắt, hầu lộ, mắt lồi.",
+    "luat": [
+      3474,
+      8354
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 3474,
+        "claim_text": "Kình Dương đơn thủ tại Mệnh thì thân hình cao thô, mặt choắt, nước da xám xịt, yết hầu lộ, mắt lồi và có thể chất khỏe mạnh dũng kiện.",
+        "exact_quote": "Cung Mệnh có Kình Dương đơn thủ thì thân mình cao và thô, mặt choắt, da xám, hầu lộ, mắt lồi, có\nsức khỏe."
+      },
+      {
+        "rule_id": 8354,
+        "claim_text": "Thân hình cao và thô, da xám, mặt choắt, hầu lộ, mắt lồi.",
+        "exact_quote": "Cung Mệnh có Kinh, Dương đơn thủ, nên thân hình cao và\nthô, da xám, mặt choắt, hầu lộ, mắt lồi."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_DONG.TINH_CACH.19",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Đồng"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nam"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Đàn ông Mệnh tại Tỵ có Thiên Đồng tọa thủ là người chơi bời phóng đãng, nay đây mai đó.",
+    "luat": [
+      24004,
+      24005
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 24004,
+        "claim_text": "Đàn ông Mệnh tại Tỵ có Thiên Đồng tọa thủ là người chơi bời phóng đãng, nay đây mai đó.",
+        "exact_quote": "17. LƯƠNG ĐỒNG TỴ, HỢI NAM ĐA LÃNG NỮ ĐA DÂM\nCung Mệnh an tại Tỵ, Hợi có Thiên Lương hoặc Thiên Đồng tọa chủ đàn ông là\nngười chơi bời phóng"
+      },
+      {
+        "rule_id": 24005,
+        "claim_text": "Đàn ông Mệnh tại Hợi có Thiên Đồng tọa thủ là người chơi bời phóng đãng, nay đây mai đó.",
+        "exact_quote": "17. LƯƠNG ĐỒNG TỴ, HỢI NAM ĐA LÃNG NỮ ĐA DÂM\nCung Mệnh an tại Tỵ, Hợi có Thiên Lương hoặc Thiên Đồng tọa chủ đàn ông là\nngười chơi bời phóng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.VAN_KHUC.TAI_NANG.06",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Văn Khúc"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tuất",
+            "Thìn"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Khoa",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Thái Tuế",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Quyền",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tuất, Thìn] Văn Khúc đóng Mệnh ở Tuất gặp Khoa, Tuế, Quyền thì văn chương và khả năng hùng biện đều rất xuất sắc.",
+    "luat": [
+      17790,
+      17791
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 5.0,
+    "_samples": [
+      {
+        "rule_id": 17790,
+        "claim_text": "Văn Khúc đóng Mệnh ở Tuất gặp Khoa, Tuế, Quyền thì văn chương và khả năng hùng biện đều rất xuất sắc.",
+        "exact_quote": "Văn-khúc chủ văn chương thuộc thủy\nMệnh, Thân lâm nhị mộ Tuất Thìn\nPhùng Khoa, Tuế với Hóa Quyền\nVăn chương, hùng biện hoàn toàn giỏi giang"
+      },
+      {
+        "rule_id": 17791,
+        "claim_text": "Văn Khúc đóng Mệnh ở Thìn gặp Khoa, Tuế, Quyền thì văn chương và khả năng hùng biện đều rất xuất sắc.",
+        "exact_quote": "Văn-khúc chủ văn chương thuộc thủy\nMệnh, Thân lâm nhị mộ Tuất Thìn\nPhùng Khoa, Tuế với Hóa Quyền\nVăn chương, hùng biện hoàn toàn giỏi giang"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.VAN_XUONG_VAN_KHUC.TIEN_BAC.02",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Văn Xương",
+            "Văn Khúc"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "sang_sua_chinh_tinh"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Hợi] Cung Mệnh tại Tý sáng sủa tốt đẹp có Xương, Khúc tọa thủ thì nếu không quý hiển cũng giàu có bậc phú gia địch quốc.",
+    "luat": [
+      25008,
+      25010
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 25008,
+        "claim_text": "Cung Mệnh tại Tý sáng sủa tốt đẹp có Xương, Khúc tọa thủ thì nếu không quý hiển cũng giàu có bậc phú gia địch quốc.",
+        "exact_quote": "Cung Mệnh an tại Tý, Hợi sáng sủa tốt đẹp có Xương, Khúc tọa thủ hay hội chiếu\nnếu không quý hiển tất giàu có vào hàng phú gia địch quốc."
+      },
+      {
+        "rule_id": 25010,
+        "claim_text": "Cung Mệnh tại Hợi sáng sủa tốt đẹp có Xương, Khúc tọa thủ thì nếu không quý hiển cũng giàu có bậc phú gia địch quốc.",
+        "exact_quote": "Cung Mệnh an tại Tý, Hợi sáng sủa tốt đẹp có Xương, Khúc tọa thủ hay hội chiếu\nnếu không quý hiển tất giàu có vào hàng phú gia địch quốc."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.DAI_HAO_TIEU_HAO.TINH_CACH.06",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Đại Hao",
+            "Tiểu Hao"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Mão",
+            "Dậu"
+          ]
+        },
+        {
+          "op": "gap_hoa",
+          "type": "Lộc",
+          "kind": "gap"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "[Tại/Tuổi Mão, Dậu] Cung Mệnh an tại Mão có Song Hao tọa thủ rất kỵ gặp Hóa Lộc.",
+    "luat": [
+      8581,
+      8582
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 8581,
+        "claim_text": "Cung Mệnh an tại Mão có Song Hao tọa thủ rất kỵ gặp Hóa Lộc.",
+        "exact_quote": "Trong trường hợp\nnày, Hao rất ky gặp Lộc"
+      },
+      {
+        "rule_id": 8582,
+        "claim_text": "Cung Mệnh an tại Dậu có Song Hao tọa thủ rất kỵ gặp Hóa Lộc.",
+        "exact_quote": "Trong trường hợp\nnày, Hao rất ky gặp Lộc"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_THIEN_LUONG.PHUC_DUC.06",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ",
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "triet"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Mệnh tại Thìn có Cơ, Lương đồng cung nếu gặp Triệt án ngữ thì nên tu hành để được hưởng phúc thọ.",
+    "luat": [
+      23698,
+      23700
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 23698,
+        "claim_text": "Mệnh tại Thìn có Cơ, Lương đồng cung nếu gặp Triệt án ngữ thì nên tu hành để được hưởng phúc thọ.",
+        "exact_quote": "24. THIÊN ẤM THIỀU CƯƠNG, NHÂN TỪ CHI TRƯỞNG\nCung Mệnh an tại Thìn, Tuất có Cơ (Thiên) Lương (ấm) tọa thủ đồng cung là người\nrất phúc hậu nh"
+      },
+      {
+        "rule_id": 23700,
+        "claim_text": "Mệnh tại Tuất có Cơ, Lương đồng cung nếu gặp Triệt án ngữ thì nên tu hành để được hưởng phúc thọ.",
+        "exact_quote": "24. THIÊN ẤM THIỀU CƯƠNG, NHÂN TỪ CHI TRƯỞNG\nCung Mệnh an tại Thìn, Tuất có Cơ (Thiên) Lương (ấm) tọa thủ đồng cung là người\nrất phúc hậu nh"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAT_SAT.TINH_CAM.15",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thất Sát"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Ngọ",
+            "Tý"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Ngọ, Tý] Nữ mệnh có Thất Sát tọa thủ tại Ngọ tuy muốn dứt đường tình ái nhưng vẫn phải chịu vương lụy.",
+    "luat": [
+      23237,
+      23236
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 23237,
+        "claim_text": "Nữ mệnh có Thất Sát tọa thủ tại Ngọ tuy muốn dứt đường tình ái nhưng vẫn phải chịu vương lụy.",
+        "exact_quote": "34. SÁT CƯ LY KHẢM NAM NHÂN THÊ HIỀN ĐA HỘI: MẠC NGÔ KIẾP,\nRIÊU, Ố PHỤ ÁI CÔ THÂN: NỮ MỆNH AI OÁN TRÁI HỒNG NHAN NAN TỰ\nCHỦ\nCung Mệnh an tại"
+      },
+      {
+        "rule_id": 23236,
+        "claim_text": "Nữ mệnh có Thất Sát tọa thủ tại Tý tuy muốn dứt đường tình ái nhưng vẫn phải chịu vương lụy.",
+        "exact_quote": "34. SÁT CƯ LY KHẢM NAM NHÂN THÊ HIỀN ĐA HỘI: MẠC NGÔ KIẾP,\nRIÊU, Ố PHỤ ÁI CÔ THÂN: NỮ MỆNH AI OÁN TRÁI HỒNG NHAN NAN TỰ\nCHỦ\nCung Mệnh an tại"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CHI.TINH_CACH.22",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "chi",
+          "in": [
+            "Sửu",
+            "Mùi"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thái Dương",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Thái Âm",
+          "kind": "hoi"
+        },
+        {
+          "op": "tuan"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "[Tại/Tuổi Sửu, Mùi] Cung Mệnh tại Sửu có Nhật, Nguyệt hợp chiếu rất kỵ bị Tuần xâm phạm.",
+    "luat": [
+      24124,
+      24127
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 24124,
+        "claim_text": "Cung Mệnh tại Sửu có Nhật, Nguyệt hợp chiếu rất kỵ bị Tuần xâm phạm.",
+        "exact_quote": "27. NHẬT NGUYỆT TỊNH MINH TỐI KỴ TAM KHÔNG TU CẦN KHOA LỘC\nCung Mệnh an tại Sửu, Mùi có Nhật, Nguyệt hợp chiếu rất kỵ gặp Địa Không,\nTuần, T"
+      },
+      {
+        "rule_id": 24127,
+        "claim_text": "Cung Mệnh tại Mùi có Nhật, Nguyệt hợp chiếu rất kỵ bị Tuần xâm phạm.",
+        "exact_quote": "27. NHẬT NGUYỆT TỊNH MINH TỐI KỴ TAM KHÔNG TU CẦN KHOA LỘC\nCung Mệnh an tại Sửu, Mùi có Nhật, Nguyệt hợp chiếu rất kỵ gặp Địa Không,\nTuần, T"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.LOC_TON.TIEN_BAC.41",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Lộc Tồn"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Lộc Tồn đóng tại cung Mệnh ở Tý thì lợi lộc vô số.",
+    "luat": [
+      20150,
+      20151
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 20150,
+        "claim_text": "Lộc Tồn đóng tại cung Mệnh ở Tý thì lợi lộc vô số.",
+        "exact_quote": "- Lộc Tồn Tí Ngọ Thiên Di Thân Mệnh phùng chỉ lợi lộc nghi. (Ở Tí Ngọ cung Thiên\nDi hay Thân Mệnh có Lộc Tồn lợi lộc vô số)."
+      },
+      {
+        "rule_id": 20151,
+        "claim_text": "Lộc Tồn đóng tại cung Mệnh ở Ngọ thì lợi lộc vô số.",
+        "exact_quote": "- Lộc Tồn Tí Ngọ Thiên Di Thân Mệnh phùng chỉ lợi lộc nghi. (Ở Tí Ngọ cung Thiên\nDi hay Thân Mệnh có Lộc Tồn lợi lộc vô số)."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CHI.TINH_CAM.04",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Dậu",
+            "Sửu",
+            "Thân",
+            "Tý",
+            "Thìn"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Dậu, Sửu, Thân, Tý, Thìn] Mệnh đóng ở Tỵ (tam hợp Tỵ Dậu Sửu) thì Mệnh không bao giờ để cung Phu Thê áp đảo.",
+    "luat": [
+      11896,
+      11897,
+      11898,
+      11899,
+      11900,
+      11901
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 11896,
+        "claim_text": "Mệnh đóng ở Tỵ (tam hợp Tỵ Dậu Sửu) thì Mệnh không bao giờ để cung Phu Thê áp đảo.",
+        "exact_quote": "Còn Mệnh ở Tỵ Dậu Sửu hay Thân Tí Thìn thì Mệnh không bao giờ để Phối áp đảo."
+      },
+      {
+        "rule_id": 11897,
+        "claim_text": "Mệnh đóng ở Dậu (tam hợp Tỵ Dậu Sửu) thì Mệnh không bao giờ để cung Phu Thê áp đảo.",
+        "exact_quote": "Còn Mệnh ở Tỵ Dậu Sửu hay Thân Tí Thìn thì Mệnh không bao giờ để Phối áp đảo."
+      },
+      {
+        "rule_id": 11898,
+        "claim_text": "Mệnh đóng ở Sửu (tam hợp Tỵ Dậu Sửu) thì Mệnh không bao giờ để cung Phu Thê áp đảo.",
+        "exact_quote": "Còn Mệnh ở Tỵ Dậu Sửu hay Thân Tí Thìn thì Mệnh không bao giờ để Phối áp đảo."
+      },
+      {
+        "rule_id": 11899,
+        "claim_text": "Mệnh đóng ở Thân (tam hợp Thân Tý Thìn) thì Mệnh không bao giờ để cung Phu Thê áp đảo.",
+        "exact_quote": "Còn Mệnh ở Tỵ Dậu Sửu hay Thân Tí Thìn thì Mệnh không bao giờ để Phối áp đảo."
+      },
+      {
+        "rule_id": 11900,
+        "claim_text": "Mệnh đóng ở Tý (tam hợp Thân Tý Thìn) thì Mệnh không bao giờ để cung Phu Thê áp đảo.",
+        "exact_quote": "Còn Mệnh ở Tỵ Dậu Sửu hay Thân Tí Thìn thì Mệnh không bao giờ để Phối áp đảo."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TU_VI.CONG_VIEC.19",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử Vi"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "nhom",
+          "group": "cát tinh",
+          "kind": "gap"
+        },
+        {
+          "op": "gap_hoa",
+          "type": "Quyền",
+          "kind": "gap"
+        },
+        {
+          "op": "gap_hoa",
+          "type": "Lộc",
+          "kind": "gap"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Cũng chỉ lợi cho công việc thương mại, buôn bán.",
+    "luat": [
+      16359,
+      16360
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 5.0,
+    "_samples": [
+      {
+        "rule_id": 16359,
+        "claim_text": "Cũng chỉ lợi cho công việc thương mại, buôn bán.",
+        "exact_quote": "Nếu\nhội cát tinh và Hóa – quyền Hóa – lộc cũng chỉ lợi cho công việc thương mại."
+      },
+      {
+        "rule_id": 16360,
+        "claim_text": "Cũng chỉ lợi cho công việc thương mại, buôn bán.",
+        "exact_quote": "Nếu\nhội cát tinh và Hóa – quyền Hóa – lộc cũng chỉ lợi cho công việc thương mại."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CHI.CONG_VIEC.09",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "chi",
+          "in": [
+            "Sửu",
+            "Mùi"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thái Dương",
+          "kind": "xung"
+        },
+        {
+          "op": "chieu",
+          "star": "Thái Âm",
+          "kind": "xung"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Sửu, Mùi] Mệnh tại Sửu có Nhật, Nguyệt đồng cung tại Mùi xung chiếu thì các tuổi đều được quyền cao chức trọng.",
+    "luat": [
+      7891,
+      24098,
+      24099
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 7891,
+        "claim_text": "Cung Mệnh tại Sửu có Nhật Nguyệt đồng cung tại Mùi xung chiếu là người tài giỏi, quyền cao chức trọng.",
+        "exact_quote": "Cung Mệnh an tại Sửu có Nhật tọa thủ tại Mão, Nguyệt tọa thủ tại Hợi hợp chiếu là\nngười có tài kinh bang tế thế, được hưởng giàu sang, thườn"
+      },
+      {
+        "rule_id": 24098,
+        "claim_text": "Mệnh tại Sửu có Nhật, Nguyệt đồng cung tại Mùi xung chiếu thì các tuổi đều được quyền cao chức trọng.",
+        "exact_quote": "19. NHẬT NGUYỆT ĐỒNG LÂM QUAN CƯ HẦU BÁ\nCung Mệnh an tại Sửu có nhật, Nguyệt tọa thủ đồng cung tại Mùi xung chiếu hoặc\nan tại Mùi có Nhật, N"
+      },
+      {
+        "rule_id": 24099,
+        "claim_text": "Mệnh tại Mùi có Nhật, Nguyệt đồng cung tại Sửu xung chiếu thì các tuổi đều được quyền cao chức trọng.",
+        "exact_quote": "19. NHẬT NGUYỆT ĐỒNG LÂM QUAN CƯ HẦU BÁ\nCung Mệnh an tại Sửu có nhật, Nguyệt tọa thủ đồng cung tại Mùi xung chiếu hoặc\nan tại Mùi có Nhật, N"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_THIEN_LUONG.TINH_CACH.13",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ",
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Hình",
+          "kind": "hoi"
+        },
+        {
+          "op": "gap_hoa",
+          "type": "Kỵ",
+          "kind": "gap"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Cung Mệnh tại Thìn có Cơ, Lương đồng cung nếu gặp Thiên Hình, Hóa Kỵ thì nên đi tu mới tốt.",
+    "luat": [
+      23666,
+      23667
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 23666,
+        "claim_text": "Cung Mệnh tại Thìn có Cơ, Lương đồng cung nếu gặp Thiên Hình, Hóa Kỵ thì nên đi tu mới tốt.",
+        "exact_quote": "17. CƠ LƯƠNG THỦ MỆNH GIA CÁT DIỆU PHÚ QUÝ TÂM TỬ\nCung Mệnh an tại Thìn, Tuất có Cơ, Lương tọa thủ đồng cung gặp Khoa, Quyền,\nLộc hội hợp tấ"
+      },
+      {
+        "rule_id": 23667,
+        "claim_text": "Cung Mệnh tại Tuất có Cơ, Lương đồng cung nếu gặp Thiên Hình, Hóa Kỵ thì nên đi tu mới tốt.",
+        "exact_quote": "17. CƠ LƯƠNG THỦ MỆNH GIA CÁT DIỆU PHÚ QUÝ TÂM TỬ\nCung Mệnh an tại Thìn, Tuất có Cơ, Lương tọa thủ đồng cung gặp Khoa, Quyền,\nLộc hội hợp tấ"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.LIEM_TRINH.TIEN_BAC.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Liêm Trinh"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Liêm Trinh",
+          "in": [
+            "Hãm"
+          ]
+        },
+        {
+          "op": "khong",
+          "atom": {
+            "op": "nhom",
+            "group": "cát tinh",
+            "kind": "gap"
+          }
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Tất mang nghiệp nghèo cố định, cơ hàn.",
+    "luat": [
+      15306,
+      15307
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 15306,
+        "claim_text": "Tất mang nghiệp nghèo cố định, cơ hàn.",
+        "exact_quote": "- Thân Mệnh an Tỵ Hợi cung, ngộ Liêm-trinh là hãm địa, tam phương\nvà tiền hậu đều không có cát tinh cũng chiếu hoặc giáp, tất thị mang nghiệ"
+      },
+      {
+        "rule_id": 15307,
+        "claim_text": "Tất mang nghiệp nghèo cố định, cơ hàn.",
+        "exact_quote": "- Thân Mệnh an Tỵ Hợi cung, ngộ Liêm-trinh là hãm địa, tam phương\nvà tiền hậu đều không có cát tinh cũng chiếu hoặc giáp, tất thị mang nghiệ"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG_THIEN_MA.TINH_CACH.06",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Lương",
+            "Thiên Mã"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh ở Tỵ có Thiên Lương tọa thủ gặp Thiên Mã là cách dâm tiện, đa tình.",
+    "luat": [
+      13023,
+      13343
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 13023,
+        "claim_text": "Nữ mệnh ở cung Tỵ có Thiên Lương đi cùng Thiên Mã thì số dâm tiện, tính hay đổi thay phiêu linh.",
+        "exact_quote": "*Thiên Lương ngộMã nữ Mệnh tiện nhi dâm. (Mệnh\nTy Hợi, Thiên Lương đứng cùng Thiên Mã số đản bà dâm\ntiện)."
+      },
+      {
+        "rule_id": 13343,
+        "claim_text": "Nữ mệnh ở Tỵ có Thiên Lương tọa thủ gặp Thiên Mã là cách dâm tiện, đa tình.",
+        "exact_quote": "dâm. (Số nữ Mệnh ở Ty Hợi sao Thiên Lương thủ mà gặp\n\nThiên Mã thì dâm tiện.)"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_MA_DAO_HOA.TINH_CAM.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Mã",
+            "Đào Hoa"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có Thiên Mã và Đào Hoa thì duyên nợ tự nảy sinh, tự kết giao ái tình không cần mai mối.",
+    "luat": [
+      982,
+      23105
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 982,
+        "claim_text": "Nữ mệnh có Thiên Mã hội Đào Hoa tình duyên do đôi bên tự tìm đến nhau tư sinh ái ân kết giao, không cần mai mối.",
+        "exact_quote": "Mã Đào duyên nợ tư sinh\nKhông cần mối lái, ái tình kết giao."
+      },
+      {
+        "rule_id": 23105,
+        "claim_text": "Nữ mệnh có Thiên Mã và Đào Hoa thì duyên nợ tự nảy sinh, tự kết giao ái tình không cần mai mối.",
+        "exact_quote": "Mã Đào duyên nợ tự sinh\nKhông cần mối lái ái tình kết giao."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TIEU_HAO.CONG_VIEC.04",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tiểu Hao"
+          ]
+        },
+        {
+          "op": "chi_nam",
+          "in": [
+            "Dần",
+            "Thân"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Tiểu Hao",
+          "in": [
+            "Đắc"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân] Là người chơi bời, thích ngao du nhưng sau này hiển đạt, hưởng giàu sang trọn đời.",
+    "luat": [
+      8524,
+      8525
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 8524,
+        "claim_text": "Là người chơi bời, thích ngao du nhưng sau này hiển đạt, hưởng giàu sang trọn đời.",
+        "exact_quote": "Hao Đắc địa ứng hợp với tuổi Dản, Thân. Vậy cho nên\ntuổi Dần, Thân mà cụng Mệnh có Hao Đắc địa tọa thủ, là người\nchơi bời, thích ngao du nay"
+      },
+      {
+        "rule_id": 8525,
+        "claim_text": "Là người chơi bời, thích ngao du nhưng sau này hiển đạt, hưởng giàu sang trọn đời.",
+        "exact_quote": "Hao Đắc địa ứng hợp với tuổi Dản, Thân. Vậy cho nên\ntuổi Dần, Thân mà cụng Mệnh có Hao Đắc địa tọa thủ, là người\nchơi bời, thích ngao du nay"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.PHUONG_CAC_LONG_TRI.TAI_NANG.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phượng Các",
+            "Long Trì"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Mão",
+            "Dậu"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Phượng Các",
+          "in": [
+            "Vượng"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Long Trì",
+          "in": [
+            "Vượng"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Mão, Dậu] Phượng Các và Long Trì đóng ở cung Mão ở thế vượng thì thi cử đỗ đầu bảng vàng.",
+    "luat": [
+      20743,
+      20744
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 20743,
+        "claim_text": "Phượng Các và Long Trì đóng ở cung Mão ở thế vượng thì thi cử đỗ đầu bảng vàng.",
+        "exact_quote": "d) Phượng Long Mão Dậu đôi miền\nVượng thì kim bảng ghi tên hàng đầu"
+      },
+      {
+        "rule_id": 20744,
+        "claim_text": "Phượng Các và Long Trì đóng ở cung Dậu ở thế vượng thì thi cử đỗ đầu bảng vàng.",
+        "exact_quote": "d) Phượng Long Mão Dậu đôi miền\nVượng thì kim bảng ghi tên hàng đầu"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_DONG.SUC_KHOE.04",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Đồng"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Địa Không",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Kình Dương",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Thiên Đồng thủ Mệnh tại cung Tỵ gặp Địa Không và Kình Dương chủ về tàn tật, tính tình cô độc không hòa hợp với ai.",
+    "luat": [
+      13814,
+      13815
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 13814,
+        "claim_text": "Thiên Đồng thủ Mệnh tại cung Tỵ gặp Địa Không và Kình Dương chủ về tàn tật, tính tình cô độc không hòa hợp với ai.",
+        "exact_quote": "− Sao Thiên-đồng thủ Mệnh tại cung Tỵ, Hợi, phùng Địa-Không Kình-dương là người\ntàn tật, không ưa một ai, chỉ sống cô độc."
+      },
+      {
+        "rule_id": 13815,
+        "claim_text": "Thiên Đồng thủ Mệnh tại cung Hợi gặp Địa Không và Kình Dương chủ về tàn tật, tính tình cô độc không hòa hợp với ai.",
+        "exact_quote": "− Sao Thiên-đồng thủ Mệnh tại cung Tỵ, Hợi, phùng Địa-Không Kình-dương là người\ntàn tật, không ưa một ai, chỉ sống cô độc."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG.TINH_CACH.02",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Thái Dương",
+          "in": [
+            "Hãm"
+          ]
+        },
+        {
+          "op": "triet"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "Triệt án ngữ giúp Thái Dương hãm địa trở nên sáng sủa tốt đẹp.",
+    "luat": [
+      7858,
+      24308
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 7858,
+        "claim_text": "Trở nên sáng sủa tốt đẹp, hưởng giàu sang, khỏe mạnh và sống lâu dù phải ly tổ sớm.",
+        "exact_quote": "- Nhật Hãm địa gặp Tuần, Triệt án ngữ, lại thành sáng sủa tốt đẹp, tuy phải sớm ly\ntổ, nhưng được hưởng giàu sang khỏe mạnh và sống lâu."
+      },
+      {
+        "rule_id": 24308,
+        "claim_text": "Triệt án ngữ giúp Thái Dương hãm địa trở nên sáng sủa tốt đẹp.",
+        "exact_quote": "cung Mệnh có Thái Âm hay Thái Dương, Hãm Địa tọa thủ rất cần tuần, Triệt án\nngữ hay Thiên, Địa Không hội hợp để trở nên sáng sửa tốt đẹp nếu"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG_THAI_AM.TINH_CACH.12",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương",
+            "Thái Âm"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Sửu",
+            "Mùi"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Sửu, Mùi] Mệnh tại Sửu có Nhật, Nguyệt đồng cung nên bị giảm mất ánh sáng do Âm Dương hỗn hợp.",
+    "luat": [
+      24090,
+      24091
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 24090,
+        "claim_text": "Mệnh tại Sửu có Nhật, Nguyệt đồng cung nên bị giảm mất ánh sáng do Âm Dương hỗn hợp.",
+        "exact_quote": "18. NHẬT NGUYỆT SỬU MÙI ÂM DƯƠNG HỖN HỢP TỰ GIẢM QUANG HUY\nKỴ PHÙNG KIẾP TRIỆT NHƯỢC LAI VĂN DIỆU DIỆC KIẾN QUÝ ÂN,\nKHÔNG LINH THAI TỌA KHÔI"
+      },
+      {
+        "rule_id": 24091,
+        "claim_text": "Mệnh tại Mùi có Nhật, Nguyệt đồng cung nên bị giảm mất ánh sáng do Âm Dương hỗn hợp.",
+        "exact_quote": "18. NHẬT NGUYỆT SỬU MÙI ÂM DƯƠNG HỖN HỢP TỰ GIẢM QUANG HUY\nKỴ PHÙNG KIẾP TRIỆT NHƯỢC LAI VĂN DIỆU DIỆC KIẾN QUÝ ÂN,\nKHÔNG LINH THAI TỌA KHÔI"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_TUONG.CONG_VIEC.09",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Tướng"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Thiên Tướng thủ Mệnh tại cung Thìn làm cung Quan Lộc vượng khí, công danh hanh thông.",
+    "luat": [
+      17708,
+      19638,
+      17709,
+      19639
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 17708,
+        "claim_text": "Thiên Tướng thủ Mệnh tại cung Thìn làm cung Quan Lộc vượng khí, công danh hanh thông.",
+        "exact_quote": "Cung Thìn Tuất, Mệnh an Tướng thủ\nQuan-Lộc cung vượng khí công danh"
+      },
+      {
+        "rule_id": 19638,
+        "claim_text": "Mệnh an tại cung Thìn có Thiên Tướng thủ thì cung Quan Lộc vượng khí, công danh phát đạt.",
+        "exact_quote": "Cung Thìn Tuất, mệnh an tướng thủ\nQuan Lộc cung vượng khí công danh"
+      },
+      {
+        "rule_id": 17709,
+        "claim_text": "Thiên Tướng thủ Mệnh tại cung Tuất làm cung Quan Lộc vượng khí, công danh hanh thông.",
+        "exact_quote": "Cung Thìn Tuất, Mệnh an Tướng thủ\nQuan-Lộc cung vượng khí công danh"
+      },
+      {
+        "rule_id": 19639,
+        "claim_text": "Mệnh an tại cung Tuất có Thiên Tướng thủ thì cung Quan Lộc vượng khí, công danh phát đạt.",
+        "exact_quote": "Cung Thìn Tuất, mệnh an tướng thủ\nQuan Lộc cung vượng khí công danh"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.LIEM_TRINH.TINH_CAM.25",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Liêm Trinh"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân] Đàn bà Mệnh tại Dần có Liêm Trinh tọa thủ tất phải khóc chồng.",
+    "luat": [
+      23402,
+      23403
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 23402,
+        "claim_text": "Đàn bà Mệnh tại Dần có Liêm Trinh tọa thủ tất phải khóc chồng.",
+        "exact_quote": "12. LIÊM TẠI CẤN KHÔN NỮ MỆNH TRÍCH LỆ THƯƠNG PHU, NHƯỢC LẠI\nCÔ QUẢ KHÔNG MÔN TIỀM ẨN, NAM NHÂN TẤT ĐA TRUÂN TẠI ÁCH Ư\nLƯƠNG THÊ\nCung Mệnh a"
+      },
+      {
+        "rule_id": 23403,
+        "claim_text": "Đàn bà Mệnh tại Thân có Liêm Trinh tọa thủ tất phải khóc chồng.",
+        "exact_quote": "12. LIÊM TẠI CẤN KHÔN NỮ MỆNH TRÍCH LỆ THƯƠNG PHU, NHƯỢC LẠI\nCÔ QUẢ KHÔNG MÔN TIỀM ẨN, NAM NHÂN TẤT ĐA TRUÂN TẠI ÁCH Ư\nLƯƠNG THÊ\nCung Mệnh a"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CU_MON_THAI_DUONG.TINH_CACH.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn",
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân] Cần đề phòng bệnh tật khi vào hạn xấu.",
+    "luat": [
+      9767,
+      9768
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 9767,
+        "claim_text": "Cần đề phòng bệnh tật khi vào hạn xấu.",
+        "exact_quote": "Mệnh an tại Dần, Thân, có Cự, Nhật tọa thủ đồng cung -\nHạn gặp Kiếp (Sát) Hình, Kiếp, Ky hội hợp phải để phòng bệnh tim\nphổi"
+      },
+      {
+        "rule_id": 9768,
+        "claim_text": "Cần đề phòng bệnh tật khi vào hạn xấu.",
+        "exact_quote": "Mệnh an tại Dần, Thân, có Cự, Nhật tọa thủ đồng cung -\nHạn gặp Kiếp (Sát) Hình, Kiếp, Ky hội hợp phải để phòng bệnh tim\nphổi"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TRANG_SINH.NGOAI_HINH.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "ngoai_hinh",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tràng Sinh"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Tràng Sinh tượng trưng cho sự phong phú dồi dào, người có Tràng Sinh ở Mệnh thường có tầm vóc mập mạp, sức khỏe tốt, tư chất thể lực dẻo dai và có triển vọng sống lâu.",
+    "luat": [
+      3863,
+      5313
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 3863,
+        "claim_text": "Sao Tràng Sinh thủ Mệnh cũng như Đế Vượng biểu hiện cho tầm vóc đẫy đà mập mạp, sức khỏe thể chất dồi dào tráng kiện, tư chất cơ thể tốt và có triển vọng sống trường thọ lâu dài.",
+        "exact_quote": "Tràng Sinh cũng như Đế Vượng chỉ sự phong phú, người có tầm vóc, mập mạp, có sức khỏe tốt, có\ntư chất cơ thể tốt, có triển vọng sống lâu."
+      },
+      {
+        "rule_id": 5313,
+        "claim_text": "Tràng Sinh tượng trưng cho sự phong phú dồi dào, người có Tràng Sinh ở Mệnh thường có tầm vóc mập mạp, sức khỏe tốt, tư chất thể lực dẻo dai và có triển vọng sống lâu.",
+        "exact_quote": "1. Ý nghĩa tướng mạo:\nTràng Sinh cũng như Đế Vượng chỉ sự phong phú nên người có tầm vóc, mập mạp, có sức khỏe\ntốt, có tư chất cơ thể tốt, c"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.LOC_TON_THIEN_MA.TAI_NANG.02",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Lộc Tồn",
+            "Thiên Mã"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân",
+            "Tỵ",
+            "Hợi"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "An Mệnh tại bốn cung Dần, Thân, Tỵ, Hợi có Lộc Tồn và Thiên Mã tọa thủ là số dễ đỗ đạt khoa bảng.",
+    "luat": [
+      22139,
+      24557
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 22139,
+        "claim_text": "An Mệnh tại bốn cung Dần, Thân, Tỵ, Hợi có Lộc Tồn và Thiên Mã tọa thủ là số dễ đỗ đạt khoa bảng.",
+        "exact_quote": "28. Thiên Lộc Thiên Mã kinh nhân giáp đệ.\n(An mệnh tại Dần Thân Tị Hợi có Lộc Tồn, Thiên Mã tọa thủ là số dễ đỗ đạt nếu gặp nhiều\nsát tinh t"
+      },
+      {
+        "rule_id": 24557,
+        "claim_text": "Cung Mệnh tại Dần, Thân, Tỵ, Hợi có Lộc Tồn, Thiên Mã đồng cung là người đỗ đạt khoa bảng, văn chương lỗi lạc đanh thép.",
+        "exact_quote": "Cung Mệnh an tại Dần, Thân, Tỵ, Hợi có Lộc Tồn tọa thủ Thiên Mã đồng cung là\nngười khoa bảng văn chương lỗi lạc đanh thép."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TANG_MON_BACH_HO.TAI_NANG.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tang Môn",
+            "Bạch Hổ"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Thân",
+            "Mão",
+            "Dậu"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nam"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Thân, Mão, Dậu] Đàn ông có Mệnh tại Thìn tọa Tang Môn, Bạch Hổ là người học rộng tài cao, thích hoạt động chính trị, xét đoán và lý luận sắc bén.",
+    "luat": [
+      24813,
+      24814,
+      24815,
+      24816
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 24813,
+        "claim_text": "Đàn ông có Mệnh tại Thìn tọa Tang Môn, Bạch Hổ là người học rộng tài cao, thích hoạt động chính trị, xét đoán và lý luận sắc bén.",
+        "exact_quote": "Đàn ông cung Mệnh an tại Thìn, Thân, Mão, Dậu có Tang, Hổ tọa thủ là người học\nrộng tài cao thích hoạt động chính trị có tài xét đoán và lý "
+      },
+      {
+        "rule_id": 24814,
+        "claim_text": "Đàn ông có Mệnh tại Thân tọa Tang Môn, Bạch Hổ là người học rộng tài cao, thích hoạt động chính trị, xét đoán và lý luận sắc bén.",
+        "exact_quote": "Đàn ông cung Mệnh an tại Thìn, Thân, Mão, Dậu có Tang, Hổ tọa thủ là người học\nrộng tài cao thích hoạt động chính trị có tài xét đoán và lý "
+      },
+      {
+        "rule_id": 24815,
+        "claim_text": "Đàn ông có Mệnh tại Mão tọa Tang Môn, Bạch Hổ là người học rộng tài cao, thích hoạt động chính trị, xét đoán và lý luận sắc bén.",
+        "exact_quote": "Đàn ông cung Mệnh an tại Thìn, Thân, Mão, Dậu có Tang, Hổ tọa thủ là người học\nrộng tài cao thích hoạt động chính trị có tài xét đoán và lý "
+      },
+      {
+        "rule_id": 24816,
+        "claim_text": "Đàn ông có Mệnh tại Dậu tọa Tang Môn, Bạch Hổ là người học rộng tài cao, thích hoạt động chính trị, xét đoán và lý luận sắc bén.",
+        "exact_quote": "Đàn ông cung Mệnh an tại Thìn, Thân, Mão, Dậu có Tang, Hổ tọa thủ là người học\nrộng tài cao thích hoạt động chính trị có tài xét đoán và lý "
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.PHA_QUAN.TINH_CACH.38",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Kình Dương",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Đà La",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hỏa Tinh",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Linh Tinh",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Cung Mệnh tại Thìn có Phá Quân tọa thủ gặp Kình, Đà, Hỏa, Linh hội hợp tất là kẻ gian phi, trộm cắp.",
+    "luat": [
+      23312,
+      23313
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 23312,
+        "claim_text": "Cung Mệnh tại Thìn có Phá Quân tọa thủ gặp Kình, Đà, Hỏa, Linh hội hợp tất là kẻ gian phi, trộm cắp.",
+        "exact_quote": "18. PHÁ QUÂN NGỘ HỎA LINH ĐÀ NHẬN\nLÂM TUẤT THÌN NẾT HẲN GIAN PHI\nCung Mệnh an tại Thìn, Tuất có Phá Quân toạ thủ gặp Kinh, Đà, Hoả, Linh, hộ"
+      },
+      {
+        "rule_id": 23313,
+        "claim_text": "Cung Mệnh tại Tuất có Phá Quân tọa thủ gặp Kình, Đà, Hỏa, Linh hội hợp tất là kẻ gian phi, trộm cắp.",
+        "exact_quote": "18. PHÁ QUÂN NGỘ HỎA LINH ĐÀ NHẬN\nLÂM TUẤT THÌN NẾT HẲN GIAN PHI\nCung Mệnh an tại Thìn, Tuất có Phá Quân toạ thủ gặp Kinh, Đà, Hoả, Linh, hộ"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAN_CU.TINH_CACH.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "than_cu",
+          "is": "Mệnh"
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "vo_chinh_dieu"
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Mã",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Hình",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Linh Tinh",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Địa Kiếp",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ, Hợi] Cách cục rất xấu xa mờ ám; nếu giàu sang thì yểu mệnh, còn nghèo hèn thì lại sống thọ.",
+    "luat": [
+      25258,
+      25259,
+      25260
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 7.0,
+    "_samples": [
+      {
+        "rule_id": 25258,
+        "claim_text": "Cách cục rất xấu xa mờ ám; nếu giàu sang thì yểu mệnh, còn nghèo hèn thì lại sống thọ.",
+        "exact_quote": "Cung Mệnh, Thân đồng cung an tại Tý, ngọ hoặc Hợi vô chính diệu rất sợ gặp\nMã, Bình, Linh, Kiếp hội hợp ví như hoa vừa nở đã bị mưa vùi gió "
+      },
+      {
+        "rule_id": 25259,
+        "claim_text": "Cách cục rất xấu xa mờ ám; nếu giàu sang thì yểu mệnh, còn nghèo hèn thì lại sống thọ.",
+        "exact_quote": "Cung Mệnh, Thân đồng cung an tại Tý, ngọ hoặc Hợi vô chính diệu rất sợ gặp\nMã, Bình, Linh, Kiếp hội hợp ví như hoa vừa nở đã bị mưa vùi gió "
+      },
+      {
+        "rule_id": 25260,
+        "claim_text": "Cách cục rất xấu xa mờ ám; nếu giàu sang thì yểu mệnh, còn nghèo hèn thì lại sống thọ.",
+        "exact_quote": "Cung Mệnh, Thân đồng cung an tại Tý, ngọ hoặc Hợi vô chính diệu rất sợ gặp\nMã, Bình, Linh, Kiếp hội hợp ví như hoa vừa nở đã bị mưa vùi gió "
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG.CONG_VIEC.15",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "can_nam",
+          "in": [
+            "Quý"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Mệnh đóng cung Ngọ có Thái Dương tọa thủ và sinh tuổi Quý tất làm quan lớn, phong quang, bổng lộc dồi dào.",
+    "luat": [
+      21872
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 21872,
+        "claim_text": "Mệnh đóng cung Ngọ có Thái Dương tọa thủ và sinh tuổi Quý tất làm quan lớn, phong quang, bổng lộc dồi dào.",
+        "exact_quote": "Mệnh tại Ngọ cung\nNgọ cung Tử Vi Thái Dương đồng\nThiên Cơ, Phá Sát Hỉ tương phùng\nGiáp Đinh Kỷ Quí nhân sinh phúc\nNhất thế phong quang bổng "
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG.SUC_KHOE.04",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "nhom",
+          "group": "sát tinh",
+          "kind": "gap"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Thiên Lương thủ Mệnh gặp nhiều sát tinh, Hóa Kỵ thì thể trạng yếu đuối, đau ốm kinh niên, sống kéo dài nhờ thuốc thang.",
+    "luat": [
+      13015
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 13015,
+        "claim_text": "Thiên Lương thủ Mệnh gặp nhiều sát tinh, Hóa Kỵ thì thể trạng yếu đuối, đau ốm kinh niên, sống kéo dài nhờ thuốc thang.",
+        "exact_quote": "Thiên Lương\nthủ Mệnh gặp nhiều sát kị tình thì sức khỏc suy yêu, nhờ\nthuốc thang kéo dài sự sống."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.VAN_XUONG_VAN_KHUC.TINH_CACH.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Văn Xương",
+            "Văn Khúc",
+            "Thiên Tài"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Mệnh có đủ bộ Văn Xương, Văn Khúc lại có Thiên Tài thủ Mệnh thì trí tuệ vượt trội hơn thiên hạ.",
+    "luat": [
+      13140
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 13140,
+        "claim_text": "Cung Mệnh có đủ bộ Văn Xương, Văn Khúc lại có Thiên Tài thủ Mệnh thì trí tuệ vượt trội hơn thiên hạ.",
+        "exact_quote": "Nếu có đủ cả Văn Xương Văn Khúc vào Mệnh cung\nmà sao Thiên Tài thủ mệnh tắt trí tuệ vượt thiên hạ,"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.CU_MON.TINH_CACH.13",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh không nên gặp sao Cự Môn vì dễ bị hình khắc tai hại.",
+    "luat": [
+      23078
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 23078,
+        "claim_text": "Nữ mệnh không nên gặp sao Cự Môn vì dễ bị hình khắc tai hại.",
+        "exact_quote": "Hỏa Linh Dương Đà cặp Cự Môn\nThiên Không Địa Kiếp hựu tương làm\nTham Lang Thất Sát Liêm Trinh tú\nVũ Khúc gia lâm khắc hại xâm.\n(Nữ mệnh khôn"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_HINH_TU_VI.TINH_CACH.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Hình",
+            "Tử Vi",
+            "Thiên Phủ"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "Là người phụ nữ chính chuyên, đứng đắn.",
+    "luat": [
+      25270
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 25270,
+        "claim_text": "Là người phụ nữ chính chuyên, đứng đắn.",
+        "exact_quote": "Nữ số cung Mệnh cóThiên Hình gặp Thiên Qui toạ thủ hay Tử Vi, Thiên Phủ đồng\ncung là người chính chuyên đứng đắn."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_KHONG.CONG_VIEC.03",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Không"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Sao Thiên Không thủ cung Mệnh là số xuất gia đi tu.",
+    "luat": [
+      20719
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 20719,
+        "claim_text": "Sao Thiên Không thủ cung Mệnh là số xuất gia đi tu.",
+        "exact_quote": "Sao Thiên Không thủ Mệnh là số xuất gia (đi tu)"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAI_AM_THIEN_LUONG.NGOAI_HINH.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "ngoai_hinh",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Âm",
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có Thái Âm hội Thiên Lương thì có dung nhan đẹp đẽ, nếu Thái Âm đắc địa thì vẻ mặt càng thêm phúc hậu.",
+    "luat": [
+      12811
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 12811,
+        "claim_text": "Nữ mệnh có Thái Âm hội Thiên Lương thì có dung nhan đẹp đẽ, nếu Thái Âm đắc địa thì vẻ mặt càng thêm phúc hậu.",
+        "exact_quote": "*Nữ mệnh dung nhan mỹ tú, ái ngộ Nguyệt Lương.\n(Người đàn bà có nhan sắc là bởi Thái Âm, Thiên Lương, vẻ\nnhan sắc thì Thái Âm hãm hay đắc đị"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.DIA_KHONG.PHUC_DUC.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Địa Không"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Đào Hoa",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hồng Loan",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Khó giữ toàn danh tiết, thường là hạng hồng nhan bạc mệnh.",
+    "luat": [
+      8444
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 8444,
+        "claim_text": "Khó giữ toàn danh tiết, thường là hạng hồng nhan bạc mệnh.",
+        "exact_quote": "Kiếp, Không, dù Đắc địa hay Hãm địa, hội hợp với Đào,\nHồng, tất khó giữ được toàn danh tiết và thường là hạng hồng\nnhan bạc mệnh."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_LUONG.CONG_VIEC.09",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "can_nam",
+          "in": [
+            "Kỷ"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Người tuổi Kỷ có Thiên Lương ở Mệnh tại Ngọ nắm quyền cao sang bậc nhất triều đình.",
+    "luat": [
+      17725
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 17725,
+        "claim_text": "Người tuổi Kỷ có Thiên Lương ở Mệnh tại Ngọ nắm quyền cao sang bậc nhất triều đình.",
+        "exact_quote": "Mệnh cung: “Ngọ thượng Thiên-lương”\nTuổi Đinh, Kỷ, Quý quyền sang nhất triều"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.KINH_DUONG.PHUC_DUC.05",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Kình Dương"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Kình Dương",
+          "in": [
+            "Miếu"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Cung Mệnh có Kình Dương miếu địa thì phải ngoài 50 tuổi mới được hưởng phúc.",
+    "luat": [
+      24629
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 24629,
+        "claim_text": "Cung Mệnh có Kình Dương miếu địa thì phải ngoài 50 tuổi mới được hưởng phúc.",
+        "exact_quote": "Cung Mệnh có Kình, Đà, Miếu, Vượng thì ngoài 50 mới gọi là được hưởng phúc."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TA_PHU_HUU_BAT.PHUC_DUC.05",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tả Phù",
+            "Hữu Bật"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Mệnh có Tả Phù, Hữu Bật tọa thủ là người sung sướng, không phải lo lắng.",
+    "luat": [
+      25098
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 25098,
+        "claim_text": "Cung Mệnh có Tả Phù, Hữu Bật tọa thủ là người sung sướng, không phải lo lắng.",
+        "exact_quote": "Cung Mệnh, Thân có Tả, Hữu tọa thủ là người sung sướng không phải lo lắng."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.QUAN_PHU.BAN_BE.02",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Quan Phù"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Phải đề phòng bị người khác phản bội.",
+    "luat": [
+      25456
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 25456,
+        "claim_text": "Phải đề phòng bị người khác phản bội.",
+        "exact_quote": "Cung Mệnh có Quan Phù tọa thủ thì phải đề phòng người phản mình."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAI_DUONG.TIEN_BAC.25",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Ngọ"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Được hưởng giàu sang trọn đời (cách Nhật lệ trung thiên).",
+    "luat": [
+      7866
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 7866,
+        "claim_text": "Được hưởng giàu sang trọn đời (cách Nhật lệ trung thiên).",
+        "exact_quote": "Cung Mệnh an tại Ngọ, có Nhật tọa thủ nên rất sáng sủa tốt đẹp, Nhật ở đây ví như\nmặt trời rực rỡ trên từng cao. Tuổi Canh, Tân, Đinh, Kỷ có"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAI_AM.NGOAI_HINH.16",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "ngoai_hinh",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Âm"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Hình",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hỏa Tinh",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Dáng người gầy gò, ốm yếu, mình hạc sương mai.",
+    "luat": [
+      24269
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 24269,
+        "claim_text": "Dáng người gầy gò, ốm yếu, mình hạc sương mai.",
+        "exact_quote": "71. NHẬT NGUYỆT NHI PHÙNG HÌNH HỎA, THÂN THIỂU HẠC HÌNH\ncung Mệnh có Nhật hay Nguyệt tọa thủ gặp Hình Hỏa hội hợp tất dáng người gầy\ngò, ốm "
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.VAN_XUONG_THIEN_CO.TAI_NANG.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Văn Xương",
+            "Thiên Cơ"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Văn Xương",
+          "in": [
+            "Đắc"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Lộc",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Là người xinh đẹp và khéo léo.",
+    "luat": [
+      8303
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 8303,
+        "claim_text": "Là người xinh đẹp và khéo léo.",
+        "exact_quote": "Cung Mệnh có Xương, Khúc Đắc địa tọa thủ, gặp Cô, Lộc hội\nhợp là người xinh đẹp và khéo léo."
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.GAP_HOA.TIEN_BAC.05",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "gap_hoa",
+          "type": "Quyền",
+          "kind": "toa"
+        },
+        {
+          "op": "chieu",
+          "star": "Hóa Lộc",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Chắc chắn được hưởng phú quý song toàn.",
+    "luat": [
+      8495
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 8495,
+        "claim_text": "Chắc chắn được hưởng phú quý song toàn.",
+        "exact_quote": "Cung Mệnh có Quyền tọa thủ, gặp Lộc chiếu hay có không\ntọa thủ gặp Quyền chiếu, hay có Quyền, Lộc tọa thủ đồng cung,\nchắc chắn là được hưởng"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_CO_VU_KHUC.TAI_NANG.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tai_nang",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ",
+            "Vũ Khúc",
+            "Hồng Loan"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có Cơ Vũ Hồng hội tụ là người phụ nữ cực kỳ khéo léo, tinh thông và tài hoa về nữ công gia chánh.",
+    "luat": [
+      4338
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 4338,
+        "claim_text": "Nữ mệnh có Cơ Vũ Hồng hội tụ là người phụ nữ cực kỳ khéo léo, tinh thông và tài hoa về nữ công gia chánh.",
+        "exact_quote": "- Cơ Vũ Hồng (nữ mệnh): có tài năng về nữ công, gia chánh"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.TU_VI_THIEN_PHU.CONG_VIEC.07",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử Vi",
+            "Thiên Phủ",
+            "Hữu Bật"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "Hữu Bật thuộc võ nên không nên đồng cung với Tử Phủ, nếu ở chung sẽ thành loạn tướng làm vị Nguyên Thủ mất hết oai lực.",
+    "luat": [
+      16464
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 16464,
+        "claim_text": "Hữu Bật thuộc võ nên không nên đồng cung với Tử Phủ, nếu ở chung sẽ thành loạn tướng làm vị Nguyên Thủ mất hết oai lực.",
+        "exact_quote": "không nên Tử-Phủ cư đồng cung\nvới Hữu-Bật, vì Hữu-bật thuộc võ, nếu ở đồng cung sẽ là loạn-tướng, hay vị Nguyên Thủ\nsẽ bị mất hết oai lực,"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THAI_AM.TINH_CACH.20",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Âm"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Thái Âm",
+          "in": [
+            "Hãm"
+          ]
+        },
+        {
+          "op": "tuan"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "Tuần án ngữ giúp Thái Âm hãm địa trở nên sáng sủa tốt đẹp.",
+    "luat": [
+      24303
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 24303,
+        "claim_text": "Tuần án ngữ giúp Thái Âm hãm địa trở nên sáng sủa tốt đẹp.",
+        "exact_quote": "cung Mệnh có Thái Âm hay Thái Dương, Hãm Địa tọa thủ rất cần tuần, Triệt án\nngữ hay Thiên, Địa Không hội hợp để trở nên sáng sửa tốt đẹp nếu"
+      }
+    ]
+  },
+  {
+    "id": "TV.MENH.THIEN_MA_THIEN_LUONG.TINH_CACH.01",
+    "mon": "tu_vi",
+    "cung": "Mệnh",
+    "chu_de": "tinh_cach",
+    "dieu_kien": {
+      "palace": "Mệnh",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Mã",
+            "Thiên Lương"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Mệnh có Thiên Mã và Thiên Lương chủ người ham mê ăn chơi không biết chán.",
+    "luat": [
+      21425
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 21425,
+        "claim_text": "Cung Mệnh có Thiên Mã và Thiên Lương chủ người ham mê ăn chơi không biết chán.",
+        "exact_quote": "107. Mệnh ngộ Mã Lương túng du vô yếm.\n(Mệnh có Thiên Mã Thiên Lương ăn chơi không biết chán)."
+      }
+    ]
+  }
+]

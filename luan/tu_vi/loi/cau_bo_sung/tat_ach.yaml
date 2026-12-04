@@ -1,0 +1,1922 @@
+# Thư viện câu bổ sung cung Tật Ách (WP6, Nam phái)
+muc_loi:
+  - id: "TV.TAT_ACH.TRIET.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18518, 22607]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù có gặp phải bất ổn sức khỏe hay sự cố bất ngờ, bạn đều có khả năng vượt qua ổn thỏa."
+      - "Những rủi ro về thể chất hoặc cơn đau yếu đến với bạn thường không kéo dài và dễ qua khỏi."
+  - id: "TV.TAT_ACH.NHOM.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25856]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi nhiều điều bất ổn cùng dồn lại, thể lực bạn dễ suy giảm và tăng nguy cơ va chạm, chấn thương."
+      - "Sự chồng chéo của nhiều tác động xấu khiến cơ thể dễ đau ốm và hay gặp rủi ro khi đi lại."
+  - id: "TV.TAT_ACH.CHIEU.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18528, 22614]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thị lực của bạn khá nhạy cảm, dễ gặp tình trạng mắt kém tinh anh hoặc suy giảm sức nhìn."
+      - "Bạn cần giữ gìn đôi mắt cẩn thận vì bộ phận này rất dễ đau nhức hoặc có tật."
+  - id: "TV.TAT_ACH.TRIET.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9327]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ có lớp che chắn vững vàng, bạn giữ được thể trạng khỏe khoắn suốt đời và ít phải bận tâm chuyện đau ốm."
+      - "Sức khỏe của bạn duy trì được sự ổn định lâu dài, hiếm khi gặp phải bệnh tật đáng lo ngại."
+  - id: "TV.TAT_ACH.TRIET.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [12098]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc giữ nếp sống thiện lành và giàu lòng nhân ái sẽ giúp bạn làm dịu bớt cường độ các cơn đau yếu."
+      - "Bạn có thể giảm nhẹ đáng kể mức độ rủi ro về sức khỏe thông qua lối sống tử tế, hướng thiện hằng ngày."
+  - id: "TV.TAT_ACH.TRIET.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24264]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Vùng mắt và thị lực của bạn khá nhạy cảm, dễ mỏi hoặc nhìn kém hơn trong điều kiện ánh sáng yếu."
+      - "Bạn nên chú ý bảo vệ mắt và hạn chế nhìn lâu trong bóng tối để tránh suy giảm thị lực lúc thiếu sáng."
+  - id: "TV.TAT_ACH.THIEN_SU.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [11466]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn cần chủ động phòng ngừa rủi ro sức khỏe và giữ gìn thể trạng cẩn thận vào những chặng tuổi bước ngoặt lớn."
+      - "Qua từng giai đoạn tuổi tác quan trọng, việc thăm khám sớm và sống điều độ sẽ giúp bạn tránh được nhiều biến cố sức khỏe."
+  - id: "TV.TAT_ACH.THIEN_DONG.SUC_KHOE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18430]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi có yếu tố nâng đỡ đi kèm, sức khỏe của bạn giữ ở mức bình thường, chỉ thỉnh thoảng nhiễm nóng lạnh."
+      - "Thể trạng bạn nhìn chung ổn định nhờ có trợ giúp tốt, nhưng vẫn cần lưu ý chứng rối loạn khí huyết hay cảm mạo."
+  - id: "TV.TAT_ACH.GAP_HOA.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9315]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có khả năng phục hồi rất tốt, lúc đau yếu dễ gặp thầy thuốc giỏi và khi gặp nạn luôn có người giúp đỡ."
+      - "Mức độ nguy hiểm của các sự cố sức khỏe được giảm nhẹ rõ rệt nhờ bạn thường gặp đúng thầy đúng lúc cần thiết."
+  - id: "TV.TAT_ACH.GAP_HOA.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18469]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn hiếm khi gặp phải biến cố lớn về thể chất, và nếu có vướng vào cũng nhanh chóng được hỗ trợ vượt qua."
+      - "Rủi ro sức khỏe ít khi tìm đến bạn, còn lúc bất ngờ gặp chuyện lại luôn có người kịp thời gỡ giúp."
+  - id: "TV.TAT_ACH.GAP_HOA.SUC_KHOE.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [14532]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự che chở tự nhiên chỉ giúp giảm nhẹ phần nào chứ không thể gạt bỏ hết mọi bất ổn sức khỏe."
+      - "Bạn vẫn cần giữ thói quen chăm sóc cơ thể đều đặn vì sức đề kháng không tự xóa hết được bệnh tật."
+  - id: "TV.TAT_ACH.VAN_KHUC.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18460, 22593]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhờ gặp may mắn và được nhiều người giúp đỡ, sức khỏe của bạn ổn định và ít gặp tai nạn."
+      - "Khi có người hỗ trợ đúng lúc, bạn giữ được sự bình an và ít gặp tai nạn suốt đời."
+  - id: "TV.TAT_ACH.TUAN.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18519, 22608]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Mỗi khi sức khỏe gặp biến cố hay đau ốm, bạn đều có khả năng vượt qua một cách an toàn."
+      - "Các đợt bệnh tật hay sự cố thể chất khó kéo dài lâu vì mọi chuyện rồi sẽ sớm êm xuôi."
+  - id: "TV.TAT_ACH.CHIEU.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [12101]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nâng đỡ từ những yếu tố thiện lành giúp các rủi ro sức khỏe của bạn được xoa dịu như đã sắp sẵn."
+      - "Bạn thường thoát khỏi nhiều tình huống nguy hiểm một cách êm thấm nhờ có phúc khí che chở sẵn từ trước."
+  - id: "TV.TAT_ACH.CU_MON.SUC_KHOE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14395]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi gặp thêm tác động bất lợi, vùng thực quản, dạ dày, đường ruột và phổi rất dễ bị ảnh hưởng."
+      - "Những trở ngại từ bên ngoài khiến bạn cần chăm sóc kỹ hơn cho hệ tiêu hóa, dạ dày và đường hô hấp."
+  - id: "TV.TAT_ACH.CU_MON.SUC_KHOE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19563]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu phải chịu tác động dồn dập từ nhiều yếu tố gây hại, cơ thể bạn dễ gặp tổn thương vận động kéo dài."
+      - "Bạn cần thận trọng phòng tránh chấn thương nặng khi gặp áp lực lớn vì chúng có thể để lại di chứng lâu dài."
+  - id: "TV.TAT_ACH.THAM_LANG.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi gặp thêm tác động bất lợi, chức năng gan của bạn khá nhạy cảm và dễ bị quá tải."
+      - "Bạn nên giữ nếp sinh hoạt điều độ, tránh thức khuya vì vùng gan rất dễ mệt khi gặp nhiều trở ngại."
+  - id: "TV.TAT_ACH.THIEN_TUONG.SUC_KHOE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22577]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Vùng tay và chân của bạn rất dễ bị va đập, trầy xước hoặc gặp chấn thương trong quá trình hoạt động."
+      - "Bạn cần cẩn thận khi làm việc tay chân hay di chuyển vì tứ chi dễ gặp phải tổn thương bất ngờ."
+  - id: "TV.TAT_ACH.LINH_TINH_THIEN_SU.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24805]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tứ chi của bạn là vùng rất dễ gặp chấn thương nặng hoặc để lại hạn chế lâu dài về khả năng vận động."
+      - "Bạn cần hết sức giữ gìn tay chân khi lao động và đi lại để tránh các tổn thương ảnh hưởng đến việc cử động."
+  - id: "TV.TAT_ACH.VU_KHUC.SUC_KHOE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22531]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong sinh hoạt hằng ngày, bạn dễ gặp những va chạm vặt như té ngã trẹo xương hoặc chấn thương vùng đầu."
+      - "Bạn cần chú ý bước đi và giữ an toàn cơ thể để tránh các tai nạn nhỏ gây trật khớp hay va đầu."
+  - id: "TV.TAT_ACH.TUAN.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9326]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cơ địa của bạn có sự bảo vệ ổn định, giúp bạn duy trì sức khỏe tốt suốt đời mà ít phải lo lắng."
+      - "Trong phần lớn cuộc đời, bạn giữ được nền tảng thể chất vững vàng và hiếm khi vướng bệnh tật đáng ngại."
+  - id: "TV.TAT_ACH.TUAN.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [12097]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thói quen sống hiền hòa và tích cực làm việc thiện sẽ giúp bạn tiết chế đáng kể mức độ nặng của bệnh tật."
+      - "Lối sống ngay thẳng và giàu đức độ chính là điểm tựa giúp bạn giảm bớt áp lực từ những bất ổn sức khỏe."
+  - id: "TV.TAT_ACH.TUAN.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24263]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thị lực của bạn có lúc kém ổn định, vùng mắt dễ mỏi hoặc nhìn mờ hơn khi trời chuyển tối."
+      - "Bạn cần bảo vệ vùng mắt và tăng cường ánh sáng hợp lý khi sinh hoạt để giữ thị lực ổn định lúc thiếu sáng."
+  - id: "TV.TAT_ACH.CU_MON.SUC_KHOE.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14396]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ có yếu tố điều tiết tích cực, các trục trặc ở đường tiêu hóa hay lá phổi của bạn sẽ giảm đi đáng kể."
+      - "Những bất ổn thường gặp tại dạ dày, đường ruột và hệ hô hấp của bạn thường dịu xuống rõ rệt."
+  - id: "TV.TAT_ACH.THAM_LANG.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14617]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, vùng sinh sản và phụ khoa là khu vực nhạy cảm rất dễ phát sinh các vấn đề sức khỏe."
+      - "Với bạn nữ, việc chăm sóc sức khỏe sinh sản định kỳ rất quan trọng vì bộ phận này dễ gặp trục trặc."
+  - id: "TV.TAT_ACH.THAM_LANG.SUC_KHOE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18443]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường ruột và hệ tiêu hóa khá nhạy cảm nên bạn cần tránh ngồi lâu và hạn chế đồ uống có cồn thiếu tiết chế."
+      - "Thể trạng của bạn dễ suy giảm nếu thiếu chừng mực trong ăn uống, rượu bia và ít vận động hằng ngày."
+  - id: "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25315]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi tiếp xúc với ao hồ, sông nước hoặc khu vực giếng sâu, bạn cần hết sức cẩn thận để tránh rủi ro đuối nước."
+      - "Bạn nên đề cao cảnh giác tại những nơi có vùng nước sâu hay miệng giếng nhằm phòng ngừa tai nạn trượt ngã bất ngờ."
+  - id: "TV.TAT_ACH.THAI.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25364]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, quá trình sinh nở có thể gặp nhiều vất vả nên cần chuẩn bị và theo dõi y tế kỹ."
+      - "Với bạn nữ, chuyện sinh sản thường tiềm ẩn vài trở ngại nên việc khám thai định kỳ cẩn thận là rất cần thiết."
+  - id: "TV.TAT_ACH.GAP_HOA.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1058, 24469]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Do nền tảng khí huyết có phần suy kém, khả năng đường con cái của bạn dễ gặp trở ngại và chậm muộn hơn."
+      - "Tình trạng khí huyết chưa thật sung mãn khiến việc có con của bạn thường khó khăn và cần nhiều sự bồi dưỡng."
+  - id: "TV.TAT_ACH.TANG_MON.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1750, 3699]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tinh thần của bạn dễ rơi vào trạng thái u uất, bi quan, đồng thời dễ đau nhức gân khớp hay tăng huyết áp. Nếu bạn là nữ, chu kỳ kinh nguyệt cũng dễ thất thường."
+      - "Bạn thường hay lo âu kéo dài và dễ gặp các chứng về khí huyết, tim mạch hay nhức mỏi gân cốt. Với bạn nữ, sức khỏe còn biểu hiện qua sự bất ổn của kinh nguyệt."
+  - id: "TV.TAT_ACH.DE_VUONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3905, 9318]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhờ sinh lực dồi dào, cơ thể bạn giữ được sự dẻo dai và ít khi gặp vấn đề vặt."
+      - "Thể trạng của bạn có sức bền tốt nên hiếm khi phải bận lòng vì chuyện đau yếu thường xuyên."
+  - id: "TV.TAT_ACH.VAN_XUONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18456, 22591]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng sức khỏe khá tốt và ít khi gặp phải những biến cố làm xáo trộn sinh hoạt hằng ngày."
+      - "Trạng thái thể chất của bạn duy trì ở mức ổn định, giúp bạn có đủ năng lượng cho cuộc sống thường nhật."
+  - id: "TV.TAT_ACH.TA_PHU.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18462, 22597]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe của bạn nhìn chung giữ ở mức trung bình ổn định, không quá sung mãn nhưng cũng ít biến động lớn."
+      - "Thể trạng của bạn phát triển đều đặn ở ngưỡng bình thường, ít có dấu hiệu nổi trội hay bất ổn nghiêm trọng."
+  - id: "TV.TAT_ACH.GAP_HOA.SUC_KHOE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [9322]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi có nhiều yếu tố tốt cùng nâng đỡ, bạn sẽ vượt qua cơn đau ốm một cách nhanh chóng đến bất ngờ."
+      - "Sự xuất hiện kịp thời của những trợ giúp thuận lợi giúp thể chất bạn hồi phục thần tốc sau biến cố."
+  - id: "TV.TAT_ACH.GAP_HOA.SUC_KHOE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [9323]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu gặp nhiều tác động bất lợi cùng lúc, tình hình sức khỏe của bạn dễ chuyển biến khá căng thẳng."
+      - "Khi nhiều trở ngại dồn lại, những bất ổn thể chất sẵn có rất dễ trở nặng và cần theo dõi sát."
+  - id: "TV.TAT_ACH.CU_MON.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13552]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ rơi vào hoàn cảnh kinh tế chật vật, có lúc phải bươn chải vất vả bằng nghề ca hát để kiếm sống."
+      - "Áp lực thiếu thốn tiền bạc dễ đẩy bạn vào cảnh túng quẫn, phải mưu sinh khó nhọc hoặc dựa vào giọng hát."
+  - id: "TV.TAT_ACH.KINH_DUONG.SUC_KHOE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18476]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhờ có điểm thuận kịp thời nâng đỡ, những rủi ro sức khỏe của bạn đều dễ trôi qua êm thấm."
+      - "Sự hỗ trợ đúng lúc từ bên ngoài giúp bạn tránh được ảnh hưởng nặng và vượt qua biến cố an toàn."
+  - id: "TV.TAT_ACH.VU_KHUC.SUC_KHOE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22532]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường dễ gặp những rủi ro bất cẩn nhỏ trong đời như trượt ngã trật xương hay va chạm vùng đầu."
+      - "Các tai nạn vặt như trẹo khớp hoặc chấn thương đầu dễ lặp lại nếu bạn thiếu sự cẩn trọng khi di chuyển."
+  - id: "TV.TAT_ACH.TA_PHU.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [9324]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi có thêm nhiều yếu tố bảo vệ tốt, bạn thường gặp được người kịp thời ứng cứu vào lúc nguy cấp."
+      - "Nhờ có nhiều điều kiện thuận lợi nâng đỡ, bạn thường may mắn nhận được sự giúp sức khi gặp nguy cấp."
+  - id: "TV.TAT_ACH.TA_PHU.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18463]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhờ có nhiều điểm thuận đi kèm, bạn ít gặp sự cố lớn và thường được hỗ trợ kịp thời khi đau yếu."
+      - "Sự nâng đỡ từ xung quanh giúp bạn giảm nhẹ rủi ro thể chất và sớm tìm thấy hướng xử lý khi cần."
+  - id: "TV.TAT_ACH.HUU_BAT.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [9325]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi gặp may mắn đúng lúc, bạn thường có người sẵn sàng giúp sức nếu rơi vào tình huống nguy cấp."
+      - "Những lúc sức khỏe gặp chuyện bất ngờ, việc được nhiều người giúp đỡ sẽ giúp bạn vượt qua an toàn."
+  - id: "TV.TAT_ACH.TU_VI.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14508]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn cần quan tâm chăm sóc hệ thống bài tiết, đặc biệt là sức khỏe tuyến tiền liệt dễ phát sinh vấn đề."
+      - "Hệ bài tiết và vùng tuyến tiền liệt là những bộ phận nhạy cảm đòi hỏi bạn phải theo dõi kỹ lưỡng."
+  - id: "TV.TAT_ACH.VAN_XUONG.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18457]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhờ nhiều điểm thuận cùng nâng đỡ, bạn dễ giữ được nền tảng sức khỏe bình an lâu dài."
+      - "Sự kết hợp của nhiều điều kiện tốt giúp bạn hạn chế tối đa các biến cố thể chất trong đời."
+  - id: "TV.TAT_ACH.LOC_TON.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18472]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thời thiếu niên bạn dễ gặp nhiều rủi ro sức khỏe, nhưng khi có yếu tố tốt đi kèm mức độ sẽ giảm bớt."
+      - "Dù giai đoạn trẻ tuổi hay vướng trục trặc thể chất, sự hỗ trợ thuận lợi vẫn giúp bạn nhẹ gánh đi nhiều."
+  - id: "TV.TAT_ACH.TU_VI.SUC_KHOE.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22516]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi gặp tác động bất lợi, cơ thể bạn dễ phát sinh những trục trặc âm thầm hoặc nhạy cảm ở vùng kín."
+      - "Sức khỏe của bạn cần được kiểm tra định kỳ để sớm phát hiện các bất ổn thầm kín bên trong."
+  - id: "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22552]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi gặp thêm tác động bất lợi, vùng xương khớp và gân cơ của bạn dễ nhức mỏi mỗi khi chuyển mùa."
+      - "Bạn nên giữ ấm cơ thể lúc giao mùa và tập giãn cơ nhẹ để bảo vệ vùng khớp cùng gân cơ."
+  - id: "TV.TAT_ACH.CU_MON.SUC_KHOE.15"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22571]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi chịu tác động kích động từ bên ngoài, bạn dễ mệt mỏi nếu thiếu tiết chế trong rượu bia, tiệc tùng."
+      - "Giữ chừng mực trong ăn uống và sinh hoạt hằng ngày sẽ giúp bạn tránh được nhiều rắc rối về sức khỏe."
+  - id: "TV.TAT_ACH.THAT_SAT.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22583]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi gặp thêm tác động xung phá mạnh, tình trạng sức khỏe và nguy cơ va chạm của bạn càng dễ trở nặng."
+      - "Sự xuất hiện của trở ngại bên ngoài làm tăng mức độ rủi ro cho các bất ổn thể chất sẵn có."
+  - id: "TV.TAT_ACH.VAN_XUONG.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22592]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bị nhiều yếu tố xung sát tác động mạnh, bạn dễ gặp lắm trắc trở và biến cố về sức khỏe."
+      - "Áp lực từ các tác nhân gây hại xung quanh khiến bạn thường xuyên phải đối mặt với nhiều rủi ro thể chất."
+  - id: "TV.TAT_ACH.LOC_TON.SUC_KHOE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22602]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nếu nhận được sự nâng đỡ từ nhiều điểm thuận, các tổn hại sức khỏe của bạn sẽ nhẹ đi nhiều."
+      - "Sự trợ giúp đúng lúc giúp bạn giảm nhẹ đáng kể những rủi ro va chạm và bất ổn thể chất."
+  - id: "TV.TAT_ACH.THIEN_VIET.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18468]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn ít khi gặp phải biến cố thể chất, và dù có vướng chuyện bất ngờ cũng nhanh chóng được hỗ trợ."
+      - "Mức độ rủi ro sức khỏe nhìn chung rất thấp, còn khi gặp sự cố bạn luôn sớm có người giúp gỡ."
+  - id: "TV.TAT_ACH.THIEN_VIET.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24966]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có phần chậm tiếp thu và thiếu sự sắc sảo, lanh lợi trong việc học hỏi kiến thức mới."
+      - "Khả năng nắm bắt vấn đề của bạn đôi lúc hơi trì trệ, dễ bị đánh giá là kém nhanh nhạy."
+  - id: "TV.TAT_ACH.BACH_HO.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1054, 22612]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Thể lực của bạn dễ rơi vào tình trạng thiếu sức bền, khiến sắc diện và khả năng hồi phục giảm sút."
+      - "Bạn cần chú ý nghỉ ngơi, ăn uống bồi bổ đều đặn vì tuần hoàn cơ thể thường kém ổn định."
+  - id: "TV.TAT_ACH.BACH_HO.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18526, 25862]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Thể trạng của bạn dễ suy nhược nhẹ, thường biểu hiện qua cảm giác mệt mỏi và thiếu sức sống."
+      - "Bạn dễ mệt mỏi, cần chú ý nghỉ ngơi hợp lý để sức đề kháng không bị giảm sút khi làm việc nhiều."
+  - id: "TV.TAT_ACH.THAI_DUONG.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14558]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn cần quan tâm kỹ đến chức năng thận, đường tiết niệu cũng như sức khỏe của đôi mắt hằng ngày."
+      - "Những bất ổn sức khỏe của bạn thường tập trung vào vùng thận, đường tiểu hoặc các vấn đề về thị lực."
+  - id: "TV.TAT_ACH.TU_VI.SUC_KHOE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22513]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Dưới tác động bất lợi, cơ thể bạn dễ có điểm nhạy cảm âm thầm ở các vùng kín đáo cần được chăm sóc kỹ."
+      - "Bạn nên quan tâm theo dõi sức khỏe định kỳ để sớm nhận biết những trục trặc âm ỉ tại các vùng nhạy cảm bên trong."
+  - id: "TV.TAT_ACH.TU_VI.SUC_KHOE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22514]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự quấy nhiễu từ tác nhân gây hại khiến bạn dễ mắc phải các căn bệnh âm thầm hoặc khó chia sẻ."
+      - "Bạn dễ vướng phải những trục trặc sức khỏe ở khu vực kín đáo khi chịu thêm áp lực bất lợi."
+  - id: "TV.TAT_ACH.TU_VI.SUC_KHOE.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22515]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi chịu áp lực kéo dài, thể trạng của bạn dễ phát sinh những nhạy cảm âm thầm ở các cơ quan bên trong."
+      - "Việc giữ vệ sinh cá nhân và kiểm tra sức khỏe định kỳ giúp bạn chăm sóc tốt hơn các vùng nhạy cảm kín đáo."
+  - id: "TV.TAT_ACH.TU_VI.SUC_KHOE.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22518]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bị yếu tố xấu xâm phạm mạnh, sức khỏe tim mạch của bạn rất dễ bị ảnh hưởng và suy yếu."
+      - "Bạn cần theo dõi nhịp tim cẩn thận vì tác động bất lợi đột ngột dễ gây ra các bệnh về tim."
+  - id: "TV.TAT_ACH.THIEN_DONG_THAI_AM.SUC_KHOE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22540]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi gặp tác động nóng vội hoặc căng thẳng, tuần hoàn cơ thể bạn dễ bị rối loạn và kém ổn định."
+      - "Những kích thích mạnh từ bên ngoài khiến thể lực và nhịp tuần hoàn của bạn dễ phát sinh bất ổn."
+  - id: "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22549]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Vùng xương khớp và gân cơ của bạn dễ nhức mỏi ở tay chân khi thời tiết ẩm lạnh hoặc ít vận động."
+      - "Khi gặp tác động bất lợi, hệ khớp nhạy cảm với thời tiết nên bạn cần giữ ấm và vận động nhẹ đều đặn."
+  - id: "TV.TAT_ACH.THAI_AM.SUC_KHOE.15"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22565]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Tác động hao hụt từ bên ngoài dễ khiến vùng xương khớp và gân cơ của bạn hay mỏi nhức hoặc căng cứng."
+      - "Bạn nên chú ý tập giãn cơ đều đặn và giữ ấm khớp để bảo vệ hệ vận động gân xương được dẻo dai."
+  - id: "TV.TAT_ACH.CU_MON.SUC_KHOE.16"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22572]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi gặp thêm yếu tố cản trở đi kèm, bạn cần bảo vệ đôi mắt và đôi tai vì dễ sinh bệnh."
+      - "Dưới tác động bất lợi, thị lực cùng thính lực là những điểm nhạy cảm cần bạn chăm sóc thường xuyên."
+  - id: "TV.TAT_ACH.THIEN_TUONG_VU_KHUC.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22575]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi chịu nhiều áp lực xung phá cùng lúc, vùng tay và chân của bạn rất dễ gặp chấn thương."
+      - "Sự hội tụ của các yếu tố gây hại khiến tứ chi bạn dễ bị va chạm hoặc trầy xước nặng."
+  - id: "TV.TAT_ACH.THAT_SAT_VU_KHUC.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22581]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dưới tác động mạnh của nhiều yếu tố xấu, tay chân của bạn dễ gặp phải những tổn thương nghiêm trọng."
+      - "Bạn cần đề cao an toàn khi lao động và di chuyển vì vùng tay chân rất dễ bị chấn thương nặng."
+  - id: "TV.TAT_ACH.THAT_SAT.SUC_KHOE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22584]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự kéo dài của các trở ngại khiến những bất ổn sức khỏe và nguy cơ va chạm dễ trở nặng hơn."
+      - "Khi có thêm tác nhân xấu, bạn cần chú ý giữ gìn hơn để tránh đau ốm hoặc va chạm khi đi lại."
+  - id: "TV.TAT_ACH.THAT_SAT.SUC_KHOE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22585]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Áp lực âm ỉ từ yếu tố xấu dễ làm trầm trọng thêm những bất ổn sức khỏe và rủi ro sẵn có."
+      - "Sự xuất hiện của tác nhân gây hại khiến diễn biến bệnh tật và tai nạn của bạn thêm phần bất lợi."
+  - id: "TV.TAT_ACH.THAT_SAT.SUC_KHOE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22586]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tác động xung kích mạnh mẽ khiến các vấn đề thể chất và rủi ro khi di chuyển càng dễ gia tăng."
+      - "Khi gặp yếu tố kích động từ bên ngoài, sức khỏe của bạn dễ chịu ảnh hưởng nặng và khó lường hơn."
+  - id: "TV.TAT_ACH.PHA_TOAI.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3371]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tính chất tiêu tán tự nhiên giúp bạn làm tan bớt mầm bệnh, nên thực tế lại ít khi đau yếu."
+      - "Nhờ xu hướng tự tiêu tán các trở ngại tích tụ, thể trạng của bạn ít bệnh và nhẹ nhõm hơn."
+  - id: "TV.TAT_ACH.QUA_TU.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3379]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Vùng đường ruột và tiêu hóa dưới của bạn khá nhạy cảm, dễ lặp lại cảm giác khó chịu nếu ăn uống thất thường."
+      - "Bạn nên duy trì thói quen ăn nhiều chất xơ, tránh ngồi lâu và giữ giờ giấc sinh hoạt để ổn định tiêu hóa dưới."
+  - id: "TV.TAT_ACH.MOC_DUC.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [6002]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thói quen tắm gội thiếu giữ ấm hoặc sinh hoạt kém điều độ dễ khiến vùng xương khớp, gân cơ bị nhức mỏi."
+      - "Bạn nên giữ nếp sống chừng mực, lau khô người sau khi tắm và tránh để ẩm lạnh thấm vào hệ xương khớp."
+  - id: "TV.TAT_ACH.MOC_DUC.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25447]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn cần kiêng dè và hạn chế lại gần khu vực giếng sâu, ao hồ hay sông ngòi để giữ an toàn."
+      - "Việc tránh tiếp xúc gần những vùng sông nước sâu hoặc miệng giếng sẽ giúp bạn phòng ngừa tai nạn đáng tiếc."
+  - id: "TV.TAT_ACH.TRANG_SINH.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [6498]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nền tảng thể lực của bạn có phần kém bền, dễ mệt mỏi và gặp các trục trặc sức khỏe kéo dài."
+      - "Khi sức đề kháng suy yếu, quá trình hồi phục của bạn thường chậm chạp và dễ kéo theo cảm giác uể oải."
+  - id: "TV.TAT_ACH.PHA_TOAI.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [6583]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khả năng tự tiêu trừ bệnh tật giúp bạn duy trì sức đề kháng tốt và ít khi bị ốm vặt."
+      - "Nhờ tính chất làm tiêu tan các bất ổn, bạn có thể giữ được thể trạng khỏe khoắn và ít đau yếu."
+  - id: "TV.TAT_ACH.TRANG_SINH.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9319]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có sức sống dẻo dai tự nhiên nên ít khi vướng phải các vấn đề sức khỏe làm phiền."
+      - "Nhờ sinh khí duy trì ổn định, thể trạng của bạn nhìn chung khỏe mạnh và hiếm khi đau ốm."
+  - id: "TV.TAT_ACH.HOA_TINH.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [13371]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Các vấn đề sức khỏe của bạn thường phát tác nhanh với biểu hiện rõ rệt, dễ nhận thấy ngay từ đầu."
+      - "Khi cơ thể có bệnh, triệu chứng thường bộc lộ khá mạnh mẽ và cấp tính thay vì ủ lâu."
+  - id: "TV.TAT_ACH.LINH_TINH.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [13372]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Những bất ổn sức khỏe của bạn thường diễn biến âm thầm bên trong, khó phát hiện ở giai đoạn sớm."
+      - "Thể trạng bạn dễ mang các chứng suy nhược tiềm ẩn với triệu chứng kín đáo, cần thăm khám kỹ mới rõ."
+  - id: "TV.TAT_ACH.THIEN_KHOI.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18467]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn ít khi gặp phải biến cố lớn về sức khỏe, và nếu có vướng vào cũng nhanh chóng được giúp đỡ."
+      - "Các rủi ro thể chất hiếm khi gây khó khăn lâu dài vì bạn thường gặp được người kịp thời ứng cứu."
+  - id: "TV.TAT_ACH.GAP_HOA.SUC_KHOE.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18471]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng vững vàng nên ít gặp sự cố, còn khi vướng bệnh cũng nhanh chóng tìm được cách giải quyết."
+      - "Nhờ sức chống đỡ mạnh mẽ, bạn hiếm khi chịu rủi ro lớn và luôn sớm thoát khỏi những lúc đau yếu."
+  - id: "TV.TAT_ACH.HOA_TINH.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18478]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Cơ thể bạn vốn khỏe khoắn và ít va chạm lớn, nhưng làn da lại khá nhạy cảm và dễ bị kích ứng."
+      - "Dù nền tảng thể chất vững vàng và ít rủi ro, bạn vẫn nên chăm sóc làn da sạch thoáng để tránh nổi mẩn."
+  - id: "TV.TAT_ACH.LINH_TINH.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn ít khi gặp va chạm lớn và có thể lực tốt, song làn da lại khá nhạy cảm, dễ kích ứng khi nóng ẩm."
+      - "Tuy thể trạng nhìn chung rắn rỏi, bạn vẫn cần giữ vệ sinh da dịu nhẹ để hạn chế tình trạng da dễ nổi mẩn."
+  - id: "TV.TAT_ACH.THIEN_KHOI.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24965]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường chậm tiếp thu kiến thức mới và cần nhiều thời gian hơn để nắm bắt vấn đề."
+      - "Việc học hỏi và tiếp nhận thông tin mới của bạn đôi lúc khá chậm, dễ thiếu sự nhạy bén."
+  - id: "TV.TAT_ACH.THAI_AM.SUC_KHOE.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18436]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp nhiều va chạm bất ngờ, và với bạn nam cần đặc biệt giữ gìn để tránh suy kiệt hô hấp."
+      - "Rủi ro tai nạn khá nhiều trong cuộc sống, riêng nếu bạn là nam cần lưu ý phòng bệnh lao lực kéo dài."
+  - id: "TV.TAT_ACH.LOC_TON.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1064, 22601, 22623]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ở lứa tuổi thiếu niên, bạn dễ gặp nhiều va chạm hoặc những tai nạn bất ngờ trong sinh hoạt."
+      - "Giai đoạn niên thiếu của bạn thường tiềm ẩn nhiều rủi ro chấn thương nên cần được người lớn để ý."
+  - id: "TV.TAT_ACH.THIEN_QUY.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3119]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn rất ít khi đau ốm, và nếu có bệnh cũng nhanh chóng gặp thầy giỏi thuốc hay giúp mau khỏi."
+      - "Nhờ phúc khí che chở, bạn thường tai qua nạn khỏi và luôn có người mách đúng thầy đúng thuốc khi cần."
+  - id: "TV.TAT_ACH.THIEN_KHONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3746]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cơ thể bạn hiếm khi bị ốm vặt, và dù có mắc bệnh cũng thường bình phục rất nhanh chóng."
+      - "Bạn có sức đề kháng ổn định nên ít đau yếu, còn nếu lỡ nhiễm bệnh sẽ chóng khỏi trở lại."
+  - id: "TV.TAT_ACH.THIEN_KHONG.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24265]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Vùng mắt và thị lực của bạn khá nhạy cảm, dễ bị nhức mỏi hoặc nhìn kém hơn vào buổi tối."
+      - "Bạn nên hạn chế đọc nhìn trong nơi thiếu sáng và cho mắt nghỉ ngơi điều độ để giữ thị lực ổn định."
+  - id: "TV.TAT_ACH.DIA_KHONG.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24266]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thị lực của bạn dễ suy giảm trong điều kiện thiếu sáng, kèm theo vùng mắt hay bị mỏi hoặc cộm rát."
+      - "Việc bổ sung vitamin cho mắt và tránh làm việc lâu dưới ánh sáng yếu sẽ giúp bảo vệ vùng mắt hiệu quả."
+  - id: "TV.TAT_ACH.DIA_KHONG.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25444]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cơ thể bạn dễ rơi vào trạng thái suy nhược nhẹ, khiến thể lực giảm sút và hay thấy mệt mỏi."
+      - "Bạn cần chú ý ăn ngủ điều độ để cải thiện sức bền vì nền tảng thể lực thường dễ thiếu hụt."
+  - id: "TV.TAT_ACH.DIA_KIEP.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3602]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Phổi và đường hô hấp của bạn dễ gặp bất ổn nặng hoặc ho kéo dài, kèm theo nhọt ghẻ lâu lành."
+      - "Bạn cần theo dõi kỹ chứng ho suyễn ở phổi và giữ gìn làn da trước các đợt mụn nhọt dai dẳng."
+  - id: "TV.TAT_ACH.HUU_BAT.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18465]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thể trạng của bạn nhìn chung ổn định, êm ả và luôn có người hỗ trợ kịp thời khi gặp sự cố."
+      - "Sức khỏe bạn giữ được sự cân bằng tự nhiên, còn nếu vướng chuyện bất ngờ sẽ nhanh chóng được giúp đỡ."
+  - id: "TV.TAT_ACH.HUU_BAT.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [22599]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sức khỏe của bạn duy trì ở mức trung bình ổn định, không có biến động gì quá đặc biệt."
+      - "Thể chất của bạn phát triển bình thường và điều độ, ít xuất hiện dấu hiệu nổi bật hay bất ổn lớn."
+  - id: "TV.TAT_ACH.BACH_HO.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3324]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tinh thần của bạn dễ rơi vào u sầu, lo âu, đồng thời vùng xương khớp và huyết áp cũng dễ bất ổn."
+      - "Bạn cần chăm sóc cả tâm trạng lẫn thể lực vì hay buồn phiền kéo dài và dễ nhức mỏi gân cốt."
+  - id: "TV.TAT_ACH.BACH_HO.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15255]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Hệ tuần hoàn máu cùng vùng xương khớp, gân cơ và hô hấp là những khu vực nhạy cảm trên cơ thể bạn."
+      - "Bạn nên duy trì vận động nhẹ nhàng, giữ ấm cổ họng và ăn uống đủ chất để hỗ trợ tuần hoàn máu lẫn gân khớp."
+  - id: "TV.TAT_ACH.AN_QUANG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3111]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cuộc đời bạn ít khi đau ốm, và lúc ngã bệnh cũng mau lành nhờ gặp được thầy giỏi thuốc quý."
+      - "Bạn có nền tảng bảo vệ tốt giúp giảm nhẹ bệnh tật, đồng thời luôn sớm tìm đúng thầy thuốc khi cần."
+  - id: "TV.TAT_ACH.THIEN_QUAN_THIEN_SU.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [11552]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự phối hợp nhịp nhàng giữa các yếu tố tốt giúp bạn thuận lợi vượt qua nhiều trở ngại sức khỏe."
+      - "Nhờ có sự cân bằng và nâng đỡ ngầm, những khó khăn thể chất của bạn thường được tháo gỡ êm thấm."
+  - id: "TV.TAT_ACH.HOA_TINH_LINH_TINH.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [1063, 3636, 3667]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi tiếp xúc với nước sôi hoặc lửa nóng, bạn cần hết sức cẩn thận để tránh nguy cơ bị bỏng."
+      - "Bạn dễ gặp tổn thương do bỏng nước hoặc bỏng lửa nên cần thận trọng trong sinh hoạt hằng ngày."
+  - id: "TV.TAT_ACH.LUU_HA.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [5628]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, tình trạng máu loãng dễ dẫn đến nguy cơ mất nhiều máu khi sinh nở."
+      - "Với bạn nữ, cần đặc biệt lưu ý theo dõi y tế khi sinh sản để phòng biến chứng băng huyết."
+  - id: "TV.TAT_ACH.THIEN_MA.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3266]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cơ thể bạn có sức bền dẻo dai và khả năng hồi phục nhanh trước những mệt mỏi thường ngày."
+      - "Nhờ thể lực năng động, bạn duy trì được sức khỏe ổn định và ít chịu ảnh hưởng nặng từ đau ốm."
+  - id: "TV.TAT_ACH.LUU_HA.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3465]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp chứng máu loãng, nguy cơ phẫu thuật, cần tránh vùng sông nước và hạn chế nuôi gia súc."
+      - "Ngoài vấn đề máu loãng hay mổ xẻ, bạn cũng ít thuận lợi khi chăn nuôi và cần đề phòng sông nước."
+  - id: "TV.TAT_ACH.KINH_DUONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3498]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường ruột và hệ tiêu hóa và dạ dày khá nhạy cảm, đồng thời tay chân dễ để lại dấu vết nhỏ khi va chạm hay tiểu phẫu."
+      - "Bạn nên ăn uống đúng giờ để bảo vệ dạ dày, tránh ngồi lâu và cẩn trọng khi thao tác để giữ gìn tay chân."
+  - id: "TV.TAT_ACH.KINH_DUONG.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [22604]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường xuyên dễ bị đau đầu và gặp tình trạng tê mỏi, yếu sức ở vùng tay chân."
+      - "Các cơn đau nhức vùng đầu cùng cảm giác tê bại tứ chi là những triệu chứng dễ xuất hiện ở bạn."
+  - id: "TV.TAT_ACH.KINH_DUONG.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25591]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn cần chú ý chăm sóc và bảo vệ đôi mắt cẩn thận để phòng tránh các bệnh về mắt."
+      - "Thị lực của bạn là vùng nhạy cảm dễ phát sinh trục trặc nên cần được giữ gìn đều đặn."
+  - id: "TV.TAT_ACH.TUYET.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3950]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi đi lại trên đường, bạn cần hết sức cảnh giác để phòng tránh các tai nạn bất ngờ."
+      - "Những chuyến di chuyển đường dài dễ tiềm ẩn rủi ro bất trắc đòi hỏi bạn phải luôn thận trọng."
+  - id: "TV.TAT_ACH.THANH_LONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9321]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường có điểm thuận giúp làm dịu nhẹ và vượt qua các trục trặc sức khỏe nhỏ."
+      - "Những bất ổn nhẹ về thể chất hay va chạm nhỏ thường sớm được xoa dịu để không kéo dài."
+  - id: "TV.TAT_ACH.THIEN_MA.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13325]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Suốt cuộc đời bạn ít khi được thảnh thơi đầu óc vì luôn phải tất bật lo toan cho công việc."
+      - "Áp lực công việc khiến cả cơ thể lẫn tâm trí của bạn thường xuyên bận rộn, hiếm lúc được nghỉ ngơi."
+  - id: "TV.TAT_ACH.DUONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14094]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong cơ thể bạn dễ có những mầm bệnh âm thầm tích tụ sẵn từ lâu mà chưa phát ra ngoài."
+      - "Thể trạng của bạn có dấu hiệu ủ bệnh tiềm tàng bên trong nên cần được kiểm tra sức khỏe định kỳ."
+  - id: "TV.TAT_ACH.KINH_DUONG.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18475]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ bị nhức đầu, mỏi tay chân và có vết sẹo vùng đầu hay mắt, song đời sống vẫn êm ấm, tinh thần vững vàng."
+      - "Dù hay đau đầu, yếu tứ chi và có dấu tích ở vùng đầu mặt, tinh thần bạn vẫn vững vàng và ít sóng gió."
+  - id: "TV.TAT_ACH.DA_LA.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18477]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thời thiếu niên bạn hay đau yếu rồi thuyên giảm dần, vùng đầu mặt dễ có sẹo nhưng đời sống vẫn êm ấm và vững vàng."
+      - "Dù thuở trẻ hay bệnh và dễ mang vết tích ở môi răng đầu mặt, bạn vẫn giữ được tinh thần vững vàng, ít sóng gió."
+  - id: "TV.TAT_ACH.DA_LA.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [20309]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thể trạng của bạn dễ mang một điểm nhạy cảm âm thầm bên trong cơ thể, khó nhận thấy ngay từ bên ngoài."
+      - "Bạn nên duy trì thói quen thăm khám sức khỏe định kỳ để sớm chăm sóc những vùng nhạy cảm kéo dài âm ỉ."
+  - id: "TV.TAT_ACH.DA_LA.SUC_KHOE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [22605]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Thuở nhỏ bạn dễ va chạm và có vết thương vùng đầu mặt, song chính tì vết ấy lại giúp đời sống về sau êm ấm, ít sóng gió."
+      - "Bạn hay gặp tai nạn từ bé để lại sẹo ở đầu, miệng hoặc mặt, nhưng tinh thần vẫn vững vàng và bình an về lâu dài."
+  - id: "TV.TAT_ACH.DA_LA.SUC_KHOE.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25592]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đôi mắt của bạn khá nhạy cảm nên cần được chăm sóc và bảo vệ kỹ lưỡng để tránh bệnh tật."
+      - "Bạn cần chủ động phòng ngừa các vấn đề về thị lực vì vùng mắt dễ phát sinh bất ổn."
+  - id: "TV.TAT_ACH.THIEN_DIEU.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1057]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Giấc ngủ của bạn hay bị mộng mị quấy nhiễu, riêng với bạn nam dễ suy hao sinh lực và thận khí."
+      - "Bạn thường nằm mơ bất an vào ban đêm, còn nếu là nam dễ gặp tình trạng mộng tinh làm mệt người."
+  - id: "TV.TAT_ACH.BENH.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14058]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng thể lực của bạn có phần suy kém nên rất dễ bị ốm vặt khi sinh hoạt quá sức."
+      - "Sức đề kháng của bạn không thật sự dồi dào, khiến cơ thể thường xuyên mệt mỏi và hay đau ốm."
+  - id: "TV.TAT_ACH.VU_KHUC_KINH_DUONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18427]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự kết hợp gây xung đột mạnh này dễ khiến bạn gặp nhiều biến cố lớn và trắc trở suốt đời."
+      - "Bạn cần đặc biệt thận trọng trong cuộc sống vì dễ đối mặt với những thử thách nặng nề về an toàn."
+  - id: "TV.TAT_ACH.VAN_KHUC.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18459]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong sinh hoạt và đi lại hằng ngày, bạn rất ít khi vướng phải các tai nạn bất ngờ."
+      - "Cơ thể bạn có độ an toàn cao, giúp hạn chế đáng kể những va chạm hay rủi ro đột ngột."
+  - id: "TV.TAT_ACH.DIA_KHONG_THIEN_DONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [3561]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp các chứng viêm ruột thừa, sỏi mật hoặc bệnh thận đòi hỏi phải can thiệp phẫu thuật."
+      - "Những bất ổn ở ruột thừa, thận hay túi mật của bạn thường nặng và dễ cần mổ xẻ."
+  - id: "TV.TAT_ACH.DIA_KHONG_THAI.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [3565]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong giai đoạn thai kỳ, bạn cần giữ gìn hết sức cẩn thận để tránh rủi ro mất thai ngoài ý muốn."
+      - "Quá trình mang thai dễ gặp biến cố không mong muốn hoặc phải đình chỉ thai nên cần theo dõi sát."
+  - id: "TV.TAT_ACH.DIA_KIEP_THIEN_DONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [3596]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn cần lưu ý các bệnh cấp tính như viêm ruột thừa, sỏi thận hoặc sỏi mật dễ phải phẫu thuật."
+      - "Nguy cơ phải mổ xẻ do vấn đề ruột thừa, sỏi mật hay sỏi thận ở bạn tương đối rõ rệt."
+  - id: "TV.TAT_ACH.DIA_KIEP_DE_VUONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [3597]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Vùng xương sống lưng của bạn rất dễ bị sái hoặc gãy khi gặp va chạm hay mang vác nặng."
+      - "Bạn cần giữ tư thế cẩn thận và tránh chấn thương mạnh vì cột sống lưng rất dễ bị tổn hại."

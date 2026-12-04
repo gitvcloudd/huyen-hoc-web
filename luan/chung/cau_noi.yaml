@@ -1,0 +1,83 @@
+# Câu nối theo quan hệ dùng trong bộ viết (04 mục 6, WP2; chuẩn hóa WP3).
+# Mỗi quan hệ có 9 cụm nối trang nhã, tự nhiên đúng giọng văn luận Tử Vi Việt Nam.
+# Không lặp một cụm quá hai lần trong cùng một chương; chỉ nối khi cùng chủ đề.
+
+bo_sung:
+  - text: "Bên cạnh đó,"
+    tu_nhien: 5
+  - text: "Thêm vào đó,"
+    tu_nhien: 4
+  - text: "Cùng với đó,"
+    tu_nhien: 5
+  - text: "Ngoài ra,"
+    tu_nhien: 4
+  - text: "Hơn nữa,"
+    tu_nhien: 4
+  - text: "Song song đó,"
+    tu_nhien: 4
+  - text: "Không chỉ vậy,"
+    tu_nhien: 5
+  - text: "Đồng thời,"
+    tu_nhien: 4
+  - text: "Cũng vì vậy,"
+    tu_nhien: 4
+
+doi_lap:
+  - text: "Tuy nhiên,"
+    tu_nhien: 5
+  - text: "Tuy vậy,"
+    tu_nhien: 4
+  - text: "Mặt khác,"
+    tu_nhien: 4
+  - text: "Có điều,"
+    tu_nhien: 5
+  - text: "Đổi lại,"
+    tu_nhien: 5
+  - text: "Bù lại,"
+    tu_nhien: 5
+  - text: "Chỉ có điều,"
+    tu_nhien: 5
+  - text: "Dù vậy,"
+    tu_nhien: 4
+  - text: "Nhưng đổi lại,"
+    tu_nhien: 5
+
+he_qua:
+  - text: "Nhờ vậy,"
+    tu_nhien: 5
+  - text: "Vì thế,"
+    tu_nhien: 4
+  - text: "Bởi vậy,"
+    tu_nhien: 4
+  - text: "Từ đó,"
+    tu_nhien: 4
+  - text: "Nhờ đó,"
+    tu_nhien: 5
+  - text: "Do vậy,"
+    tu_nhien: 4
+  - text: "Cũng nhờ thế,"
+    tu_nhien: 5
+  - text: "Cho nên,"
+    tu_nhien: 4
+  - text: "Thành ra,"
+    tu_nhien: 4
+
+dieu_kien:
+  - text: "Nếu giữ được điều này,"
+    tu_nhien: 5
+  - text: "Khi gặp môi trường phù hợp,"
+    tu_nhien: 5
+  - text: "Nếu biết tiết chế,"
+    tu_nhien: 5
+  - text: "Khi giữ được sự kiên trì,"
+    tu_nhien: 5
+  - text: "Nếu không vội vàng,"
+    tu_nhien: 5
+  - text: "Khi có người tin cậy đồng hành,"
+    tu_nhien: 5
+  - text: "Nếu không ôm đồm quá sức,"
+    tu_nhien: 4
+  - text: "Chỉ cần lưu tâm sớm,"
+    tu_nhien: 5
+  - text: "Nếu chọn đúng hướng đi,"
+    tu_nhien: 5

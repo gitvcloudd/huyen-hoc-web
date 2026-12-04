@@ -1,0 +1,3090 @@
+# Thư viện câu bổ sung cung Mệnh (WP5b, Nam phái — đã lọc mảnh cụt/thiếu căn cứ)
+muc_loi:
+  - id: "TV.MENH.CHI.TINH_CACH.20"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23751, 23752]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng tính cách sáng sủa và hài hòa, dễ gặp nhiều điều tốt đẹp. Nhờ mọi mặt biết nương vào nhau, cuộc sống của bạn thường rất ổn định."
+      - "Lối sống và suy nghĩ của bạn có sự cân đối tự nhiên, tạo nên thế rất thuận. Khi nhận được sự giúp đỡ đúng lúc, mọi việc của bạn càng trôi chảy."
+  - id: "TV.MENH.CHI.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8141, 19590, 23732]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ xây dựng được cả tiếng tăm lẫn nguồn thu vững vàng trong cuộc sống. Nhờ có uy tín cá nhân, chuyện tiền bạc của bạn thường khá dư dả."
+      - "Đường tiền bạc và danh tiếng của bạn thường đi liền với nhau rất thuận lợi. Bạn có cơ hội sống sung túc và được nhiều người biết đến nhờ công việc ổn định."
+  - id: "TV.MENH.NHOM.TINH_CACH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [10758]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn là người tự trọng nhưng cuộc sống hay gặp cảnh vất vả vì chưa đúng thời. Mọi việc thường phải tự tay gánh vác nên bạn cần giữ lòng kiên trì."
+      - "Dù có năng lực và lòng tự trọng, bạn dễ trải qua quãng đời nhiều nhọc nhằn vì thiếu dịp thuận. Hãy chọn bước đi chắc chắn để chờ đúng lúc."
+  - id: "TV.MENH.NHOM.TINH_CACH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13658]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bản lĩnh của bạn vững vàng như cây tùng cây bách, rất khó bị quật ngã. Dù qua nhiều năm tháng, nền tảng sống của bạn vẫn giữ được sức bền."
+      - "Bạn có sức sống bền bỉ và tâm tính ổn định trước mọi đổi thay của cuộc đời. Giá trị bạn tạo dựng thường giữ được lâu dài, ít khi sớm phai."
+  - id: "TV.MENH.TUAN_HOAC_TRIET.NHA_CUA.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "nha_cua"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25384]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn khó nhờ cậy vào cơ nghiệp hay nhà đất do cha mẹ để lại. Phần lớn tài sản sau này đều do chính tay bạn tự gây dựng từ đầu."
+      - "Chuyện nhà cửa, đất đai của bạn ít được thừa hưởng sẵn từ gia đình. Tự lập sớm và tích góp từng bước sẽ giúp bạn có chỗ ở vững vàng."
+  - id: "TV.MENH.THAI_DUONG.TIEN_BAC.27"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [7900, 24056]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có khả năng tạo dựng cuộc sống khá giả và giữ được vị thế lâu bền. Nguồn tiền bạc của bạn thường sáng sủa, ổn định qua nhiều giai đoạn."
+      - "Chuyện tiền bạc và tiếng nói của bạn đều có độ vững vàng hiếm thấy. Bạn dễ duy trì được sự sung túc và chỗ đứng của mình trong suốt cuộc đời."
+  - id: "TV.MENH.CHI.CONG_VIEC.16"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23585, 23586]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn rất khéo tay và có đầu óc nhạy bén với máy móc, kỹ thuật. Khi theo đuổi một nghề chuyên môn cụ thể, bạn dễ đạt tay nghề giỏi."
+      - "Bạn hợp với những công việc đòi hỏi sự khéo léo và kỹ năng thực hành cao. Càng đi sâu vào nghề kỹ thuật hay công nghệ, bạn càng tỏ ra thành thạo."
+  - id: "TV.MENH.CHIEU.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19685]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn là người có số hưởng nhiều may mắn và sự bình yên trong suốt cuộc đời. Nhờ giữ lòng thiện lành, bạn dễ sống lâu và ít gặp biến cố lớn."
+      - "Cuộc sống của bạn thường êm ấm, luôn có phần may mắn che chở qua nhiều chặng đường. Bạn dễ có một đời sống an ổn cùng tuổi già khỏe mạnh."
+  - id: "TV.MENH.CHIEU.TAI_NANG.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25352]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn là người chịu khó học hỏi nhưng đường thi cử lại hay lỡ dở, khó đỗ đạt. Thay vì nặng chuyện bằng cấp, bạn hãy chú trọng vào tay nghề thực tế."
+      - "Việc học của bạn có nền tảng nhưng kết quả thi cử thường không như ý muốn. Thực lực tích lũy qua công việc mới là thứ giúp bạn đứng vững lâu dài."
+  - id: "TV.MENH.GIOI.TINH_CACH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [10868]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù xung quanh có nhiều áp lực hay lời bàn tán, bạn vẫn giữ được sự đàng hoàng và cốt cách riêng. Chính sự hiểu biết giúp bạn đứng vững trước sóng gió."
+      - "Bạn là người có học thức và biết giữ gìn tư cách của mình trong mọi hoàn cảnh. Ngay cả khi gặp chuyện khó, bạn vẫn không để bản thân bị lung lay."
+  - id: "TV.MENH.CHIEU.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [11999]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường làm việc với tinh thần nghiêm túc, coi trọng lý tưởng và trách nhiệm chung. Khi đã nhận việc, bạn hay đặt mình vào tâm thế gánh vác điều lớn lao."
+      - "Trong công việc, bạn có nét chững chạc và luôn muốn làm điều đúng đắn, có ý nghĩa. Lối làm việc có mục tiêu rõ ràng giúp bạn tạo được uy tín riêng."
+  - id: "TV.MENH.CHIEU.TINH_CACH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [12001]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sống có trách nhiệm, thích vun vén và giữ gìn những giá trị bền vững. Trước khi làm bạn suy tính kỹ, còn đã bắt tay vào thì theo đến cùng."
+      - "Tính cách của bạn có sự chín chắn, biết cân nhắc kỹ lưỡng trước mỗi bước đi. Một khi đã quyết, bạn làm rất hăng hái và giữ vững tư cách đàng hoàng."
+  - id: "TV.MENH.HOA_TINH.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8424, 20351]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Chuyện tình cảm và gia đình của bạn dễ có lúc nóng vội, thiếu kiềm chế dẫn đến hiểu lầm. Bạn nên giữ lòng bình tĩnh và lắng nghe nhiều hơn để giữ ấm cửa nhà."
+      - "Bạn dễ bị cảm xúc chi phối mạnh trong chuyện yêu đương, đôi lúc gây ra va chạm với người thân. Học cách chậm lại và chia sẻ thẳng thắn sẽ giúp tình cảm êm dịu hơn."
+  - id: "TV.MENH.CHIEU.CONG_VIEC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [19251]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ có cơ hội bước vào làm việc tại những cơ quan lớn hoặc tổ chức có uy tín. Năng lực rõ ràng giúp bạn thuận lợi tiến thân ở môi trường chuyên nghiệp."
+      - "Con đường sự nghiệp của bạn dễ gắn với những nơi có vị thế cao hoặc bộ máy lớn. Bạn có duyên tiếp cận với tầng lớp có tiếng nói và ảnh hưởng."
+  - id: "TV.MENH.GIOI.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20733]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù có người giúp để gây dựng được cuộc sống khá giả, bạn vẫn khó tránh khỏi cảnh lắm lo toan. Tiền bạc càng nhiều thì áp lực giữ gìn càng lớn."
+      - "Bạn vẫn có cơ hội đạt tới mức sung túc nhờ gặp được nhiều điểm thuận. Tuy vậy, đằng sau sự đủ đầy ấy thường là không ít nỗi bận tâm về tiền bạc."
+  - id: "TV.MENH.CU_MON.CONG_VIEC.21"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [11590, 20658, 11591, 20659]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi chọn đúng môi trường hợp với khả năng của mình, bạn rất dễ làm nên sự nghiệp rạng rỡ. Công việc của bạn thường mang lại vị thế vững và được nhiều người nể."
+      - "Nếu đi đúng hướng phù hợp với bản thân, bạn chắc chắn có cơ hội vươn lên vị trí cao. Bạn dễ tạo dựng được tên tuổi rõ ràng qua công việc."
+  - id: "TV.MENH.THIEN_LUONG.TINH_CACH.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8188, 24002]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính phóng khoáng, thích tự do và hay muốn đi đây đi đó trải nghiệm. Nếu thiếu kỷ luật, bạn dễ sa vào lối sống buông thả và thiếu ổn định."
+      - "Tâm tính bạn ưa phiêu lưu, thích nay đây mai đó hơn là bó buộc một chỗ. Rèn thêm nếp sống chừng mực sẽ giúp sự phóng khoáng không làm lỡ việc lớn."
+  - id: "TV.MENH.CHIEU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8353]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường phải xa nhà từ khá sớm để tự lập nghiệp ở phương xa. Việc rời khỏi vòng tay gia đình lại mở ra cho bạn nhiều cơ hội trưởng thành hơn."
+      - "Cuộc sống của bạn ít gắn bó lâu dài ở quê nhà mà sớm bươn chải nơi khác. Đi xa lập nghiệp giúp bạn rèn bản lĩnh và tự đứng trên đôi chân mình."
+  - id: "TV.MENH.GIOI.TINH_CACH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [10867]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn là người có học thức, cư xử chừng mực và rất biết giữ phẩm giá của mình. Nét thanh lịch và sáng suốt ấy là điểm đáng quý nhất ở bạn."
+      - "Sự hiểu biết và nếp sống đàng hoàng giúp bạn tạo được thiện cảm sâu sắc với mọi người. Bạn luôn giữ được cốt cách riêng trong cách ăn nói lẫn hành xử."
+  - id: "TV.MENH.NHOM.TINH_CACH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15476]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù cuộc sống có lúc gặp nhiều chuyện rắc rối hay áp lực dồn dập, bạn vẫn không dễ bị đánh gục. Bạn luôn có một điểm tựa giúp chặn bớt phần rủi ro."
+      - "Xung quanh bạn có thể xuất hiện không ít trở ngại, nhưng sức ảnh hưởng xấu khó làm hại được bạn. Nhờ biết giữ ranh giới kịp lúc, bạn tránh được nhiều phen sóng gió."
+  - id: "TV.MENH.THAM_LANG.TINH_CACH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8045, 12867, 23463, 25655]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Trong tình cảm, bạn dễ nổi tính ghen tuông và hay tranh cãi vì muốn giữ người mình thương. Học cách tin tưởng và nói chuyện nhẹ nhàng sẽ giúp mối quan hệ bớt căng thẳng."
+      - "Bạn khá nhạy cảm với sự quan tâm của người thương nên đôi khi hay ghen và dễ sinh lời qua tiếng lại. Tiết chế cái tôi một chút sẽ giúp cả hai thấy dễ thở hơn."
+  - id: "TV.MENH.CHIEU.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24506]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Đường tiền bạc của bạn rất sáng, suốt đời dễ giữ được mức sống sung túc và dư dả. Bạn thường có nguồn thu ổn định và được nhiều người nể trọng."
+      - "Bạn có duyên với tiền bạc nên cuộc sống thường đủ đầy, ít khi rơi vào cảnh thiếu thốn. Càng về sau, nền tảng tài chính của bạn càng vững chắc."
+  - id: "TV.MENH.CHIEU.TINH_CACH.20"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25078]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn là người có duyên ngầm, cách nói chuyện và cư xử đều dễ tạo thiện cảm. Nhờ vậy, khi bước ra ngoài giao tiếp, bạn hay được mọi người quý mến."
+      - "Nét duyên dáng tự nhiên giúp bạn dễ gây ấn tượng tốt ngay từ lần gặp đầu tiên. Bạn biết cách ăn nói khéo léo nên thường được nhiều người sẵn lòng giúp đỡ."
+  - id: "TV.MENH.CHI.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23749, 23750]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng gia đình tốt, nếp sống đàng hoàng được giữ gìn qua nhiều đời. Nhờ mượn được những nét tích cực từ môi trường bên ngoài, cuộc đời bạn dễ gặp thuận lợi và danh giá."
+      - "Gia đình bạn vốn có tiếng tốt và nếp sống chuẩn mực. Dù bản thân cần nỗ lực tự thân nhiều hơn, nhưng nhờ biết tận dụng thời thế và sự hỗ trợ từ bên ngoài, bạn vẫn đạt được vị thế cao."
+  - id: "TV.MENH.TU_VI.CONG_VIEC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13471]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có số nắm giữ những chức vụ quan trọng và nhận được sự nâng đỡ vững vàng. Khi đứng ở vị trí cao, uy tín và thành quả của bạn đều rất đáng nể."
+      - "Trong công việc, bạn dễ được giao trọng trách lớn và có người tốt hỗ trợ xung quanh. Con đường thăng tiến của bạn thường rộng mở, tạo được tiếng thơm cho bản thân."
+  - id: "TV.MENH.THAM_LANG.CONG_VIEC.26"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25653]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù trải qua nhiều thử thách, bạn vẫn gầy dựng được một sự nghiệp rất vững vàng. Càng gặp việc khó, bản lĩnh làm ăn của bạn lại càng thêm chắc chắn."
+      - "Con đường công việc của bạn có nền tảng chắc chắn, khó bị lung lay trước biến động. Nhờ dám xông pha qua áp lực, bạn tạo được chỗ đứng ổn định cho mình."
+  - id: "TV.MENH.CHI.TIEN_BAC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25009, 25011]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nếu không theo con đường danh vọng, bạn cũng rất dễ trở thành người giàu có, của ăn của để dồi dào. Khả năng tạo ra giá trị lớn giúp túi tiền của bạn luôn rủng rỉnh."
+      - "Bạn có nền tảng rất thuận để gầy dựng cơ ngơi bề thế và dư dả về tiền bạc. Dù không màng vị trí cao, bạn vẫn dễ đạt mức sống sung túc hơn người."
+  - id: "TV.MENH.VAN_KHUC.NGOAI_HINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ngoai_hinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [4639, 15268, 20698]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Vẻ ngoài của bạn trông đĩnh đạc, sáng sủa và toát lên phong thái tự tin, hiên ngang. Dù làm công việc bình thường hay giữ vai trò lớn, bạn vẫn dễ được người đời trọng vọng."
+      - "Bạn có dáng người đường hoàng, nét mặt dễ nhìn cùng khí chất mạnh mẽ. Chính phong thái lịch thiệp ấy giúp bạn dễ gặp điều lành và có chỗ đứng đáng nể."
+  - id: "TV.MENH.CHI.CONG_VIEC.14"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15386, 15387]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn rất có duyên làm cánh tay phải tin cậy cho cấp trên hoặc giữ vai trò cố vấn chủ chốt. Khi gặp đúng thời vận thuận lợi, bạn dễ bước lên những vị trí rất cao."
+      - "Năng lực tổ chức và sự điềm đạm giúp bạn dễ trở thành người phụ tá đắc lực trong tập thể lớn. Gặp lúc thời thế hanh thông, đường thăng tiến của bạn rộng mở rõ rệt."
+  - id: "TV.MENH.TRIET.TINH_CACH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3858]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Thuở nhỏ và tuổi trẻ của bạn thường khá chật vật, hay phải tự bươn chải sớm vì ít chỗ dựa. Sức khỏe lúc trẻ cũng đôi khi kém ổn định nên bạn cần giữ gìn nhiều hơn."
+      - "Những năm đầu đời của bạn dễ nhiều chông gai, đi lại vất vả mà chưa gặp được thời thuận. Chính việc phải sớm tự lập giúp bạn rèn sự cứng cỏi cho chặng đường về sau."
+  - id: "TV.MENH.KHONG.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8406]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Chuyện tiền bạc của bạn dễ rơi vào cảnh chật vật, cuộc sống hay nay đây mai đó thiếu ổn định. Bạn cần bám sát một nghề vững và tích cóp từng chút để tránh túng thiếu."
+      - "Tài chính của bạn thường khó giữ được lâu, dễ gặp cảnh làm nhiều mà vẫn thiếu trước hụt sau. Việc lập kế hoạch chi tiêu chặt chẽ và tránh mạo hiểm là điều rất cần thiết."
+  - id: "TV.MENH.TRIET.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [11843]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Thời gian đầu lập nghiệp của bạn thường rất chật vật, việc gì mới bắt tay cũng dễ vướng víu. Bạn hay phải thử đi thử lại nhiều lần thì công việc mới bắt đầu vào guồng."
+      - "Những bước khởi đầu trong sự nghiệp của bạn ít khi suôn sẻ ngay từ lần đầu. Đừng vội nản lòng, vì sự bền bỉ sẽ giúp bạn vượt qua giai đoạn khó khăn ban đầu."
+  - id: "TV.MENH.TU_VI.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15946]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn là chỗ dựa vững chắc cho gia đình, biết thu vén khéo để chồng con yên tâm phát triển. Nhờ có bạn, nếp nhà ngày càng đi lên."
+      - "Không chỉ tự chủ, bạn còn góp phần lớn giúp cuộc sống của chồng con thêm hưng thịnh. Sự quán xuyến của bạn mở ra nhiều thuận lợi cho cả nhà."
+  - id: "TV.MENH.TRIET.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [16526]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Giai đoạn bạn còn nhỏ, công việc làm ăn và tiền bạc của cha mẹ dễ gặp nhiều trắc trở. Gia đình có thể từng trải qua lúc hao hụt khiến bạn ít được hỗ trợ tài chính."
+      - "Kinh tế của cha mẹ bạn thường không mấy suôn sẻ, đôi lúc dễ bị thất thoát tiền của. Vì vậy, bạn cũng khó trông cậy nhiều vào nguồn tiền hỗ trợ từ gia đình."
+  - id: "TV.MENH.TU_VI.TINH_CACH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19101]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù xung quanh có nhiều va chạm hay biến động mạnh, bạn vẫn giữ được sự tự trọng và nếp sống đàng hoàng. Cốt cách vững vàng giúp bạn không bao giờ đánh mất giá trị bản thân."
+      - "Bạn có bản lĩnh tự tôn khá cao nên khó bị hoàn cảnh khắc nghiệt kéo xuống. Ngay cả trong lúc khó khăn nhất, bạn vẫn giữ được tư thế chững chạc và lòng kiêu hãnh."
+  - id: "TV.MENH.VAN_XUONG.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19952]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Cuộc sống vật chất của bạn khá sung túc, chuyện ăn mặc và chi tiêu hằng ngày ít khi phải lo nghĩ. Nhờ gặp nhiều điều thuận, bạn dễ duy trì mức sống dư dả."
+      - "Bạn có lộc về cơm áo và đời sống vật chất đầy đủ, thoải mái. Nhờ có người tốt hỗ trợ, chuyện tiền bạc của bạn thường giữ được sự ổn định lâu dài."
+  - id: "TV.MENH.THAM_LANG.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22937]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Đường tình duyên của bạn dễ gặp nhiều trắc trở và có những quãng thấy cô đơn, ít người san sẻ. Khi bất an, bạn cần tránh giữ trong lòng hay tính toán quá nhiều với bạn đời."
+      - "Chuyện vợ chồng của bạn thường khó êm ả ngay, dễ có khoảng cách vì cả hai đều mạnh tính riêng. Sự chân thành và bớt đa nghi sẽ giúp bạn giữ được hơi ấm gia đình."
+  - id: "TV.MENH.THAM_LANG.TINH_CACH.29"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23159]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi tình cảm xảy ra rạn nứt, bạn dễ trở nên lạnh nhạt và dứt áo rất nhanh. Đôi lúc sự lý trí quá mức khiến người đối diện thấy bạn hơi thiếu tình nghĩa."
+      - "Bạn không phải người dễ lụy tình, khi đã hết duyên thường quay lưng khá dứt khoát. Tuy vậy, trong lúc còn gắn bó, bạn nên mềm mỏng hơn để tránh làm người thân tổn thương."
+  - id: "TV.MENH.GAP_HOA.TINH_CACH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23473]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sở hữu sự kết hợp giữa hiểu biết sâu rộng, khả năng dẫn dắt và may mắn trong công việc. Nhờ đó, những nét tính cách quyết liệt của bạn luôn được điều chỉnh để mang lại kết quả tốt."
+      - "Sự nhạy bén cùng uy tín cá nhân giúp bạn làm chủ bản thân rất tốt trong mọi tình huống. Ngay cả khi có cá tính mạnh, bạn vẫn biết cách biến điều đó thành lợi thế để đạt được thành công."
+  - id: "TV.MENH.THAI_AM.TINH_CACH.24"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24311]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nền tảng của bạn vốn hơi trầm và thiếu độ sáng rõ, nay lại thêm nhiều tác động gây nhiễu nên dễ rối ren hơn. Bạn cần giữ tâm thế tỉnh táo để không bị hoàn cảnh xô đẩy."
+      - "Khi điểm tựa tinh thần chưa thật vững mà còn gặp thêm nhiều cản trở, mọi việc của bạn càng dễ chệch hướng. Tránh nóng vội và bớt tiếp xúc với chuyện phức tạp sẽ giúp bạn nhẹ đầu hơn."
+  - id: "TV.MENH.THAI_AM.TINH_CACH.25"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25636]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi gặp áp lực hoặc môi trường thiếu lành mạnh, bạn dễ bị cuốn vào lối nghĩ khôn vặt hay buông thả cảm xúc. Giữ nếp sống ngay thẳng và chừng mực sẽ giúp bạn tránh được nhiều rắc rối."
+      - "Tâm tính của bạn lúc bất ổn dễ nghiêng về sự tính toán hơn thiệt hoặc thiếu kiềm chế trong chuyện riêng tư. Bạn nên chọn bạn mà chơi và đặt ra nguyên tắc rõ ràng cho mình."
+  - id: "TV.MENH.THAI_DUONG.TIEN_BAC.31"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15990, 15991, 15992, 15993, 15994]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng rất sáng để sống khá giả và giữ được vị thế đáng nể trong xã hội. Tiền bạc thường đến từ công việc đàng hoàng và sự giúp đỡ của người quanh mình."
+      - "Đường tiền bạc của bạn rộng mở, dễ gây dựng được cuộc sống sung túc và có danh tiếng. Nhờ năng lượng tích cực cùng nhiều điểm thuận, tài sản bạn giữ được khá bền."
+  - id: "TV.MENH.THAT_SAT.SUC_KHOE.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13481, 13482, 13483, 13484]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Sức khỏe và sự an toàn là mảng bạn cần đặc biệt để tâm suốt nhiều chặng đời. Bạn nên giữ thói quen sinh hoạt điều độ, khám sức khỏe định kỳ và tránh các hoạt động mạo hiểm."
+      - "Bạn dễ gặp những lúc sức khỏe suy giảm hoặc vướng rủi ro bất ngờ khi làm việc quá sức. Hãy biết lắng nghe cơ thể, đi đứng cẩn thận và không chủ quan trước các dấu hiệu mệt mỏi."
+  - id: "TV.MENH.TU_VI.PHUC_DUC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19162, 19163, 19164, 19165]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Cuộc sống của bạn thường có được mặt này lại khuyết mặt kia, khó được tròn đầy trọn vẹn. Biết đủ và hài lòng với những gì đang có sẽ giúp bạn thấy an yên hơn."
+      - "Đường đời của bạn khó tránh khỏi vài điều còn dang dở, ít khi mọi chuyện đều suôn sẻ cả đời. Khi gặp chỗ chưa trọn ý, bạn nên học cách buông nhẹ thay vì tự trách mình."
+  - id: "TV.MENH.TU_VI.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15947, 15948, 15949]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang lại nhiều may mắn và giúp nâng tầm vị thế cho chồng con trong cuộc sống. Có bạn đồng hành và vun vén, gia đình ngày càng được nể trọng."
+      - "Chồng con thường được hưởng nhiều điều tốt từ sự nâng đỡ và cách sống của bạn. Đứng sau gia đình, bạn giúp đường đi của cả nhà thêm phần rạng rỡ."
+  - id: "TV.MENH.TU_VI.GIA_DINH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19158, 19159, 19160]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Gia đạo của bạn dễ êm ấm và có đà đi lên nhờ cách lo toan chu đáo. Bạn biết khích lệ đúng lúc để chồng con cùng phát triển tốt."
+      - "Bạn khéo giữ lửa và biết tạo hậu phương vững chắc cho người thân trong gia đình. Nhờ vậy, chồng con bạn dễ gặp nhiều thuận lợi và sống đủ đầy."
+  - id: "TV.MENH.THIEN_CO.CONG_VIEC.16"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [7926, 7927]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nhờ đầu óc lanh lợi và có nền tảng chữ nghĩa tốt, bạn rất dễ thăng tiến trong công việc. Con đường sự nghiệp của bạn sáng sủa, dễ đạt được vị trí cao và đáng nể."
+      - "Bạn hợp với những việc dùng nhiều trí tuệ, chữ nghĩa và thường gặp điều thuận để tiến thân. Càng học hỏi sâu, bạn càng dễ gặt hái thành công và có tiếng tăm rõ ràng."
+  - id: "TV.MENH.LIEM_TRINH.CONG_VIEC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13536, 13537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Con đường chức vụ hay thăng tiến theo ngạch quản lý của bạn thường khó thành, ít có danh phận lớn. Bạn nên tập trung làm nghề thực tế hơn là chạy theo tiếng tăm."
+      - "Bạn khó đạt được vị trí cao hay tên tuổi nổi bật trên con đường làm công ăn chức. Thay vào đó, việc tự làm chuyên môn hoặc buôn bán nhỏ sẽ giúp bạn ổn định hơn."
+  - id: "TV.MENH.THAM_LANG.TINH_CACH.60"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22938, 22939]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Trong chuyện tình cảm, bạn dễ tỏ ra lạnh nhạt và nhanh đổi lòng khi hết hứng thú. Hãy trân trọng người đi cùng mình và đừng vội buông tay lúc sóng gió."
+      - "Bạn thường đặt cái tôi lên trước nên dễ bị cho là hờ hững, thiếu mặn mà trong tình duyên. Tập lắng nghe và chia sẻ nhiều hơn sẽ giúp mối quan hệ bền chặt."
+  - id: "TV.MENH.THAM_LANG.TINH_CACH.61"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23535, 23536]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có lòng hướng về sự bình yên và đạo lý, nhưng vẫn còn nặng nợ với chuyện đời. Dù muốn buông bỏ, lòng bạn vẫn dễ vướng bận trước những rung động tình cảm."
+      - "Tâm bạn thích nếp sống tĩnh lặng, ít ham muốn nhưng lại khó dứt hẳn khỏi những ràng buộc đời thường. Bạn cần giữ vững nguyên tắc để không dễ lung lay khi gặp thử thách."
+  - id: "TV.MENH.CU_MON.TINH_CACH.53"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23775, 23776]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Năng lực của bạn vốn ẩn sâu bên trong, giống như viên ngọc quý còn nằm trong lớp đá. Chỉ qua những va chạm và rèn giũa quyết liệt, tài năng ấy mới lộ rõ."
+      - "Bạn là người có thực lực nhưng không bộc lộ ngay mà cần thử thách mạnh để mài giũa. Khi vượt qua được áp lực lớn, giá trị của bạn sẽ tỏa sáng rõ rệt."
+  - id: "TV.MENH.CHI.TINH_CACH.23"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24125, 24128]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nền tảng của bạn vốn sáng sủa nhưng dễ bị cản trở khiến nhiều việc khó trọn vẹn ngay từ đầu. Bạn cần trau dồi thêm chuyên môn và kiên trì để bù đắp lại."
+      - "Bạn có tố chất tốt nhưng hay gặp cảnh bị che khuất, làm nhiều mà thành quả chưa tương xứng. Hãy chịu khó học hỏi và chờ thời điểm chín muồi thay vì nóng vội."
+  - id: "TV.MENH.CHIEU.TINH_CACH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [10748]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có khiếu chữ nghĩa, ăn nói tinh tế và luôn có nét duyên ngầm trong cách ứng xử. Nếu gặp thêm người nâng đỡ và thời vận thuận, điểm mạnh này càng nổi bật."
+      - "Đầu óc bạn nhạy bén với học thuật, nghệ thuật và dễ tạo thiện cảm nhờ sự khéo léo. Khi có người dẫn đường hợp lúc, con đường phát triển của bạn sẽ càng rực rỡ."
+  - id: "TV.MENH.CHIEU.TINH_CACH.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19979]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn ham học hỏi và tiếp thu nhanh nên biết rộng, làm được nhiều việc khác nhau. Sự kết hợp giữa kiến thức và tay nghề giúp bạn xoay xở tốt trong nhiều hoàn cảnh."
+      - "Bạn là người nhiều tài lẻ, vừa có nền tảng chữ nghĩa vừa giỏi xoay xở việc thực tế. Nhờ chịu khó học cái mới, bạn hiếm khi bị bó hẹp trong một lĩnh vực."
+  - id: "TV.MENH.CHIEU.NGOAI_HINH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ngoai_hinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24981]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Diện mạo của bạn sáng sủa, hài hòa và toát lên nét duyên tự nhiên rất thu hút. Vẻ ngoài dễ mến giúp bạn tạo được ấn tượng sâu sắc ngay từ lần gặp đầu."
+      - "Bạn sở hữu vẻ ngoài ưa nhìn, thanh lịch cùng sức hấp dẫn riêng khó lẫn với người khác. Nét cuốn hút này khiến người xung quanh dễ chú ý và quý mến bạn."
+  - id: "TV.MENH.CHIEU.CONG_VIEC.29"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25069]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Trong công việc, bạn vừa có đầu óc tính toán bài bản vừa đủ quyết đoán khi bắt tay vào làm. Ít người giữ được sự cân bằng giữa tư duy và hành động như bạn."
+      - "Bạn giỏi cả việc lên kế hoạch trên giấy lẫn trực tiếp xử lý công việc ngoài thực tế. Nhờ sự toàn diện đó, bạn dễ gánh vác những vai trò quan trọng ở nơi làm việc."
+  - id: "TV.MENH.TU_VI.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [11555, 20599]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng may mắn tốt nên đường tiền bạc thường thuận lợi và ngày càng vững vàng. Càng về sau, tài sản và phúc phần của bạn càng dễ tăng tiến."
+      - "Chuyện tiền bạc của bạn khá sáng sủa, ít khi rơi vào cảnh thiếu thốn kéo dài. Bạn biết cách tạo uy tín để giữ vững nguồn thu và tích lũy lâu dài."
+  - id: "TV.MENH.THIEN_KHOC_THIEN_HU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8587, 21430, 24833, 8588, 21431, 24834]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Tuổi trẻ của bạn thường khá chật vật về tiền bạc, phải tự bươn chải từ bàn tay trắng. Từ ngoài ba mươi tuổi trở đi, kinh tế mới dần ổn định và dư dả."
+      - "Bạn thuộc mẫu người vất vả lúc đầu nhưng càng về sau càng có của ăn của để. Sau ngưỡng ba mươi tuổi, tài chính của bạn sẽ chuyển biến rõ theo hướng sung túc."
+  - id: "TV.MENH.BACH_HO_THIEN_DIEU.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8577, 13685, 24817]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Đường tình duyên và chuyện gia đình của bạn dễ gặp trắc trở, hay có điều phải bận lòng. Hãy giữ tinh thần vững vàng và chọn người thấu hiểu để cùng chia sẻ gánh nặng."
+      - "Trong đời sống vợ chồng và con cái, bạn thường hay suy nghĩ nhiều vì những chuyện trái ý. Học cách buông bớt lo âu và trò chuyện thẳng thắn sẽ giúp lòng nhẹ hơn."
+  - id: "TV.MENH.GIOI.TINH_CACH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [10895]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn vốn có học thức và uy tín tốt, nhưng chỉ một chút sơ sẩy cũng dễ dính lời ra tiếng vào. Hãy cẩn trọng trong lời nói để giữ trọn vẹn hình ảnh của mình."
+      - "Nền tảng tri thức và cách sống của bạn rất đáng quý, song lại hay gặp chuyện hiểu lầm làm vướng bận. Tránh vội vàng phản ứng trước tin đồn sẽ giúp bạn giữ bình yên."
+  - id: "TV.MENH.VU_KHUC.TAI_NANG.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13777]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có đôi tay khéo léo và đầu óc phù hợp với các ngành nghề kỹ thuật hoặc công nghệ. Lấy tay nghề chuyên môn làm gốc sẽ giúp bạn đứng vững mà không cần bon chen."
+      - "Điểm mạnh của bạn nằm ở kỹ năng thực hành tinh xảo và khả năng làm chủ công cụ. Nếu theo đuổi một nghề chuyên sâu, bạn sẽ dễ dàng tự lập và sống ổn định."
+  - id: "TV.MENH.THAM_LANG.CONG_VIEC.16"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16082]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ bị cuốn vào những công việc thiên về giao tiếp, giải trí hoặc môi trường nhiều cám dỗ. Chọn nghề nghiệp rõ ràng và giữ vững ranh giới cá nhân sẽ giúp bạn tránh rắc rối."
+      - "Công việc của bạn có xu hướng gắn với nghệ thuật, dịch vụ hoặc các mối quan hệ xã giao phức tạp. Tỉnh táo chọn môi trường làm việc lành mạnh là điều bạn nên ưu tiên."
+  - id: "TV.MENH.THAN_CU.TINH_CACH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [20588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Tính cách thuở trẻ và lối sống về sau của bạn gắn chặt với nhau, ít thay đổi theo thời gian. Điểm mạnh nhờ vậy càng rõ nét, nhưng thói quen xấu cũng dễ lặp lại."
+      - "Bạn là người nhất quán từ suy nghĩ đến hành động suốt nhiều giai đoạn cuộc đời. Nếu giữ được nề nếp tốt thì mọi thứ càng vững, còn đi chệch hướng sẽ khó quay lại."
+  - id: "TV.MENH.VU_KHUC.TIEN_BAC.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20622]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù có lúc kiếm được rất nhiều tiền, bạn vẫn dễ gặp biến cố làm hao hụt tài sản nặng nề. Quản lý dòng tiền chặt chẽ và tránh đầu tư mạo hiểm là cách tự bảo vệ mình."
+      - "Tiền bạc của bạn tuy có thể lên nhanh nhưng lại khó giữ bền nếu gặp nhiều sóng gió bất ngờ. Hãy luôn giữ một khoản dự phòng an toàn và đừng dồn hết vốn một chỗ."
+  - id: "TV.MENH.GIOI.TINH_CAM.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23043]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Đường gia đạo của bạn khá êm ấm, dễ gặp được người bạn đời hiền lành và biết nghĩ cho gia đình. Con cái sau này cũng thường ngoan ngoãn, khôn ngoan và có tương lai sáng."
+      - "Bạn có duyên gặp người chồng điềm đạm, tử tế và luôn sẵn sàng chia sẻ việc nhà. Chuyện con cái cũng mang lại cho bạn nhiều niềm vui và sự tự hào về sau."
+  - id: "TV.MENH.GIOI.TINH_CACH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23055]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang phong thái đĩnh đạc, đoan trang và dễ gây dựng được vị thế đáng nể trong xã hội. Cuộc sống của bạn thường đủ đầy, ít phải bận tâm chuyện thiếu trước hụt sau."
+      - "Nhờ cách sống chừng mực và đáng tin cậy, bạn dễ có danh tiếng tốt cùng đời sống sung túc. Dù ở môi trường nào, bạn cũng giữ được sự tôn trọng từ người xung quanh."
+  - id: "TV.MENH.THAN_CU.TINH_CACH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [25508]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Mức độ thuận lợi trong đời bạn còn tùy vào việc môi trường sống có hợp với bản tính hay không. Lúc gặp thế đi lên mọi việc sẽ trôi chảy, còn khi xuống sức cần giữ mình."
+      - "Nền tảng tính cách và lối sống của bạn có mở rộng mạnh hay không còn tùy từng giai đoạn. Bạn nên nhìn rõ lúc nào mình đang sung sức để tiến và lúc nào cần chậm lại."
+  - id: "TV.MENH.THIEN_TUONG.TAI_NANG.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [4605, 22956, 22957]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, tháo vát và rất biết cách vun vén cho cuộc sống gia đình đủ đầy. Không chỉ tự lo kinh tế, bạn còn là hậu phương vững chắc giúp chồng con phát triển."
+      - "Sự nhanh nhạy và đảm đang giúp bạn luôn giữ cho cửa nhà êm ấm, tiền bạc rủng rỉnh. Người bạn đời và con cái đều được nhờ rất nhiều từ sự chu đáo của bạn."
+  - id: "TV.MENH.THIEN_TUONG.TAI_NANG.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16109, 19618]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn vừa giữ được nét điềm đạm, đoan trang vừa có bản lĩnh và chí hướng rất mạnh mẽ. Trong nhiều việc lớn, sự sắc sảo và quyết đoán của bạn không hề thua kém ai."
+      - "Bên dưới vẻ ngoài chừng mực, bạn sở hữu trí tuệ lanh lợi và tinh thần dám nghĩ dám làm. Bạn đủ vững vàng để tự đứng mũi chịu sào khi gia đình hay công việc cần đến."
+  - id: "TV.MENH.THAI_AM.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [11575, 20642]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có phúc phần tốt nên những điều may mắn và thuận lợi thường tự tìm đến trong đời. Nhờ tính cách ôn hòa, bạn dễ tích tụ thêm phúc đức cho bản thân và gia đình."
+      - "Cuộc sống của bạn thường có sự nâng đỡ tự nhiên, gặp khó lại có lối mở bất ngờ. Sống nhẹ nhàng và biết nghĩ cho người khác giúp phúc khí của bạn ngày càng dày dặn."
+  - id: "TV.MENH.THIEN_DONG.TINH_CACH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13828, 19343]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tính tình hiền lành, dịu dàng và luôn giữ thái độ hòa nhã với mọi người xung quanh. Cách cư xử mềm mỏng, biết điều giúp bạn đi đâu cũng được người khác quý mến."
+      - "Bản tính bạn vốn lương thiện, nhẹ nhàng và không thích tranh chấp hơn thua với ai. Nhờ tâm tính hiền hòa ấy, bạn thường mang lại cảm giác dễ chịu cho người bên cạnh."
+  - id: "TV.MENH.THIEN_DONG.TAI_NANG.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16032, 22907]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn rất thông minh, lanh lợi và có khả năng giao tiếp khéo léo trong nhiều tình huống. Sự nhạy bén tự nhiên giúp bạn nhanh chóng nắm bắt ý người khác và xử lý việc gọn gàng."
+      - "Đầu óc bạn linh hoạt, tiếp thu nhanh và rất thạo cách ứng xử ngoài xã hội. Nhờ sự khôn khéo này, bạn dễ hòa nhập nhanh khi bước vào bất kỳ tập thể mới nào."
+  - id: "TV.MENH.CHIEU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [7981]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Kinh tế gia đình bạn khá vững vàng, cơm ăn áo mặc luôn đầy đủ và ít phải lo toan. Không chỉ riêng bạn, cả người thân trong nhà cũng được hưởng lây sự sung túc ấy."
+      - "Cuộc sống của bạn và gia đình thường ở mức dư dả, ăn tiêu thoải mái mà vẫn có tích lũy. Sự ổn định về tài chính giúp cả nhà giữ được nếp sinh hoạt êm ấm, đủ đầy."
+  - id: "TV.MENH.VO_CHINH_DIEU.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9607]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi đối mặt với những áp lực hay biến động lớn từ bên ngoài, bạn thường có xu hướng muốn tìm về sự tĩnh lặng. Lối sống giản dị hoặc tìm hiểu về tâm linh giúp bạn cảm thấy nhẹ lòng và bình an hơn."
+      - "Trước những sóng gió của cuộc đời, bạn dễ nảy sinh ý muốn tách mình khỏi sự xô bồ để tu dưỡng tâm tính. Việc giữ cho lòng thanh thản và hướng thiện chính là điểm tựa vững chắc nhất cho bạn."
+  - id: "TV.MENH.CHIEU.CONG_VIEC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [12825]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Con đường sự nghiệp của bạn khá sáng sủa, dễ từng bước tiến lên những vị trí có quyền hành. Khi nắm trọng trách trong tay, bạn thường làm việc trôi chảy và được nhiều người nể trọng."
+      - "Bạn có cơ hội đảm nhận các vai trò quản lý hoặc vị trí có tiếng nói lớn trong công việc. Nhờ tầm nhìn sáng và cách làm hợp lý, con đường thăng tiến của bạn rất rộng mở."
+  - id: "TV.MENH.CHIEU.CONG_VIEC.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19984]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nhờ sự kết hợp giữa tư duy nhạy bén và sự hỗ trợ đắc lực từ những người xung quanh, bạn có nhiều cơ hội đảm nhận các vị trí quan trọng. Sự nghiệp của bạn hứa hẹn sẽ đạt được những bước tiến xa và vững chắc."
+      - "Bạn thường nhận được sự giúp sức kịp thời từ đồng nghiệp để hoàn thành tốt những trọng trách lớn. Khả năng làm việc chuyên nghiệp cùng sự đồng lòng của tập thể giúp bạn dễ dàng vươn tới các cấp quản lý cao."
+  - id: "TV.MENH.CHIEU.TINH_CACH.14"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21811]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sống đàng hoàng, trọng chữ tín nên đi đâu cũng dễ gặp người tốt sẵn lòng nâng đỡ. Cả lúc thuận lợi lẫn khi gặp khó, xung quanh bạn luôn có người chỉ đường kịp lúc."
+      - "Trong cách cư xử hằng ngày, bạn toát lên sự ngay thẳng khiến người khác nể trọng và muốn giúp sức. Mạng lưới quý nhân luôn hiện diện âm thầm để hỗ trợ bạn vượt qua bước ngoặt."
+  - id: "TV.MENH.THAI_DUONG.CONG_VIEC.35"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13712, 13713, 13714, 13715]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Sự nghiệp của bạn có nhiều cơ hội tỏa sáng rực rỡ và nhanh chóng tạo được tên tuổi lớn. Khi gặp thêm người tốt hỗ trợ, bạn dễ đạt đến vị trí cao và được trọng vọng."
+      - "Bạn mang năng lượng làm việc hăng hái, rõ ràng nên rất dễ nổi bật trong tập thể. Gặp đúng môi trường thuận lợi, con đường thăng tiến và uy tín của bạn sẽ vươn lên cao."
+  - id: "TV.MENH.TU_VI.TINH_CACH.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15481, 15482]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi gặp phải những thử thách hay va chạm không như ý trong cuộc sống, bạn thường có xu hướng tìm đến sự an nhiên và thoát tục. Việc chú trọng vào đời sống tinh thần giúp bạn giữ được sự điềm đạm trước mọi biến động."
+      - "Trước những áp lực từ môi trường xung quanh, bạn dễ chọn cách sống nhẹ nhàng và ít màng đến danh lợi hơn. Sự tĩnh lặng trong tâm hồn là nơi bạn tìm thấy sức mạnh để vượt qua những giai đoạn khó khăn."
+  - id: "TV.MENH.THAI_AM.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [929]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Sức khỏe của bạn vốn dễ bị hao hụt nên hay gặp những đợt ốm vặt hoặc mệt mỏi kéo dài. Bạn cần giữ nếp sinh hoạt điều độ, nghỉ ngơi đủ giấc và đi khám định kỳ."
+      - "Dù bề ngoài trông khá ổn, sức đề kháng của bạn lại không thật sự bền bỉ khi làm quá sức. Hãy chú ý lắng nghe cơ thể và chăm sóc bản thân sớm trước khi kiệt sức."
+  - id: "TV.MENH.THIEN_CO.TINH_CACH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [7943]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Đầu óc bạn xoay chuyển rất nhanh nhưng khi túng bấn dễ nảy sinh ý nghĩ đi đường tắt. Giữ vững ranh giới đạo đức và làm ăn minh bạch là điều bạn phải luôn tự nhắc mình."
+      - "Sự khôn ngoan của bạn nếu dùng sai chỗ dễ biến thành toan tính vụ lợi, thiếu ngay thẳng. Bạn nên chọn môi trường sống đàng hoàng và kiên quyết nói không với những việc làm khuất tất."
+  - id: "TV.MENH.THAI_AM.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [7993]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nếu rời quê hương đi lập nghiệp ở nơi xa, cuộc sống của bạn lại chuyển biến rất tốt đẹp. Bạn dễ xây dựng được kinh tế khá giả cùng thể trạng khỏe mạnh, dẻo dai theo năm tháng."
+      - "Đi xa khỏi gia đình chính là bước ngoặt giúp bạn có sức khỏe tốt và tài chính vững vàng. Sự thay đổi môi trường sống ấy mang lại cho bạn sự sung túc và bình an lâu dài."
+  - id: "TV.MENH.VU_KHUC.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [11565]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nhờ sống ngay thẳng và gặp nhiều người tốt trợ giúp, phúc phần của bạn khá dày dặn và bền lâu. Cuộc sống về sau thường êm ấm, sức khỏe dẻo dai và ít gặp biến cố nặng."
+      - "Khi bước vào môi trường thuận lợi, uy tín của bạn tăng lên kéo theo phúc khí ngày càng vững. Bạn dễ giữ được đời sống yên ổn, khỏe mạnh và trọn vẹn về tinh thần lẫn vật chất."
+  - id: "TV.MENH.LOC_TON.TIEN_BAC.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15196]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nếu làm việc đơn độc và quá khép kín, bạn dễ bị sức ép từ hai phía làm cạn tiền bạc. Hãy tìm người đồng hành tin cậy và cởi mở hợp tác để giữ vững nguồn thu của mình."
+      - "Bạn có duyên với tiền bạc nhưng nếu đứng một mình thì rất khó giữ, dễ rơi cảnh túng thiếu. Biết chia sẻ lợi ích và dựa vào tập thể sẽ giúp bạn tránh cảnh chật vật kéo dài."
+  - id: "TV.MENH.THIEN_CO.CONG_VIEC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15979]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Trong công việc, bạn xử lý mọi tình huống rất khéo léo, vững vàng và không hề thua kém ai. Sự tỉnh táo giúp bạn dễ dàng gánh vác những đầu việc khó nhằn nhất."
+      - "Bạn làm việc có bài bản, chắc tay và luôn giữ được sự bình tĩnh khi giải quyết vấn đề. Năng lực thực tế của bạn đủ sức vượt qua cả những đồng nghiệp dày dạn kinh nghiệm."
+  - id: "TV.MENH.THIEN_CO.CONG_VIEC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22870]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nhờ đầu óc nhanh nhạy lại có người nâng đỡ đúng lúc, bạn làm việc rất sắc sảo và hiệu quả. Khả năng xoay xở của bạn khiến nhiều người xung quanh phải nể phục."
+      - "Khi có điều kiện thuận lợi, tài xoay xở và tính toán công việc của bạn phát triển rất mạnh. Bạn đủ bản lĩnh để tự lập sự nghiệp lớn mà không cần dựa dẫm vào ai."
+  - id: "TV.MENH.HUU_BAT.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16194]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn rất biết cách thu vén, làm hậu phương vững chắc giúp chồng yên tâm phát triển và con nên người. Gia đình nhờ vậy luôn êm ấm, đủ đầy và trọn vẹn niềm vui."
+      - "Sự khéo léo và chu đáo của bạn mang lại nhiều may mắn cho con đường của chồng con. Cuộc sống gia đình bạn thường viên mãn, ít thiếu thốn cả về tình cảm lẫn vật chất."
+  - id: "TV.MENH.THIEN_TUONG.NGOAI_HINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ngoai_hinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19642]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nhan sắc nổi bật, nét đẹp duyên dáng khiến người khác khó rời mắt khi tiếp xúc. Tuy vậy, cá tính mạnh khiến bạn dễ lấn lướt bạn đời nếu không biết nhường nhịn."
+      - "Vẻ ngoài xinh đẹp và phong thái tự tin là lợi thế rất lớn của bạn trong giao tiếp. Điều bạn cần giữ là sự mềm mỏng trong gia đình để người bạn đời không thấy áp lực."
+  - id: "TV.MENH.THIEN_DONG.TAI_NANG.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20628]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn nhanh trí, lanh lợi và thường xử lý công việc rất trôi chảy nhờ có người phụ giúp. Cuộc sống của bạn khá nhẹ nhàng, hay gặp may mắn bất ngờ như có lộc tự nhiên đưa tới."
+      - "Đầu óc sáng láng cộng thêm vận may tốt giúp bạn bắt tay vào việc gì cũng dễ xong xuôi. Bạn thường được hưởng nhiều điều thuận lợi mà không phải vất vả tranh giành quá mức."
+  - id: "TV.MENH.THIEN_DONG.TAI_NANG.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20629]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, nhanh nhẹn và dễ gặp được nhiều điều kiện tốt nâng đỡ trong cuộc sống. Nhờ vậy, bạn thường hưởng cảnh sung túc, an nhàn mà ít phải chịu cảnh lao lực."
+      - "Sự khéo léo và lanh lợi giúp mọi việc của bạn diễn ra nhẹ nhàng, ít gặp trắc trở lớn. Bạn có số hưởng đời sống vật chất thoải mái, được chăm lo chu toàn."
+  - id: "TV.MENH.TU_VI.TINH_CACH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21808]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có phong thái của người dẫn dắt và luôn có những cộng sự đắc lực đứng bên hỗ trợ. Nhờ biết dùng người và được lòng tập thể, bạn dễ gánh vác trọn vẹn các việc lớn."
+      - "Khi bạn đứng ra chủ trì một công việc, xung quanh thường có người sẵn sàng chung tay giúp sức. Uy tín cá nhân cùng sự ủng hộ ấy tạo nên thế đứng rất vững vàng cho bạn."
+  - id: "TV.MENH.THIEN_TUONG.CONG_VIEC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21822]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn rất hợp với những ngành nghề đòi hỏi kỷ luật thép như pháp luật, thanh tra hoặc quản lý vận hành. Trong môi trường nghiêm minh và quyết liệt, uy tín của bạn càng nổi bật."
+      - "Tính cách nguyên tắc và dứt khoát giúp bạn tiến xa ở các vị trí cầm trịch, giữ gìn trật tự. Càng làm việc đòi hỏi bản lĩnh và sự công bằng, bạn càng dễ khẳng định vị thế."
+  - id: "TV.MENH.VO_CHINH_DIEU.TAI_NANG.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22032]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn rất thông minh, sáng tạo và có nhiều tài lẻ trong nhiều lĩnh vực khác nhau. Tuy vậy, sự nghiệp của bạn dễ thay đổi thất thường nên cần kiên trì theo một hướng lâu dài."
+      - "Nhờ đầu óc linh hoạt, bạn học nhanh và làm được nhiều việc khiến người khác nể phục. Điều cần lưu ý là tập trung xây nền móng chắc chắn thay vì dàn trải quá nhiều thứ."
+  - id: "TV.MENH.GIOI.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23026]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sống đoan trang, biết trước sau và rất khéo vun đắp cho hạnh phúc gia đình. Sự tháo vát của bạn mang lại nhiều may mắn cho công việc của chồng và tương lai con cái."
+      - "Với lối sống chừng mực và nhanh nhẹn, bạn vừa giữ nét nết na vừa hỗ trợ đắc lực cho người thân. Gia đình có bạn làm hậu phương thường ngày càng khá giả và êm ấm."
+  - id: "TV.MENH.DA_LA.TINH_CACH.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23030]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Cuộc sống vật chất của bạn khá ổn định, chuyện ăn mặc chi tiêu ít khi phải lo nghĩ. Tuy nhiên, bạn dễ chiều theo cảm xúc bản năng trong chuyện tình cảm nên cần giữ ranh giới."
+      - "Bạn không phải bận tâm nhiều về chuyện cơm áo nhưng lại dễ bị cảm xúc riêng tư chi phối. Học cách tiết chế ham muốn và giữ sự chung thủy sẽ giúp bạn tránh nhiều rắc rối."
+  - id: "TV.MENH.GIOI.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23071]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nếu bạn là nữ, cuộc sống thường gặp nhiều may mắn và dễ có được sự sung túc. Bạn còn mang lại nhiều điều tốt đẹp cho chồng con."
+      - "Phụ nữ có nét này thường sở hữu cuộc sống dư dả và địa vị cao. Gia đình bạn cũng nhờ đó mà êm ấm, thuận lợi hơn."
+  - id: "TV.MENH.GIOI.TINH_CAM.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23083]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi bạn dễ bị tác động bởi môi trường bên ngoài, đời sống tình cảm thường gặp nhiều sóng gió. Sự xa cách trong các mối quan hệ là điều khó tránh."
+      - "Nếu thiếu đi điểm tựa nội tại vững chắc, bạn dễ gặp trắc trở trong hôn nhân. Những áp lực từ hoàn cảnh khiến tình cảm dễ nảy sinh rạn nứt."
+  - id: "TV.MENH.THAM_LANG.CONG_VIEC.18"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23466]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù đôi khi còn ham chơi, nhưng bạn lại có khả năng học tập rất xuất sắc. Bạn dễ dàng nắm bắt kiến thức và đạt kết quả cao trong thi cử."
+      - "Khả năng tư duy nhạy bén giúp bạn tinh thông nhiều lĩnh vực học thuật. Bạn thường gặt hái được những thành tựu lớn nhờ sự thông minh của mình."
+  - id: "TV.MENH.THIEN_DONG.TINH_CACH.13"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23893]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường xuyên gặp phải những biến động bất ngờ khiến tâm lý dễ rơi vào trạng thái bất ổn. Những kế hoạch cá nhân hay bị gián đoạn bởi các yếu tố khách quan ngoài tầm kiểm soát."
+      - "Cuộc sống của bạn dễ nảy sinh những tình huống trớ trêu gây cản trở sự phát triển tự nhiên. Bạn cần rèn luyện bản lĩnh vững vàng để đối mặt với những thay đổi đột ngột."
+  - id: "TV.MENH.CHIEU.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23947]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có xu hướng được hưởng cuộc sống bình yên và nhẹ nhàng. Sức khỏe dồi dào giúp bạn tận hưởng niềm vui bên người thân lâu dài."
+      - "Cuộc đời bạn thường trôi qua trong sự an nhàn và ít khi phải lo nghĩ. Sự may mắn giúp bạn có được sự thảnh thơi và tuổi thọ cao."
+  - id: "TV.MENH.THAI_AM.TINH_CACH.21"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24304]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Những rào cản ban đầu lại giúp tư duy của bạn thêm phần sắc sảo. Bạn biết cách chuyển hóa khó khăn thành cơ hội để tỏa sáng hơn."
+      - "Sự kìm tỏa từ môi trường giúp bạn rèn luyện tính cách trở nên điềm đạm. Nhờ đó, vẻ đẹp tâm hồn và trí tuệ của bạn càng thêm rõ nét."
+  - id: "TV.MENH.THAI_AM.TINH_CACH.22"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24305]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Sự khoáng đạt trong suy nghĩ giúp bạn thoát khỏi những u tối của hoàn cảnh. Bạn luôn tìm thấy hướng đi mới mẻ để phát triển bản thân."
+      - "Khi tâm thế trở nên tự do, bạn sẽ nhìn nhận mọi việc sáng suốt hơn. Những bế tắc cũ nhanh chóng được dọn sạch để đón nhận điều tốt đẹp."
+  - id: "TV.MENH.THAI_AM.TINH_CACH.23"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24306]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Cách nhìn nhận vấn đề khác biệt giúp bạn vượt qua những giới hạn thông thường. Bạn dễ dàng tìm thấy ánh sáng ngay trong những tình huống khó khăn."
+      - "Sự thay đổi về tư duy giúp cuộc sống của bạn trở nên rạng rỡ hơn. Bạn không còn bị bó buộc bởi những quan niệm cũ kỹ, lạc hậu."
+  - id: "TV.MENH.LOC_TON.TIEN_BAC.28"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24494]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có khả năng tích lũy tài chính rất tốt và dễ trở nên giàu có. Những cơ hội kinh doanh thường đến với bạn một cách tự nhiên."
+      - "Nguồn tài sản của bạn thường rất vững chắc và có xu hướng tăng dần. Bạn biết cách quản lý tiền bạc để xây dựng cuộc sống thịnh vượng."
+  - id: "TV.MENH.THIEN_KHOI.CONG_VIEC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24926]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Con đường học vấn của bạn rất hanh thông với nhiều bằng cấp giá trị. Bạn thường đạt được thành công ngay từ những lần thử sức đầu tiên."
+      - "Bạn có duyên với việc thi cử và dễ dàng đạt được vị trí mong muốn. Sự thông tuệ giúp bạn sớm khẳng định được năng lực của bản thân."
+  - id: "TV.MENH.HONG_LOAN.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25156]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có thể gặp nhiều khó khăn về tài chính trong cuộc sống."
+      - "Điều kiện kinh tế của bạn thường thiếu hụt và khó tích lũy."
+  - id: "TV.MENH.THIEN_MA.CONG_VIEC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25237]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sở hữu tinh thần mạnh mẽ và khả năng dẫn dắt tập thể rất khéo léo."
+      - "Sự kiên trì giúp bạn gặt hái nhiều kết quả tốt trong những lĩnh vực đòi hỏi tính kỷ luật cao."
+  - id: "TV.MENH.THIEN_TUONG.TINH_CACH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25675]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nếu là nữ, tâm hồn lãng mạn đôi khi khiến bạn thiếu đi sự tỉnh táo cần thiết."
+      - "Cảm xúc dâng trào dễ làm bạn xao nhãng và đưa ra những lựa chọn chưa thực sự thấu đáo."
+  - id: "TV.MENH.PHA_TOAI.TINH_CACH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [12041]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có khả năng rèn luyện bản thân để kiểm soát tốt những mong muốn cá nhân."
+      - "Sự tự chủ giúp bạn điều chỉnh những tham vọng trở nên hài hòa và thực tế hơn."
+  - id: "TV.MENH.CHI.CONG_VIEC.15"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15424]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nhiều cơ hội để đạt được sự vẻ vang và nhận được sự nể trọng trong công việc."
+      - "Con đường sự nghiệp hứa hẹn mang lại cho bạn cuộc sống sung túc và nhiều niềm tự hào."
+  - id: "TV.MENH.LOC_TON_THIEN_MA.CONG_VIEC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22140]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù có năng lực nhưng những yếu tố khách quan dễ gây cản trở cho việc học hành của bạn."
+      - "Bạn cần nỗ lực nhiều hơn vì con đường thi cử đôi khi gặp những thử thách không mong đợi."
+  - id: "TV.MENH.CHI.TINH_CACH.26"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25469]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Tâm lý của bạn đôi khi thiếu sự nhất quán và khiến người khác cảm thấy khó hiểu."
+      - "Suy nghĩ của bạn thường rơi vào trạng thái lửng lơ hoặc khó đưa ra lựa chọn dứt khoát."
+  - id: "TV.MENH.TRANG_SINH.NGOAI_HINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ngoai_hinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3863, 5313]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sở hữu vóc dáng đầy đặn cùng nguồn năng lượng dồi dào trong cơ thể."
+      - "Nền tảng thể chất tốt giúp bạn duy trì được sự dẻo dai và sức bền đáng nể."
+  - id: "TV.MENH.KINH_DUONG.NGOAI_HINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ngoai_hinh"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3474, 8354]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có thân hình cao lớn với những đường nét trên khuôn mặt khá rõ rệt và góc cạnh."
+      - "Vẻ ngoài của bạn mang nét khỏe khoắn cùng đôi mắt nổi bật và làn da trầm đậm màu."
+  - id: "TV.MENH.VAN_KHUC.TAI_NANG.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [4641, 23010]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ có nét ưa nhìn, đầu óc lanh lợi và hay gặp nhiều may mắn."
+      - "Với nữ giới, bạn thường có vẻ ngoài sáng sủa, nhanh ý và cuộc sống dễ có phần êm ả."
+  - id: "TV.MENH.THIEN_DONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [11566, 20625]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sở hữu tính cách hiền lành và nhân hậu. Nhờ lối sống ôn hòa, bạn thường gặp nhiều may mắn và có sức khỏe dẻo dai."
+      - "Lối sống tử tế giúp bạn có tâm thế bình an. Đây là nền tảng để bạn hưởng cuộc sống dài lâu cùng nhiều điều tốt lành."
+  - id: "TV.MENH.THIEN_TUONG.CONG_VIEC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18944, 20666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có khả năng tự chủ cao và luôn quyết đoán trong mọi việc. Đặc điểm này giúp bạn dễ dàng đạt được vị trí cao trong sự nghiệp."
+      - "Sự quyết tâm giúp bạn gặt hái nhiều thành tựu lớn. Bạn thường nắm giữ những vai trò quan trọng và có cuộc sống sung túc."
+  - id: "TV.MENH.LOC_TON.TIEN_BAC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [12442, 20130]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có xu hướng kiểm soát tài chính quá mức chặt chẽ. Đôi khi sự cẩn thận này khiến bạn trở nên khắt khe và thiếu cởi mở."
+      - "Thói quen quá chi li trong chi tiêu có thể làm bạn mất đi sự phóng khoáng. Bạn nên học cách chia sẻ để cuộc sống nhẹ nhàng hơn."
+  - id: "TV.MENH.LOC_TON_THIEN_MA.TAI_NANG.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22139, 24557]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tư duy sắc bén và khả năng học vấn vượt trội. Con đường thi cử và học thuật của bạn thường gặp nhiều thuận lợi."
+      - "Khả năng văn chương và trí tuệ giúp bạn dễ dàng đạt được những thứ hạng cao. Bạn có tiềm năng lớn để tiến xa trên con đường học vấn."
+  - id: "TV.MENH.CHIEU.TINH_CACH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13596]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn nhận được sự hỗ trợ từ môi trường xung quanh để phát triển bản thân. Dù không quá rực rỡ nhưng cuộc sống của bạn luôn ổn định."
+      - "Các yếu tố bên ngoài mang lại cho bạn những cơ hội thuận lợi nhất định. Bạn có nền tảng tốt để xây dựng sự nghiệp vững vàng."
+  - id: "TV.MENH.THIEN_CO.CONG_VIEC.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19170]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Trí tuệ linh hoạt giúp bạn luôn tìm ra giải pháp cho mọi vấn đề. Khi gặp điều kiện thuận lợi, bạn sẽ nhanh chóng đạt được thành công."
+      - "Bạn là người có nhiều sáng kiến và mưu lược trong công việc. Sự nhạy bén này mang lại cho bạn những bước tiến xa và bền vững."
+  - id: "TV.MENH.VAN_XUONG.TINH_CACH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19950]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù gặp phải những thử thách khắc nghiệt, bạn vẫn giữ được cốt cách thanh cao. Sự hiểu biết giúp bạn vượt qua nghịch cảnh một cách tự tại."
+      - "Nền tảng tri thức vững vàng bảo vệ bạn trước những biến cố cuộc đời. Bạn luôn duy trì được giá trị bản thân trong mọi hoàn cảnh."
+  - id: "TV.MENH.CHIEU.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20094]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Sự hỗ trợ từ đồng nghiệp và hoàn cảnh giúp tài chính của bạn luôn vững vàng. Bạn thường xuyên có được cuộc sống đầy đủ và ấm no."
+      - "Công việc thuận lợi mang lại cho bạn nguồn thu nhập ổn định. Đời sống vật chất của bạn luôn dư dả nhờ những cơ hội may mắn."
+  - id: "TV.MENH.TU_VI.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21402]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn cần thận trọng để tránh những rắc rối trong các mối quan hệ tình cảm. Đôi khi sự thiếu trung thực có thể gây ra những hiểu lầm lớn."
+      - "Khuynh hướng nuông chiều cảm xúc cá nhân dễ dẫn bạn vào những tình huống phức tạp. Hãy giữ sự chân thành để bảo vệ hạnh phúc bền lâu."
+  - id: "TV.MENH.THIEN_DONG.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23892]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi nhận được nhiều sự hỗ trợ tốt, sức khỏe của bạn sẽ rất bền bỉ. Bạn có khả năng phục hồi nhanh và sống rất thọ."
+      - "Sự kết hợp của các yếu tố may mắn giúp bạn có một cơ thể khỏe mạnh. Bạn thường tận hưởng cuộc sống dài lâu và an nhàn."
+  - id: "TV.MENH.TUAN.TINH_CACH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3838]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Giai đoạn đầu đời của bạn thường gặp nhiều thử thách và vất vả. Bạn có xu hướng phải tự lập sớm hoặc rời xa gia đình để tự gây dựng sự nghiệp."
+      - "Bạn thường trải qua tuổi trẻ khá gian nan và ít gặp được thời cơ thuận lợi. Những khó khăn ban đầu buộc bạn phải rèn luyện bản lĩnh tự đứng vững trên đôi chân mình."
+  - id: "TV.MENH.TUAN.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [11842]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Mọi việc khi mới bắt đầu thường gặp cản trở khiến bạn tốn nhiều công sức. Bạn cần kiên trì vượt qua giai đoạn đầu khó khăn để đạt kết quả."
+      - "Công việc của bạn lúc khởi sự thường không suôn sẻ ngay từ đầu. Bạn phải nỗ lực gấp nhiều lần người khác mới có thể vận hành ổn định."
+  - id: "TV.MENH.TUAN.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [16527]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Kinh tế của gia đình có thể gặp giai đoạn khó khăn hoặc kém ổn định. Việc kinh doanh của người thân dễ đối mặt với rủi ro giảm sút."
+      - "Nguồn tài chính từ phía cha mẹ bạn đôi khi không được thuận lợi. Công việc làm ăn của gia đình dễ gặp những biến động không mong muốn."
+  - id: "TV.MENH.CHI.TINH_CACH.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [7910, 7911]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tiềm năng sở hữu khối tài sản lớn và cuộc sống sung túc. Nếu không đi theo con đường quyền lực thì bạn vẫn rất giàu có."
+      - "Cơ hội trở thành người có điều kiện kinh tế vượt trội luôn rộng mở với bạn. Cuộc đời bạn hứa hẹn sự dư dả và vị thế cao trong xã hội."
+  - id: "TV.MENH.THAM_LANG.TINH_CACH.51"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13456, 13457]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn mang nét thu hút tự nhiên và dễ gây ấn tượng với người khác giới. Nếu biết rèn luyện bản thân, bạn sẽ đạt được nhiều thành tựu lớn."
+      - "Vẻ ngoài của bạn thường duyên dáng và có sức lôi cuốn đặc biệt. Khi kết hợp với môi trường tốt, bạn sẽ có một cuộc đời rực rỡ."
+  - id: "TV.MENH.THIEN_DONG.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13808, 13809]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng thể chất tốt và khả năng sống rất thọ. Sức khỏe dẻo dai giúp bạn tận hưởng cuộc sống dài lâu đến tuổi già."
+      - "Cơ thể bạn có sức đề kháng tuyệt vời trước các nguy cơ bệnh tật. Bạn thường có tuổi thọ cao và ít khi gặp vấn đề sức khỏe nghiêm trọng."
+  - id: "TV.MENH.CHI.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15336, 15337]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Cuộc sống của bạn luôn tràn ngập sự sang trọng và đầy đủ về vật chất. Bạn thường xuyên gặp may mắn để duy trì sự giàu sang bền vững."
+      - "Bạn có số hưởng thụ cuộc sống xa hoa và không phải lo lắng chuyện tiền bạc. Mọi điều kiện kinh tế đều tìm đến giúp bạn luôn dư dả."
+  - id: "TV.MENH.LIEM_TRINH.CONG_VIEC.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15483, 15484]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có xu hướng phù hợp với các công việc mang tính hỗ trợ hoặc thực hiện nhiệm vụ cụ thể."
+      - "Trong môi trường làm việc, bạn thường đóng vai trò là người hoàn thành tốt các phần việc được giao."
+  - id: "TV.MENH.CU_MON.TIEN_BAC.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [17691, 17693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Tài năng tiềm ẩn của bạn sẽ mang lại sự giàu có hiếm ai bì kịp. Bạn có cơ hội sở hữu những nguồn lợi nhuận lớn một cách bất ngờ."
+      - "Khả năng tài chính của bạn cực kỳ mạnh mẽ và vượt trội so với số đông. Bạn dễ dàng đạt được sự thịnh vượng nhờ những giá trị cốt lõi."
+  - id: "TV.MENH.LIEM_TRINH.CONG_VIEC.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23393, 23394]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn nên ưu tiên lựa chọn các ngành nghề liên quan đến kỹ thuật hoặc công nghệ. Những lĩnh vực đòi hỏi sự khéo léo sẽ giúp bạn ổn định hơn."
+      - "Lĩnh vực sản xuất hoặc ứng dụng máy móc rất phù hợp với khả năng của bạn. Tập trung vào chuyên môn kỹ thuật giúp bạn tránh được những rắc rối."
+  - id: "TV.MENH.LIEM_TRINH.CONG_VIEC.13"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23395, 23396]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi gặp nhiều yếu tố hỗ trợ thuận lợi, bạn có khả năng đạt được vị trí cao trong các cơ quan hành chính."
+      - "Nếu hội tụ đủ các điều kiện may mắn, con đường sự nghiệp của bạn sẽ rộng mở với những vai trò quản lý chuyên nghiệp."
+  - id: "TV.MENH.THAM_LANG.CONG_VIEC.34"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23485, 23486]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Sự kết hợp của các nguồn năng lượng mạnh mẽ giúp bạn dễ dàng đạt tới những vị trí lãnh đạo then chốt."
+      - "Bạn có tiềm năng gặt hái thành công lớn và nắm giữ những trọng trách quan trọng trong bộ máy tổ chức."
+  - id: "TV.MENH.CU_MON.TINH_CACH.52"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23772, 23774]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Năng lực tiềm ẩn của bạn cần những thử thách mang tính đột phá để có thể bộc lộ và tỏa sáng rực rỡ."
+      - "Giống như viên ngọc quý trong đá, bạn cần trải qua quá trình rèn luyện khắt khe để khẳng định giá trị bản thân."
+  - id: "TV.MENH.THIEN_LUONG.TINH_CACH.24"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23969, 23970]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn là người yêu thích sự tự do, thường có xu hướng tìm kiếm những trải nghiệm mới lạ và thích dịch chuyển."
+      - "Tâm hồn bạn luôn hướng ngoại, thích khám phá những vùng đất mới và tận hưởng cuộc sống phóng khoáng."
+  - id: "TV.MENH.LINH_TINH.TINH_CACH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24772, 24774]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sở hữu tinh thần dũng cảm và ý chí kiên cường, luôn sẵn sàng đối mặt với mọi khó khăn thử thách."
+      - "Khí chất mạnh mẽ và lòng quyết tâm giúp bạn luôn giữ vững phong thái hiên ngang trong mọi hoàn cảnh."
+  - id: "TV.MENH.THIEN_LUONG.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [948]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nếu bạn là nữ, chuyện tình cảm dễ gặp ngăn trở nên cần cân nhắc kỹ trước khi quyết định gắn bó lâu dài."
+      - "Đời sống lứa đôi của bạn có thể trải qua nhiều thăng trầm, việc kết hôn quá sớm dễ dẫn đến những nỗi buồn chia ly."
+  - id: "TV.MENH.THIEN_DIEU.TAI_NANG.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3758]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có xu hướng thích hưởng thụ và dễ bị tác động bởi ý kiến bên ngoài, khiến việc tập trung học tập bị hạn chế."
+      - "Sự thiếu quyết đoán và tâm lý ham vui có thể trở thành rào cản trên con đường xây dựng sự nghiệp của bạn."
+  - id: "TV.MENH.CU_MON.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [4166]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Nếu bạn là nữ, cần chú trọng giữ gìn danh tiếng và sự hòa thuận trong các mối quan hệ tình cảm cá nhân."
+      - "Bạn nên cẩn trọng trong lối sống để tránh những hiểu lầm không đáng có làm ảnh hưởng đến hạnh phúc gia đình."
+  - id: "TV.MENH.THIEN_DIEU.TINH_CACH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [5266]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có tâm hồn nhạy cảm, đôi khi hơi sa đà vào những thú vui nhất thời hoặc các vấn đề tâm linh huyền bí."
+      - "Xu hướng sống thiên về cảm xúc và nhu cầu hưởng thụ cá nhân có thể khiến bạn dễ bị lôi cuốn vào lối sống thiếu kiểm soát."
+  - id: "TV.MENH.THIEN_DIEU.TINH_CACH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [20415]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường có tâm lý đa nghi và dành nhiều sự quan tâm đến vẻ bề ngoài cũng như những sức hút cá nhân."
+      - "Tính cách của bạn có phần kín đáo, đôi khi suy nghĩ quá nhiều và dễ bị hấp dẫn bởi những điều lãng mạn."
+  - id: "TV.MENH.THIEN_DIEU.TINH_CACH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [21512]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ gặp rắc rối lớn nếu sa vào chuyện cờ bạc hay rượu chè. Hãy đặt giới hạn rõ ràng cho mình để tránh vướng vào những thú vui này."
+      - "Tính cách của bạn có phần ham vui, dễ bị cuốn theo bài bạc hoặc men rượu. Nếu biết giữ mình từ sớm, bạn sẽ tránh được nhiều phiền phức."
+  - id: "TV.MENH.THIEN_Y.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [5304]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn rất ưa sạch sẽ và kỹ tính trong sinh hoạt, nhưng sức khỏe hay vặt vãnh nên thường xuyên phải dùng thuốc. Hãy hỏi ý kiến bác sĩ trước khi uống, tránh tự ý dùng thuốc quá tay."
+      - "Người như bạn luôn giữ gìn vệ sinh gọn gàng nhưng thể trạng dễ mệt mỏi, hay cần tới thuốc men. Nên theo dõi sức khỏe đều đặn thay vì hễ mệt là tìm đến thuốc."
+  - id: "TV.MENH.THIEN_Y.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [6622]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Thể trạng của bạn vốn sạch sẽ, sức đề kháng tốt nên ít khi bị ốm vặt hay bệnh nặng. Chỉ cần giữ nếp sinh hoạt điều độ, bạn sẽ duy trì được phong độ bền lâu."
+      - "Bạn có nền tảng sức khỏe khá vững, cơ thể khỏe khoắn và hiếm khi phải lo chuyện đau yếu. Nhờ biết chăm chút bản thân, bạn thường giữ được sự dẻo dai suốt nhiều năm."
+  - id: "TV.MENH.DIA_KIEP.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8443]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có sức hút tự nhiên với người khác nhưng chuyện tình cảm dễ gặp sóng gió, kéo theo nhiều lời bàn tán. Hãy giữ ranh giới rõ ràng trong các mối quan hệ để bảo vệ uy tín và sự bình yên."
+      - "Duyên tình của bạn thường nhiều trắc trở, đôi lúc một bước lỡ dễ ảnh hưởng đến tiếng tăm cá nhân. Sự tỉnh táo và chọn lọc bạn đồng hành sẽ giúp bạn tránh được nhiều tổn thương."
+  - id: "TV.MENH.DIA_KHONG.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8444]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Vẻ ngoài thu hút khiến bạn dễ vướng vào những mối tình phức tạp, từ đó sinh chuyện điều tiếng không hay. Biết dừng đúng lúc và trân trọng giá trị bản thân sẽ giúp bạn giữ được sự an ổn."
+      - "Chuyện tình duyên của bạn hay gặp cảnh éo le, dễ chịu thiệt thòi về tình cảm lẫn danh tiếng. Hãy giữ lòng vững vàng, đừng vì cả nể hay cảm xúc nhất thời mà đánh mất nguyên tắc."
+  - id: "TV.MENH.VU_KHUC.TINH_CACH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [9794]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có năng lực và sự nhạy bén, nhưng lúc thiếu kiềm chế lại dễ tính toán vụ lợi, làm mất lòng tin của người xung quanh. Giữ chữ tín và rèn sự tử tế sẽ giúp tài năng của bạn đi đường dài."
+      - "Khi gặp áp lực hoặc ham muốn lợi ích trước mắt, bạn dễ chọn cách xử sự cực đoan, thiếu công bằng. Tự nhắc mình đặt đạo đức lên trước sẽ giúp bạn tránh tự làm hỏng uy tín của bản thân."
+  - id: "TV.MENH.VU_KHUC.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [10756]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Tiền bạc với bạn dễ đến rồi đi, thậm chí có lúc rơi vào cảnh túng thiếu hoặc nảy sinh tranh chấp vì chuyện lợi ích. Hãy chi tiêu dè sẻn, tránh vay mượn hay đầu tư mạo hiểm."
+      - "Đường tài chính của bạn thường chật vật và dễ vướng rắc rối liên quan đến tiền nong. Giữ thói quen tích lũy nhỏ và kiểm tra kỹ mọi giấy tờ tiền bạc sẽ giúp bạn an toàn hơn."
+  - id: "TV.MENH.THAI_AM.TINH_CACH.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [12827]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn hay suy nghĩ nhiều, dễ ôm nỗi lo âu vào lòng khiến tinh thần thường xuyên nặng nề. Chia sẻ bớt với người tin cậy và tập buông bỏ chuyện vụn vặt sẽ giúp lòng bạn nhẹ hơn."
+      - "Tâm trí bạn ít khi thật sự thảnh thơi, chuyện nhỏ cũng dễ khiến bạn trăn trở và muộn phiền. Dành thời gian nghỉ ngơi, vận động nhẹ nhàng là cách tốt để bạn giải tỏa căng thẳng."
+  - id: "TV.MENH.THAI_DUONG.TINH_CACH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [12832]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ bị cuốn hút bởi chuyện tình cảm bên ngoài, đôi lúc khó kiềm chế ham muốn cá nhân. Giữ sự chung thủy và biết điểm dừng sẽ giúp bạn tránh làm rạn nứt hạnh phúc gia đình."
+      - "Trong chuyện tình ái, bạn có phần dễ rung động và thích cảm giác mới mẻ nếu thiếu sự tự chủ. Học cách trân trọng người bên cạnh và tránh các cám dỗ là điều bạn cần lưu ý."
+  - id: "TV.MENH.THAT_SAT.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13052]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ gặp va chạm, chấn thương ở phần lưng, xương khớp hoặc khi làm những việc nặng nhọc. Hãy cẩn thận lúc đi lại, lao động và tránh những nơi có nhiều rủi ro."
+      - "Thân thể bạn dễ chịu tổn thương do tai nạn bất ngờ hoặc làm việc quá sức trong môi trường căng thẳng. Giữ sự điềm tĩnh, không vội vàng sẽ giúp bạn giảm bớt nguy cơ xây xát."
+  - id: "TV.MENH.PHA_QUAN.TINH_CAM.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13108]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn yêu hết mình và sống nặng tình nên khi đổ vỡ rất dễ ôm nỗi buồn giận kéo dài. Hãy học cách yêu tỉnh táo, giữ lại một phần bình yên cho riêng mình."
+      - "Chuyện tình cảm của bạn thường mãnh liệt nhưng cũng dễ khiến bạn rơi vào cảnh lụy tình, tự làm mình tổn thương. Khi cảm xúc lắng lại, hãy nhìn thẳng vấn đề thay vì giữ mãi ấm ức."
+  - id: "TV.MENH.HONG_LOAN.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13944]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Chuyện tình cảm của bạn đôi khi gặp thử thách, cần sự kiên nhẫn và thấu hiểu từ cả hai phía."
+      - "Bạn nên dành thời gian tìm hiểu kỹ đối phương để xây dựng sự gắn kết bền vững hơn."
+  - id: "TV.MENH.GAP_HOA.CONG_VIEC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14666]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Công việc của bạn dễ có tiếng bên ngoài nhưng kết quả thực tế lại chưa tương xứng. Hãy tập trung vào giá trị thật và con số cụ thể thay vì chạy theo hình thức."
+      - "Bạn có thể được nhiều người biết tên hoặc giữ chức vụ nghe kêu, song quyền lợi thật sự không nhiều. Hãy kiểm tra kỹ thực chất từng cơ hội trước khi dồn hết công sức vào đó."
+  - id: "TV.MENH.THAI_DUONG.TINH_CACH.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15989]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Cuộc sống của bạn nhìn chung trôi qua ở mức bình thường, không quá rực rỡ nhưng cũng ít sóng gió lớn. Nếu biết bằng lòng và chăm chỉ tích cóp, bạn vẫn có sự ổn định đáng quý."
+      - "Nhịp sống của bạn thiên về sự bình dị, vừa vặn hơn là những bước tiến ồn ào hay nổi bật. Chính sự đều đặn này lại giúp bạn giữ được nhiều khoảng lặng yên tâm cho gia đình."
+  - id: "TV.MENH.THIEN_PHU.CONG_VIEC.15"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16060]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có phong thái đĩnh đạc, dễ nhận được sự nể trọng và có cuộc sống đủ đầy về sau."
+      - "Đường sự nghiệp của bạn rất sáng, thường được giao những trọng trách quan trọng nhờ sự uy tín."
+  - id: "TV.MENH.TA_PHU.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16186]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Cuộc sống của bạn thường trôi qua êm đềm, ít gặp sóng gió lớn nhờ tính cách hài hòa và biết quan tâm đến mọi người. Sự chân thành giúp bạn luôn có những người bạn đồng hành đáng tin cậy và một tinh thần lạc quan."
+      - "Bạn có một nền tảng tinh thần vững vàng, giúp bản thân luôn bình tĩnh trước mọi biến động của cuộc đời. Nhờ lối sống tích cực, bạn không chỉ giữ được sức khỏe tốt mà còn tạo dựng được sự an yên cho chính mình và người thân."
+  - id: "TV.MENH.HUU_BAT.TINH_CACH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16198]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù có nền tảng tốt nhưng hoàn cảnh xung quanh dễ kéo giảm đà tiến, khiến cuộc sống của bạn khá bình lặng. Biết chọn môi trường phù hợp sẽ giúp bạn phát triển tốt hơn khả năng vốn có."
+      - "Cuộc đời bạn thường trôi qua khá giản dị, khó tạo bước bật lớn dù bản thân vẫn có những nét khéo léo riêng. Kiên trì từng việc nhỏ sẽ giúp bạn giữ được sự ổn định lâu dài."
+  - id: "TV.MENH.THIEN_KHOI.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16200]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường có duyên gắn kết với người đồng hành tài năng và có uy tín lớn. Mối quan hệ này mang lại sự hỗ trợ tích cực giúp cả hai cùng đạt được vị thế cao."
+      - "Người bạn đời của bạn thường là người bản lĩnh và nhận được sự nể trọng từ xã hội. Sự thấu hiểu giúp hai bạn xây dựng một gia đình hạnh phúc và bền vững."
+  - id: "TV.MENH.THIEN_VIET.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16202]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Chuyện tình cảm của bạn rất thuận, dễ nên duyên cùng người có năng lực và chỗ đứng vững vàng. Cuộc sống gia đình nhờ vậy luôn đủ đầy, êm đẹp và nhận được sự nể vì từ xung quanh."
+      - "Bạn có duyên gặp người bạn đời thành đạt, giữ vị trí cao trong công việc hoặc ngoài xã hội. Hậu phương vững chắc do bạn vun vén cũng giúp cả nhà thêm ấm êm và rạng rỡ."
+  - id: "TV.MENH.THIEN_MA.TINH_CACH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16212]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ sống theo cảm xúc nhất thời, thích bay nhảy nên đôi lúc thiếu sự ổn định và tự trọng trong các mối quan hệ. Giữ nếp sống chừng mực, rõ ràng sẽ giúp bạn được người khác tôn trọng."
+      - "Tâm tính dễ xao động khiến bạn có lúc buông thả trong tình cảm hoặc chọn những lối đi thiếu vững chắc. Khi biết tiết chế mong muốn cá nhân, bạn sẽ xây dựng được cuộc sống đàng hoàng hơn."
+  - id: "TV.MENH.LOC_TON.CONG_VIEC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16222]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ xây dựng được vị thế vững vàng, vừa có tiếng nói trong công việc vừa hưởng cuộc sống sung túc. Phong thái điềm đạm và khả năng quản lý khéo léo giúp bạn luôn được nể trọng."
+      - "Con đường công việc và cuộc sống của bạn khá hanh thông, dễ đạt tới mức khá giả và có quyền tự chủ cao. Nhờ vậy, bạn thường tạo được uy tín riêng mà không cần tranh đấu ồn ào."
+  - id: "TV.MENH.CU_MON.TINH_CACH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [17703]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn rất kín tiếng, chuyện gì cần giữ bí mật thì tuyệt đối không để lọt ra ngoài. Nhờ tính cách chắc chắn và giữ lời, bạn thường được mọi người tin tưởng gửi gắm tâm sự."
+      - "Trong giao tiếp, bạn nói năng cẩn trọng, biết cái gì nên nói và cái gì cần giữ kín như bưng. Sự chừng mực đó giúp bạn tránh được nhiều rắc rối do vạ miệng."
+  - id: "TV.MENH.CU_MON.SUC_KHOE.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19604]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Sức khỏe của bạn dễ dai dẳng chuyện ốm vặt, hoặc khi túng bấn dễ nảy sinh ý định chọn đường tắt thiếu minh bạch. Chăm sóc cơ thể đều đặn và giữ nghề nghiệp đàng hoàng sẽ giúp bạn vững vàng hơn."
+      - "Thể trạng của bạn hay mệt mỏi kéo dài, đồng thời lúc gặp khó khăn dễ bị cám dỗ bởi cách kiếm tiền thiếu chính đáng. Hãy kiên trì làm ăn tử tế và thăm khám định kỳ để giữ cuộc sống ổn thỏa."
+  - id: "TV.MENH.THIEN_LUONG.TINH_CAM.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19682]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Trong tình cảm, bạn dễ sống thiên về cảm xúc và khó kiềm lòng trước những rung động bất chợt. Giữ sự tỉnh táo và ranh giới rõ ràng sẽ giúp bạn tránh những mối quan hệ gây tổn thương."
+      - "Nhu cầu gắn bó tình cảm của bạn khá mạnh, đôi lúc dễ vội vàng trao gửi khi chưa tìm hiểu kỹ. Biết lắng nghe lý trí hơn sẽ giúp bạn tìm được sự bình yên bền lâu."
+  - id: "TV.MENH.THAT_SAT.SUC_KHOE.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19709]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn cần chú ý giữ gìn phổi và đường hô hấp, nhất là khi thời tiết thay đổi hoặc làm việc quá sức. Thông tin này chỉ mang tính tham khảo, hãy đi khám chuyên khoa nếu ho hay mệt kéo dài."
+      - "Vùng ngực và hệ hô hấp của bạn dễ nhạy cảm, dễ suy nhược nếu ăn ngủ thất thường. Nên giữ ấm, tập thở đều và kiểm tra sức khỏe định kỳ thay vì tự đoán bệnh."
+  - id: "TV.MENH.THIEN_DIEU.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [20427]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ bị cuốn theo vẻ bề ngoài và cảm xúc ái tình, từ đó vướng vào chuyện rắc rối không đáng có. Giữ lòng chừng mực trước các mối quan hệ mới sẽ giúp bạn tránh được nhiều phiền lụy."
+      - "Chuyện tình cảm của bạn dễ nảy sinh rắc rối nếu quá ham vui hoặc để sự say mê dẫn dắt. Sự thẳng thắn và chung thủy là cách tốt nhất để bạn bảo vệ uy tín và gia đình."
+  - id: "TV.MENH.DIEU_KHACH.TAI_NANG.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20504]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có nền tảng học thức tốt, nói năng lưu loát và rất thuyết phục trước đám đông. Nhờ đầu óc nhanh nhạy, bạn xử lý các mối quan hệ đối ngoại vừa khéo léo vừa hiệu quả."
+      - "Khả năng ăn nói sắc sảo cùng vốn hiểu biết rộng giúp bạn dễ tạo thiện cảm trong giao tiếp. Sự ứng biến nhanh nhạy rất có lợi cho bạn trong những buổi thương lượng hay gặp gỡ nhiều người."
+  - id: "TV.MENH.THIEN_PHU.TINH_CACH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20637]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi gặp cảnh chèn ép, bạn dễ dùng cách đối phó thiếu thành thật, làm giảm niềm tin của người khác. Sống ngay thẳng và kiên nhẫn vượt qua giai đoạn trắc trở sẽ giúp đường đi bớt gập ghềnh."
+      - "Cuộc sống của bạn hay gặp khúc quanh bất ngờ, đôi lúc dễ khiến bạn xoay xở bằng cách tính toán khôn lỏi. Giữ sự minh bạch trong từng việc làm sẽ giúp bạn tránh cảnh phải làm lại nhiều lần."
+  - id: "TV.MENH.THIEN_PHU.TINH_CACH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20638]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Áp lực từ hoàn cảnh dễ đẩy bạn vào thói quen nói một đằng làm một nẻo để tự bảo vệ mình. Càng giữ chữ tín và tránh đường vòng, bạn càng bớt cảnh trắc trở kéo dài."
+      - "Đường đời của bạn khó bằng phẳng ngay từ đầu, lại dễ vấp vì cách xử sự thiếu chân thành khi nóng vội. Học cách giải quyết thẳng thắn sẽ giúp bạn có được chỗ dựa lâu dài từ mọi người."
+  - id: "TV.MENH.THAM_LANG_TU_VI.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21404]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có sức hút mạnh và dễ rung động, nhưng bên trong vẫn có sự tự chủ giúp kìm bớt những cảm xúc vượt giới hạn. Nhờ biết cân nhắc phải trái, bạn tránh được nhiều rắc rối tình cảm."
+      - "Dù dễ được nhiều người để ý và có phần đa tình, bạn vẫn giữ được khuôn phép nhờ sự tỉnh táo và người nhắc nhở bên cạnh. Điều này giúp chuyện tình duyên của bạn bớt đi nhiều sóng gió."
+  - id: "TV.MENH.VU_KHUC.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22903]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh, quyết đoán và biết cách thu xếp mọi việc nên người bạn đời rất nể trọng tiếng nói của bạn. Đôi lúc bớt cứng rắn một chút sẽ giúp không khí gia đình thêm êm dịu."
+      - "Trong gia đình, sự khéo léo và bản lĩnh giúp bạn giữ vị thế ngang hàng, khiến chồng phải tôn trọng. Biết kết hợp sự sắc sảo với lời nói mềm mỏng, hôn nhân của bạn sẽ càng bền chặt."
+  - id: "TV.MENH.THIEN_PHU.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22920]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn dễ cảm thấy lạc nhịp với người thân ruột thịt, chuyện con cái cũng hay khiến bạn bận tâm và xa cách. Sống giản dị, giữ tâm bình an hoặc hướng về việc thiện sẽ giúp lòng bạn nhẹ nhõm."
+      - "Mối gắn kết giữa bạn với gia đình và con cái thường thiếu sự gần gũi, đôi lúc sinh cảm giác cô đơn. Cuộc sống sẽ dễ thở hơn khi bạn bớt đặt nặng kỳ vọng và tìm niềm vui trong đời sống tinh thần."
+  - id: "TV.MENH.THIEN_PHU.GIA_DINH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22921]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Tình cảm giữa bạn và họ hàng hay con cái dễ có khoảng trống, ít nhận được sự sẻ chia như mong đợi. Học cách buông nhẹ phiền muộn và chăm lo sự bình yên nội tâm sẽ giúp bạn vững vàng."
+      - "Chuyện gia đạo và đường con cái thường mang lại cho bạn nhiều suy tư vì khó hòa hợp trọn vẹn. Sống giản dị, tìm đến sinh hoạt tu tập hay thiện nguyện sẽ giúp tinh thần bạn an ổn."
+  - id: "TV.MENH.THIEN_PHU.TINH_CACH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [22923]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Khi gặp chuyện trái ý, bạn dễ trở nên đa nghi, tính toán khắt khe và xử sự có phần gay gắt với người khác. Giữ lòng bao dung và nói năng thẳng thắn sẽ giúp các mối quan hệ bền lâu."
+      - "Hoàn cảnh khắc nghiệt có thể khiến bạn quen dùng cách đối phó khéo léo quá mức hoặc phản ứng lạnh lùng để tự vệ. Học cách tin tưởng đúng người và buông bớt sự hơn thua sẽ giúp tâm tính bạn nhẹ nhàng hơn."
+  - id: "TV.MENH.VAN_KHUC.TINH_CAM.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23011]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thông minh và có duyên, nhưng dễ rung động mạnh nên cần cẩn thận kẻo vướng vào mối quan hệ mập mờ, thiệt thòi. Hãy chọn người độc thân, rõ ràng danh phận trước khi trao gửi tình cảm."
+      - "Sức hút cá nhân và sự nhạy cảm trong tình yêu đôi lúc khiến bạn khó giữ ranh giới, dễ rơi vào vị thế đến sau. Tỉnh táo đặt ra tiêu chuẩn rõ ràng sẽ giúp bạn bảo vệ hạnh phúc của chính mình."
+  - id: "TV.MENH.TUAN.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23672]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có xu hướng tìm về những giá trị tinh thần và thường quan tâm đến đạo lý. Lối sống hướng thiện giúp tâm hồn bạn luôn giữ được sự nhẹ nhàng và thanh thản."
+      - "Sự bình yên trong tâm trí là điều bạn luôn ưu tiên thay vì mải mê theo đuổi danh lợi. Bạn dễ tìm thấy niềm vui qua các hoạt động mang tính nhân văn sâu sắc."
+  - id: "TV.MENH.TRIET.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23673]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường có cái nhìn sâu sắc về cuộc sống và thích tìm hiểu những triết lý nhân sinh. Nhịp sống giản dị giúp bạn tránh được những áp lực không cần thiết từ bên ngoài."
+      - "Lòng hướng thiện và sự điềm tĩnh giúp bạn vượt qua những thử thách một cách nhẹ nhàng. Bạn luôn biết cách tạo ra không gian yên bình cho chính mình giữa cuộc sống ồn ào."
+  - id: "TV.MENH.CU_MON.TINH_CACH.35"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23862]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường suy nghĩ rất kỹ trước khi nói nhưng đôi khi sự thẳng thắn quá mức dễ gây hiểu lầm. Việc học cách chia sẻ cởi mở sẽ giúp các mối quan hệ của bạn tốt đẹp hơn."
+      - "Tính cách có phần thận trọng và hay quan sát đôi khi khiến bạn trở nên khó gần trong mắt người khác. Hãy thả lỏng tâm trí để cảm nhận cuộc sống nhẹ nhàng hơn."
+  - id: "TV.MENH.THIEN_LUONG.PHUC_DUC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23944]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có xu hướng tận hưởng cuộc sống an nhàn và ít khi phải lo lắng về vật chất. Tính cách ôn hòa giúp bạn duy trì được trạng thái tinh thần và thể chất ổn định."
+      - "Cuộc đời bạn thường diễn ra êm ả nhờ lối sống biết đủ và luôn giữ lòng bình thản. Sự thư thái trong tâm hồn chính là chìa khóa giúp bạn luôn trẻ trung và năng động."
+  - id: "TV.MENH.CHIEU.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23946]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường gặp nhiều thuận lợi và có khả năng tự tạo ra niềm vui trong cuộc sống. Sự lạc quan giúp bạn duy trì được nguồn năng lượng dồi dào và tinh thần minh mẫn."
+      - "Nền tảng tinh thần vững vàng giúp bạn luôn bình tâm trước những thay đổi của ngoại cảnh. Bạn có xu hướng hướng tới một cuộc sống thong dong và tràn đầy ý nghĩa."
+  - id: "TV.MENH.GIAP.BAN_BE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24137]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn thường có duyên kết giao và làm việc gần gũi với những người có địa vị, uy tín cao. Sự nâng đỡ từ họ giúp bạn mở mang tầm nhìn và có thêm nhiều cơ hội tốt."
+      - "Xung quanh bạn hay có những người quyền thế, sang trọng sẵn lòng chỉ dẫn và giúp đỡ đúng lúc. Biết giữ thái độ khiêm tốn và chân thành, bạn sẽ học hỏi được rất nhiều từ họ."
+  - id: "TV.MENH.CHIEU.CONG_VIEC.24"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24232]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Công việc của bạn hay phải đi lại vất vả, đổi việc nhiều lần mà thu nhập vẫn khó dư dả. Chọn một nghề chuyên môn ổn định để gắn bó lâu dài sẽ giúp bạn đỡ nhọc nhằn hơn."
+      - "Đường mưu sinh của bạn nhiều năm liền gặp trắc trở, phải tự bươn chải ngược xuôi để lo cái ăn cái mặc. Hãy giữ sức khỏe và tính toán kỹ trước mỗi lần chuyển hướng làm ăn."
+  - id: "TV.MENH.THAI_AM.NGOAI_HINH.16"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ngoai_hinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24269]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Vóc dáng của bạn thường mảnh khảnh, hơi gầy và trông có phần mong manh, dễ xuống sức. Ăn uống đủ chất kết hợp tập luyện nhẹ sẽ giúp cơ thể bạn săn chắc và có sức hơn."
+      - "Nhìn bề ngoài, bạn có thân hình gầy gò, thanh mảnh nhưng sức bền lại không quá dồi dào. Chú ý ngủ đủ giấc và bồi bổ đều đặn sẽ giúp bạn giữ được sắc vóc khỏe khoắn."
+  - id: "TV.MENH.GAP_HOA.CONG_VIEC.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24438]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có năng lực quản lý xuất sắc và dễ dàng đạt được những vị trí quan trọng trong sự nghiệp. Sự quyết đoán giúp bạn xây dựng được uy tín và tầm ảnh hưởng lớn."
+      - "Sự nghiệp của bạn thường gắn liền với những vai trò dẫn dắt và có quyền quyết định cao. Khi bạn làm việc bằng sự tận tâm, thành quả đạt được sẽ rất bền vững."
+  - id: "TV.MENH.THAI_TUE.BAN_BE.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24576]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Trong quan hệ bạn bè và đồng nghiệp, bạn dễ vướng vào chuyện lời qua tiếng lại hoặc bị hiểu lầm oan uổng. Nói năng chậm rãi, rõ ràng và tránh bàn chuyện người khác sẽ giúp bạn bớt phiền phức."
+      - "Bạn hay gặp rắc rối từ miệng tiếng xung quanh, dù nhiều khi mình không hề có ý xấu. Giữ khoảng cách với những cuộc tranh cãi vô bổ là cách tốt để bảo vệ hòa khí."
+  - id: "TV.MENH.THIEN_VIET.CONG_VIEC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24927]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn có khả năng học tập xuất sắc, dễ đạt bằng cấp cao và thường thi đâu đậu đó ngay từ lần đầu. Nền tảng kiến thức vững chắc mở ra cho bạn nhiều cánh cửa sự nghiệp sáng sủa."
+      - "Đường học hành và thi cử của bạn rất hanh thông, không cần trầy trật nhiều lần vẫn gặt hái thành tích lớn. Nhờ có chuyên môn sâu, bạn dễ được đánh giá cao ngay khi bước vào nghề."
+  - id: "TV.MENH.DIA_KHONG.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Dù có lúc gặp nhiều điều kiện thuận lợi, con đường sự nghiệp của bạn vẫn hay trục trặc, khó đạt được như kỳ vọng. Hạ bớt mong cầu quá cao và chuẩn bị phương án dự phòng sẽ giúp bạn đỡ hụt hẫng."
+      - "Công việc của bạn dễ rơi vào cảnh gần tới đích lại vướng trở ngại, thành quả không trọn vẹn như ý muốn. Kiên nhẫn đi từng bước nhỏ thay vì dồn hết hy vọng vào một mục tiêu lớn sẽ an toàn hơn."
+  - id: "TV.MENH.LIEM_TRINH.TINH_CACH.57"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "gemini-3-flash-audit"
+      ngay: "2026-11-29"
+    loi:
+      - "Bạn sống ngay thẳng, giữ gìn phẩm hạnh trong sạch và luôn coi trọng tự trọng cá nhân. Nét đoan trang, đứng đắn đó khiến mọi người xung quanh rất tin tưởng và quý mến bạn."
+      - "Trong cách ăn ở và tình cảm, bạn rất chừng mực, thủy chung và giữ nguyên tắc sống rõ ràng. Sự tử tế từ bên trong giúp bạn luôn giữ được hình ảnh đẹp và sự tôn trọng lâu dài."

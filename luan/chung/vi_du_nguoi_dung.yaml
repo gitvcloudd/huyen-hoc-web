@@ -1,0 +1,13 @@
+# Danh sách góp ý và chỉnh sửa trực tiếp từ người dùng (Vương Nguyễn).
+# Theo 05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 9: ý người dùng thắng.
+# Mỗi khi người dùng sửa một câu trong lát mỏng hoặc các đợt sau, ghi lại đúng mẫu dưới đây.
+#
+# Mẫu mục ghi:
+# - id: TV.MENH.TUVI-MIEU.TINH_CACH.01
+#   ngay: 2026-12-01
+#   truoc: "Câu cũ chưa vừa ý."
+#   sau: "Câu đã sửa theo góp ý của người dùng."
+#   ly_do: "Ghi ngắn gọn lý do đổi giọng hoặc đổi từ."
+#   quy_tac_rut_ra: null
+
+vi_du: []

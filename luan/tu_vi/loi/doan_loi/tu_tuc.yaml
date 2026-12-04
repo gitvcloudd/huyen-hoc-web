@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Tử Tức (WP6, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.TU_TUC.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CU_MON.GIA_DINH.03", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [15571, 15572, 10194, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường có nhịp trước vất vả, sau mới dần dễ nuôi hơn. Số con nhìn chung không đông, thường dừng ở khoảng hai con và thiên về con gái nhiều hơn con trai. Bạn cũng thường đón con hơi muộn so với dự tính ban đầu. Về đường trưởng thành của các con, mức thành tựu thường vừa phải chứ ít khi bứt phá quá sớm."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG_LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THIEN_TUONG.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH_THIEN_TUONG.GIA_DINH.02"]
+    rule_ids: [2408, 4188, 5832, 10195, 10217, 19083]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường đến chậm, số con ít và việc nuôi nấng thuở nhỏ khá vất vả. Bù lại, con cái sinh ra có tính tình lương thiện và chân chính. Khi trưởng thành, con vẫn có cơ hội tạo dựng vị thế vững vàng. Tuy vậy, điều này đòi hỏi gia đình phải gặp thêm nhiều thuận lợi đi kèm."
+  - id: "TV.TU_TUC.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.PHA_QUAN.GIA_DINH.05", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [15617, 15618, 10197, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường có số lượng vừa phải, vào khoảng ba con, dù đôi khi duyên con vẫn có nét hơi hiếm. Gia đình bạn dễ thường sinh con gái nhiều hơn con trai. Các con thường mang cá tính mạnh mẽ, cứng cỏi nên hay khác quan điểm với bạn trong sinh hoạt hằng ngày. Khi con lớn và sống tách riêng hoặc ở xa, tình cảm giữa bạn với các con lại giữ được sự êm ấm hơn."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_DUONG.CON_CAI.02", "TV.TU_TUC.THAI_DUONG.GIA_DINH.04", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10242, 10243, 10244, 19056, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Với bạn, sinh con muộn một chút thường giúp việc nuôi dưỡng nhẹ nhàng và thuận lợi hơn. Số con trong gia đình phổ biến dừng ở khoảng hai đến ba người. Về sau, năng lực và bước tiến của các con thường ở mức khiêm tốn, khó bứt phá lớn. Kiên nhẫn đồng hành từ sớm sẽ giúp bạn bớt áp lực khi định hướng cho con."
+  - id: "TV.TU_TUC.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAM_LANG.GIA_DINH.02", "TV.TU_TUC.THAM_LANG.GIA_DINH.01"]
+    rule_ids: [15564, 15565, 10193]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện nuôi dạy con của bạn ở giai đoạn sớm thường gặp nhiều vất vả và khó yên ổn. Bạn thường phải sinh con muộn hơn thì mới dễ nuôi được khoảng hai người con. Nếp nhà thường nghiêng về con gái nhiều hơn con trai. Sau này, giữa các con dễ nảy sinh bất đồng với nhau và cũng hay va chạm ý kiến với chính bạn."
+  - id: "TV.TU_TUC.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.THAT_SAT.CON_CAI.02"]
+    rule_ids: [15610, 19702, 10275, 10276]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường khá hiếm muộn, số lượng con rất ít so với nhiều gia đình khác. Trong nhiều trường hợp, may mắn lắm bạn mới có được một người con bên mình. Vì nhà ít con nên không khí quanh chuyện con cái cũng dễ mang nét lặng lẽ và cô đơn."
+  - id: "TV.TU_TUC.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.CON_CAI.02"]
+    rule_ids: [10253, 10254, 10255]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn nhìn chung có số lượng khiêm tốn, thuận lợi lắm cũng thường dừng ở khoảng hai người con. Duyên đón con đến khá chậm rãi và không thiên về cảnh nhà đông đúc. Vì số con ít, bạn thường tập trung chăm chút từng bé một cách cẩn thận và đều đặn hơn. Không khí nuôi dạy con trong nhà nhờ vậy giữ ở mức vừa phải, gọn gàng."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_DONG_THAI_AM.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_AM.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [19073, 10227, 10192, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn nhìn chung rất thuận lợi và thường đông đúc, đủ đầy. Theo chiều hướng truyền thống, gia đình bạn có thể đón tới khoảng năm người con, trong đó con gái thường nhiều hơn con trai. Đáng mừng là trong các con dễ có người thông minh nổi trội, sớm bộc lộ năng lực vượt bậc. Không khí chăm lo cho thế hệ sau của bạn nhờ đó luôn rộn ràng và nhiều kỳ vọng đẹp."
+  - id: "TV.TU_TUC.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.THIEN_LUONG.GIA_DINH.02"]
+    rule_ids: [10269, 10270, 15597, 15598]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn mang nhiều nét thuận lợi, dễ có cảnh nhà đông con và đầm ấm. Số con trong gia đình bạn thường khá dồi dào, phổ biến từ bốn đến năm người con trở lên. Nổi bật hơn cả là trong các con dễ có người tài giỏi, bản lĩnh và làm rạng rỡ nếp nhà. Quá trình bạn đồng hành cùng các con nhờ thế thường nhẹ lòng và có nhiều niềm vui."
+  - id: "TV.TU_TUC.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.TU_VI.GIA_DINH.09", "TV.TU_TUC.TU_VI.GIA_DINH.06"]
+    rule_ids: [10208, 19874]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường đón được số con khá đầy đặn, thường vào khoảng bốn người con. Điểm đáng mừng là khi trưởng thành, các con của bạn đều dễ xây dựng được cuộc sống ổn định và khá giả. Dù vậy, trong cách sống hằng ngày, các con lại có nét hơi khép kín và dễ cảm thấy đơn độc. Sự gắn kết giữa bạn với con hoặc giữa các con với nhau đôi lúc hơi thiếu sự chia sẻ gần gũi."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THIEN_PHU.CON_CAI.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.THIEN_PHU_VU_KHUC.GIA_DINH.01"]
+    rule_ids: [10196, 10234, 19058, 19094]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường gọn gàng về số lượng, phổ biến khoảng một đến hai người con, và thiên về con gái nhiều hơn con trai. Nếu gia đình có thêm con từ mối quan hệ khác thì tổng số con mới đông hơn đáng kể. Dù không nhiều con, chất lượng trưởng thành của các bé lại là điểm sáng rất rõ. Khi lớn lên, các con của bạn đều dễ đạt vị thế vững vàng và được người ngoài nể trọng."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THAT_SAT.GIA_DINH.01"]
+    rule_ids: [15610, 19702, 4188, 5832, 10195, 10219]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường đến chậm và rất hiếm muộn, sinh nhiều nhưng khó nuôi nên may lắm mới giữ được một con. Gia đình thường sinh con gái nhiều hơn con trai, không khí quanh con cũng đôi phần cô đơn. Việc chăm sóc đòi hỏi nhiều tâm sức vì con dễ hay ốm đau hoặc mang bệnh nặng. Bù lại, con cái sinh ra có tính tình chân chính và rất lương thiện."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_AM.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG_THAI_AM.GIA_DINH.02", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10192, 10249, 15561, 19055, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn mang nhiều tín hiệu tốt đẹp, dễ có cảnh nhà đông vui và đầy đặn. Tùy hoàn cảnh từng giai đoạn, gia đình bạn có thể dừng ở hai con hoặc đông tới năm người con trở lên. Xu hướng chung trong nhà thường nghiêng về con gái nhiều hơn con trai. Điểm sáng rõ nhất là trong các con dễ có người rất tài giỏi, sớm tạo dựng được thành tựu đáng tự hào."
+  - id: "TV.TU_TUC.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.CON_CAI.02"]
+    rule_ids: [10253, 10254, 10255]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số con của bạn nhìn chung không nhiều, thuận lợi lắm thường dừng ở khoảng hai người con. Chuyện con cái đến với bạn khá chậm rãi, thiên về sự gọn gàng hơn là cảnh nhà đông đúc. Vì gia đình ít con, bạn thường có điều kiện theo sát và chăm chút từng chặng lớn khôn của con. Nhịp sinh hoạt xoay quanh việc nuôi dạy con nhờ thế cũng giữ được sự nhẹ nhàng, vừa sức."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_CU_MON.CON_CAI.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [10194, 10231, 15562, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có hai chiều hướng khá rõ tùy hoàn cảnh gia đình. Thông thường nhà có khoảng ba con, nghiêng về con gái nhiều hơn và thuở nhỏ khá khó nuôi. Lớn lên, giữa các con lại dễ nảy sinh bất hòa và ít gắn bó gần gũi nhau. Tuy nhiên, ở trường hợp thuận lợi hơn, bạn vẫn có thể đón tới năm con và có con tài giỏi."
+  - id: "TV.TU_TUC.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_LUONG.CON_CAI.02", "TV.TU_TUC.THIEN_LUONG.GIA_DINH.04"]
+    rule_ids: [10271, 10272, 15601, 15602]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn ở mức vừa phải, thuận lợi nhất cũng thường dừng lại ở khoảng ba người con. Duyên đón con không thiên về cảnh nhà quá đông đúc mà giữ mức gọn gàng, vừa tầm chăm lo. Bạn có thể tập trung thời gian và công sức để nuôi dạy từng con cho chu đáo. Không khí gia đình xoay quanh chuyện con cái nhìn chung khá chừng mực và ổn định."
+  - id: "TV.TU_TUC.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_PHU.CON_CAI.02", "TV.TU_TUC.THIEN_PHU.GIA_DINH.03"]
+    rule_ids: [10262, 10263, 10264, 10265, 19089, 19090, 19091, 19092]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn có số lượng ở mức vừa phải chứ không quá đông đúc hay quá thưa vắng. Tùy vào từng gia đình, số lượng con thường dừng ở mức tối đa khoảng ba đến bốn người. Quy mô con cái nhìn chung giữ trong giới hạn này và hiếm khi vượt quá bốn người con."
+  - id: "TV.TU_TUC.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG.GIA_DINH.02"]
+    rule_ids: [2410]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn nhìn chung khá chừng mực, thông thường nhiều nhất cũng chỉ khoảng ba người con. Chuyện sinh nở và nuôi con không thiên về số đông mà dừng ở quy mô gia đình vừa phải. Điều này giúp bạn dễ phân bổ sự quan tâm và theo sát việc học hành của từng bé. Nhịp chăm lo cho con cái trong nhà nhờ đó giữ được sự gọn gàng, ngăn nắp."
+  - id: "TV.TU_TUC.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.TU_VI_PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN_TU_VI.GIA_DINH.01", "TV.TU_TUC.TU_VI_PHA_QUAN.GIA_DINH.02", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [10197, 10212, 15625, 19040, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường dừng ở khoảng hai đến ba người con, đôi lúc có cảm giác hơi hiếm ở chặng đầu. Xu hướng chung trong nhà dễ nghiêng về con gái nhiều hơn con trai. Càng về sau, quan điểm sống giữa bạn và các con càng dễ va chạm nếu sinh hoạt quá sát nhau. Khi con trưởng thành và ra ở riêng, không khí gia đình lại êm ấm và dễ chịu hơn."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THAM_LANG.CON_CAI.01", "TV.TU_TUC.THAM_LANG_VU_KHUC.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_THAM_LANG.GIA_DINH.01"]
+    rule_ids: [10193, 10196, 10236, 15568, 19058, 19060]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Với bạn, chuyện nuôi con ban đầu thường khá vất vả rồi về sau mới trở nên thuận lợi hơn. Nếu sinh con muộn một chút, việc chăm bẵm sẽ nhẹ nhàng và dễ nuôi hơn so với sinh sớm. Số con trong gia đình phổ biến ở khoảng hai người con. Nếp nhà cũng thường sinh con gái nhiều hơn con trai."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.LIEM_TRINH.GIA_DINH.08", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.09", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03"]
+    rule_ids: [10214, 10215, 19078, 19079, 4188, 5832, 10195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường đến khá chậm và hiếm muộn, không thiên về cảnh nhà đông đúc. Số con trong gia đình phổ biến chỉ dừng ở khoảng một đến hai người con. Thuở nhỏ việc nuôi nấng cũng có lúc vất vả vì con hơi khó nuôi. Dù vậy, sự kiên nhẫn chăm sóc đều đặn sẽ giúp hành trình làm cha mẹ nhẹ nhàng hơn."
+  - id: "TV.TU_TUC.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.PHA_QUAN.CON_CAI.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.06", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [10279, 10280, 15619, 15620, 10197, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường có phần trắc trở, duyên con khá hiếm và khó giữ được cảnh nhà đông đúc. Dù có ý định sinh nhiều, thực tế gia đình cũng thường chỉ nuôi dưỡng trọn vẹn khoảng hai người con. Nếp nhà thường sinh con gái nhiều hơn con trai. Do đó, bạn cần chú trọng chăm bẵm kỹ từ nhỏ để việc nuôi dạy thêm yên ổn."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CU_MON_THAI_DUONG.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_CU_MON.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_CU_MON.CON_CAI.01", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [15579, 15580, 19053, 19054, 10245, 10194, 15561, 19230, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá thuận lợi, thường đón được khoảng ba đến bốn người con và rất dễ nuôi dưỡng. Quá trình chăm sóc các bé nhìn chung suôn sẻ, ít gặp trở ngại lớn từ nhỏ. Khi trưởng thành, các con đều dễ có cuộc sống khá giả và tạo dựng được vị thế đáng nể. Đặc biệt, người con sinh sau cùng thường có sự nghiệp nổi bật và rạng rỡ."
+  - id: "TV.TU_TUC.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAM_LANG.GIA_DINH.01"]
+    rule_ids: [10193]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có một nét khá rõ là xu hướng sinh con gái thường nhiều hơn con trai. Không khí trong nhà nhờ vậy dễ mang sắc thái mềm mại, tình cảm và gần gũi hơn. Việc nuôi dạy con không có dấu hiệu biến động quá mạnh mà diễn ra theo nhịp sinh hoạt đời thường. Bạn cứ đón nhận tự nhiên và dành sự quan tâm đều đặn cho các bé là đủ yên lòng."
+  - id: "TV.TU_TUC.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.THAT_SAT.CON_CAI.01", "TV.TU_TUC.THAT_SAT.GIA_DINH.04"]
+    rule_ids: [15610, 19702, 10273, 10274, 4310]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn vốn có nét hơi muộn màng, thuở nhỏ khó nuôi và dễ có quãng ít con. Dù sinh nhiều hơn, thực tế gia đình bạn thường chỉ nuôi dưỡng trọn vẹn khoảng ba người con. Điểm đáng mừng là các con khi trưởng thành đều khá giả và thành đạt vững vàng. Trong số các con còn có người nổi trội tài đức, là con quý của gia đình."
+  - id: "TV.TU_TUC.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_THAI_AM.CON_CAI.02", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [14445, 10258, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số con của bạn nhìn chung không quá đông, nhiều nhất thường dừng ở khoảng ba người con. Gia đình cũng dễ nghiêng về con gái nhiều hơn con trai, và đôi khi có cảnh con cái khác cha hoặc khác mẹ. Điểm cần lưu tâm nhất là bạn và các con thường khó tìm thấy sự hòa hợp trong suy nghĩ. Giữa hai thế hệ dễ nảy sinh khoảng cách nếu thiếu sự kiên nhẫn lắng nghe nhau."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_LUONG_THIEN_DONG.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.THIEN_DONG_THIEN_LUONG.GIA_DINH.02", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [4427, 10229, 19075, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn mang nhiều nét tốt đẹp, gia đình dễ đông con và đầm ấm. Nếu con đầu lòng là con gái, số con trong nhà bạn càng dễ đủ đầy tới khoảng năm người. Các con khi lớn lên thường sống tình cảm, biết nghĩ cho gia đình và rất hiếu thảo với bạn. Trong nhà còn dễ có người con tài giỏi, sớm tạo dựng được vị thế đáng nể ngoài xã hội."
+  - id: "TV.TU_TUC.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.TU_VI_THIEN_PHU.GIA_DINH.01", "TV.TU_TUC.TU_VI_THIEN_PHU.GIA_DINH.02", "TV.TU_TUC.TU_VI_THIEN_PHU.GIA_DINH.03", "TV.TU_TUC.THIEN_PHU_TU_VI.GIA_DINH.01"]
+    rule_ids: [1036, 10209, 25779, 19093]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn rất thuận lợi và đầy đặn, gia đình thường có từ năm người con trở lên. Các con gái trong nhà nổi bật với tính cách hiền lành, đảm đang và giữ được nề nếp gia phong. Không chỉ sống chuẩn mực, con cái còn có bản lĩnh vững vàng, biết gánh vác nhiều việc lớn. Nhờ vậy, bạn có thể yên tâm tận hưởng không khí sum vầy và gắn bó giữa các thế hệ."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG_VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THIEN_TUONG.CON_CAI.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_THIEN_TUONG.GIA_DINH.01"]
+    rule_ids: [2411, 10196, 10235, 19058, 19061]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường khá ít ỏi, thuận lợi lắm thường chỉ đón được một người con ruột. Nếp nhà cũng hay nghiêng về con gái nhiều hơn con trai. Điểm đặc biệt là nếu bạn nhận thêm con nuôi hoặc làm cha mẹ đỡ đầu trước thì đường con cái dễ hanh thông hơn. Nhờ mở lòng chăm sóc thêm trẻ nhỏ, gia đình bạn thường có thêm duyên đón con đẻ về sau."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH_PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN_LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03"]
+    rule_ids: [15558, 15559, 15560, 4188, 5832, 10195, 10197, 10218, 15627, 19910]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường đến hơi chậm, số con ít và việc nuôi nấng thuở nhỏ khá vất vả. Nhiều nhất gia đình có thể đón hai đến ba con, nhưng dễ có một bé thể trạng hơi yếu. Nếu chọn đúng thời điểm sinh con phù hợp, quá trình chăm sóc sẽ nhẹ nhàng hơn đáng kể. Đáng quý là các con sinh ra đều giữ được tính tình chân chính và lương thiện."
+  - id: "TV.TU_TUC.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [15558, 15559, 15560, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường nghiêng về con gái nhiều hơn con trai, với số con tối đa khoảng hai đến ba người. Quá trình nuôi con dễ gặp chút trắc trở ban đầu, nhưng chọn đúng thời điểm sinh sẽ giúp bạn chăm bẵm nhẹ nhàng hơn. Dù vậy, trong nhà vẫn có thể có một bé thể trạng hơi yếu hoặc tiến chậm hơn so với các bạn. Sự kiên nhẫn theo sát từng chặng sẽ giúp bạn giảm bớt lo lắng cho con."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_LUONG_THAI_DUONG.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [4428, 15608, 10247, 15558, 15559, 15560, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn khá sáng sủa, số con có thể từ hai đến ba hoặc đông tới năm người. Phần lớn các con khi trưởng thành đều dễ đạt cuộc sống khá giả, thậm chí có người nổi bật và tài giỏi. Dù vậy, giai đoạn đầu nuôi con bạn vẫn nên chọn thời điểm sinh phù hợp để việc chăm sóc đỡ vất vả. Quan tâm kỹ hơn tới bé có thể trạng yếu sẽ giúp cả nhà luôn yên ổn."
+  - id: "TV.TU_TUC.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.GIA_DINH.03", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_CU_MON.CON_CAI.01", "TV.TU_TUC.CU_MON_THIEN_CO.GIA_DINH.02", "TV.TU_TUC.THIEN_CO_CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [19043, 15558, 15559, 15560, 10194, 10259, 15583, 19045, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số con của bạn nhìn chung không nhiều, phổ biến khoảng hai người con và thiên về con gái nhiều hơn. Nếu gia đình có thêm nhiều con hơn nữa thì thường là con từ một mối quan hệ khác. Chuyện nuôi dạy thuở nhỏ có phần vất vả, dễ có một bé thể trạng hơi yếu hơn các anh chị em. Việc sinh con đúng độ tuổi phù hợp sẽ giúp bạn chăm bẵm nhẹ nhàng và yên ổn hơn."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_DONG.CON_CAI.01", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10221, 15558, 15559, 15560, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn mang nhiều điểm thuận lợi, gia đình dễ có từ bốn đến năm người con. Không chỉ đông vui, trong các con của bạn còn dễ xuất hiện người rất thông minh, bản lĩnh và có thành tựu nổi bật. Dù vậy, ở giai đoạn sinh nở, bạn vẫn nên chọn thời điểm phù hợp để việc chăm nuôi thuận tay hơn. Để ý chăm sóc kỹ nếu có bé nào thể trạng yếu sẽ giúp cả nhà thêm trọn vẹn."
+  - id: "TV.TU_TUC.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_PHU.CON_CAI.02", "TV.TU_TUC.THIEN_PHU.GIA_DINH.03", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [10262, 10263, 10264, 10265, 19089, 19090, 19091, 19092, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có số con ở mức vừa phải, phổ biến từ hai đến ba con và tối đa khoảng bốn người. Việc nuôi dạy con thuở nhỏ có phần va chạm nên bạn cần chọn đúng thời điểm thuận lợi để sinh con cho dễ nuôi. Trong số các con dễ có một người thể trạng yếu ớt hoặc tính tình thiếu vững chãi. Bạn cần lưu ý uốn nắn và chăm sóc kỹ cho người con này ngay từ sớm."
+  - id: "TV.TU_TUC.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG.GIA_DINH.07", "TV.TU_TUC.THIEN_TUONG.GIA_DINH.06", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [15591, 15592, 2412, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường có nét muộn màng, tổng số con phổ biến dừng ở khoảng hai người. Với bạn, việc đón con muộn hoặc chọn đúng thời điểm chín chắn sẽ giúp quá trình nuôi dưỡng dễ dàng hơn nhiều. Nếu vội vàng ở chặng sớm, việc chăm bẵm dễ gặp trục trặc và có thể có một bé thể trạng hơi yếu. Đi chậm mà chắc trong kế hoạch sinh con sẽ giúp gia đình bạn nhẹ lòng hơn."
+  - id: "TV.TU_TUC.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.TU_VI_THAM_LANG.GIA_DINH.01", "TV.TU_TUC.THAM_LANG_TU_VI.GIA_DINH.01"]
+    rule_ids: [15558, 15559, 15560, 10193, 10213, 15566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường không quá đông, thuận lợi nhất cũng vào khoảng hai đến ba người con. Gia đình bạn thường sinh con gái nhiều hơn con trai. Tuy vậy, việc sinh nở và nuôi nấng thuở nhỏ dễ có va chạm nên gặp đúng độ tuổi thích hợp mới đỡ vất vả. Trong số các con, bạn cũng dễ phải bận tâm vì có một người thể trạng yếu hoặc thiếu sự vững vàng."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THAT_SAT.CON_CAI.01", "TV.TU_TUC.THAT_SAT_VU_KHUC.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_THAT_SAT.GIA_DINH.01"]
+    rule_ids: [15610, 19702, 15558, 15559, 15560, 10196, 10237, 15614, 19058, 19062]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá mỏng và hiếm muộn, thường chỉ có một con đến tối đa ba người con nên mang nét cô đơn. Gia đình cũng thường sinh con gái nhiều hơn con trai. Giữa cha mẹ và con cái dễ có sự va chạm, cần sinh đúng thời điểm mới đỡ vất vả khi nuôi. Bạn cần đặc biệt chú ý vì con dễ gặp vấn đề sức khỏe nặng hoặc có tính tiêu xài phá tán."
+  - id: "TV.TU_TUC.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CU_MON.GIA_DINH.06", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [15577, 15578, 15558, 15559, 15560, 10194, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn khá vất vả, việc sinh nở khó giữ trọn nên gia đình thường chỉ nuôi được khoảng hai đến ba con. Nếp nhà hay nghiêng về con gái nhiều hơn con trai. Tuy vậy, giữa bạn và các con dễ có sự xung khắc, ít tìm được tiếng nói chung. Chọn đúng thời điểm sinh con phù hợp sẽ giúp việc nuôi dạy nhẹ nhàng hơn và hạn chế cảnh có bé yếu sức."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THIEN_PHU.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH_THIEN_PHU.GIA_DINH.02", "TV.TU_TUC.THIEN_PHU_LIEM_TRINH.GIA_DINH.01"]
+    rule_ids: [15558, 15559, 15560, 4188, 5832, 10195, 10216, 19082, 19095]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn dù ban đầu có thể hơi chậm nhưng không rơi vào cảnh quá hiếm muộn. Gia đình thường có khoảng hai đến ba người con, song vẫn dễ có một bé thể trạng hơi yếu. Thuở nhỏ việc nuôi dạy có chút va chạm nên chọn đúng thời điểm sinh con sẽ giúp bạn chăm bẵm nhẹ nhàng hơn. Đáng quý là các con sinh ra có tính tình chân chính và lương thiện."
+  - id: "TV.TU_TUC.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.PHA_QUAN.CON_CAI.02", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [10281, 10282, 15558, 15559, 15560, 10197, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá hiếm hoi, thuận lợi lắm mới có khoảng hai đến ba người con và thường sinh con gái nhiều hơn. Thuở nhỏ việc nuôi nấng dễ có va chạm, lại cần lưu tâm nếu có một bé thể trạng hơi yếu. Chọn đúng thời điểm sinh con phù hợp sẽ giúp bạn chăm bẵm nhẹ nhàng hơn. Khi lớn lên, do không hợp tính nên các con thường sống xa gia đình."
+  - id: "TV.TU_TUC.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [15558, 15559, 15560, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường nghiêng về con gái nhiều hơn con trai, với số lượng nhiều nhất vào khoảng hai đến ba người con. Quá trình sinh nở và nuôi dạy thuở nhỏ dễ có va chạm nên gặp đúng độ tuổi thích hợp sẽ dễ nuôi hơn. Dù vẫn có con cái đầy đủ, bạn dễ bận tâm riêng cho một người con thể trạng yếu hoặc thiếu sự vững chãi."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_DUONG.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.07", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10239, 10240, 10241, 19050, 19051, 19052, 15558, 15559, 15560, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn rất sáng và đông đúc, có thể đón từ năm người con trở lên với con trai thường nhiều hơn con gái. Con đầu lòng của bạn dễ nuôi lớn trọn vẹn, và trong nhà dễ có người con nổi trội làm rạng rỡ gia đình. Về sau, các con đều trưởng thành vững vàng và đạt được vị thế cao trong xã hội. Khi còn nhỏ, bạn chỉ cần chú ý sinh vào thời điểm thuận lợi để việc chăm sóc thêm nhẹ nhàng."
+  - id: "TV.TU_TUC.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THAM_LANG.GIA_DINH.01"]
+    rule_ids: [15558, 15559, 15560, 10193]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Gia đình bạn thường có duyên sinh con gái nhiều hơn con trai, và tổng số con thường dừng ở mức hai đến ba người. Việc nuôi con thuở nhỏ dễ gặp trắc trở nên chọn đúng thời điểm hợp tuổi sẽ giúp mọi sự suôn sẻ hơn. Trong số các con vẫn có bé thể chất hơi mỏng manh hoặc thiếu sự vững vàng, đòi hỏi bạn kiên nhẫn đồng hành."
+  - id: "TV.TU_TUC.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.THAT_SAT.CON_CAI.03", "TV.TU_TUC.THAT_SAT.GIA_DINH.05", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [15610, 19702, 10277, 10278, 15615, 15616, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá mỏng và dễ cô đơn, dù sinh nở nhiều lần nhưng việc nuôi dưỡng thuở nhỏ rất vất vả. May mắn lắm bạn mới giữ và nuôi lớn được một người con bên mình. Đứa con hiếm hoi ấy lại dễ khiến bạn bận lòng vì mang tật bệnh hoặc tính tình khó bảo, thiếu nề nếp. Bạn nên chú ý sinh con đúng thời điểm phù hợp để việc nuôi dạy đỡ va chạm."
+  - id: "TV.TU_TUC.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.GIA_DINH.03", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THIEN_LUONG_THIEN_CO.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.THIEN_LUONG_THIEN_CO.GIA_DINH.02"]
+    rule_ids: [19043, 15558, 15559, 15560, 4429, 10256, 15606]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có nền tảng khá tốt, số lượng dao động từ hai đến năm người con tùy hoàn cảnh gia đình. Các con về sau đều có cuộc sống khá giả và dễ có một người nổi trội, đạt vị thế đáng tự hào. Tuy vậy, bạn cũng dễ có thêm con riêng hoặc con từ một mối duyên khác bên ngoài gia đình chính. Thuở nhỏ cần chú ý thời điểm sinh thuận lợi để tránh cảnh một con yếu sức hoặc kém vững vàng."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_DONG.CON_CAI.04", "TV.TU_TUC.THIEN_DONG.GIA_DINH.08", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10225, 10226, 19067, 19068, 15558, 15559, 15560, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc nuôi con thuở nhỏ của bạn khá vất vả và dễ có sự va chạm từ sớm. Nhiều trường hợp phải thật sự chắt chiu, may mắn lắm gia đình mới nuôi được một người con. Nếu chọn đúng độ tuổi sinh con thuận lợi, số con có thể lên khoảng hai đến ba người. Tuy vậy, bạn vẫn cần chú tâm chăm sóc kỹ vì dễ có một bé thể trạng hơi yếu."
+  - id: "TV.TU_TUC.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG_TU_VI.GIA_DINH.02", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.TU_VI_THIEN_TUONG.GIA_DINH.01"]
+    rule_ids: [2413, 15558, 15559, 15560, 10210]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thuộc dạng đông đúc và đủ đầy, thường có từ ba đến năm người con trong gia đình. Lớn lên, các con đều biết tự lo liệu và có cuộc sống khá giả, sung túc về sau. Dù nền tảng chung rất thuận lợi, thuở nhỏ việc chăm sóc vẫn có thể xuất hiện vài va chạm nhỏ. Sinh con vào thời điểm hợp tuổi sẽ giúp quá trình nuôi dạy nhẹ nhàng và trọn vẹn hơn."
+  - id: "TV.TU_TUC.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VU_KHUC.CON_CAI.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.01", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC.GIA_DINH.04"]
+    rule_ids: [10232, 10233, 348, 15558, 15559, 15560, 10196, 19058]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường có nét hiếm muộn hoặc khó nuôi, dễ rơi vào cảnh sinh nhiều nhưng nuôi ít. Thông thường sau cùng chỉ giữ được một người con, nhưng người con ấy lại rất khá giả và vững vàng. Nếu chọn đúng thời điểm hợp tuổi để sinh, gia đình có thể đón hai đến ba con. Dù vậy, bạn vẫn nên lưu tâm chăm sóc vì dễ có một bé thể trạng yếu."
+  - id: "TV.TU_TUC.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [15558, 15559, 15560, 10194, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn dễ đến chậm hoặc hiếm muộn, với số lượng nhiều nhất cũng vào khoảng hai đến ba người con. Trong nhà thường sinh con gái nhiều hơn con trai. Việc nuôi nấng thuở nhỏ dễ va chạm nên cần đúng thời điểm thích hợp, và dễ có một con thể trạng yếu hơn. Về sau, các con cũng ít khi đạt được vị thế nổi bật trong sự nghiệp."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THAM_LANG.GIA_DINH.01", "TV.TU_TUC.THAM_LANG_LIEM_TRINH.GIA_DINH.01"]
+    rule_ids: [15558, 15559, 15560, 4188, 5832, 10193, 10195, 10220, 15567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường đến chậm, ít con và việc nuôi nấng thuở nhỏ có phần vất vả, dễ va chạm. Nhiều nhất gia đình có thể đón hai đến ba con, nhưng dễ có một bé thể trạng hơi yếu. Chọn đúng thời điểm sinh con phù hợp sẽ giúp bạn chăm bẵm nhẹ nhàng hơn. Đáng quý nhất là con cái sinh ra đều giữ được tính tình chân chính và lương thiện."
+  - id: "TV.TU_TUC.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [15558, 15559, 15560, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có duyên sinh con gái nhiều hơn con trai, và số con trong gia đình nhiều nhất vào khoảng hai đến ba người. Trong giai đoạn đầu, chuyện sinh nở và chăm sóc con dễ có chút va chạm nên chọn đúng thời điểm hợp tuổi sẽ dễ nuôi hơn. Tuy vậy, bạn vẫn có thể phải dành nhiều sự quan tâm riêng cho một người con thể trạng yếu hoặc thiếu sự ổn định."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_DUONG.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.07", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10239, 10240, 10241, 19050, 19051, 19052, 15558, 15559, 15560, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn rất vượng và đông đúc, có thể có từ năm người con trở lên và nuôi lớn trọn vẹn. Con trai trong nhà thường nhiều hơn con gái, đặc biệt con đầu lòng dễ nuôi và có người con nổi bật, thành công lớn. Về sau, các con đều trưởng thành vững vàng và có địa vị tốt. Khi còn nhỏ, chỉ cần sinh đúng thời điểm thuận lợi thì việc chăm sóc càng thêm êm xuôi."
+  - id: "TV.TU_TUC.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.CON_CAI.01", "TV.TU_TUC.THIEN_CO.GIA_DINH.04", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [10250, 10251, 10252, 19044, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái trong gia đình chính của bạn thường gọn gàng ở mức hai người con. Nếu có đông con hơn, phần nhiều lại là con riêng hoặc con từ một mối duyên khác bên ngoài. Thuở nhỏ, việc nuôi dạy có thể phát sinh đôi chút va chạm nên gặp đúng thời điểm thích hợp sẽ dễ nuôi hơn. Bạn cũng nên lưu tâm chăm sóc đều để tránh việc một con có thể trạng yếu hoặc kém vững vàng."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_DONG.CON_CAI.03", "TV.TU_TUC.THIEN_DONG.GIA_DINH.07", "TV.TU_TUC.THIEN_DONG.GIA_DINH.05", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10223, 10224, 19071, 19072, 4396, 15558, 15559, 15560, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn hài hòa nhất khi dừng ở hai người con, dù thuở nhỏ việc nuôi nấng vẫn cần nhiều công sức. Nếu sinh quá đông, gia đình khó giữ trọn vẹn, dễ hao hụt hoặc con cái sống xa nhau, phiêu bạt. Trong số đó cũng dễ có người ham chơi, thiếu nền nếp. Vì vậy, sinh vừa phải và chú tâm uốn nắn sớm sẽ giúp gia đạo yên ổn hơn."
+  - id: "TV.TU_TUC.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_LUONG.GIA_DINH.01", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [4430, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá mỏng, việc sinh nở và nuôi nấng thuở nhỏ nhiều trắc trở nên dễ rơi vào cảnh sinh nhiều nuôi ít. Giữa bạn và con cái cũng dễ có va chạm, đòi hỏi phải gặp đúng thời điểm thuận mới bớt vất vả. Khi trưởng thành, các con thường sống xa gia đình, mỗi người một ngả và ít quây quần bên nhau. Bạn cũng dễ phải bận tâm vì có người con sống quá phóng khoáng, thiếu nề nếp."
+  - id: "TV.TU_TUC.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_PHU.CON_CAI.01", "TV.TU_TUC.THIEN_PHU.GIA_DINH.02", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [10260, 10261, 19087, 19088, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thuộc dạng đông đúc và sáng sủa, thường có từ năm người con trở lên trong gia đình. Trong số các con dễ có một người rất nổi trội, thành đạt làm rạng danh gia đình, còn những người khác cũng có cuộc sống khá giả. Thuở nhỏ, việc nuôi dạy đôi lúc vẫn cần gặp đúng độ tuổi thích hợp để tránh vài va chạm nhỏ. Nhờ nền tảng vững, chuyện chăm lo cho thế hệ sau của bạn nhìn chung rất trọn vẹn."
+  - id: "TV.TU_TUC.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG.GIA_DINH.03", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [2414, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có số lượng khá đều, phổ biến từ hai đến nhiều nhất khoảng bốn người con. Tuy vậy, giai đoạn nuôi dưỡng thuở nhỏ dễ xảy ra va chạm nên chọn đúng độ tuổi hợp sẽ chăm sóc thuận lợi hơn. Dù nhà cửa vẫn đủ đầy tiếng cười, bạn vẫn cần để ý vì có thể có một con thể trạng yếu hoặc thiếu vững vàng."
+  - id: "TV.TU_TUC.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.TU_VI_THAT_SAT.GIA_DINH.01"]
+    rule_ids: [15610, 19702, 15558, 15559, 15560, 10211]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá ít ỏi và mang nét cô đơn, thường chỉ có một đến nhiều nhất là ba người con. Việc nuôi nấng thuở nhỏ rất vất vả, dễ có va chạm nên cần sinh đúng thời điểm mới đỡ cực nhọc. Trong số các con dễ có một người thể trạng yếu ớt hoặc thiếu chí hướng vững vàng. Về sau, các con thường sinh sống ở phương xa, ít ở gần cha mẹ."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.VU_KHUC_PHA_QUAN.CON_CAI.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [15558, 15559, 15560, 10196, 10197, 10238, 19058, 19059, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường sinh con gái nhiều hơn con trai, với số con tối đa khoảng hai đến ba người. Thuở nhỏ việc nuôi nấng có thể gặp va chạm và hơi vất vả, nên chọn đúng độ tuổi thuận lợi sẽ dễ chăm sóc hơn. Dù vậy, trong nhà vẫn dễ có một bé thể trạng hơi yếu. Bạn cần kiên nhẫn quan tâm từ sớm để việc nuôi dạy thêm yên ổn."
+  - id: "TV.TU_TUC.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CU_MON.GIA_DINH.03", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [15571, 15572, 10194, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường bắt đầu khá chậm và vất vả, nhưng càng về sau việc nuôi nấng lại càng thuận lợi, dễ dàng hơn. Bạn thường có khoảng hai người con, trong đó xu hướng sinh con gái nhiều hơn con trai. Dù sau cùng vẫn nuôi con khôn lớn, đường con cái vẫn có nét muộn màng lúc đầu. Về mặt công việc và địa vị, các con cũng ít khi đạt được thành tựu quá nổi trội."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG_LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THIEN_TUONG.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH_THIEN_TUONG.GIA_DINH.02"]
+    rule_ids: [2415, 4188, 5832, 10195, 10217, 19083]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường đến chậm, số con ít và việc nuôi nấng thuở nhỏ khá vất vả. Gia đình cần nhiều kiên nhẫn để chăm bẵm cho các bé qua giai đoạn đầu khó khăn. Bù lại, con cái sinh ra có bản tính lương thiện và chân chính. Khi trưởng thành, con vẫn có cơ hội thành đạt, nhưng cần gặp thêm nhiều điều kiện thuận lợi đi kèm mới trọn vẹn."
+  - id: "TV.TU_TUC.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.PHA_QUAN.GIA_DINH.05", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [15617, 15618, 10197, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn nhìn chung không quá đông, mang nét hơi hiếm hoặc nhiều nhất khoảng ba người con. Trong nhà thường sinh con gái nhiều hơn con trai. Các con đều mang cá tính mạnh mẽ, cứng cỏi nên dễ bất đồng quan điểm và khó hợp ý cha mẹ. Khi lớn lên, việc sống tách riêng hoặc ở xa nhau lại giúp tình cảm gia đình giữ được sự trọn vẹn."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_DUONG.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.07", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10239, 10240, 10241, 19050, 19051, 19052, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn rất thuận lợi và đông đúc, có thể đón từ năm người con trở lên với cả trai lẫn gái. Trong gia đình, con trai thường nhiều hơn con gái, đặc biệt con đầu lòng dễ nuôi lớn trọn vẹn. Các con về sau đều trưởng thành vững vàng, đạt được vị thế cao và có người nổi trội làm rạng danh gia đình. Đây là nền tảng rất đẹp giúp bạn yên tâm khi chăm lo cho thế hệ sau."
+  - id: "TV.TU_TUC.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAM_LANG.GIA_DINH.02", "TV.TU_TUC.THAM_LANG.GIA_DINH.01"]
+    rule_ids: [15564, 15565, 10193]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thuở đầu khá trắc trở, việc sinh sớm thường khó nuôi dưỡng được trọn vẹn. Nếu sinh con muộn hơn một chút, bạn mới dễ có được khoảng hai người con bên mình. Gia đình bạn thường sinh con gái nhiều hơn con trai. Tuy vậy, giữa các con dễ thiếu sự hòa thuận với nhau, và đôi bên cha mẹ con cái cũng hay xảy ra xung khắc, bất đồng."
+  - id: "TV.TU_TUC.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.THAT_SAT.CON_CAI.02"]
+    rule_ids: [15610, 19702, 10275, 10276]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá mỏng và mang nét cô đơn, ít có cảnh nhà sum vầy đông đúc con cái. Bạn thường gặp nhiều khó khăn về số lượng con và rất hiếm muộn. Trong phần lớn trường hợp, may mắn lắm bạn mới đón nhận và nuôi dưỡng được một người con."
+  - id: "TV.TU_TUC.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.CON_CAI.01"]
+    rule_ids: [10250, 10251, 10252]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn khá gọn gàng và vừa vặn, thường dừng lại ở mức hai người con trong gia đình. Số lượng này không quá đông đúc nhưng cũng không rơi vào cảnh hiếm muộn, vắng vẻ. Nhịp điệu chăm lo và nuôi dạy thế hệ sau của bạn vì thế giữ ở mức chừng mực, đều đặn quanh hai người con ấy."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_DONG_THAI_AM.GIA_DINH.02", "TV.TU_TUC.THIEN_DONG_THAI_AM.CON_CAI.02", "TV.TU_TUC.THAI_AM.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [19074, 10228, 10192, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn kém thuận hơn thế đẹp nên số lượng bị giảm đi đáng kể. Gia đình thường khá hiếm con, may mắn lắm mới đón được hai người con. Trong nhà cũng thường sinh con gái nhiều hơn con trai. Vì vậy, bạn nên dành sự chăm chút kỹ lưỡng cho quy mô gia đình gọn nhẹ này."
+  - id: "TV.TU_TUC.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.THIEN_LUONG.GIA_DINH.02"]
+    rule_ids: [10269, 10270, 15597, 15598]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn rất sáng sủa và đông đúc, thường có từ bốn đến năm người con trở lên. Không khí gia đình nhờ thế luôn ấm cúng, sum vầy và đủ đầy thế hệ sau. Đặc biệt, trong số các con rất dễ xuất hiện người nổi trội, thành đạt và mang lại niềm tự hào lớn cho gia đình."
+  - id: "TV.TU_TUC.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.TU_VI.GIA_DINH.08", "TV.TU_TUC.TU_VI.GIA_DINH.10", "TV.TU_TUC.TU_VI.GIA_DINH.06"]
+    rule_ids: [10207, 19035, 19874]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có nền tảng rất đẹp và đông đúc, thường có năm người con gồm ba trai và hai gái. Về sau, các con đều trưởng thành vững vàng, đạt được vị thế cao và được nể trọng. Tuy vậy, trong sinh hoạt hằng ngày, các con lại dễ có nét khép kín và hơi cô đơn nếu thiếu sự nâng đỡ, gắn kết từ xung quanh."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THIEN_PHU.CON_CAI.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.THIEN_PHU_VU_KHUC.GIA_DINH.01"]
+    rule_ids: [10196, 10234, 19058, 19094]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn không quá đông, thường gọn ở mức một đến hai người con và thường sinh con gái nhiều hơn con trai. Bù lại, các con lớn lên đều rất vững vàng, thành đạt và có vị thế đáng nể về sau. Ngoài ra, nếu bạn có thêm một mối duyên khác bên ngoài gia đình chính, bạn dễ có thêm nhiều con riêng."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THAT_SAT.GIA_DINH.01"]
+    rule_ids: [15610, 19702, 4188, 5832, 10195, 10219]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn đến khá chậm và rất hiếm muộn, sinh nhiều nhưng khó giữ nên may mắn mới có một con. Gia đình thường sinh con gái nhiều hơn con trai, không khí quanh con cũng đôi phần cô đơn. Việc chăm nuôi thuở nhỏ khá vất vả vì con dễ gặp vấn đề sức khỏe hoặc mang bệnh nặng. Điểm đáng quý nhất là con cái có tính tình chân chính và rất lương thiện."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_AM.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG_THAI_AM.GIA_DINH.02", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10192, 10249, 15561, 19055, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn nhìn chung khá sáng sủa và có duyên đông con. Tùy hoàn cảnh từng gia đình, số con thường dao động từ hai đến năm người và nghiêng về con gái nhiều hơn con trai. Trong số các con của bạn dễ có người nổi trội, giỏi giang và làm rạng rỡ gia đình. Nhìn tổng thể, chuyện sinh nở và nuôi dạy thế hệ sau của bạn mang nhiều nét thuận lợi."
+  - id: "TV.TU_TUC.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.CON_CAI.01"]
+    rule_ids: [10250, 10251, 10252]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn mang nét chừng mực, không quá đông đúc cũng không rơi vào cảnh hiếm muộn. Theo hướng tự nhiên, gia đình bạn thường có khoảng hai người con để chăm lo và gắn bó. Số con vừa phải giúp không khí nuôi dạy trong nhà giữ được sự gọn gàng, đều đặn theo đúng nhịp sống của bạn."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_CU_MON.CON_CAI.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [10194, 10231, 15562, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có hai chiều hướng khá rõ và thường sinh con gái nhiều hơn con trai. Nếu gặp hoàn cảnh thuận, gia đình có thể đón tới năm người con và có con tài giỏi, sáng giá. Ngược lại, ở thế khó hơn, bạn thường có tối đa khoảng ba con nhưng lúc nhỏ rất khó nuôi. Khi trưởng thành, giữa các con cũng dễ bất hòa và sống tách rời nhau."
+  - id: "TV.TU_TUC.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_LUONG.CON_CAI.02", "TV.TU_TUC.THIEN_LUONG.GIA_DINH.04"]
+    rule_ids: [10271, 10272, 15601, 15602]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn ở mức vừa phải, thường dừng lại ở quy mô gia đình nhỏ gọn. Nếu mọi chuyện diễn ra thuận lợi, số con tối đa của bạn cũng vào khoảng ba người chứ ít khi đông hơn. Nhìn chung, duyên sinh nở của bạn giữ mức ổn định, không quá nhiều nhưng vẫn đủ đầy để chăm lo cho thế hệ sau."
+  - id: "TV.TU_TUC.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_PHU.CON_CAI.02", "TV.TU_TUC.THIEN_PHU.GIA_DINH.03"]
+    rule_ids: [10262, 10263, 10264, 10265, 19089, 19090, 19091, 19092]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có số lượng giữ ở mức chừng mực, không quá đông đúc hay quá hiếm muộn. Tùy vào từng hoàn cảnh, gia đình bạn thường có tối đa khoảng ba đến bốn người con. Số con nhìn chung chỉ dừng lại trong giới hạn này và hiếm khi nhiều hơn nữa."
+  - id: "TV.TU_TUC.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG.GIA_DINH.04"]
+    rule_ids: [2416]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn nghiêng về sự vừa vặn, không quá đông đúc nhưng vẫn đủ nếp đủ tẻ theo duyên nhà. Số lượng con của bạn thường dừng ở mức nhiều nhất là ba người trong suốt chặng đường gia đình. Với quy mô gọn gàng này, chuyện chăm lo cho thế hệ sau của bạn giữ được nét đều đặn, ít xáo trộn."
+  - id: "TV.TU_TUC.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.TU_VI_PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN_TU_VI.GIA_DINH.01", "TV.TU_TUC.TU_VI_PHA_QUAN.GIA_DINH.02", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [10197, 10212, 15625, 19040, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn không quá đông, thường chỉ khoảng hai đến ba người và dễ nghiêng về con gái nhiều hơn. Đường sinh nở ban đầu có lúc mang nét hiếm hoi, không đến quá dễ dàng. Khi các con trưởng thành, tính cách giữa bạn và con dễ phát sinh va chạm, khó hợp ý nếu sống quá sát nhau. Về sau, để con cái ra ở riêng thay vì sống chung một mái nhà thường giúp không khí gia đình yên ổn hơn."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THAM_LANG.CON_CAI.01", "TV.TU_TUC.THAM_LANG_VU_KHUC.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_THAM_LANG.GIA_DINH.01"]
+    rule_ids: [10193, 10196, 10236, 15568, 19058, 19060]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường trước khó sau dễ và thường sinh con gái nhiều hơn con trai. Nếu đón con muộn một chút, quá trình chăm bẵm và nuôi dưỡng sẽ nhẹ nhàng hơn nhiều so với sinh sớm. Khi ổn định, gia đình thường có khoảng hai người con. Nhờ kiên nhẫn chờ đúng thời điểm, việc nuôi dạy con cái về sau cũng thuận tay hơn."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.LIEM_TRINH.GIA_DINH.08", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.09", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03"]
+    rule_ids: [10214, 10215, 19078, 19079, 4188, 5832, 10195]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường đến hơi chậm và thường hiếm muộn, không thiên về cảnh nhà đông đúc. Số con trong gia đình phần lớn chỉ dừng ở khoảng một đến hai người. Thuở nhỏ việc nuôi nấng cũng có phần vất vả vì con hơi khó nuôi. Dù vậy, sự chăm bẵm kiên nhẫn và đều đặn sẽ giúp bạn sớm ổn định việc nuôi dạy con."
+  - id: "TV.TU_TUC.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.PHA_QUAN.CON_CAI.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.06", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [10279, 10280, 15619, 15620, 10197, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn mang nhiều nét vất vả, đường sinh nở khá hiếm và thường nghiêng về con gái nhiều hơn. Dù ban đầu có thể sinh nhiều, thực tế gia đình cũng chỉ nuôi dưỡng trọn vẹn khoảng hai người con. Quá trình chăm bẵm thuở nhỏ dễ gặp trắc trở và va chạm. Vì vậy, bạn nên dành nhiều sự kiên nhẫn chăm lo cho con từ sớm."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CU_MON_THAI_DUONG.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_CU_MON.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.04", "TV.TU_TUC.THAI_DUONG_CU_MON.CON_CAI.02", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [15579, 15580, 19053, 19054, 19056, 10246, 10194, 15561, 19230, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn nhìn chung có khoảng ba đến bốn người con và việc nuôi dưỡng khá dễ dàng. Về sau, các con dễ có cuộc sống khá giả, đặc biệt người con sinh sau cùng thường nổi trội với sự nghiệp vẻ vang. Tuy vậy, trong trường hợp kém thuận hơn, sự phát triển giữa các con có thể không đồng đều. Đôi lúc bạn vẫn cần lưu tâm dìu dắt thêm cho người con còn kém vững vàng."
+  - id: "TV.TU_TUC.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAM_LANG.GIA_DINH.01"]
+    rule_ids: [10193]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có một nét khá rõ là gia đình thường nghiêng về con gái nhiều hơn con trai. Mảng chăm lo thế hệ sau của bạn nhìn chung ở mức bình thường, không nổi lên dấu hiệu quá thuận hay quá trắc trở. Không khí nuôi dạy con cái trong nhà bạn vì thế diễn ra êm đềm, thiên về sự gắn bó tự nhiên."
+  - id: "TV.TU_TUC.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.THAT_SAT.CON_CAI.01", "TV.TU_TUC.THAT_SAT.GIA_DINH.04"]
+    rule_ids: [15610, 19702, 10273, 10274, 4310]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn vốn mang nét muộn màng, thuở đầu khó nuôi và dễ có quãng xa cách giữa cha mẹ với con. Nếu không gặp quá nhiều trở ngại bất lợi bên ngoài, dù sinh nhiều hơn bạn vẫn thường nuôi trọn khoảng ba người con. Khi trưởng thành, các con đều có cuộc sống khá giả và thành đạt vững vàng. Trong số đó còn có người tài đức nổi bật, là con quý trong nhà."
+  - id: "TV.TU_TUC.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.GIA_DINH.04", "TV.TU_TUC.THIEN_CO_THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [19044, 10257, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn nghiêng mạnh về con gái nhiều hơn con trai, và nếu đúng như vậy thì việc nuôi dạy sẽ dễ dàng hơn. Số con trong gia đình có thể dao động khá rộng, từ hai người đến năm người trở lên tùy hoàn cảnh. Nét đặc biệt ở đường con cái của bạn là dễ xuất hiện con riêng hoặc anh chị em khác cha khác mẹ. Nếu gia đình đông con hơn mức hai người, khả năng có thêm nhánh con riêng càng rõ."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_LUONG_THIEN_DONG.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_THIEN_LUONG.CON_CAI.02", "TV.TU_TUC.THIEN_DONG_THIEN_LUONG.GIA_DINH.03", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [4427, 10230, 19076, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn nhìn chung rất sáng, có duyên đông con từ khoảng ba đến năm người. Nếu bạn sinh con gái đầu lòng, số con về sau càng dễ đầy đủ và thuận lợi hơn. Các con của bạn thường có lòng hiếu thảo, trong đó dễ có người học hành giỏi giang và thành đạt. Dù vậy, lúc về già bạn vẫn có thể chỉ gần gũi một người con trực tiếp chăm lo bên cạnh."
+  - id: "TV.TU_TUC.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.TU_VI_THIEN_PHU.GIA_DINH.01", "TV.TU_TUC.TU_VI_THIEN_PHU.GIA_DINH.02", "TV.TU_TUC.TU_VI_THIEN_PHU.GIA_DINH.03", "TV.TU_TUC.THIEN_PHU_TU_VI.GIA_DINH.01"]
+    rule_ids: [1036, 10209, 25779, 19093]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có nền tảng rất thuận lợi, gia đình dễ đông đúc với từ năm người con trở lên. Nếp nhà giữ được gia phong hiền thục, các con lớn lên chững chạc và biết lo toan. Đặc biệt, con gái của bạn nổi bật với tính cách hiền lành, đảm đang, đủ bản lĩnh làm chỗ dựa vững vàng cho gia đình."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG_VU_KHUC.GIA_DINH.03", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THIEN_TUONG.CON_CAI.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_THIEN_TUONG.GIA_DINH.01"]
+    rule_ids: [2417, 10196, 10235, 19058, 19061]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá thưa vắng, thuận lợi lắm thường chỉ đón được một người con ruột và dễ nghiêng về con gái nhiều hơn. Nếu chỉ trông chờ tự nhiên, chuyện sinh nở có thể ít ỏi hoặc đến chậm. Tuy vậy, việc nhận thêm con nuôi hay làm cha mẹ đỡ đầu trước thường giúp duyên con cái hanh thông hơn, dễ có thêm con ruột về sau."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH_PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN_LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [4188, 5832, 10195, 10197, 10218, 15627, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường đến chậm, ít con hiếm muộn và dễ nghiêng về con gái nhiều hơn con trai. Thuở nhỏ, việc nuôi nấng đòi hỏi rất nhiều công sức vì con hơi khó nuôi, khó giữ được sự vẹn toàn nếu thiếu chăm bẵm. Bạn cần kiên nhẫn đồng hành từ sớm để con vượt qua chặng đầu. Điểm đáng quý là các con sinh ra có tính tình lương thiện và chân chính."
+  - id: "TV.TU_TUC.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_AM.GIA_DINH.06", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [10266, 10267, 10268, 19097, 19098, 19099, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn rất vượng, có duyên đông đúc với khoảng năm người con trở lên và con gái nhiều hơn con trai. Nếu đứa con đầu lòng là con gái, quá trình nuôi dạy các con về sau sẽ càng suôn sẻ và trọn vẹn. Trong gia đình bạn dễ có người con giỏi giang, nổi bật và làm rạng rỡ tiếng thơm cho cả nhà."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_DUONG.GIA_DINH.04", "TV.TU_TUC.THIEN_LUONG_THAI_DUONG.GIA_DINH.02", "TV.TU_TUC.THAI_DUONG_THIEN_LUONG.CON_CAI.02", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [19056, 4431, 10248, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn hợp với việc sinh muộn hơn là có con quá sớm. Nếu sinh sớm, bạn dễ gặp cảnh con khó nuôi, khiến cha mẹ phải vất vả và lo âu nhiều. Khi sinh muộn hơn, gia đình thường có khoảng ba người con và việc chăm sóc ổn định hơn. Tuy vậy, bạn vẫn cần kiên nhẫn dìu dắt vì năng lực của con có lúc kém vững vàng."
+  - id: "TV.TU_TUC.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.GIA_DINH.03", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_CU_MON.CON_CAI.01", "TV.TU_TUC.CU_MON_THIEN_CO.GIA_DINH.02", "TV.TU_TUC.THIEN_CO_CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [19043, 10194, 10259, 15583, 19045, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá ít ỏi, thường chỉ có từ một đến hai người con và nghiêng về con gái nhiều hơn. Nếu sinh con sớm, việc chăm sóc dễ gặp nhiều trở ngại khiến bạn phải tốn công sức. Ngược lại, khi bạn sinh con muộn, các con sẽ dễ nuôi hơn và về sau cũng có cuộc sống khá giả. Trường hợp trong nhà có nhiều hơn hai con thì thường gắn với nhánh con riêng."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_DONG.CON_CAI.02", "TV.TU_TUC.THIEN_DONG.GIA_DINH.05", "TV.TU_TUC.THIEN_DONG.GIA_DINH.06", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10222, 4396, 19066, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường không nhiều, nếu giữ nguyên một nơi ở thì tối đa chỉ khoảng hai người con. Nét đặc biệt là việc thường xuyên thay đổi chỗ ở lại giúp gia đình dễ đón thêm con hơn. Khi môi trường sống có sự dịch chuyển, đường con cái cũng theo đó mà mở rộng và đông đúc hơn. Nhìn chung, duyên sinh nở của bạn gắn khá chặt với sự thay đổi nơi ở."
+  - id: "TV.TU_TUC.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_PHU.CON_CAI.02", "TV.TU_TUC.THIEN_PHU.GIA_DINH.03"]
+    rule_ids: [10262, 10263, 10264, 10265, 19089, 19090, 19091, 19092]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn giữ ở mức vừa phải, không quá đông đúc và cũng không quá thưa vắng. Theo số lượng thường thấy ở lá số của bạn, số con trong nhà nhiều nhất khoảng ba đến bốn người. Thực tế gia đình bạn hầu như không vượt quá giới hạn bốn người con này."
+  - id: "TV.TU_TUC.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG.GIA_DINH.07", "TV.TU_TUC.THIEN_TUONG.GIA_DINH.08"]
+    rule_ids: [15591, 15592, 2418]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường đến khá muộn và số lượng cũng không nhiều. Gia đình bạn chỉ có tối đa khoảng hai người con chứ ít khi đông hơn. Việc sinh con muộn tuy khiến bạn chờ đợi lúc đầu, nhưng lại là điều kiện giúp việc nuôi dưỡng hai con được suôn sẻ và trọn vẹn."
+  - id: "TV.TU_TUC.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.TU_VI_THAM_LANG.GIA_DINH.01", "TV.TU_TUC.THAM_LANG_TU_VI.GIA_DINH.01"]
+    rule_ids: [10193, 10213, 15566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn không quá đông, thông thường gia đình chỉ có khoảng hai người con. Xét về giới tính, bạn dễ sinh con gái nhiều hơn con trai trong mái ấm của mình. Dù số con dừng ở mức khiêm tốn, hai người con vẫn đủ để bạn gắn bó và chăm lo chu đáo."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THAT_SAT.CON_CAI.01", "TV.TU_TUC.THAT_SAT_VU_KHUC.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_THAT_SAT.GIA_DINH.01"]
+    rule_ids: [15610, 19702, 10196, 10237, 15614, 19058, 19062]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện con cái của bạn thường khá ít ỏi, dễ rơi vào cảnh neo người vì thường chỉ có một người con. Gia đình cũng thường có duyên sinh con gái nhiều hơn con trai, trừ khi có con riêng khác dòng mới đông đúc. Việc nuôi dạy đòi hỏi nhiều kiên nhẫn vì con dễ có thể chất kém bền hoặc thiếu tiết chế trong chi tiêu. Giữa cha mẹ và con cái cũng dễ nảy sinh va chạm, khó hợp ý nhau."
+  - id: "TV.TU_TUC.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CU_MON.GIA_DINH.06", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [15577, 15578, 10194, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn có nhiều vất vả lúc đầu, dễ gặp cảnh sinh nhiều nhưng nuôi được không bao nhiêu. Bạn thường phải tốn khá nhiều công sức mới giữ được khoảng hai người con và nghiêng về con gái nhiều hơn. Về sau, các con ít có bước tiến nổi bật về sự nghiệp và khó đạt vị thế lớn. Tính cách giữa bạn và con cũng dễ xung khắc, thiếu sự hòa hợp khi sống gần nhau."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THIEN_PHU.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH_THIEN_PHU.GIA_DINH.02", "TV.TU_TUC.THIEN_PHU_LIEM_TRINH.GIA_DINH.01"]
+    rule_ids: [4188, 5832, 10195, 10216, 19082, 19095]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có thể khởi đầu hơi chậm, nhưng vẫn giữ được nền tảng ổn định và tránh được cảnh quá hiếm muộn. Gia đình bạn thường sinh con gái nhiều hơn con trai. Dù giai đoạn đầu nuôi dạy cần nhiều sự chăm bẵm cẩn thận, mọi việc vẫn sẽ thuận lợi hơn. Đáng quý là con cái sinh ra có tính tình lương thiện và sống chân chính."
+  - id: "TV.TU_TUC.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.PHA_QUAN.CON_CAI.02", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [10281, 10282, 10197, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá hiếm hoi, thuận lợi lắm thường chỉ có khoảng hai người con. Trong gia đình, xu hướng sinh con gái thường nhiều hơn con trai. Ngay từ giai đoạn sinh nở đến lúc nuôi dạy, bạn có thể cảm thấy không mấy dễ dàng. Khi trưởng thành, các con thường không hợp tính với cha mẹ và dễ sống xa cách gia đình."
+  - id: "TV.TU_TUC.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_AM.GIA_DINH.06", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [10266, 10267, 10268, 19097, 19098, 19099, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn mang nét rất thuận, gia đình dễ đông đúc với khoảng năm người con trở lên. Con gái trong nhà thường nhiều hơn con trai, và nếu con đầu lòng là gái thì việc nuôi dạy về sau càng trọn vẹn. Bạn còn có duyên sinh được người con rất sáng giá, sau này mang lại niềm tự hào và làm rạng rỡ cả dòng họ."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_DUONG.CON_CAI.02", "TV.TU_TUC.THAI_DUONG.GIA_DINH.04", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10242, 10243, 10244, 19056, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thuận lợi hơn khi sinh muộn, bởi có con sớm thì việc chăm sóc sẽ khá vất vả. Số lượng con trong gia đình thường dừng ở mức hai đến ba người, không quá đông đúc. Về sau, năng lực và sự phát triển của các con có phần khiêm tốn, chưa thật vững vàng. Vì vậy, bạn cần kiên nhẫn đồng hành và định hướng cho con từ sớm."
+  - id: "TV.TU_TUC.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAM_LANG.GIA_DINH.01"]
+    rule_ids: [10193]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn có điểm dễ nhận thấy là gia đình thường sinh con gái nhiều hơn con trai. Mảng nuôi dạy thế hệ sau nhìn chung giữ sắc thái trung bình, không nghiêng hẳn về sự trắc trở hay quá nổi bật. Mọi chuyện liên quan đến con cái của bạn vì thế diễn ra tự nhiên, đều đặn theo nhịp sống thường ngày."
+  - id: "TV.TU_TUC.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.THAT_SAT.CON_CAI.03", "TV.TU_TUC.THAT_SAT.GIA_DINH.05"]
+    rule_ids: [15610, 19702, 10277, 10278, 15615, 15616]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn gặp nhiều thử thách, dễ rơi vào cảnh cô đơn và hiếm muộn. Ngay cả khi sinh nở nhiều lần, thực tế gia đình bạn thường chỉ giữ và nuôi lớn được một người con. Quá trình chăm sóc đòi hỏi sự bền bỉ vì con dễ mang tật bệnh hoặc thể chất kém vững. Nếu sức khỏe ổn định, bạn lại dễ phải bận tâm vì tính con khó bảo và thiếu nề nếp."
+  - id: "TV.TU_TUC.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.GIA_DINH.03", "TV.TU_TUC.THIEN_LUONG_THIEN_CO.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.THIEN_LUONG_THIEN_CO.GIA_DINH.02"]
+    rule_ids: [19043, 4429, 10256, 15606]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá thuận lợi, số con có thể từ hai đến năm người tùy hoàn cảnh gia đình. Các con của bạn khi trưởng thành đều thường sống khá giả, ổn định và tự lập tốt. Trong số đó dễ có một người con nổi bật, đạt nhiều thành tựu đáng tự hào. Điểm đáng lưu ý riêng là gia đình bạn cũng dễ phát sinh thêm nhánh con riêng ngoài dòng chính."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_DONG.CON_CAI.04", "TV.TU_TUC.THIEN_DONG.GIA_DINH.08", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10225, 10226, 19067, 19068, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn nhìn chung khá vất vả, nhất là ở giai đoạn nuôi dưỡng lúc con còn nhỏ. Nếu không thật sự thuận lợi, gia đình bạn thường chỉ có khoảng một người con chứ khó đông đúc. Giữa bạn và con cũng dễ phát sinh va chạm hoặc khoảng cách trong cách nghĩ, cách sống. Chỉ khi gặp hoàn cảnh thật tốt, đường con cái mới mở rộng hơn và có thêm người con sáng giá."
+  - id: "TV.TU_TUC.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG_TU_VI.GIA_DINH.03", "TV.TU_TUC.TU_VI_THIEN_TUONG.GIA_DINH.01"]
+    rule_ids: [2419, 10210]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn mang nhiều nét tốt đẹp, có duyên đông đúc với khoảng ba đến năm người con. Không khí gia đình nhờ thế thêm phần rộn ràng, ấm áp khi bạn chăm lo cho thế hệ sau. Khi trưởng thành, các con của bạn đều thường làm ăn phát đạt và tạo dựng cuộc sống khá giả."
+  - id: "TV.TU_TUC.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VU_KHUC.CON_CAI.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC.GIA_DINH.04"]
+    rule_ids: [10232, 10233, 348, 10196, 19058]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường không quá đông đúc, dễ rơi vào cảnh sinh nhiều nhưng vất vả trong việc nuôi dưỡng. Số con gắn bó trọn vẹn thường khá ít, đôi khi chỉ còn khoảng một người, nhưng sau này con lại rất khá giả. Gia đình bạn cũng dễ sinh con gái nhiều hơn con trai. Đôi lúc giữa cha mẹ và con cái có thể nảy sinh va chạm, khó hợp ý nhau."
+  - id: "TV.TU_TUC.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [10194, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường hơi hiếm muộn và không quá đông đúc so với nhiều gia đình khác. Khi có con, tỷ lệ sinh con gái thường nhiều hơn con trai trong mái ấm của bạn. Về đường phát triển sau này, con cái ít khi đạt tới bước tiến quá nổi bật nên cuộc sống thường dừng ở mức bình thường."
+  - id: "TV.TU_TUC.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THAM_LANG.GIA_DINH.01", "TV.TU_TUC.THAM_LANG_LIEM_TRINH.GIA_DINH.01"]
+    rule_ids: [4188, 5832, 10193, 10195, 10220, 15567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường đến khá muộn, ít con hiếm muộn và vất vả ngay từ giai đoạn nuôi nấng ban đầu. Trong gia đình, xu hướng sinh con gái thường nhiều hơn con trai. Thuở nhỏ việc chăm bẵm đòi hỏi nhiều công sức vì con hơi khó nuôi. Dù vậy, điểm đáng quý là con cái sinh ra có tính tình lương thiện và chân chính."
+  - id: "TV.TU_TUC.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_AM.GIA_DINH.06", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [10266, 10267, 10268, 19097, 19098, 19099, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên rất vượng về đường con cái, gia đình thường đông đúc với khoảng năm người con trở lên. Trong số con cái, tỷ lệ con gái thường nhiều hơn con trai và có người rất giỏi giang, làm rạng rỡ cho gia đình. Nếu bạn đón con gái đầu lòng thì việc nuôi dạy về sau càng thêm thuận lợi và trọn vẹn. Không khí chăm lo cho thế hệ sau nhờ vậy khá ấm áp và đầy đặn."
+  - id: "TV.TU_TUC.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAI_DUONG.CON_CAI.02", "TV.TU_TUC.THAI_DUONG.GIA_DINH.04", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10242, 10243, 10244, 19056, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường thuận lợi hơn nếu đón con muộn, bởi sinh muộn thì việc nuôi dưỡng mới đỡ vất vả. Số con trong gia đình thường rơi vào khoảng hai đến ba người, không quá đông đúc. Về sau, năng lực và sức phát triển của các con có phần hạn chế, khó bứt phá lớn. Kiên nhẫn đồng hành và uốn nắn từ sớm sẽ giúp bạn bớt lo toan hơn."
+  - id: "TV.TU_TUC.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_CO.CON_CAI.02", "TV.TU_TUC.THIEN_CO.GIA_DINH.01"]
+    rule_ids: [10253, 10254, 10255, 14445]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá thưa thớt, thuận lợi lắm thì gia đình mới có khoảng hai người con. Giữa bạn và con cái cũng dễ phát sinh khoảng cách, khó giữ được sự thuận hòa êm ấm thường xuyên. Những khác biệt trong cách nghĩ và nếp sinh hoạt khiến việc nuôi dạy hay trò chuyện cùng con đôi lúc trở nên căng thẳng."
+  - id: "TV.TU_TUC.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_DONG.CON_CAI.03", "TV.TU_TUC.THIEN_DONG.GIA_DINH.07", "TV.TU_TUC.THIEN_DONG.GIA_DINH.05", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10223, 10224, 19071, 19072, 4396, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có độ vừa vặn nhất khi gia đình dừng ở khoảng hai người con để dễ điều hòa và chăm sóc. Nếu sinh đông hơn, việc nuôi dưỡng thường trở nên vất vả và khó giữ được sự trọn vẹn như mong muốn. Về sau, con cái dễ thường sống xa nhà, ít tụ họp gần nhau hoặc thiếu sự gắn kết giữa anh chị em. Trong số các con cũng dễ có người ham chơi, thiếu ổn định nên bạn thường phải bận lòng."
+  - id: "TV.TU_TUC.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_LUONG.GIA_DINH.01"]
+    rule_ids: [4430]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường con cái của bạn thường khá ít ỏi, việc sinh nở và nuôi dưỡng thuở nhỏ dễ gặp nhiều vất vả. Khi trưởng thành, con cái thường sống xa gia đình, ít quây quần bên cha mẹ và dễ lập nghiệp nơi khác. Tính nết của con cũng có phần ham tự do, thiếu tiết chế nên bạn cần uốn nắn nề nếp từ sớm."
+  - id: "TV.TU_TUC.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_PHU.CON_CAI.01", "TV.TU_TUC.THIEN_PHU.GIA_DINH.02"]
+    rule_ids: [10260, 10261, 19087, 19088]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên rất tốt về đường con cái, gia đình thường đông vui với khoảng năm người con trở lên. Trong số các con dễ có một người đặc biệt nổi bật, có vị thế vững vàng và làm rạng rỡ cho cả gia đình. Những người con còn lại cũng có nền tảng cuộc sống khá giả, ổn định nên bạn ít phải lo nghĩ nặng nề về thế hệ sau."
+  - id: "TV.TU_TUC.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THIEN_TUONG.GIA_DINH.05"]
+    rule_ids: [2420]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn nằm ở mức vừa phải, không quá thưa thớt nhưng cũng không thuộc nhóm thật sự đông đúc. Nếu thuận duyên và đủ điều kiện chăm lo, số con trong gia đình thường nhiều nhất khoảng bốn người. Nhìn chung, đường con cái giữ mức ổn định và chừng mực, ít gặp những biến động quá mạnh."
+  - id: "TV.TU_TUC.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.THAT_SAT.GIA_DINH.01", "TV.TU_TUC.TU_VI_THAT_SAT.GIA_DINH.01"]
+    rule_ids: [15610, 19702, 10211]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá thưa thớt và mang nét cô đơn, thường chỉ có một hoặc nhiều nhất khoảng ba người con. Giai đoạn nuôi nấng con nhỏ thường rất vất vả, đòi hỏi bạn phải dồn nhiều công sức chăm sóc. Khi trưởng thành, các con thường sống ở phương xa và ít có dịp quây quần gần bên cha mẹ."
+  - id: "TV.TU_TUC.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.VU_KHUC_PHA_QUAN.CON_CAI.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_PHA_QUAN.GIA_DINH.01", "TV.TU_TUC.PHA_QUAN.GIA_DINH.03", "TV.TU_TUC.PHA_QUAN.GIA_DINH.04"]
+    rule_ids: [10196, 10197, 10238, 19058, 19059, 19910, 22693]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn nhìn chung không đông, số lượng thường chỉ khoảng hai người con. Quá trình nuôi dưỡng con nhỏ rất vất vả, dễ phát sinh nhiều lo toan và đòi hỏi sự chăm bẵm kỹ lưỡng. Trong gia đình, xu hướng sinh con gái thường nhiều hơn con trai. Sự kiên nhẫn và quan tâm đều đặn từ nhỏ sẽ giúp bạn nuôi dạy con vững vàng hơn."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_DONG_THAI_AM.GIA_DINH.02", "TV.TU_TUC.THIEN_DONG_THAI_AM.CON_CAI.02", "TV.TU_TUC.THAI_AM.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10343, 19074, 10228, 10192, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách nuôi dạy thế hệ sau của bạn chịu ảnh hưởng rõ từ môi trường gia đạo và nếp nhà. Đường con cái có phần suy giảm so với thế thuận, khá hiếm muộn và may mắn lắm mới có hai người con. Vì số con ít, gia đình thường không quá rộn ràng, đông đúc. Bạn nên dành sự chăm chút kỹ lưỡng cho quy mô gia đình gọn nhẹ này."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THAI_AM.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG_THAI_AM.GIA_DINH.02", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10343, 10192, 10249, 15561, 19055, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và không khí nuôi dạy thế hệ sau của bạn gắn chặt với môi trường gia đạo và cách bạn giữ nếp nhà. Khi gia đình ổn định, đường con cái khá vượng, có thể đông đến khoảng năm con hoặc gọn hơn ở mức hai con tùy hoàn cảnh. Trong số các con, tỷ lệ con gái thường nhỉnh hơn con trai. Điểm sáng rõ nhất là gia đình dễ có người con tài giỏi, nổi bật và làm bạn tự hào."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_CU_MON.CON_CAI.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [10343, 10194, 10231, 15562, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và việc nuôi dạy thế hệ sau của bạn chịu tác động lớn từ môi trường gia đạo và cách giữ nếp nhà. Đường con cái có phần hạn chế, may mắn lắm mới có khoảng ba người con và thường sinh con gái nhiều hơn con trai. Giai đoạn nuôi con nhỏ khá vất vả, đòi hỏi nhiều công sức chăm bẵm. Khi trưởng thành, các con dễ nảy sinh bất hòa rồi sống tách rời mỗi người một nơi."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THAM_LANG.CON_CAI.01", "TV.TU_TUC.THAM_LANG_VU_KHUC.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_THAM_LANG.GIA_DINH.01"]
+    rule_ids: [10343, 10193, 10196, 10236, 15568, 19058, 19060]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách chăm lo cho thế hệ sau của bạn chịu ảnh hưởng nhiều từ hoàn cảnh gia đạo và cách sắp xếp nếp nhà. Nét dễ nhận thấy nhất trong gia đình là xu hướng sinh con gái thường nhiều hơn con trai. Quá trình nuôi dạy con cái diễn ra gắn liền với sự vun vén và nề nếp sinh hoạt chung. Sự kiên nhẫn đồng hành của bạn sẽ giúp không khí gia đình thêm êm ấm."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.04", "TV.TU_TUC.THAI_DUONG_CU_MON.CON_CAI.02", "TV.TU_TUC.CU_MON_THAI_DUONG.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03"]
+    rule_ids: [10343, 19056, 10246, 15579, 15580, 19053, 19054, 10194, 15561]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách nuôi dạy thế hệ sau của bạn phụ thuộc khá rõ vào nếp nhà và không khí gia đạo chung. Gia đình thường có tối đa khoảng ba người con, và sinh con muộn một chút thì việc nuôi nấng mới dễ dàng hơn. Sức phát triển giữa các con có thể không đồng đều, đôi lúc có người kém vững vàng hơn. Bù lại, người con sinh sau cùng lại rất sáng giá và dễ tạo dựng sự nghiệp vẻ vang."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_CO.GIA_DINH.04", "TV.TU_TUC.THIEN_CO_THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [10343, 19044, 10257, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và việc chăm sóc thế hệ sau của bạn chịu ảnh hưởng rõ từ môi trường gia đạo và cách giữ nếp nhà. Số con có thể dừng gọn ở hai người, hoặc đông tới năm người nếu gia đình có thêm nhánh con riêng khác dòng. Bạn thường có duyên sinh con gái nhiều hơn con trai. Đặc biệt, nếu tỷ lệ con gái nhỉnh hơn con trai thì việc nuôi dạy sẽ thuận lợi và yên ổn hơn."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_LUONG_THIEN_DONG.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_THIEN_LUONG.CON_CAI.02", "TV.TU_TUC.THIEN_DONG_THIEN_LUONG.GIA_DINH.03", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10343, 4427, 10230, 19076, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách nuôi dạy thế hệ sau của bạn gắn liền với môi trường gia đạo và cách vun đắp nếp nhà. Đường con cái nhìn chung thuận lợi, gia đình thường có khoảng ba con, thậm chí đông tới năm con nếu sinh con gái đầu lòng. Các con lớn lên hiếu thảo với cha mẹ, biết nghĩ cho gia đình. Trong số đó cũng dễ có người tài giỏi, thành đạt và đạt vị thế tốt."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.04", "TV.TU_TUC.THIEN_LUONG_THAI_DUONG.GIA_DINH.02", "TV.TU_TUC.THAI_DUONG_THIEN_LUONG.CON_CAI.02", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [15558, 15559, 15560, 10343, 19056, 4431, 10248, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách nuôi dạy thế hệ sau của bạn chịu tác động rõ từ không khí gia đạo và cách sắp xếp nếp nhà. Chuyện con cái thường thuận hơn nếu bạn sinh muộn và gặp đúng thời điểm, với số con khoảng hai đến ba người. Ngược lại, nếu sinh con quá sớm thì việc nuôi nấng dễ gặp nhiều trắc trở và khiến bạn phải lo lắng vất vả. Trong các con cũng dễ có một người sức khỏe hơi yếu hoặc đường trưởng thành kém vững vàng hơn."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_CO.GIA_DINH.03", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_CU_MON.CON_CAI.01", "TV.TU_TUC.CU_MON_THIEN_CO.GIA_DINH.02", "TV.TU_TUC.THIEN_CO_CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [15558, 15559, 15560, 10343, 19043, 10194, 10259, 15583, 19045, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách chăm lo cho thế hệ sau của bạn chịu ảnh hưởng nhiều từ môi trường gia đạo và nếp sống trong nhà. Đường con cái không quá đông, thông thường gia đình chỉ có khoảng hai đến ba người con. Nếu đông hơn mức đó thì phần nhiều là con từ một nhánh khác. Thuở nhỏ việc nuôi dạy dễ có va chạm nên cần sinh đúng độ tuổi hợp, và dễ có một bé thể trạng hơi yếu."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.TU_VI_THAM_LANG.GIA_DINH.01", "TV.TU_TUC.THAM_LANG_TU_VI.GIA_DINH.01"]
+    rule_ids: [15558, 15559, 15560, 10343, 10193, 10213, 15566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách nuôi dạy thế hệ sau của bạn gắn chặt với môi trường gia đạo và cách bạn sắp xếp nếp nhà. Số con trong gia đình thường khá ít, thuận lợi thì có khoảng hai người con và duyên sinh con gái nhiều hơn con trai. Việc nuôi dưỡng cần chọn đúng thời điểm gia đình ổn định để giảm bớt va chạm và vất vả. Trong quá trình trưởng thành, bạn cũng cần quan tâm sát sao hơn vì dễ có một người con hơi yếu hoặc chậm vững vàng."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_CO.GIA_DINH.03", "TV.TU_TUC.THIEN_LUONG_THIEN_CO.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.THIEN_LUONG_THIEN_CO.GIA_DINH.02"]
+    rule_ids: [15558, 15559, 15560, 10343, 19043, 4429, 10256, 15606]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và không khí chăm lo thế hệ sau của bạn chịu ảnh hưởng rõ từ môi trường gia đạo và nếp sống trong nhà. Số con chính thức thường không nhiều, phổ biến khoảng hai đến ba người, còn nếu đông hơn dễ là con từ nhánh khác. Thuở nhỏ việc nuôi dạy có phần va chạm nên cần chọn đúng thời điểm hợp tuổi. Dù vậy, trong nhà vẫn có thể có một bé thể trạng hơi yếu hơn anh chị em."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.CHI.GIA_DINH.01", "TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THAM_LANG.GIA_DINH.01", "TV.TU_TUC.THAM_LANG_LIEM_TRINH.GIA_DINH.01"]
+    rule_ids: [15558, 15559, 15560, 10343, 4188, 5832, 10193, 10195, 10220, 15567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách nuôi dạy thế hệ sau của bạn chịu tác động mạnh từ hoàn cảnh gia đạo và cách giữ nếp nhà. Chuyện con cái thường đến chậm, ít con hiếm muộn và thuở nhỏ hơi khó nuôi. Nhiều nhất gia đình có thể đón hai đến ba con, nhưng dễ có một bé thể trạng hơi yếu. Chọn đúng thời điểm hợp tuổi để sinh sẽ giúp việc chăm bẵm nhẹ nhàng và đỡ va chạm hơn."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_DONG_THAI_AM.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_AM.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10343, 19073, 10227, 10192, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách nuôi dạy thế hệ sau của bạn chịu ảnh hưởng rõ từ môi trường gia đạo và nếp sinh hoạt trong nhà. Khi nếp nhà yên ấm, đường con cái của bạn rất thuận lợi, gia đình thường đông vui với khoảng năm người con. Không khí chăm lo thế hệ sau luôn rộn ràng và nhiều niềm vui. Đặc biệt, trong số các con dễ có người thông minh xuất chúng và tài năng nổi bật."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THAI_AM.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_THAI_AM.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG_THAI_AM.GIA_DINH.02", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10343, 10192, 10249, 15561, 19055, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái và cách nuôi dạy thế hệ sau của bạn gắn bó chặt chẽ với nếp nhà và môi trường gia đạo chung. Khi gia đình giữ được sự ổn định, bạn có duyên con cái khá vượng, thường có từ hai con đến khoảng năm người con trở lên. Trong nhà, tỷ lệ đón con gái thường nhỉnh hơn con trai. Đáng mừng hơn cả là thế hệ sau dễ có người con giỏi giang, nổi bật và tạo dựng được vị thế đáng nể."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_CU_MON.CON_CAI.01", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [10343, 10194, 10231, 15562, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái và cách chăm lo cho thế hệ sau của bạn chịu ảnh hưởng rõ từ môi trường gia đạo và cách giữ nếp nhà. Đường con cái có phần hạn chế, may mắn lắm mới có khoảng ba người con và con gái thường nhiều hơn con trai. Quá trình nuôi nấng con nhỏ rất vất vả. Khi trưởng thành, giữa các con cũng dễ nảy sinh bất hòa và sống phân tán mỗi người một nơi."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.02", "TV.TU_TUC.VU_KHUC_THAM_LANG.CON_CAI.01", "TV.TU_TUC.THAM_LANG_VU_KHUC.GIA_DINH.01", "TV.TU_TUC.VU_KHUC.GIA_DINH.04", "TV.TU_TUC.VU_KHUC_THAM_LANG.GIA_DINH.01"]
+    rule_ids: [10343, 10193, 10196, 10236, 15568, 19058, 19060]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái và nếp nuôi dạy thế hệ sau của bạn chịu ảnh hưởng lớn từ không khí gia đạo và cách bạn vun vén nếp nhà. Điểm nổi bật dễ thấy là gia đình thường sinh con gái nhiều hơn con trai. Nhịp sinh hoạt và chăm sóc con cái gắn khá chặt với sự ổn định chung trong nhà. Sự quan tâm đều đặn của bạn sẽ giúp không khí gia đình luôn ấm áp."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THAI_DUONG_CU_MON.CON_CAI.01", "TV.TU_TUC.CU_MON_THAI_DUONG.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06"]
+    rule_ids: [10343, 10245, 15579, 15580, 19053, 19054, 10194, 15561, 19230]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách nuôi dạy thế hệ sau của bạn chịu ảnh hưởng rõ từ môi trường gia đạo và cách giữ nếp nhà. Đường con cái nhìn chung rất thuận lợi, gia đình thường có khoảng ba đến bốn người con và việc nuôi dưỡng khá dễ dàng. Quá trình chăm sóc các bé diễn ra suôn sẻ, ít gặp trắc trở. Về sau, các con đều trưởng thành vững vàng, có cuộc sống khá giả và đạt được vị thế đáng nể."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_CO.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_THAI_AM.CON_CAI.02", "TV.TU_TUC.THAI_AM.GIA_DINH.01"]
+    rule_ids: [10343, 14445, 10258, 10192]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách chăm sóc thế hệ sau của bạn gắn chặt với môi trường gia đạo và nếp sinh hoạt trong nhà. Số con trong gia đình thường nhiều nhất chỉ khoảng ba người. Chuyện con cái cũng dễ có nét phức tạp hơn khi thường xuất hiện con riêng hoặc anh chị em khác cha khác mẹ. Ngoài ra, giữa bạn và các con đôi lúc khó thuận hòa, dễ nảy sinh khoảng cách nếu thiếu sự lắng nghe."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_LUONG_THIEN_DONG.GIA_DINH.01", "TV.TU_TUC.THIEN_DONG_THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.THIEN_DONG_THIEN_LUONG.GIA_DINH.02", "TV.TU_TUC.THIEN_DONG.GIA_DINH.01"]
+    rule_ids: [10343, 4427, 10229, 19075, 15562]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và cách nuôi dạy thế hệ sau của bạn chịu tác động rõ từ môi trường gia đạo và nếp nhà bạn gây dựng. Đường con cái khá đông đúc và ấm áp, gia đình thường có khoảng năm người con. Các con lớn lên có lòng hiếu thảo, biết quan tâm và gắn bó với cha mẹ. Trong số đó cũng dễ có người con giỏi giang, nổi bật và thành đạt."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_LUONG_THAI_DUONG.GIA_DINH.01", "TV.TU_TUC.THAI_DUONG_THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.THAI_DUONG.GIA_DINH.03", "TV.TU_TUC.THAI_DUONG.GIA_DINH.06", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [10343, 4428, 15608, 10247, 15561, 19230, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái và việc chăm lo cho thế hệ sau của bạn chịu ảnh hưởng rõ từ môi trường gia đạo và cách giữ nếp nhà. Số con trong gia đình có thể gọn ở mức hai người hoặc đông vui tới khoảng năm người tùy hoàn cảnh sống. Dù ít hay đông, điểm đáng mừng nhất là các con lớn lên đều có cuộc sống khá giả và vững vàng. Gia đình cũng dễ có người con tài giỏi, nổi bật và làm cha mẹ yên lòng."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_CO.GIA_DINH.03", "TV.TU_TUC.CU_MON.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_CU_MON.CON_CAI.01", "TV.TU_TUC.CU_MON_THIEN_CO.GIA_DINH.02", "TV.TU_TUC.THIEN_CO_CU_MON.GIA_DINH.01", "TV.TU_TUC.CU_MON.GIA_DINH.02"]
+    rule_ids: [10343, 19043, 10194, 10259, 15583, 19045, 19560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái và cách nuôi dạy thế hệ sau của bạn chịu ảnh hưởng rõ từ môi trường gia đạo và cách giữ nếp nhà. Số con chính thức trong gia đình thường chỉ khoảng hai người. Nếu gia đình có đông con hơn mức đó thì phần nhiều là con từ một nhánh khác. Ngoài ra, bạn cũng thường sinh con gái nhiều hơn con trai."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.TU_VI_THAM_LANG.GIA_DINH.01", "TV.TU_TUC.THAM_LANG_TU_VI.GIA_DINH.01", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [10343, 10193, 10213, 15566, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái và cách chăm lo cho thế hệ sau của bạn phụ thuộc khá rõ vào nếp nhà và môi trường gia đạo chung. Gia đình thường không đông con, may mắn lắm mới có khoảng hai người con. Trong đó, tỷ lệ sinh con gái thường nhiều hơn con trai. Vì số con khiêm tốn, bạn có thể dồn nhiều tâm sức để chăm chút từng bé chu đáo."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.THIEN_CO.GIA_DINH.03", "TV.TU_TUC.THIEN_LUONG_THIEN_CO.GIA_DINH.01", "TV.TU_TUC.THIEN_CO_THIEN_LUONG.CON_CAI.01", "TV.TU_TUC.THIEN_LUONG_THIEN_CO.GIA_DINH.02", "TV.TU_TUC.CHI.GIA_DINH.01"]
+    rule_ids: [10343, 19043, 4429, 10256, 15606, 15558, 15559, 15560]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái và cách nuôi dạy thế hệ sau của bạn chịu ảnh hưởng rõ từ môi trường gia đạo và nếp sống trong nhà. Tùy hoàn cảnh, số con có thể gọn ở mức hai người hoặc đông tới năm người, đôi khi có thêm con riêng khác dòng. Điểm sáng chung là các con sau này đều có cuộc sống khá giả và ổn định. Trong số các con cũng dễ có người giỏi giang, tạo dựng được vị thế nổi bật."
+  - id: "TV.TU_TUC.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.TU_TUC.VO_CHINH_DIEU.CON_CAI.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.02", "TV.TU_TUC.THAM_LANG.GIA_DINH.01", "TV.TU_TUC.LIEM_TRINH.GIA_DINH.03", "TV.TU_TUC.LIEM_TRINH_THAM_LANG.GIA_DINH.01", "TV.TU_TUC.THAM_LANG_LIEM_TRINH.GIA_DINH.01"]
+    rule_ids: [10343, 4188, 5832, 10193, 10195, 10220, 15567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái và việc nuôi dạy thế hệ sau của bạn chịu tác động rõ từ hoàn cảnh gia đạo và cách sắp xếp nếp nhà. Đường con cái thường đến khá muộn, ít con hiếm muộn và thuở nhỏ hơi khó nuôi nên đòi hỏi nhiều công sức. Gia đình cần kiên nhẫn chăm bẵm từ sớm để mọi việc thêm ổn định. Đáng quý là con cái sinh ra có tính tình lương thiện và chân chính."

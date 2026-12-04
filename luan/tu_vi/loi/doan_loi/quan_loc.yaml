@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Quan Lộc (WP6, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.QUAN_LOC.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.CU_MON.CONG_VIEC.07", "TV.QUAN_LOC.CU_MON.CONG_VIEC.06", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [9113, 4176, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có tài năng toàn diện, mưu trí và giỏi tổ chức. Khả năng ăn nói giúp bạn xây dựng uy tín lớn, được nhiều người nể trọng. Sự nghiệp thường bền vững trong các vai trò dẫn dắt hoặc dạy học. Tuy nhiên, bạn nên thận trọng trong các giấy tờ hành chính để tránh rắc rối nơi công quyền."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03", "TV.QUAN_LOC.LIEM_TRINH_THIEN_TUONG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_TUONG_LIEM_TRINH.CONG_VIEC.01"]
+    rule_ids: [12235, 19356, 12266, 19612, 5996, 9065, 18821, 20947]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có tố chất nắm giữ quyền hành lớn và dễ đạt vị thế cao trong sự nghiệp. Năng lực của bạn hài hòa cả về mưu lược lẫn hành động quyết đoán, giúp mọi việc hanh thông và đáng tin cậy. Thành quả công việc mang lại cho bạn cuộc sống sung túc cùng sự kính nể từ mọi người xung quanh. Tuy vậy, con đường tiến thân vẫn cần đề phòng những lực cản bất ngờ làm suy giảm uy tín và quyền hạn."
+  - id: "TV.QUAN_LOC.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.02", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.08", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.07", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05"]
+    rule_ids: [18759, 20957, 9118, 4220, 14471, 19914]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn hợp với những lĩnh vực hành động quyết liệt, kỷ luật cao hoặc mang tính quân sự, lực lượng. Nhờ nhiều mưu trí và lòng can đảm, bạn thường thành công khi gánh vác những việc khó khăn, nhiều thử thách. Tuy nhiên, đường sự nghiệp lại hay lên xuống thất thường và cuộc sống thiên về thanh bạch hơn là dư dả tiền bạc."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.08", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [18729, 12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Vị trí này rất hợp cho đường sự nghiệp vì vừa mang lại uy tín vừa tạo nguồn thu tốt. Nếu nền tảng sáng sủa và ít bị cản trở, bạn có thể làm tốt cả việc chuyên môn lẫn quản lý thực tế. Ngược lại, khi ở thế yếu, bạn vẫn giữ được danh tiếng và sự nể trọng nhưng thành tích khó phô bày rầm rộ."
+  - id: "TV.QUAN_LOC.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05"]
+    rule_ids: [18744, 20936]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong sự nghiệp bạn thường đóng vai trò là người tư vấn hoặc cố vấn nhờ sự linh hoạt và nhạy bén của bản thân. Bạn cần chú trọng giữ gìn sự liêm chính và minh bạch để bảo vệ uy tín cá nhân trước những cám dỗ vật chất. Nếu không rèn luyện tính kỷ luật thì sự nghiệp dễ rơi vào trạng thái tầm thường và thiếu sự đột phá. Việc tập trung vào chuyên môn thay vì những lợi ích ngắn hạn sẽ giúp bạn có một lộ trình làm việc ổn định hơn."
+  - id: "TV.QUAN_LOC.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAT_SAT.CONG_VIEC.06", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.03", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.04", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09"]
+    rule_ids: [18756, 20953, 1082, 21255, 19701]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu phong thái làm việc oai phong lẫm liệt khiến nhiều người xung quanh phải nể sợ và phục tùng. Sự nghiệp của bạn thường gắn liền với những vị trí chỉ huy có quyền uy lớn và khả năng điều hành quyết liệt. Bạn có năng lực biến những tình huống bất lợi thành cơ hội để khẳng định bản thân và đạt được thành tựu hiển hách. Cách làm việc mạnh mẽ này giúp bạn vẫy vùng và gặt hái nhiều thành công lớn trong các lĩnh vực đòi hỏi sự cứng rắn."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_DIEU.CONG_VIEC.01", "TV.QUAN_LOC.VAN_XUONG_VAN_KHUC.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO_HONG_LOAN.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_HOA_CAI.CONG_VIEC.01"]
+    rule_ids: [18801, 20909, 4360, 4362, 5739, 5741, 5742]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn là người đa tài với khả năng thích nghi tốt trong nhiều lĩnh vực từ chính trị quân sự đến kỹ thuật hay kinh doanh. Sự khéo léo và tư duy logic giúp bạn đạt được thành công trong các nghề đòi hỏi sự tỉ mỉ hoặc chuyên môn cao. Nếu theo đuổi ngành y tế hoặc nghệ thuật thì bạn thường rất mát tay và dễ dàng tạo dựng được danh tiếng riêng. Sự kết hợp giữa trí tuệ và đôi bàn tay tài hoa chính là chìa khóa giúp sự nghiệp của bạn luôn vững vàng."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_AM.CONG_VIEC.05", "TV.QUAN_LOC.THIEN_DONG_THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THAI_AM_THIEN_DONG.CONG_VIEC.01"]
+    rule_ids: [10729, 18815, 20932]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn mang nét hài hòa và tốt đẹp nhờ sự kết hợp giữa trí tuệ và phong thái điềm tĩnh. Bạn có khả năng đảm đương tốt cả những công việc đòi hỏi sự mềm mỏng lẫn các vai trò cần sự quyết đoán. Cách làm việc của bạn thường nhận được sự ủng hộ lớn từ môi trường xung quanh và dễ dàng đạt được sự viên mãn. Sự linh hoạt giúp bạn dễ tìm thấy hướng đi đúng đắn để phát triển tài năng và gặt hái thành quả xứng đáng."
+  - id: "TV.QUAN_LOC.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_LUONG.CONG_VIEC.05"]
+    rule_ids: [9116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường sự nghiệp của bạn có cơ hội bật lên rất nhanh và tạo dựng được tiếng tăm lừng lẫy. Bạn có năng lực toàn diện cả trong việc nghiên cứu, bàn giấy lẫn điều hành thực tế. Dù vậy, các vị trí thiên về trí óc, giấy tờ vẫn giúp bạn nổi bật hơn hẳn công việc nặng về hành động. Nhờ thế, bạn dễ đạt được cả địa vị cao lẫn cuộc sống sung túc lâu dài."
+  - id: "TV.QUAN_LOC.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.TU_VI.CONG_VIEC.07", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04"]
+    rule_ids: [9057, 5980, 19856]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn luôn giữ sự đĩnh đạc và phong thái của một người có trách nhiệm cao với nhiệm vụ được giao. Dù lộ trình sự nghiệp có những giai đoạn bình ổn nhưng bạn luôn nhận được sự hỗ trợ và gặp nhiều may mắn. Việc đặt mình vào những môi trường làm việc chuyên nghiệp sẽ giúp bạn dùng được tối đa năng lực quản lý sẵn có. Bạn nên kiên trì theo đuổi mục tiêu dài hạn để biến những thuận lợi ban đầu thành thành tựu thực tế vững chắc."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VU_KHUC.CONG_VIEC.05", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.02"]
+    rule_ids: [18765, 4554, 18808]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu năng lực vượt trội trong việc quản lý tài chính và điều hành các tổ chức kinh tế lớn. Sự nghiệp của bạn thường thăng tiến nhanh chóng nhờ sự kết hợp giữa tư duy thực tế và khả năng hoạch định xuất sắc. Bạn có tài năng toàn diện nên dễ dàng đảm đương các chức vụ trọng yếu và đạt được sự giàu sang bền vững. Cách làm việc cẩn trọng nhưng quyết đoán giúp bạn xây dựng một nền tảng sự nghiệp vô cùng thăng tiến và uy tín."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.01", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.02", "TV.QUAN_LOC.LIEM_TRINH_THAT_SAT.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAT_SAT.CONG_VIEC.02", "TV.QUAN_LOC.LIEM_TRINH_THAT_SAT.CONG_VIEC.03", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09", "TV.QUAN_LOC.THAT_SAT_LIEM_TRINH.CONG_VIEC.01"]
+    rule_ids: [12235, 19356, 373, 13046, 9066, 9067, 18822, 19701, 20956]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn mang phong thái uy nghiêm và bản lĩnh chỉ huy mạnh mẽ, khiến cấp dưới nể sợ và phục tùng. Nếu theo hướng quân đội hoặc quản lý kỷ luật cao, bạn dễ nắm quyền hành lớn nhưng đường tiến thân hay lên nhanh xuống đột ngột. Rủi ro thường đi liền với danh lợi nên bạn cần hết sức thận trọng trước mỗi bước ngoặt. Ngược lại, nếu chuyển sang kinh doanh, buôn bán hoặc chuyên sâu kỹ thuật, bạn lại phát đạt và giữ được sự yên ổn."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.08", "TV.QUAN_LOC.THAI_AM_THAI_DUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.04", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.TIEN_BAC.01"]
+    rule_ids: [21662, 25939, 21663, 25940, 24143, 4278, 12192, 19227, 20913, 25923, 24235]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có năng lực và học vấn uyên thâm nên dễ đạt được vị thế lớn. Sự nghiệp mang tính quý hiển với chức quyền do số định sẵn, được mọi người ủng hộ. Tuy nhiên, đôi khi lộ trình thăng tiến gặp đôi chút chưa thông suốt. Nếu kiên trì, bạn vẫn gặt hái được sự sung túc và có tầm ảnh hưởng lớn."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_DIEU.CONG_VIEC.01", "TV.QUAN_LOC.VAN_XUONG_VAN_KHUC.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO_HONG_LOAN.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_HOA_CAI.CONG_VIEC.01"]
+    rule_ids: [18801, 20909, 4360, 4362, 5739, 5741, 5742]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn là người có tài năng toàn diện khi đảm đương tốt cả những công việc đòi hỏi tư duy lẫn hành động thực tế. Năng khiếu của bạn đặc biệt nổi trội trong các lĩnh vực như chính trị, sư phạm, kỹ thuật hoặc các ngành nghề đòi hỏi sự khéo léo của đôi tay. Nếu theo đuổi nghiệp y khoa bạn sẽ là người thầy thuốc rất mát tay và cứu giúp được nhiều người. Ngoài ra bạn cũng có duyên với các hoạt động nghệ thuật hoặc mỹ thuật nhờ sự tinh tế bẩm sinh."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG_CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [18817, 20916, 18735, 18747, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn thường bắt đầu từ những việc nhỏ rồi mới dần tích lũy để đảm đương trọng trách lớn lao. Dù giai đoạn đầu có thể chỉ giữ những vai trò khiêm tốn nhưng về già bạn sẽ đạt được sự phát đạt và thành công rõ rệt. Bạn cần lưu ý giữ gìn lời ăn tiếng nói để tránh những chuyện gây hổ thẹn hoặc rắc rối nơi công sở. Việc thận trọng trong các thủ tục giấy tờ sẽ giúp bạn bảo vệ uy tín và sự nghiệp bền vững hơn."
+  - id: "TV.QUAN_LOC.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_LUONG.CONG_VIEC.04"]
+    rule_ids: [4438]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Công việc hiện tại của bạn thường diễn ra bình thường và chưa có nhiều bứt phá mạnh mẽ. Bạn đôi khi cảm thấy chóng chán nản hoặc chưa thực sự toại nguyện với những gì mình đang đảm nhiệm trong sự nghiệp. Xu hướng làm việc lưu động hoặc thường xuyên thay đổi vị trí có thể khiến lộ trình thăng tiến của bạn thiếu đi sự ổn định cần thiết. Bạn nên tìm cách khơi dậy niềm cảm hứng mới để duy trì sự bền bỉ và gắn bó lâu dài với nghề nghiệp."
+  - id: "TV.QUAN_LOC.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_PHU.CONG_VIEC.04"]
+    rule_ids: [9110]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn rất có duyên với việc kinh doanh buôn bán và dễ gặt hái thành công trên thương trường. Ngược lại, nếu theo đuổi chức vụ trong các tổ chức, vị trí đó thường chỉ duy trì được trong thời gian ngắn. Vì vậy, tập trung vào hoạt động giao thương tự chủ sẽ phù hợp và mang lại hiệu quả thực tế hơn cho bạn."
+  - id: "TV.QUAN_LOC.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.14", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03"]
+    rule_ids: [12266, 19612, 9115, 4466, 5996]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có phong thái đĩnh đạc và dễ dàng đạt được sự hiển vinh trong sự nghiệp. Khả năng đảm đương công việc đa dạng, vừa có thể lập kế hoạch vừa thực thi mạnh mẽ. Uy quyền và danh tiếng sẽ ngày càng lớn nếu bạn giữ vững lòng quả cảm. Tuy nhiên, cần thận trọng trước những yếu tố gây cản trở bất ngờ."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.03", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI_PHA_QUAN.CONG_VIEC.02", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_PHA_QUAN.CONG_VIEC.03", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05", "TV.QUAN_LOC.PHA_QUAN_TU_VI.CONG_VIEC.01"]
+    rule_ids: [18760, 20958, 5980, 9060, 14471, 18796, 19856, 19914, 20960]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự nghiệp của bạn hợp với những môi trường kỷ luật, hành động mạnh mẽ và mang lại tên tuổi được nhiều người biết đến. Bạn dễ khẳng định vị thế hiên ngang, song lộ trình tiến thân trong các ngành chỉ huy thường lên xuống thất thường. Nếu lựa chọn con đường buôn bán hoặc kinh doanh, bạn vẫn có nhiều cơ hội phát đạt vững vàng. Nhờ vậy, bạn dễ tìm thấy sự yên ổn và sung túc tại những thành phố sầm uất, phồn hoa."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC.CONG_VIEC.04", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.03"]
+    rule_ids: [23579, 18764, 4558, 12886, 18810, 20920]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn đòi hỏi sự vất vả sớm và nỗ lực không ngừng nghỉ qua nhiều môi trường làm việc khác nhau. Bạn có tài năng kiêm toàn nhưng thành tựu lớn về tài chính thường chỉ thực sự vững chắc sau tuổi ba mươi. Trong vai trò cố vấn hay tham mưu bạn sẽ dùng được tối đa sự nhạy bén và tầm nhìn chiến lược của mình. Bạn cần giữ sự liêm chính trong công việc để tránh những cám dỗ vật chất làm ảnh hưởng đến uy tín cá nhân."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.07", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.06"]
+    rule_ids: [12235, 19356, 9062, 9063, 4191]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn rất hợp với những vị trí nắm giữ quyền chỉ huy trong lực lượng vũ trang hoặc bộ máy kỷ luật cao. Sự nghiệp của bạn dễ tạo dựng uy danh lẫy lừng, vừa điều hành chuyên môn vừa kiêm nhiệm công việc chính trị. Nhờ năng lực quyết đoán và tầm ảnh hưởng rộng, bạn nắm thực quyền lớn trong tay. Mọi người xung quanh và cấp dưới đều dành cho bạn sự kính nể sâu sắc."
+  - id: "TV.QUAN_LOC.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05"]
+    rule_ids: [14471, 19914]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn luôn giữ tinh thần tiên phong và không ngại đối mặt với những thử thách mang tính đột phá. Bạn rất phù hợp với những ngành nghề đòi hỏi sự mạnh mẽ hoặc các lĩnh vực có tính chất cạnh tranh cao. Dù phong cách làm việc của bạn đôi khi hướng tới sự thanh bạch và giản dị nhưng năng lực thực tế vẫn thường được khẳng định. Hãy kiên trì với định hướng đã chọn vì sự quyết tâm sẽ giúp bạn vượt qua những giai đoạn khó khăn ban đầu."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04", "TV.QUAN_LOC.CU_MON_THAI_DUONG.CONG_VIEC.01"]
+    rule_ids: [12192, 19227, 19566, 20938]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu cách cục tốt đẹp cho sự nghiệp với khả năng thăng tiến và vị thế cao. Công việc luôn tràn đầy năng lượng, giúp bạn đạt được những vị trí quan trọng. Tuy nhiên, lộ trình thăng tiến đôi khi thay đổi thất thường nên cần chuẩn bị tâm thế vững vàng. Việc cẩn trọng trong giao tiếp sẽ giúp bạn tránh được những rắc rối không đáng có."
+  - id: "TV.QUAN_LOC.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAM_LANG.CONG_VIEC.07"]
+    rule_ids: [9112]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn có thể gặp phải một số trắc trở khiến những mong muốn ban đầu chưa hoàn toàn toại nguyện. Nếu làm việc trong các tổ chức lớn thì chức vị của bạn thường duy trì ở mức độ vừa phải và cần nhiều nỗ lực để bứt phá. Ngược lại nếu bạn chuyển hướng sang lĩnh vực kinh doanh buôn bán thì khả năng phát đạt lại vô cùng mạnh mẽ. Bạn nên cân nhắc việc tự doanh để có đất dùng tối đa sự nhạy bén và duyên bán hàng của bản thân."
+  - id: "TV.QUAN_LOC.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAT_SAT.CONG_VIEC.06", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.11", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.03", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.04", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09"]
+    rule_ids: [18756, 20953, 9117, 1082, 21255, 19701]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong công việc, bạn có uy quyền rất lớn, tác phong mạnh mẽ khiến nhiều người phải kính nể. Bạn hợp với những vị trí chỉ huy, hành động thực tế hoặc lực lượng kỷ luật hơn là việc bàn giấy thuần túy. Càng đối mặt với việc khó và nhiều trở ngại, bạn càng khẳng định được tên tuổi và biến rủi ro thành cơ hội tốt."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_CO.CONG_VIEC.06", "TV.QUAN_LOC.THIEN_CO_THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO_THAI_AM.CONG_VIEC.01", "TV.QUAN_LOC.THAI_AM_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [18741, 20930, 18726, 20911, 4361, 20910, 20933]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có năng khiếu đặc biệt và dễ gặp thời nếu theo đuổi ngành y khoa hoặc dược phẩm chữa bệnh. Dù vậy, nếu đi theo con đường chức vụ hành chính thông thường, bạn khó giữ được vị trí cao và dễ bị giáng chức. Chí hướng của bạn khá lớn nhưng sự kiêu ngầm hay khiến công việc bị phá ngang giữa chừng. Nếu biết tiết chế cái tôi và chọn đúng chuyên môn y dược, danh tiếng của bạn vẫn có thể vang xa."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.QUAN_LOC.THIEN_LUONG_THIEN_DONG.CONG_VIEC.01"]
+    rule_ids: [18818, 20917, 20986, 20987, 20950]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn mang lại vị thế quyền quý và danh giá không hề nhỏ. Bạn có khả năng tự thân vận động, đi lên từ hai bàn tay trắng để tạo dựng nên cơ đồ sang giàu và vững chãi. Cách làm việc của bạn luôn nhận được sự tin tưởng, giúp bạn dễ dàng nắm giữ những trọng trách quan trọng. Sự kết hợp giữa lòng nhân hậu và trí tuệ giúp bạn đạt được thành công bền vững và được mọi người kính trọng."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.TU_VI_THIEN_PHU.CONG_VIEC.02", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_PHU_TU_VI.CONG_VIEC.01"]
+    rule_ids: [18792, 20905, 5980, 19856, 20927]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nền tảng công việc của bạn rất vững vàng, thuận lợi cả về tiếng tăm lẫn quyền lợi vật chất. Bạn có năng lực toàn diện, dù làm chuyên môn nghiên cứu hay điều hành thực tế đều dễ thành danh. Mọi kế hoạch sự nghiệp thường diễn ra suôn sẻ, giúp bạn từng bước gây dựng uy tín và vị thế đáng nể trong tập thể."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.07", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.VU_KHUC.CONG_VIEC.05", "TV.QUAN_LOC.VU_KHUC_THIEN_TUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03", "TV.QUAN_LOC.VU_KHUC_THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_TUONG_VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [18749, 20942, 12266, 19612, 18765, 4555, 5996, 18811, 20946]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có năng lực làm việc xuất sắc, tài năng toàn diện và luôn có được sự hiển vinh. Dù hoạt động trong môi trường công sở hay kinh doanh, bạn đều dễ gặt hái thành công. Bạn thường được giao phó những trọng trách quan trọng hoặc đảm đương vị trí quản lý ở nơi xa. Tuy nhiên, cần lưu ý giữ gìn các giấy tờ và ấn tín để tránh rắc rối làm tổn hại uy tín."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.04", "TV.QUAN_LOC.LIEM_TRINH_PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_PHA_QUAN.CONG_VIEC.02", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05", "TV.QUAN_LOC.PHA_QUAN_LIEM_TRINH.CONG_VIEC.01"]
+    rule_ids: [12235, 19356, 18737, 9068, 14471, 18823, 19914, 20961]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Con đường chức quyền của bạn chỉ dừng ở mức bình thường và khó giữ được lâu bền nếu đi theo hướng văn phòng thuần túy. Bạn có tố chất quyết đoán, hợp với lĩnh vực kỹ thuật, thương mại hoặc các công việc mang tính kỷ luật thực thi. Nếu làm việc trong khối tư nhân với vai trò nhân viên hay chuyên viên, bạn rất mẫn cán và giỏi giang. Ngược lại, việc cố gắng chạy đua danh vị dễ khiến bạn không toại nguyện và sinh tâm lý hậm hực."
+  - id: "TV.QUAN_LOC.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_AM.CONG_VIEC.02"]
+    rule_ids: [18741, 20930]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn là người có chí khí cao và luôn ấp ủ những dự định lớn lao cho sự nghiệp. Tuy nhiên, bạn thường gặp phải những tình huống bị phá ngang giữa chừng khiến lộ trình thăng tiến trở nên khó khăn. Sự kiêu ngầm đôi khi khiến bạn khó hòa nhập và làm giảm đi cơ hội thăng tiến trong môi trường tập thể. Bạn cần giữ sự điềm tĩnh và kiên trì hơn để bảo vệ thành quả lao động trước những biến động không mong muốn."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.11", "TV.QUAN_LOC.THAI_DUONG_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.12", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [10725, 18806, 21805, 12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự nghiệp của bạn sáng sủa như ánh mặt trời buổi sớm, thuộc vào hàng đẹp nhất cho con đường làm việc. Vị thế này mang lại cho bạn cả uy tín xã hội lẫn nguồn thu nhập ổn định, tương xứng với công sức bỏ ra. Mọi việc thường mở ra thuận lợi, giúp bạn sớm khẳng định vị trí cao và duy trì nền tảng vững chắc lâu dài."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON_THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON_THIEN_CO.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [18723, 20907, 18746, 20937, 10715, 10717, 18799, 20939, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có một sự nghiệp hoàn mỹ với khả năng tư duy nhạy bén và quyền quý trong cách làm việc. Nếu theo đuổi các lĩnh vực đòi hỏi sự quyết đoán mạnh mẽ, bạn sẽ đạt được vị thế hiển hách và bền vững. Tuy nhiên, bạn cần thận trọng trong lời ăn tiếng nói để tránh vướng vào những tranh chấp hoặc rắc rối nơi công sở. Sự kết hợp giữa trí tuệ và khả năng giao tiếp giúp bạn xây dựng một lộ trình thăng tiến rất thuận lợi."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.04"]
+    rule_ids: [9071]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn luôn đa tài và có khả năng đảm đương nhiều vai trò khác nhau cùng lúc. Tuy nhiên, xu hướng làm việc của bạn thường hay thay đổi và thiếu sự kiên định lâu dài với một vị trí cố định. Bạn dễ bị thu hút bởi những cơ hội mới dẫn đến việc thường xuyên luân chuyển công tác hoặc đổi nghề. Để đạt được thành tựu lớn, bạn cần rèn luyện tính kiên trì và hạn chế sự biến động trong định hướng nghề nghiệp."
+  - id: "TV.QUAN_LOC.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THIEN_PHU.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.02", "TV.QUAN_LOC.VAN_XUONG_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.HUU_BAT_TU_VI.CONG_VIEC.01"]
+    rule_ids: [9064, 18819, 18792, 20905, 4554, 18808, 18763, 18772]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường làm việc của bạn rất sáng sủa, dễ đạt được cả địa vị vững chắc lẫn cuộc sống sung túc. Bạn có tài năng toàn diện trong cả việc hoạch định lẫn thực thi, lập được nhiều thành tích đáng kể. Đặc biệt, bạn rất hợp giữ các chức vụ trọng yếu liên quan đến quản lý kinh tế và tài chính. Uy tín lớn giúp tiếng nói của bạn luôn có trọng lượng với cấp trên và đồng nghiệp."
+  - id: "TV.QUAN_LOC.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.08", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.10", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03"]
+    rule_ids: [12266, 19612, 18751, 20943, 5996]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Vị trí này vốn hợp với con đường sự nghiệp, dễ giúp bạn xây dựng uy tín và nắm giữ vai trò đại diện. Tuy nhiên, khi ở thế kém hoặc gặp cản trở, tiến trình làm việc lại dễ rơi vào cảnh lúc thành lúc bại thất thường. Vì vậy, bạn cần giữ sự ổn định, cẩn trọng trong giấy tờ quyền hạn và tránh các quyết định mạo hiểm."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04", "TV.QUAN_LOC.THAM_LANG_TU_VI.CONG_VIEC.01"]
+    rule_ids: [18744, 20936, 5980, 9061, 18793, 19856, 20935]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự nghiệp của bạn có thể đạt được vị thế đáng kể nếu biết kết hợp tốt giữa chuyên môn và khả năng ứng biến. Dù vậy, ở thế kém hơn thì công việc thường giữ mức bình thường hoặc thiên về vai trò cố vấn, hỗ trợ. Điều quan trọng là phải giữ sự liêm chính, bởi nếu tham lam hay mưu cầu danh tiếng quá ồn ào sẽ dễ rước lấy rắc rối."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VU_KHUC_THAT_SAT.CONG_VIEC.02", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.08", "TV.QUAN_LOC.VU_KHUC_THAT_SAT.CONG_VIEC.01", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09", "TV.QUAN_LOC.THAT_SAT_VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [18812, 20922, 18758, 4556, 19701, 20955]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có khả năng tạo bước ngoặt bất ngờ và nắm giữ vị trí có quyền lực từ những hoàn cảnh đặc biệt. Công việc của bạn hợp với sự quyết đoán, môi trường hành động mạnh hoặc đi làm ăn ở xa để lập thành tích. Tuy nhiên, đường thăng tiến thường lên xuống bất thường, hoặc chỉ dừng ở mức bình thường nếu nền tảng không đủ mạnh. Bù lại, bạn có bản lĩnh xoay chuyển tình thế, biến rủi ro thành cơ hội để giữ vững vị trí của mình."
+  - id: "TV.QUAN_LOC.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.CU_MON.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [18747, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp thường gặp trở ngại liên quan đến lời nói hoặc rắc rối nơi công sở. Bạn dễ rơi vào tình huống gây hổ thẹn khiến uy tín bị ảnh hưởng. Nếu làm việc văn phòng đơn thuần thì sự ổn định không cao. Nên thận trọng trong các mối quan hệ để tránh tranh chấp không đáng có."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.03", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.05"]
+    rule_ids: [9064, 18819, 12235, 19356, 18736, 20924]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có năng lực nắm giữ trọng trách lớn và dễ lập nhiều thành tích nổi bật trong công việc. Khi theo đuổi các vị trí chỉ huy hoặc công tác trong lực lượng vũ trang, bạn sớm tạo dựng được uy quyền hiển hách. Thành công trong sự nghiệp mang lại cho bạn đời sống sung túc, sang trọng và vị thế đáng nể. Tuy nhiên, bạn vẫn cần giữ sự tỉnh táo và bền bỉ để duy trì quyền vị được lâu dài."
+  - id: "TV.QUAN_LOC.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.07", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05"]
+    rule_ids: [4220, 14471, 19914]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có tài năng toàn diện, nhiều mưu trí và hợp với những công việc đòi hỏi sự quyết liệt, dám xông pha. Nhờ bản lĩnh mạnh mẽ, bạn dễ nắm giữ quyền thế trong tập thể nhưng cũng hay lấn át quyền hạn của người khác. Dù đạt được vị trí có tiếng nói, cuộc sống của bạn thường thiên về thanh bạch thay vì quá dư dả tiền bạc."
+  - id: "TV.QUAN_LOC.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_AM.CONG_VIEC.02"]
+    rule_ids: [18741, 20930]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù bạn sở hữu chí khí cao cùng nhiều hoài bão lớn lao nhưng con đường sự nghiệp thường gặp cảnh phá ngang khó lòng thăng tiến. Cách làm việc đôi khi bộc lộ sự kiêu căng khiến các cơ hội tốt dễ dàng tuột khỏi tầm tay. Những nỗ lực của bạn thường bị cản trở bởi các yếu tố khách quan hoặc sự thiếu kiên trì trong những giai đoạn quyết định. Bạn cần rèn luyện sự khiêm tốn và kiên định hơn để vượt qua những nghịch cảnh trong công việc hàng ngày."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Vị trí công việc hiện tại mang đến cho bạn những cơ hội tuyệt vời để khẳng định giá trị bản thân và đạt được danh tiếng lớn. Bạn sở hữu nguồn năng lượng mạnh mẽ giúp thu hút cả sự quý trọng lẫn tiền bạc trong suốt quá trình làm việc. Đây là một trong những dấu hiệu tốt đẹp nhất, bạn sẽ có một sự nghiệp rạng rỡ và vị thế xã hội cao. Mọi nỗ lực của bạn đều dễ gặt hái được thành quả xứng đáng và nhận được sự ủng hộ từ mọi người xung quanh."
+  - id: "TV.QUAN_LOC.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAM_LANG.CONG_VIEC.06"]
+    rule_ids: [9111]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường gặt hái được nhiều thành công lớn nếu theo đuổi các lĩnh vực liên quan đến kinh doanh hoặc quân sự. Khả năng xoay xở nhạy bén giúp bạn đạt được những mục tiêu tài chính và vị thế như ý muốn trong sự nghiệp. Công việc của bạn thường mang lại sự toại nguyện về cả danh tiếng lẫn lợi ích vật chất thực tế. Sự quyết đoán và tầm nhìn xa trông rộng chính là chìa khóa giúp bạn duy trì được sự thăng tiến lâu dài trong mọi môi trường."
+  - id: "TV.QUAN_LOC.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAT_SAT.CONG_VIEC.08", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09"]
+    rule_ids: [18758, 19701]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Ở vị trí này, con đường sự nghiệp của bạn nhìn chung ở mức bình thường, không quá ồn ào hay bứt phá lớn. Dù vậy, điểm đáng quý là bạn vẫn có khả năng ứng biến tốt khi gặp sự cố trong công việc. Nhờ sự vững vàng đó, nhiều tình huống rủi ro vẫn có thể chuyển biến theo hướng êm thấm và có lợi cho bạn."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_LUONG_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [18723, 20907, 18801, 20909, 20951]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn là người có tài năng kiêm toàn cả về mưu lược lẫn thực thi nên con đường sự nghiệp thường rất quý hiển. Sự thông tuệ và lòng nhân hậu giúp bạn dễ dàng trở thành một cộng sự đắc lực hoặc người dẫn dắt có uy tín. Trong công việc, bạn luôn có sự khéo léo và khả năng tổ chức xuất sắc giúp mọi kế hoạch đều đạt kết quả cao. Vị thế của bạn trong tổ chức thường được củng cố vững chắc dựa trên năng lực chuyên môn và đạo đức làm việc."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.02"]
+    rule_ids: [18735]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn thường mang tính chất bình ổn và ít có những đột phá mang tính quyền lực lớn. Bạn thường phù hợp với các công việc mang tính chất hành chính hoặc hỗ trợ giấy tờ thay vì nắm giữ vị trí lãnh đạo. Dù bạn là người có năng lực nhưng sự thăng tiến đôi khi dừng lại ở những cấp bậc trung gian trong tổ chức. Để cải thiện vị thế bạn cần chủ động hơn trong việc tìm kiếm các cơ hội mới thay vì chỉ hài lòng với hiện tại."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03", "TV.QUAN_LOC.TU_VI_THIEN_TUONG.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG_TU_VI.CONG_VIEC.01"]
+    rule_ids: [12266, 19612, 5980, 5996, 9058, 18794, 19856, 20944]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu tài năng toàn diện và khả năng tổ chức giúp sự nghiệp mở rộng dần. Trong công việc, bạn giữ sự liêm chính cùng sự nhạy bén để đạt vị thế cao. Tuy nhiên cần thận trọng với xu hướng lấn quyền cấp trên. Nhìn chung lộ trình thăng tiến rất thuận lợi và mang lại sự hiển vinh."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VU_KHUC.CONG_VIEC.04"]
+    rule_ids: [18764]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong công việc, bạn sở hữu năng lực toàn diện, làm tốt cả phần tính toán, giấy tờ lẫn khâu triển khai thực tế. Sự quyết đoán và tính kỷ luật giúp bạn từng bước khẳng định vị trí vững vàng trong tập thể. Nhờ thế, bạn vừa gây dựng được danh tiếng tốt vừa có điều kiện tích lũy ổn định theo thời gian."
+  - id: "TV.QUAN_LOC.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.CU_MON.CONG_VIEC.08", "TV.QUAN_LOC.CU_MON.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [9114, 18747, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp thường gặp trắc trở và khó đạt được vị trí cao. Trong quá trình làm việc, bạn dễ đối mặt với tình huống gây hổ thẹn hoặc rắc rối nơi công sở. Cần hết sức thận trọng trong lời nói để tránh rủi ro ảnh hưởng uy tín. Sự kiên nhẫn sẽ giúp bạn giảm bớt khó khăn."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.04", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.04"]
+    rule_ids: [12235, 19356, 18737, 18744, 20936, 9069, 9070, 18820, 20925]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự nghiệp của bạn dễ gặp nhiều trở ngại, vị thế thường chỉ dừng ở mức nhỏ thấp hoặc vai trò cố vấn. Nếu quá tham cầu lợi ích riêng và thiếu minh bạch, bạn rất dễ vướng rắc rối pháp lý. Giữ trọn sự liêm chính sẽ giúp bạn tránh xa được những biến cố bất lợi trong công việc. Bạn nên ưu tiên sự an toàn và ổn định thay vì mạo hiểm tranh đoạt quyền lực."
+  - id: "TV.QUAN_LOC.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_AM.CONG_VIEC.02"]
+    rule_ids: [18741, 20930]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù bạn là người có chí khí cao và nhiều hoài bão lớn nhưng con đường sự nghiệp lại thường xuyên gặp phải những sự cố phá ngang bất ngờ. Những nỗ lực của bạn khó lòng mang lại sự thăng tiến như ý muốn do hoàn cảnh khách quan không thuận lợi. Bạn cần giữ thái độ khiêm tốn và kiên trì hơn để vượt qua những giai đoạn khó khăn trong công việc của mình. Việc xây dựng các mối quan hệ đồng nghiệp tốt đẹp sẽ giúp bạn giảm bớt những áp lực không đáng có."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đây là một trong những vị trí đẹp nhất cho con đường sự nghiệp của bạn. Công việc dễ mang lại cả uy tín xã hội lẫn nguồn thu nhập tốt, giúp bạn sớm có chỗ đứng vững vàng. Mọi kế hoạch khi bắt tay vào làm thường khá hanh thông, ít phải chật vật hơn nhiều người."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_DIEU.CONG_VIEC.01", "TV.QUAN_LOC.VAN_XUONG_VAN_KHUC.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO_HONG_LOAN.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_HOA_CAI.CONG_VIEC.01"]
+    rule_ids: [18801, 20909, 4360, 4362, 5739, 5741, 5742]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có tài năng đa dạng và khéo léo trong các lĩnh vực đòi hỏi sự tinh xảo hoặc tư vấn. Khả năng chuyên môn xuất sắc giúp bạn dễ thành công trong nghề giáo dục, nghệ thuật hoặc kỹ thuật. Tư duy nhạy bén và đôi bàn tay tài hoa giúp bạn tạo dựng được uy tín lớn trong cộng đồng."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG_CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG_VAN_XUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_AM_THIEN_DONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_LUONG_THIEN_DONG.CONG_VIEC.01", "TV.QUAN_LOC.LOC_TON_TU_VI.CONG_VIEC.01"]
+    rule_ids: [18817, 20916, 18818, 20917, 4401, 20932, 20950, 20988]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự nghiệp của bạn thường đi lên theo nhịp chậm mà chắc, khởi đầu từ việc nhỏ rồi mới mở rộng quy mô lớn. Càng về sau, công việc càng khởi sắc rõ rệt và mang lại vị thế đáng nể. Bạn có duyên với các ngành giảng dạy, y khoa, chính trị hoặc những việc cần đến cả tư duy lẫn thực hành."
+  - id: "TV.QUAN_LOC.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_LUONG.CONG_VIEC.04"]
+    rule_ids: [18754, 4438]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Vị trí của bạn thường ở mức trung bình và thường thay đổi công việc liên tục do tính chất lưu động hoặc tâm lý chóng chán. Bạn dễ cảm thấy bất toại nguyện với môi trường hiện tại và thường xuyên phải luân chuyển nơi làm việc. Để đạt được sự ổn định, bạn cần rèn luyện tính kiên trì và tránh những quyết định thay đổi nghề nghiệp mang tính nhất thời. Việc tập trung sâu vào một chuyên môn nhất định sẽ giúp bạn cải thiện tình hình sự nghiệp."
+  - id: "TV.QUAN_LOC.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_PHU.CONG_VIEC.03"]
+    rule_ids: [9108, 9109]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong công việc, bạn giữ được sự ổn định và gây dựng một nền tảng sự nghiệp bền vững theo năm tháng. Dù không quá ồn ào hay nổi danh rầm rộ, vị trí của bạn vẫn duy trì đều đặn và ít biến động lớn. Lối làm việc chừng mực giúp bạn an tâm gắn bó lâu dài với con đường mình đã chọn."
+  - id: "TV.QUAN_LOC.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03"]
+    rule_ids: [12266, 19612, 4466, 5996]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu phong thái làm việc uy nghi và có lợi thế lớn trong việc xây dựng tên tuổi cá nhân. Khả năng đảm đương công việc của bạn rất đáng nể, giúp sự nghiệp dễ dàng đạt được sự hiển vinh và vị thế vững chắc. Bạn nên chú ý giữ gìn các giấy tờ và ấn tín quan trọng để bảo vệ thành quả sự nghiệp không bị tổn hại bất ngờ. Sự cẩn trọng trong các thủ tục hành chính sẽ giúp bạn duy trì sự quý hiển lâu dài."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAT_SAT.CONG_VIEC.07", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.10", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI_THAT_SAT.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THAT_SAT.CONG_VIEC.02", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04"]
+    rule_ids: [18757, 20954, 21256, 5980, 9059, 18795, 19701, 19856]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn mang phong thái làm việc chững chạc, uy nghiêm và có khả năng dẫn dắt khiến nhiều người xung quanh phải nể trọng. Sự nghiệp dễ đạt bước tiến lớn nhờ bản lĩnh quyết đoán, biến những tình huống khó khăn thành cơ hội thuận lợi. Dù theo đuổi môi trường kỷ luật, vận hành hay công việc chuyên môn chữ nghĩa, bạn vẫn có cơ hội vươn tới vị thế cao. Nền tảng công việc nhìn chung hanh thông, giúp các kế hoạch bạn theo đuổi dễ mang lại kết quả tốt đẹp và uy tín vững vàng."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VU_KHUC.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC_PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_PHA_QUAN.CONG_VIEC.02", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05", "TV.QUAN_LOC.VU_KHUC_PHA_QUAN.CONG_VIEC.04"]
+    rule_ids: [18732, 4557, 14471, 18813, 19914, 20921]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp của bạn ban đầu có thể gặp nhiều vất vả và gian nan do tính chất công việc không mấy ổn định. Nếu bạn lựa chọn con đường kinh doanh buôn bán thì khả năng thành công và phát triển tài chính sẽ cao hơn rất nhiều. Dù xuất thân từ những môi trường có kỷ luật thép nhưng việc linh hoạt chuyển đổi nghề nghiệp sẽ giúp bạn tạo dựng cơ đồ tốt hơn."
+  - id: "TV.QUAN_LOC.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.CU_MON.CONG_VIEC.06", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [4176, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nhiều tài năng nổi bật cả trong chuyên môn lẫn điều hành, đặc biệt là khả năng ăn nói, mưu trí và tổ chức. Lời nói có trọng lượng giúp bạn tạo dựng uy tín riêng và được mọi người xung quanh trọng vọng. Tuy vậy, trong công việc bạn vẫn dễ vướng vào chuyện tranh chấp hoặc rắc rối pháp lý nếu thiếu cẩn trọng. Giữ phát ngôn chừng mực và rõ ràng sẽ giúp bạn bảo vệ tốt vị thế của mình."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03", "TV.QUAN_LOC.LIEM_TRINH_THIEN_TUONG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_TUONG_LIEM_TRINH.CONG_VIEC.01"]
+    rule_ids: [12235, 19356, 12266, 19612, 5996, 9065, 18821, 20947]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên nắm giữ những vị trí quyền hành cao và quan trọng trong bộ máy tổ chức. Năng lực làm việc của bạn kết hợp hài hòa giữa sự sắc sảo về mưu lược lẫn tính quyết đoán khi thực thi. Nhờ đó, sự nghiệp mang lại cho bạn cuộc sống sung túc và sự kính trọng từ nhiều người. Bạn chỉ cần lưu tâm tránh để những lực cản bên ngoài kìm hãm làm sụt giảm uy tín cá nhân."
+  - id: "TV.QUAN_LOC.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.02", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.07", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05"]
+    rule_ids: [18759, 20957, 4220, 14471, 19914]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Phong thái làm việc hiên ngang và can đảm giúp bạn rất hợp với các công việc hành động mạnh hoặc môi trường kỷ luật. Khi gặp hoàn cảnh khó khăn hay đầy thử thách, bạn lại càng tỏ rõ mưu trí và khả năng xoay xở để đạt thành tích. Dù vậy, đường sự nghiệp vẫn hay trồi sụt thất thường và cuộc sống nghiêng về sự thanh bạch hơn là giàu có."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường công việc của bạn thuộc vào thế đẹp bậc nhất, rất thuận cho việc gây dựng tên tuổi và vị trí. Vị thế này vừa mang lại sự kính trọng từ người khác vừa giúp bạn có nguồn thu nhập đáng kể. Các dự định lớn nhỏ trong nghề thường trôi chảy, tạo nền tảng ổn định cho chặng đường dài phía trước."
+  - id: "TV.QUAN_LOC.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05"]
+    rule_ids: [18744, 20936]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong sự nghiệp bạn thường đóng vai trò là người cố vấn đưa ra các ý tưởng và giải pháp thay vì trực tiếp điều hành. Bạn cần giữ sự liêm chính và minh bạch trong mọi hoạt động để tránh những rắc rối không đáng có. Nếu không nỗ lực rèn luyện bản thân thì vị trí dễ rơi vào trạng thái tầm thường và thiếu sự đột phá."
+  - id: "TV.QUAN_LOC.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAT_SAT.CONG_VIEC.06", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.03", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.04", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09"]
+    rule_ids: [18756, 20953, 1082, 21255, 19701]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu phong thái làm việc uy hùng và lẫm liệt khiến nhiều người xung quanh phải nể sợ và phục tùng. Khả năng gánh vác những trọng trách lớn giúp bạn đạt được vị thế hiển hách và biến mọi khó khăn thành cơ hội. Tuy nhiên xu hướng này thường thuận lợi hơn cho các công việc thực tế thay vì những mảng thuần về văn chương."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_DIEU.CONG_VIEC.01", "TV.QUAN_LOC.VAN_XUONG_VAN_KHUC.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO_HONG_LOAN.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_HOA_CAI.CONG_VIEC.01"]
+    rule_ids: [18801, 20909, 4360, 4362, 5739, 5741, 5742]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn là người đa tài, linh hoạt nên có thể thích nghi tốt ở nhiều lĩnh vực từ tham mưu, giảng dạy đến kinh doanh hay kỹ thuật. Nếu theo các nghề cần sự khéo tay như may mặc, thủ công hoặc hoạt động nghệ thuật, bạn cũng rất dễ nổi bật. Ngoài ra, khi làm trong ngành y, bạn có duyên nghề và thường rất mát tay trong việc chăm sóc, chữa trị. Sự nhanh nhạy cả trong suy nghĩ lẫn thực hành giúp con đường nghề nghiệp của bạn luôn rộng mở."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_DONG_THAI_AM.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_DONG_THAI_AM.CONG_VIEC.03", "TV.QUAN_LOC.THAI_AM_THIEN_DONG.CONG_VIEC.01"]
+    rule_ids: [18741, 20930, 20918, 18735, 18816, 20932]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn là người có chí khí cao nhưng đôi khi sự kiêu căng dễ khiến mọi chuyện bị phá ngang giữa chừng. Sự nghiệp thường phát triển chậm và thường chỉ dừng lại ở những vị trí hỗ trợ hành chính đơn thuần. Bạn cần kiên trì hơn để vượt qua những rào cản và tìm kiếm sự ổn định trong công việc của mình."
+  - id: "TV.QUAN_LOC.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.BENH_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_LUONG_THIEN_DONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_LUONG_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [18801, 20909, 18818, 20917, 4360, 14057, 20950, 20951]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu tài năng toàn diện và thường đạt được vị thế quý hiển không nhỏ trong sự nghiệp của mình. Các lĩnh vực liên quan đến y dược hoặc giáo dục rất phù hợp để bạn dùng được tối đa năng lực giúp đỡ cộng đồng. Sự kết hợp giữa trí tuệ và lòng nhân hậu giúp con đường sự nghiệp của bạn luôn rộng mở và bền vững. Bạn có khả năng đảm đương tốt cả việc văn lẫn việc võ, tạo dựng được uy tín sâu rộng."
+  - id: "TV.QUAN_LOC.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.TU_VI.CONG_VIEC.06", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04"]
+    rule_ids: [9056, 5980, 19856]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đây là vị trí rất hợp cho đường sự nghiệp, giúp bạn dễ vươn lên những vai trò dẫn dắt có uy tín. Công việc thường gặp nhiều thuận lợi, mang lại cho bạn cả tiếng tăm tốt lẫn đời sống vật chất đầy đủ. Nhờ nền tảng hanh thông sẵn có, bạn dễ giữ được vị thế vững vàng và sự ổn định lâu dài trong nghề."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VU_KHUC.CONG_VIEC.05", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.02"]
+    rule_ids: [18765, 4554, 18808]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có tài năng toàn diện, xử lý gọn gàng từ việc giấy tờ, tính toán cho tới khâu điều hành thực tế. Lối làm việc quyết đoán và thực tế giúp bạn dễ nắm giữ những vị trí trọng yếu về kinh tế hoặc tài chính. Nhờ vậy, sự nghiệp có cơ hội bật lên mạnh mẽ, mang lại cả quyền hạn lớn lẫn nguồn thu vững vàng."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.01", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.02", "TV.QUAN_LOC.LIEM_TRINH_THAT_SAT.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAT_SAT.CONG_VIEC.02", "TV.QUAN_LOC.LIEM_TRINH_THAT_SAT.CONG_VIEC.03", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09", "TV.QUAN_LOC.THAT_SAT_LIEM_TRINH.CONG_VIEC.01"]
+    rule_ids: [12235, 19356, 373, 13046, 9066, 9067, 18822, 19701, 20956]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn sở hữu khí phách oai nghi và uy quyền lớn, khiến người xung quanh luôn nể phục khi làm việc cùng. Con đường chỉ huy hay quân sự dễ mang lại vị thế cao, nhưng nhịp tiến thân lại lên nhanh và xuống chóng. Danh lợi ở hướng này thường đi kèm nhiều rủi ro tiềm ẩn khiến bạn phải luôn dè chừng. Nếu chuyển hướng sang kinh doanh, buôn bán hoặc kỹ thuật chuyên sâu, bạn sẽ phát đạt và yên ổn hơn."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.08", "TV.QUAN_LOC.THAI_AM_THAI_DUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.07", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.04"]
+    rule_ids: [21662, 25939, 21663, 25940, 24143, 4278, 18802, 12192, 19227, 20913, 25923]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn sở hữu năng lực kiệt xuất và học vấn uyên thâm nên dễ dàng đạt được vị trí cao trong xã hội. Sự kết hợp này mang lại uy quyền cùng danh tiếng lớn giúp bạn nhận được sự ủng hộ từ mọi người xung quanh. Dù đôi khi sự nghiệp có giai đoạn chưa thông suốt nhưng số trời định sẵn bạn vẫn đạt được chức quyền và sự quý hiển bền vững."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_DIEU.CONG_VIEC.01", "TV.QUAN_LOC.VAN_XUONG_VAN_KHUC.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO_HONG_LOAN.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_HOA_CAI.CONG_VIEC.01"]
+    rule_ids: [18801, 20909, 4360, 4362, 5739, 5741, 5742]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn là người đa tài với khả năng đảm đương tốt cả công việc chuyên môn lẫn quản lý điều hành. Năng khiếu của bạn rất đa dạng từ lĩnh vực chính trị, giáo dục cho đến các ngành kỹ thuật hay kinh doanh. Nếu theo đuổi con đường nghệ thuật hoặc y khoa bạn cũng dễ gặt hái thành công nhờ sự khéo léo và tinh tế đặc biệt trong cách làm việc."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG_CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [18817, 20916, 18735, 18747, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp thường bắt đầu từ việc nhỏ rồi mới dần tiến tới vai trò lớn lao. Bạn cần khéo léo trong giao tiếp để tránh những hiểu lầm không đáng có. Càng về sau công việc càng phát triển và đạt được thành tựu."
+  - id: "TV.QUAN_LOC.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_LUONG.CONG_VIEC.04"]
+    rule_ids: [4438]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Xu hướng công việc của bạn ở mức độ bình thường và không có quá nhiều sự đột phá mạnh mẽ. Bạn đôi khi cảm thấy thiếu kiên trì hoặc dễ nảy sinh tâm lý chán nản khi đối mặt với những nhiệm vụ lặp đi lặp lại. Để sự nghiệp ổn định hơn bạn cần rèn luyện tính nhẫn nại và tránh thay đổi định hướng quá thường xuyên theo cảm hứng nhất thời."
+  - id: "TV.QUAN_LOC.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THIEN_PHU.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.02", "TV.QUAN_LOC.VAN_XUONG_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.HUU_BAT_TU_VI.CONG_VIEC.01"]
+    rule_ids: [9064, 18819, 18792, 20905, 4554, 18808, 18763, 18772]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự nghiệp của bạn có nền tảng vững chắc, dễ nắm giữ những chức vụ trọng yếu về quản lý kinh tế và tài chính. Bạn làm việc chững chạc, kết hợp hài hòa giữa chuyên môn và khả năng điều hành để lập được nhiều thành tích. Vị thế cao đi cùng nguồn thu tốt giúp bạn xây dựng cuộc sống đủ đầy và nhận được sự nể phục từ mọi người."
+  - id: "TV.QUAN_LOC.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03"]
+    rule_ids: [12266, 19612, 4466, 5996]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Công việc của bạn mang tính chất của một người thực thi đầy uy quyền và lòng dũng cảm nên rất dễ đạt được có vị thế. Bạn là người tháo vát và đảm đang với khả năng gánh vác những trọng trách lớn lao trong tổ chức. Tuy nhiên bạn cần lưu ý giữ gìn các giấy tờ và ấn tín quan trọng để tránh những tác động ngoại cảnh làm tổn hại đến tiến trình thăng tiến."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.03", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI_PHA_QUAN.CONG_VIEC.02", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_PHA_QUAN.CONG_VIEC.03", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05", "TV.QUAN_LOC.PHA_QUAN_TU_VI.CONG_VIEC.01"]
+    rule_ids: [18760, 20958, 5980, 9060, 14471, 18796, 19856, 19914, 20960]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự nghiệp của bạn có nền tảng hanh thông, tên tuổi dễ được nhiều người biết đến nơi phố thị phồn hoa. Bạn hợp với những công việc đòi hỏi bản lĩnh chỉ huy hiên ngang, dù nhịp tiến thân đôi lúc lên xuống thất thường. Nếu rẽ sang hướng buôn bán hoặc kinh doanh, bạn cũng dễ gặt hái thành quả phát đạt. Nhìn chung, bạn luôn biết cách khẳng định vị thế vững vàng và giữ được cuộc sống yên ổn."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC.CONG_VIEC.04", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.03"]
+    rule_ids: [23579, 18764, 4558, 12886, 18810, 20920]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp của bạn đòi hỏi việc đi lại nhiều và nỗ lực không ngừng nghỉ qua nhiều môi trường làm việc khác nhau. Bạn có năng khiếu đặc biệt trong kinh doanh buôn bán nhưng những thành tựu lớn thường chỉ đến sau tuổi ba mươi. Trong quá trình làm việc bạn cần giữ sự liêm chính và tránh tâm lý nóng vội để vượt qua những giai đoạn lao đao."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.07", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.06"]
+    rule_ids: [12235, 19356, 9062, 9063, 4191]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên nắm giữ binh quyền hoặc trọng trách lớn trong các tổ chức đòi hỏi kỷ luật nghiêm ngặt. Sự nghiệp của bạn dễ tạo dựng uy danh nổi bật, có khả năng kiêm quản cả công việc chính trị. Với phong thái quyết đoán và bản lĩnh vững vàng, bạn giữ vai trò chi phối quan trọng trong tập thể. Năng lực thực tế giúp bạn luôn nhận được sự nể phục và kính trọng từ mọi người."
+  - id: "TV.QUAN_LOC.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05"]
+    rule_ids: [14471, 19914]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn thường có tinh thần tiên phong và không ngại đối mặt với những thử thách mang tính chất hành động. Tuy nhiên xu hướng sự nghiệp của bạn đôi khi gặp cảnh thanh bần hoặc không quá dư dả về mặt vật chất dù nỗ lực rất nhiều. Bạn nên tập trung vào những ngành nghề đòi hỏi sự xông pha để có đất dùng tối đa năng lực cá nhân."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.08", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04", "TV.QUAN_LOC.CU_MON_THAI_DUONG.CONG_VIEC.01"]
+    rule_ids: [18729, 12192, 19227, 19566, 20938]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Công việc có sự đan xen giữa danh tiếng và những biến động không báo trước. Bạn được xã hội quý trọng nhưng đường tiến thân đôi khi gặp cảnh thăng trầm. Để ổn định, bạn cần thận trọng trong các mối quan hệ công sở."
+  - id: "TV.QUAN_LOC.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.TU_VI_PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [4514, 4558, 9061, 9069, 9070, 12886]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp thường gặp trở ngại khiến bản thân phải thay đổi định hướng. Nếu quá tham vọng dễ gặp điều không may. Bạn nên cân nhắc chuyển hướng sang kinh doanh hoặc tìm sự an yên để giữ cuộc sống ổn định."
+  - id: "TV.QUAN_LOC.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAT_SAT.CONG_VIEC.06", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.03", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.04", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09"]
+    rule_ids: [18756, 20953, 1082, 21255, 19701]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong công việc, bạn toát ra uy phong mạnh mẽ, dễ nắm giữ vai trò chỉ huy và khiến nhiều người nể sợ. Con đường này hợp với các ngành lực lượng vũ trang, hành động thực tế hơn là công việc bàn giấy hay chữ nghĩa. Khi đối mặt với biến cố hay áp lực lớn, bạn có bản lĩnh xoay chuyển tình thế, biến rủi ro thành kết quả thuận lợi."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO_THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO_THAI_AM.CONG_VIEC.01", "TV.QUAN_LOC.THAI_AM_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [4361, 20910, 20933]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có thiên hướng rõ rệt và rất gặp thời nếu theo đuổi ngành y khoa hoặc dược phẩm chữa bệnh. Trong bối cảnh thời cuộc nhiều biến động hay cạnh tranh rối ren, bạn vẫn khéo léo nắm bắt cơ hội để tiến thân. Nhờ sự nhạy bén và chuyên môn vững vàng, danh tiếng của bạn có thể lan xa đến những vùng đất mới. Đây là nền tảng thuận lợi giúp bạn xây dựng vị thế vững chắc và được nhiều người nể trọng."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.QUAN_LOC.THIEN_LUONG_THIEN_DONG.CONG_VIEC.01"]
+    rule_ids: [18818, 20917, 20986, 20987, 20950]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp của bạn mang nét quý hiển với khả năng đạt được những vị trí có quyền hạn và trách nhiệm cao trong xã hội. Bạn có tố chất đặc biệt để từ hai bàn tay trắng gây dựng nên cơ đồ sang giàu và bền vững theo thời gian. Cách làm việc của bạn luôn toát lên vẻ điềm đạm, nhân hậu nên dễ nhận được sự tín nhiệm từ cấp trên."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.TU_VI_THIEN_PHU.CONG_VIEC.02", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_PHU_TU_VI.CONG_VIEC.01"]
+    rule_ids: [18792, 20905, 5980, 19856, 20927]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn vô cùng hanh thông với khả năng đạt được cả danh tiếng lẫn lợi ích vật chất một cách trọn vẹn. Bạn có năng lực đảm đương tốt cả những công việc đòi hỏi sự khéo léo văn phòng lẫn các vai trò quản lý quyết đoán. Môi trường làm việc lý tưởng sẽ giúp bạn có đất dùng tối đa tố chất lãnh đạo và xây dựng được uy tín vững chắc."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.07", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.VU_KHUC.CONG_VIEC.05", "TV.QUAN_LOC.VU_KHUC_THIEN_TUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03", "TV.QUAN_LOC.VU_KHUC_THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_TUONG_VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [18749, 20942, 12266, 19612, 18765, 4555, 5996, 18811, 20946]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu tài năng toàn diện khi có thể đảm đương tốt cả công việc chuyên môn lẫn vai trò quản lý điều hành thực tế. Dù bạn lựa chọn dấn thân vào môi trường công quyền hay theo đuổi con đường kinh doanh thì đều dễ gặt hái thành công. Sự nghiệp của bạn thường gắn liền với những vị trí quan trọng, đôi khi đòi hỏi việc đi xa hoặc đảm trách các khu vực trọng yếu. Bạn luôn làm việc với tinh thần trách nhiệm cao, giúp mang lại nguồn thu nhập ổn định và vị thế hiển vinh."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.04", "TV.QUAN_LOC.LIEM_TRINH_PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_PHA_QUAN.CONG_VIEC.02", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05", "TV.QUAN_LOC.PHA_QUAN_LIEM_TRINH.CONG_VIEC.01"]
+    rule_ids: [12235, 19356, 18737, 9068, 14471, 18823, 19914, 20961]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Con đường chức tước của bạn thường ở mức bình thường và khó bền vững nếu đi theo hướng văn phòng thuần túy. Bạn phù hợp hơn khi chuyên sâu về kỹ thuật, thương mại hoặc các công việc mang tính thực thi kỷ luật. Nếu làm trong khối tư nhân với vai trò nhân viên chuyên trách, bạn dễ trở thành cộng sự rất giỏi. Ngược lại, việc cố gắng chen chân vào đường quan trường dễ khiến bạn hậm hực vì khó toại nguyện."
+  - id: "TV.QUAN_LOC.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_AM.CONG_VIEC.01"]
+    rule_ids: [18740, 20929]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường sự nghiệp của bạn sáng sủa, dễ đạt được vị trí trang trọng và có danh tiếng tốt trong tập thể. Bạn thường gây dựng uy tín bằng phong thái điềm đạm, chắc tay thay vì phô trương ồn ào. Nhờ thế, công việc tiến triển ổn định và nhận được sự kính trọng từ những người làm việc cùng."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.08", "TV.QUAN_LOC.THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [18729, 18754, 18807, 12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp của bạn thường có danh tiếng nhất định nhưng mức độ thăng tiến thực tế đôi khi chưa đạt tới đỉnh cao như mong đợi. Bạn thường phù hợp với các công việc mang tính chất thừa hành hoặc chuyên gia hỗ trợ thay vì nắm quyền sinh sát. Cách làm việc của bạn luôn đề cao sự minh bạch và trách nhiệm, giúp bạn giữ được vị trí ổn định trong môi trường công sở. Dù vị trí chỉ ở mức bình thường, bạn vẫn nhận được sự quý trọng nhờ vào thái độ làm việc nghiêm túc và chuẩn mực."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON_THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_CU_MON.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON_THIEN_CO.CONG_VIEC.03", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [18723, 20907, 18746, 20937, 10715, 10717, 18800, 20940, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có cơ hội đạt vị thế cao quý trong sự nghiệp, nhất là ở lĩnh vực đòi hỏi hành động quyết đoán. Ngược lại, nếu chọn hướng thuần túy văn chương hay giấy tờ, đường sự nghiệp tuy khởi đầu đẹp nhưng khó bền. Quá trình làm việc cũng dễ phát sinh tranh chấp hoặc rắc rối pháp lý nếu bạn thiếu sự cẩn trọng. Sự kiên trì đến cùng sẽ giúp bạn giữ trọn thành quả và tránh cảnh đầu xuôi đuôi lọt."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.02"]
+    rule_ids: [18735]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường sự nghiệp của bạn thường dừng ở các vị trí chuyên môn, hành chính hoặc công việc hỗ trợ. Bạn ít có duyên nắm giữ quyền lực lớn hay tạo ra những bước nhảy vọt quá nổi bật. Đổi lại, sự ổn định và nề nếp giúp bạn gắn bó lâu dài với môi trường quen thuộc."
+  - id: "TV.QUAN_LOC.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THIEN_PHU.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THIEN_PHU.CONG_VIEC.02", "TV.QUAN_LOC.VAN_XUONG_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.HUU_BAT_TU_VI.CONG_VIEC.01"]
+    rule_ids: [9064, 18819, 18792, 20905, 4554, 18808, 18763, 18772]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nền tảng sự nghiệp vững vàng, dễ gặt hái cả vị thế cao lẫn thu nhập xứng đáng. Đặc biệt, bạn rất hợp với các vai trò quản trị hoặc phụ trách mảng kinh tế, tài chính trong tổ chức. Nhờ biết kết hợp giữa khả năng tính toán và năng lực điều hành, bạn lập được nhiều thành tích và tạo uy tín lớn."
+  - id: "TV.QUAN_LOC.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.08", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.10", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03"]
+    rule_ids: [12266, 19612, 18751, 20943, 5996]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp của bạn có những giai đoạn hiển vinh nhưng cũng tiềm ẩn sự thay đổi thất thường giữa thành công và thử thách. Bạn cần đặc biệt chú trọng đến việc giữ gìn uy tín và các biểu tượng quyền lực trong công việc để tránh bị tổn hại danh tiếng. Khi gặp thời cơ thuận lợi, bạn có khả năng đảm đương những trọng trách lớn và bộc lộ được bản lĩnh của người dẫn đầu. Tuy nhiên, bạn nên chuẩn bị tâm thế vững vàng để ứng phó với những biến động bất ngờ có thể xảy ra trên lộ trình thăng tiến."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04", "TV.QUAN_LOC.THAM_LANG_TU_VI.CONG_VIEC.01"]
+    rule_ids: [18744, 20936, 5980, 9061, 18793, 19856, 20935]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có tiềm năng tạo dựng vị thế đáng kể ở cả công việc chuyên môn lẫn môi trường đòi hỏi kỷ luật và hành động. Tuy nhiên, lộ trình sự nghiệp thực tế thường ở mức vừa phải hoặc phù hợp với vai trò cố vấn chuyên sâu. Khi danh tiếng lên quá nhanh, bạn cần giữ chừng mực và tránh lòng tham để phòng ngừa những rủi ro ngoài ý muốn. Thái độ điềm đạm cùng sự liêm chính sẽ giúp con đường làm việc của bạn duy trì được sự ổn định lâu dài."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VU_KHUC_THAT_SAT.CONG_VIEC.02", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.08", "TV.QUAN_LOC.VU_KHUC_THAT_SAT.CONG_VIEC.01", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09", "TV.QUAN_LOC.THAT_SAT_VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [18812, 20922, 18758, 4556, 19701, 20955]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong công việc, bạn dễ tạo nên bước tiến bất ngờ và nắm giữ chức vụ có quyền lực từ những cơ hội đặc biệt. Bạn hợp với môi trường hành động quyết liệt và thường lập được thành tích đáng kể khi đi làm xa nhà. Dù vậy, đường sự nghiệp hay lên xuống thất thường, hoặc chỉ giữ mức bình thường nếu gặp thế kém. Sự kiên định giúp bạn xử lý tốt biến cố và biến tình huống rủi ro thành cơ hội giữ vững vị trí."
+  - id: "TV.QUAN_LOC.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.CU_MON.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [18747, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn dễ gặp nhiều trắc trở và vướng vào những chuyện gây hổ thẹn. Trong quá trình làm việc, bạn cần hết sức thận trọng để tránh dính líu đến tranh chấp pháp lý. Chỉ một sơ suất nhỏ trong thỏa thuận hay phát ngôn cũng dễ dẫn tới bất lợi cho bạn. Sự cẩn trọng và rõ ràng ngay từ đầu sẽ giúp bạn giảm bớt nhiều rủi ro."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH_THIEN_PHU.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.03", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.05"]
+    rule_ids: [9064, 18819, 12235, 19356, 18736, 20924]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự nghiệp của bạn dễ đạt được cả vị thế cao lẫn đời sống vật chất sang trọng, đủ đầy. Bạn có bản lĩnh nắm giữ quyền chỉ huy và lập được nhiều thành tích nổi bật trong môi trường kỷ luật chặt chẽ. Tuy nhiên, vị thế quyền lực đôi lúc khó giữ bền lâu nếu thiếu sự thận trọng và chừng mực. Biết tiết chế cái tôi và duy trì cách làm việc ổn định sẽ giúp bạn bảo toàn thành quả dài lâu."
+  - id: "TV.QUAN_LOC.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.07", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05"]
+    rule_ids: [4220, 14471, 19914]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn là người có tài năng toàn diện cả về mưu lược lẫn hành động nên thường nắm giữ quyền thế trong công việc. Cách làm việc của bạn đôi khi lấn át người khác nhưng lại rất hiệu quả trong việc giải quyết những tình huống khó khăn và nguy hiểm. Bạn đặc biệt phù hợp với các lĩnh vực đòi hỏi sự can đảm hoặc mang tính chất thử thách cao. Dù đôi khi phải đối mặt với hoàn cảnh thanh bạch nhưng sự đa mưu túc trí luôn giúp bạn khẳng định được giá trị bản thân."
+  - id: "TV.QUAN_LOC.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_AM.CONG_VIEC.01"]
+    rule_ids: [18740, 20929]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn rất sáng sủa với xu hướng đạt được những vị trí cao và được mọi người nể trọng. Bạn có phong thái làm việc điềm đạm và sự tinh tế giúp sự nghiệp luôn phát triển theo hướng quý hiển. Những nỗ lực bền bỉ sẽ mang lại cho bạn một vị thế vững chắc và sự công nhận xứng đáng từ cấp trên cũng như đồng nghiệp. Sự thuận lợi trong công việc giúp bạn duy trì được cuộc sống ổn định và tinh thần thoải mái."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.08", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [18729, 12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Công việc của bạn mang tính chất quý giá và thường nhận được sự tôn trọng lớn từ xã hội. Bạn có khả năng đạt được cả danh tiếng lẫn sự ổn định về tài chính nhờ vào năng lực làm việc xuất sắc của mình. Tuy nhiên đôi khi bạn chỉ có được tiếng vang mà sự thăng tiến thực tế chưa hoàn toàn tương xứng với kỳ vọng. Đây là một trong những dấu hiệu tốt đẹp nhất cho sự nghiệp giúp bạn dễ tìm thấy cơ hội để tỏa sáng và khẳng định mình."
+  - id: "TV.QUAN_LOC.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.TU_VI_PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.01"]
+    rule_ids: [4514, 4558, 9061, 9069, 9070, 12886]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp ban đầu thường khá vất vả, dễ khiến bạn nản lòng rồi chuyển hướng sang kinh doanh. Nhờ nhạy bén trong buôn bán, bạn có khả năng tạo dựng tài sản lớn nhưng thường vững vàng từ sau tuổi ba mươi. Trong công việc, bạn nên biết lánh khỏi vòng xoáy lợi danh để tránh những biến cố bất lợi. Kiên trì vượt qua giai đoạn khởi đầu gian nan sẽ giúp bạn giữ được bình an lâu dài."
+  - id: "TV.QUAN_LOC.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAT_SAT.CONG_VIEC.08", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09"]
+    rule_ids: [18758, 19701]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Ở vị trí này, con đường sự nghiệp của bạn nhìn chung giữ ở mức bình thường và ít đột phá lớn. Tuy nhiên, bạn lại có bản lĩnh rất vững vàng mỗi khi công việc nảy sinh sự cố bất ngờ. Nhờ biết ứng biến kịp thời, bạn thường xoay chuyển được tình huống rủi ro thành kết quả có lợi cho mình."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_LUONG_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [18723, 20907, 18801, 20909, 20951]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có năng lực toàn diện, làm tốt cả việc lên kế hoạch chuyên môn lẫn khâu điều hành thực tế. Nhờ tư duy sắc sảo và cách làm việc bài bản, bạn dễ xây dựng uy tín vững chắc trong tập thể. Đường sự nghiệp nhờ vậy rất sáng sủa, giúp bạn sớm nắm giữ vị trí có quyền hạn và được mọi người trọng vọng."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.02"]
+    rule_ids: [18735]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Con đường sự nghiệp của bạn thường bắt đầu từ những vị trí khiêm tốn và đòi hỏi sự tỉ mỉ trong các công việc hành chính. Bạn thường làm việc ổn định nhưng sự nghiệp khó đạt được những bước tiến mang tính đột phá hay quyền lực lớn. Việc duy trì sự chăm chỉ và cẩn trọng trong các nhiệm vụ hàng ngày sẽ giúp bạn giữ vững được vị trí của mình. Bạn nên tìm kiếm sự hài lòng trong những thành quả nhỏ thay vì áp lực bởi những mục tiêu quá cao."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03", "TV.QUAN_LOC.TU_VI_THIEN_TUONG.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG_TU_VI.CONG_VIEC.01"]
+    rule_ids: [12266, 19612, 5980, 5996, 9058, 18794, 19856, 20944]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có tài tổ chức, giỏi sắp xếp và giữ tác phong ngay thẳng nên dễ gây dựng sự nghiệp vững vàng. Trong công việc, bạn nhiều mưu lược và khéo điều hành, dù đôi lúc hơi lấn át người đi trước. Khởi đầu có thể từ những việc nhỏ, nhưng bạn sẽ từng bước tiến lên những vị trí có quyền thế. Khi ra ngoài làm việc, bạn thường gặp may mắn và được nhiều người giúp đỡ để mở rộng con đường."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VU_KHUC.CONG_VIEC.04"]
+    rule_ids: [18764]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn là người có tài năng toàn diện khi có thể đảm đương tốt cả những mảng về tư duy lẫn hành động thực tế. Sự nghiệp của bạn hứa hẹn đạt được vị thế cao và sự đủ đầy về vật chất nhờ khả năng quản lý xuất sắc. Bạn luôn biết cách vận dụng trí tuệ để tạo ra những bước tiến vững chắc trong lộ trình thăng tiến của mình."
+  - id: "TV.QUAN_LOC.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn cần thận trọng vì dễ gặp rắc rối liên quan đến giấy tờ hoặc tranh chấp nơi công sở. Những vấn đề về lời ăn tiếng nói có thể dẫn đến các cuộc đối chất không mong muốn. Bạn nên giữ sự minh bạch trong mọi giao dịch để tránh các rủi ro phát sinh trong sự nghiệp."
+  - id: "TV.QUAN_LOC.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.04", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.04"]
+    rule_ids: [12235, 19356, 18737, 18744, 20936, 9069, 9070, 18820, 20925]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Con đường sự nghiệp của bạn gặp khá nhiều trắc trở, dù theo hướng chỉ huy cũng chỉ ở chức vị nhỏ hoặc làm cố vấn. Nếu thiếu sự liêm khiết và để lòng tham chi phối, bạn rất dễ vướng vào rắc rối pháp lý nghiêm trọng. Lời khuyên cho bạn là luôn giữ mình minh bạch và chọn lối đi an toàn, ít cạnh tranh gay gắt. Sự chừng mực và kỷ luật bản thân sẽ giúp bạn bảo vệ được thành quả lâu dài."
+  - id: "TV.QUAN_LOC.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_AM.CONG_VIEC.01", "TV.QUAN_LOC.THAI_AM.CONG_VIEC.04"]
+    rule_ids: [18740, 20929, 10727]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp của bạn mang nét thanh cao với khả năng đạt được vị thế xã hội đáng nể và sự tôn trọng từ đồng nghiệp. Cách làm việc của bạn thường nhẹ nhàng nhưng mang lại hiệu quả cao giúp con đường thăng tiến luôn rộng mở. Đây là dấu hiệu của một lộ trình sự nghiệp rạng rỡ nơi bạn có thể dùng được tối đa năng lực chuyên môn trong môi trường làm việc chuyên nghiệp."
+  - id: "TV.QUAN_LOC.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.08", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [18729, 12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Công việc của bạn mang những nét đặc biệt tốt đẹp khi hội tụ đủ cả danh tiếng lẫn những giá trị lợi ích thiết thực. Bạn có khả năng đạt được vị thế cao trong sự nghiệp nhờ vào sự nhiệt huyết và tầm nhìn xa trông rộng của bản thân. Dù đôi khi danh tiếng có phần nổi trội hơn thực quyền nhưng đây vẫn là một trong những cách cục thuận lợi nhất cho sự nghiệp."
+  - id: "TV.QUAN_LOC.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_CO.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_CO.CONG_VIEC.06"]
+    rule_ids: [18726, 20911]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong sự nghiệp bạn thường đảm nhiệm những vai trò hỗ trợ hoặc công việc mang tính chất thừa hành chuyên môn. Bạn cần chú ý giữ gìn vị trí của mình vì công việc đôi khi gặp những biến động khiến chức vụ không được ổn định. Việc thiếu sự kiên định hoặc những sai sót nhỏ trong tính toán có thể dẫn đến những thay đổi bất lợi trên con đường thăng tiến."
+  - id: "TV.QUAN_LOC.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_DONG_CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG_VAN_XUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_AM_THIEN_DONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_LUONG_THIEN_DONG.CONG_VIEC.01", "TV.QUAN_LOC.LOC_TON_TU_VI.CONG_VIEC.01"]
+    rule_ids: [18817, 20916, 18818, 20917, 4401, 20932, 20950, 20988]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự nghiệp của bạn thường khởi đầu từ những việc nhỏ rồi mới từng bước mở rộng sang quy mô lớn. Càng về giai đoạn về sau, công việc càng phát triển mạnh, mang lại vị thế vững chắc và đáng nể. Bạn rất có duyên với nghề giảng dạy, y khoa, chính trị hoặc những lĩnh vực cần kết hợp cả tư duy lẫn thực hành."
+  - id: "TV.QUAN_LOC.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_LUONG.CONG_VIEC.04"]
+    rule_ids: [18754, 4438]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Công việc của bạn thường mang tính chất lưu động hoặc đòi hỏi phải thay đổi môi trường làm việc thường xuyên. Bạn dễ rơi vào trạng thái nhanh chán nản hoặc cảm thấy không hài lòng với những gì mình đang đảm nhiệm trong hiện tại. Xu hướng làm việc của bạn thiên về các vai trò thừa hành chuyên môn nhưng sự nghiệp đôi khi gặp những thăng trầm khó dự đoán."
+  - id: "TV.QUAN_LOC.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_PHU.CONG_VIEC.03"]
+    rule_ids: [9108, 9109]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp của bạn có nền tảng rất vững chắc với khả năng duy trì sự ổn định lâu dài trong công việc. Dù không quá ồn ào hay phô trương nhưng những bước tiến của bạn luôn mang tính thực chất và bền bỉ theo thời gian. Bạn là người làm việc có kế hoạch và luôn biết cách bảo vệ thành quả lao động của mình một cách an toàn nhất."
+  - id: "TV.QUAN_LOC.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_TUONG.CONG_VIEC.03"]
+    rule_ids: [12266, 19612, 4466, 5996]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sở hữu phong thái làm việc đĩnh đạc và có khả năng đạt được sự hiển vinh lớn trên con đường sự nghiệp. Với uy quyền và sự tháo vát sẵn có bạn thường được tin tưởng giao phó những trọng trách quan trọng trong tổ chức. Tuy nhiên bạn cần chú ý giữ gìn các chứng từ và dấu ấn cá nhân để tránh những tác động làm tổn hại đến vị trí hiện tại. Sự cẩn trọng trong mọi giao dịch sẽ giúp bảo vệ thành quả lao động bền vững theo thời gian."
+  - id: "TV.QUAN_LOC.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.THAT_SAT.CONG_VIEC.07", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.10", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI_THAT_SAT.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THAT_SAT.CONG_VIEC.02", "TV.QUAN_LOC.THAT_SAT.CONG_VIEC.09", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04"]
+    rule_ids: [18757, 20954, 21256, 5980, 9059, 18795, 19701, 19856]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong công việc bạn luôn toát lên một phong thái oai phong lẫm liệt khiến nhiều người xung quanh phải nể trọng và tuân thủ. Bạn rất phù hợp với những môi trường đòi hỏi tính kỷ luật cao hoặc các vai trò lãnh đạo mang tính quyết đoán mạnh mẽ. Sự nghiệp của bạn có khả năng đạt đến đỉnh cao quyền lực và luôn biết cách chuyển hóa khó khăn thành cơ hội. Khả năng xoay chuyển tình thế giúp bạn khẳng định được uy tín tuyệt đối trước đồng nghiệp và cấp dưới."
+  - id: "TV.QUAN_LOC.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VU_KHUC.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC_PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_PHA_QUAN.CONG_VIEC.02", "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.05", "TV.QUAN_LOC.VU_KHUC_PHA_QUAN.CONG_VIEC.04"]
+    rule_ids: [18732, 4557, 14471, 18813, 19914, 20921]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự nghiệp của bạn thường bắt đầu từ những môi trường có tính thử thách cao hoặc đòi hỏi sự xông pha quyết liệt. Dù lộ trình thăng tiến ban đầu có phần vất vả và không mấy ổn định nhưng bạn lại rất có duyên với lĩnh vực kinh doanh. Nếu biết cách chuyển hướng sang các hoạt động thương mại bạn sẽ dễ dàng đạt được những bước đột phá về tài chính."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_DONG_THAI_AM.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_DONG_THAI_AM.CONG_VIEC.03", "TV.QUAN_LOC.THAI_AM_THIEN_DONG.CONG_VIEC.01"]
+    rule_ids: [11489, 18741, 20930, 20918, 18735, 18816, 20932]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng làm việc của bạn dễ xoay chuyển theo hoàn cảnh và hầu như không có lợi thế trên con đường công quyền. Dù bản tính có chí khí cao, công việc lại hay gặp chuyện phá ngang khiến bạn khó tiến lên vị trí lớn. Con đường nghề nghiệp thường dừng ở các vai trò hành chính, giấy tờ hoặc hỗ trợ chuyên môn hơn là nắm quyền."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.08", "TV.QUAN_LOC.THAI_AM_THAI_DUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.07", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [11489, 21662, 25939, 21663, 25940, 24143, 4278, 18802, 12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường làm việc của bạn dễ đổi hướng theo môi trường và vốn không có lợi thế nếu đi vào bộ máy công quyền. Dù bạn có nền tảng hiểu biết sâu rộng và dễ được tập thể ủng hộ để giữ vai trò quan trọng, đường tiến vẫn hay gặp khúc mắc. Những lúc công việc thiếu thông suốt thường là thử thách lớn nhất khiến vị thế của bạn khó giữ ổn định lâu dài."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_DONG_CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [11489, 18817, 20916, 18735, 18747, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng nghề nghiệp của bạn dễ thay đổi theo hoàn cảnh và ít lợi thế nếu theo đuổi đường công quyền. Khi mới vào nghề, công việc thường bắt đầu từ những việc nhỏ hoặc vị trí hỗ trợ, về sau mới mở rộng quy mô lớn hơn. Tuy nhiên, bạn cần giữ lời nói cẩn trọng và làm việc minh bạch để tránh chuyện tranh chấp hay điều tiếng không hay."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC.CONG_VIEC.04", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.03"]
+    rule_ids: [11489, 23579, 18764, 4558, 12886, 18810, 20920]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường làm việc của bạn ít có chỗ đứng trong hệ thống công quyền, nếu gượng theo dễ gặp nhiều chật vật. Công việc thường đòi hỏi bạn phải đi lại nhiều, nay đây mai đó hoặc thay đổi môi trường liên tục. Ngược lại, bạn rất hợp kinh doanh buôn bán, song thành quả tài chính rõ nét thường chỉ đến sau tuổi ba mươi. Nếu làm trong tổ chức, vai trò cố vấn chuyên môn sẽ phù hợp với bạn hơn."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.08", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04", "TV.QUAN_LOC.CU_MON_THAI_DUONG.CONG_VIEC.01"]
+    rule_ids: [11489, 18729, 12192, 19227, 19566, 20938]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng làm việc của bạn phụ thuộc nhiều vào hoàn cảnh và không mấy thuận lợi nếu theo đuổi đường công quyền. Dù dễ có uy tín cùng nguồn thu khá tốt, nhịp tiến lùi trong công việc lại hay thay đổi thất thường. Bạn cũng dễ vướng vào tranh cãi hoặc rắc rối pháp lý nơi làm việc nên cần giữ lời ăn tiếng nói thật chừng mực."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO_THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO_THAI_AM.CONG_VIEC.01", "TV.QUAN_LOC.THAI_AM_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [11489, 4361, 20910, 20933]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng nghề nghiệp của bạn dễ xoay chuyển theo hoàn cảnh và hầu như không có lợi thế nếu theo con đường công quyền. Đổi lại, bạn rất có duyên và gặp thời khi hoạt động trong ngành y sĩ hoặc dược sĩ chữa bệnh. Ngay cả khi hoàn cảnh xung quanh nhiều biến động, bạn vẫn biết cách xoay xở để khẳng định năng lực chuyên môn. Nhờ vậy, uy tín nghề nghiệp của bạn dễ lan tỏa rộng và được nhiều người nể trọng."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.QUAN_LOC.THIEN_LUONG_THIEN_DONG.CONG_VIEC.01"]
+    rule_ids: [11489, 18818, 20917, 20986, 20987, 20950]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự nghiệp của bạn dễ biến đổi theo thời thế và ít có lợi thế nếu chỉ dựa vào con đường công quyền. Tuy nhiên, bạn có khả năng tự lực rất tốt để đi lên từ hai bàn tay trắng và gây dựng cuộc sống sung túc. Nhờ năng lực thực tế vững vàng, bạn vẫn có thể đảm đương những vị trí có quyền hạn và uy tín không nhỏ."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.08", "TV.QUAN_LOC.THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [11489, 18729, 18754, 18807, 12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường làm việc của bạn dễ xoay chuyển theo hoàn cảnh và hầu như không có lợi thế trong bộ máy công quyền. Nhìn chung, sự nghiệp thường dừng ở mức bình thường hoặc gắn với các công việc hành chính, chuyên môn hơn là nắm quyền cao. Bạn vẫn có được sự nể trọng và danh tiếng nhất định trong nghề, nhưng khó tạo bước tiến nổi bật ra bên ngoài."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON_THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_CU_MON.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON_THIEN_CO.CONG_VIEC.03", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [11489, 18723, 20907, 18746, 20937, 10715, 10717, 18800, 20940, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng làm việc của bạn dễ thay đổi theo hoàn cảnh và ít lợi thế nếu đi vào con đường công quyền. Giai đoạn đầu bạn có thể mở ra khá thuận lợi nhờ sự nhanh nhạy và mưu lược trong chuyên môn. Tuy vậy, công việc lại dễ rơi vào cảnh có đầu không có cuối, nhất là khi theo các nghề bàn giấy thuần túy. Chuyển sang hướng hành động thực tế và giữ sự kiên trì sẽ giúp bạn giữ thành quả bền hơn."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04"]
+    rule_ids: [11489, 18744, 20936, 5980, 9061, 18793, 19856]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự nghiệp của bạn dễ xoay chuyển theo hoàn cảnh và không có nhiều lợi thế trên con đường công quyền. Vị thế công việc thường giữ ở mức bình thường hoặc nghiêng về vai trò cố vấn chuyên môn hơn là trực tiếp cầm quyền. Dù vẫn có cơ hội tạo dấu ấn riêng, bạn cần giữ sự liêm chính và tránh chạy theo danh tiếng quá ồn ào. Tham lam hay phô trương thái quá lúc đang thuận lợi sẽ dễ khiến bạn vướng vào rắc rối."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_LUONG_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [11489, 18723, 20907, 18801, 20909, 20951]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng làm việc của bạn dễ thay đổi theo thời thế và ít có lợi thế nếu bám vào con đường công quyền. Đổi lại, bạn sở hữu năng lực toàn diện, xử lý tốt cả việc nghiên cứu chuyên môn lẫn khâu tổ chức thực tế. Nhờ biết tính toán có kế hoạch, bạn vẫn dễ tạo dựng được uy tín lớn và vị thế đáng trọng trong nghề."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.04", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.02"]
+    rule_ids: [11489, 12235, 19356, 18737, 18744, 20936, 9069, 9070]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Công việc của bạn dễ thay đổi theo hoàn cảnh và hầu như không có lợi thế nếu đi theo con đường công quyền. Ngay cả khi có cơ hội nắm quyền hạn, vị thế thường chỉ giữ ở mức bình thường hoặc thiên về vai trò cố vấn. Nếu để lòng tham lấn át và làm việc thiếu minh bạch, bạn rất dễ tự rước lấy tai tiếng cùng rắc rối kỷ luật. Giữ sự liêm chính và chọn lối làm việc độc lập sẽ giúp bạn duy trì sự ổn định lâu dài."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAI_AM.CONG_VIEC.05", "TV.QUAN_LOC.THIEN_DONG_THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THAI_AM_THIEN_DONG.CONG_VIEC.01"]
+    rule_ids: [11489, 10729, 18815, 20932]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng làm việc của bạn dễ xoay chuyển theo hoàn cảnh và ít có lợi thế nếu đi vào con đường công quyền. Bù lại, bạn có năng lực toàn diện, làm tốt cả các việc thiên về trí óc lẫn công việc đòi hỏi sự quyết đoán. Phong thái điềm tĩnh nhưng vững tay giúp sự nghiệp của bạn tiến triển êm đẹp và gặt hái nhiều thành quả tốt."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.08", "TV.QUAN_LOC.THAI_AM_THAI_DUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG_THAI_AM.CONG_VIEC.03"]
+    rule_ids: [11489, 21662, 25939, 21663, 25940, 24143, 4278, 12192, 19227, 20913]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường làm việc của bạn dễ thay đổi theo môi trường và vốn không có lợi thế trên đường công quyền. Dù bạn có học vấn vững vàng và dễ được mọi người ủng hộ để giữ chức vụ cao, tiến trình vẫn hay gặp trở ngại. Công việc thường có những chặng bị chững lại bất ngờ khiến bạn phải kiên nhẫn xoay xở mới giữ được thành quả."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_DONG_CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [11489, 18817, 20916, 18735, 18747, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường nghề nghiệp của bạn dễ biến đổi theo hoàn cảnh và ít lợi thế nếu theo đuổi bộ máy công quyền. Giai đoạn đầu bạn thường làm những việc nhỏ hoặc vị trí hỗ trợ, về sau mới mở rộng quy mô lớn hơn. Trong giao tiếp công việc, bạn cần giữ lời nói cẩn trọng để tránh tranh chấp giấy tờ hay chuyện điều tiếng mất mặt."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC.CONG_VIEC.04", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.THAM_LANG_VU_KHUC.CONG_VIEC.01", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.VU_KHUC_THAM_LANG.CONG_VIEC.03"]
+    rule_ids: [11489, 23579, 18764, 4558, 12886, 18810, 20920]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường làm việc của bạn không có lợi thế trong bộ máy công quyền và dễ gặp chật vật nếu theo đuổi chức tước. Bạn phải đi lại nhiều, thay đổi môi trường thường xuyên hoặc chỉ hợp đứng ở vai trò cố vấn chuyên môn. Ngược lại, bạn có khả năng buôn bán làm giàu rất tốt nhờ tài xoay xở toàn diện cả về kế hoạch lẫn thực hành. Dù vậy, thành quả tài chính rõ rệt thường chỉ đến sau tuổi ba mươi."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04", "TV.QUAN_LOC.CU_MON_THAI_DUONG.CONG_VIEC.01"]
+    rule_ids: [11489, 12192, 19227, 19566, 20938]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng nghề nghiệp của bạn dễ xoay chuyển theo thời thế và kém lợi thế nếu gắn chặt vào con đường công quyền. Dù bạn có khả năng tạo dựng uy tín và thu nhập khá tốt, đường tiến lùi trong công việc lại hay trồi sụt thất thường. Bạn cũng cần thận trọng với giấy tờ và lời ăn tiếng nói để tránh vướng vào chuyện tranh chấp nơi công sở."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO.CONG_VIEC.04", "TV.QUAN_LOC.THIEN_CO.CONG_VIEC.06", "TV.QUAN_LOC.THIEN_CO_THAI_AM.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_CO_THAI_AM.CONG_VIEC.01", "TV.QUAN_LOC.THAI_AM_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [11489, 18741, 20930, 18726, 20911, 4361, 20910, 20933]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Sự nghiệp của bạn dễ biến động theo hoàn cảnh và hầu như không có lợi thế trên con đường công quyền. Dù chí hướng lớn, nếu theo việc hành chính bạn vẫn hay bị phá ngang, chỉ giữ chức nhỏ hoặc dễ mất chức. Ngược lại, bạn rất có khiếu và gặp thời khi gắn bó với nghề y sĩ hay dược sĩ chữa bệnh. Đi đúng hướng chuyên môn này sẽ giúp công việc của bạn ổn định và bền vững hơn."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_DONG_THIEN_LUONG.TIEN_BAC.01", "TV.QUAN_LOC.THIEN_LUONG_THIEN_DONG.CONG_VIEC.01"]
+    rule_ids: [11489, 18818, 20917, 20986, 20987, 20950]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng làm việc của bạn dễ thay đổi theo hoàn cảnh và ít lợi thế nếu trông chờ vào đường công quyền. Bù lại, bạn có bản lĩnh tự gây dựng sự nghiệp từ hai bàn tay trắng và đạt được cuộc sống sang giàu. Nhờ năng lực vững vàng, bạn vẫn nắm giữ được những vai trò quan trọng cùng uy tín đáng kể trong tập thể."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.11", "TV.QUAN_LOC.THAI_DUONG_THIEN_LUONG.CONG_VIEC.01", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.12", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.02", "TV.QUAN_LOC.THAI_DUONG.CONG_VIEC.03"]
+    rule_ids: [11489, 10725, 18806, 21805, 12192, 19227]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường làm việc của bạn dễ xoay chuyển theo hoàn cảnh và không có nhiều lợi thế nếu theo đuổi bộ máy công quyền. Bù lại, bạn mang thế sáng sủa như ánh mặt trời buổi sớm, rất thuận cho việc tự gây dựng tên tuổi và thu nhập. Các kế hoạch nghề nghiệp thường mở ra trôi chảy, giúp bạn từng bước khẳng định vị trí vững vàng."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON_THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_CU_MON.CONG_VIEC.01", "TV.QUAN_LOC.CU_MON_THIEN_CO.CONG_VIEC.02", "TV.QUAN_LOC.CU_MON.CONG_VIEC.04"]
+    rule_ids: [11489, 18723, 20907, 18746, 20937, 10715, 10717, 18799, 20939, 19566]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng nghề nghiệp của bạn dễ biến chuyển theo thời thế và ít có lợi thế trên con đường công quyền. Tuy nhiên, bạn có năng lực mưu lược sắc sảo nên vẫn gây dựng được sự nghiệp chỉn chu và vị thế đáng trọng. Nếu thiên về công việc bàn giấy thuần túy, thành quả đôi lúc khó giữ lâu bằng các vai trò xông xáo thực tế. Giữ phát ngôn cẩn trọng cũng giúp bạn tránh bớt những tranh cãi không đáng có."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05", "TV.QUAN_LOC.TU_VI.DI_XA.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.TU_VI_THAM_LANG.CONG_VIEC.02", "TV.QUAN_LOC.TU_VI.CONG_VIEC.04"]
+    rule_ids: [11489, 18744, 20936, 5980, 9061, 18793, 19856]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường làm việc của bạn dễ thay đổi theo hoàn cảnh và hầu như không có lợi thế trong hệ thống công quyền. Bạn có thể đạt được uy tín trong cả chuyên môn lẫn quản lý, hoặc làm tốt ở vai trò cố vấn. Tuy nhiên, công việc thường chỉ hợp ở mức vừa phải, bởi nếu phô trương quá nổi bật lại dễ kéo theo rắc rối. Giữ sự chừng mực và liêm chính sẽ giúp bạn bảo toàn thành quả dài lâu."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.THIEN_CO.CONG_VIEC.01", "TV.QUAN_LOC.THIEN_CO_THIEN_LUONG.CONG_VIEC.02", "TV.QUAN_LOC.THIEN_LUONG_THIEN_CO.CONG_VIEC.01"]
+    rule_ids: [11489, 18723, 20907, 18801, 20909, 20951]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hướng làm việc của bạn dễ xoay chuyển theo môi trường và không có nhiều lợi thế trên con đường công quyền. Đổi lại, bạn rất đa tài khi vừa giỏi tính toán chuyên môn vừa xử lý gọn gàng các việc điều hành. Nhờ làm việc có kế hoạch và tầm nhìn rõ ràng, bạn dễ tạo dựng uy tín lớn và vị thế cao trong nghề."
+  - id: "TV.QUAN_LOC.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    y_luan_ids: ["TV.QUAN_LOC.VO_CHINH_DIEU.CONG_VIEC.03", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.04", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.03", "TV.QUAN_LOC.THAM_LANG.CONG_VIEC.05", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.01", "TV.QUAN_LOC.LIEM_TRINH_THAM_LANG.CONG_VIEC.02"]
+    rule_ids: [11489, 12235, 19356, 18737, 18744, 20936, 9069, 9070]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con đường sự nghiệp của bạn thường biến chuyển theo môi trường và kém lợi thế nếu đi vào bộ máy công quyền. Vị thế công việc hay dừng ở mức bình thường hoặc thiên về vai trò cố vấn hỗ trợ hơn là đứng đầu. Bạn cần giữ chặt sự minh bạch và kiềm chế lòng tham để không vướng phải những rắc rối nghiêm trọng. Biết giữ chừng mực và tránh ham quyền lợi quá mức sẽ giúp công việc của bạn ổn định hơn."

@@ -1,0 +1,1922 @@
+# Thư viện câu bổ sung cung Tử Tức (WP6, Nam phái)
+muc_loi:
+  - id: "TV.TU_TUC.TUAN_HOAC_TRIET.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10317]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con đầu lòng của bạn thường rất khó nuôi ở giai đoạn nhỏ. Lớn lên, con dễ bất đồng tính nết và khó ở chung một nhà với bạn."
+      - "Khi chăm con đầu lòng, bạn dễ gặp nhiều vất vả hơn bình thường. Sau này, hai thế hệ cũng hay khắc khẩu nên thường sống riêng."
+  - id: "TV.TU_TUC.NHOM.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [25770]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn thường rất thông minh, lớn lên dễ gặt hái thành công và đạt vị thế sang quý."
+      - "Bạn có duyên sinh dưỡng những người con sáng dạ, sớm thành đạt và có cuộc sống cao quý, đáng nể."
+  - id: "TV.TU_TUC.NHOM.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [25771]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ phiền lòng vì con cái hiếu động quá mức, bướng bỉnh hoặc ham chơi khó bảo."
+      - "Chuyện nuôi dạy con dễ khiến bạn bận tâm khi con có tính nghịch ngợm, hay làm trái ý người lớn."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.14"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22640]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường vất vả trong việc chăm nuôi con nhỏ, dễ trải qua vài ba lần trắc trở mới yên ổn."
+      - "Đường con cái của bạn không thật suôn sẻ, chuyện sinh nuôi dễ gặp vài phen hụt hẫng hoặc hao tổn tâm sức."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14962]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn có phần chậm trễ, dễ rơi vào cảnh hiếm muộn hoặc có ít con."
+      - "Bạn thường phải chờ đợi lâu hơn người khác trong chuyện sinh nở, duyên con cái khá thưa."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.15"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22641]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc sinh và nuôi con của bạn dễ gặp nhiều trắc trở, khó mát tay và dễ nảy sinh hao hụt."
+      - "Bạn thường vất vả khi chăm con nhỏ, đường con cái dễ trải qua nhiều thử thách, mất mát trước khi ổn định."
+  - id: "TV.TU_TUC.GIOI.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [5905]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếu bạn là nữ, chuyện vợ chồng và con cái tác động rất mạnh đến cảm nhận hạnh phúc của bạn. Khi cả hai mảng này trục trặc, bạn dễ thấy đời sống nặng nề và thiếu trọn vẹn."
+      - "Với bạn là nữ, sự êm ấm trong hôn nhân và đường con cái giữ vai trò then chốt. Nếu cả hai phía đều kém thuận, niềm vui và sự bình yên trong đời dễ bị ảnh hưởng rõ rệt."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15680]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Quá trình sinh nở và nuôi con nhỏ của bạn dễ gặp nhiều gian nan, khó giữ được trọn vẹn ngay từ đầu."
+      - "Bạn dễ gặp trở ngại lớn khi chăm nuôi con cái, chuyện con nhỏ thường phải qua nhiều trắc trở mới yên."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [14960]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường đến muộn, số lượng con cũng ít hơn so với mong đợi ban đầu."
+      - "Bạn dễ gặp cảnh hiếm muộn, hành trình đón con về với gia đình thường chậm và cần nhiều kiên nhẫn."
+  - id: "TV.TU_TUC.TU_VI.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [19037]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên đông con, gia đình dễ đón tới khoảng năm con trai và đều là những người con tài giỏi, sáng giá."
+      - "Đường con cái của bạn rất thuận lợi, dễ sinh nhiều con trai và các con đều thành đạt, mang lại niềm tự hào lớn."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14963]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Duyên con cái của bạn khá mỏng, dễ gặp tình trạng chậm có con hoặc gia đình ít con."
+      - "Bạn thường khó sớm có tin vui về con cái, chuyện sinh nở nhìn chung thường hiếm muộn."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14959]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường muộn con, chuyện sinh nở thường không đến sớm và số con cũng khá ít."
+      - "Hành trình có con của bạn dễ chậm nhịp, gia đình thường ít con hoặc rơi vào diện hiếm muộn."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [17966]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá gian nan, đặc biệt là chuyện sinh nở thường tốn nhiều công sức và lo lắng."
+      - "Bạn dễ trải qua nhiều vất vả trong chuyện sinh con, hành trình đón con nhỏ không thật nhẹ nhàng."
+  - id: "TV.TU_TUC.HUU_BAT.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15632]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn rất có duyên sinh được người con giỏi giang, có tài năng và tương lai rộng mở."
+      - "Đường con cái của bạn khá sáng, dễ đón được người con nổi trội và đáng tự hào trong gia đình."
+  - id: "TV.TU_TUC.THAM_LANG.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15569, 15570]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có khoảng hai người con thành đạt và có tên tuổi riêng. Tuy nhiên, tính tình giữa bạn và các con lại dễ xung khắc, khó hợp ý."
+      - "Con cái của bạn dễ có hai người làm nên sự nghiệp vững vàng. Đổi lại, cách nghĩ hai thế hệ khác biệt nên hay nảy sinh va chạm trong nhà."
+  - id: "TV.TU_TUC.CU_MON.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15573, 15575]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn dù ban đầu hơi khó nuôi nhưng về sau thuận lợi, có thể đông tới năm con và sinh được quý tử."
+      - "Thời gian đầu việc chăm nuôi chưa thật nhẹ nhàng, song sau này dễ nuôi, nhà có tới năm con và có con tài giỏi nổi bật."
+  - id: "TV.TU_TUC.THAI_DUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [13736]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên sinh được người con tài giỏi, giữ vị trí lãnh đạo quan trọng và làm rạng danh gia đình."
+      - "Con cái của bạn rất dễ có người nắm quyền lớn, đạt thành tựu cao và mang lại tiếng thơm cho dòng họ."
+  - id: "TV.TU_TUC.DAO_HOA.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [13982]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con cái của bạn dễ ham vui, sống thiên về cảm xúc và hay sa đà vào chuyện tình cảm."
+      - "Khi con lớn lên, bạn cần nhắc nhở sớm để con giữ chừng mực, ranh giới rõ ràng trong chuyện yêu đương."
+  - id: "TV.TU_TUC.DE_VUONG.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15691]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn dễ có hai dòng con, các con có thể là anh chị em khác cha hoặc khác mẹ."
+      - "Đường con cái của bạn có khả năng xuất hiện con riêng hoặc anh chị em cùng cha khác mẹ, cùng mẹ khác cha."
+  - id: "TV.TU_TUC.HOA_TINH.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15664]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn chỉ ở mức bình thường và về sau bạn dễ có cảm giác cô đơn, ít người kề cận."
+      - "Chuyện con cái không thật nổi bật, bạn cũng dễ đối mặt với nỗi lẻ loi khi con ít ở gần bên."
+  - id: "TV.TU_TUC.DAU_QUAN.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3443, 5469, 6040, 11238, 22680]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường chậm có con và số lượng con cái trong nhà cũng khá ít ỏi."
+      - "Chuyện đón con của bạn dễ đến muộn hơn dự tính, gia đình nhìn chung khá thưa con."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15682]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá hiếm hoi, không dễ sinh đông con như nhiều gia đình khác."
+      - "Bạn có duyên con cái khá ít ỏi, chuyện sinh nở thường thưa thớt và không quá dồi dào."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.20"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22658]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có nét duyên đặc biệt trong chuyện sinh nở, dễ gặp lần sinh đôi trong đời."
+      - "Đường con cái của bạn có khả năng đón tin vui đặc biệt với một lần sinh đôi."
+  - id: "TV.TU_TUC.TA_PHU.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15629]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn rất có duyên sinh được người con xuất sắc, sau này thành đạt và làm rạng danh gia đình."
+      - "Con cái của bạn dễ có người nổi bật về tài năng, mang lại niềm tự hào lớn cho cả dòng họ."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.18"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22649]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn có thể chậm nhạy bén, tính tình hơi khờ khạo nên cần bạn kèm cặp kỹ lưỡng hơn."
+      - "Trong chuyện nuôi dạy, bạn dễ lo lắng khi con phản ứng chậm nhịp và kém lanh lợi so với bạn bè."
+  - id: "TV.TU_TUC.TUE_PHA.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [1771, 3451, 5345]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn thường bướng bỉnh, ngỗ nghịch và khó bảo. Lớn lên, con cũng dễ tiêu xài hoang phí, làm hao hụt tiền bạc gia đình."
+      - "Bạn dễ vất vả khi dạy dỗ vì con có cá tính ngang bướng, ít chịu nghe lời. Chuyện giữ gìn tài sản chung cũng dễ bị ảnh hưởng do con hay tiêu tán."
+  - id: "TV.TU_TUC.THAI.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14077]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có đường con cái khá thuận lợi, gia đình dễ đông con, chuyện sinh nở nhẹ nhàng và con cũng dễ nuôi."
+      - "Chuyện sinh và chăm con của bạn nhìn chung rất êm xuôi. Bạn dễ có nhiều con, sinh nở suôn sẻ và ít vất vả lúc nuôi nấng."
+  - id: "TV.TU_TUC.GAP_HOA.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22663]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn dễ đạt được cả vị thế lẫn sự khấm khá, mang lại nhiều niềm vui cho gia đình."
+      - "Bạn có duyên sinh được những người con thành đạt, lớn lên có tiếng nói và cuộc sống sung túc."
+  - id: "TV.TU_TUC.DAU_QUAN.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22681]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn vốn khá hiếm muộn, nhưng vẫn còn tia hy vọng đón được con nếu gặp nhiều điểm thuận."
+      - "Dù chuyện sinh nở của bạn có phần chậm trễ và ít con, vẫn có cơ hội đón tin vui khi hoàn cảnh nâng đỡ."
+  - id: "TV.TU_TUC.THIEN_HINH.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25589]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Về tuổi già, bạn dễ sống xa con cái nên việc chăm sóc, phụng dưỡng hằng ngày khó được trọn vẹn."
+      - "Khi lớn tuổi, bạn và các con thường ít ở gần nhau, con cái cũng khó có điều kiện kề cận phụng dưỡng."
+  - id: "TV.TU_TUC.TU_VI.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [19873]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên sinh được người con tài giỏi, sáng sủa và dễ tạo dựng được vị thế riêng."
+      - "Đường con cái của bạn khá tốt đẹp, dễ đón người con giỏi giang, mang lại nhiều tự hào cho gia đình."
+  - id: "TV.TU_TUC.THAI.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25363]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếu bạn là nữ, chuyện sinh nở dễ gặp khó khăn nên cần theo dõi sức khỏe và chuẩn bị thật kỹ."
+      - "Với bạn là nữ, giai đoạn sinh sản có thể vất vả hơn bình thường, bạn nên cẩn trọng và thăm khám đều đặn."
+  - id: "TV.TU_TUC.THAT_SAT.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25798]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Con cái của bạn dễ có tính ngang bướng, thiếu tiết chế và khó chịu theo khuôn phép gia đình."
+      - "Trong việc nuôi dạy, bạn cần rèn giũa sớm vì con thường bốc đồng, thiếu kỷ luật và dễ đi chệch hướng."
+  - id: "TV.TU_TUC.THAI.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14078]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường ít con, chuyện sinh nở có phần vất vả và giai đoạn nuôi con nhỏ cũng không thật dễ dàng."
+      - "Bạn dễ gặp trở ngại trong chuyện sinh con, số con khá ít và việc chăm bẵm lúc nhỏ tốn nhiều công sức."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [14964]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn dễ gặp cảnh hiếm muộn, hành trình đón con thường chậm hơn mong muốn."
+      - "Bạn thường có ít con và phải đợi khá lâu mới đón được tin vui về con cái."
+  - id: "TV.TU_TUC.LOC_TON.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15649]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có thể đón thêm một người con nữa so với dự tính ban đầu. Dù vậy, các con lại ít hợp tính với bạn và thường sớm ra ở riêng."
+      - "Đường con cái của bạn có cơ hội tăng thêm một thành viên. Tuy nhiên, tình cảm giữa hai thế hệ chưa thật hòa hợp nên con thường tách ra sống riêng khá sớm."
+  - id: "TV.TU_TUC.BENH.SUC_KHOE.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Sức khỏe sinh sản và thai kỳ của bạn khá nhạy cảm, dễ gặp trục trặc nếu không giữ gìn cẩn thận."
+      - "Trong giai đoạn mang thai và sinh nở, bạn cần đặc biệt chăm lo sức khỏe vì rất dễ gặp biến động bất ngờ."
+  - id: "TV.TU_TUC.LOC_TON.GIA_DINH.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22694]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn cực kỳ hiếm hoi, chuyện sinh nở nhìn chung rất chậm và ít con."
+      - "Bạn dễ rơi vào tình trạng rất hiếm con, duyên đón con nhỏ về với gia đình khá thưa thớt."
+  - id: "TV.TU_TUC.KINH_DUONG.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [24675]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường rất khó nuôi con ở giai đoạn đầu đời, sức khỏe của con lúc nhỏ dễ yếu và hay khiến bạn lo lắng."
+      - "Chuyện chăm nuôi con nhỏ của bạn có nhiều thử thách, giai đoạn đầu đời của con đòi hỏi sự theo dõi sát sao."
+  - id: "TV.TU_TUC.THIEN_KHONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3748]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường muộn màng, dễ chậm có con hoặc số lượng con khá ít."
+      - "Bạn thường đón con trễ hơn nhiều người, chuyện con cái nhìn chung rơi vào cảnh hiếm muộn."
+  - id: "TV.TU_TUC.GAP_HOA.CON_CAI.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [10296]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn thường sáng dạ, tiếp thu nhanh và có nền tảng học hành khá thuận lợi."
+      - "Về đường học vấn, bạn dễ có những người con thông minh, ham học và biết tự giác rèn luyện."
+  - id: "TV.TU_TUC.LAM_QUAN.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10304]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn khá đủ đầy, thường đông vui với khoảng ba đến bốn người con."
+      - "Gia đình bạn có duyên đông con, số lượng thường rơi vào khoảng ba hoặc bốn bé."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.17"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22648]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi nuôi dạy con, bạn dễ gặp trường hợp con phản ứng chậm hoặc kém nhanh nhạy hơn bạn bè cùng lứa."
+      - "Con cái của bạn thường chậm nắm bắt, dễ ngơ ngác nên cần gia đình kiên nhẫn chỉ bảo nhiều hơn."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.13"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15695]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn rất có duyên với thi cử, dễ đạt thành tích nổi bật và đứng đầu trong lớp."
+      - "Trên đường học hành, con bạn thường học giỏi, thi cử thuận lợi và có khả năng đỗ đạt cao."
+  - id: "TV.TU_TUC.BENH.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22651]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giai đoạn mang thai và sinh nở của bạn dễ gặp bất ổn về sức khỏe, việc giữ thai cần đặc biệt cẩn trọng."
+      - "Khi chuẩn bị có con, bạn cần theo dõi thai kỳ sát sao để phòng tránh rủi ro sức khỏe lúc sinh nở."
+  - id: "TV.TU_TUC.TAM_THAI.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25224]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn sau này dễ trưởng thành vững vàng, có năng lực giỏi giang và tạo dựng được tên tuổi."
+      - "Về lâu dài, bạn có thể tự hào vì con cái tháo vát, có tài và đạt được thành tựu rõ rệt."
+  - id: "TV.TU_TUC.GAP_HOA.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [10295]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn thường trưởng thành sớm, nhanh chóng có vị trí ổn định và sự nghiệp sáng sủa."
+      - "Ngay từ khi còn trẻ, con bạn đã thường tiến nhanh, sớm đạt được vị thế vững vàng."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.19"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22650]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con bạn có thể hơi chậm chạp trong tiếp thu và ứng xử, dễ khiến bạn phải lo lắng nhiều khi nuôi dạy."
+      - "Trong việc chăm lo cho con, bạn dễ gặp trường hợp con kém linh hoạt, cần được hướng dẫn tỉ mỉ từng chút."
+  - id: "TV.TU_TUC.TRANG_SINH.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [1841, 3872, 15688]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường sinh nở của bạn nhìn chung khá suôn sẻ, gia đình dễ đông con nhiều cháu và ấm cúng."
+      - "Bạn có duyên con cái dồi dào, việc sinh con thuận lợi và sau này dễ sum vầy đông đủ."
+  - id: "TV.TU_TUC.DUONG.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [5425, 14096]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn dễ có duyên nhận con nuôi, làm cha mẹ đỡ đầu hoặc chăm sóc con riêng trong nhà."
+      - "Bạn thường gắn bó với con nuôi, con riêng của bạn đời hoặc có giai đoạn gửi con nhờ người khác trông giúp."
+  - id: "TV.TU_TUC.DIA_KIEP.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10286]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc nuôi con nhỏ của bạn khá vất vả, dễ rơi vào cảnh sinh nhiều nhưng nuôi dưỡng gian nan. Khi lớn lên, con cái cũng khó dư dả và hay bất hòa với bạn."
+      - "Bạn dễ vất vả trong chuyện sinh và giữ con, quá trình chăm bẵm đòi hỏi nhiều công sức. Về sau, cuộc sống của con ít khá giả và hai bên dễ nảy sinh xung đột."
+  - id: "TV.TU_TUC.VAN_KHUC.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10291]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên thêm khoảng ba người con, trong đó dễ có người con nổi bật và rất đáng tự hào. Các con đều thông minh, học nhanh và sớm tạo dựng vị thế tốt."
+      - "Đường con cái của bạn thêm phần đông vui với khoảng ba bé sáng dạ và dễ thành công sớm. Sau này con cái đều nhanh nhẹn, giỏi giang và sớm có tên tuổi."
+  - id: "TV.TU_TUC.GIO.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [10203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếu bạn sinh vào ban ngày, đường con cái dễ gặp tình trạng hiếm muộn và việc nuôi con nhỏ cũng khá vất vả."
+      - "Với người sinh ban ngày như bạn, chuyện có con thường đến chậm hơn mong đợi và cần chăm sóc rất kỹ khi nuôi dưỡng."
+  - id: "TV.TU_TUC.TRANG_SINH.CON_CAI.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [10301]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù nền tảng vốn có duyên rất đông con, số lượng con cái thực tế của bạn thường giảm xuống còn khoảng bốn người."
+      - "Chuyện sinh nở của bạn có phần thu hẹp lại so với ban đầu, thường dừng ở mức khoảng bốn người con."
+  - id: "TV.TU_TUC.THAT_SAT_TU_VI.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15612]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quá trình nuôi con của bạn tuy nhiều vất vả nhưng vẫn có thể nuôi được khoảng ba con khôn lớn. Điểm cần lưu ý là con cái khá cứng đầu và hay làm trái ý bạn."
+      - "Bạn phải tốn nhiều công sức chăm bẵm mới có được ba người con trưởng thành vững vàng. Tuy vậy, khi lớn lên con bạn thường có chính kiến mạnh và dễ cãi lại cha mẹ."
+  - id: "TV.TU_TUC.VAN_KHUC.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15645]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ sinh được người con nổi bật, lớn lên vừa sáng dạ vừa có niềm yêu thích với sách vở, văn chương. Đường sự nghiệp của con cũng thường thuận lợi và sớm thành công."
+      - "Con cái của bạn thường thông minh, ham đọc và có năng khiếu về chữ nghĩa, văn học. Khi trưởng thành, các con dễ tạo được vị thế tốt và sớm có tên tuổi."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15683]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường khá hiếm hoi, thường ít con hoặc đến muộn hơn so với nhiều người."
+      - "Chuyện sinh nở của bạn không quá đông đúc, số lượng con cái thường ít và thưa."
+  - id: "TV.TU_TUC.TU_VI.GIA_DINH.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [21356]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn dễ có nhiều con trai, sau này các con đều giỏi giang và có vị thế đáng nể."
+      - "Bạn có duyên sinh nhiều bé trai, lớn lên con cái thường thành đạt và mang lại niềm tự hào cho gia đình."
+  - id: "TV.TU_TUC.THAI.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22673]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn dễ phát sinh tình huống có con riêng hoặc con từ mối quan hệ ngoài hôn nhân chính thức."
+      - "Trong gia đình bạn có thể xuất hiện chuyện con khác dòng hoặc có thêm con ngoài cuộc hôn nhân hiện tại."
+  - id: "TV.TU_TUC.THAI.GIA_DINH.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25357]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp trở ngại khi có con tự nhiên, nhiều khi phải kiên trì tìm cách hỗ trợ hoặc nhận con nuôi."
+      - "Chuyện sinh con tự nhiên của bạn thường không dễ dàng, đôi lúc cần nhờ đến việc cầu tự hay xin con nuôi mới trọn vẹn."
+  - id: "TV.TU_TUC.LINH_TINH.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [775]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp tình trạng hiếm muộn trong chuyện sinh nở, còn khi có con thì bé thường yếu sức và khó nuôi."
+      - "Đường con cái của bạn thường đến chậm, con sinh ra thể trạng dễ yếu nên cần bạn chăm sóc rất cẩn thận."
+  - id: "TV.TU_TUC.LINH_TINH.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3672]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng con cái của bạn thường ít và dễ đến muộn, việc nuôi dưỡng cũng nhiều trắc trở. Đôi khi con có nét ngoại hình đặc biệt, khác xuất thân hoặc có hoàn cảnh gia đình riêng."
+      - "Bạn dễ hiếm con hoặc có con khá muộn, thậm chí đến tuổi trung niên trở đi mới đón tin vui. Quá trình chăm lo cho con cũng vất vả hơn, có thể gặp trường hợp con riêng hoặc thể trạng kém."
+  - id: "TV.TU_TUC.THIEN_HU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3433]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường sinh nở của bạn dễ gặp nhiều trắc trở, việc giữ thai kỳ và nuôi con nhỏ đòi hỏi sự cẩn trọng cao. Gia đình thường khó nuôi trọn vẹn nếu sinh nhiều lần."
+      - "Bạn dễ vất vả trong giai đoạn mang thai và sinh con, dễ gặp tình cảnh sinh nhiều nhưng nuôi được ít. Chăm sóc sức khỏe thai kỳ kỹ lưỡng là điều bạn cần đặc biệt chú ý."
+  - id: "TV.TU_TUC.DIA_KHONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3568]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ ít con, khó nuôi hoặc phải sống xa cách con cái trong thời gian dài. Nếu không uốn nắn kỹ, con cái dễ ham chơi, làm hao hụt tài sản và khiến gia đình bạn thêm lo âu."
+      - "Chuyện con cái của bạn dễ thưa vắng, việc giữ con vất vả và hai bên ít có điều kiện ở gần nhau. Sau này bạn khó nhờ cậy con, thậm chí dễ phải đứng ra gánh vác chuyện tiền bạc do con gây ra."
+  - id: "TV.TU_TUC.DIA_KIEP.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3604]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn có phần hiếm muộn, khó nuôi dưỡng và thường không sống gần nhau. Khi lớn lên, con ít đỡ đần được bạn mà còn dễ làm tiêu tán tài sản gia đình."
+      - "Bạn dễ rơi vào cảnh ít con hoặc sống xa con, quá trình sinh nuôi cũng nhiều phần gian nan. Về sau, con cái khó là chỗ dựa mà còn dễ mang lại rắc rối và hao tốn cho bạn."
+  - id: "TV.TU_TUC.THIEN_KHOI.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [10292]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên sinh được người con giỏi giang, sáng dạ và rất đáng để gia đình tự hào."
+      - "Trong số con cái của bạn dễ có một người nổi bật, trưởng thành vững vàng và có tương lai sáng."
+  - id: "TV.TU_TUC.GAP_HOA.CON_CAI.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [10297]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có con khá muộn, quá trình nuôi dưỡng lúc nhỏ cũng nhiều phần vất vả. Khi lớn lên, con cái và bạn hay bất đồng quan điểm và khó tìm được tiếng nói chung."
+      - "Chuyện con cái của bạn dễ đến chậm và tốn nhiều công sức chăm bẵm. Giữa bạn với con thường có sự khác biệt tính cách nên dễ nảy sinh va chạm trong nhà."
+  - id: "TV.TU_TUC.QUAN_DOI.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10303]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường khá đông vui với số lượng khoảng ba đến bốn người con."
+      - "Bạn thường sinh được khoảng ba hoặc bốn bé, không khí nhà cửa thêm phần rộn ràng."
+  - id: "TV.TU_TUC.DAO_HOA.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10316]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi trưởng thành, con cái của bạn thường sống thiên về cảm xúc, đa tình và dễ vướng chuyện tình cảm phức tạp."
+      - "Con bạn cần được định hướng sớm về ranh giới rõ ràng để tránh sa đà vào nhiều mối quan hệ rối ren."
+  - id: "TV.TU_TUC.DIA_KHONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [10330]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn có phần hiếm muộn, con sinh ra đôi khi chậm nhạy bén hơn các bạn cùng trang lứa."
+      - "Bạn dễ gặp tình trạng ít con, đồng thời cần kiên nhẫn hơn vì con thường chậm phản ứng và tiếp thu."
+  - id: "TV.TU_TUC.DIA_KIEP.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [10331]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường ít con hơn mức trung bình, và con cái dễ có nét chậm chạp trong nhận thức lẫn ứng xử."
+      - "Chuyện có con của bạn khá thưa vắng, việc dạy dỗ cũng cần nhiều kiên trì do con hay ngơ ngác và chậm hiểu."
+  - id: "TV.TU_TUC.CHIEU.GIA_DINH.16"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22647]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn dễ có biểu hiện kém lanh lợi, chậm nắm bắt tình huống nên cần gia đình theo sát hơn."
+      - "Bạn có thể phải dành nhiều tâm sức dạy dỗ vì con thường phản ứng chậm và chưa thật sự nhanh ý."
+  - id: "TV.TU_TUC.CO_THAN.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22671]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Hành trình sinh nở và có con của bạn thường trải qua nhiều gian nan, vất vả hơn so với người khác."
+      - "Bạn dễ gặp không ít trắc trở và nhọc nhằn trong quá trình mang thai, sinh con cũng như nuôi nấng giai đoạn đầu."
+  - id: "TV.TU_TUC.THIEN_KHOI.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [24969]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ sinh được người con sáng dạ, thông minh và đạt kết quả cao trên con đường học hành, thi cử."
+      - "Con cái của bạn có nền tảng trí tuệ tốt, ham học hỏi và rất có khả năng đỗ đạt, thành tài sau này."
+  - id: "TV.TU_TUC.THAI_DUONG.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [10202]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nếu bạn sinh vào ban ngày, chuyện con cái dễ đáng lo về mặt hiếm muộn và việc chăm nuôi lúc nhỏ khá khó khăn."
+      - "Với người sinh ban ngày như bạn, đường con cái thường chậm muộn và sức khỏe của con khi nhỏ cần chăm sóc rất kỹ."
+  - id: "TV.TU_TUC.LINH_TINH.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [15665]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Về đường con cái, bạn dễ có cảm giác cô đơn và ít có sự quây quần, gắn bó của con ở bên cạnh."
+      - "Bạn thường phải tự xoay xở một mình nhiều hơn, dễ thấy trống trải vì thiếu hơi ấm con cái gần gũi."
+  - id: "TV.TU_TUC.DE_VUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [15689, 22656]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn rất thuận lợi, gia đình thường đông con và có không khí sinh hoạt rộn ràng."
+      - "Bạn có duyên đông con cái, nhà cửa về sau dễ đủ đầy và luôn có tiếng cười trẻ nhỏ."
+  - id: "TV.TU_TUC.DIA_KHONG.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10285]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện sinh nuôi con của bạn dễ gặp cảnh sinh nhiều nhưng khó giữ, việc chăm bẵm khá chật vật. Khi lớn lên, con ít khá giả và hay xảy ra bất hòa với bạn."
+      - "Bạn thường phải vất vả nhiều trong giai đoạn nuôi con nhỏ vì bé khó nuôi. Về sau, điều kiện kinh tế của con không dư dả và tình cảm với cha mẹ dễ căng thẳng."
+  - id: "TV.TU_TUC.VAN_KHUC.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [15646]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng con cái của bạn thường dừng ở mức gọn gàng, phổ biến nhất là khoảng hai người con."
+      - "Gia đình bạn thường ít con, vừa đủ ấm cúng với khoảng hai bé."
+  - id: "TV.TU_TUC.THIEN_KHOC.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3409]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc nuôi nấng con nhỏ của bạn khá vất vả, dễ rơi vào cảnh sinh nhiều nhưng nuôi dưỡng được ít."
+      - "Bạn thường tốn nhiều công sức khi chăm con lúc nhỏ, đường sinh nở dễ có sự hao hụt nên khó nuôi đủ đông."
+  - id: "TV.TU_TUC.HOA_TINH.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3641]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường ít người, dễ đến muộn và khá vất vả trong lúc nuôi dưỡng. Đôi khi trong nhà có con mang nét khác biệt, con ngoài hôn nhân hoặc thể trạng yếu."
+      - "Bạn dễ gặp cảnh hiếm muộn, chậm có con và số con cái cũng không nhiều. Con sinh ra có thể mang dáng vẻ lạ, là con ngoài giá thú hoặc sức khỏe kém nên khó nuôi."
+  - id: "TV.TU_TUC.PHI_LIEM.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [6537]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn mang nét đơn lẻ nên thường ít con hoặc hiếm muộn."
+      - "Bạn không thường đông con, đường con cái thường thưa vắng và ít người."
+  - id: "TV.TU_TUC.PHI_LIEM.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [25294]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường chậm có con và dễ rơi vào cảnh hiếm muộn hơn người khác."
+      - "Đường con cái của bạn có phần thưa thớt, khó sớm có tin vui như mong đợi."
+  - id: "TV.TU_TUC.LOC_TON.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [10294]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số con của bạn thường giảm đi đáng kể, có con muộn một chút lại thuận hơn sinh sớm. Lớn lên, con cái dễ bất hòa và thường sống xa bạn."
+      - "Bạn dễ ít con hơn dự tính, nên sinh con muộn sẽ êm xuôi hơn lúc còn trẻ. Quan hệ giữa bạn với con cái cũng hay lệch ý và ít được ở gần nhau."
+  - id: "TV.TU_TUC.LOC_TON.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [15648]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn có nhiều bất lợi và dễ rơi vào cảnh đơn chiếc. Ngay cả khi lập thêm gia đình khác, bạn cũng thường chỉ có duyên với một người con nuôi."
+      - "Bạn khá kém duyên về đường con cái nên dễ thiếu vắng tiếng con trẻ trong nhà. Dù có thêm mối quan hệ khác, phần lớn bạn vẫn chỉ nuôi một người con không cùng huyết thống."
+  - id: "TV.TU_TUC.QUA_TU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22672]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện sinh nở con cái của bạn thường gặp nhiều vất vả và trắc trở."
+      - "Bạn dễ phải trải qua không ít khó khăn, nhọc nhằn trong quá trình đón con chào đời."
+  - id: "TV.TU_TUC.DA_LA.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10284]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ rơi vào cảnh sinh nhiều nhưng khó nuôi trọn vẹn hết các con. Lớn lên, kinh tế của con cái thường không dư dả và hay xảy ra bất hòa với bạn."
+      - "Chuyện nuôi dạy con cái của bạn khá nhọc nhằn, số con nuôi trưởng thành thường ít hơn số lần sinh. Về sau, con cái cũng khó khá giả và dễ khắc khẩu với cha mẹ."
+  - id: "TV.TU_TUC.KINH_DUONG.CON_CAI.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10287]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn rất hiếm muộn nên dễ phải sống cảnh đơn lẻ về sau. Nếu có một người con, bé cũng dễ yếu sức khỏe hoặc tính tình ngang bướng, khó dạy bảo."
+      - "Bạn rất dễ thiếu vắng con nối dõi và thường cảm thấy cô đơn trong chuyện gia đình. Trường hợp có một con, bạn lại hay lo lắng vì con hay đau ốm hoặc thiếu nền nếp."
+  - id: "TV.TU_TUC.HOA_TINH.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10288]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có con khá muộn nhưng bù lại con cái sau này có cuộc sống khá giả. Trong chuyện gia đình, bạn cũng dễ có thêm con ngoài cuộc hôn nhân chính."
+      - "Chuyện con cái của bạn đến chậm hơn người khác, song các con lớn lên đều vững vàng về kinh tế. Ngoài ra, bạn thường có duyên sinh con với người vợ hoặc mối quan hệ thứ hai."
+  - id: "TV.TU_TUC.LINH_TINH.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10289]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn đến khá muộn nhưng các con sau này làm ăn khá giả, dù dễ có thêm con riêng bên ngoài."
+      - "Bạn thường đón con muộn và con cái có cuộc sống khá giả, song gia đình có thể phát sinh con riêng ngoài hôn nhân."
+  - id: "TV.TU_TUC.VAN_XUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3128]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Kinh tế của con cái bạn có thể rất khá giả khi hoàn cảnh chung thuận lợi. Ngược lại, lúc gặp vận kém dễ hao hụt tiền bạc nhưng vẫn có người đứng ra giúp đỡ."
+      - "Con cái của bạn dễ tích lũy được tài sản tốt khi gặp nhiều yếu tố thuận hòa. Trường hợp gặp nhiều cản trở gây tốn kém, các con vẫn thường gặp người hỗ trợ lúc khó khăn."
+  - id: "TV.TU_TUC.VAN_KHUC.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3149]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn thường thông minh, học hành giỏi giang và dễ thi cử đỗ đạt cao. Gia đình bạn cũng thường đông con, thêm người thêm vui."
+      - "Bạn có duyên sinh thêm con và dễ có gia đình đông đúc con cái. Các con của bạn cũng sáng dạ, ham học và đạt nhiều kết quả tốt trên con đường học vấn."
+  - id: "TV.TU_TUC.QUAN_PHU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3728]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số lượng con cái trong nhà bạn thường ít đi hơn so với mong muốn. Tính tình của các con cũng dễ trái ngược, khó hòa hợp hoàn toàn với bạn."
+      - "Bạn thường không có nhiều con và dễ thấy khoảng cách về tính cách giữa hai thế hệ. Cha mẹ và con cái hay có quan điểm khác biệt nên khó gần gũi."
+  - id: "TV.TU_TUC.TUYET.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3952]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Số con cái của bạn thường bị giảm bớt và việc chăm nuôi cũng nhiều lo toan. Con sinh ra dễ yếu sức khỏe, khó nuôi từ nhỏ hoặc sống khá khép kín."
+      - "Bạn dễ ít con hơn dự tính, sức khỏe của con cái cũng hay trục trặc cần chăm sóc kỹ. Có người con dễ gặp trắc trở lúc nhỏ hoặc tính tình đơn độc."
+  - id: "TV.TU_TUC.DUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3973]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có duyên nhận con nuôi, làm cha mẹ đỡ đầu hoặc gửi con nhờ người thân chăm giúp. Đôi khi trong nhà bạn cũng có việc nuôi dưỡng con riêng của vợ hoặc chồng."
+      - "Chuyện nuôi dạy con cái của bạn khá đặc biệt, dễ gắn với con nuôi hoặc con đỡ đầu. Bạn cũng có thể gửi con nhờ người khác nuôi hộ hay chăm lo cho con riêng của bạn đời."
+  - id: "TV.TU_TUC.TUYET.SUC_KHOE.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "suc_khoe"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10308]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong số các con của bạn dễ có một người gặp vấn đề nặng về thị lực."
+      - "Một trong các con của bạn có thể gặp trở ngại đáng kể ở đôi mắt và thị lực."
+  - id: "TV.TU_TUC.THAI.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10309]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có duyên sinh hai con gái, nhưng việc chăm nuôi khá vất vả và dễ chỉ nuôi trọn một bé."
+      - "Trong chuyện con cái, bạn dễ sinh hai bé gái nhưng sau cùng chỉ giữ và nuôi lớn được một người."
+  - id: "TV.TU_TUC.DUONG.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10310]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường trải qua ba lần sinh nở nhưng chỉ nuôi được hai con, đồng thời dễ có thêm con nuôi."
+      - "Chuyện con cái của bạn dễ có ba lần sinh và nuôi trưởng thành được hai người. Ngoài con ruột, bạn cũng thường có duyên nhận nuôi thêm con."
+  - id: "TV.TU_TUC.THIEN_HINH.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10315]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn thường đến muộn hơn so với bạn bè cùng trang lứa."
+      - "Bạn thường lập kế hoạch hoặc đón con chào đời khá muộn trong đời."
+  - id: "TV.TU_TUC.TUYET.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [12610]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn gặp khá nhiều bất lợi, dễ chậm trễ hoặc khó được trọn vẹn như ý."
+      - "Bạn dễ gặp trở ngại trên đường con cái nên chuyện sinh nở và nuôi con thường kém thuận lợi."
+  - id: "TV.TU_TUC.THIEN_HINH.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [25293]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn dễ gặp cảnh hiếm muộn, khó sớm có tin vui."
+      - "Bạn thường chờ đợi khá lâu mới có con và số lượng con cái cũng không nhiều."
+  - id: "TV.TU_TUC.GIAP.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [22657]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên khá đặc biệt trong chuyện sinh nở và dễ có một lần sinh đôi."
+      - "Đường con cái của bạn dễ xuất hiện một lần đón cặp song sinh cùng lúc."
+  - id: "TV.TU_TUC.VU_KHUC_VAN_KHUC.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [13208, 21649, 22676]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn sinh ra thường có ngoại hình rất sáng sủa, xinh đẹp nổi bật hơn người."
+      - "Bạn có duyên sinh được những người con khôi ngô, diện mạo ưa nhìn và dễ thu hút ánh nhìn."
+  - id: "TV.TU_TUC.CU_MON_LOC_TON.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [12944, 23869]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường con cái của bạn rất mỏng duyên, dễ không có con nối dõi khi về già."
+      - "Bạn thường gặp nhiều cản trở lớn trong chuyện sinh con nên tuổi già dễ thiếu vắng con cháu bên cạnh."
+  - id: "TV.TU_TUC.KINH_DUONG.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10283]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc nuôi con của bạn khá vất vả, dễ rơi vào cảnh sinh nhiều nhưng nuôi được ít. Sau này, kinh tế của các con cũng không dư dả và hay bất hòa với cha mẹ."
+      - "Bạn thường gặp nhiều khó khăn khi chăm nuôi con nhỏ nên số con lớn lên ít hơn số lần sinh. Về sau, con cái cũng khó giàu có và dễ lệch tiếng nói với bạn."
+  - id: "TV.TU_TUC.VAN_XUONG.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10290]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên thêm khoảng ba người con, trong đó có người con rất giỏi giang và đáng tự hào. Các con của bạn đều thông minh và sớm đạt được vị thế vững vàng."
+      - "Gia đình bạn dễ đón thêm ba người con sáng dạ, có năng lực nổi trội. Khi trưởng thành, con cái của bạn thường sớm thành công và tạo dựng được tên tuổi riêng."
+  - id: "TV.TU_TUC.TA_PHU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [15628]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong chuyện con cái, bạn thường có duyên sinh được ba người con trai và một người con gái."
+      - "Gia đình bạn thường đông vui với khoảng bốn người con, gồm ba trai và một gái."
+  - id: "TV.TU_TUC.HUU_BAT.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [15631]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có duyên sinh được khoảng ba người con trong gia đình."
+      - "Chuyện con cái của bạn thường dừng ở con số ba người con."
+  - id: "TV.TU_TUC.THAI_TA_PHU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "trung_tinh"
+    rule_ids: [25360]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Với người nam, đời sống gia đình dễ phát sinh việc có con từ chuyện tình cảm phức tạp ngoài hôn nhân."
+      - "Nếu bạn là nam giới, khả năng có thêm con riêng ngoài cuộc hôn nhân chính thức khá dễ xảy ra."
+  - id: "TV.TU_TUC.TRANG_SINH.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [22655]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên đông con nên không khí gia đình thường rộn ràng, nhiều thành viên."
+      - "Chuyện con cái của bạn rất thuận lợi về số lượng, dễ sinh được nhiều con."
+  - id: "TV.TU_TUC.THIEN_MA.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3269]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn sau này rất tháo vát, tài giỏi và có năng lực tự lập tốt. Tuy nhiên, vì hay đi xa làm ăn nên các con thường không ở gần bạn."
+      - "Bạn dễ có những người con nhanh nhẹn, giỏi giang và làm được việc lớn. Đổi lại, cuộc sống của con cái gắn với việc di chuyển nhiều nên ít có dịp sống sát bên cha mẹ."
+  - id: "TV.TU_TUC.KINH_DUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3501]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi hoàn cảnh chung ổn định, bạn vẫn dễ gặp cảnh sinh nhiều nhưng nuôi được ít. Một khả năng khác là con cái khi trưởng thành thường lập nghiệp ở xa bạn."
+      - "Dù không vướng nhiều trở ngại lớn, chuyện con cái của bạn vẫn khó nuôi trọn vẹn hết các lần sinh. Nếu nuôi thuận lợi, con cái lớn lên cũng hay sống xa cha mẹ."
+  - id: "TV.TU_TUC.THIEN_DIEU.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3764]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc sinh nở và nuôi dạy con cái của bạn thường gặp nhiều khó khăn, trắc trở. Trong nhà dễ có con riêng của vợ hoặc chồng, và con cái cũng hay ham chơi."
+      - "Bạn dễ vất vả lúc sinh con hoặc chăm con nhỏ, gia đình cũng có thể có con riêng từ một phía. Khi lớn lên, con cái của bạn thường có tính thích vui chơi, bay nhảy."
+  - id: "TV.TU_TUC.THIEN_DIEU.GIA_DINH.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [5274]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con cái của bạn dễ có tính ham chơi, phóng khoáng quá mức trong các mối quan hệ."
+      - "Bạn thường phải lo lắng vì con cái thích hưởng thụ, dễ sa đà vào chuyện vui chơi thiếu chừng mực."
+  - id: "TV.TU_TUC.THIEN_DIEU.GIA_DINH.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "trung_tinh"
+    rule_ids: [25778]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Con gái của bạn dễ có tính cách quá phóng khoáng, chuộng cảm xúc và thiếu chừng mực trong tình cảm."
+      - "Nếu gia đình có con gái, tính cách của bé dễ thiên về sự bay nhảy và thiếu tiết chế trong tình cảm."
+  - id: "TV.TU_TUC.MOC_DUC.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3878]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn thường khá thưa vắng, dễ rơi vào cảnh ít con hoặc có con muộn."
+      - "Bạn dễ gặp tình trạng hiếm muộn nên thường đón con chào đời muộn hơn dự tính."
+  - id: "TV.TU_TUC.MO.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [3933]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường sinh nở của bạn không thật sự thuận lợi, dễ gặp cảnh sinh khó hoặc nhiều trắc trở."
+      - "Quá trình sinh con của bạn thường kém thuận lợi, dễ gặp nhiều vướng mắc và khó sinh hơn bình thường."
+  - id: "TV.TU_TUC.TRANG_SINH.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [5319]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Gia đình bạn thường có duyên đông con, cuộc sống có thêm nhiều niềm vui từ thế hệ sau."
+      - "Bạn dễ có nhiều con cái nên không khí trong nhà luôn ấm áp và đông đủ người."
+  - id: "TV.TU_TUC.TRANG_SINH.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10300]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện con cái của bạn rất đông đúc, theo quan niệm cũ có thể lên tới tám người con."
+      - "Bạn có duyên sinh nở rất đông đúc, số lượng con cái có thể lên đến khoảng tám người."
+  - id: "TV.TU_TUC.MOC_DUC.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    rule_ids: [10302]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có duyên sinh nở nhiều lần, khoảng bảy lần sinh nhưng nuôi trưởng thành được sáu người con."
+      - "Chuyện con cái của bạn rất đông, dễ trải qua bảy lần sinh và nuôi lớn được sáu con."

@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Nô Bộc (WP6, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.NO_BOC.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong quan hệ bạn bè và người làm chung, bạn dễ gặp cảnh người dưới hoặc cộng sự hay oán trách ngầm. Sự bất mãn tích tụ lâu ngày có thể khiến một số người quay lưng hoặc không giữ trọn chữ tín với bạn. Công việc cần người phụ giúp vì thế cũng khó ổn định, người đến rồi đi khá thường xuyên. Bạn nên trao đổi rạch ròi quyền lợi và trách nhiệm ngay từ đầu để giảm bớt hiểu nhầm."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.03", "TV.NO_BOC.THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH_THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [18640, 18652, 18712]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có khá nhiều bạn bè, đồng nghiệp và người hỗ trợ sẵn sàng đứng ra gánh vác công việc chung. Những người làm cùng bạn phần lớn đều tháo vát, xử lý việc gọn gàng và mang lại kết quả rõ ràng. Nhờ sự chung sức ấy, công việc và vị thế của bạn ngày càng vững vàng, thuận đà đi lên. Càng về giai đoạn lớn tuổi, bạn càng dễ gặp được người đồng hành tận tâm và đáng tin cậy."
+  - id: "TV.NO_BOC.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.04", "TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.PHA_QUAN.BAN_BE.02"]
+    rule_ids: [18658, 22344, 5754, 19913, 23335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn không thiếu những cộng sự hoặc người dưới quyền làm việc quyết đoán, tháo vát và đem lại lợi ích rõ rệt. Tuy vậy, cách làm việc thẳng tay đôi lúc lại khiến người xung quanh dễ nảy sinh lòng oán trách. Nếu mâu thuẫn kéo dài mà không được tháo gỡ, một vài người từng hợp tác có thể quay lưng bất ngờ. Giữ cách ứng xử công bằng và mềm mỏng hơn sẽ giúp bạn giữ được người làm được việc."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.03"]
+    rule_ids: [18632, 22384]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ với người hỗ trợ hoặc cộng sự của bạn thường thiếu sự gắn bó lâu dài, lúc ở bên nhưng lúc lại rời đi. Dù ban đầu hợp tác khá thuận, sự đồng hành này khó giữ được ổn định qua nhiều giai đoạn. Khi giao việc quan trọng, bạn nên chuẩn bị sẵn phương án dự phòng để tránh bị động lúc nhân sự thay đổi."
+  - id: "TV.NO_BOC.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAM_LANG.BAN_BE.02"]
+    rule_ids: [18649]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường khó tìm được người hỗ trợ đắc lực hay cộng sự gắn bó để san sẻ bớt gánh nặng hằng ngày. Phần lớn việc lớn nhỏ trong công việc lẫn đời sống đều cần chính tay bạn tự đứng ra lo liệu. Do ít chỗ dựa từ người xung quanh, bạn nên sắp xếp công việc gọn gàng và vừa sức để khỏi quá tải."
+  - id: "TV.NO_BOC.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03"]
+    rule_ids: [18656, 22335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có thể gặp những cộng sự hoặc người dưới quyền rất bản lĩnh, tận tâm và giúp công việc tiến triển rõ rệt. Đổi lại, nếu quy mô người làm quanh bạn quá đông, việc quản lý lỏng lẻo dễ mở đường cho chuyện thất thoát tài sản. Một số người cá tính mạnh còn thường coi nhẹ nguyên tắc, thậm chí lấn lướt hoặc trục lợi sau lưng bạn. Chọn lọc người tin cậy và kiểm soát chặt chuyện tiền bạc là điều rất cần thiết."
+  - id: "TV.NO_BOC.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.02", "TV.NO_BOC.THIEN_CO_CU_MON.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THAI_AM_THIEN_CO.BAN_BE.01"]
+    rule_ids: [4359, 18694, 22294, 18695, 18697, 22328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong quan hệ bạn bè và cộng sự, bạn có thể gặp những người tốt bụng, tận tụy và hết lòng giúp đỡ. Tuy vậy, quanh bạn cũng dễ có người ham chơi, thiếu chăm chỉ hoặc không thật lòng gắn bó lâu dài. Giai đoạn đầu việc tìm người đồng hành đắc lực hơi khó, phải về sau mới gặp được người đáng tin cậy."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_THAI_AM.BAN_BE.01", "TV.NO_BOC.THAI_AM.BAN_BE.03"]
+    rule_ids: [18636, 22313, 18707, 22314, 18646]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên gặp được những người bạn, đồng nghiệp và người hỗ trợ rất hợp ý, sẵn sàng góp sức lâu dài. Thời gian đầu có thể hơi mất công tìm kiếm, nhưng khi đã kết nối được thì họ làm việc rất được việc. Sự đồng hành tận tâm này giúp công việc của bạn thêm hanh thông và tạo ra nhiều giá trị thiết thực. Càng gắn bó ổn định, tập thể xung quanh càng mang lại nhiều thuận lợi cho bạn."
+  - id: "TV.NO_BOC.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01"]
+    rule_ids: [18654, 22332]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn thường có đông bạn bè, đồng nghiệp và người hỗ trợ sẵn lòng chung tay khi bạn cần. Những mối quan hệ này không chỉ dừng ở xã giao mà còn trực tiếp nâng đỡ công việc của bạn phát triển vững hơn. Nhờ có đội ngũ đông đảo và đồng lòng, bạn dễ mở rộng quy mô việc làm mà không phải gồng gánh một mình."
+  - id: "TV.NO_BOC.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.TU_VI.BAN_BE.05"]
+    rule_ids: [18624, 22285, 19859]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường kết giao được với những cộng sự hoặc người dưới quyền có năng lực, giúp việc làm ăn thêm phần sinh lời. Tuy nhiên, người xung quanh lại dễ có cái tôi lớn khiến tiếng nói và uy tín dẫn dắt của bạn phần nào bị giảm sút. Dù nhận được nhiều sự hỗ trợ trong công việc hằng ngày, kết quả chung vẫn khó đạt tới mức trọn vẹn như kỳ vọng. Bạn cần giữ rõ vai trò điều phối để không bị lệ thuộc vào người dưới."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THIEN_PHU.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02", "TV.NO_BOC.THIEN_PHU_VU_KHUC.BAN_BE.01"]
+    rule_ids: [18702, 22310, 18634, 18643, 22329, 22331]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có lợi thế rõ rệt về mạng lưới bạn bè, cộng sự và người phụ giúp đông đảo trong công việc lẫn đời sống. Những người làm việc cùng bạn phần lớn đều tận tâm, chắc tay và giải quyết đầu việc khá hiệu quả. Khi bạn đứng ra kêu gọi hay phân công, mọi người thường hưởng ứng nhanh và phối hợp nhịp nhàng. Nhờ nền tảng nhân sự vững vàng này, bạn dễ triển khai được những kế hoạch có quy mô lớn."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH_THAT_SAT.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH.BAN_BE.07", "TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03", "TV.NO_BOC.THAT_SAT_LIEM_TRINH.BAN_BE.01"]
+    rule_ids: [18713, 22321, 22320, 18656, 22335, 22337]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có sức hút khiến người xung quanh dễ hưởng ứng nhanh, và đôi khi vẫn gặp được cộng sự bản lĩnh, tận tâm. Tuy vậy, mặt trái trong quan hệ với người dưới lại khá nặng vì dễ phát sinh thái độ lấn lướt hoặc quay lưng. Khi số người tham gia quá đông mà quản lý thiếu chặt chẽ, chuyện làm việc kém hiệu quả hay thất thoát tài sản rất dễ xảy ra. Bạn nên giữ vòng tròn tin cậy gọn gàng và kiểm soát rõ ràng mọi đầu việc."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG_THAI_AM.BAN_BE.03", "TV.NO_BOC.THAI_AM_THAI_DUONG.BAN_BE.01"]
+    rule_ids: [18698, 22327]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ bạn bè, đồng nghiệp và người hỗ trợ của bạn rất thuận lợi, xung quanh thường có đông người sẵn sàng giúp sức. Bạn dễ thu hút được những cộng sự biết việc, phối hợp ăn ý để gánh vác nhiều phần việc quan trọng. Nhờ sự đông đảo và đồng thuận này, hành trình làm việc lẫn sinh hoạt của bạn thêm phần nhẹ nhàng và hanh thông."
+  - id: "TV.NO_BOC.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.02", "TV.NO_BOC.THIEN_CO_CU_MON.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THAI_AM_THIEN_CO.BAN_BE.01"]
+    rule_ids: [4359, 18694, 22294, 18695, 18697, 22328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự quanh bạn thường chia thành hai nhóm rất khác nhau. Một bên là những người tốt bụng, tận tụy và sẵn lòng góp sức, mang lại lợi ích rõ rệt cho bạn. Bên còn lại lại dễ ham vui, làm việc hời hợt, thiếu trách nhiệm hoặc hay sinh lòng oán trách. Chọn lọc kỹ người đồng hành sẽ giúp bạn giữ được những mối quan hệ thật sự đáng tin cậy."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [18636, 22313, 18708, 19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Giai đoạn đầu, bạn thường gặp nhiều khó khăn khi tìm người phụ giúp hoặc cộng sự thật sự đồng lòng. Người làm chung dễ sinh tâm lý oán trách, thay đổi chỗ làm liên tục, thậm chí có lúc quay lưng khiến bạn hụt hẫng. Dù vậy, mối duyên với người hỗ trợ không hoàn toàn khép lại mà sẽ cải thiện dần theo thời gian. Đến giai đoạn lớn tuổi hơn, bạn mới dễ gặp được những người đồng hành trung nghĩa và thật lòng giúp ích."
+  - id: "TV.NO_BOC.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01"]
+    rule_ids: [18654, 22332]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên quy tụ được đông đảo bạn bè, đồng nghiệp và người phụ giúp quanh mình trong nhiều chặng đường. Những người này không chỉ nhiệt tình đồng hành mà còn góp phần giúp công việc của bạn ngày càng khởi sắc. Biết trân trọng và gắn kết tập thể sẽ giúp bạn tận dụng tốt nguồn nhân lực quý giá sẵn có bên cạnh."
+  - id: "TV.NO_BOC.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02"]
+    rule_ids: [18643, 22329]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc và đời sống, bạn dễ có nhiều người hỗ trợ tận tâm, làm việc đâu ra đấy và rất đáng tin cậy. Tiếng nói của bạn thường có trọng lượng nên mỗi khi phân công hay kêu gọi, người dưới đều sẵn lòng hưởng ứng. Sự đồng thuận này giúp bạn đỡ tốn sức điều hành mà công việc vẫn trôi chảy, ổn định."
+  - id: "TV.NO_BOC.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [18652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường gặp được những cộng sự và người hỗ trợ làm việc rất vững tay, hoàn thành tốt phần việc được giao. Sự góp sức đúng lúc của họ giúp công việc chung tiến triển thuận lợi và nâng cao vị thế của bạn. Giữ mối quan hệ chân thành, rõ ràng sẽ giúp sự đồng hành tốt đẹp này kéo dài bền vững."
+  - id: "TV.NO_BOC.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.PHA_QUAN.BAN_BE.02", "TV.NO_BOC.TU_VI_PHA_QUAN.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05", "TV.NO_BOC.PHA_QUAN_TU_VI.BAN_BE.01"]
+    rule_ids: [5754, 19913, 18624, 22285, 23335, 18693, 19859, 22347]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc làm ăn, bạn có thể gặp được cộng sự đắc lực, góp phần tạo ra nguồn thu tốt. Tuy nhiên, mối quan hệ với người dưới quyền lại khá trắc trở vì dễ phát sinh chuyện oán trách. Một số người bất mãn còn có thể quay lưng, khiến việc hợp tác thiếu ổn định. Bạn nên giữ thỏa thuận rõ ràng ngay từ đầu để tránh hiểu nhầm."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAM_LANG.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.03"]
+    rule_ids: [18703, 22312, 22309]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường tạo được sức ảnh hưởng rộng nên mỗi khi kêu gọi, rất đông bạn bè và người xung quanh sẵn sàng hưởng ứng. Tuy nhiên, số lượng đông lại chưa chắc đi đôi với chất lượng vì nhiều người phụ giúp khó giải quyết trọn vẹn công việc. Bạn nên chọn lọc kỹ năng lực thực tế của từng cộng sự thay vì chỉ nhìn vào vẻ ngoài náo nhiệt."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.03"]
+    rule_ids: [18640]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có lợi thế lớn khi xung quanh luôn có khá nhiều bạn bè, đồng nghiệp và người hỗ trợ đáng tin cậy. Điểm quý là những người làm cùng bạn đều tháo vát, chịu khó và hoàn thành tốt nhiệm vụ được phân công. Nhờ có lực lượng hỗ trợ đều tay như vậy, bạn sẽ giảm được rất nhiều áp lực khi xử lý việc lớn."
+  - id: "TV.NO_BOC.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.05", "TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.PHA_QUAN.BAN_BE.02"]
+    rule_ids: [18659, 22345, 5754, 19913, 23335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ giữa bạn với bạn bè, cộng sự hoặc người dưới quyền khá nhạy cảm và dễ phát sinh sự bất mãn ngầm. Ngay cả khi bạn có ý tốt, cách làm việc thẳng thắn vẫn dễ khiến người khác hiểu sai rồi quay sang oán trách. Nguy cơ bị người từng tin cậy quay lưng hoặc làm phản là điều bạn cần đặc biệt dè chừng. Minh bạch trong thỏa thuận và giữ khoảng cách hợp lý sẽ giúp bạn hạn chế rủi ro."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.02", "TV.NO_BOC.THAI_DUONG_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03", "TV.NO_BOC.THAI_DUONG_CU_MON.BAN_BE.02"]
+    rule_ids: [18631, 18699, 19565, 25922, 22302]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn không thiếu bạn bè hay người hỗ trợ quanh mình, và một số người trong đó vẫn có thể mang lại lợi ích cho công việc. Thế nhưng, không khí hợp tác lại khó êm đẹp hoàn toàn vì người dưới dễ tích tụ lòng oán trách. Sự thiếu hòa hợp khiến nhân sự quanh bạn hay thay đổi, thậm chí có trường hợp bất mãn rồi quay lưng. Lắng nghe sớm các khúc mắc và chia sẻ công bằng sẽ giúp bạn giữ ổn định đội ngũ."
+  - id: "TV.NO_BOC.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAM_LANG.BAN_BE.01", "TV.NO_BOC.TU_VI_THAM_LANG.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH_THAM_LANG.BAN_BE.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.CONG_VIEC.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.BAN_BE.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.BAN_BE.02"]
+    rule_ids: [18703, 22312, 18690, 18711, 9120, 9121, 9171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc, bạn vẫn có thể tìm và duy trì được người phụ giúp bên cạnh mình. Tuy nhiên, năng lực thực tế của người làm chung thường còn hạn chế nên hiệu quả chưa cao. Nhiều đầu việc quan trọng vẫn khó trông cậy hoàn toàn vào người khác mà dễ bị chậm tiến độ. Bạn nên tự nắm khâu cốt lõi và hướng dẫn cụ thể khi giao việc."
+  - id: "TV.NO_BOC.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03"]
+    rule_ids: [18656, 22335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn có thể xuất hiện những cộng sự gan góc, dám làm và tận tâm mang lại lợi ích thiết thực cho công việc. Ngược lại, khi mở rộng đội ngũ quá đông, bạn dễ gặp rủi ro về chuyện gian lận hoặc thất thoát tài sản. Một vài người dưới quyền còn dễ sinh tâm lý coi thường kỷ luật, lấn lướt hoặc lợi dụng sơ hở của bạn. Bạn cần đặt ra quy chế rõ ràng và giữ quyền kiểm soát chặt chẽ ngay từ đầu."
+  - id: "TV.NO_BOC.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO.BAN_BE.03", "TV.NO_BOC.THAI_AM.BAN_BE.04", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.02", "TV.NO_BOC.THAI_AM_THIEN_CO.BAN_BE.01"]
+    rule_ids: [18628, 22293, 18647, 22385, 18694, 22294, 22328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn khá kém duyên trong việc tìm người phụ giúp hoặc cộng sự đồng hành lâu dài trong công việc. Người làm chung thường ham chơi, thiếu chăm chỉ, làm việc hời hợt và gần như không giúp ích được gì đáng kể. Không chỉ tốn công sức và chi phí, bạn còn dễ rơi vào cảnh bị người dưới oán trách ngược lại. Tự mình gánh vác phần việc cốt lõi sẽ an toàn hơn là đặt nhiều kỳ vọng vào người khác."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG_THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313, 18654, 22332, 18709, 22333]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn rất có phúc phần về bạn bè, đồng nghiệp và người hỗ trợ khi xung quanh luôn có đông người đồng lòng. Họ không chỉ làm việc đắc lực mà còn sống trung nghĩa, sẵn sàng đứng ra bảo vệ bạn lúc gặp chuyện khó. Nhờ sự chung tay bền bỉ của những người đồng hành này, bạn có thêm nền tảng vững chắc để gây dựng sự nghiệp. Đây là nguồn chỗ dựa quý giá giúp công việc của bạn ngày càng phát triển."
+  - id: "TV.NO_BOC.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02", "TV.NO_BOC.TU_VI_THIEN_PHU.BAN_BE.02", "TV.NO_BOC.TU_VI.BAN_BE.05", "TV.NO_BOC.THIEN_PHU_TU_VI.BAN_BE.01"]
+    rule_ids: [18624, 22285, 18643, 22329, 18689, 19859, 22330]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ quy tụ được đội ngũ bạn bè và cộng sự đông đảo, tận tâm, hễ lên tiếng phân công là mọi người sẵn sàng hưởng ứng. Những người này làm việc rất được việc, vừa giúp sinh lời vừa góp sức cùng bạn gây dựng nền tảng sự nghiệp. Dù vậy, vì tập trung nhiều cá nhân giỏi quanh mình, uy quyền dẫn dắt của bạn đôi lúc lại dễ bị chia sẻ bớt. Giữ vai trò định hướng rõ ràng sẽ giúp bạn tận dụng tốt sức mạnh tập thể mà không mất thế chủ động."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.01", "TV.NO_BOC.THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.VU_KHUC_THIEN_TUONG.BAN_BE.06"]
+    rule_ids: [9122, 18634, 18652, 18704]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong môi trường tập thể, bạn thường giữ được uy tín lớn và dễ nhận được sự kính trọng, nể phục từ mọi người. Xung quanh bạn có đông cộng sự và người hỗ trợ làm việc rất đắc lực, xử lý gọn gàng các đầu việc quan trọng. Sự phối hợp chặt chẽ này không chỉ làm vượng cho công việc mà còn mở rộng vị thế quản lý của bạn. Nhờ có đội ngũ mạnh đồng hành, bạn dễ tiến xa hơn trên con đường phát triển."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.05", "TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH.BAN_BE.04", "TV.NO_BOC.LIEM_TRINH.BAN_BE.06", "TV.NO_BOC.PHA_QUAN.BAN_BE.02", "TV.NO_BOC.LIEM_TRINH_PHA_QUAN.BAN_BE.01"]
+    rule_ids: [18659, 22345, 5754, 19913, 18641, 22319, 23335, 18714]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ với bạn bè, cộng sự và người dưới quyền của bạn thường gặp nhiều sóng gió, đặc biệt ở giai đoạn còn trẻ. Bạn dễ rơi vào cảnh bị người xung quanh oán trách, thậm chí có người từng cộng tác lại quay lưng phản bội. Sự thiếu ổn định về lòng người khiến bạn khó đặt trọn niềm tin khi giao phó công việc quan trọng. Phải đến giai đoạn lớn tuổi hơn, bạn mới dần gặp được người đồng hành thật sự tận tâm."
+  - id: "TV.NO_BOC.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.04"]
+    rule_ids: [18647, 22385]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường khó trông cậy vào người phụ giúp hay cộng sự vì họ hay làm việc kém hiệu quả và thiếu trách nhiệm. Nhiều khi bạn phải bỏ công sức, chi phí hỗ trợ nhưng kết quả nhận lại chẳng đáng là bao, thậm chí thêm phần gánh nặng. Thay vì giao phó hoàn toàn, bạn nên kiểm tra sát sao từng khâu hoặc ưu tiên tự mình xử lý việc chính."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THAI_DUONG.BAN_BE.02", "TV.NO_BOC.THAI_DUONG_THIEN_LUONG.BAN_BE.01"]
+    rule_ids: [18654, 22332, 18631, 18700]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên gặp được đông đảo bạn bè, đồng nghiệp và người hỗ trợ sẵn sàng chung sức trong nhiều việc lớn nhỏ. Những người đồng hành này làm việc rất có ích, góp phần thúc đẩy công việc của bạn ngày càng khởi sắc và vững vàng. Càng biết lắng nghe và trân trọng sự đóng góp của họ, bạn càng dễ gặt hái nhiều thành quả tốt đẹp."
+  - id: "TV.NO_BOC.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.01", "TV.NO_BOC.THIEN_CO_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [18627, 22292, 18651, 18695, 19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong vòng tròn bạn bè và cộng sự, bạn vẫn có thể gặp những người nhanh nhạy, biết cách hỗ trợ giúp công việc tiến triển. Tuy nhiên, mặt khó lại nằm ở lòng người thiếu chân thành, dễ sinh lời qua tiếng lại và oán trách sau lưng. Đặc biệt với những người trẻ mới cộng tác, hiệu quả công việc thường chưa cao và họ cũng khó gắn bó lâu dài. Bạn nên giữ sự rõ ràng trong giao tiếp và tránh chia sẻ chuyện riêng quá sớm."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ với bạn bè, đồng nghiệp và người hỗ trợ của bạn nhìn chung khá thuận hòa và dễ tìm được tiếng nói chung. Khi cần người san sẻ công việc, bạn thường gặp được những cộng sự đắc lực, biết việc và mang lại nhiều lợi ích thiết thực. Giữ thái độ cởi mở, chân thành sẽ giúp những mối quan hệ hỗ trợ này luôn bền chặt."
+  - id: "TV.NO_BOC.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02"]
+    rule_ids: [18643, 22329]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có lợi thế về đội ngũ bạn bè và người phụ giúp khá đông, phần lớn đều tận tâm và xử lý công việc đâu ra đấy. Mỗi khi bạn đứng ra chủ trì hay phân bổ nhiệm vụ, người xung quanh thường dễ đồng thuận và làm theo nhịp nhàng. Nhờ có sự hưởng ứng tốt này, bạn có thể yên tâm giao việc mà vẫn giữ được tiến độ chung."
+  - id: "TV.NO_BOC.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [18652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc chung, bạn vẫn có duyên gặp được những cộng sự hoặc người hỗ trợ làm việc chỉn chu và hoàn thành tốt nhiệm vụ. Sự đóng góp của họ mang lại nhiều giá trị thiết thực, giúp công việc và uy tín của bạn thêm phần thuận lợi. Duy trì cách phân công rõ ràng, công bằng sẽ giúp bạn giữ chân được những người làm được việc."
+  - id: "TV.NO_BOC.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THAM_LANG.BAN_BE.02", "TV.NO_BOC.TU_VI_THAM_LANG.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05"]
+    rule_ids: [18624, 22285, 18649, 18690, 19859]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc làm ăn, bạn vẫn nuôi được người phụ giúp và có lúc gặp cộng sự đắc lực, góp phần tạo thêm thu nhập. Dù vậy, thực tế quanh bạn đôi khi vẫn thiếu người đỡ đần đều tay nên nhiều việc phải tự gánh. Mặt khác, vị thế và uy quyền của bạn ở mảng quan hệ này dễ bị giảm bớt. Vì thế, dù có người đứng ra hỗ trợ, kết quả mang lại cũng khó tạo thành bước ngoặt thật lớn."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03", "TV.NO_BOC.THAT_SAT_VU_KHUC.BAN_BE.01"]
+    rule_ids: [18705, 22311, 18656, 22335, 22336]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền hoặc cộng sự của bạn có thể tỏ ra bản lĩnh, tận tâm và giúp ích cho công việc. Tuy nhiên, nếu đội ngũ quá đông, bạn rất dễ gặp rủi ro thất thoát hay mất mát tài sản. Bạn cũng dễ gặp người dưới thiếu tôn trọng, có thái độ lấn lướt hoặc tìm cách trục lợi sau lưng. Nếu tin tưởng giao phó quá sâu, quan hệ hợp tác này dễ dẫn tới cảnh bị phản bội."
+  - id: "TV.NO_BOC.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong các mối quan hệ bạn bè và người hỗ trợ, bạn rất dễ gặp cảnh bị oán trách nhiều phen. Người làm hoặc cộng sự quanh bạn thường không gắn bó bền lâu mà hay rời đi, khiến nhân sự phải thay đổi liên tục. Đáng ngại hơn là sự bất mãn kéo dài rất dễ dẫn tới thái độ quay lưng, phản bội. Bạn nên giữ thỏa thuận rạch ròi ngay từ đầu để hạn chế rắc rối về sau."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.02", "TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02", "TV.NO_BOC.LIEM_TRINH_THIEN_PHU.BAN_BE.01"]
+    rule_ids: [18639, 18643, 22329, 18710]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn thường có đông đảo người giúp việc, đồng nghiệp và cộng sự sẵn lòng chung tay. Họ không chỉ làm được việc mà còn tận tâm, biết gánh vác và hỗ trợ công việc của bạn rất hiệu quả. Khi bạn cất tiếng điều phối, người dưới thường nhanh chóng vâng theo và phối hợp khá nhịp nhàng."
+  - id: "TV.NO_BOC.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.PHA_QUAN.BAN_BE.02"]
+    rule_ids: [5754, 19913, 23335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ giữa bạn với bạn bè, người giúp việc hoặc cộng sự rất dễ phát sinh sự oán trách ngầm. Dù bạn cố gắng sắp xếp công việc chu đáo, người khác vẫn hay sinh lòng bất mãn từ những chuyện nhỏ. Nếu không xử lý sớm, sự không bằng lòng này dễ chuyển thành thái độ quay lưng hoặc làm phản. Bạn nên phân định rõ quyền lợi để tránh những va chạm không đáng có."
+  - id: "TV.NO_BOC.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.04"]
+    rule_ids: [18647, 22385]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn khó trông cậy nhiều vào đội ngũ người giúp việc hay cộng sự xung quanh trong những việc quan trọng. Người làm thường thiếu chủ động, làm việc kém hiệu quả và ít mang lại giá trị thực tế cho bạn. Đôi lúc, việc giữ người không phù hợp còn khiến bạn thêm tốn công sức và chi phí mà chẳng giải quyết được việc."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.02"]
+    rule_ids: [18631]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên gặp được những người bạn, đồng nghiệp và cộng sự mang lại lợi ích thiết thực cho mình. Khi phối hợp làm ăn hay xử lý việc chung, người dưới thường tỏ ra tích cực và góp sức khá rõ. Nhờ sự hỗ trợ đúng lúc ấy, bạn đỡ vất vả hơn nhiều trên chặng đường phát triển công việc."
+  - id: "TV.NO_BOC.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAM_LANG.BAN_BE.01", "TV.NO_BOC.TU_VI_THAM_LANG.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH_THAM_LANG.BAN_BE.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.CONG_VIEC.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.BAN_BE.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.BAN_BE.02"]
+    rule_ids: [18703, 22312, 18690, 18711, 9120, 9121, 9171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong chuyện tìm người phụ giúp, bạn vẫn có thể duy trì được cộng sự bên cạnh khi cần. Tuy vậy, hiệu quả công việc thường không ổn định vì nhiều người thiếu năng lực thực tế. Bạn khó trông chờ họ gánh vác trọn vẹn các đầu việc quan trọng thay cho mình. Tự kiểm soát khâu chính và hướng dẫn kỹ sẽ giúp bạn tránh bị động."
+  - id: "TV.NO_BOC.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03"]
+    rule_ids: [18656, 22335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền hoặc cộng sự của bạn đôi lúc rất gan góc, tận tâm và giúp ích cho công việc. Tuy thế, nếu đội ngũ quá đông thì chuyện thất thoát hay mất mát tài sản rất dễ xảy ra. Bạn cũng dễ gặp người thiếu nể nang, hay lấn lướt hoặc rình rập trục lợi phía sau. Quản lý chặt chẽ và kiểm soát rõ ràng tài sản là điều rất cần thiết."
+  - id: "TV.NO_BOC.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.02", "TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THIEN_LUONG_THIEN_CO.BAN_BE.01"]
+    rule_ids: [18654, 22332, 18627, 22292, 18697, 22334]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn thường có đông bạn bè, đồng nghiệp và người phụ giúp sẵn sàng đồng hành. Những người này không chỉ nhiệt tình góp sức mà còn mang lại nhiều lợi ích thiết thực cho công việc. Nhờ có đội ngũ biết việc và chung lòng, sự nghiệp của bạn thêm phần thuận lợi và khởi sắc. Biết trân trọng sự gắn kết này sẽ giúp bạn giữ được chỗ dựa bền vững."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn vẫn có thể tìm được người giúp việc hoặc cộng sự khá đắc lực khi cần người chia sẻ đầu việc. Những người này biết cách hỗ trợ thiết thực, mang lại lợi ích cụ thể cho công việc hằng ngày của bạn. Dù mức độ thuận lợi ở tầm vừa phải, bạn vẫn đỡ gánh nặng hơn khi có người đồng hành phù hợp."
+  - id: "TV.NO_BOC.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.TU_VI_THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05"]
+    rule_ids: [18624, 22285, 18652, 18691, 19859]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ có nhiều người hỗ trợ tận tâm, làm được việc và góp phần tạo thêm thu nhập. Nhờ đội ngũ đắc lực ấy, các đầu việc hằng ngày của bạn trở nên gọn gàng hơn. Tuy nhiên, ở mảng quan hệ này, uy quyền dẫn dắt của bạn lại dễ bị chia sẻ bớt. Dù có nhiều người giúp sức, kết quả chung vẫn khó đạt tới quy mô thật lớn."
+  - id: "TV.NO_BOC.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC.BAN_BE.03"]
+    rule_ids: [22309]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có sức hút và uy thế rất rõ ràng trong mối quan hệ với bạn bè, đồng nghiệp và người dưới quyền. Mỗi khi bạn đứng ra kêu gọi hay phân công việc chung, rất đông người sẵn sàng hưởng ứng ngay. Nhờ tiếng nói có trọng lượng, bạn dễ tập hợp được lực lượng để cùng triển khai những mục tiêu lớn."
+  - id: "TV.NO_BOC.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ với người dưới và bạn bè của bạn hay vướng vào những lời oán trách kéo dài. Người giúp việc thường không ở lại lâu mà cứ làm một thời gian lại rời đi, buộc bạn phải thay người mới. Nếu để mâu thuẫn dồn nén, bạn còn dễ gặp cảnh bị người từng thân cận quay lưng phản bội. Giữ thỏa thuận minh bạch ngay từ đầu sẽ giúp bạn giảm bớt phiền toái."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.04", "TV.NO_BOC.THAM_LANG.BAN_BE.02", "TV.NO_BOC.LIEM_TRINH.BAN_BE.06", "TV.NO_BOC.LIEM_TRINH_THAM_LANG.BAN_BE.01"]
+    rule_ids: [18641, 18649, 22319, 18711]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Ở giai đoạn đầu, bạn thường thiếu người hỗ trợ đáng tin cậy và hay phải tự mình xoay xở mọi việc. Người làm nếu có cũng dễ tỏ ra yếu kém, khó giúp được việc như kỳ vọng, thậm chí hay quay lưng phản bội. Sự chông chênh này khiến bạn nhiều phen mệt mỏi khi muốn tìm người đồng hành lâu dài. Phải đến giai đoạn về sau, bạn mới dần gặp được những người thật sự tận tâm."
+  - id: "TV.NO_BOC.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.04"]
+    rule_ids: [18647, 22385]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người giúp việc hay cộng sự quanh bạn thường làm việc thiếu hiệu quả, khó mang lại kết quả như mong đợi. Không ít lần bạn vừa tốn chi phí, vừa mất thêm thời gian hướng dẫn nhưng công việc vẫn giậm chân tại chỗ. Thay vì giao phó hoàn toàn, bạn sẽ yên tâm hơn khi tự tay nắm giữ các khâu then chốt."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.01"]
+    rule_ids: [18630, 22301]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn bè, đồng nghiệp và người hỗ trợ xung quanh mang lại rất nhiều ích lợi thiết thực cho công việc của bạn. Người dưới thường làm việc năng nổ, biết chia sẻ gánh nặng và góp phần thúc đẩy kết quả chung đi lên. Nhờ có những cánh tay đắc lực như vậy, bạn tiết kiệm được nhiều thời gian để tập trung vào hướng đi chính."
+  - id: "TV.NO_BOC.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.02", "TV.NO_BOC.THIEN_CO_CU_MON.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THAI_AM_THIEN_CO.BAN_BE.01"]
+    rule_ids: [4359, 18694, 22294, 18695, 18697, 22328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn vẫn có cơ hội gặp những người bạn và cộng sự tốt bụng, tận tụy, hết lòng hỗ trợ công việc. Tuy nhiên, môi trường quanh bạn lại khá phức tạp vì dễ xen lẫn người ham chơi và thiếu tinh thần làm việc. Một số người thiếu trách nhiệm thậm chí không giúp ích được mà còn dễ sinh lòng oán trách. Sàng lọc kỹ người đồng hành ngay từ đầu sẽ giúp bạn giữ được sự ổn định."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường gặp được những người giúp việc và cộng sự khá đắc lực, biết san sẻ công việc rất đúng lúc. Họ làm việc có trách nhiệm và mang lại lợi ích rõ ràng cho tiến độ công việc lẫn đời sống hằng ngày. Nhờ đó, bạn ít khi rơi vào cảnh phải đơn độc gánh vác mọi thứ một mình."
+  - id: "TV.NO_BOC.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG.BAN_BE.02"]
+    rule_ids: [18654, 22332, 18655]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Vòng quan hệ bạn bè và người phụ giúp quanh bạn nhìn bên ngoài có vẻ đông đảo, đôi khi cũng hỗ trợ tốt. Thế nhưng, thực chất lại dễ xen lẫn những người làm việc hời hợt, không giải quyết được việc gì đáng kể. Nếu chỉ nhìn vào số lượng mà bỏ qua chất lượng, công việc của bạn rất dễ chậm trễ và hao hụt công sức."
+  - id: "TV.NO_BOC.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02"]
+    rule_ids: [18643, 22329]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên quy tụ nhiều người giúp việc và cộng sự tận tâm, làm việc đâu ra đấy. Mỗi khi bạn đưa ra yêu cầu hay kế hoạch, người dưới thường nhanh chóng vâng theo và phối hợp khá ăn ý. Nhờ sự đồng lòng ấy, đội ngũ xung quanh luôn giúp công việc của bạn vận hành ổn định và gọn gàng."
+  - id: "TV.NO_BOC.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [18652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền và cộng sự của bạn nhìn chung làm được việc, biết phối hợp để đưa công việc chung đi lên. Họ không chỉ hoàn thành phần việc được giao mà còn góp sức giúp thành quả của bạn thêm vững vàng. Khi có việc cần giải quyết gấp, bạn dễ tìm được người sẵn lòng đứng ra gánh vác cùng."
+  - id: "TV.NO_BOC.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.TU_VI_THAT_SAT.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05", "TV.NO_BOC.THAT_SAT.BAN_BE.03"]
+    rule_ids: [18624, 22285, 18656, 18692, 19859, 22335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có thể gặp những cộng sự bản lĩnh, sống có nghĩa và giúp công việc làm ăn sinh thêm thu nhập. Tuy vậy, nếu đội ngũ quá đông, rủi ro thất thoát tài sản hay bị lấn lướt rất dễ xảy ra. Mặt khác, ở mảng quan hệ này, uy quyền của bạn cũng khó giữ trọn để tạo ra bước tiến quá lớn. Quản lý gọn nhẹ và minh bạch sẽ giúp bạn giữ được mặt thuận."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.05", "TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.02", "TV.NO_BOC.PHA_QUAN_VU_KHUC.BAN_BE.01", "TV.NO_BOC.PHA_QUAN_VU_KHUC.BAN_BE.02", "TV.NO_BOC.PHA_QUAN.BAN_BE.02", "TV.NO_BOC.VU_KHUC_PHA_QUAN.BAN_BE.01"]
+    rule_ids: [18659, 22345, 5754, 19913, 18635, 1081, 22346, 23335, 18706]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mảng bạn bè và người cộng tác là nơi bạn cần đặc biệt thận trọng vì rất dễ gặp cảnh oán hờn, phản bội. Người dưới hoặc đối tác dễ tỏ ra tráo trở, thay lòng đổi dạ khiến bạn khó lòng tin cậy hay yêu mến lâu dài. Dù bạn đối đãi tử tế, sự bất mãn vẫn dễ nảy sinh và kéo theo rắc rối khó lường. Giữ khoảng cách an toàn và kiểm soát rõ ràng mọi cam kết là điều rất cần thiết."
+  - id: "TV.NO_BOC.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong mối quan hệ với bạn bè và người giúp việc, bạn hay gặp tình trạng người dưới dễ sinh lòng oán trách. Nhân sự quanh bạn thường thiếu ổn định, làm chưa được bao lâu đã muốn rời đi khiến bạn phải thay người liên tục. Nếu xử lý thiếu khéo léo, sự bất mãn ấy còn có thể đẩy quan hệ sang hướng quay lưng, phản bội. Trao đổi thẳng thắn và rạch ròi ngay từ đầu sẽ đỡ mệt mỏi hơn."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.03", "TV.NO_BOC.THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH_THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [18640, 18652, 18712]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ có nhiều người giúp việc, đồng nghiệp và cộng sự vừa làm được việc vừa giúp công việc của bạn thêm khởi sắc. Tập thể xung quanh thường phối hợp gọn gàng, chủ động gánh vác đầu việc và mang lại kết quả tích cực. Điểm đáng mừng là càng về giai đoạn sau, bạn càng có được những người hỗ trợ tốt và đáng tin cậy."
+  - id: "TV.NO_BOC.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.04", "TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.PHA_QUAN.BAN_BE.02"]
+    rule_ids: [18658, 22344, 5754, 19913, 23335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền hoặc cộng sự của bạn vốn rất tháo vát, đủ sức làm lợi rõ cho công việc chung. Thế nhưng, mặt trái là quan hệ này lại rất dễ nảy sinh oán trách từ bạn bè hay người giúp việc. Nếu không khéo dung hòa lợi ích, sự bất mãn kéo dài có thể dẫn tới chuyện quay lưng. Dùng người đúng việc và đối xử sòng phẳng sẽ giúp bạn hạn chế rủi ro."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.01"]
+    rule_ids: [18630, 22301]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối quan hệ với bạn bè và người cộng tác của bạn khá thuận lợi khi họ luôn mang lại ích lợi rõ rệt. Người làm hoặc cấp dưới thường nhiệt tình, chủ động gánh vác công việc và giúp bạn tiến nhanh hơn. Nhờ sự đồng hành đáng tin cậy này, nhiều dự định quan trọng của bạn có thêm chỗ dựa vững vàng."
+  - id: "TV.NO_BOC.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAM_LANG.BAN_BE.02"]
+    rule_ids: [18649]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường thiếu người giúp việc hoặc cộng sự gắn bó sát cánh bên mình trong công việc lẫn đời sống. Khi cần người chia sẻ đầu việc, bạn hay rơi vào cảnh khó tìm được người phù hợp để giao phó. Chính vì vậy, phần lớn công việc quan trọng vẫn do chính tay bạn trực tiếp lo liệu từ đầu đến cuối."
+  - id: "TV.NO_BOC.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03"]
+    rule_ids: [18656, 22335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Đội ngũ cộng sự hay người dưới của bạn thường rất bản lĩnh, xông xáo và tận tâm làm lợi cho công việc. Tuy nhiên, nếu tập hợp quá đông người thì chuyện thất thoát, mất mát tài sản rất dễ xảy ra. Bạn cũng khó tránh cảnh gặp người dưới thiếu nể trọng, hay lấn lướt hoặc tìm cách trục lợi riêng. Giữ quy mô tinh gọn và quản lý minh bạch sẽ giúp bạn hạn chế rủi ro."
+  - id: "TV.NO_BOC.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.02", "TV.NO_BOC.THIEN_CO_CU_MON.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THAI_AM_THIEN_CO.BAN_BE.01"]
+    rule_ids: [4359, 18694, 22294, 18695, 18697, 22328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong vòng quan hệ xã hội, bạn vẫn có những người bạn và cộng sự tốt bụng, tận tụy, hết lòng giúp sức. Dù vậy, không phải ai ở cạnh cũng đáng tin vì vẫn có người ham vui và chây lười trong công việc. Một số người thiếu tinh thần trách nhiệm còn dễ sinh oán trách khi làm việc chung với bạn. Cẩn trọng chọn lựa sẽ giúp bạn giữ lại được những người thật sự đáng tin cậy."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.04", "TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_THAI_AM.BAN_BE.01"]
+    rule_ids: [18647, 22385, 18636, 22313, 18707, 22314]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Nhìn chung, bạn vẫn có được những người giúp việc và cộng sự đắc lực, góp phần làm công việc thêm khởi sắc. Sự phối hợp nhịp nhàng từ những người phù hợp mang lại nhiều ích lợi thiết thực cho bạn. Tuy nhiên, trong đội ngũ đôi lúc vẫn xen lẫn người kém hiệu quả, dễ làm hao công tốn sức mà ít kết quả. Biết chọn đúng người để giao việc quan trọng sẽ giúp bạn giữ trọn mặt thuận."
+  - id: "TV.NO_BOC.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01"]
+    rule_ids: [18654, 22332]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có vòng quan hệ rộng rãi với rất đông bạn bè, đồng nghiệp và người hỗ trợ sẵn lòng chung sức. Đội ngũ quanh bạn không chỉ đông về số lượng mà còn mang lại tác động tích cực, giúp công việc thêm vững mạnh. Nhờ có nhiều cánh tay đồng hành đáng tin, bạn dễ triển khai các kế hoạch lớn mà không bị quá tải."
+  - id: "TV.NO_BOC.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.TU_VI.BAN_BE.05"]
+    rule_ids: [18624, 22285, 19859]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Người dưới quyền hoặc cộng sự của bạn khá đắc lực, làm việc hiệu quả và góp phần tạo thêm thu nhập. Nhờ sự chung tay ấy, việc kinh doanh hay công việc hằng ngày của bạn có nhiều điểm thuận lợi rõ rệt. Thế nhưng, uy quyền của bạn ở mảng quan hệ này lại dễ bị giảm đi ít nhiều. Dù có người hỗ trợ tốt, thành quả cuối cùng cũng khó tạo thành bước tiến thật lớn."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THIEN_PHU.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02", "TV.NO_BOC.THIEN_PHU_VU_KHUC.BAN_BE.01"]
+    rule_ids: [18702, 22310, 18634, 18643, 22329, 22331]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn quy tụ rất đông người giúp việc, đồng nghiệp và cộng sự vừa tận tâm vừa làm được việc. Mỗi khi bạn lên tiếng phân công, người dưới thường nhanh chóng vâng theo và phối hợp hết sức nhịp nhàng. Đội ngũ đông đảo mà quy củ này là chỗ dựa vững chắc giúp công việc của bạn phát triển ổn định."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH_THAT_SAT.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH.BAN_BE.07", "TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03", "TV.NO_BOC.THAT_SAT_LIEM_TRINH.BAN_BE.01"]
+    rule_ids: [18713, 22321, 22320, 18656, 22335, 22337]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn vẫn có sức kêu gọi khiến nhiều người hưởng ứng, thậm chí có lúc gặp cộng sự bản lĩnh và tận tâm. Tuy nhiên, nếu tập hợp quá đông người, chuyện mất mát tài sản hay lấn lướt rất dễ xảy ra. Đáng ngại hơn, trong quan hệ với người dưới vẫn tiềm ẩn nguy cơ bất đồng và quay lưng phản bội. Bạn nên kiểm soát chặt mọi giao kèo và tránh trao quyền quá rộng."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG_THAI_AM.BAN_BE.03", "TV.NO_BOC.THAI_AM_THAI_DUONG.BAN_BE.01"]
+    rule_ids: [18698, 22327]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc và đời sống, bạn thường có rất nhiều người hỗ trợ, cộng sự hoặc người làm vây quanh giúp sức. Mạng lưới bạn bè và người đồng hành của bạn khá đông đảo, tạo nên bầu không khí gắn bó và thuận lợi. Nhờ sự chung tay từ những người xung quanh, nhiều việc lớn nhỏ của bạn dễ dàng được san sẻ và hoàn thành trôi chảy. Mối quan hệ với cấp dưới hay người cộng tác nhìn chung mang lại nhiều điểm sáng và sự hỗ trợ thiết thực cho bạn."
+  - id: "TV.NO_BOC.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.02", "TV.NO_BOC.THIEN_CO_CU_MON.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THAI_AM_THIEN_CO.BAN_BE.01"]
+    rule_ids: [4359, 18694, 22294, 18695, 18697, 22328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Quan hệ với bạn bè và người hỗ trợ của bạn thường tồn tại hai thái cực khá rõ rệt. Bạn vẫn có thể gặp những người tốt bụng, tận tụy, hết lòng giúp đỡ và đóng góp công sức. Ngược lại, quanh bạn cũng dễ xuất hiện người ham chơi, thiếu chăm chỉ hoặc trốn tránh trách nhiệm. Giữ ranh giới rõ và chọn lọc bạn đồng hành sẽ giúp bạn tìm được người thật lòng gắn bó."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [18636, 22313, 18708, 19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong việc tìm người giúp việc hay cộng tác, giai đoạn đầu của bạn thường khá chật vật và khó giữ chân họ lâu dài. Bạn bè hoặc người dưới đôi lúc dễ nảy sinh tâm lý oán trách, thiếu hết lòng, thậm chí quay lưng khi có bất đồng. Vì vậy, nhân sự hỗ trợ quanh bạn hay có sự thay đổi liên tục qua nhiều lần tìm kiếm. Bù lại, nếu giữ được sự kiên nhẫn, về sau bạn vẫn gặp được những người đồng hành trung nghĩa và thật sự đắc lực."
+  - id: "TV.NO_BOC.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01"]
+    rule_ids: [18654, 22332]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có đội ngũ cộng sự, bạn bè hoặc người giúp việc khá đông đảo luôn sẵn sàng kề vai sát cánh. Những người đồng hành và cấp dưới này không chỉ nhiệt tình mà còn góp phần giúp công việc của bạn thêm khởi sắc. Nhờ có tập thể vững vàng xung quanh, cuộc sống và sự nghiệp của bạn dễ dàng phát triển ổn định hơn."
+  - id: "TV.NO_BOC.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02"]
+    rule_ids: [18643, 22329]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn luôn có nhiều người hỗ trợ, cộng sự hoặc người làm vừa tận tâm lại vừa giải quyết tốt công việc. Khi bạn đưa ra định hướng hay yêu cầu, cấp dưới thường nghe theo răm rắp và phối hợp rất nhịp nhàng. Sự tin cậy và đồng lòng từ đội ngũ này giúp bạn tiết kiệm nhiều công sức khi điều hành công việc chung."
+  - id: "TV.NO_BOC.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [18652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường gặp được những người giúp việc, cộng sự hoặc cấp dưới có năng lực và biết lo toan công việc chu đáo. Sự góp sức của họ mang lại hiệu quả thực tế, giúp vị thế và công việc của bạn ngày càng phát triển vững vàng. Mối quan hệ giữa bạn với bạn bè, người đồng hành nhìn chung khá thuận lợi và đem lại nhiều giá trị thiết thực."
+  - id: "TV.NO_BOC.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.PHA_QUAN.BAN_BE.02", "TV.NO_BOC.TU_VI_PHA_QUAN.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05", "TV.NO_BOC.PHA_QUAN_TU_VI.BAN_BE.01"]
+    rule_ids: [5754, 19913, 18624, 22285, 23335, 18693, 19859, 22347]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc làm ăn, bạn có thể gặp được những cộng sự đắc lực và biết góp sức tạo ra nguồn thu. Tuy vậy, mối quan hệ với người dưới quyền lại khá nhạy cảm vì dễ phát sinh chuyện oán trách. Nếu bất mãn tích tụ, một số người từng hợp tác có thể quay lưng bất ngờ. Bạn nên phân định rõ quyền lợi để giữ ổn định lâu dài."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAM_LANG.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.03"]
+    rule_ids: [18703, 22312, 22309]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường tạo được uy thế nhất định trong tập thể, khi lên tiếng dễ có rất nhiều người hưởng ứng và làm theo. Tuy nhiên, khi đi vào thực tế công việc, những người giúp việc hay cộng sự quanh bạn lại ít khi mang đến hiệu quả như ý. Sự chênh lệch giữa số lượng người theo và chất lượng công việc đòi hỏi bạn phải tự mình kiểm soát kỹ lưỡng hơn."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.03"]
+    rule_ids: [18640]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc và cuộc sống, bạn thường có khá nhiều người giúp việc, cộng sự và bạn bè vây quanh hỗ trợ. Điểm đáng mừng là phần lớn những người này đều có năng lực thực tế và giải quyết công việc rất ổn thỏa. Nhờ đội ngũ đồng hành chất lượng, bạn dễ dàng san sẻ áp lực và giữ mọi kế hoạch đi đúng hướng."
+  - id: "TV.NO_BOC.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.05", "TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.PHA_QUAN.BAN_BE.02"]
+    rule_ids: [18659, 22345, 5754, 19913, 23335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối quan hệ của bạn với bạn bè, cấp dưới hay người giúp việc thường tiềm ẩn nhiều bất mãn và sự oán trách ngầm. Bạn dễ rơi vào tình huống bị người mình tin tưởng quay lưng, làm phản hoặc gây ra những rắc rối ngoài ý muốn. Khi giao việc hay hợp tác, bạn cần giữ sự tỉnh táo và ranh giới rõ ràng để hạn chế bị kẻ khác trách móc."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.03", "TV.NO_BOC.THAI_DUONG_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03", "TV.NO_BOC.THAI_DUONG_CU_MON.BAN_BE.02"]
+    rule_ids: [18632, 22384, 18699, 19565, 25922, 22302]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn có thể có khá nhiều bạn bè hoặc người giúp việc, nhưng mối gắn kết này thường không được bền lâu. Người dưới dễ nảy sinh tâm lý bất mãn, oán trách bạn nhiều lần rồi tự ý rời đi khiến nhân sự thay đổi liên tục. Thậm chí, một số mối quan hệ cộng tác còn tiềm ẩn nguy cơ thiếu trung thực và dễ quay lưng khi gặp chuyện. Bạn nên giữ thái độ chừng mực khi giao phó trọng trách để tránh những phiền lòng không đáng có từ người xung quanh."
+  - id: "TV.NO_BOC.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAM_LANG.BAN_BE.01", "TV.NO_BOC.TU_VI_THAM_LANG.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH_THAM_LANG.BAN_BE.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.CONG_VIEC.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.BAN_BE.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.BAN_BE.02"]
+    rule_ids: [18703, 22312, 18690, 18711, 9120, 9121, 9171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong quan hệ cộng tác, bạn vẫn có thể giữ được người phụ giúp quanh mình khi công việc cần. Tuy vậy, hiệu quả làm việc chung thường thiếu ổn định vì nhiều người chưa đủ năng lực thực tế. Bạn khó trông chờ họ giải quyết trọn vẹn các phần việc quan trọng thay mình. Biết chọn lọc đúng người và tự nắm khâu chính sẽ giúp bạn tránh bị động."
+  - id: "TV.NO_BOC.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03"]
+    rule_ids: [18656, 22335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có cơ hội gặp được những cộng sự hay cấp dưới rất gan dạ, tận tâm và hết lòng làm lợi cho công việc chung. Tuy vậy, mặt trái dễ gặp là khi người quanh bạn quá đông lại dễ phát sinh tâm lý khinh lấn hoặc thiếu trung thực. Một vài người dưới có thể nảy sinh lòng tham, rình rập chiếm đoạt tài sản hoặc gây tổn thất cho bạn nếu thiếu kiểm soát. Quản lý chặt chẽ và giữ kỷ luật rõ ràng sẽ giúp bạn tận dụng sức mạnh của đội ngũ mà vẫn bảo vệ được tài sản."
+  - id: "TV.NO_BOC.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.03", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.02", "TV.NO_BOC.THAI_AM_THIEN_CO.BAN_BE.01"]
+    rule_ids: [18646, 18694, 22294, 22328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Ban đầu, bạn có thể hơi vất vả khi tìm kiếm người bạn đồng hành hay cộng sự thật sự phù hợp. Dù vẫn có người hợp duyên và chạy việc ổn thỏa, tổng thể đội ngũ lại thiếu sự đồng đều. Nhiều người làm quanh bạn dễ ham chơi, lười biếng và thiếu tinh thần trách nhiệm. Bạn khó trông cậy hoàn toàn mà thường phải tự mình đôn đốc mới xong việc."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG_THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313, 18654, 22332, 18709, 22333]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn rất có duyên với những người bạn, cộng sự và cấp dưới đông đảo, vừa trung nghĩa lại vừa hết lòng bảo vệ bạn. Không chỉ làm tốt công việc hằng ngày, họ còn thực sự đắc lực và góp sức cùng bạn gây dựng nên sự nghiệp vững vàng. Sự đồng hành chân thành từ những người xung quanh chính là điểm tựa quý giá giúp bạn yên tâm phát triển lâu dài."
+  - id: "TV.NO_BOC.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02", "TV.NO_BOC.TU_VI_THIEN_PHU.BAN_BE.02", "TV.NO_BOC.TU_VI.BAN_BE.05", "TV.NO_BOC.THIEN_PHU_TU_VI.BAN_BE.01"]
+    rule_ids: [18624, 22285, 18643, 22329, 18689, 19859, 22330]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có nhiều người giúp việc và cộng sự tận tâm, nghe lời và sẵn sàng góp sức giúp bạn gây dựng sự nghiệp. Nhờ sự hỗ trợ đắc lực từ cấp dưới, công việc làm ăn của bạn dễ sinh lợi và vận hành khá trôi chảy. Tuy nhiên, vị thế của bạn trong các mối quan hệ này đôi lúc lại bị giảm bớt uy quyền vốn có. Dù nhận được nhiều sự giúp đỡ từ xung quanh, thành quả cuối cùng vẫn khó đạt đến mức trọn vẹn như kỳ vọng."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.01", "TV.NO_BOC.THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.VU_KHUC_THIEN_TUONG.BAN_BE.06"]
+    rule_ids: [9122, 18634, 18652, 18704]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ nhận được sự kính trọng và vị nể từ bạn bè, đồng nghiệp cũng như những người làm việc dưới quyền mình. Xung quanh bạn có khá nhiều người hỗ trợ, phần lớn đều nhanh nhẹn, tháo vát và giải quyết công việc rất hiệu quả. Nhờ đội ngũ cộng sự đắc lực này, sự nghiệp và uy tín của bạn ngày càng mở rộng và gặt hái thành công lớn. Mối quan hệ hợp tác thuận lợi giúp bạn nhẹ gánh hơn nhiều khi đảm nhận những trọng trách quan trọng."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.05", "TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH.BAN_BE.04", "TV.NO_BOC.LIEM_TRINH.BAN_BE.06", "TV.NO_BOC.PHA_QUAN.BAN_BE.02", "TV.NO_BOC.LIEM_TRINH_PHA_QUAN.BAN_BE.01"]
+    rule_ids: [18659, 22345, 5754, 19913, 18641, 22319, 23335, 18714]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong giai đoạn đầu và giữa đời, bạn rất dễ gặp cảnh người giúp việc hoặc cộng sự bất mãn, oán trách rồi quay lưng. Những mối quan hệ hợp tác thiếu bền chặt khiến bạn thường xuyên phải đề phòng chuyện bị người dưới phản bội lòng tin. Bạn cũng dễ vướng phải những lời trách móc từ người xung quanh dù bản thân đã cố gắng thu xếp ổn thỏa. Phải đến giai đoạn về sau, bạn mới thực sự tìm được những người đồng hành tận tâm và gắn bó lâu dài."
+  - id: "TV.NO_BOC.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.02"]
+    rule_ids: [18645, 22326]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Dù lúc đầu việc tìm kiếm người phù hợp có thể hơi chậm, nhưng bạn vẫn có duyên gặp được nhiều người hỗ trợ tốt. Bạn bè, cộng sự hay người giúp việc quanh bạn thường khá đông đảo và biết cách lo liệu công việc trôi chảy. Sự gắn bó tự nhiên giữa bạn với những người đồng hành giúp mọi kế hoạch chung diễn ra nhẹ nhàng và hiệu quả."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.03", "TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THAI_DUONG_THIEN_LUONG.BAN_BE.02"]
+    rule_ids: [18632, 22384, 18654, 22332, 18655, 18701]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Vòng quan hệ cộng tác quanh bạn tuy trông có vẻ đông đảo nhưng lại thiếu sự gắn bó bền lâu. Người phụ giúp thường hay thay đổi, lúc ở lúc đi khiến tiến độ công việc dễ bị gián đoạn. Nhiều người làm việc còn thiếu hiệu quả, ít mang lại giá trị thiết thực như bạn mong đợi. Bạn nên tự nắm khâu chính và chuẩn bị sẵn phương án dự phòng."
+  - id: "TV.NO_BOC.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.01", "TV.NO_BOC.THIEN_CO_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [18627, 22292, 18651, 18695, 19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có thể gặp những cộng sự thông minh mang lại lợi ích cho công việc, nhưng sự gắn bó lại rất thiếu ổn định. Những người trẻ tuổi hỗ trợ quanh bạn thường chưa được việc, dễ gây lời qua tiếng lại và sớm rời đi. Trong lòng họ đôi lúc không thật thà với bạn, dễ nảy sinh oán trách ngầm hoặc quay lưng khi có va chạm. Giữ khoảng cách an toàn và chọn lọc kỹ người đồng hành sẽ giúp bạn tránh được nhiều rắc rối về mặt tình cảm."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong công việc và đời sống hằng ngày, bạn dễ gặp được những người bạn và người giúp việc rất đắc lực. Họ không chỉ nhiệt tình hỗ trợ mà còn mang lại nhiều lợi ích thiết thực, giúp bạn giải quyết gọn gàng mọi việc. Có được những người đồng hành biết chia sẻ như vậy giúp cuộc sống của bạn trở nên nhẹ nhàng và thuận lợi hơn."
+  - id: "TV.NO_BOC.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02"]
+    rule_ids: [18643, 22329]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường thu hút được nhiều người giúp việc và cộng sự tận tâm, sẵn sàng dốc sức giải quyết công việc cho bạn. Mọi lời đề nghị hay phân công của bạn đều được người dưới tiếp nhận nhanh chóng và thực hiện rất đồng bộ. Nhờ đội ngũ biết nghe lời và làm được việc, bạn dễ dàng mở rộng quy mô hoạt động mà không quá vất vả."
+  - id: "TV.NO_BOC.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [18652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có duyên hợp tác với những người dưới quyền biết việc, giữ chữ tín và hỗ trợ rất đắc lực. Nhờ có sự đóng góp thực tế của họ, công việc và uy tín cá nhân của bạn ngày càng được củng cố vững vàng. Mối quan hệ với bạn bè và cộng sự nhìn chung mang lại nhiều năng lượng tích cực cho hành trình của bạn."
+  - id: "TV.NO_BOC.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THAM_LANG.BAN_BE.02", "TV.NO_BOC.TU_VI_THAM_LANG.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05"]
+    rule_ids: [18624, 22285, 18649, 18690, 19859]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn vẫn có khả năng giữ được người giúp việc bên cạnh để hỗ trợ công việc làm ăn thêm phần sinh lợi. Dù vậy, số lượng người gắn bó thực sự không nhiều, đôi lúc bạn vẫn phải tự mình xoay xở như thiếu người trợ giúp. Vị thế của bạn trước bạn bè hoặc cấp dưới cũng dễ bị giảm bớt uy quyền so với những gì bạn mong đợi. Ngay cả khi có người nâng đỡ, thành quả chung vẫn khó trở thành niềm vui lớn và trọn vẹn cho bạn."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03", "TV.NO_BOC.THAT_SAT_VU_KHUC.BAN_BE.01"]
+    rule_ids: [18705, 22311, 18656, 22335, 22336]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có thể gặp những cộng sự mạnh mẽ và bản lĩnh, biết tận tâm làm lợi cho công việc. Tuy nhiên, nếu giữ quá nhiều người bên cạnh, bạn dễ đối mặt với nguy cơ bị cấp dưới lấn lướt hoặc phản bội. Thậm chí, một số người thiếu ngay thẳng còn có thể rình rập chiếm đoạt tiền bạc lúc sơ hở. Quản lý chặt con người và tài chính sẽ giúp bạn tránh bị tổn thất."
+  - id: "TV.NO_BOC.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ với bạn bè và người giúp việc của bạn thường không êm ả vì đôi bên dễ nảy sinh hiểu lầm, oán trách. Người làm hoặc cộng sự khó gắn bó lâu dài, hay bỏ việc giữa chừng khiến bạn phải thay đổi nhân sự liên tục. Bạn cũng cần đề phòng trường hợp người từng thân cận quay lưng phản bội khi quyền lợi chung bị va chạm."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.02", "TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02", "TV.NO_BOC.LIEM_TRINH_THIEN_PHU.BAN_BE.01"]
+    rule_ids: [18639, 18643, 22329, 18710]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có rất nhiều người giúp việc, cộng sự và bạn bè vây quanh, ai nấy đều tận tâm và được việc. Khi bạn đưa ra quyết định, người dưới sẵn sàng hưởng ứng và làm theo một cách nhanh chóng, nhịp nhàng. Đội ngũ đồng hành đông đảo và chất lượng này giúp mọi dự định lớn của bạn dễ dàng đi đến thành công."
+  - id: "TV.NO_BOC.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.PHA_QUAN.BAN_BE.02"]
+    rule_ids: [5754, 19913, 23335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong giao tiếp với bạn bè và người dưới quyền, bạn dễ vô tình chuốc lấy sự oán hận hoặc bất mãn từ họ. Người giúp việc hoặc cộng sự quanh bạn thiếu sự ổn định, dễ nảy sinh tâm lý chống đối và quay lưng làm phản. Cách ứng xử mềm mỏng, rõ ràng ngay từ đầu sẽ giúp bạn giảm bớt những lời trách móc không đáng có."
+  - id: "TV.NO_BOC.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.02"]
+    rule_ids: [18645, 22326]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn thường có nhiều người giúp việc và bạn bè đồng hành, dù lúc mới tìm kiếm có thể hơi chậm trễ. Một khi đã kết nối được, họ thường rất có duyên với bạn và xử lý các công việc được giao khá trôi chảy. Nhờ sự hỗ trợ đều đặn từ những người này, bạn có thêm nhiều thời gian để tập trung vào mục tiêu chính."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.03"]
+    rule_ids: [18632, 22384]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối quan hệ của bạn với người giúp việc và cộng sự thường thiếu sự gắn kết lâu dài, lúc ở lúc đi thất thường. Bạn khó giữ được một đội ngũ ổn định bên cạnh trong thời gian dài nên hay phải tự tay lo liệu lại từ đầu. Chấp nhận sự luân chuyển này và chuẩn bị sẵn phương án dự phòng sẽ giúp công việc của bạn đỡ bị xáo trộn."
+  - id: "TV.NO_BOC.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAM_LANG.BAN_BE.01", "TV.NO_BOC.TU_VI_THAM_LANG.BAN_BE.01", "TV.NO_BOC.LIEM_TRINH_THAM_LANG.BAN_BE.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.CONG_VIEC.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.BAN_BE.01", "TV.NO_BOC.THAT_SAT_PHA_QUAN.BAN_BE.02"]
+    rule_ids: [18703, 22312, 18690, 18711, 9120, 9121, 9171]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Việc tìm người phụ giúp quanh bạn thường thiếu ổn định, lúc vẫn giữ được người nhưng hiệu quả lại khá thất thường. Nhiều người đồng hành tuy có mặt bên cạnh nhưng năng lực thực tế chưa đủ để giải quyết các việc quan trọng. Bạn khó trông chờ họ gánh vác trọn vẹn thay cho mình. Sắp xếp công việc gọn gàng và tự nắm khâu chính sẽ giúp bạn tránh bị động."
+  - id: "TV.NO_BOC.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.THAT_SAT.BAN_BE.03"]
+    rule_ids: [18656, 22335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ thu hút những cộng sự có bản lĩnh và sẵn sàng dốc sức mang lại lợi ích cho công việc. Tuy vậy, nếu tập thể quá đông đúc, một số người dưới dễ sinh tâm lý lấn lướt và thiếu tôn trọng. Nguy cơ kẻ xấu rình rập gây hao hụt tiền bạc, tài sản cũng dễ xảy ra nếu bạn quá tin người. Giữ nguyên tắc quản lý minh bạch và kiểm soát chặt sẽ giúp bạn an tâm hơn."
+  - id: "TV.NO_BOC.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.02", "TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THIEN_LUONG_THIEN_CO.BAN_BE.01"]
+    rule_ids: [18654, 22332, 18627, 22292, 18697, 22334]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có nhiều người quen biết, đồng nghiệp và người hỗ trợ xung quanh sẵn sàng đồng hành. Những người này không chỉ góp sức nhiệt tình mà còn đem lại nhiều lợi ích thiết thực cho công việc. Nhờ có tập thể vững vàng và biết việc, công việc của bạn thêm phần thuận lợi và khởi sắc. Biết trân trọng sự gắn kết này sẽ giúp bạn có chỗ dựa bền lâu."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên gặp được những người giúp việc và cộng sự vừa thạo việc vừa mang lại nhiều lợi ích cho mình. Họ làm việc với tinh thần hợp tác cao, giúp bạn giảm bớt gánh nặng và giải quyết suôn sẻ nhiều đầu việc khó. Mối quan hệ hài hòa với những người xung quanh tạo cho bạn cảm giác yên tâm và thoải mái trong cuộc sống."
+  - id: "TV.NO_BOC.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.TU_VI_THIEN_TUONG.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05"]
+    rule_ids: [18624, 22285, 18652, 18691, 19859]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường sở hữu một đội ngũ cộng sự và người giúp việc đông đảo, vừa tận tâm lại vừa rất được việc. Sự góp sức của họ giúp hoạt động làm ăn của bạn sinh lợi tốt và ngày càng mở mang vững chắc hơn. Tuy nhiên, điểm cần lưu ý là uy quyền của bạn trong tập thể đôi lúc dễ bị chia sẻ hoặc giảm sút phần nào. Dù nhận được nhiều trợ giúp từ bên ngoài, thành tựu đạt được vẫn khó trở thành niềm vui trọn vẹn nhất."
+  - id: "TV.NO_BOC.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC.BAN_BE.03"]
+    rule_ids: [22309]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có uy thế rất lớn trong mạng lưới bạn bè, đồng nghiệp và những người hỗ trợ quanh mình. Mỗi khi bạn lên tiếng sắp xếp công việc, rất đông người xung quanh sẵn lòng hưởng ứng và làm theo. Nhờ sức hút và sự tin cậy tự nhiên đó, bạn dễ quy tụ được nhiều cộng sự đồng hành. Mối quan hệ giao tế rộng mở giúp công việc của bạn thường có người tiếp sức đúng lúc."
+  - id: "TV.NO_BOC.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ của bạn với bạn bè, cộng sự hay người dưới quyền dễ nảy sinh nhiều điều oán trách ngầm. Người làm việc cùng bạn thường không gắn bó lâu dài mà hay bỏ dở giữa chừng để rời đi. Bạn cũng dễ gặp cảnh bị người từng tin cậy quay lưng hoặc nói lại sau lưng mình. Bởi vậy, việc giữ nhân sự ổn định và chọn người đồng hành lâu dài thường tốn khá nhiều công sức."
+  - id: "TV.NO_BOC.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.04", "TV.NO_BOC.THAM_LANG.BAN_BE.02", "TV.NO_BOC.LIEM_TRINH.BAN_BE.06", "TV.NO_BOC.LIEM_TRINH_THAM_LANG.BAN_BE.01"]
+    rule_ids: [18641, 18649, 22319, 18711]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường ít có người hỗ trợ đắc lực bên cạnh, thậm chí nhiều giai đoạn phải tự xoay xở một mình. Nếu có người làm việc cùng, họ cũng khó giúp được việc thực chất hoặc dễ quay lưng phản bội bạn. Sự tin cậy giữa bạn và cộng sự thời trẻ thường mong manh, khó giữ được sự gắn kết bền lâu. Phải đến chặng đời về sau, bạn mới dần gặp được những người bạn và cộng sự thực sự tận tâm."
+  - id: "TV.NO_BOC.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.02"]
+    rule_ids: [18645, 22326]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có duyên gặp được nhiều bạn bè, cộng sự và người hỗ trợ sẵn lòng đứng ra lo liệu việc chung. Dù thời gian đầu mới kết hợp có thể hơi chật vật để tìm đúng người, mọi việc sau đó khá trôi chảy. Những người đồng hành với bạn thường nhanh nhẹn, tháo vát và giải quyết được nhiều đầu việc cụ thể. Nhờ có duyên gắn bó lâu dài, bạn ít khi phải đơn độc gánh vác khi công việc bận rộn."
+  - id: "TV.NO_BOC.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.03"]
+    rule_ids: [18632, 22384]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè, cộng sự và người giúp việc của bạn thường thiếu sự ổn định lâu dài. Người đồng hành với bạn hay có cảnh lúc đến lúc đi, khó gắn bó trọn vẹn qua nhiều chặng việc. Vì sự thay đổi diễn ra khá thường xuyên, bạn khó dựa hẳn vào một đội ngũ cố định lâu năm. Khi giao việc quan trọng, bạn cần chủ động phương án dự phòng để tránh bị động lúc người khác rời đi."
+  - id: "TV.NO_BOC.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO.BAN_BE.03"]
+    rule_ids: [18628, 22293]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Trong quan hệ với cấp dưới, cộng sự hoặc bạn bè thân cận, bạn dễ gặp tình trạng bị oán trách. Sự khác biệt trong cách nhìn nhận công việc đôi khi khiến người hỗ trợ cảm thấy không hài lòng với bạn. Nếu thiếu trao đổi rõ ràng từ đầu, những bất mãn nhỏ rất dễ tích tụ thành khoảng cách giữa đôi bên. Giữ thái độ công bằng và lắng nghe ý kiến người dưới sẽ giúp bạn hạn chế bớt sự trách móc."
+  - id: "TV.NO_BOC.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường gặp được những người bạn, đồng nghiệp và cộng sự rất đắc lực trong công việc lẫn đời sống. Người hỗ trợ bên cạnh bạn không chỉ nhiệt tình mà còn đem lại nhiều lợi ích thiết thực cho việc chung. Nhờ sự hợp tác ăn ý đó, nhiều kế hoạch của bạn được san sẻ gánh nặng và tiến triển nhẹ nhàng. Sự gắn bó chân thành từ những người xung quanh là điểm tựa đáng quý cho bạn trên đường dài."
+  - id: "TV.NO_BOC.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG.BAN_BE.02"]
+    rule_ids: [18654, 22332, 18655]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Xung quanh bạn thường có khá đông người quen biết, đồng nghiệp hoặc người làm việc chung trong các tập thể. Nếu gặp được người hợp tính, họ có thể hỗ trợ tốt và góp phần giúp công việc của bạn khởi sắc. Tuy nhiên, phần nhiều người dưới quyền lại làm việc thiếu hiệu quả, khó gánh vác được những việc đòi hỏi trách nhiệm cao. Bạn cần phân biệt rõ ai thực sự làm được việc để giao phó thay vì chỉ nhìn vào số lượng đông đảo."
+  - id: "TV.NO_BOC.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_PHU.BAN_BE.01", "TV.NO_BOC.THIEN_PHU.BAN_BE.02"]
+    rule_ids: [18643, 22329]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có được đội ngũ bạn bè, cộng sự và người hỗ trợ đông đảo, vừa tận tâm lại vừa rất được việc. Mỗi khi bạn đưa ra định hướng hay yêu cầu công việc, mọi người xung quanh thường đồng lòng nghe theo. Sự chu đáo và trung thành của người dưới giúp bạn yên tâm tập trung vào những quyết định lớn hơn. Đây là nền tảng quan hệ xã hội rất vững vàng, mang lại cho bạn nhiều thuận lợi lâu dài."
+  - id: "TV.NO_BOC.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_TUONG.BAN_BE.01"]
+    rule_ids: [18652]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Những người cộng tác và hỗ trợ bạn trong công việc thường là người có năng lực và làm được việc. Họ không chỉ hoàn thành phần việc được giao mà còn góp phần nâng đỡ để vị thế của bạn thêm vững. Nhờ có bạn bè và cấp dưới đáng tin cậy, bạn dễ tạo dựng được tập thể làm việc nề nếp, hiệu quả. Sự phối hợp nhịp nhàng giữa bạn và người xung quanh giúp nhiều kế hoạch tiến triển thuận lợi hơn."
+  - id: "TV.NO_BOC.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THAT_SAT.BAN_BE.01", "TV.NO_BOC.TU_VI_THAT_SAT.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05", "TV.NO_BOC.THAT_SAT.BAN_BE.03"]
+    rule_ids: [18624, 22285, 18656, 18692, 19859, 22335]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ thu hút những cộng sự mạnh mẽ, có bản lĩnh, sống có nghĩa và giúp bạn tạo ra nguồn thu. Tuy nhiên, vị thế cầm trịch của bạn lại dễ bị giảm uy, khiến một số người dưới có tâm lý lấn lướt. Khi tập thể hoặc số người làm việc chung quá đông, bạn rất dễ gặp rủi ro thất thoát tài sản do người quen gây ra. Dù có người hỗ trợ bên cạnh, kết quả chung vẫn khó trọn vẹn nếu bạn buông lỏng việc quản lý và kiểm soát."
+  - id: "TV.NO_BOC.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.PHA_QUAN.BAN_BE.05", "TV.NO_BOC.PHA_QUAN.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.02", "TV.NO_BOC.PHA_QUAN_VU_KHUC.BAN_BE.01", "TV.NO_BOC.PHA_QUAN_VU_KHUC.BAN_BE.02", "TV.NO_BOC.PHA_QUAN.BAN_BE.02", "TV.NO_BOC.VU_KHUC_PHA_QUAN.BAN_BE.01"]
+    rule_ids: [18659, 22345, 5754, 19913, 18635, 1081, 22346, 23335, 18706]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ bạn bè và cộng sự của bạn tiềm ẩn nhiều bất ổn, dễ rơi vào cảnh oán trách và phản bội. Bạn rất dễ gặp phải những người hay thay lòng, nói một đằng làm một nẻo khiến lòng tin bị sứt mẻ. Việc quá tin tưởng hoặc nâng đỡ nhầm người có thể dẫn đến chuyện nuôi ong tay áo, tự rước phiền toái. Do đó, bạn cần hết sức thận trọng khi kết giao sâu hoặc chia sẻ quyền lợi với người xung quanh."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.04", "TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_THAI_AM.BAN_BE.01"]
+    rule_ids: [18647, 22385, 18636, 22313, 18707, 22314]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự của bạn dễ biến động theo hoàn cảnh sống, đòi hỏi bạn phải chọn lọc kỹ người đồng hành. Nếu gặp được người hợp duyên, họ rất đắc lực và giúp công việc của bạn phát triển vững vàng hơn. Ngược lại, cũng có những người bên cạnh chỉ hưởng lợi chứ không đóng góp được gì thực chất cho tập thể. Sự sàng lọc khéo léo giúp bạn giữ lại đúng những cộng sự thực sự có ích cho chặng đường dài."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG_THAI_AM.BAN_BE.03", "TV.NO_BOC.THAI_AM_THAI_DUONG.BAN_BE.01"]
+    rule_ids: [18698, 22327]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự của bạn dễ biến động theo hoàn cảnh sinh hoạt, đòi hỏi sự chọn lọc kỹ người đồng hành. Khi đã ổn định vòng tròn giao tế, bạn lại có rất nhiều bạn bè và người sẵn sàng hỗ trợ mình. Sự góp sức từ nhiều phía giúp công việc chung của bạn thêm thuận lợi và có thêm nhân lực tin cậy. Nhờ vậy, bạn dễ nhận được sự giúp đỡ nhiệt tình từ tập thể xung quanh."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [18636, 22313, 18708, 19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Vòng bạn bè và người cộng tác của bạn dễ thay đổi theo từng giai đoạn sống, cần cân nhắc kỹ trước khi gắn bó. Thời gian đầu, bạn thường khó tìm được người đồng hành hết lòng, thậm chí dễ gặp cảnh oán trách hay quay lưng. Dù vậy, một số người hợp tính vẫn có thể mang lại sự hỗ trợ đắc lực cho công việc của bạn. Càng về sau, bạn càng dễ gặp được những người bạn và cộng sự thủy chung, có trước có sau."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAM_LANG.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.03"]
+    rule_ids: [18703, 22312, 22309]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới giao tế và cộng sự của bạn hay đổi thay theo hoàn cảnh, đòi hỏi sự sàng lọc kỹ càng. Bạn có sức hút và uy tín tự nhiên, dễ khiến đông đảo người xung quanh hưởng ứng khi bạn đứng ra kêu gọi. Tuy vậy, khi bước vào làm việc cụ thể, nhiều người lại thiếu hiệu quả và không giúp được đúng điều bạn cần. Do đó, bạn nên đánh giá năng lực thực tế của từng người thay vì chỉ dựa vào không khí hưởng ứng ban đầu."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.03", "TV.NO_BOC.THAI_DUONG_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03", "TV.NO_BOC.THAI_DUONG_CU_MON.BAN_BE.02"]
+    rule_ids: [18632, 22384, 18699, 19565, 25922, 22302]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Môi trường bạn bè và cộng sự của bạn dễ biến động theo hoàn cảnh sống, cần chọn lọc kỹ người đồng hành. Xung quanh bạn có thể có khá nhiều người quen biết hoặc làm việc chung, nhưng mối liên kết thường không bền. Người dưới hoặc bạn bè dễ nảy sinh tâm lý oán trách, thậm chí quay lưng phản bội khi có va chạm quyền lợi. Cảnh người đến rồi đi diễn ra thường xuyên khiến bạn khó duy trì được một tập thể gắn bó lâu dài."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_AM.BAN_BE.03", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.02", "TV.NO_BOC.THAI_AM_THIEN_CO.BAN_BE.01"]
+    rule_ids: [18646, 18694, 22294, 22328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Quan hệ bạn bè và cộng sự quanh bạn dễ thay đổi theo hoàn cảnh, đòi hỏi bạn phải chọn người kỹ lưỡng. Ban đầu bạn hơi khó tìm người hợp ý, nhưng vẫn có duyên gặp được vài người thạo việc để nương tựa. Phần đông người làm việc chung còn lại lại dễ ham vui, làm việc hời hợt và thiếu sự chủ động. Nếu không sàng lọc sớm, bạn rất dễ mất thời gian vào những mối quan hệ thiếu hiệu quả."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG_THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313, 18654, 22332, 18709, 22333]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự của bạn thường biến động theo môi trường sống nên rất cần sự chọn lọc ban đầu. Bù lại, bạn dễ gặp được đông đảo người đồng hành vừa đắc lực vừa sống có nghĩa tình với mình. Họ sẵn sàng đứng ra bảo vệ bạn khi gặp khó khăn và chung tay giúp bạn gây dựng sự nghiệp vững vàng. Những mối quan hệ chân thành này là nguồn nâng đỡ quý giá giúp công việc của bạn ngày càng khởi sắc."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.03", "TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THAI_DUONG_THIEN_LUONG.BAN_BE.02"]
+    rule_ids: [18632, 22384, 18654, 22332, 18655, 18701]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Vòng bạn bè và người cộng tác của bạn dễ đổi thay theo hoàn cảnh, đòi hỏi sự lựa chọn cẩn trọng. Dù xung quanh có nhiều người quen biết, sự gắn bó với bạn thường lúc ở lúc đi chứ không bền. Nhiều người phụ giúp còn thiếu năng lực thực tế, khó gánh vác được việc quan trọng. Bạn cần tỉnh táo giữ khoảng cách vừa phải và tránh kỳ vọng quá lớn vào sự hỗ trợ bên ngoài."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.01", "TV.NO_BOC.THIEN_CO_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [18627, 22292, 18651, 18695, 19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự của bạn dễ biến động theo môi trường sống, cần chọn lọc kỹ người đồng hành. Một số người khéo tính toán có thể mang lại lợi ích cho công việc của bạn trong những giai đoạn nhất định. Tuy vậy, người cộng tác trẻ tuổi thường thiếu bền bỉ, dễ gây điều tiếng và không thật sự hết lòng với bạn. Sự thiếu chân thành cùng tâm lý hay oán trách khiến bạn khó giữ được mối quan hệ hợp tác lâu dài."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THAM_LANG.BAN_BE.02", "TV.NO_BOC.TU_VI_THAM_LANG.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05"]
+    rule_ids: [18624, 22285, 18649, 18690, 19859]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ bạn bè và cộng sự của bạn hay đổi thay theo hoàn cảnh sinh hoạt nên cần chọn người đồng hành kỹ. Bạn vẫn có thể duy trì được người làm việc chung và nhận sự hỗ trợ giúp tăng thêm nguồn thu. Tuy nhiên, số người thực sự giúp việc không nhiều, và uy quyền dẫn dắt của bạn cũng dễ bị giảm sút. Dù có người bên cạnh tiếp sức, thành quả chung vẫn khó đạt mức trọn vẹn như bạn mong đợi."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.02", "TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THIEN_LUONG_THIEN_CO.BAN_BE.01"]
+    rule_ids: [18654, 22332, 18627, 22292, 18697, 22334]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự quanh bạn dễ biến động theo hoàn cảnh sống, đòi hỏi sự chọn lọc kỹ càng. Khi tìm được nhóm phù hợp, bạn thường có đông người đồng hành thông minh và sẵn lòng góp sức. Sự chung tay nhiệt tình của họ mang lại nhiều lợi ích thiết thực, giúp công việc thêm khởi sắc. Giữ sự gắn kết chân thành sẽ giúp bạn có thêm chỗ dựa vững vàng."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.04", "TV.NO_BOC.THAM_LANG.BAN_BE.02", "TV.NO_BOC.LIEM_TRINH.BAN_BE.06", "TV.NO_BOC.LIEM_TRINH_THAM_LANG.BAN_BE.01"]
+    rule_ids: [18641, 18649, 22319, 18711]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối quan hệ bạn bè và người cộng tác của bạn dễ đổi thay theo hoàn cảnh, rất cần chọn lọc kỹ người đi cùng. Trong phần lớn thời gian trẻ, bạn thường thiếu người hỗ trợ đắc lực hoặc gặp người làm việc thiếu hiệu quả. Đáng ngại hơn là tình trạng người từng thân cận dễ thay lòng, quay lưng phản bội lại niềm tin của bạn. Phải đến chặng đời về sau, bạn mới dần có được những người cộng sự thực sự tận tâm bên cạnh."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_THAI_AM.BAN_BE.01", "TV.NO_BOC.THAI_AM.BAN_BE.03"]
+    rule_ids: [18636, 22313, 18707, 22314, 18646]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự của bạn dễ biến động theo hoàn cảnh sinh hoạt, đòi hỏi sự chọn lọc kỹ người đồng hành. Dù thời gian đầu tìm người hỗ trợ có phần chậm rãi, bạn lại rất có duyên gặp được cộng sự đắc lực. Những người cộng tác với bạn thường tận tụy, làm được việc và mang lại nhiều lợi ích thiết thực. Sự nâng đỡ ăn ý từ tập thể xung quanh giúp công việc của bạn ngày càng thuận lợi và khởi sắc."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG_THAI_AM.BAN_BE.03", "TV.NO_BOC.THAI_AM_THAI_DUONG.BAN_BE.01"]
+    rule_ids: [18698, 22327]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Vòng kết nối bạn bè và cộng sự của bạn hay thay đổi theo hoàn cảnh sống nên cần chọn người kỹ càng. Khi đã thiết lập được sự tin cậy, bạn thường có khá đông người sẵn sàng hỗ trợ và đồng hành. Sự phối hợp nhịp nhàng giữa nhiều người giúp việc chung của bạn diễn ra suôn sẻ và nhẹ nhàng hơn. Mối quan hệ xã hội rộng rãi mang lại cho bạn nhiều thuận lợi đáng kể trong công việc hằng ngày."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [18636, 22313, 18708, 19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và người làm việc chung của bạn dễ biến động theo hoàn cảnh, cần chọn lọc kỹ người đồng hành. Giai đoạn đầu, bạn thường khó tìm được cộng sự gắn bó và dễ gặp chuyện oán trách, thay người liên tục. Dù vẫn có một số người hỗ trợ đắc lực, sự đồng lòng tuyệt đối trong tập thể lại khá hiếm hoi. Đến tuổi về sau, bạn mới thực sự gặp được những người bạn trung nghĩa, sẵn sàng gắn bó lâu dài."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.VU_KHUC_THAM_LANG.BAN_BE.01", "TV.NO_BOC.VU_KHUC.BAN_BE.03"]
+    rule_ids: [18703, 22312, 22309]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự của bạn dễ biến động theo hoàn cảnh sinh hoạt, đòi hỏi sự chọn lọc kỹ người đồng hành. Bạn có tiếng nói và uy tín rõ rệt, mỗi lần phát động việc chung đều có rất đông người hưởng ứng. Tuy nhiên, khi bắt tay vào thực hiện, người bên cạnh lại khó đáp ứng yêu cầu và ít mang lại kết quả. Bạn cần đánh giá đúng năng lực thực tế của từng người thay vì chỉ dựa vào sự hưởng ứng đông đảo ban đầu."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THAI_DUONG.BAN_BE.02", "TV.NO_BOC.THAI_DUONG_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03", "TV.NO_BOC.THAI_DUONG_CU_MON.BAN_BE.02"]
+    rule_ids: [18631, 18699, 19565, 25922, 22302]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự của bạn dễ biến động theo hoàn cảnh sinh hoạt, đòi hỏi chọn lọc kỹ người đi cùng. Bạn có thể thu hút được khá đông người cộng tác và nhận lại những lợi ích nhất định từ họ. Dù vậy, bên dưới bề ngoài đông vui đó lại tiềm ẩn nhiều lời oán trách, thậm chí dễ xảy ra phản bội. Người hỗ trợ bạn thường hay thay đổi nên bạn cần giữ sự tỉnh táo trong mọi thỏa thuận chung."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO.BAN_BE.03", "TV.NO_BOC.THAI_AM.BAN_BE.04", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.01", "TV.NO_BOC.THIEN_CO_THAI_AM.BAN_BE.02", "TV.NO_BOC.THAI_AM_THIEN_CO.BAN_BE.01"]
+    rule_ids: [18628, 22293, 18647, 22385, 18694, 22294, 22328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Vòng bạn bè và người cộng tác của bạn dễ đổi thay theo hoàn cảnh sống, cần chọn lọc kỹ người đồng hành. Phần nhiều người bên cạnh bạn thiếu tinh thần trách nhiệm, hay ham chơi và không giúp được việc. Không chỉ làm chậm tiến độ chung, một số người còn dễ nảy sinh tâm lý oán trách ngược lại bạn. Vì thế, bạn nên giữ sự độc lập trong các việc quan trọng và tránh dựa dẫm vào số đông."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_DONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_DONG_THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_LUONG_THIEN_DONG.BAN_BE.01"]
+    rule_ids: [18636, 22313, 18654, 22332, 18709, 22333]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Các mối quan hệ bạn bè và cộng sự của bạn dễ thay đổi theo môi trường sống nên cần chọn lọc kỹ. Khi đã chọn đúng người, bạn sẽ có được tập thể đông đảo, vừa giỏi việc vừa hết lòng bảo vệ bạn. Những người cộng sự trung nghĩa này sẵn sàng sát cánh cùng bạn vượt khó để gây dựng nền tảng sự nghiệp. Sự đồng lòng hiếm có ấy giúp bạn luôn có điểm tựa vững chắc trong nhiều giai đoạn quan trọng."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THAI_DUONG.BAN_BE.02", "TV.NO_BOC.THAI_DUONG_THIEN_LUONG.BAN_BE.01"]
+    rule_ids: [18654, 22332, 18631, 18700]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự quanh bạn dễ biến động theo hoàn cảnh sinh hoạt, đòi hỏi chọn lọc kỹ người đồng hành. Khi gắn bó với đúng tập thể, bạn thường có khá đông người hỗ trợ nhiệt tình và làm lợi cho mình. Những cộng sự đáng tin cậy ấy góp phần giúp công việc của bạn ngày càng mở mang và thêm phần vững vàng. Sự tương trợ rõ rệt từ bạn bè và người dưới giúp bạn giảm bớt nhiều áp lực khi gánh việc lớn."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_CO.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.01", "TV.NO_BOC.THIEN_CO_CU_MON.BAN_BE.01", "TV.NO_BOC.CU_MON.BAN_BE.02", "TV.NO_BOC.CU_MON.BAN_BE.03"]
+    rule_ids: [18627, 22292, 18651, 18695, 19565, 25922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mối quan hệ bạn bè và cộng sự của bạn dễ đổi thay theo hoàn cảnh sống, cần chọn lọc kỹ người đồng hành. Bạn có thể gặp những người nhanh nhạy giúp ích cho công việc, nhưng sự tin cậy giữa hai bên không cao. Đặc biệt với người cộng tác trẻ tuổi, họ dễ gây điều tiếng, thiếu thật lòng và không gắn bó lâu bền. Tình trạng oán trách hoặc quay lưng có thể xảy ra nếu bạn chia sẻ quá nhiều bí mật cá nhân."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.TU_VI.BAN_BE.02", "TV.NO_BOC.THAM_LANG.BAN_BE.02", "TV.NO_BOC.TU_VI_THAM_LANG.BAN_BE.01", "TV.NO_BOC.TU_VI.BAN_BE.05"]
+    rule_ids: [18624, 22285, 18649, 18690, 19859]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới bạn bè và cộng sự của bạn dễ biến động theo hoàn cảnh sinh hoạt, đòi hỏi sự chọn lọc kỹ người đồng hành. Bạn vẫn giữ được người làm việc chung và nhận sự hỗ trợ hữu ích cho chuyện kiếm tiền. Thế nhưng số người thực sự gánh vác cùng bạn không nhiều, còn uy quyền điều phối của bạn lại dễ suy giảm. Dù có người giúp sức bên cạnh, kết quả đạt được thường chỉ ở mức vừa phải chứ khó thành lớn."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.THIEN_LUONG.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.01", "TV.NO_BOC.THIEN_CO.BAN_BE.02", "TV.NO_BOC.THIEN_CO_THIEN_LUONG.BAN_BE.02", "TV.NO_BOC.THIEN_LUONG_THIEN_CO.BAN_BE.01"]
+    rule_ids: [18654, 22332, 18627, 22292, 18697, 22334]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Mạng lưới giao tế và cộng sự của bạn dễ thay đổi theo hoàn cảnh sống, rất cần chọn kỹ người đi cùng. Khi chọn đúng tập thể, bạn thường có đông người hỗ trợ nhiệt tình và thạo việc. Sự đóng góp thiết thực của họ giúp công việc chung thêm khởi sắc và vững vàng. Biết trân trọng những người đồng hành này sẽ mang lại nhiều thuận lợi lâu dài."
+  - id: "TV.NO_BOC.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "ban_be"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.NO_BOC.LIEM_TRINH.BAN_BE.04", "TV.NO_BOC.THAM_LANG.BAN_BE.02", "TV.NO_BOC.LIEM_TRINH.BAN_BE.06", "TV.NO_BOC.LIEM_TRINH_THAM_LANG.BAN_BE.01"]
+    rule_ids: [18641, 18649, 22319, 18711]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-12-01"
+    loi:
+      - "Quan hệ bạn bè và cộng sự của bạn hay biến động theo hoàn cảnh sinh hoạt, đòi hỏi sự sàng lọc kỹ càng. Bạn thường ít có được người giúp việc đắc lực, thậm chí gặp người cộng tác nhưng năng lực rất hạn chế. Sự gắn bó thời trẻ cũng dễ đứt gãy vì tình trạng thiếu trung thành hoặc phản bội lòng tin của nhau. Phải đợi đến chặng đời về sau, bạn mới gặp được những người bạn và cộng sự thực sự tận tâm."

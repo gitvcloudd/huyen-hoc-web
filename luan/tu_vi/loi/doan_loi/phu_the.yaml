@@ -1,0 +1,2306 @@
+# Thư viện 144 đoạn lõi cung Phu Thê (WP6, Nam phái — 120 có chính tinh + 24 Vô Chính Diệu)
+muc_loi:
+  - id: "TV.PHU_THE.LOI.CU_MON.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.18", "TV.PHU_THE.CU_MON.TINH_CAM.19", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07", "TV.PHU_THE.CU_MON.TINH_CAM.08", "TV.PHU_THE.CU_MON.TINH_CAM.09"]
+    rule_ids: [12945, 21120, 21469, 5851, 10414, 10415, 10416, 12129, 13010, 14394, 19559, 23879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn vừa có nét xứng đôi, sang giàu danh giá, lại vừa tiềm ẩn nhiều bất hòa trong đời sống chung. Trước lúc thành đôi, bạn dễ gặp trắc trở tình duyên, còn khi chung sống lại hay cãi vã vì tính tình khác biệt. Tình trạng ấy dễ khiến vợ chồng xa cách, mang điều tiếng không hay, thậm chí phải trải qua hai lần gắn bó. Với xu hướng này, bạn hợp kết đôi cùng người lớn tuổi hơn để đời sống vợ chồng bớt bất mãn và giữ được phúc ấm lâu dài."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_THIEN_TUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10"]
+    rule_ids: [19765, 21108, 4187, 4485, 10355, 21125, 21624, 22138]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn mang nét đan xen khi bạn đời thường ưa nhìn, hiền hòa và tính nết rất đứng đắn. Tuy nhiên, sự cương nghị khiến hai người tuy nể trọng nhau nhưng lại hay lấn át, dễ dẫn đến cãi vã và bất hòa. Đường gia đạo của bạn cũng dễ gặp bất lợi như bị người khác phái lừa dối, kết đôi với người còn nghèo hoặc dễ chia cách. Do đó, việc lập gia đình muộn hoặc chọn bạn đời nhiều tuổi hơn sẽ giúp bạn hạn chế cảnh lỡ dở nhiều lần."
+  - id: "TV.PHU_THE.LOI.PHA_QUAN.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.13", "TV.PHU_THE.PHA_QUAN.TINH_CAM.09", "TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03"]
+    rule_ids: [10436, 10437, 4217, 14236, 25767, 19909, 21630]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tình cảm của bạn dễ gặp trắc trở vì duyên nợ lứa đôi ít khi trọn vẹn từ đầu. Dù cuộc sống chung có phần khá giả, hai người lại dễ nảy sinh ghen tuông hoặc hiểu lầm. Đường hôn nhân thường đến chậm và dễ trải qua quãng thời gian phải ở xa nhau. Bạn nên kết hôn muộn, giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG.TINH_CAM.14"]
+    rule_ids: [10379, 10380, 10381, 10382]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện cưới xin của bạn thường gặp nhiều trắc trở, khó diễn ra suôn sẻ ngay từ đầu. Nếu lập gia đình quá sớm, hai người dễ gặp những chuyện chẳng lành trong đời sống chung. Vì thế, bạn nên tính chuyện kết hôn muộn hơn để giữ được sự êm ấm và bình an."
+  - id: "TV.PHU_THE.LOI.THAM_LANG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAM_LANG.TINH_CAM.08"]
+    rule_ids: [21116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường hôn nhân của bạn thường thiếu sự tương xứng vì hai người khó thực sự đẹp đôi khi sánh bước. Chuyện tình cảm cũng dễ trải qua nhiều thử thách và biến động, khiến sự gắn kết ban đầu khó bền lâu. Do vậy, bạn cần sự kiên nhẫn cùng ranh giới rõ ràng để giữ gìn tình cảm đôi lứa. Việc lập gia đình muộn sẽ giúp mối quan hệ vững vàng hơn và giảm bớt cảnh lỡ dở."
+  - id: "TV.PHU_THE.LOI.THAT_SAT.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAT_SAT.TINH_CAM.09", "TV.PHU_THE.THAT_SAT.TINH_CAM.07", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04"]
+    rule_ids: [10432, 10433, 4309, 12132, 18205, 19703, 21133]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn đời của bạn thường là con trưởng và có vị thế danh giá. Tuy nhiên, cuộc sống vợ chồng lại dễ xảy ra bất hòa, sứt mẻ hoặc cảnh cô đơn lạnh lẽo. Nếu lập gia đình quá sớm, hai người càng khó tránh khỏi xung đột dẫn đến chia cách. Vì thế, dù là nam hay nữ, bạn đều không nên kết hôn sớm để tránh tổn thương tình cảm."
+  - id: "TV.PHU_THE.LOI.THIEN_CO.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_CO.TINH_CAM.11", "TV.PHU_THE.THIEN_CO.TINH_CAM.09", "TV.PHU_THE.THIEN_CO.TINH_CAM.01"]
+    rule_ids: [10389, 10390, 10391, 4346, 2732]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống tình cảm của bạn dễ nảy sinh bất đồng do hai người có nhiều điểm không hợp tính. Người bạn đời thường mang nét ương ngạnh, hơi khó chiều nên lúc chung sống hay xảy ra va chạm. Dù có duyên gặp gỡ sớm từ thuở trẻ, chuyện lập gia đình vẫn thường đến muộn màng hơn. Bạn nên chọn kết hôn muộn với nửa kia chín chắn hoặc là con trưởng để giữ mái ấm yên ổn."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG_THAI_AM.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM_THIEN_DONG.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.02", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [18269, 21106, 2613, 2652, 10365, 12126, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tình cảm của bạn khá thuận lợi, hai người dễ sớm nên duyên nhờ quen biết trước hoặc qua sự gắn kết của hai gia đình. Người bạn đời thường có ngoại hình ưa nhìn, tính nết hiền hậu và biết vun vén. Sau khi cưới, nửa kia và bạn rất đẹp đôi, dễ cùng nhau gây dựng cuộc sống khá giả, sung túc. Trong sinh hoạt chung, hai người luôn biết nể trọng và nâng đỡ nhau nhiều mặt."
+  - id: "TV.PHU_THE.LOI.THIEN_LUONG.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_LUONG.TINH_CAM.16", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.06", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.15", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.12", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [10428, 10429, 2712, 5854, 4425, 18203, 21129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện hôn nhân của bạn diễn ra khá suôn sẻ, hai người dễ sớm lập gia đình và gây dựng cuộc sống danh giá. Người bạn đời thường là con trưởng, tính tình đảm đang, tài hoa, lịch thiệp và giàu lòng nhân hậu. Về ngoại hình, nửa kia có vóc dáng hơi đầy đặn nhưng vẫn giữ nét xinh xắn và rất có duyên. Hai bạn hợp thành đôi lứa thanh cao, gắn bó hòa thuận và an vui dài lâu."
+  - id: "TV.PHU_THE.LOI.TU_VI.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.TU_VI.TINH_CAM.13", "TV.PHU_THE.TU_VI.TINH_CAM.14", "TV.PHU_THE.TU_VI.TINH_CAM.07"]
+    rule_ids: [10347, 12115, 12116, 21084]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cuộc sống hôn nhân của bạn nhìn chung giữ ở mức bình dị, nhưng bạn thường kết hôn muộn hơn người khác. Người bạn đời của bạn có nét tính tình cương nghị, đồng thời vẫn giữ được sự hiền hậu trong nếp sống gia đình. Một khi đã gắn kết, hai vợ chồng biết đồng lòng chung lưng một dạ để đi cùng nhau đến lúc bạc đầu."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_THIEN_PHU.TY"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VU_KHUC_THIEN_PHU.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09"]
+    rule_ids: [10370, 13807, 18169, 18183, 21101]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn mang hai sắc thái đan xen khi vừa yêu chiều, tôn trọng nhau lại vừa dễ phát sinh bất hòa. Nếu cả hai cùng giữ thái độ cứng rắn, mối quan hệ dễ rạn nứt nên rất cần sự nhường nhịn để giữ hòa khí. Bù lại, sau khi kết hôn hai người làm ăn thuận lợi, tiền bạc vào nhiều và chung hưởng giàu sang đến lúc bạc đầu. Để giảm bớt va chạm, bạn hợp kết hôn muộn và chọn người bạn đời ngang tuổi với mình."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_THAT_SAT.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH_THAT_SAT.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.09", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03"]
+    rule_ids: [18277, 21110, 21625, 19765, 21108, 4187, 10356, 12132, 18205, 19703]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn gặp nhiều thử thách khi hai vợ chồng dễ bất đồng quan điểm, khó tránh khỏi sứt mẻ hay chia cách. Dù bạn đời thường là người đoan chính, bạn lại dễ bị người khác phái lừa dối hoặc phải chịu cảnh cô đơn trong hôn nhân. Đường gia đạo cũng tiềm ẩn nguy cơ kết hôn nhiều lần, gặp hoàn cảnh kinh tế khó khăn hoặc vướng nhiều nỗi buồn thương. Bởi thế, cả nam lẫn nữ đều không nên lập gia đình sớm để hạn chế những trắc trở về sau."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG_THAI_AM.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG_THAI_AM.TINH_CAM.02", "TV.PHU_THE.THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM.TINH_CAM.02", "TV.PHU_THE.THAI_AM_THAI_DUONG.TINH_CAM.02", "TV.PHU_THE.THAI_DUONG_THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM_THAI_DUONG.TINH_CAM.01"]
+    rule_ids: [18258, 21098, 1022, 12125, 2614, 10385, 19764]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện hôn nhân của bạn có nhiều nét đẹp khi bạn đời thường hiền hậu, tháo vát và đôi bên đều dễ đạt vị thế danh giá. Trong đời sống gia đình, hai vợ chồng rất nể trọng lẫn nhau, cùng hướng đến sự gắn bó lâu dài đến tuổi bạc đầu. Tuy vậy, nếu bạn lập gia đình quá sớm, hai người dễ gặp cảnh chia tay hoặc phải xa cách một thời gian rồi mới sum họp. Do đó, bạn nên tính chuyện kết hôn muộn hơn để tránh cảnh cách xa và giữ trọn vẹn duyên lành của mình."
+  - id: "TV.PHU_THE.LOI.THIEN_CO.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_CO.TINH_CAM.11", "TV.PHU_THE.THIEN_CO.TINH_CAM.09", "TV.PHU_THE.THIEN_CO.TINH_CAM.01"]
+    rule_ids: [10389, 10390, 10391, 4346, 2732]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tình cảm của bạn dễ phát sinh bất hòa do hai người có nhiều điểm không hợp tính nhau. Người bạn đời thường mang nét tính cách ương ngạnh và có phần khó chiều trong sinh hoạt hằng ngày. Dù đôi khi có cơ hội kết duyên từ sớm, chuyện lập gia đình nhìn chung vẫn hay đến muộn. Bạn nên lập gia đình trễ hơn một nhịp và chọn người chín chắn, vững vàng để giữ sự êm ấm."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG_CU_MON.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_CU_MON.TINH_CAM.06", "TV.PHU_THE.THIEN_DONG_CU_MON.TINH_CAM.01", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06"]
+    rule_ids: [12945, 21120, 21469, 12112, 23880, 18178, 2653, 10367, 12129, 13010]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn gặp nhiều trắc trở từ trước lúc cưới, dễ nảy sinh chuyện chẳng lành và nỗi bất mãn. Khi chung sống, hai vợ chồng tuy thông minh, lanh lợi nhưng lại hay bất hòa, khó đồng lòng. Đường lương duyên dễ bị gián đoạn, có lúc phải xa cách lâu ngày mới đoàn tụ hoặc trải qua nhiều lần gắn bó. Để chuyện hôn nhân bớt dang dở, bạn nên kết đôi với người bạn đời nhiều tuổi hơn mình."
+  - id: "TV.PHU_THE.LOI.THIEN_LUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_LUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.15", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [2719, 5854, 18203, 21129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường hôn nhân của bạn rất hài hòa khi hai người tạo thành đôi lứa thanh cao và có vị thế vững vàng. Người bạn đời thường sở hữu nhan sắc ưa nhìn, vóc dáng hơi đầy đặn nhưng vẫn xinh xắn và có duyên. Bên cạnh vẻ ngoài thu hút, nửa kia còn mang phong thái phong lưu, tài hoa và hiểu chuyện. Hai bạn dễ đồng hành ăn ý, cùng nhau hưởng cuộc sống an vui bền lâu."
+  - id: "TV.PHU_THE.LOI.THIEN_PHU.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_PHU.TINH_CAM.08", "TV.PHU_THE.THIEN_PHU.TINH_CAM.05", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02"]
+    rule_ids: [10398, 10399, 10400, 10401, 4455, 18183]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm và đời sống vợ chồng của bạn có hai mặt đan xen khá rõ rệt. Hai người dễ xây dựng được cuộc sống gia đình sung túc, đầy đủ về mặt kinh tế. Khi hòa hợp, bạn và bạn đời hết mực yêu chiều, giữ sự tôn trọng lẫn nhau trong cách cư xử. Dù vậy, đời sống chung vẫn hay nảy sinh những lúc cãi vã, bất hòa làm sứt mẻ không khí gia đình."
+  - id: "TV.PHU_THE.LOI.THIEN_TUONG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.12", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10"]
+    rule_ids: [10422, 10423, 10424, 10425, 4485, 21125, 21624, 22138]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Người bạn đời của bạn thường đứng đắn, cương nghị, có ngoại hình ưa nhìn và nền tảng gia đình khá giả. Nửa kia vừa khôn ngoan, đảm đang, hiền thục lại có năng lực và vị thế tốt trong công việc. Tuy hai người rất nể trọng nhau nhưng vì đều cứng cỏi nên đôi lúc hay lấn át gây cãi vã. Bạn nên lập gia đình muộn và chọn người lớn tuổi hơn để giữ hòa khí bền lâu."
+  - id: "TV.PHU_THE.LOI.TU_VI_PHA_QUAN.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03", "TV.PHU_THE.TU_VI_PHA_QUAN.TINH_CAM.01", "TV.PHU_THE.TU_VI_PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.TU_VI.TINH_CAM.07", "TV.PHU_THE.PHA_QUAN_TU_VI.TINH_CAM.01"]
+    rule_ids: [14236, 25767, 19909, 21630, 10350, 21087, 21084, 21139]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tình duyên của bạn gặp nhiều trắc trở, vợ chồng khó giữ được sự vẹn toàn. Người ấy thường có tính tình cương nghị, hợp hơn với việc bạn kết hôn muộn hoặc chọn bạn đời lớn tuổi. Khi chung sống, hai người hay nảy sinh hờn giận, bất hòa và lời nói thiếu sự êm ấm. Do đó, hôn nhân dễ rơi vào cảnh rạn nứt, xa cách hoặc chia lìa giữa chừng."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_THAM_LANG.SUU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VU_KHUC_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09", "TV.PHU_THE.THAM_LANG.TINH_CAM.08"]
+    rule_ids: [10372, 13807, 18169, 21101, 21116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Hai bạn đều là người tài giỏi, đảm đang và việc làm ăn sau khi cưới thường mang lại nhiều tiền bạc. Tuy nhiên, đường tình cảm dễ gặp thử thách vì cả hai cá tính đều mạnh mẽ hoặc thiếu sự hài hòa ban đầu. Nếu kết hôn quá sớm hay giữ thái độ cứng rắn đối đầu nhau, hôn nhân rất dễ rạn nứt và chia xa. Bạn nên lập gia đình muộn, ưu tiên chênh lệch tuổi tác và biết nhường quyền cho nhau để bền vững hơn."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH.TINH_CAM.10", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01"]
+    rule_ids: [10352, 10353, 19765, 21108, 4187]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường tình cảm của bạn dễ gặp nhiều trắc trở nên chuyện lập gia đình thường đến muộn. Trong lúc tìm hiểu, bạn cần tỉnh táo để tránh bị người khác giới thiếu chân thành làm tổn thương. Quá trình tìm kiếm người bạn đời có thể khá chật vật hoặc gắn bó từ lúc nửa kia còn khó khăn về kinh tế. Bạn nên kết hôn muộn, chọn người chín chắn và vững vàng để giữ mái ấm bền lâu."
+  - id: "TV.PHU_THE.LOI.PHA_QUAN.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.11", "TV.PHU_THE.PHA_QUAN.TINH_CAM.10", "TV.PHU_THE.PHA_QUAN.TINH_CAM.09", "TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03"]
+    rule_ids: [10438, 10439, 5855, 4217, 14236, 25767, 19909, 21630]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường hôn nhân của bạn dễ gặp nhiều sóng gió vì duyên nợ lứa đôi ít khi bằng phẳng. Khi chung sống, hai người hay bất đồng sâu sắc, dễ nảy sinh ghen tuông khiến tình cảm hao mòn và gia đạo kém yên. Bạn nên kết hôn muộn, ưu tiên chọn người bạn đời chín chắn, biết trân trọng gia đình. Cả hai cũng cần giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG_CU_MON.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.THAI_DUONG.TINH_CAM.07", "TV.PHU_THE.THAI_DUONG_CU_MON.TINH_CAM.03", "TV.PHU_THE.CU_MON_THAI_DUONG.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07", "TV.PHU_THE.CU_MON.TINH_CAM.08"]
+    rule_ids: [12945, 21120, 21469, 21096, 10383, 25743, 12129, 13010, 14394, 19559]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn thường gặp trắc trở ngay từ lúc chưa cưới. Trong đời sống chung, một trong hai người hay có thái độ ngang bướng, trong lòng dễ mang nỗi bất mãn. Vợ chồng vì thế khó thuận hòa, dễ bất an, xa cách hoặc vướng điều tiếng không hay. Dù vậy, nếu kết hôn muộn và chọn người nhiều tuổi hơn, bạn có thể nhờ bạn đời mà sống sung túc đến già."
+  - id: "TV.PHU_THE.LOI.THAM_LANG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAM_LANG.TINH_CAM.15", "TV.PHU_THE.THAM_LANG.TINH_CAM.13", "TV.PHU_THE.THAM_LANG.TINH_CAM.08"]
+    rule_ids: [10410, 10411, 4246, 21116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tình cảm của bạn dễ chóng đến nhưng cũng mau nguội, hai người hay thiếu sự tương xứng lúc ban đầu. Người bạn đời thường có tính hay ghen, dễ là con trưởng, đôi khi hoàn cảnh kinh tế còn khó khăn hoặc thiếu chín chắn. Nếu vội vàng gắn bó sớm, cuộc sống chung dễ phát sinh bất hòa khiến tình cảm phai nhạt. Bạn nên kết hôn muộn, giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.THAT_SAT.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAT_SAT.TINH_CAM.08", "TV.PHU_THE.THAT_SAT.TINH_CAM.07", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04"]
+    rule_ids: [10430, 10431, 4309, 12132, 18205, 19703, 21133]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Người bạn đời của bạn thường là con trưởng, tính khí cương cường, có tài năng và vị thế đáng nể. Tuy cả hai đều giỏi giang và đảm đang, nửa kia lại dễ nóng nảy hoặc hay ghen tuông. Đời sống tình cảm cũng khó giữ được sự êm ả hoàn toàn, đôi lúc dễ thấy hụt hẫng hoặc sứt mẻ. Bạn nên kết hôn muộn và chọn lúc cả hai đủ chín chắn để giữ mái ấm bền vững."
+  - id: "TV.PHU_THE.LOI.THIEN_CO_THAI_AM.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_AM_THIEN_CO.TINH_CAM.02", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.04", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.07", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.03", "TV.PHU_THE.THAI_AM_THIEN_CO.TINH_CAM.01"]
+    rule_ids: [2615, 4349, 10395, 2732, 21094, 21115]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tình duyên và việc cưới hỏi của bạn thường gặp không ít trở ngại ở giai đoạn đầu. Cả hai đều có năng lực riêng, người bạn đời dễ có ngoại hình ưa nhìn và khéo thu vén nhà cửa. Tuy vậy, đôi bên hay bướng bỉnh, dễ ghen tuông hờn dỗi và có phần nể nang nhau một chiều. Bạn nên lập gia đình muộn và chọn người chín chắn, vững vàng để giảm bớt va chạm trong đời sống chung."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG_THIEN_LUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.05", "TV.PHU_THE.THIEN_LUONG_THIEN_DONG.TINH_CAM.02", "TV.PHU_THE.THIEN_LUONG_THIEN_DONG.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.02", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01"]
+    rule_ids: [12122, 18272, 21107, 21647, 23940, 2663, 2720, 4422, 7016, 10364, 18203]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường lập gia đình khá sớm với người bạn đời có thể là đồng hương hoặc họ hàng xa. Hai người dễ quen biết nhau từ trước qua anh em hoặc gia đình hai bên rồi gắn bó. Sau khi kết hôn, nửa kia và bạn rất xứng đôi, cả hai đều có diện mạo ưa nhìn. Cuộc sống chung cũng thuận lợi, kinh tế ngày càng sung túc và vui vẻ bên nhau dài lâu."
+  - id: "TV.PHU_THE.LOI.TU_VI_THIEN_PHU.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.TU_VI_THIEN_PHU.TINH_CAM.03", "TV.PHU_THE.TU_VI_THIEN_PHU.TINH_CAM.01", "TV.PHU_THE.TU_VI_THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.TU_VI.TINH_CAM.07"]
+    rule_ids: [18248, 21085, 5845, 12119, 18183, 21084]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn thường êm ấm, hòa hợp và gắn bó thủy chung đến tuổi già. Bạn đời thường là người hiền hậu nhưng cũng có nét tính tình cương nghị, giúp gia đình ngày càng thịnh vượng. Trong cách đối đãi, hai người hết mực yêu chiều, biết tôn trọng nhau và giữ được sự xứng đôi. Bạn có thể kết hôn hơi muộn một chút, nhưng khi đã thành đôi thì gia đạo rất bền vững, đủ đầy."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_THIEN_TUONG.DAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_THIEN_TUONG.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC_THIEN_TUONG.TINH_CAM.03", "TV.PHU_THE.VU_KHUC.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08"]
+    rule_ids: [4485, 5849, 10371, 13807, 18169, 18265, 21101, 21125]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp người bạn đời tương xứng về hoàn cảnh, nam gặp vợ đẹp đảm đang, nữ gặp chồng hiền hậu, có vị thế. Đời sống chung có nền tảng kinh tế tốt, lúc đầu khá hòa thuận và việc làm ăn dễ thu nhiều tiền bạc. Tuy nhiên, cả hai đều có cá tính mạnh, dễ lấn át nhau nên về sau hay xảy ra cãi vã, xích mích. Bạn nên kết hôn muộn, nữ hợp lấy chồng nhiều tuổi và cả hai cần nhường nhịn nhau để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_PHA_QUAN.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_PHA_QUAN.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_PHA_QUAN.TINH_CAM.02"]
+    rule_ids: [19765, 21108, 14236, 25767, 19909, 21630, 4187, 10357, 18278]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm và hôn nhân của bạn dễ gặp nhiều trắc trở, duyên nợ ít khi được trọn vẹn. Bạn dễ phải kết hôn muộn hoặc có nguy cơ trải qua nhiều lần lập gia đình trong đời. Trong chuyện yêu đương, bạn cũng dễ gặp tình huống bị người khác phái lừa dối, thiếu thành thật. Khi sống chung, vợ chồng dễ bất hòa, thường xuyên phải xa cách nhau và sinh kế cũng gặp nhiều khó khăn."
+  - id: "TV.PHU_THE.LOI.THAI_AM.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_AM.TINH_CAM.22", "TV.PHU_THE.THAI_AM.TINH_CAM.16"]
+    rule_ids: [10405, 10406, 10407, 2616, 2617]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường tình duyên của bạn hay gặp trở ngại trong việc cưới xin và thường đi xa mới gặp nửa kia. Hai người dễ gắn bó từ lúc kinh tế còn thiếu thốn, vướng chuyện buồn lo hoặc sức khỏe suy giảm. Khi sống chung, đôi bên dễ bất hòa vì tính cách khắt khe hay thiếu sự bao dung, thẳng thắn. Bạn nên kết hôn muộn, giữ ranh giới rõ ràng và vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG_THIEN_LUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG.TINH_CAM.07", "TV.PHU_THE.THIEN_LUONG_THAI_DUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [21096, 4423, 18203, 21129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm và gia đình của bạn thường rất tốt đẹp, mang lại sự êm ấm lẫn thuận lợi về tiền bạc. Bạn dễ gặp người bạn đời có nhan sắc, vóc dáng đầy đặn nhưng vẫn giữ được nét xinh xắn và có duyên. Người bạn đời còn có thể hỗ trợ đắc lực cho công việc của bạn, giúp cuộc sống ngày càng khá giả. Dù vậy, việc lập gia đình muộn một chút vẫn thuận lợi hơn so với kết hôn quá sớm."
+  - id: "TV.PHU_THE.LOI.THIEN_CO_CU_MON.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_CU_MON.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07", "TV.PHU_THE.CU_MON.TINH_CAM.08"]
+    rule_ids: [12945, 21120, 21469, 2732, 4348, 10393, 12129, 13010, 14394, 19559]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn đời của bạn thường là người tài giỏi, có vị thế xã hội hoặc ngoại hình nổi bật. Tuy vậy, chuyện tình cảm trước hôn nhân dễ trắc trở, còn khi sống chung lại hay nảy sinh bất mãn và cãi vã. Do đối phương có phần ương ngạnh, nếu kết hôn sớm thì đời sống vợ chồng khó thuận hòa và dễ dẫn đến chia cách. Hôn nhân sẽ bền vững hơn nếu bạn lập gia đình muộn, chọn người hơn tuổi hoặc người nữ gắn bó với chồng là con trưởng."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG.TINH_CAM.17", "TV.PHU_THE.THIEN_DONG.TINH_CAM.18", "TV.PHU_THE.THIEN_DONG.TINH_CAM.22", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [5853, 10359, 12121, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống hôn nhân của bạn khá êm ấm nhờ người bạn đời có tính tình nhân hậu, hiền hòa và biết nghĩ cho gia đình. Nếu lập gia đình muộn một chút, mọi việc cưới xin sẽ suôn sẻ và hai người gắn bó đến tuổi già. Sau khi về chung một nhà, kinh tế của cả hai cũng ngày càng khấm khá, vững vàng. Mái ấm càng thuận lợi khi có sự chênh lệch tuổi tác vừa phải và biết nhường nhịn nhau."
+  - id: "TV.PHU_THE.LOI.THIEN_PHU.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_PHU.TINH_CAM.08", "TV.PHU_THE.THIEN_PHU.TINH_CAM.05", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02"]
+    rule_ids: [10398, 10399, 10400, 10401, 4455, 18183]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bước vào đời sống hôn nhân, kinh tế gia đình của bạn thường khá sung túc, đầy đủ và ít lo thiếu thốn. Ở mặt tình cảm, hai vợ chồng biết yêu chiều, nâng niu và giữ sự tôn trọng lẫn nhau trong cách cư xử. Tuy vậy, nhịp sinh hoạt chung hằng ngày vẫn dễ phát sinh va chạm khiến hai người hay cãi lộn, bất hòa."
+  - id: "TV.PHU_THE.LOI.THIEN_TUONG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.13", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10"]
+    rule_ids: [10426, 10427, 4485, 21125, 21624, 22138]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn đời của bạn dễ là người đứng đắn, cương nghị, có ngoại hình ưa nhìn và tính nết hiền thục. Hai người vốn có sự nể trọng nhau, nhưng vì cá tính mạnh nên khi sống chung dễ lấn át khiến gia đình hay xích mích. Việc cưới xin ban đầu cũng dễ gặp nhiều trở ngại và trắc trở trước khi chính thức về một nhà. Chuyện tình cảm của bạn sẽ êm ổn và tránh được chia cách hơn nếu kết hôn muộn hoặc người nữ lấy chồng nhiều tuổi."
+  - id: "TV.PHU_THE.LOI.TU_VI_THAM_LANG.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.TU_VI_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.TU_VI.TINH_CAM.07", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.THAM_LANG_TU_VI.TINH_CAM.01"]
+    rule_ids: [10351, 21084, 21116, 21119]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện hôn nhân của bạn thường đến muộn, còn người bạn đời dễ có tính cách cương nghị và khá cứng rắn. Nếu kết hôn sớm, đường tình cảm dễ trải qua nhiều thử thách vì hai người thiếu sự tương xứng ban đầu. Ngay cả khi chung sống, trong nhà vẫn hay nảy sinh bất hòa bởi tính ghen tuông từ một phía. Bạn nên lập gia đình muộn và chọn bạn đời hơn tuổi để giữ gìn hạnh phúc bền vững đến già."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_THAT_SAT.MAO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VU_KHUC_THAT_SAT.TINH_CAM.02", "TV.PHU_THE.VU_KHUC_THAT_SAT.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_THAT_SAT.TINH_CAM.03", "TV.PHU_THE.VU_KHUC_THAT_SAT.TINH_CAM.04", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04"]
+    rule_ids: [18266, 21621, 10374, 21102, 25753, 12132, 18205, 19703, 21133]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tình cảm và hôn nhân của bạn thường trải qua nhiều thử thách, khó giữ được sự vẹn toàn ngay từ lần đầu. Cả nam lẫn nữ đều khó lập gia đình sớm vì khi chung sống dễ nảy sinh va chạm và sự cố ngoài ý muốn. Tình cảm vợ chồng dễ rơi vào cảnh sứt mẻ, xa cách hoặc cảm giác lẻ loi ngay trong đời sống chung. Nhiều trường hợp phải đi qua đôi ba lần gắn bó mới có được sự ổn định trong chuyện gia đình."
+  - id: "TV.PHU_THE.LOI.CU_MON.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.20", "TV.PHU_THE.CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.03", "TV.PHU_THE.CU_MON.TINH_CAM.17", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07"]
+    rule_ids: [12945, 21120, 21469, 10417, 10418, 10419, 12112, 23880, 4173, 12129, 13010, 14394]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn dễ gặp trắc trở ngay từ giai đoạn tìm hiểu trước khi tiến tới hôn nhân. Khi đã về chung nhà, vợ chồng thường khó thuận hòa vì trong lòng hay giữ nỗi bất mãn và dễ khác biệt suy nghĩ. Đời sống hôn nhân vì thế dễ gãy đổ, chia tay khiến cả nam lẫn nữ phải qua vài lần chắp nối mới ổn định. Để giảm bớt sóng gió trong chuyện vợ chồng, bạn phù hợp hơn với việc chọn bạn đời nhiều tuổi."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_THIEN_PHU.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THIEN_PHU.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH_THIEN_PHU.TINH_CAM.03"]
+    rule_ids: [19765, 21108, 4187, 10354, 18273, 18183, 21112]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm thời trẻ của bạn dễ gặp trở ngại hoặc dễ bị người khác phái lừa dối nếu vội vàng. Bù lại, nếu lập gia đình muộn, bạn đời của bạn thường cứng cỏi, có danh giá và tạo dựng được cuộc sống sung túc. Dù tính cách hai người đều có nét rắn rỏi, đời sống vợ chồng vẫn giữ được sự đầm ấm, yêu chiều và tôn trọng nhau. Nhờ vậy, khi qua hết những trắc trở ban đầu, hai người có thể gắn bó bền lâu đến tuổi bạc đầu."
+  - id: "TV.PHU_THE.LOI.PHA_QUAN.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.12", "TV.PHU_THE.PHA_QUAN.TINH_CAM.09", "TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03"]
+    rule_ids: [10440, 10441, 4217, 14236, 25767, 19909, 21630]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tình cảm và duyên nợ lứa đôi của bạn thường nhiều trắc trở, khó có được sự trọn vẹn ngay từ đầu. Cuộc sống chung dễ hao tổn tình cảm do sự ghen tuông hoặc thiếu tin tưởng lẫn nhau. Nếu vội vàng lập gia đình quá sớm, hôn nhân của bạn rất dễ gặp biến động và khó giữ ổn định. Bạn nên kết hôn muộn, giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để giữ gìn bền vững."
+  - id: "TV.PHU_THE.LOI.THAI_AM.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_AM.TINH_CAM.22", "TV.PHU_THE.THAI_AM.TINH_CAM.16"]
+    rule_ids: [10405, 10406, 10407, 2616, 2617]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện cưới hỏi của bạn dễ vướng nhiều trở ngại và thường đi xa mới gặp được người bạn đời phù hợp. Hai người có thể gắn bó từ lúc hoàn cảnh còn thiếu thốn hoặc gia đình đang có chuyện buồn lo. Lúc chung sống, đôi bên hay nảy sinh bất hòa do tính cách tính toán, thiếu bao dung hoặc thiếu tin cậy. Bạn nên kết hôn muộn, giữ sự thẳng thắn và ranh giới rõ ràng để giữ cuộc sống bình ổn."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG.TINH_CAM.12", "TV.PHU_THE.THAI_DUONG.TINH_CAM.13", "TV.PHU_THE.THAI_DUONG.TINH_CAM.07"]
+    rule_ids: [5850, 10375, 10376, 10377, 10378, 21096]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống hôn nhân của bạn rất hòa hợp, hai gia đình môn đăng hộ đối và cùng gây dựng vị thế vững vàng. Bạn dễ nhờ người bạn đời mà cuộc sống thêm sung túc, sự nghiệp rộng mở và được nể trọng. Tuy nhiên, nếu lập gia đình quá sớm thì hai người dễ nảy sinh va chạm vì chưa đủ chín chắn. Khi kết hôn muộn hơn một chút, nửa kia và bạn sẽ chung sống êm ấm đến tuổi già."
+  - id: "TV.PHU_THE.LOI.THAM_LANG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAM_LANG.TINH_CAM.14", "TV.PHU_THE.THAM_LANG.TINH_CAM.13", "TV.PHU_THE.THAM_LANG.TINH_CAM.08"]
+    rule_ids: [10408, 10409, 4246, 21116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Người bạn đời của bạn thường là người tài giỏi, có điều kiện kinh tế khá giả hoặc vị thế xã hội tốt. Dù vậy, trong cuộc sống chung dễ xuất hiện tâm lý hay ghen tuông hoặc ham vui bên ngoài. Nếu lập gia đình quá sớm, tình cảm của hai người dễ gặp nhiều thử thách và khó bền vững. Bạn nên kết hôn muộn, giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để giữ gia đạo yên ổn."
+  - id: "TV.PHU_THE.LOI.THAT_SAT.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAT_SAT.TINH_CAM.10", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04"]
+    rule_ids: [10434, 10435, 12132, 18205, 19703, 21133]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện hôn nhân của bạn khó thuận lợi nếu tiến tới sớm, vì cả nam lẫn nữ đều dễ gặp bất hòa ngay từ đầu. Đời sống chung dễ phát sinh nhiều sóng gió và biến cố khiến tình nghĩa vợ chồng khó tránh khỏi sứt mẻ. Ngay cả khi có gia đình, bạn vẫn dễ có cảm giác cô đơn, trống trải trong chính mái ấm của mình. Nhiều người ở xu hướng này thường phải trải qua hai đến ba lần lập gia đình mới có được sự ổn định."
+  - id: "TV.PHU_THE.LOI.THIEN_CO_THIEN_LUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_LUONG_THIEN_CO.TINH_CAM.03", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.02", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.03", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.04", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.05", "TV.PHU_THE.THIEN_LUONG_THIEN_CO.TINH_CAM.01"]
+    rule_ids: [2729, 2732, 4347, 5852, 10392, 12124, 18257, 4424]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ kết hôn sớm với người bạn đời xuất thân từ gia đình lương thiện, gia giáo và thường quen biết từ trước. Nửa kia vừa hiền lương, ưa nhìn lại có vị thế khá giả, hợp thành đôi lứa rất xứng. Dù tính khí đôi bên hơi ương ngạnh và đôi lúc có vài xích mích nhỏ, hai người vẫn dễ cảm thông cho nhau. Nhờ nền tảng chung tốt đẹp, gia đạo ngày càng khấm khá và gắn bó đến tuổi già."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG.TINH_CAM.21", "TV.PHU_THE.THIEN_DONG.TINH_CAM.13", "TV.PHU_THE.THIEN_DONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [10362, 10363, 2680, 18178, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong đời sống chung, bạn và người bạn đời dễ bất đồng quan điểm nên hay xảy ra lời qua tiếng lại. Sự khác biệt trong cách trò chuyện khiến không khí gia đình dễ căng thẳng và khó giữ được sự êm ấm lâu dài. Nếu thiếu sự nhường nhịn, tình cảm của hai người rất dễ bị sứt mẻ theo thời gian. Bạn nên kết hôn muộn, chọn nửa kia chín chắn và có sự chênh lệch tuổi tác hợp lý để giữ bền vững."
+  - id: "TV.PHU_THE.LOI.TU_VI_THIEN_TUONG.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.TU_VI_THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.TU_VI.TINH_CAM.07", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10", "TV.PHU_THE.THIEN_TUONG_TU_VI.TINH_CAM.01"]
+    rule_ids: [4485, 10348, 21084, 21125, 21624, 22138, 21126]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Người bạn đời của bạn thường đứng đắn, cương nghị, có ngoại hình ưa nhìn và điều kiện kinh tế khá giả. Khi mới về chung một nhà, hai người biết nể trọng nhau và giữ được không khí khá hòa hợp. Tuy vậy, do cả hai đều cứng cỏi và ương ngạnh nên về sau đôi lúc dễ lấn át nhau gây xích mích. Bạn nên kết hôn muộn và chọn người chín chắn, vững vàng hoặc lớn tuổi hơn để giữ hòa khí lâu dài."
+  - id: "TV.PHU_THE.LOI.VU_KHUC.THIN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VU_KHUC.TINH_CAM.11", "TV.PHU_THE.VU_KHUC.TINH_CAM.10", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09"]
+    rule_ids: [10368, 10369, 5848, 13807, 18169, 21101]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn có nền tảng kinh tế vững vàng, sau khi kết hôn dễ làm ăn thuận lợi và đón nhận nhiều tiền bạc. Bạn và bạn đời thường hỗ trợ nhau gây dựng đời sống sung túc, gia đình thịnh vượng và cùng chung sống đến tuổi già. Tuy nhiên, hai bên dễ va chạm nếu cùng cứng rắn, nên một người nhường quyền làm chủ sẽ giúp tránh cảnh xa cách. Bạn hợp kết hôn muộn cùng người bằng hoặc gần tuổi để chuyện vợ chồng thêm êm ấm."
+  - id: "TV.PHU_THE.LOI.CU_MON.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.20", "TV.PHU_THE.CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.03", "TV.PHU_THE.CU_MON.TINH_CAM.17", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07"]
+    rule_ids: [12945, 21120, 21469, 10417, 10418, 10419, 12112, 23880, 4173, 12129, 13010, 14394]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tình cảm của bạn thường gặp nhiều trắc trở ngay từ giai đoạn tìm hiểu đến khi bước vào hôn nhân. Trong sinh hoạt vợ chồng, hai người dễ mang tâm lý bất mãn, khác biệt tính tình và khó tìm được sự thuận hòa lâu dài. Đường hôn nhân dễ đối mặt nguy cơ đứt gánh, chia xa hoặc phải trải qua hai đến ba lần gắn bó mới tạm ổn định. Vì thế, bạn hợp kết hôn với người hơn nhiều tuổi để giảm bớt bất đồng trong gia đình."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_THAM_LANG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH_THAM_LANG.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.THAM_LANG_LIEM_TRINH.TINH_CAM.01"]
+    rule_ids: [18274, 21109, 19765, 21108, 4187, 10358, 21116, 21117]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường gia đạo của bạn chịu nhiều bất lợi, trong chuyện tình cảm cũng dễ gặp cảnh bị người khác giới lừa dối. Hai người thường khó tương xứng và khi chung sống hay phát sinh rắc rối, bất hòa làm tình cảm rạn nứt. Người bạn đời có thể xuất thân trong hoàn cảnh kinh tế còn chật vật lúc mới nên duyên. Để tránh chia xa, bạn cần sự kiên nhẫn, ranh giới rõ ràng và nên lập gia đình muộn cho bền vững."
+  - id: "TV.PHU_THE.LOI.THAI_AM.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_AM.TINH_CAM.22", "TV.PHU_THE.THAI_AM.TINH_CAM.17"]
+    rule_ids: [10405, 10406, 10407, 2618]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện cưới xin của bạn thường gặp nhiều trắc trở và bạn dễ bén duyên với người ở phương xa. Hai người có thể gắn bó từ lúc cuộc sống còn khó khăn, dễ phát sinh bất hòa và chuyện buồn phiền. Nếu hoàn cảnh xung quanh có thêm nhiều sóng gió, duyên nợ càng khó giữ hoặc dễ kết đôi với người khác quê hương. Bạn nên kết hôn muộn, giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG.TINH_CAM.12", "TV.PHU_THE.THAI_DUONG.TINH_CAM.13", "TV.PHU_THE.THAI_DUONG.TINH_CAM.06"]
+    rule_ids: [5850, 10375, 10376, 10377, 10378, 21095]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn thường hòa hợp, cân xứng về gia thế và cùng nhau chung sống bền chặt đến tuổi già. Hai người dễ tạo dựng được vị thế xã hội vững vàng cùng cuộc sống sung túc, đủ đầy về sau. Bạn cũng có cơ hội nhờ cậy bạn đời mà cuộc sống thêm phần sang trọng và thuận lợi hơn. Dù nền tảng tình cảm rất tốt đẹp, bạn vẫn hợp lập gia đình muộn hơn một chút để tránh những va chạm ban đầu."
+  - id: "TV.PHU_THE.LOI.THIEN_CO.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_CO.TINH_CAM.10", "TV.PHU_THE.THIEN_CO.TINH_CAM.07", "TV.PHU_THE.THIEN_CO.TINH_CAM.08", "TV.PHU_THE.THIEN_CO.TINH_CAM.01"]
+    rule_ids: [10386, 10387, 10388, 4345, 12123, 2732]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường lập gia đình khá sớm khi còn trẻ hoặc nên duyên cùng người bạn đời nhỏ tuổi hơn mình. Cả hai đều có năng lực, biết thu vén công việc nên tạo dựng được cuộc sống kinh tế khá giả. Dù nửa kia có nét tính cách cương cường, đôi lúc hơi ương ngạnh và khó tính, hai người vẫn gắn bó. Sự chín chắn và vững vàng từ người bạn đời sẽ giúp gia đạo của bạn thêm phần thuận hòa."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG.TINH_CAM.16", "TV.PHU_THE.THIEN_DONG.TINH_CAM.20", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [2689, 2707, 10361, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Trong chuyện tình cảm, bạn rất dễ bén duyên nhưng sự gắn bó gần gũi lại khó duy trì đều đặn. Hai người dễ gặp gỡ rồi lại xa nhau, hoặc vì công việc làm ăn mà thường xuyên sống cách trở. Đời sống hôn nhân đôi lúc có chuyện buồn phiền, và người bạn đời thường là người ở phương xa. Bạn nên kết hôn muộn với nửa kia chín chắn để giữ tình cảm bền vững qua khoảng cách."
+  - id: "TV.PHU_THE.LOI.THIEN_LUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_LUONG.TINH_CAM.10", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.14", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [2733, 4426, 18203, 21129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp được người bạn đời có ngoại hình ưa nhìn, duyên dáng, thậm chí có vóc dáng đầy đặn nhưng vẫn thu hút. Cả hai đều mang nét tính cách phong lưu, thích sự mới mẻ nên chuyện tình cảm ban đầu thường đến rất nhanh. Tuy nhiên, hai người cũng dễ chóng chán nhau, khiến đời sống vợ chồng dễ xa cách hoặc có sự thay đổi bạn đời. Việc kết hôn muộn màng sẽ giúp tình cảm của bạn chín chắn và giữ được sự ổn định lâu dài hơn."
+  - id: "TV.PHU_THE.LOI.THIEN_PHU.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_PHU.TINH_CAM.07", "TV.PHU_THE.THIEN_PHU.TINH_CAM.06", "TV.PHU_THE.THIEN_PHU.TINH_CAM.09", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02"]
+    rule_ids: [10396, 10397, 5847, 12117, 12118, 18183]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống hôn nhân của bạn mang nhiều điềm lành, đem lại sự êm ấm và hòa thuận bền vững. Hai vợ chồng hết mực yêu thương, chiều chuộng và luôn giữ thái độ tôn trọng lẫn nhau trong từng cách cư xử. Người bạn đời thường hiền hậu, sẵn sàng chung lưng một dạ gắn bó cùng bạn đến khi bạc đầu. Gia đạo cũng ngày càng giàu sang, khá giả và giữ được niềm vui sum vầy đến tuổi già."
+  - id: "TV.PHU_THE.LOI.THIEN_TUONG.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.12", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10"]
+    rule_ids: [10422, 10423, 10424, 10425, 4485, 21125, 21624, 22138]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ gặp người bạn đời đứng đắn, khôn ngoan, đảm đang và xuất thân từ gia đình khá giả hoặc có vị thế. Nửa kia thường có diện mạo ưa nhìn, tính tình hiền hậu nhưng vẫn rất giỏi giang trong công việc. Tuy hai người luôn nể trọng nhau, cá tính cứng cỏi khiến đôi bên dễ lấn át gây ra cãi vã. Vì vậy, bạn nên kết hôn muộn và chọn người nhiều tuổi hơn để giảm va chạm."
+  - id: "TV.PHU_THE.LOI.TU_VI_THAT_SAT.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.TU_VI_THAT_SAT.TINH_CAM.02", "TV.PHU_THE.TU_VI_THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04", "TV.PHU_THE.TU_VI.TINH_CAM.07"]
+    rule_ids: [5846, 10349, 12132, 18205, 19703, 21133, 21084]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Người bạn đời của bạn thường có tính cách cương nghị, xuất thân hoặc vị thế danh giá và mang lại đời sống sung túc. Tuy vậy, hai người khó hợp tính nhau nên chuyện tình cảm ban đầu dễ gặp cảnh sứt mẻ, trắc trở hoặc cảm giác cô đơn. Cả nam lẫn nữ đều không hợp kết hôn sớm vì dễ nảy sinh xung đột và cảnh xa cách ngay từ giai đoạn đầu. Khi lập gia đình muộn và vượt qua thử thách ban đầu, vợ chồng lại có thể gắn bó bền chặt đến tuổi già."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_PHA_QUAN.TY_RAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03", "TV.PHU_THE.VU_KHUC_PHA_QUAN.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09", "TV.PHU_THE.PHA_QUAN_VU_KHUC.TINH_CAM.01"]
+    rule_ids: [14236, 25767, 19909, 21630, 10373, 18268, 13807, 18169, 21101, 21138]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tình duyên của bạn thường gặp nhiều trắc trở và khó giữ được sự trọn vẹn ngay từ cuộc hôn nhân đầu tiên. Dù hai người đều có bản lĩnh thao lược và dễ thu hút tiền bạc sau khi cưới, đời sống chung lại dễ xảy ra va chạm. Nếu cưới sớm hoặc cùng giữ thái độ cứng rắn, vợ chồng dễ xa cách và phải trải qua vài lần kết hôn mới bền. Bạn hợp kết hôn muộn với người bằng tuổi, đồng thời cần một bên nhường quyền làm chủ để gia đạo dần ổn định."
+  - id: "TV.PHU_THE.LOI.CU_MON.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.18", "TV.PHU_THE.CU_MON.TINH_CAM.19", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07", "TV.PHU_THE.CU_MON.TINH_CAM.08", "TV.PHU_THE.CU_MON.TINH_CAM.09"]
+    rule_ids: [12945, 21120, 21469, 5851, 10414, 10415, 10416, 12129, 13010, 14394, 19559, 23879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hai bạn có thể tạo thành cặp đôi cân xứng, cùng nhau xây dựng cuộc sống sung túc và có vị thế tốt. Tuy nhiên, chuyện tình cảm trước khi cưới dễ gặp trắc trở, còn lúc chung sống lại hay nảy sinh bất hòa. Sự khác biệt trong suy nghĩ khiến bạn hoặc người bạn đời đôi lúc thấy bất mãn, thiếu đồng điệu. Bạn nên gắn bó với nửa kia nhiều tuổi hơn và giữ trao đổi thẳng thắn để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_THIEN_TUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10"]
+    rule_ids: [19765, 21108, 4187, 4485, 10355, 21125, 21624, 22138]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ gặp người bạn đời có ngoại hình ưa nhìn, tính nết đứng đắn và hiền thục. Tuy nhiên, cả hai đều có cá tính cứng cỏi nên dễ lấn át nhau, khiến đời sống chung hay xảy ra cãi vã. Đường tình cảm cũng có lúc sóng gió, dễ bất hòa hoặc trước đây từng gặp người thiếu chân thành. Bạn nên kết hôn muộn và chọn nửa kia nhiều tuổi hơn, chín chắn để giữ gìn bền vững."
+  - id: "TV.PHU_THE.LOI.PHA_QUAN.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.13", "TV.PHU_THE.PHA_QUAN.TINH_CAM.09", "TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03"]
+    rule_ids: [10436, 10437, 4217, 14236, 25767, 19909, 21630]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống hôn nhân của bạn có nền tảng kinh tế khá giả, nhưng duyên nợ lứa đôi lại ít khi suôn sẻ từ đầu. Hai người thường đến với nhau muộn hoặc có quãng thời gian phải sống xa cách vì hoàn cảnh. Chuyện tình cảm cũng dễ hao tổn bởi sự ghen tuông, thiếu thấu hiểu và những hiểu lầm không đáng có. Bạn nên kết hôn muộn, giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG.TINH_CAM.12", "TV.PHU_THE.THAI_DUONG.TINH_CAM.13", "TV.PHU_THE.THAI_DUONG.TINH_CAM.06"]
+    rule_ids: [5850, 10375, 10376, 10377, 10378, 21095]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm và hôn nhân của bạn có nhiều nét hòa hợp, vợ chồng dễ môn đăng hộ đối và gắn bó đến tuổi già. Hai người thường cùng xây dựng được đời sống sung túc, có danh tiếng và vị thế đáng nể trong xã hội. Bạn cũng dễ nhận được sự nâng đỡ từ bạn đời để công việc và cuộc sống thêm phần sang trọng, thuận lợi. Dù vậy, bạn vẫn hợp lập gia đình muộn hơn một chút để tránh những va chạm không đáng có nếu cưới quá sớm."
+  - id: "TV.PHU_THE.LOI.THAM_LANG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAM_LANG.TINH_CAM.08"]
+    rule_ids: [21116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Chuyện tình cảm và đời sống vợ chồng của bạn thường thiếu sự ăn ý, hai người khó thật sự đẹp đôi bên nhau. Đường tình cảm dễ trải qua nhiều thử thách, đòi hỏi sự kiên nhẫn và ranh giới rõ ràng để giữ gìn. Nếu không khéo vun vén từ sớm, mối quan hệ dễ rơi vào cảnh trắc trở, dang dở. Bạn nên lập gia đình muộn để hôn nhân được bền vững và ổn định hơn."
+  - id: "TV.PHU_THE.LOI.THAT_SAT.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAT_SAT.TINH_CAM.09", "TV.PHU_THE.THAT_SAT.TINH_CAM.07", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04"]
+    rule_ids: [10432, 10433, 4309, 12132, 18205, 19703, 21133]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn dễ phát sinh bất hòa, khó tránh khỏi những lúc sứt mẻ hay cảm giác cô độc bên nhau. Bạn đời thường là con trưởng và hai người có vị thế danh giá, nhưng tình cảm lại dễ vướng xung đột. Cả nam lẫn nữ đều không hợp kết hôn sớm vì dễ nảy sinh cảnh chia xa hoặc phải lập gia đình nhiều lần."
+  - id: "TV.PHU_THE.LOI.THIEN_CO.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_CO.TINH_CAM.10", "TV.PHU_THE.THIEN_CO.TINH_CAM.07", "TV.PHU_THE.THIEN_CO.TINH_CAM.01"]
+    rule_ids: [10386, 10387, 10388, 4345, 2732]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường lập gia đình khá sớm và dễ nên duyên khi đôi bên còn rất trẻ tuổi. Người bạn đời có thể kém tuổi khá nhiều, tính khí cương cường và đôi lúc hơi ương ngạnh, khó chiều. Dù vậy, hai người vẫn chung sống bền vững bên nhau, cùng có năng lực và kinh tế khá giả. Chọn một người chín chắn và vững vàng đồng hành sẽ giúp cuộc sống gia đình thêm thuận lợi."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG_THAI_AM.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.05", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.06", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [18269, 21106, 18178, 4393, 10366, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Người bạn đời của bạn thường có dung mạo đẹp đẽ, tính tình hiền thục và dễ có sự chênh lệch tuổi tác. Tuy nhiên, tình cảm giữa hai người cũng tiềm ẩn nét xung khắc, khó giữ sự êm ấm nếu gắn bó quá vội. Bạn nên lập gia đình muộn, chọn nửa kia chín chắn để tránh cảnh xa cách. Khi đủ độ trưởng thành, hai bạn sẽ sum họp lâu bền và thuận hòa bên nhau."
+  - id: "TV.PHU_THE.LOI.THIEN_LUONG.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_LUONG.TINH_CAM.16", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.11", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.15", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.12", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.13", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [10428, 10429, 2734, 5854, 4425, 12120, 18203, 21129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn tiến tới hôn nhân khá sớm và diễn ra suôn sẻ, dễ dàng thành đôi. Hai vợ chồng thường rất đẹp đôi, thanh cao, gia thế hai bên đều danh giá và cùng hưởng cuộc sống đủ đầy lâu dài. Người bạn đời của bạn thường là con trưởng, có nhan sắc duyên dáng dù vóc người có phần đầy đặn. Họ còn mang nét tính cách đảm đang, tài hoa, lịch thiệp, nhân hậu và chung thủy một lòng cùng bạn đến bạc đầu."
+  - id: "TV.PHU_THE.LOI.TU_VI.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.TU_VI.TINH_CAM.12", "TV.PHU_THE.TU_VI.TINH_CAM.14", "TV.PHU_THE.TU_VI.TINH_CAM.07"]
+    rule_ids: [5844, 12115, 12116, 21084]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn thường thịnh vượng, sung túc và giữ được sự hòa hợp thắm thiết bên nhau. Người bạn đời của bạn tuy tính tình cương nghị nhưng lại rất hiền hậu, sẵn sàng chung lưng một dạ đến khi bạc đầu. Xu hướng hôn nhân thường diễn ra hơi muộn, đổi lại sự gắn kết giữa bạn và người ấy lại vô cùng bền vững."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_THIEN_PHU.NGO"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VU_KHUC_THIEN_PHU.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09"]
+    rule_ids: [10370, 13807, 18169, 18183, 21101]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn dễ có lúc bất hòa hoặc va chạm, nhưng tổng thể vẫn biết yêu chiều và tôn trọng nhau. Hai người thường chung hưởng cuộc sống giàu sang đến lúc bạc đầu, nhất là sau khi cưới việc làm ăn tiền bạc vào nhiều. Tuy nhiên, nếu cả hai cùng quá cứng rắn thì tình cảm dễ chia ly, nên một bên cần biết nhường nhịn đối phương. Bạn phù hợp kết hôn muộn và chọn bạn đời bằng tuổi để giữ sự êm ấm lâu dài cho hôn nhân."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_THAT_SAT.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH_THAT_SAT.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.09", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03"]
+    rule_ids: [18277, 21110, 21625, 19765, 21108, 4187, 10356, 12132, 18205, 19703]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn gặp nhiều bất lợi, vợ chồng dễ bất đồng quan điểm và khó tránh khỏi sự sứt mẻ. Dù người bạn đời có nết sống đoan chính, bạn vẫn dễ đối diện nguy cơ bị người khác phái lừa dối hoặc rơi vào cảnh cô độc. Đường hôn nhân thường trắc trở, dễ chia ly hoặc phải trải qua nhiều lần kết hôn nếu lập gia đình quá sớm. Cả nam lẫn nữ gặp xu hướng này đều cần kết hôn muộn để hạn chế phần nào những nỗi buồn thương trong đời sống lứa đôi."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG_THAI_AM.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG_THAI_AM.TINH_CAM.02", "TV.PHU_THE.THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM.TINH_CAM.02", "TV.PHU_THE.THAI_AM_THAI_DUONG.TINH_CAM.03", "TV.PHU_THE.THAI_DUONG_THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM_THAI_DUONG.TINH_CAM.01", "TV.PHU_THE.CHI.TINH_CAM.01"]
+    rule_ids: [18258, 21098, 1022, 12125, 2620, 10385, 19764, 2884]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có duyên lành để xây dựng cuộc hôn nhân bền chặt, gắn bó cùng nửa kia đến tuổi già. Người bạn đời thường hiền hậu, tháo vát, có diện mạo ưa nhìn và gia thế danh giá. Trong đời sống chung, hai người rất nể trọng lẫn nhau và cùng có vị thế đáng quý. Bạn nên lập gia đình muộn một chút để giữ sự ổn định, tránh cảnh xa cách sớm rồi mới sum vầy."
+  - id: "TV.PHU_THE.LOI.THIEN_CO.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_CO.TINH_CAM.10", "TV.PHU_THE.THIEN_CO.TINH_CAM.07", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.CHI.TINH_CAM.01"]
+    rule_ids: [10386, 10387, 10388, 4345, 2732, 2884]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường lập gia đình sớm khi còn trẻ hoặc nên duyên với người bạn đời kém mình nhiều tuổi. Nửa kia vừa có ngoại hình ưa nhìn, phong thái lịch thiệp lại mang nét chín chắn và vững vàng. Tính khí đối phương đôi lúc hơi cương cường, ương ngạnh và khá khó chiều trong sinh hoạt hằng ngày. Bù lại, cả hai đều có tài năng và kinh tế khá giả nên vẫn chung sống hòa hợp lâu dài."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG_CU_MON.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_CU_MON.TINH_CAM.07", "TV.PHU_THE.THIEN_DONG_CU_MON.TINH_CAM.01", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06"]
+    rule_ids: [12945, 21120, 21469, 12112, 23880, 18178, 2691, 10367, 12129, 13010]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn gặp khá nhiều trắc trở ngay từ lúc tìm hiểu đến khi tiến tới hôn nhân. Dù hai vợ chồng đều rất thông minh, trong lòng vẫn dễ nảy sinh cảm giác bất mãn và xung khắc với nhau. Đời sống lứa đôi khó trọn vẹn, dễ xảy ra cảnh đồng sàng dị mộng, chia ly hoặc xa cách lâu ngày mới đoàn tụ. Bạn thường trải qua nhiều lần kết hôn mới yên ổn và thường hợp với người bạn đời lớn tuổi hơn mình."
+  - id: "TV.PHU_THE.LOI.THIEN_LUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_LUONG.TINH_CAM.15", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04", "TV.PHU_THE.CHI.TINH_CAM.01"]
+    rule_ids: [5854, 18203, 21129, 2884]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống lứa đôi của bạn mang nét đẹp đôi, thanh cao, cả hai đều danh giá và hạnh phúc bền lâu. Người bạn đời thường có nhan sắc ưa nhìn, tuy vóc dáng hơi đầy đặn nhưng vẫn xinh xắn và có duyên. Bên cạnh ngoại hình thu hút, nửa kia còn mang phong thái phong lưu, lịch thiệp và đáng mến. Hai bạn dễ đồng lòng xây dựng mái ấm bình yên và sung túc."
+  - id: "TV.PHU_THE.LOI.THIEN_PHU.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_PHU.TINH_CAM.08", "TV.PHU_THE.THIEN_PHU.TINH_CAM.06", "TV.PHU_THE.THIEN_PHU.TINH_CAM.05", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.CHI.TINH_CAM.01"]
+    rule_ids: [10398, 10399, 10400, 10401, 5847, 4455, 18183, 2884]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống hôn nhân của bạn có nền tảng kinh tế sung túc, đầy đủ và hai người gắn bó lâu dài. Người bạn đời thường sở hữu nhan sắc ưa nhìn cùng phong thái phong lưu, lịch thiệp. Trong tình cảm, hai bạn luôn dành cho nhau sự yêu chiều, tôn trọng và giữ được nét ấm êm. Dù vậy, lúc chung sống vẫn hay nảy sinh những lần cãi vã, bất hòa nhỏ nên cần kiên nhẫn lắng nghe."
+  - id: "TV.PHU_THE.LOI.THIEN_TUONG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.12", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10", "TV.PHU_THE.CHI.TINH_CAM.01"]
+    rule_ids: [10422, 10423, 10424, 10425, 4485, 21125, 21624, 22138, 2884]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Người bạn đời của bạn thường rất đứng đắn, có dung mạo ưa nhìn, tính tình hiền hậu và tài năng đáng nể. Nửa kia vừa khôn ngoan, đảm đang, xuất thân khá giả lại có vị thế vững vàng trong công việc. Tuy hai người luôn nể trọng nhau, cá tính cứng cỏi vẫn dễ gây lấn át và dẫn đến cãi vã. Bạn nên kết hôn muộn và chọn người nhiều tuổi hơn để giữ hòa khí êm ấm."
+  - id: "TV.PHU_THE.LOI.TU_VI_PHA_QUAN.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03", "TV.PHU_THE.TU_VI_PHA_QUAN.TINH_CAM.01", "TV.PHU_THE.TU_VI_PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.TU_VI.TINH_CAM.07", "TV.PHU_THE.PHA_QUAN_TU_VI.TINH_CAM.01", "TV.PHU_THE.CHI.TINH_CAM.01"]
+    rule_ids: [14236, 25767, 19909, 21630, 10350, 21087, 21084, 21139, 2884]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tình duyên của bạn gặp nhiều trắc trở, duyên nợ vợ chồng ít được vẹn toàn và dễ phải xa cách. Người bạn đời có tính cách cứng cỏi; nam giới dễ gặp vợ có nhan sắc, còn nữ giới dễ gặp chồng phong lưu. Khi chung sống, hai người hay hờn giận, thiếu hòa thuận và khó tránh cảnh chia lìa. Việc lập gia đình muộn, hoặc nam giới lấy vợ lớn tuổi hơn, giúp giảm bớt va chạm."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_THAM_LANG.MUI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VU_KHUC_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.CHI.TINH_CAM.01"]
+    rule_ids: [10372, 13807, 18169, 21101, 21116, 2884]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn và người bạn đời đều tài giỏi, đảm đang, lại có nét thu hút về diện mạo lẫn phong thái lịch thiệp. Sau khi về chung một nhà, việc làm ăn của hai người rất thuận lợi và tiền bạc vào nhiều. Tuy vậy, nếu kết hôn quá sớm khi cả hai cùng cứng rắn thì rất dễ nảy sinh va chạm. Bạn nên lập gia đình muộn với nửa kia có độ chênh tuổi tác và biết nhường nhịn để giữ bền vững."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH.TINH_CAM.10", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01"]
+    rule_ids: [10352, 10353, 19765, 21108, 4187]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tình duyên và đời sống vợ chồng của bạn dễ gặp nhiều trắc trở, bất lợi cho sự gắn bó lâu dài. Bạn thường phải lập gia đình muộn, thậm chí có thể trải qua đến ba lần kết hôn mới yên bề. Trong chuyện tình cảm, bạn cũng dễ rơi vào cảnh bị người khác phái lừa dối. Với nam giới việc cưới vợ thường khó khăn, còn nữ giới lại dễ gắn bó cùng người bạn đời nghèo khó."
+  - id: "TV.PHU_THE.LOI.PHA_QUAN.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.11", "TV.PHU_THE.PHA_QUAN.TINH_CAM.10", "TV.PHU_THE.PHA_QUAN.TINH_CAM.09", "TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03"]
+    rule_ids: [10438, 10439, 5855, 4217, 14236, 25767, 19909, 21630]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Duyên nợ lứa đôi của bạn ít khi bằng phẳng, chuyện tình cảm thường gặp trắc trở và dễ có quãng xa cách. Khi chung sống, hai người hay bất đồng sâu sắc, dễ nảy sinh ghen tuông khiến tình cảm hao mòn và gia đạo kém yên. Bạn nên kết hôn muộn, ưu tiên chọn người bạn đời chín chắn, biết vun vén cho gia đình. Cả hai cũng cần giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG_CU_MON.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.THAI_DUONG_CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07", "TV.PHU_THE.CU_MON.TINH_CAM.08", "TV.PHU_THE.CU_MON.TINH_CAM.09"]
+    rule_ids: [12945, 21120, 21469, 10384, 12129, 13010, 14394, 19559, 23879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện tình cảm trước khi cưới của bạn dễ gặp nhiều trắc trở, còn lúc chung sống lại hay nảy sinh bất mãn. Bạn và người bạn đời thường có tính cách khác biệt nên dễ xảy ra cãi vã, khó giữ được sự đồng lòng. Ngay cả khi ở bên nhau, hai người vẫn đôi lúc cảm thấy thiếu đồng điệu hoặc vướng điều tiếng bên ngoài. Bạn nên kết hôn muộn, chọn nửa kia nhiều tuổi hơn và chín chắn để giữ gìn bền vững."
+  - id: "TV.PHU_THE.LOI.THAM_LANG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAM_LANG.TINH_CAM.15", "TV.PHU_THE.THAM_LANG.TINH_CAM.13", "TV.PHU_THE.THAM_LANG.TINH_CAM.08"]
+    rule_ids: [10410, 10411, 4246, 21116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường hôn nhân của bạn thường thiếu sự tương xứng ban đầu, dễ rơi vào cảnh chóng thành rồi lại mau xa cách. Người bạn đời dễ là con trưởng, có tính hay ghen, đôi khi hoàn cảnh kinh tế còn khó khăn hoặc thiếu chín chắn. Nếu gắn bó vội vàng, cuộc sống chung rất dễ nảy sinh mâu thuẫn khiến hai người mệt mỏi. Bạn nên kết hôn muộn, giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để tránh rạn nứt."
+  - id: "TV.PHU_THE.LOI.THAT_SAT.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAT_SAT.TINH_CAM.08", "TV.PHU_THE.THAT_SAT.TINH_CAM.07", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04"]
+    rule_ids: [10430, 10431, 4309, 12132, 18205, 19703, 21133]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện hôn nhân của bạn không hợp thành sớm, chỉ khi lập gia đình muộn mới giảm bớt được trắc trở. Người bạn đời thường là con trưởng, có tài năng, đảm đang và danh giá, nhưng cả hai đều rất cứng cỏi. Khi sống chung, đôi bên dễ nóng nảy hoặc hay ghen tuông khiến tình cảm đôi lúc nảy sinh va chạm. Bạn nên chờ lúc cả hai đủ chín chắn mới kết hôn để giữ mái ấm bền vững."
+  - id: "TV.PHU_THE.LOI.THIEN_CO_THAI_AM.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_AM_THIEN_CO.TINH_CAM.03", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.04", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.05", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.06", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.03", "TV.PHU_THE.THAI_AM_THIEN_CO.TINH_CAM.01"]
+    rule_ids: [2621, 4349, 10394, 12127, 2732, 21094, 21115]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường lập gia đình khá sớm với nền tảng đời sống lứa đôi êm ấm và tốt đẹp. Hai người đều tài giỏi, kinh tế khá giả, trong đó người bạn đời thường có vẻ ngoài ưa nhìn và tính nết hiền hậu. Dù nửa kia đôi lúc hơi ương ngạnh, khó tính, trong nhà vẫn có sự vị nể và nhường nhịn nhau rất khéo. Việc chọn bạn đời là con trưởng sẽ giúp gia đạo của bạn thêm phần thuận hòa."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG_THIEN_LUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.06", "TV.PHU_THE.THIEN_LUONG_THIEN_DONG.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.02", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [12122, 18272, 21107, 21647, 23940, 2699, 4422, 7016, 10364, 18203, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường lập gia đình khá sớm từ những mối nhân duyên quen biết sẵn có từ trước. Hai người dễ là đồng hương, có họ hàng xa hoặc xuất thân từ hai gia đình vốn gần gũi lâu năm. Sau khi cưới, bạn và người bạn đời rất xứng đôi, cả hai đều có dung mạo ưa nhìn. Cuộc sống chung cũng thuận lợi, kinh tế ngày càng sung túc và gắn bó bền lâu."
+  - id: "TV.PHU_THE.LOI.TU_VI_THIEN_PHU.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.TU_VI_THIEN_PHU.TINH_CAM.03", "TV.PHU_THE.TU_VI_THIEN_PHU.TINH_CAM.01", "TV.PHU_THE.TU_VI_THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.TU_VI.TINH_CAM.07"]
+    rule_ids: [18248, 21085, 5845, 12119, 18183, 21084]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nền tảng hôn nhân rất hài hòa, thịnh vượng và dễ gây dựng vị thế danh giá. Hai người không chỉ xứng đôi mà còn hết mực yêu thương, tôn trọng và một lòng gắn bó đến tuổi già. Người bạn đời của bạn thường có tính cách cương nghị nhưng vẫn giữ nét hiền hậu, chân thành. Dù chuyện cưới hỏi thường đến hơi muộn, sự gắn kết lứa đôi lại rất bền chặt."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_THIEN_TUONG.THAN"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_THIEN_TUONG.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC_THIEN_TUONG.TINH_CAM.03", "TV.PHU_THE.VU_KHUC.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08"]
+    rule_ids: [4485, 5849, 10371, 13807, 18169, 18265, 21101, 21125]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống lứa đôi của bạn có nền tảng kinh tế và vị thế vững vàng, hai bên môn đăng hộ đối. Người bạn đời thường hiền đức, đảm đang, tài giỏi và khá giả, giúp việc làm ăn sau cưới thêm phát đạt. Tuy vậy, vì cả hai đều cương cường và hay lấn át nhau nên về sau dễ xảy ra xích mích. Bạn nên kết hôn muộn và biết nhường nhịn nửa kia để giữ hòa khí bền lâu."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_PHA_QUAN.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_PHA_QUAN.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_PHA_QUAN.TINH_CAM.02"]
+    rule_ids: [19765, 21108, 14236, 25767, 19909, 21630, 4187, 10357, 18278]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm và hôn nhân của bạn dễ gặp nhiều trắc trở khiến duyên nợ vợ chồng khó được vẹn toàn. Trong chuyện yêu đương, bạn dễ bị người khác phái lừa dối và thường phải lập gia đình muộn hoặc kết hôn nhiều lần. Khi về chung một nhà, hai vợ chồng hay xảy ra bất hòa, thậm chí dễ chịu cảnh xa cách mỗi người một phương. Bên cạnh đó, chuyện sinh kế và kinh tế trong đời sống gia đình cũng gặp không ít khó khăn."
+  - id: "TV.PHU_THE.LOI.THAI_AM.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_AM.TINH_CAM.07", "TV.PHU_THE.THAI_AM.TINH_CAM.18"]
+    rule_ids: [18188, 21114, 2622]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống hôn nhân của bạn rất hòa hợp và thuận thảo, hai người gắn bó hạnh phúc đến tuổi già. Bạn và người bạn đời thường rất đẹp đôi, cùng có diện mạo ưa nhìn và vị thế đáng quý. Kinh tế chung của gia đình nhìn chung khá giả, sung túc nên cuộc sống luôn ổn định, êm ấm. Gia đình hai bên cũng thường có nền tảng vững vàng, danh giá hoặc điều kiện kinh tế tốt."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG_THIEN_LUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG.TINH_CAM.11", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [2889, 18203, 21129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện quen biết, cưới xin và đường tình duyên của bạn thường gặp nhiều trắc trở, khó diễn ra suôn sẻ. Bạn dễ lập gia đình muộn, còn lúc chung sống đôi khi có quãng xa cách hoặc thiếu ổn định. Bù lại, nét đáng quý là người bạn đời thường có nhan sắc và sức hút riêng rất dễ mến. Dù vóc dáng của nửa kia hơi đầy đặn, người ấy vẫn giữ được sự duyên dáng và gọn gàng."
+  - id: "TV.PHU_THE.LOI.THIEN_CO_CU_MON.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_CU_MON.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07", "TV.PHU_THE.CU_MON.TINH_CAM.08"]
+    rule_ids: [12945, 21120, 21469, 2732, 4348, 10393, 12129, 13010, 14394, 19559]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Chuyện hôn nhân của bạn có hai mặt đan xen giữa tài năng đôi bên và những trắc trở khi sống chung. Người bạn đời thường đẹp, giàu sang, tài giỏi, có danh vị hoặc là con trưởng trong gia đình. Tuy vậy, hai người lại dễ nảy sinh bất mãn, hay tranh cãi bất hòa khiến không khí lứa đôi căng thẳng. Bạn nên kết hôn muộn hoặc chọn nửa kia nhiều tuổi hơn để giữ gìn bền vững."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG.TINH_CAM.14", "TV.PHU_THE.THIEN_DONG.TINH_CAM.19", "TV.PHU_THE.THIEN_DONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [2700, 10360, 18178, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống tình cảm của bạn dễ nảy sinh bất hòa, lục đục và những va chạm trong sinh hoạt hằng ngày. Hai người thường khó được ở gần bên nhau mà hay rơi vào hoàn cảnh phải sống xa cách. Nếu vội vàng cưới xin khi còn quá trẻ, sự khác biệt tính cách càng khiến gia đình khó êm ấm. Bạn nên lập gia đình muộn và chọn nửa kia có độ chênh tuổi tác hợp lý để giữ bền vững."
+  - id: "TV.PHU_THE.LOI.THIEN_PHU.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_PHU.TINH_CAM.08", "TV.PHU_THE.THIEN_PHU.TINH_CAM.05", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02"]
+    rule_ids: [10398, 10399, 10400, 10401, 4455, 18183]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống hôn nhân của bạn có nền tảng kinh tế rất sung túc, đầy đủ và ít phải lo thiếu thốn. Tuy nhiên, trong sinh hoạt chung, hai vợ chồng lại hay nảy sinh mâu thuẫn, bất hòa và thường xuyên cãi lộn. Dù đôi lúc lời qua tiếng lại, giữa hai bạn vẫn có sự yêu thương, chiều chuộng và tôn trọng lẫn nhau. Đời sống gia đình bạn nhìn chung vừa đủ đầy vật chất vừa dễ xảy ra va chạm trong giao tiếp."
+  - id: "TV.PHU_THE.LOI.THIEN_TUONG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.13", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10"]
+    rule_ids: [10426, 10427, 4485, 21125, 21624, 22138]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc cưới xin của bạn thường gặp nhiều trở ngại, chỉ khi lập gia đình muộn mới tránh được cảnh xa cách. Người bạn đời của bạn có tính nết đứng đắn, cứng cỏi; nam giới dễ lấy được vợ đẹp hiền thục, còn nữ giới hợp lấy chồng nhiều tuổi. Vì tính cách đôi bên đều cương nghị và dễ lấn át nhau nên trong đời sống gia đình đôi lúc vẫn nảy sinh cãi vã, xích mích."
+  - id: "TV.PHU_THE.LOI.TU_VI_THAM_LANG.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.TU_VI_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.TU_VI.TINH_CAM.07", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.THAM_LANG_TU_VI.TINH_CAM.01"]
+    rule_ids: [10351, 21084, 21116, 21119]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Người bạn đời của bạn thường có tính cách cương nghị, dù hai người thoạt nhìn chưa thật tương xứng khi sánh đôi. Nếu kết hôn sớm, đường tình cảm dễ trải qua nhiều thử thách và khó giữ được sự yên ổn. Ngay cả khi chung sống, không khí trong nhà vẫn hay nảy sinh bất hòa do tính hay ghen tuông. Bạn nên lập gia đình muộn và chọn người hơn tuổi để giữ gắn bó bền vững."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_THAT_SAT.DAU"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VU_KHUC_THAT_SAT.TINH_CAM.02", "TV.PHU_THE.VU_KHUC_THAT_SAT.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_THAT_SAT.TINH_CAM.03", "TV.PHU_THE.VU_KHUC_THAT_SAT.TINH_CAM.04", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04"]
+    rule_ids: [18266, 21621, 10374, 21102, 25753, 12132, 18205, 19703, 21133]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tình cảm của bạn nhiều trắc trở nên dù là nam hay nữ, bạn đều không hợp lập gia đình quá sớm. Khi chung sống, hai người dễ nảy sinh bất ổn và va chạm nặng nề khiến hôn nhân sớm sứt mẻ hoặc phải xa cách, lẻ loi. Bạn thường phải trải qua đôi ba lần gãy gánh, đổi thay rồi mới có thể ổn định được mái ấm riêng."
+  - id: "TV.PHU_THE.LOI.CU_MON.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.20", "TV.PHU_THE.CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.03", "TV.PHU_THE.CU_MON.TINH_CAM.17", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07"]
+    rule_ids: [12945, 21120, 21469, 10417, 10418, 10419, 12112, 23880, 4173, 12129, 13010, 14394]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn dễ vướng nhiều trắc trở ngay từ lúc tìm hiểu đến khi tiến tới hôn nhân. Lúc chung sống, hai người khó giữ được sự thuận hòa vì trong lòng thường mang nỗi bất mãn, mỗi người một suy nghĩ. Đường gia đạo dễ gãy đổ giữa chừng, thường phải qua nhiều lần chắp nối mới mong yên ổn. Bạn hợp kết đôi với người nhiều tuổi hơn để đời sống vợ chồng thêm phần ổn định."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_THIEN_PHU.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THIEN_PHU.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH_THIEN_PHU.TINH_CAM.03"]
+    rule_ids: [19765, 21108, 4187, 10354, 18273, 18183, 21112]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn nên lập gia đình muộn màng thì cuộc sống vợ chồng mới thật sự êm ấm. Nếu vội tiến tới sớm, bạn dễ gặp trắc trở và có lúc bị người khác phái lừa dối trong chuyện tình cảm. Khi kết đôi muộn, vợ chồng tuy đều cứng cỏi nhưng vẫn hết mực yêu chiều và tôn trọng nhau. Nhờ vậy, hai người giữ được sự đầm ấm, không hờn giận và cùng hưởng cảnh sung túc, danh giá đến lúc bạc đầu."
+  - id: "TV.PHU_THE.LOI.PHA_QUAN.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.12", "TV.PHU_THE.PHA_QUAN.TINH_CAM.09", "TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03"]
+    rule_ids: [10440, 10441, 4217, 14236, 25767, 19909, 21630]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tình duyên của bạn thường gặp nhiều trắc trở và ít khi có được sự vẹn toàn ngay từ đầu. Trong đời sống vợ chồng, hai người dễ nảy sinh cảnh ghen tuông, bạc bẽo hoặc có quãng thời gian phải xa cách nhau. Vì thế, bạn hợp lập gia đình muộn hơn thông thường để tránh cảnh phải hai ba lần chắp nối đường tình cảm. Nếu vội gắn bó quá sớm, hôn nhân của bạn rất dễ rơi vào biến động và nhiều lần thay đổi."
+  - id: "TV.PHU_THE.LOI.THAI_AM.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_AM.TINH_CAM.07", "TV.PHU_THE.THAI_AM.TINH_CAM.19"]
+    rule_ids: [18188, 21114, 2623]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm và đời sống vợ chồng của bạn mang nhiều nét êm đẹp, thuận hòa và bền lâu. Bạn và người bạn đời dễ tạo nên cảnh đôi lứa tương xứng, chồng sang vợ đẹp và cùng hưởng hạnh phúc. Gia đình hai bên thường khá giả, giàu có hoặc giữ được danh giá và chức quyền nhất định. Cả hai thường cùng nhau tận hưởng cuộc sống sung túc, gắn bó êm ấm cho đến lúc tuổi già."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG.TINH_CAM.14"]
+    rule_ids: [10379, 10380, 10381, 10382]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện cưới xin và tiến tới hôn nhân của bạn thường dễ gặp nhiều trắc trở, khó diễn ra suôn sẻ ngay từ đầu. Nếu vội vàng kết đôi khi còn sớm, đời sống tình cảm của bạn dễ phát sinh những điều chẳng lành ngoài mong muốn. Bạn hợp chọn thời điểm lập gia đình muộn hơn để chuyện vợ chồng bớt sóng gió và tránh bớt những bất lợi không đáng có."
+  - id: "TV.PHU_THE.LOI.THAM_LANG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAM_LANG.TINH_CAM.14", "TV.PHU_THE.THAM_LANG.TINH_CAM.13", "TV.PHU_THE.THAM_LANG.TINH_CAM.08"]
+    rule_ids: [10408, 10409, 4246, 21116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường tình cảm của bạn có mặt thuận là dễ gặp người bạn đời tài giỏi, khá giả hoặc có vị thế tốt. Tuy vậy, trong cuộc sống chung vẫn dễ nảy sinh tâm lý hay ghen tuông hoặc ham vui bên ngoài. Hai người cũng khó thật sự đồng điệu nếu kết hôn quá sớm khi còn thiếu kiên nhẫn. Bạn nên lập gia đình muộn, giữ sự thẳng thắn, ranh giới rõ ràng và vun đắp lòng tin để giữ bền vững."
+  - id: "TV.PHU_THE.LOI.THAT_SAT.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAT_SAT.TINH_CAM.10", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04"]
+    rule_ids: [10434, 10435, 12132, 18205, 19703, 21133]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện hôn nhân của bạn nhiều thử thách nên dù là nam hay nữ, bạn đều khó lập gia đình sớm. Trong cuộc sống chung, hai người dễ đối diện nhiều sóng gió khiến tình cảm vợ chồng nhanh rạn nứt, sứt mẻ. Đời sống lứa đôi khó tránh cảnh va chạm từ đầu và có những quãng thời gian lẻ loi, chiếc bóng. Bạn thường phải trải qua hai đến ba lần kết hôn mới mong tìm được sự yên ổn."
+  - id: "TV.PHU_THE.LOI.THIEN_CO_THIEN_LUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_CO.TINH_CAM.06", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.02", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.03", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.04", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.05", "TV.PHU_THE.THIEN_LUONG_THIEN_CO.TINH_CAM.01"]
+    rule_ids: [2891, 2732, 4347, 5852, 10392, 12124, 18257, 4424]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ sớm gặp người bạn đời hiền lương, xuất thân từ gia đình đàng hoàng và tiến tới hôn nhân khá thuận lợi. Hai người thường quen biết từ trước hoặc có họ hàng; nữ hợp chồng con trưởng, nam dễ gặp vợ đẹp đảm đang. Đời sống chung êm ấm, kinh tế ngày càng thịnh vượng và vợ chồng gắn bó đến lúc tuổi già. Dù đôi bên hơi kén chọn, có nét khó tính hoặc hay ghen sinh xích mích nhỏ, hạnh phúc vẫn bền lâu."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG.TINH_CAM.21", "TV.PHU_THE.THIEN_DONG.TINH_CAM.15", "TV.PHU_THE.THIEN_DONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [10362, 10363, 2701, 18178, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống vợ chồng của bạn dễ xảy ra khắc khẩu và thường nảy sinh tranh cãi. Những va chạm kéo dài khiến tình cảm lứa đôi khó trọn vẹn và dễ đứng trước nguy cơ chia xa. Bạn nên cân nhắc lập gia đình muộn để chuyện tình cảm bớt căng thẳng và ổn định hơn. Đôi lứa có sự chênh lệch tuổi tác với chồng đứng tuổi, vợ trẻ hơn sẽ dễ giữ được hòa khí."
+  - id: "TV.PHU_THE.LOI.TU_VI_THIEN_TUONG.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.TU_VI_THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.TU_VI.TINH_CAM.07", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10", "TV.PHU_THE.THIEN_TUONG_TU_VI.TINH_CAM.01"]
+    rule_ids: [4485, 10348, 21084, 21125, 21624, 22138, 21126]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ gặp người bạn đời đứng đắn, cương nghị, có nét duyên dáng và cùng gây dựng cuộc sống khá giả. Thời gian đầu mới cưới, hai người rất nể trọng nhau và sống khá hòa thuận, êm ấm. Về sau, vì cả hai đều cứng cỏi, ương ngạnh nên dễ lấn át nhau và xảy ra xích mích, cãi vã. Bạn nên kết hôn muộn, ưu tiên nửa kia nhiều tuổi hơn hoặc là con trưởng để giữ hòa khí."
+  - id: "TV.PHU_THE.LOI.VU_KHUC.TUAT"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VU_KHUC.TINH_CAM.11", "TV.PHU_THE.VU_KHUC.TINH_CAM.10", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09"]
+    rule_ids: [10368, 10369, 5848, 13807, 18169, 21101]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Hôn nhân của bạn thuận lợi về vật chất khi nam dễ nhờ vợ có tiền, còn nữ nhờ chồng giàu sang. Sau khi về chung một nhà, gia thế ngày càng thịnh vượng, làm ăn thu nhập tăng tiến và gắn bó đến tuổi già. Tuy vậy, đời sống vợ chồng vẫn cần một người nhường quyền để tránh mâu thuẫn khi cả hai cùng cứng rắn. Bạn hợp kết hôn muộn với người bằng hoặc gần bằng tuổi để giữ sự êm ấm."
+  - id: "TV.PHU_THE.LOI.CU_MON.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.18", "TV.PHU_THE.CU_MON.TINH_CAM.19", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07", "TV.PHU_THE.CU_MON.TINH_CAM.08", "TV.PHU_THE.CU_MON.TINH_CAM.09"]
+    rule_ids: [12945, 21120, 21469, 5851, 10414, 10415, 10416, 12129, 13010, 14394, 19559, 23879]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Hai người có điểm thuận lợi là dễ đẹp đôi, cùng có vị thế danh giá và đời sống kinh tế sung túc. Dù vậy, chuyện tình cảm của bạn thường gặp trắc trở trước khi cưới và dễ bất hòa lúc chung sống. Sự khác biệt tính cách khiến bạn hoặc người bạn đời hay giữ nỗi bất mãn trong lòng, dễ tranh cãi. Bạn nên chọn nửa kia nhiều tuổi hơn để giảm hiểu lầm và giữ sự ổn định."
+  - id: "TV.PHU_THE.LOI.LIEM_TRINH_THAM_LANG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.LIEM_TRINH_THAM_LANG.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.THAM_LANG_LIEM_TRINH.TINH_CAM.01"]
+    rule_ids: [18274, 21109, 19765, 21108, 4187, 10358, 21116, 21117]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường gia đạo của bạn gặp nhiều bất lợi, hai người khó hòa hợp và thường thiếu nét tương xứng bên nhau. Khi mới tìm hiểu, bạn cần tỉnh táo tránh bị người khác giới lừa dối hoặc phải kết đôi với người còn chật vật kinh tế. Nếu chung sống thiếu nhường nhịn, vợ chồng dễ nảy sinh rắc rối nặng nề làm tình cảm rạn nứt. Bạn nên giữ ranh giới rõ ràng, kiên nhẫn và lập gia đình muộn để cuộc sống chung bền vững hơn."
+  - id: "TV.PHU_THE.LOI.THAI_AM.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_AM.TINH_CAM.07", "TV.PHU_THE.THAI_AM.TINH_CAM.20"]
+    rule_ids: [18188, 21114, 2624]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm và đời sống vợ chồng của bạn diễn ra thuận hòa, mang lại hạnh phúc bền chặt đến lúc tuổi già. Bạn và người bạn đời dễ tạo nên mái ấm đẹp đôi, tương xứng theo cảnh chồng sang vợ đẹp và luôn đồng lòng. Dòng dõi gia đình hai bên thường khá giả, giàu có hoặc cùng giữ được quyền chức và danh tiếng nhất định. Cuộc sống chung của bạn nhờ vậy thường sung túc, êm ấm và gắn bó dài lâu."
+  - id: "TV.PHU_THE.LOI.THAI_DUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THAI_DUONG.TINH_CAM.14"]
+    rule_ids: [10379, 10380, 10381, 10382]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc cưới xin và tiến tới hôn nhân của bạn thường dễ gặp không ít trắc trở. Nếu kết hôn quá sớm, cuộc sống vợ chồng khó tránh khỏi những chuyện chẳng lành phát sinh. Bạn không nên nóng vội dựng xây tổ ấm khi duyên chưa thật chín. Lập gia đình muộn sẽ giúp bạn hạn chế nhiều điều kém thuận trong đời sống chung."
+  - id: "TV.PHU_THE.LOI.THIEN_CO.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_CO.TINH_CAM.11", "TV.PHU_THE.THIEN_CO.TINH_CAM.09", "TV.PHU_THE.THIEN_CO.TINH_CAM.01"]
+    rule_ids: [10389, 10390, 10391, 4346, 2732]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đời sống tình cảm của bạn dễ gặp cảnh hai người không hợp tính nên hay phát sinh va chạm. Người bạn đời thường có nét tính cách khá ương ngạnh và có phần khó chiều trong sinh hoạt hằng ngày. Dù có thể bén duyên từ lúc còn trẻ, chuyện gia đình vẫn thuận hòa hơn khi bạn kết hôn muộn. Việc chọn nửa kia chín chắn hoặc là con trưởng sẽ giúp hai người gắn bó êm ấm."
+  - id: "TV.PHU_THE.LOI.THIEN_DONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_DONG.TINH_CAM.16", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [2689, 2707, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn dễ bén duyên nhưng lại khó tránh cảnh xa cách hoặc có lúc buồn phiền. Hai người thường quen nhau từ phương xa hoặc vì công việc làm ăn mà phải ở cách biệt. Để chuyện vợ chồng bền chặt, bạn nên lập gia đình muộn hơn thông thường. Chênh lệch tuổi tác với chồng đứng tuổi, vợ trẻ hơn sẽ giúp đời sống chung dễ hòa hợp."
+  - id: "TV.PHU_THE.LOI.THIEN_LUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_LUONG.TINH_CAM.14", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [4426, 18203, 21129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Đường tình cảm của bạn có phần thất thường khi hai người dễ bén duyên nhưng cũng rất nhanh xa cách. Trong đời sống chung, cả hai dễ nảy sinh cảm giác chóng chán và hay muốn thay đổi. Bù lại, người bạn đời của bạn thường có ngoại hình ưa nhìn, vóc dáng hơi đầy đặn nhưng vẫn xinh xắn, có duyên. Bạn nên kết hôn muộn, giữ sự thẳng thắn và kiên nhẫn để nuôi dưỡng tình cảm bền lâu."
+  - id: "TV.PHU_THE.LOI.THIEN_PHU.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_PHU.TINH_CAM.07", "TV.PHU_THE.THIEN_PHU.TINH_CAM.06", "TV.PHU_THE.THIEN_PHU.TINH_CAM.09", "TV.PHU_THE.THIEN_PHU.TINH_CAM.02"]
+    rule_ids: [10396, 10397, 5847, 12117, 12118, 18183]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm và đời sống vợ chồng của bạn mang nhiều nét êm ấm, thuận hòa và bền lâu. Hai người thường đồng lòng gắn bó, hết mực yêu chiều và luôn giữ sự tôn trọng dành cho nhau. Bạn dễ gặp người bạn đời hiền hậu, biết cùng nhau vun vén nên cuộc sống chung ngày càng khá giả. Sự chung thủy và đồng thuận giúp cả hai cùng đi qua nhiều năm tháng đến tận tuổi già."
+  - id: "TV.PHU_THE.LOI.THIEN_TUONG.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.THIEN_TUONG.TINH_CAM.12", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.08", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.09", "TV.PHU_THE.THIEN_TUONG.TINH_CAM.10"]
+    rule_ids: [10422, 10423, 10424, 10425, 4485, 21125, 21624, 22138]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ gặp người bạn đời đứng đắn, hiền hậu, tài giỏi và có nền tảng gia đình khá giả. Nửa kia thường rất khôn ngoan, đảm đang hoặc có vị thế vững vàng trong công việc. Tuy nhiên, do cả hai đều cương nghị và dễ lấn át nhau, đời sống chung vẫn hay xảy ra tranh cãi. Bạn nên lập gia đình muộn hoặc chọn người nhiều tuổi hơn để giảm bất hòa và giữ hòa khí."
+  - id: "TV.PHU_THE.LOI.TU_VI_THAT_SAT.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.TU_VI_THAT_SAT.TINH_CAM.02", "TV.PHU_THE.TU_VI_THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.01", "TV.PHU_THE.THAT_SAT.TINH_CAM.02", "TV.PHU_THE.THAT_SAT.TINH_CAM.03", "TV.PHU_THE.THAT_SAT.TINH_CAM.04", "TV.PHU_THE.TU_VI.TINH_CAM.07"]
+    rule_ids: [5846, 10349, 12132, 18205, 19703, 21133, 21084]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tình cảm của bạn thường đến muộn và khó tránh khỏi những trắc trở, sứt mẻ ban đầu. Người bạn đời có tính cách cương nghị nên hai người dễ bất đồng quan điểm và có lúc cảm thấy cô đơn. Dù tính tình không thật sự hòa hợp, cả hai vẫn có nền tảng địa vị vững vàng và dễ gắn bó dài lâu. Nếu kết hôn muộn, tình cảm vợ chồng sẽ ổn định hơn và cuộc sống chung cũng ngày càng đủ đầy."
+  - id: "TV.PHU_THE.LOI.VU_KHUC_PHA_QUAN.HOI"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.PHA_QUAN.TINH_CAM.03", "TV.PHU_THE.VU_KHUC_PHA_QUAN.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_PHA_QUAN.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09", "TV.PHU_THE.PHA_QUAN_VU_KHUC.TINH_CAM.01"]
+    rule_ids: [14236, 25767, 19909, 21630, 10373, 18268, 13807, 18169, 21101, 21138]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tình cảm của bạn thường gặp nhiều trắc trở, vợ chồng dễ xa cách và khó trọn vẹn ngay từ đầu. Cả hai đều có năng lực và bản lĩnh, nhưng nếu cùng cứng rắn thì đời sống chung rất dễ rạn nứt. Hôn nhân chỉ bền vững khi một bên biết nhường nhịn, hoặc sau nhiều biến động mới thật sự ổn định. Nếu bạn kết hôn muộn với người bằng tuổi, hai vợ chồng lại thuận lợi hơn trong việc làm ăn tích lũy."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.TY.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.05", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.06", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [10507, 18269, 21106, 18178, 4393, 10366, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp người bạn đời có dung mạo ưa nhìn, hiền thục và trẻ trung. Tuy nhiên, hai người vẫn dễ nảy sinh bất đồng, thậm chí xa cách nếu kết hôn quá sớm. Việc lập gia đình muộn khi bạn đã đứng tuổi sẽ giúp vợ chồng sum họp và bền lâu hơn."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.SUU.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THAI_DUONG_THAI_AM.TINH_CAM.02", "TV.PHU_THE.THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM.TINH_CAM.02", "TV.PHU_THE.THAI_AM_THAI_DUONG.TINH_CAM.03", "TV.PHU_THE.THAI_DUONG_THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM_THAI_DUONG.TINH_CAM.01"]
+    rule_ids: [10507, 18258, 21098, 1022, 12125, 2620, 10385, 19764]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ có cuộc hôn nhân tốt đẹp với người bạn đời hiền hậu, tháo vát và biết lo toan gia đình. Hai vợ chồng luôn giữ sự tôn trọng, nể trọng nhau và cùng tạo dựng vị thế vững vàng. Nếu kết hôn muộn hơn, bạn sẽ tránh được cảnh xa cách ban đầu để gắn bó đến già."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.SUU.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_CU_MON.TINH_CAM.07", "TV.PHU_THE.THIEN_DONG_CU_MON.TINH_CAM.01"]
+    rule_ids: [10507, 12945, 21120, 21469, 12112, 23880, 18178, 2691, 10367]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tình duyên của bạn dễ gặp trắc trở ngay từ lúc tìm hiểu rồi mới thành đôi. Hai người tuy thông minh nhưng lại hay bất mãn trong lòng và dễ nảy sinh bất đồng. Vợ chồng dễ trải qua cảnh xa cách lâu ngày hoặc trắc trở nhiều lần trước khi ổn định. Việc gắn bó với người lớn tuổi hơn sẽ giúp bạn giảm bớt va chạm trong đời sống chung."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.SUU.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.CHI.TINH_CAM.01"]
+    rule_ids: [10507, 10372, 13807, 18169, 21101, 21116, 2884]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn và người bạn đời đều là những người tài giỏi, đảm đang và làm ăn thuận lợi sau khi về chung nhà. Tuy nhiên, nếu kết hôn sớm hoặc cả hai cùng giữ thái độ cứng rắn, đời sống chung rất dễ nảy sinh xung đột. Hai người cần biết nhường quyền cho nhau để giữ hòa khí và tránh cảnh chia xa. Bạn nên lập gia đình muộn, chọn người chênh lệch tuổi tác để hôn nhân bền vững hơn."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.DAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.THAI_DUONG_CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06", "TV.PHU_THE.CU_MON.TINH_CAM.07", "TV.PHU_THE.CU_MON.TINH_CAM.08"]
+    rule_ids: [10507, 12945, 21120, 21469, 10384, 12129, 13010, 14394, 19559]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tình duyên của bạn dễ vướng trắc trở ngay từ giai đoạn tìm hiểu trước khi cưới hỏi. Khi chung sống, hai người khó thuận hòa, dễ mang nỗi bất mãn trong lòng và phát sinh điều tiếng. Bạn hợp kết hôn muộn với người nhiều tuổi hơn để giảm nguy cơ xa cách và giữ sự yên ổn."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THAI_AM_THIEN_CO.TINH_CAM.03", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.04", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.05", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.06", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.03"]
+    rule_ids: [10507, 2621, 4349, 10394, 12127, 2732, 21094]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường kết hôn khá sớm với người bạn đời vừa hiền hậu, ưa nhìn vừa tài giỏi và khá giả. Trong đời sống chung, hai người biết vị nể nhau và khéo thu xếp mọi việc trong gia đình. Dù tính cách nửa kia đôi lúc hơi ương ngạnh, sự mềm mỏng sẽ giúp cả hai giữ trọn hòa khí. Người bạn đời có bản tính chín chắn và vững vàng sẽ giúp mái ấm của bạn thêm bền chặt."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.06", "TV.PHU_THE.THIEN_LUONG_THIEN_DONG.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.02"]
+    rule_ids: [10507, 12122, 18272, 21107, 21647, 23940, 2699, 4422, 7016, 10364]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường lập gia đình sớm với người cùng quê hương hoặc đã quen biết gia đình từ lâu. Hai người thậm chí có thể có mối quan hệ họ hàng từ trước rồi mới bén duyên vợ chồng. Đời sống hôn nhân nhìn chung rất xứng đôi, vui vẻ và cùng nhau tạo dựng cuộc sống giàu sang."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.MAO.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THAI_DUONG.TINH_CAM.11", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [10507, 2889, 18203, 21129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Từ giai đoạn quen biết đến lúc cưới hỏi, chuyện tình cảm của bạn hay gặp trắc trở nên thường kết hôn muộn. Đời sống lứa đôi cũng dễ trải qua cảnh xa cách hoặc phải chắp nối lại mới ổn định. Bù lại, bạn dễ gặp người bạn đời có vóc dáng đầy đặn nhưng vẫn rất xinh xắn và có duyên."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_CU_MON.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06"]
+    rule_ids: [10507, 12945, 21120, 21469, 2732, 4348, 10393, 12129, 13010]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp người bạn đời có nhan sắc, tài năng và vị thế, nhưng tính khí lại hơi ương ngạnh, khó chiều. Khi gắn bó, hai người dễ nảy sinh bất hòa, tâm lý bất mãn hoặc gặp trắc trở từ lúc tìm hiểu. Bạn nên kết hôn muộn với người hơn tuổi để tránh cảnh đứt gánh, còn nữ giới rất hợp chồng con trưởng."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.TU_VI_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.TU_VI.TINH_CAM.07", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.THAM_LANG_TU_VI.TINH_CAM.01"]
+    rule_ids: [10507, 10351, 21084, 21116, 21119]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Người bạn đời của bạn có tính cách cương nghị, song hai người đôi lúc kém tương xứng khi sánh đôi. Đường tình cảm dễ trải qua nhiều thử thách và trong nhà hay nảy sinh bất hòa vì tính ghen tuông. Bạn cần sự kiên nhẫn cùng ranh giới rõ ràng để giữ gìn không khí gia đình êm ấm. Việc kết hôn muộn và chọn bạn đời hơn tuổi sẽ giúp hai người gắn bó bền vững đến già."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.THIN.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THIEN_CO.TINH_CAM.06", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.02", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.03", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [10507, 2891, 2732, 4347, 5852, 10392, 12124]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ sớm gặp người bạn đời hiền hậu, sinh trưởng trong gia đình lương thiện và thường quen biết từ trước hoặc có họ hàng. Hai người thuận lợi nên duyên, chung sống hòa hợp, khá giả và ngày càng thịnh vượng đến già. Dù đôi lúc có chút xích mích vì đối phương hơi cứng cỏi, nữ giới lấy chồng con trưởng sẽ rất êm ấm."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THAM_LANG.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.THAM_LANG_LIEM_TRINH.TINH_CAM.01"]
+    rule_ids: [10507, 18274, 21109, 4187, 19765, 21108, 10358, 21116, 21117]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường gia đạo của bạn gặp nhiều bất lợi, đòi hỏi sự thận trọng trước khi đi đến gắn kết lâu dài. Trong chuyện tình cảm, bạn cần tỉnh táo để tránh bị người khác giới lừa dối hoặc gặp cảnh chật vật kinh tế lúc mới cưới. Khi chung sống, hai người khó thật sự hòa hợp và dễ phát sinh rắc rối gây chia xa. Bạn nên kiên nhẫn, giữ ranh giới rõ ràng và lập gia đình muộn để hôn nhân ổn định hơn."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.NGO.MUON_THIEN_DONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM_THIEN_DONG.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.02", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THAI_AM.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG.TINH_CAM.06"]
+    rule_ids: [10507, 18269, 21106, 2613, 2652, 10365, 12126, 21103]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ lập gia đình sớm với người quen biết từ trước hoặc có sự gắn kết sẵn giữa hai bên gia đình. Người bạn đời của bạn hiền hậu, có ngoại hình ưa nhìn, giúp cuộc sống chung xứng đôi và khá giả. Trong nhà, hai người luôn biết nể trọng và nâng đỡ nhau trong nhiều việc. Nếu kết hôn khi cả hai đủ chín chắn thì tình cảm lứa đôi sẽ càng bền lâu."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.MUI.MUON_THAI_DUONG_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.CHI.TINH_CAM.01", "TV.PHU_THE.THAI_DUONG_THAI_AM.TINH_CAM.02", "TV.PHU_THE.THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM.TINH_CAM.02", "TV.PHU_THE.THAI_AM_THAI_DUONG.TINH_CAM.02", "TV.PHU_THE.THAI_DUONG_THAI_AM.TINH_CAM.01", "TV.PHU_THE.THAI_AM_THAI_DUONG.TINH_CAM.01"]
+    rule_ids: [10507, 2884, 18258, 21098, 1022, 12125, 2614, 10385, 19764]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có nhân duyên tốt đẹp khi dễ gặp người bạn đời ưa nhìn, tháo vát và phong thái lịch thiệp. Hai người đều có vị thế vững vàng, biết nể trọng nhau và dễ gắn bó bền lâu đến tuổi già. Tuy vậy, nếu lập gia đình quá sớm thì đôi bên dễ có quãng phải tạm xa cách nhau. Bạn nên kết hôn chín chắn hơn một chút để cuộc sống lứa đôi được sum họp trọn vẹn."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.CHI.TINH_CAM.01", "TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_CU_MON.TINH_CAM.06", "TV.PHU_THE.THIEN_DONG_CU_MON.TINH_CAM.01"]
+    rule_ids: [10507, 2884, 12945, 21120, 21469, 12112, 23880, 18178, 2653, 10367]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp người bạn đời thông minh, lanh lợi và có sức hút, nhưng trong lòng lại hay mang cảm giác bất mãn. Đời sống chung dễ nảy sinh xung khắc, nhiều trắc trở khiến hai người có thể xa cách lâu ngày rồi mới đoàn tụ. Bạn hợp kết hôn muộn hoặc chọn người nhiều tuổi hơn để giảm va chạm trong gia đạo."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.CHI.TINH_CAM.01", "TV.PHU_THE.VU_KHUC_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.01", "TV.PHU_THE.VU_KHUC.TINH_CAM.02", "TV.PHU_THE.VU_KHUC.TINH_CAM.09", "TV.PHU_THE.THAM_LANG.TINH_CAM.08"]
+    rule_ids: [10507, 2884, 10372, 13807, 18169, 21101, 21116]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ kết đôi với người bạn đời có diện mạo ưa nhìn cùng phong thái lịch thiệp, thu hút. Cả hai đều tài giỏi, đảm đang và việc làm ăn sau khi cưới mang lại nguồn thu ổn định. Tuy vậy, hai người dễ va chạm nếu cùng cứng cỏi nên rất cần sự nhường nhịn lẫn nhau. Việc lập gia đình muộn với nửa kia có độ chênh tuổi tác rõ rệt sẽ giúp giữ hòa khí bền lâu."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.THAN.MUON_THAI_DUONG_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.THAI_DUONG.TINH_CAM.07", "TV.PHU_THE.THAI_DUONG_CU_MON.TINH_CAM.03", "TV.PHU_THE.CU_MON_THAI_DUONG.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06"]
+    rule_ids: [10507, 12945, 21120, 21469, 21096, 10383, 25743, 12129, 13010]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có cơ hội nhờ bạn đời mà nâng cao vị thế, cùng nhau chung sống khá giả đến tận lúc về già. Dù vậy, đối phương đôi khi hơi ngang bướng khiến hai người dễ bất hòa, bất mãn hoặc gặp trắc trở trước ngày cưới. Bạn hợp kết hôn muộn với người nhiều tuổi để tránh cảnh bằng mặt không bằng lòng hay chia xa."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_CO_THAI_AM"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THAI_AM_THIEN_CO.TINH_CAM.02", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.04", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.07", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THAI_AM.TINH_CAM.03", "TV.PHU_THE.THAI_AM_THIEN_CO.TINH_CAM.01"]
+    rule_ids: [10507, 2615, 4349, 10395, 2732, 21094, 21115]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cả hai đều có tài năng, người bạn đời thường ưa nhìn, đảm đang và được bạn rất nể trọng. Tuy vậy, việc cưới hỏi dễ gặp trở ngại, lúc chung sống cũng hay ghen tuông và hơi khó tính. Nếu gắn bó quá sớm, hai người dễ nảy sinh va chạm từ những chuyện nhỏ nhặt hằng ngày. Bạn nên kết hôn muộn hơn một nhịp và chọn người chín chắn, vững vàng để giảm bớt bất hòa."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.THAN.MUON_THIEN_DONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.04", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.05", "TV.PHU_THE.THIEN_LUONG_THIEN_DONG.TINH_CAM.02", "TV.PHU_THE.THIEN_LUONG_THIEN_DONG.TINH_CAM.03", "TV.PHU_THE.THIEN_DONG_THIEN_LUONG.TINH_CAM.01"]
+    rule_ids: [10507, 12122, 18272, 21107, 21647, 23940, 2663, 2720, 4422, 7016]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường sớm lập gia đình với người cùng quê hương, có họ hàng hoặc đã quen biết từ trước qua anh chị em trong nhà. Hai vợ chồng xứng đôi về ngoại hình, có điều kiện kinh tế khá giả và tìm thấy niềm vui bình dị bên nhau. Nền tảng quen thuộc giữa hai bên gia đình giúp cuộc sống lứa đôi thêm gắn kết và thuận hòa."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.DAU.MUON_THAI_DUONG_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THAI_DUONG.TINH_CAM.07", "TV.PHU_THE.THIEN_LUONG_THAI_DUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_LUONG.NGOAI_HINH.01", "TV.PHU_THE.THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [10507, 21096, 4423, 18203, 21129]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống hôn nhân của bạn rất thuận lợi, mang lại cả sự êm ấm lẫn nguồn lực tốt cho tiền bạc và sự nghiệp. Bạn dễ gặp người bạn đời có vóc dáng đẫy đà nhưng vẫn xinh xắn, có duyên và nâng đỡ vị thế cho bạn. Lập gia đình muộn hơn một nhịp sẽ giúp hai bạn tránh va chạm ban đầu và giữ trọn sự gắn bó."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.DAU.MUON_THIEN_CO_CU_MON"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.CU_MON.TINH_CAM.05", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_CU_MON.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_CU_MON.TINH_CAM.02", "TV.PHU_THE.CU_MON.TINH_CAM.04", "TV.PHU_THE.CU_MON.TINH_CAM.06"]
+    rule_ids: [10507, 12945, 21120, 21469, 2732, 4348, 10393, 12129, 13010]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Người bạn đời của bạn có tài năng, vị thế và ngoại hình ưa nhìn, nhưng tính cách lại hay bướng bỉnh, khó chiều. Hai người dễ bất hòa lời qua tiếng lại, mang nỗi bất mãn trong lòng hoặc gặp trắc trở trước ngày cưới. Bạn nên kết hôn muộn với người nhiều tuổi hơn để giảm va chạm, còn nữ giới hợp lấy chồng con trưởng."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.DAU.MUON_TU_VI_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.TU_VI_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.TU_VI.TINH_CAM.07", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.THAM_LANG_TU_VI.TINH_CAM.01"]
+    rule_ids: [10507, 10351, 21084, 21116, 21119]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn dễ gặp người bạn đời có tính tình cương nghị, nhưng hai người thường khó đồng điệu khi sánh bước. Đời sống tình cảm hay trải qua nhiều thử thách và dễ nảy sinh bất hòa do ghen tuông. Sự kiên nhẫn cùng thái độ lắng nghe sẽ giúp hai bạn giữ được hòa khí trong nhà. Kết hôn muộn và chọn bạn đời hơn tuổi là cách tốt nhất để gắn bó bền vững."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.TUAT.MUON_THIEN_CO_THIEN_LUONG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.THIEN_LUONG_THIEN_CO.TINH_CAM.03", "TV.PHU_THE.THIEN_CO.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.01", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.02", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.03", "TV.PHU_THE.THIEN_CO_THIEN_LUONG.TINH_CAM.04"]
+    rule_ids: [10507, 2729, 2732, 4347, 5852, 10392, 12124]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ sớm gặp người bạn đời hiền lương, có nếp nhà gia giáo và thường quen biết từ trước hoặc có họ hàng. Cuộc sống vợ chồng hòa hợp, khá giả và ngày càng thịnh vượng theo thời gian đến tận tuổi xế chiều. Dù đôi lúc có xích mích nhỏ vì tính đối phương hơi cứng, nữ giới lấy chồng con trưởng sẽ rất yên ổn."
+  - id: "TV.PHU_THE.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
+    phai: "nam_phai"
+    loai: "doan_loi"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "trung_tinh"
+    y_luan_ids: ["TV.PHU_THE.VO_CHINH_DIEU.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH_THAM_LANG.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.01", "TV.PHU_THE.LIEM_TRINH.TINH_CAM.02", "TV.PHU_THE.LIEM_TRINH_THAM_LANG.TINH_CAM.01", "TV.PHU_THE.THAM_LANG.TINH_CAM.08", "TV.PHU_THE.THAM_LANG_LIEM_TRINH.TINH_CAM.01"]
+    rule_ids: [10507, 18274, 21109, 4187, 19765, 21108, 10358, 21116, 21117]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đường tình duyên của bạn chịu nhiều thử thách, hai người khó tương xứng và dễ thiếu hòa hợp trong gia đạo. Khi mới quen, bạn cần giữ sự tỉnh táo để tránh bị người khác giới lừa dối tình cảm. Đời sống chung cũng hay phát sinh rắc rối hoặc vất vả về kinh tế nếu kết hôn quá vội. Việc giữ ranh giới rõ ràng, kiên nhẫn và lập gia đình muộn sẽ giúp bạn ổn định hơn."

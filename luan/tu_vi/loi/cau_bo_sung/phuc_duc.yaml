@@ -1,0 +1,1778 @@
+# Thư viện câu bổ sung cung Phúc Đức (WP6, Nam phái)
+muc_loi:
+  - id: "TV.PHUC_DUC.GAP_HOA.PHUC_DUC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15873]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi có yếu tố tốt nâng đỡ, bạn dễ giảm bớt tác động xấu từ những áp lực bên ngoài lên đời sống tinh thần."
+      - "Đời sống tinh thần của bạn có sức đề kháng tốt, giúp làm dịu đi những ảnh hưởng bất lợi từ bên ngoài."
+  - id: "TV.PHUC_DUC.GAP_HOA.PHUC_DUC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15874]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nền tảng tinh thần của bạn có điểm tựa tốt lành giúp làm dịu bớt những tác động xấu gây bất an."
+      - "Nhờ giữ được năng lượng tích cực bên trong, bạn dễ giảm nhẹ các ảnh hưởng bất lợi làm xáo trộn sự bình yên."
+  - id: "TV.PHUC_DUC.GAP_HOA.PHUC_DUC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15875]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có khả năng chuyển hóa và làm dịu bớt các tác động gây hại đến sự an yên trong đời sống tinh thần."
+      - "Sự bình yên bên trong của bạn được bảo vệ khá tốt, giúp giảm nhẹ những ảnh hưởng xấu từ hoàn cảnh xung quanh."
+  - id: "TV.PHUC_DUC.NHOM.TAI_NANG.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [10766]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường sở hữu tư duy nhanh nhạy, sáng suốt và khả năng tiếp thu vấn đề rất linh hoạt."
+      - "Nền tảng tinh thần sáng sủa giúp bạn có đầu óc thông minh và cách nhìn nhận sự việc tinh tế."
+  - id: "TV.PHUC_DUC.TUAN_HOAC_TRIET.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25982]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần của bạn dễ rơi vào trạng thái bế tắc, thiếu điểm tựa và khó tìm thấy nhiều kỳ vọng."
+      - "Khi điểm tựa tinh thần bị ngăn trở, cảm giác an yên của bạn dễ suy giảm và ít có triển vọng thuận lợi."
+  - id: "TV.PHUC_DUC.GIOI.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [957]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, cần xem kỹ sự gắn kết giữa chuyện vợ chồng và đời sống tinh thần để đánh giá đúng xu hướng lâu dài."
+      - "Với bạn nữ, sự hòa hợp hay trắc trở trong hôn nhân gắn bó mật thiết với nền tảng tinh thần suốt nhiều giai đoạn."
+  - id: "TV.PHUC_DUC.HUU_BAT.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15847]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhờ gặp may mắn và được nhiều người giúp đỡ, bạn giữ được tinh thần nhẹ nhàng và ít khi âu lo."
+      - "Với sự nâng đỡ từ xung quanh, cuộc sống của bạn thường êm ả và hiếm khi phải lo nghĩ kéo dài."
+  - id: "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.11"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24728]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng gia tộc của bạn có chiều hướng khởi sắc bền lâu, dòng họ dễ xuất hiện nhiều người tài giỏi và bản lĩnh."
+      - "Dù vẻ ngoài ít điểm tựa cố định, phúc phần tổ tiên vẫn âm thầm vượng mạnh và nâng đỡ gia tộc phát triển dài lâu."
+  - id: "TV.PHUC_DUC.TRIET.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8935]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Vận khí gia tộc đang chuyển biến tích cực, giúp thế hệ hiện tại vươn lên khá giả và rạng danh dù trước đây từng sa sút."
+      - "Những bất ổn cũ dần lắng xuống, nhường chỗ cho luồng sinh khí mới giúp họ hàng đời nay ổn định và vững vàng hơn."
+  - id: "TV.PHUC_DUC.VAN_KHUC.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15840]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ tận hưởng cuộc sống êm ấm, đủ đầy đến tuổi già; trong họ hàng cũng có nhiều người học rộng và thành đạt."
+      - "Càng về sau, đời sống tinh thần của bạn càng sung túc và viên mãn, bên cạnh một gia tộc có truyền thống thành danh."
+  - id: "TV.PHUC_DUC.HONG_LOAN.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15900]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng nâng đỡ tinh thần khá mỏng khiến bạn dễ gặp trắc trở và thiếu người giúp đỡ, họ hàng dễ xa cách. Nếu bạn là nữ, chuyện hôn nhân cũng nhiều thử thách."
+      - "Bạn cần chú ý giữ gìn sức khỏe và đề phòng rủi ro vì ít chỗ dựa từ họ hàng sa sút. Với bạn nữ, đời sống vợ chồng dễ nảy sinh nhiều gập ghềnh."
+  - id: "TV.PHUC_DUC.CHI.PHUC_DUC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25995]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ có sự cân bằng giữa hai nguồn khí sáng ấm cùng điểm tiết chế hợp lý, đời sống tinh thần của bạn trở nên hài hòa."
+      - "Khi tâm thế được điều tiết đúng mực, nguồn phúc và cảm giác bình yên của bạn thường ổn định và thuận lợi hơn."
+  - id: "TV.PHUC_DUC.TUAN.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8929]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chỗ dựa âm phần của gia đình dễ nằm ở nơi vắng vẻ và kém thuận lợi, khiến mạch khí tốt khó truyền đến bạn."
+      - "Nền tảng tổ tiên có dấu hiệu bị ngăn cách, giống như vùng đất thiếu sinh khí khiến sự nâng đỡ khó thông suốt."
+  - id: "TV.PHUC_DUC.TUAN.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8930]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù thế hệ trước trong họ từng sung túc, đến đời nay vận khí dễ suy giảm và người thân thường sống xa cách nhau."
+      - "Sinh khí thuận lợi của gia tộc đang hao hụt dần, khiến sự gắn kết và tiềm lực của họ hàng hiện tại kém hơn xưa."
+  - id: "TV.PHUC_DUC.TA_PHU.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15844]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có đời sống êm ấm, tinh thần vững vàng và gặp nhiều may mắn, nhất là khi lập nghiệp xa quê."
+      - "Càng đi xa quê hương, bạn càng dễ đón cơ hội tốt để giữ cuộc sống ít sóng gió và thuận lợi."
+  - id: "TV.PHUC_DUC.KINH_DUONG.PHUC_DUC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15858]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhờ có nhiều điểm thuận nâng đỡ, tâm trí bạn bớt đi được những nỗi lo lắng thường trực."
+      - "Những sự hỗ trợ kịp thời giúp bạn giải tỏa bớt căng thẳng và giữ được sự nhẹ nhõm trong lòng."
+  - id: "TV.PHUC_DUC.DA_LA.PHUC_DUC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15861]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thời trẻ bạn có thể trải qua giai đoạn chật vật, nhưng càng về sau cuộc sống và tài chính càng khấm khá dần."
+      - "Ở giai đoạn đầu đời dễ có phần thiếu thốn, song nhờ điểm tựa tích cực nên càng về sau bạn càng sung túc hơn."
+  - id: "TV.PHUC_DUC.HONG_LOAN.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15898]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường gặp nhiều vận may và giữ được sự an khang lâu dài; trong họ có nhiều người khá giả, đặc biệt người nữ rất vượng."
+      - "Đời sống của bạn có nhiều cơ hội thuận lợi và bền vững theo năm tháng. Dòng họ có nền tảng sung túc, trong đó phía nữ nổi trội hơn."
+  - id: "TV.PHUC_DUC.TRIET.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8933]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Phần mộ gia tiên dễ nằm gần lối đi hoặc dòng nước, khiến trường khí tinh thần có sự đảo chiều khó lường giữa thuận và nghịch."
+      - "Vị trí âm phần gần đường sá hay cầu cống tạo ra sự biến động rõ rệt, dễ khiến chuyện tốt xấu đan xen thay đổi."
+  - id: "TV.PHUC_DUC.VO_CHINH_DIEU.CONG_VIEC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25402]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn rất phù hợp và dễ phát triển mạnh nếu theo các ngành nghề liên quan đến đúc đồng hoặc kinh doanh kim khí."
+      - "Công việc gắn với chế tác kim loại, đúc đồng hay buôn bán vật liệu kim khí thường mang lại nhiều thuận lợi cho bạn."
+  - id: "TV.PHUC_DUC.HUU_BAT.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15846, 21220]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần và vật chất của bạn thường tròn đầy, suôn sẻ và ít chịu cảnh thiếu hụt."
+      - "Bạn dễ được tận hưởng một cuộc sống hài hòa, bình yên và đủ đầy trong suốt nhiều giai đoạn."
+  - id: "TV.PHUC_DUC.TU_VI.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8836]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Tinh thần của bạn dễ gặp nhiều sóng gió và khó tránh rủi ro bất ngờ nên cần lập nghiệp thật xa quê."
+      - "Việc rời xa quê hương tự lập giúp bạn yên ổn hơn khi họ hàng dễ phân tán và hay gặp chuyện bất trắc."
+  - id: "TV.PHUC_DUC.TU_VI.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21170]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi nội tâm chịu nhiều áp lực và thiếu sự nâng đỡ hài hòa, phúc phần và sự an yên của bạn dễ bị suy giảm."
+      - "Sự xáo trộn từ nhiều yếu tố gây căng thẳng khiến chỗ dựa tinh thần của bạn trở nên mỏng manh hơn."
+  - id: "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8866]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhờ có sự cân bằng và khoảng lặng điều tiết hợp lý, nền tảng tinh thần của bạn càng thêm sáng sủa và vững vàng."
+      - "Những khoảng trống bên trong khi được tiết chế đúng cách lại giúp đời sống tinh thần của bạn trở nên tốt đẹp hơn hẳn."
+  - id: "TV.PHUC_DUC.VAN_XUONG.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15839]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có cơ hội sống sung túc, an vui cho đến tuổi xế chiều; trong gia tộc cũng có nhiều người đỗ đạt và có vị thế."
+      - "Cuộc sống về cuối đời của bạn thường khá viên mãn và danh giá, tiếp nối truyền thống học hành thành đạt của dòng họ."
+  - id: "TV.PHUC_DUC.THIEN_VIET.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15855]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong sự thuận lợi vẫn tiềm ẩn rủi ro, vị thế càng cao thì bạn càng dễ đối diện với nhiều áp lực và rắc rối."
+      - "Khi danh tiếng và thành tựu tăng lên, bạn cần giữ sự tỉnh táo vì thử thách và sóng gió cũng dễ đi kèm."
+  - id: "TV.PHUC_DUC.LINH_TINH.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15866]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Giai đoạn đầu bạn dễ vất vả, phải đến tuổi xế chiều mới được toại lòng và sống êm ấm, ít sóng gió."
+      - "Sự an nhàn thường đến với bạn lúc tuổi cao, còn trong họ từng có người vang danh một thời nhưng không bền lâu."
+  - id: "TV.PHUC_DUC.GAP_HOA.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15881]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Vượt qua những va vấp ban đầu, bạn dễ đạt được thành tựu rõ rệt trong công việc và nhận được sự quý mến của mọi người."
+      - "Sự kết hợp giữa thử thách và tri thức giúp bạn tạo dựng uy tín vững vàng, được cả cấp trên lẫn người dưới tôn trọng."
+  - id: "TV.PHUC_DUC.BACH_HO.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15886]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Gia tộc của bạn có truyền thống vẻ vang, nhiều người trong họ đạt được danh vị cao và được xã hội trọng vọng."
+      - "Trong dòng họ của bạn dễ có nhiều người lập được thành tích nổi bật và nhận sự vinh danh đáng tự hào."
+  - id: "TV.PHUC_DUC.THAI_DUONG.PHUC_DUC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21175]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi tâm trí chịu nhiều va chạm từ các yếu tố gây áp lực, bạn dễ gặp phải nhiều chướng ngại kéo dài trong cuộc sống."
+      - "Sự xuất hiện của nhiều nguồn căng thẳng khiến hành trình tinh thần của bạn thường xuyên vướng phải trắc trở."
+  - id: "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21194]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Áp lực tinh thần đè nặng khiến bạn dễ phải vất vả, bươn chải nhiều để lo cho cuộc sống mưu sinh hằng ngày."
+      - "Khi nền tảng nâng đỡ bị xáo trộn bởi nhiều biến động, bạn thường phải lao tâm khổ tứ để duy trì sinh kế."
+  - id: "TV.PHUC_DUC.VAN_XUONG.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21217]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Nhờ hiểu biết hài hòa và được nhiều người giúp đỡ, bạn dễ tận hưởng cuộc sống bình an và may mắn."
+      - "Khi tâm hồn thanh nhã lại gặp may mắn đúng lúc, bạn dễ đón nhận cuộc sống an vui, nhẹ nhàng."
+  - id: "TV.PHUC_DUC.CHI.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23340]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi nền tảng tinh thần bị tác động xấu, phúc phần gia đình dễ hao tổn và tài chính suy giảm. Con cháu trong nhà cũng khó giữ gìn nếp cũ."
+      - "Sự xâm lấn của các yếu tố bất ổn làm giảm sút nền tảng đời sống êm ấm và tiền bạc, đồng thời dễ xuất hiện con cháu tiêu pha phung phí."
+  - id: "TV.PHUC_DUC.GAP_HOA.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8822]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường có đời sống tinh thần nhẹ nhàng, ít khi phải lo cảnh túng thiếu và dễ tránh được nhiều rủi ro. Họ hàng cũng có điều kiện khá giả."
+      - "Nhờ gia tộc có nền tảng kinh tế vững vàng, bạn dễ hưởng nhiều may mắn và giữ được sự bình yên trước các biến cố."
+  - id: "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15328]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Những yếu tố tưởng như gây cản trở lại đóng vai trò che chở đúng lúc, giúp bạn vượt qua được nhiều biến cố bất ngờ."
+      - "Khi tâm thế có khoảng mở linh hoạt, chính những tác động kìm giữ lại giúp bạn tháo gỡ và giảm nhẹ các rủi ro."
+  - id: "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21208]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi nội tâm thiếu điểm tựa vững vàng và chịu thêm nhiều áp lực va chạm, bạn rất dễ rơi vào cảnh lao tâm khổ tứ."
+      - "Sự dồn nén của nhiều yếu tố căng thẳng khiến bạn thường xuyên phải vất vả suy nghĩ và tiêu hao nhiều sức lực."
+  - id: "TV.PHUC_DUC.VAN_XUONG.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21218]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống tinh thần dễ thiếu ổn định khi vướng nhiều áp lực, khiến đường đời của bạn thường bấp bênh và nhiều thăng trầm."
+      - "Khi mạch tư duy gặp phải nhiều trở ngại cùng lúc, cuộc sống của bạn dễ trải qua những giai đoạn gập ghềnh, ít bình yên."
+  - id: "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.10"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24727]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Dù vẻ ngoài trống trải, dòng họ vẫn có phúc khí kết tụ mạnh, sinh nhiều người xuất chúng và phát triển bền lâu."
+      - "Gia tộc bạn có sức bật mạnh mẽ và bền bỉ, trong họ dễ xuất hiện những nhân vật tài năng và đầy khí phách."
+  - id: "TV.PHUC_DUC.THIEN_MA.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8829, 15889]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Càng đi xa quê hương lập nghiệp, bạn càng dễ khá giả và giữ được đời sống êm ấm, tinh thần vững vàng."
+      - "Sự dịch chuyển giúp bạn gặp nhiều cơ may phát đạt, trong khi họ hàng dù nhiều người thành đạt vẫn sống xa nhau."
+  - id: "TV.PHUC_DUC.THIEN_MA_DA_LA.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15929, 21243]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, chuyện hôn nhân của bạn thường gắn liền với việc lập gia đình ở nơi xa quê hương."
+      - "Với bạn nữ, con gái trong nhà hoặc chính bạn thường có duyên kết hôn và sinh sống ở phương xa."
+  - id: "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.15"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23222, 23223]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ sinh vào năm tuổi hợp cách, nét quyết liệt trong đời sống tinh thần sẽ được điều hòa về mức bình ổn."
+      - "Với bạn nữ có năm sinh phù hợp, nội tâm dù có phần độc lập vẫn giữ được trạng thái bình thường, ít xáo trộn."
+  - id: "TV.PHUC_DUC.TUAN.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8931]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù thế hệ trước trong họ từng ly tán và sa sút, đến đời nay vận khí đã đảo chiều giúp gia tộc giàu có, danh giá hơn."
+      - "Luồng khí xấu cũ dần tiêu tan, nhường chỗ cho sinh khí mới giúp họ hàng hiện tại hưng thịnh và nhiều người thành danh."
+  - id: "TV.PHUC_DUC.THIEN_TRU.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13919]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có gu ẩm thực tinh tế và hợp mở hàng quán ăn uống, nhưng lại không hẳn là người khéo léo trực tiếp đứng bếp."
+      - "Năng khiếu của bạn nghiêng về thưởng thức món ngon hoặc quản lý kinh doanh ăn uống hơn là tự tay nấu nướng."
+  - id: "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15295]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi nền tảng tinh thần vốn đã mỏng nhẹ mà lại gặp lực cản cắt đứt, sự an yên bên trong của bạn dễ bị ảnh hưởng."
+      - "Trạng thái thiếu điểm tựa bên trong rất ngại gặp thêm yếu tố ngăn chặn mạnh, dễ làm giảm sút sự ổn định của đời sống tinh thần."
+  - id: "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25397]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Sự kết hợp này tạo ra bất lợi rõ rệt cho đời sống tinh thần và sự bình yên trong nội tâm của bạn."
+      - "Đời sống tinh thần của bạn không hợp với trạng thái ngăn cắt này vì dễ làm suy giảm chỗ dựa bên trong."
+  - id: "TV.PHUC_DUC.DIA_KHONG.PHUC_DUC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15871]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp biến cố nếu ở gần gia đình, vì vậy nên sớm rời quê đi lập nghiệp xa để cuộc sống ổn định và đủ đầy."
+      - "Việc rời xa nơi chôn rau cắt rốn từ sớm giúp bạn hạn chế rủi ro và từng bước gây dựng cuộc sống vừa đủ, yên ổn."
+  - id: "TV.PHUC_DUC.THANH_LONG.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15880]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi gặp đúng thời cơ kết hợp cùng sự bền bỉ vượt khó, sự nghiệp của bạn có dịp tiến xa vượt bậc."
+      - "Những thử thách được chuyển hóa đúng lúc giúp bạn bứt phá mạnh mẽ và đạt vị thế nổi bật trong công việc."
+  - id: "TV.PHUC_DUC.THIEN_MA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15890]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng họ của bạn có vận làm ăn rất vượng, nhiều người trong gia tộc cùng nhau phát đạt và dư dả về tài chính."
+      - "Nhờ sự năng động đi kèm nguồn lộc thuận lợi, người thân trong họ hàng của bạn đều dễ gặt hái thành công kinh tế."
+  - id: "TV.PHUC_DUC.DAO_HOA.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15899]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chỗ dựa tinh thần mỏng khiến bạn dễ gặp rắc rối mà thiếu người nâng đỡ, họ hàng dễ xa cách. Nếu bạn là nữ, chuyện hôn nhân dễ trắc trở."
+      - "Bạn cần quan tâm giữ gìn sức khỏe và đề phòng rủi ro khi gia tộc kém gắn kết. Với bạn nữ, đời sống tình cảm dễ gặp nhiều thử thách."
+  - id: "TV.PHUC_DUC.THIEN_DONG.PHUC_DUC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19318]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi tâm tính ôn hòa, thích an vui lại gặp thêm nhiều yếu tố tốt hỗ trợ, đời sống tinh thần của bạn càng thêm viên mãn."
+      - "Nền tảng an nhiên sẵn có được bồi đắp thêm nhờ các điểm sáng xung quanh, giúp phúc phần của bạn ngày càng dày dặn."
+  - id: "TV.PHUC_DUC.THIEN_HU.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15888]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần dễ nảy sinh sóng gió nếu để tâm nặng nề, trong họ hàng cũng hay trách móc và lời qua tiếng lại."
+      - "Bạn nên giữ tâm thế thư thái để tinh thần luôn vững vàng, đồng thời khéo dung hòa những hờn trách trong gia tộc."
+  - id: "TV.PHUC_DUC.DAI_HAO.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1827, 3359]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Gia tộc có dấu hiệu suy giảm về kinh tế, bà con họ hàng dễ phải rời quê hương đi nhiều nơi để tự lập mưu sinh."
+      - "Nền tảng hỗ trợ từ dòng họ không còn dồi dào như trước, khiến người thân trong nhà thường phải tản đi xa quê để làm ăn."
+  - id: "TV.PHUC_DUC.TRANG_SINH.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1843, 3874]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn thường có đời sống êm ấm, tinh thần vững vàng và ít sóng gió bền bỉ qua nhiều năm tháng."
+      - "Nền tảng sinh khí dồi dào giúp tinh thần bạn luôn an lành, thư thái và giữ được sự ổn định lâu dài."
+  - id: "TV.PHUC_DUC.DIA_KHONG.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15869]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Công việc buổi đầu có nhiều thử thách nhưng nếu kiên trì bạn sẽ thuận lợi như ý. Họ hàng tuy sống mỗi người một nơi nhưng đều khá giả."
+      - "Cần bền chí vượt qua lúc đầu gian nan, sau mọi việc sẽ hanh thông. Họ hàng tuy ở xa nhau nhưng ai cũng khá giả."
+  - id: "TV.PHUC_DUC.DIA_KIEP.PHUC_DUC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15872]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu ở gần quê nhà bạn dễ gặp nhiều trắc trở, vì vậy việc đi xa lập nghiệp sớm giúp cuộc sống yên ổn và đủ ăn đủ mặc."
+      - "Sớm tách khỏi gia đình để đến nơi xa phát triển sẽ giúp bạn giảm bớt rủi ro và duy trì cuộc sống ổn định, vừa đủ."
+  - id: "TV.PHUC_DUC.CU_MON.PHUC_DUC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21202]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi tâm trí hay suy tư lại thêm nhiều tác động gây căng thẳng, bạn dễ rơi vào trạng thái lo âu và phiền muộn."
+      - "Áp lực từ nhiều phía khiến nội tâm của bạn thường xuyên bất an, khó giữ được sự thanh thản lâu dài."
+  - id: "TV.PHUC_DUC.THIEN_VIET.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3101]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn luôn cảm nhận được sự che chở âm thầm từ nền tảng gia tiên, giúp đời sống êm ấm và ít sóng gió."
+      - "Đời sống tinh thần của bạn vững vàng như có người đi trước bảo bọc, mang lại sự an lành trọn vẹn suốt đời."
+  - id: "TV.PHUC_DUC.THIEN_VIET.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15853]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp được những người tốt quý mến, xem như tri kỷ và nhờ vậy tận hưởng đời sống tinh thần vui vẻ, trọn vẹn."
+      - "Sự tin yêu chân thành từ những người có năng lực giúp đỡ mang lại cho bạn cuộc sống an vui và đủ đầy."
+  - id: "TV.PHUC_DUC.HUU_BAT.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3173]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Khi gặp nhiều điều kiện thuận lợi nâng đỡ, bạn có đời sống êm ấm, ít sóng gió và họ hàng khá giả nhưng ở xa nhau."
+      - "Nền tảng tinh thần của bạn vững vàng bên cạnh họ hàng thành đạt phương xa, song vẫn cần vững tâm trước tác động xấu."
+  - id: "TV.PHUC_DUC.GAP_HOA.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8824]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có đời sống êm ấm, tinh thần vững vàng và ít sóng gió, trong họ hàng cũng có người học hành đỗ đạt cao."
+      - "Nền tảng tri thức và phúc ấm gia đình giúp bạn tránh nhiều rủi ro, họ hàng sung túc với những thành viên có học vị nổi bật."
+  - id: "TV.PHUC_DUC.CU_MON.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8843]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn cần chú ý giữ gìn sức khỏe, phòng ngừa biến cố và tránh để tâm trạng bất mãn kéo dài. Họ hàng dễ bất hòa, xa cách và có người vướng rắc rối pháp lý."
+      - "Mối quan hệ trong gia tộc thiếu sự gắn kết, dễ suy yếu và phát sinh chuyện không may. Bản thân bạn cũng nên cẩn trọng trong lời ăn tiếng nói và sức khỏe."
+  - id: "TV.PHUC_DUC.TRIET.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8934]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Điểm tựa tinh thần từ gia tiên có dấu hiệu bị gián đoạn, khiến sinh khí tốt suy giảm và họ hàng đời nay dễ phân tán."
+      - "Khi nguồn khí thuận lợi bị chia cắt và hao mòn, sự gắn kết cũng như tiềm lực của dòng họ trong thế hệ hiện tại dễ suy yếu."
+  - id: "TV.PHUC_DUC.LIEM_TRINH.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14304]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ thường chiều chuộng cảm xúc và chi tiêu cho hưởng thụ nhiều hơn là tập trung tích lũy tài sản."
+      - "Tâm lý thích tận hưởng cuộc sống khiến bạn dễ tiêu tán tiền bạc nhanh hơn tốc độ tạo dựng nguồn thu mới."
+  - id: "TV.PHUC_DUC.THAI_AM.PHUC_DUC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14534]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có lối sống thong dong, ưu tiên sự thoải mái trong tâm hồn và biết cách tận hưởng những giá trị nhẹ nhàng của cuộc sống."
+      - "Quan điểm sống của bạn đề cao sự nhàn nhã, thư thái và tìm kiếm niềm vui tinh thần thay vì quá nặng nề bon chen."
+  - id: "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15294]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi nội tâm thiếu trụ cột cố định, sự xuất hiện của một rào chắn điều tiết lại rất cần thiết để giữ sự ổn định."
+      - "Trạng thái tinh thần trống trải sẽ trở nên vững vàng hơn hẳn khi có yếu tố ngăn cách đúng chỗ giúp gom lại sinh khí."
+  - id: "TV.PHUC_DUC.LOC_TON.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15850]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cuộc sống của bạn dễ đón nhận niềm vui nối tiếp niềm vui, tinh thần phấn khởi lại thêm nhiều lộc lành tìm đến."
+      - "Bạn thường gặp song hỷ trong đời, khi tâm trạng vừa hoan hỉ lại có thêm nguồn đời sống êm ấm mới bồi đắp."
+  - id: "TV.PHUC_DUC.HOA_TINH.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15865]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Giai đoạn đầu bạn dễ vất vả, phải về già mới thật sự toại nguyện và có đời sống êm ấm, ít sóng gió."
+      - "Sự thanh thản viên mãn thường đến vào tuổi xế chiều, còn trong họ từng có người vang danh một thời nhưng không bền lâu."
+  - id: "TV.PHUC_DUC.DIA_KIEP.PHUC_DUC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15870]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Công việc lúc mới bắt đầu dễ gặp nhiều trắc trở, nhưng giữ vững ý chí bạn sẽ đưa mọi thứ vào quỹ đạo. Họ hàng dù ở xa nhau vẫn rất khá giả."
+      - "Ở chặng đầu bạn phải vượt qua không ít thử thách trước khi mọi việc hanh thông. Người thân trong họ tuy sống phân tán nhiều nơi nhưng đều vững vàng kinh tế."
+  - id: "TV.PHUC_DUC.THIEN_MA.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [15891]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dòng họ bạn có vận khí kinh doanh hanh thông, các thành viên trong gia tộc đều dễ làm ăn khấm khá và tích lũy tốt."
+      - "Sự linh hoạt kết hợp cùng nguồn tài chính vững chắc giúp mọi người trong họ hàng của bạn đều có cơ hội phát đạt."
+  - id: "TV.PHUC_DUC.THIEN_MA.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25253]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng tinh thần và sự nâng đỡ may mắn trong cuộc sống của bạn được duy trì rất lâu dài, bền vững."
+      - "Bạn có cơ hội tận hưởng nguồn phúc phần ổn định và kéo dài xuyên suốt nhiều chặng đường đời."
+  - id: "TV.PHUC_DUC.VO_CHINH_DIEU.PHUC_DUC.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25398]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Yếu tố ngăn giữ này mang lại lợi ích rõ rệt, giúp đời sống tinh thần thiếu điểm tựa của bạn trở nên vững vàng hơn."
+      - "Đây là điều kiện rất cần thiết để giữ gìn và củng cố sự bình yên cho một nội tâm vốn dễ dao động."
+  - id: "TV.PHUC_DUC.VAN_KHUC.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3145]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn được thừa hưởng phúc ấm tốt lành từ tổ tiên nên đời sống êm ấm, tinh thần vững vàng và ít sóng gió."
+      - "Nền tảng gia tộc êm đẹp mang lại cho bạn tâm thế nhẹ nhàng, an nhàn và sự thư thái bền vững theo năm tháng."
+  - id: "TV.PHUC_DUC.GAP_HOA.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8823]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ nhận được sự nể trọng từ người xung quanh, đồng thời thừa hưởng nền tảng gia tộc có tiếng tăm truyền qua nhiều thế hệ."
+      - "Đời sống tinh thần của bạn vững vàng và được người khác kính nể, bên cạnh một dòng họ giữ được danh giá lâu đời."
+  - id: "TV.PHUC_DUC.GAP_HOA.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8825]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn cần giữ tinh thần vững vàng trước sóng gió, đồng thời lưu tâm vì trong họ hàng dễ xảy ra tranh cãi và xa cách."
+      - "Sự thiếu hòa thuận khiến người thân trong họ dễ nảy sinh bất đồng, phân tán và làm tâm trạng bạn thêm bất an."
+  - id: "TV.PHUC_DUC.TAU_THU.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8916]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Phần mộ gia tiên thường nằm ở vùng đất trũng thấp, có địa thế uốn lượn bao bọc ở một phía."
+      - "Chỗ đặt mộ phần tổ tiên thường nằm nơi đất thấp, bên cạnh thường có dải đất hoặc gò cao uốn cong chầu về."
+  - id: "TV.PHUC_DUC.TAU_THU.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14130]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có năng khiếu nổi bật trong việc viết lách, diễn đạt ngôn từ và sáng tạo các nội dung mang tính văn chương."
+      - "Khả năng sử dụng câu chữ mạch lạc, tinh tế là thế mạnh giúp bạn dễ ghi dấu ấn trong các công việc biên soạn, viết lách."
+  - id: "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [19881, 21212]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, tâm thế quá cứng cỏi và đơn độc bên trong dễ khiến bạn chịu nhiều thiệt thòi và vất vả."
+      - "Với bạn nữ, trạng thái nội tâm quá đơn độc và căng thẳng thường không thuận lợi, dễ khiến cuộc sống phải bươn chải nhọc nhằn."
+  - id: "TV.PHUC_DUC.THAT_SAT.TINH_CAM.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cam"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13043]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, chuyện tình duyên dễ gặp trắc trở, muộn màng và có thể phải chịu phần thiệt thòi hoặc cảnh thứ yếu trong quan hệ."
+      - "Với bạn nữ, đường tình cảm thường nhiều thử thách, dễ lỡ dở ban đầu và đòi hỏi bạn tỉnh táo để tránh vị thế thiệt thòi."
+  - id: "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16144]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, bạn dễ gặp khó khăn vật chất và rơi vào vị thế phụ thuộc, thiếu chỗ dựa vững chắc."
+      - "Với bạn nữ, cuộc sống dễ đối diện nỗi lo thiếu thốn, đòi hỏi bạn tự lực vươn lên để tránh cảnh lệ thuộc."
+  - id: "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23220]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, nội tâm quá quyết liệt và đơn độc dễ khiến bạn thiếu kiềm chế cảm xúc, dễ vướng điều tiếng không hay."
+      - "Với bạn nữ, sự cô đơn và thiếu điểm tựa tinh thần dễ làm lệch hướng lối sống, dẫn đến nhiều rắc rối về danh tiếng."
+  - id: "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [25624]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, tâm tính dễ trở nên khác biệt, khó tìm thấy sự bình yên và vất vả hơn trong việc gây dựng vị thế."
+      - "Với bạn nữ, xu hướng nội tâm cực đoan dễ khiến bạn chọn công việc kém ổn định và ít có cơ hội đạt vị thế cao."
+  - id: "TV.PHUC_DUC.THAI_TUE.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8830, 15892]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chỗ dựa tinh thần của bạn không thật sự dày dặn, dễ gặp rắc rối bất ngờ và thiếu sự hòa thuận trong họ hàng."
+      - "Trong gia tộc dễ nảy sinh tranh chấp hoặc bất đồng, khiến bạn khó tránh khỏi những chuyện phiền lòng và thiếu sự an yên."
+  - id: "TV.PHUC_DUC.KINH_DUONG.PHUC_DUC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8886]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Địa thế phần mộ của gia đình có dáng vẻ vững chãi, trông tựa như hình một con voi đang quỳ xuống."
+      - "Khu đất đặt mộ phần tổ tiên mang dáng hình đặc trưng giống như tượng voi quỳ gối đầy bề thế."
+  - id: "TV.PHUC_DUC.DA_LA.PHUC_DUC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15862]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cuộc sống của bạn dễ phải đi lại vất vả ngược xuôi, trải qua nhiều đắng cay nhưng tâm trí vẫn khó tìm được sự bình yên."
+      - "Bạn thường phải bươn chải nhiều nơi, nếm trải không ít nhọc nhằn mà vẫn khó có được một chỗ dừng chân thật sự yên ổn."
+  - id: "TV.PHUC_DUC.DA_LA.PHUC_DUC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21224]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đời sống của bạn thường dịch chuyển liên tục, nay đây mai đó và khó gắn bó lâu dài ở một nơi cố định."
+      - "Khi nội tâm thiếu điểm neo vững vàng, bạn dễ trải qua quãng đời bôn tẩu nhiều nơi và ít có cảm giác ổn định."
+  - id: "TV.PHUC_DUC.THAT_SAT.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23142]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu bạn là nữ, chuyện tình cảm dễ lỡ dở và công việc thường nghiêng về các ngành ca hát hoặc phục vụ."
+      - "Với bạn nữ, đường tình duyên thường trắc trở ban đầu, đồng thời dễ gắn bó với công việc mang tính trình diễn, giải trí."
+  - id: "TV.PHUC_DUC.DAI_HAO.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15882]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần dễ gặp sóng gió và hao hụt chỗ dựa, trong khi họ hàng đa phần chật vật nếu đi làm ăn xa."
+      - "Sự bình yên bên trong có chiều hướng suy giảm dần, người thân trong họ thường phải bươn chải phương xa vì kinh tế khó khăn."
+  - id: "TV.PHUC_DUC.TRANG_SINH.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [5319]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Nguồn sinh khí dồi dào giúp bạn giữ tinh thần vững vàng, ít sóng gió và đón nhiều vận may cho gia đình sung túc."
+      - "Sự bồi đắp sinh khí thuận lợi mang lại cho bạn đời sống êm ấm, giúp gia đình đông vui và tiền bạc đủ đầy hơn."
+  - id: "TV.PHUC_DUC.TA_PHU.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3162]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Đời sống tinh thần của bạn chịu nhiều ảnh hưởng từ hoàn cảnh đi kèm, song đi xa quê thường giúp bạn dễ khá giả hơn."
+      - "Khi có sự nâng đỡ thuận lợi, bạn giữ được đời sống êm ấm và ít sóng gió, nhưng cần vững tâm trước tác động xấu."
+  - id: "TV.PHUC_DUC.KINH_DUONG.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3490]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Họ hàng dễ xa cách nhau, cuộc đời bạn có may rủi đan xen. Trong nhà dễ có người sức khỏe kém hoặc sống lẻ loi."
+      - "Sự gắn kết trong gia tộc không cao, vận trình của bạn dễ lúc thuận lúc nghịch. Người thân trong họ cần lưu ý chăm sóc sức khỏe sớm."
+  - id: "TV.PHUC_DUC.THIEN_DIEU.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3761]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong dòng họ, người nữ dễ trắc trở duyên tình và kém sức khỏe, còn người nam thường phóng khoáng, thích phiêu bạt xa quê."
+      - "Gia tộc thường phân hóa theo giới: nữ giới hay lỡ dở tình cảm và đơn độc, nam giới dễ sống tự do và đi xa."
+  - id: "TV.PHUC_DUC.TUYET.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3945]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ cảm thấy thiếu chỗ dựa tinh thần, cần chú ý giữ gìn sức khỏe lâu dài và tránh tâm lý thu mình cô độc."
+      - "Nền tảng gia tộc có dấu hiệu mỏng yếu, trong nhà dễ có người sức khỏe suy giảm hoặc phải đi làm ăn xa quê hương."
+  - id: "TV.PHUC_DUC.SUY.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8922]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền đất phần mộ gia tộc dễ ở chỗ khô cằn, ít cây cối và nhô cao thành dải giống như sống lưng trâu."
+      - "Địa thế âm phần thường có dạng đất khô khan, trơ trụi, mặt đất gồ lên như hình sống trâu."
+  - id: "TV.PHUC_DUC.SUY.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14052]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Họ hàng của bạn thường sống phân tán mỗi người một nơi, ít có dịp quây quần sum họp gần nhau."
+      - "Mối liên kết giữa các thành viên trong gia tộc khá lỏng lẻo, mọi người thường sinh sống tách biệt và xa cách."
+  - id: "TV.PHUC_DUC.TIEU_HAO.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15883]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nguồn đời sống êm ấm và sức khỏe lâu dài đều dễ bị hao hụt; khi đi xa lập nghiệp, họ hàng đa phần vẫn chật vật mưu sinh."
+      - "Bạn cần chú ý giữ gìn sức khỏe, còn người thân trong họ thường ít dư dả và phải đi xa bươn chải kiếm sống."
+  - id: "TV.PHUC_DUC.BACH_HO.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15885]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn cần giữ tinh thần vững vàng trước sóng gió, trong khi họ hàng dễ phân tán và người làm ăn khá giả hay hao sức sớm."
+      - "Họ hàng mỗi người một phương xa cách, còn bạn và những người dồi dào tiền bạc trong nhà đều cần chú ý giữ gìn sức khỏe."
+  - id: "TV.PHUC_DUC.THANH_LONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25314]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Gia đình và dòng họ của bạn có phúc phần con cháu đông vui, thế hệ sau phát triển sum vầy."
+      - "Nền tảng gia tộc mang lại sinh khí tốt cho đường con cái, giúp nhà cửa sau này đông đúc, rộn ràng."
+  - id: "TV.PHUC_DUC.KINH_DUONG.PHUC_DUC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [8887]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khu đất phần mộ gia tộc có hình dáng nhọn và hẹp, trông giống như mũi dùi, tháp bút hay chiếc răng nhọn."
+      - "Địa thế âm phần mang dáng nhọn sắc, thu hẹp về một đầu tương tự hình chiếc dùi hoặc ngọn tháp nhọn."
+  - id: "TV.PHUC_DUC.LOC_TON.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3246]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường sáng dạ, nhân hậu, giỏi sắp xếp công việc và có nguồn tiền bạc dư dả nhờ thừa hưởng di sản gia đình."
+      - "Khả năng tổ chức tốt kết hợp cùng nền tảng tài sản để lại từ thế hệ trước giúp tài chính của bạn luôn vững vàng."
+  - id: "TV.PHUC_DUC.THIEN_THO.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3334]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn mang tâm tính hiền hòa, nhân hậu và nhẫn nại nên đời sống êm ấm, tinh thần vững vàng và ít sóng gió."
+      - "Sự điềm đạm, bao dung và kiên nhẫn trong tính cách giúp bạn luôn an yên, khỏe mạnh và giữ tâm thế nhẹ nhàng."
+  - id: "TV.PHUC_DUC.THIEN_THO.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [5295]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Tính cách điềm đạm, hòa nhã và sống thiện lương là nền tảng giúp bạn có đời sống êm ấm, tinh thần vững vàng và ít sóng gió."
+      - "Lối sống hiền lành, nhân hậu và biết nghĩ cho người khác mang lại nhiều điều tốt đẹp cho đời sống tinh thần của bạn."
+  - id: "TV.PHUC_DUC.THIEN_THO.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [12497]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Sự ôn hòa và nhân hậu góp phần giúp đời sống tinh thần của bạn thêm êm ấm, vững vàng và ít sóng gió."
+      - "Khi giữ tâm tính nhẫn nại kết hợp lòng thiện lương, nền tảng bình yên bên trong của bạn càng thêm bền chặt."
+  - id: "TV.PHUC_DUC.LINH_TINH.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3657]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cuộc sống của bạn thường có may rủi đan xen và sức khỏe cần được giữ gìn; nếu công việc phất lên bất ngờ dễ kèm theo rắc rối."
+      - "Thành công đến đột ngột thường đi kèm biến cố, đòi hỏi bạn giữ tâm thế thận trọng và chú ý chăm lo sức khỏe lâu dài."
+  - id: "TV.PHUC_DUC.DUONG.GIA_DINH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3972]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có duyên gắn kết với gia đình ngoài huyết thống, như từng làm con nuôi hoặc sau này nhận con nuôi, làm cha mẹ đỡ đầu."
+      - "Mối quan hệ gia tộc của bạn thường mở rộng qua việc nhận nuôi dưỡng hoặc nâng đỡ tinh thần cho người khác như người thân."
+  - id: "TV.PHUC_DUC.LOC_TON.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8821]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có đời sống êm ấm, tinh thần vững vàng và ít sóng gió, nhưng trong họ ít người và tuy khá giả vẫn hay bất hòa."
+      - "Nền tảng tinh thần cá nhân của bạn khá vững, song gia tộc thưa người, có điều kiện vật chất mà thiếu sự gắn bó gần gũi."
+  - id: "TV.PHUC_DUC.TU.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "trung"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [8924]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Xung quanh khu vực phần mộ gia tiên thường có một dòng nước nhỏ chảy uốn lượn vòng qua."
+      - "Địa thế âm phần của gia đình bạn có nét đặc trưng là dòng nước nhỏ chảy quanh khu mộ."
+  - id: "TV.PHUC_DUC.QUAN_DOI.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14035]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tư duy và quan điểm sống của bạn có độ chín chắn, trưởng thành và suy xét vấn đề rất thấu đáo."
+      - "Đời sống tinh thần của bạn mang nét vững vàng, luôn nhìn nhận sự việc một cách điềm tĩnh và chững chạc."
+  - id: "TV.PHUC_DUC.TU.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14061]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tâm trạng bạn dễ nghiêng về suy nghĩ tiêu cực, ngại bứt phá và thường an phận, dựa dẫm vào người xung quanh."
+      - "Bạn dễ thiếu sự chủ động trong tinh thần, thường chọn cách chấp nhận hoàn cảnh hoặc nương tựa theo quyết định của người khác."
+  - id: "TV.PHUC_DUC.LOC_TON.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15849]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-01"
+    loi:
+      - "Bạn có đời sống êm ấm, an nhàn, tinh thần vững vàng và ít sóng gió cùng cách đối nhân xử thế hòa thuận."
+      - "Nhờ thái độ sống ôn hòa được lòng mọi người, bạn dễ tận hưởng cuộc đời thư thái, bình yên và đầy đủ lâu dài."
+  - id: "TV.PHUC_DUC.LOC_TON.PHUC_DUC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [21221]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có nền tảng đời sống êm ấm suốt đời, nhưng khi gặp nhiều áp lực thì cả thể chất lẫn tinh thần đều dễ lo phiền."
+      - "Đời sống của bạn vốn đủ đầy đời sống êm ấm, nhưng cần tránh những tác động căng thẳng khiến sức khỏe lẫn tâm trí cùng mỏi mệt."
+  - id: "TV.PHUC_DUC.LINH_TINH.PHUC_DUC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [15864]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cuộc sống của bạn dễ phải đi lại vất vả, có được thành quả rồi lại dễ tuột mất vì cái rủi hay đi liền với cái may."
+      - "Bạn thường phải bươn chải gian nan trong đời, khi vừa đón nhận niềm vui thuận lợi thì ngay sau đó dễ nảy sinh chuyện trắc trở."

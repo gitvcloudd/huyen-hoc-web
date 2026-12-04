@@ -1,0 +1,4815 @@
+[
+  {
+    "id": "TV.PHU_THE.CO_THAN_QUA_TU.TINH_CAM.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phu Thê",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Phu Thê",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cô Thần",
+            "Quả Tú",
+            "Tang Môn",
+            "Bạch Hổ",
+            "Thiên Khốc"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thường phải chịu cảnh tang tóc, góa bụa.",
+    "luat": [
+      14237,
+      21631
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 14237,
+        "claim_text": "Thường phải chịu cảnh tang tóc, góa bụa.",
+        "exact_quote": "Cô Quả Tang Hỏ Khóc thường tóc tang."
+      },
+      {
+        "rule_id": 21631,
+        "claim_text": "Cung Phu Thê hội Cô Thần, Quả Tú, Tang Môn, Bạch Hổ, Thiên Khốc thường chủ cảnh tang tóc, góa bụa.",
+        "exact_quote": "Cô Quả Tang Hổ Khốc thường tóc tang"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.TU.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Sao Tử đóng tại cung Điền Trạch hoặc Tài Bạch chủ về có của chôn của giấu hoặc bản tính cần kiệm chắt bóp giữ của.",
+    "luat": [
+      5358,
+      6004,
+      6508
+    ],
+    "so_sach": 3,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.585,
+    "_samples": [
+      {
+        "rule_id": 5358,
+        "claim_text": "Sao Tử ở Tài Bạch hay Điền Trạch chủ về có của chôn giấu, tiền bạc bí mật, tính tình cẩn thận giữ gìn của cải rất chặt chẽ và cần kiệm.",
+        "exact_quote": "2. Ý nghĩa của tử ở các cung:\na. ở Tài, Điền:\n- có tiền của bí mật\n- có quý vật chôn giấu\n- có khả năng giữ của, tính cẩn thận khi tiêu cài,"
+      },
+      {
+        "rule_id": 6004,
+        "claim_text": "Sao Tử đóng tại cung Điền Trạch hoặc Tài Bạch chủ về có của chôn của giấu hoặc bản tính cần kiệm chắt bóp giữ của.",
+        "exact_quote": "Sao Tử ở Điền, Tài là : có của chôn\nhoặc là người tần- tiện ;"
+      },
+      {
+        "rule_id": 6508,
+        "claim_text": "Sao Tử ở cung Tài Bạch hay Điền Trạch chủ về sự gìn giữ kín đáo, biết chắt chiu tích lũy tiền của, trong nhà có của chôn của giấu.",
+        "exact_quote": "Tử ở cung Tài hay Điền là biết giữ của, có của chôn."
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.VU_KHUC.NHA_CUA.11",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Vũ Khúc"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Cơ nghiệp của tổ nghiệp để lại rất lớn, càng về sau càng thịnh vượng.",
+    "luat": [
+      8965,
+      8966
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 8965,
+        "claim_text": "Cơ nghiệp của tổ nghiệp để lại rất lớn, càng về sau càng thịnh vượng.",
+        "exact_quote": "a — Đơn thủ tại Thìn, Tuất : cơ nghiệp của tổ nghiệp để lại\nrất lớn. Căng về sau càng thịnh vượng."
+      },
+      {
+        "rule_id": 8966,
+        "claim_text": "Cơ nghiệp của tổ nghiệp để lại rất lớn, càng về sau càng thịnh vượng.",
+        "exact_quote": "a — Đơn thủ tại Thìn, Tuất : cơ nghiệp của tổ nghiệp để lại\nrất lớn. Căng về sau càng thịnh vượng."
+      }
+    ]
+  },
+  {
+    "id": "TV.TAT_ACH.HOA_TINH_LINH_TINH.SUC_KHOE.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tật Ách",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Tật Ách",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Hỏa Tinh",
+            "Linh Tinh",
+            "Mộc Dục"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Linh Tinh cùng Hỏa Tinh, Mộc Dục ở Tật Ách chủ về bị bỏng nước sôi hoặc bỏng lửa thương tổn.",
+    "luat": [
+      1063,
+      3636,
+      3667
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 1063,
+        "claim_text": "Cung Tật Ách có Hỏa Linh gặp Mộc Dục thì dễ gặp tai nạn bỏng nước sôi lửa cháy làm tổn thương thân thể.",
+        "exact_quote": "Hỏa Linh, Mộc Dục phải hay\nNước sôi, lửa đỏ hẹn ngày họa thương"
+      },
+      {
+        "rule_id": 3636,
+        "claim_text": "Hỏa Tinh, Linh Tinh gặp Mộc Dục ở Tật Ách chủ về bị bỏng nước sôi hoặc bỏng lửa nghiêm trọng.",
+        "exact_quote": "- Gặp các sao Linh Tinh, Mộc Dục thì bị phỏng nước sôi, phỏng lửa."
+      },
+      {
+        "rule_id": 3667,
+        "claim_text": "Linh Tinh cùng Hỏa Tinh, Mộc Dục ở Tật Ách chủ về bị bỏng nước sôi hoặc bỏng lửa thương tổn.",
+        "exact_quote": "- Gặp các sao Hỏa Tinh, Mộc Dục thì bị phỏng nước sôi, phỏng lửa."
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.THIEN_DONG_CU_MON.NHA_CUA.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Đồng",
+            "Cự Môn"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thiên Đồng và Cự Môn đồng cung tại Điền Trạch thì vườn ruộng ít.",
+    "luat": [
+      18925,
+      22429
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18925,
+        "claim_text": "Thiên Đồng và Cự Môn đồng cung tại Điền Trạch thì vườn ruộng ít.",
+        "exact_quote": "Thiên-Đồng Cự-Môn\nVườn ruộng ít"
+      },
+      {
+        "rule_id": 22429,
+        "claim_text": "Thiên Đồng đi cùng Cự Môn ở cung Điền Trạch thì điền sản kém.",
+        "exact_quote": "Có sao Thiên Đồng trước ít sau nhiều ; cùng Cự Môn kém ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.LIEM_TRINH_THAM_LANG.TIEN_BAC.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Liêm Trinh",
+            "Tham Lang"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Tài Bạch có Liêm Trinh cùng Tham Lang thì tiền tài hoạnh phát rồi cũng hoạnh phá.",
+    "luat": [
+      18398,
+      21018
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18398,
+        "claim_text": "Liêm Trinh và Tham Lang đồng cung tại Tài Bạch thì tiền tài phát nhanh mà phá cũng nhanh.",
+        "exact_quote": "Liêm-Trinh Tham-Lang\nHoạnh phát, hoạnh phá."
+      },
+      {
+        "rule_id": 21018,
+        "claim_text": "Cung Tài Bạch có Liêm Trinh cùng Tham Lang thì tiền tài hoạnh phát rồi cũng hoạnh phá.",
+        "exact_quote": "cung Tham\nLang hoạnh phát hoạnh phá ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_THE.THAI_AM.TINH_CAM.22",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phu Thê",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Phu Thê",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Âm"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Mão",
+            "Thìn",
+            "Tỵ"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thái Âm"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Mão, Thìn, Tỵ] Vợ chồng hay bất hòa. Trai lấy vợ lăng loàn, dâm đãng. Gái lấy chồng bủn xỉn, bất nhân. Cưới xin gặp nhiều trở ngại. Nên muộn hôn phối để tránh buồn khổ, chia ly.",
+    "luat": [
+      10405,
+      10406,
+      10407
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 10405,
+        "claim_text": "Vợ chồng hay bất hòa. Trai lấy vợ lăng loàn, dâm đãng. Gái lấy chồng bủn xỉn, bất nhân. Cưới xin gặp nhiều trở ngại. Nên muộn hôn phối để tránh buồn khổ, chia ly.",
+        "exact_quote": "b — Đơn thủ tại Mão, Thìn, Ty : vợ chồng hay bất hòa. Trai\nlấy vợ lăng loàn, dâm đãng. Gái lấy phải chồng bẩn tiện, bất g&ân.\n\nTrong lúc cướ"
+      },
+      {
+        "rule_id": 10406,
+        "claim_text": "Vợ chồng hay bất hòa. Trai lấy vợ lăng loàn, dâm đãng. Gái lấy chồng bủn xỉn, bất nhân. Cưới xin gặp nhiều trở ngại. Nên muộn hôn phối để tránh buồn khổ, chia ly.",
+        "exact_quote": "b — Đơn thủ tại Mão, Thìn, Ty : vợ chồng hay bất hòa. Trai\nlấy vợ lăng loàn, dâm đãng. Gái lấy phải chồng bẩn tiện, bất g&ân.\n\nTrong lúc cướ"
+      },
+      {
+        "rule_id": 10407,
+        "claim_text": "Vợ chồng hay bất hòa. Trai lấy vợ lăng loàn, dâm đãng. Gái lấy chồng bủn xỉn, bất nhân. Cưới xin gặp nhiều trở ngại. Nên muộn hôn phối để tránh buồn khổ, chia ly.",
+        "exact_quote": "b — Đơn thủ tại Mão, Thìn, Ty : vợ chồng hay bất hòa. Trai\nlấy vợ lăng loàn, dâm đãng. Gái lấy phải chồng bẩn tiện, bất g&ân.\n\nTrong lúc cướ"
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.THIEN_TUONG.NHA_CUA.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Tướng"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Thiên Tướng",
+          "in": [
+            "Miếu"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Thiên Tướng miếu địa ở cung Điền Trạch thì được thừa hưởng của cải ông cha để lại.",
+    "luat": [
+      18861,
+      22468
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 18861,
+        "claim_text": "Thiên Tướng miếu địa ở cung Điền Trạch thì được thừa hưởng của cải ông cha để lại.",
+        "exact_quote": "Thiên-Tướng\nMiếu vượng, được hưởng của ông cha để lại"
+      },
+      {
+        "rule_id": 22468,
+        "claim_text": "Cung Điền Trạch có Thiên Tướng miếu địa là tốt.",
+        "exact_quote": "Có sao Thiên Tướng miếu vượng tốt ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.QUAN_LOC.THAI_TUE.CONG_VIEC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Quan Lộc",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Quan Lộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Tuế"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Thái Tuế tại Quan Lộc thường hành nghề luật sư thẩm phán trưởng tòa giáo sư dùng lời nói lý lẽ; nếu làm chính trị thì hay đứng về phe đối lập, hay chỉ trích người và bị đồng nghiệp chỉ trích gay gắt.",
+    "luat": [
+      3796,
+      5692
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 3796,
+        "claim_text": "Thái Tuế tại Quan Lộc thường hành nghề luật sư thẩm phán trưởng tòa giáo sư dùng lời nói lý lẽ; nếu làm chính trị thì hay đứng về phe đối lập, hay chỉ trích người và bị đồng nghiệp chỉ trích gay gắt.",
+        "exact_quote": "Ý Nghĩa Thái Tuế Ở Cung Quan Lộc\nThường làm các nghề chủ về dùng lời nói, lý luận, hoặc nghề có liên quan đến pháp luậtnhư nghề\nluật sư, giá"
+      },
+      {
+        "rule_id": 5692,
+        "claim_text": "Thái Tuế ở Quan hoặc Tài thường hành nghề luật sư, giáo sư, thẩm phán trưởng tòa; khi làm chính trị thì thiên về khuynh hướng đối lập, trong nghề nghiệp hay chỉ trích người khác và cũng thường bị công kích chỉ trích lại.",
+        "exact_quote": "4. Ý nghĩa củathái tuế ở các cung:\na. ở Quan, Tài:\n- thường hành nghề luật sư, giáo sư, trưởng tòa\n- khi làm chính trị, thiên về đối lập\n- h"
+      }
+    ]
+  },
+  {
+    "id": "TV.THIEN_DI.THIEN_TUONG.BAN_BE.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Thiên Di",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Thiên Di",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Tướng"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi",
+            "Sửu",
+            "Mùi"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thiên Tướng"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi, Sửu, Mùi] Được nhiều người kính trọng, tài lộc dễ kiếm.",
+    "luat": [
+      9258,
+      9259,
+      9260,
+      9261
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 9258,
+        "claim_text": "Được nhiều người kính trọng, tài lộc dễ kiếm.",
+        "exact_quote": "11- THIÊN = TƯỚNG :\n\na - Đơn thủ tại Ty, Hợi, Sửu, Mùi : được nhiều người kính\ntrong, tài lộc dễ kiếm."
+      },
+      {
+        "rule_id": 9259,
+        "claim_text": "Được nhiều người kính trọng, tài lộc dễ kiếm.",
+        "exact_quote": "11- THIÊN = TƯỚNG :\n\na - Đơn thủ tại Ty, Hợi, Sửu, Mùi : được nhiều người kính\ntrong, tài lộc dễ kiếm."
+      },
+      {
+        "rule_id": 9260,
+        "claim_text": "Được nhiều người kính trọng, tài lộc dễ kiếm.",
+        "exact_quote": "11- THIÊN = TƯỚNG :\n\na - Đơn thủ tại Ty, Hợi, Sửu, Mùi : được nhiều người kính\ntrong, tài lộc dễ kiếm."
+      },
+      {
+        "rule_id": 9261,
+        "claim_text": "Được nhiều người kính trọng, tài lộc dễ kiếm.",
+        "exact_quote": "11- THIÊN = TƯỚNG :\n\na - Đơn thủ tại Ty, Hợi, Sửu, Mùi : được nhiều người kính\ntrong, tài lộc dễ kiếm."
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.THIEN_CO_THAI_AM.TIEN_BAC.04",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ",
+            "Thái Âm"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thân"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thiên Cơ và Thái Âm đồng cung tại Thân thì tay trắng lập nghiệp nhưng khá giả.",
+    "luat": [
+      4355,
+      9522
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 4355,
+        "claim_text": "Thiên Cơ ở các cung khác làm ăn bấp bênh, nhưng riêng đồng cung với Thái Âm tại Thân thì tự thân lập nghiệp gây dựng nên tiền tài khá giả.",
+        "exact_quote": "- tại các cung khác: làm ăn chật vật, thất thường. Duy chỉ có đồng cung với Nguyệt ở Thân\nthì tự lực lập nên cơ nghiệp khá giả."
+      },
+      {
+        "rule_id": 9522,
+        "claim_text": "Thiên Cơ và Thái Âm đồng cung tại Thân thì tay trắng lập nghiệp nhưng khá giả.",
+        "exact_quote": "đ— Nguyệt đồng cung tại Thân : tay trắng lập nghiệp nhưng\nkhá giả."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.CU_MON.PHUC_DUC.06",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Cung Phúc Đức có Cự Môn thì lao lực và tâm tính bất an.",
+    "luat": [
+      15795,
+      21198
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 15795,
+        "claim_text": "Chủ lao tâm phí lực mà vẫn bất an.",
+        "exact_quote": "Chủ lao tâm phất lực nhi bất an."
+      },
+      {
+        "rule_id": 21198,
+        "claim_text": "Cung Phúc Đức có Cự Môn thì lao lực và tâm tính bất an.",
+        "exact_quote": "Có sao Cự Môn lao lực bất an ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.THAI_DUONG_CU_MON.NHA_CUA.03",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương",
+            "Cự Môn"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thân"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thái Dương và Cự Môn tọa thủ cung Thân ở Điền Trạch thì có số phải ly tổ.",
+    "luat": [
+      18914,
+      22412
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 18914,
+        "claim_text": "Thái Dương và Cự Môn tọa thủ cung Thân ở Điền Trạch thì có số phải ly tổ.",
+        "exact_quote": "Thái-Dương Cự-Môn\nTrước không, sau mới gây tạo thành. Tọa Thủ cung Dần, thịnh vượng. Tọa thủ Thân\ncung số phải ly tổ."
+      },
+      {
+        "rule_id": 22412,
+        "claim_text": "Thái Dương đi cùng Cự Môn tại cung Điền Trạch ở Thân thì làm hư hại tổ nghiệp.",
+        "exact_quote": "Có sao Thái Dương nhập miếu thừa hưởng tổ nghiệp ; cùng Thái Âm thêm sao tốt ruộng vườn nhà\ncửa nhiều ; cùng Cự Môn ở Dần cung rất vượng ; ở"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAT_ACH.THAI_AM.SUC_KHOE.09",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tật Ách",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Tật Ách",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Âm"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Thái Âm",
+          "in": [
+            "Hãm"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nữ mệnh có Thái Âm hãm địa ở cung Tật Ách thì dễ bị tàn tật.",
+    "luat": [
+      18437,
+      22560
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 18437,
+        "claim_text": "Thái Âm hãm địa ở cung Tật Ách thường nhiều tai nạn, nữ mệnh chủ mắc bệnh thương tổn huyết khí.",
+        "exact_quote": "Thái-Âm\nMiếu vượng, vô tai. Hãm địa tai nạn thường nhiều. Nam nhân chủ lao thương. Nữ\nnhân chủ thương tàn huyết khí chi tật."
+      },
+      {
+        "rule_id": 22560,
+        "claim_text": "Nữ mệnh có Thái Âm hãm địa ở cung Tật Ách thì dễ bị tàn tật.",
+        "exact_quote": "Có sao Thái Âm vượng địa mạnh khoẻ vô tật bệnh hãm địa hay lao phổi. Nữ Mệnh tàn tật ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.THAI_AM.PHUC_DUC.08",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Âm"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Mão",
+            "Thìn",
+            "Tỵ"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thái Âm"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Mão, Thìn, Tỵ] Là cách âm phản bối chủ phước bạc, dễ gặp tai kiếp hoặc bất đắc kỳ tử; nữ giới hay trắc trở vất vả về chồng con.",
+    "luat": [
+      15775,
+      15776,
+      15777
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 15775,
+        "claim_text": "Là cách âm phản bối chủ phước bạc, dễ gặp tai kiếp hoặc bất đắc kỳ tử; nữ giới hay trắc trở vất vả về chồng con.",
+        "exact_quote": "Đơn thủ tại các cung Mão, Thìn, Tỵ, là “âm phản bối” chủ về phước bạt, hoặc gặp tai\nkiếp, hoặc “bất đắc kỳ tử”. Nữ giới thường gặp chuyện tr"
+      },
+      {
+        "rule_id": 15776,
+        "claim_text": "Là cách âm phản bối chủ phước bạc, dễ gặp tai kiếp hoặc bất đắc kỳ tử; nữ giới hay trắc trở vất vả về chồng con.",
+        "exact_quote": "Đơn thủ tại các cung Mão, Thìn, Tỵ, là “âm phản bối” chủ về phước bạt, hoặc gặp tai\nkiếp, hoặc “bất đắc kỳ tử”. Nữ giới thường gặp chuyện tr"
+      },
+      {
+        "rule_id": 15777,
+        "claim_text": "Là cách âm phản bối chủ phước bạc, dễ gặp tai kiếp hoặc bất đắc kỳ tử; nữ giới hay trắc trở vất vả về chồng con.",
+        "exact_quote": "Đơn thủ tại các cung Mão, Thìn, Tỵ, là “âm phản bối” chủ về phước bạt, hoặc gặp tai\nkiếp, hoặc “bất đắc kỳ tử”. Nữ giới thường gặp chuyện tr"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.TU_VI.TIEN_BAC.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử Vi"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Tả Phù",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hữu Bật",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Tử Vi ở cung Tài Bạch gặp Tả Phù và Hữu Bật thì giàu có dư dả tiền bạc.",
+    "luat": [
+      18298,
+      18409
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 18298,
+        "claim_text": "Tử Vi ở cung Tài Bạch gặp Tả Phù và Hữu Bật thì giàu có dư dả tiền bạc.",
+        "exact_quote": "Tử-Vi\nPhong túc xương tương (hòm xe) gặp Tả-Hữu tắc vi “tài phú chi quan” (đầy tiền bạc)."
+      },
+      {
+        "rule_id": 18409,
+        "claim_text": "Tả Phù và Hữu Bật hội đồng với Tử Vi ở cung Tài Bạch thì danh lợi thong dong nhàn nhã.",
+        "exact_quote": "Ấy ai danh lợi thong dong\nBởi vì Tả Hữ hội đồng Đế tinh"
+      }
+    ]
+  },
+  {
+    "id": "TV.HUYNH_DE.THIEN_CO_CU_MON.GIA_DINH.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Huynh Đệ",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Huynh Đệ",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ",
+            "Cự Môn"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thiên Cơ và Cự Môn đồng cung tại Huynh Đệ thì có hai anh em, nếu nhiều hơn tất xảy ra bất hòa trong nhà.",
+    "luat": [
+      4343,
+      18135
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 4343,
+        "claim_text": "Cự Môn và Thiên Cơ đồng cung tại Huynh Đệ chủ về trong nhà có anh chị em dị bào, phần lớn là cùng mẹ khác cha.",
+        "exact_quote": "- Cự Cơ đồng cung: có anh chị em dị bào, thường là cùng mẹ khác cha"
+      },
+      {
+        "rule_id": 18135,
+        "claim_text": "Thiên Cơ và Cự Môn đồng cung tại Huynh Đệ thì có hai anh em, nếu nhiều hơn tất xảy ra bất hòa trong nhà.",
+        "exact_quote": "Thiên-Cơ Cự-Môn\nĐược hai người.\nNếu có nhiều hơn, tất huynh đệ huých tưởng."
+      }
+    ]
+  },
+  {
+    "id": "TV.QUAN_LOC.HOA_TINH.CONG_VIEC.04",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Quan Lộc",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Quan Lộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Hỏa Tinh"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Tử Vi",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Tham Lang",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Quan Lộc có Hỏa Tinh hội cùng Tử Vi và Tham Lang thì rất tốt.",
+    "luat": [
+      18787,
+      20981
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 18787,
+        "claim_text": "Hỏa Tinh ở cung Quan Lộc hội với Tử Vi và Tham Lang thì công danh cát vượng.",
+        "exact_quote": "Hỏa-Tinh\nNhập miếu, tuổi trẻ long đong, khi thành khi bại, khi đứng tuổi tất công danh được\nvừa lòng. Hội với Tử-Vi Tham-Lang cát vượng."
+      },
+      {
+        "rule_id": 20981,
+        "claim_text": "Cung Quan Lộc có Hỏa Tinh hội cùng Tử Vi và Tham Lang thì rất tốt.",
+        "exact_quote": "hội cùng Tử Vi,\nTham Lang rất tốt ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.TU_VI.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử Vi"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Tử Vi đóng ở cung Tài Bạch thì tiền bạc đầy đủ, sung túc.",
+    "luat": [
+      18297,
+      20989
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18297,
+        "claim_text": "Tử Vi đóng ở cung Tài Bạch thì tiền bạc đầy đủ, sung túc.",
+        "exact_quote": "Tử-Vi\nPhong túc xương tương (hòm xe)"
+      },
+      {
+        "rule_id": 20989,
+        "claim_text": "Cung Tài Bạch có sao Tử Vi thì thóc gạo tiền bạc đầy kho.",
+        "exact_quote": "Có sao Tử Vi thóc gạo đầy kho ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.THIEN_DI.THIEN_DONG_THIEN_LUONG.BAN_BE.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Thiên Di",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Thiên Di",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Đồng",
+            "Thiên Lương"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Thiên Di có Thiên Đồng cùng Thiên Lương thì dễ thân cận với quý nhân.",
+    "luat": [
+      18603,
+      20788
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18603,
+        "claim_text": "Thiên Đồng và Thiên Lương đồng cung tại Thiên Di thì xuất ngoại được quý nhân yêu mến, phúc hậu và an khang.",
+        "exact_quote": "Thiên-Đồng Thiên-Lương\nXuất ngoại được quý nhân mến chuộng, phúc hậu an khang."
+      },
+      {
+        "rule_id": 20788,
+        "claim_text": "Cung Thiên Di có Thiên Đồng cùng Thiên Lương thì dễ thân cận với quý nhân.",
+        "exact_quote": "Cùng Thiên Lương dễ thân với quí nhân ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.TU_TUC.DE_VUONG_TRANG_SINH.GIA_DINH.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tử Tức",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Tử Tức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Đế Vượng",
+            "Tràng Sinh"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Tử Tức hội họp bộ sao Đế Vượng và Tràng Sinh thì rất dễ sinh nở, đông con cái và đầy đủ nếp tẻ.",
+    "luat": [
+      3909,
+      5474
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 3909,
+        "claim_text": "Cung Tử Tức hội họp bộ sao Đế Vượng và Tràng Sinh thì rất dễ sinh nở, đông con cái và đầy đủ nếp tẻ.",
+        "exact_quote": "Ý Nghĩa Đế Vượng Ở Cung Tử Tức\n- Đế Vượng, Tràng Sinh: Đông con, có hào con."
+      },
+      {
+        "rule_id": 5474,
+        "claim_text": "Đế Vượng phối cùng Tràng Sinh ở cung Tử Tức chủ về sinh nở mau lẹ, đông con cái và con thảo hiền hiếu kính.",
+        "exact_quote": "e. ở Tử:\n- Vượng Sinh : đông con, có hảo con\n- Nếu thêm cát tinh : con đông, hiển đạt"
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.PHA_QUAN.NHA_CUA.07",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Phá Quân"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Mua tậu nhanh nhưng về già sa sút, không giữ được tổ nghiệp lâu bền.",
+    "luat": [
+      2479,
+      9003
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 6.0,
+    "_samples": [
+      {
+        "rule_id": 2479,
+        "claim_text": "Phá Quân đóng Điền Trạch tại Tý là số mua tậu nhà đất rất mau lẹ, nhưng về già cơ nghiệp dễ bị sa sút, không giữ được di sản của tiền nhân, hoặc phải bỏ nhà đất mà đi vì hoàn cảnh.",
+        "exact_quote": "Cung Điền Trạch ở Tý\nLà số mua nhà đất rất nhanh chóng, nhưng cơ nghiệp sa sút về già, không giữ được di sản, hoặc\ndo hoàn cảnh, thời cuộc m"
+      },
+      {
+        "rule_id": 9003,
+        "claim_text": "Mua tậu nhanh nhưng về già sa sút, không giữ được tổ nghiệp lâu bền.",
+        "exact_quote": "14— PHÁ QUÂN :\n\na— Đơn thủ tại Tý, Ngọ : mua rậU nhà đất một cách nhanh\nchóng. Nhưng về già, cơ nghiệp sa sút. Nếu có nhà đất của tổ\nnghiệp "
+      }
+    ]
+  },
+  {
+    "id": "TV.THIEN_DI.GIAP.BAN_BE.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Thiên Di",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Thiên Di",
+      "all": [
+        {
+          "op": "giap",
+          "stars": [
+            "Thái Dương",
+            "Thái Âm"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Thiên Di được Thái Dương và Thái Âm kẹp hai bên thì suốt đời ra ngoài có nhiều người quyền thế nâng đỡ, che chở.",
+    "luat": [
+      18617,
+      20894
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18617,
+        "claim_text": "Cung Thiên Di được Thái Dương và Thái Âm giáp hai bên thì suốt đời xuất ngoại đi nhiều nơi được người kính nể, có thế lực.",
+        "exact_quote": "Thiên-di Nhật Nguyệt giáp đôi\nNhất sinh xuất ngoại nhiều nơi thế thần"
+      },
+      {
+        "rule_id": 20894,
+        "claim_text": "Cung Thiên Di được Thái Dương và Thái Âm kẹp hai bên thì suốt đời ra ngoài có nhiều người quyền thế nâng đỡ, che chở.",
+        "exact_quote": "c) Thiên Di Nhật Nguyệt giáp đôi\nNhất sinh xuất ngọai nhiều nơi thế thần."
+      }
+    ]
+  },
+  {
+    "id": "TV.THIEN_DI.TUE_PHA.DI_XA.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Thiên Di",
+    "chu_de": "di_xa",
+    "dieu_kien": {
+      "palace": "Thiên Di",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tuế Phá"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Tuế Phá ở Thiên Di chủ về thói hay khích bác, châm chọc, trêu ghẹo phá phách và gây gổ với người ngoài.",
+    "luat": [
+      1772,
+      5346
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 1772,
+        "claim_text": "Tuế Phá ở cung Thiên Di ra ngoài xã hội hay thích châm chọc, khích bác người khác, tính ưa trêu chọc quấy phá gây sự bất hòa.",
+        "exact_quote": "- Tuế Phá ở cung Thiên Di: Hay khích bác, châm chọc kẻ khác, tính ưa phá, trêu, mất\ndạy."
+      },
+      {
+        "rule_id": 5346,
+        "claim_text": "Tuế Phá ở Thiên Di chủ về thói hay khích bác, châm chọc, trêu ghẹo phá phách và gây gổ với người ngoài.",
+        "exact_quote": "- Tuế Phá ở Di: hay khích bác, châm chọc kẻ khác, tính ưa phá, trêu, mất dạy."
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.VU_KHUC_THAT_SAT.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Thất Sát"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Tài Bạch có Vũ Khúc cùng Thất Sát thì từ tay trắng làm nên cơ nghiệp.",
+    "luat": [
+      9509,
+      18391,
+      21008
+    ],
+    "so_sach": 3,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.585,
+    "_samples": [
+      {
+        "rule_id": 9509,
+        "claim_text": "Vũ Khúc và Thất Sát đồng cung thì tay trắng lập nghiệp, buổi đầu vất vả nhưng về sau dễ dàng.",
+        "exact_quote": "đ ~ Sát đồng cung : tay trắng lập nghiệp, buổi dầu vất vả,\nkhó khăn, về sau mới được dễ dàng"
+      },
+      {
+        "rule_id": 18391,
+        "claim_text": "Vũ Khúc và Thất Sát đồng cung tại Tài Bạch thì tự tay trắng làm ra tiền tài và tạo dựng sự nghiệp.",
+        "exact_quote": "Vũ-Khúc Thất-Sát\nBạch thủ sinh tài, tạo thành được sự nghiệp."
+      },
+      {
+        "rule_id": 21008,
+        "claim_text": "Cung Tài Bạch có Vũ Khúc cùng Thất Sát thì từ tay trắng làm nên cơ nghiệp.",
+        "exact_quote": "cùng Thất Sát tay trắng làm\nnên ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.TRANG_SINH.PHUC_DUC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tràng Sinh"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Tràng Sinh tọa thủ cung Phúc Đức chủ về đương số gia tăng tuổi thọ, được hưởng phúc lộc trường cửu.",
+    "luat": [
+      1843,
+      3874
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 1843,
+        "claim_text": "Sao Tràng Sinh đóng ở cung Phúc Đức chủ về sống lâu trăm tuổi, trường thọ và được hưởng phúc ấm dày dặn.",
+        "exact_quote": "- Ở cung Phúc Đức thì thọ."
+      },
+      {
+        "rule_id": 3874,
+        "claim_text": "Tràng Sinh tọa thủ cung Phúc Đức chủ về đương số gia tăng tuổi thọ, được hưởng phúc lộc trường cửu.",
+        "exact_quote": "Ở cung Phúc Đức thì thọ."
+      }
+    ]
+  },
+  {
+    "id": "TV.THIEN_DI.THIEN_LUONG.BAN_BE.03",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Thiên Di",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Thiên Di",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Lương"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Cung Thiên Di có Thiên Lương thì khi xuất ngoại được gần gũi quý nhân.",
+    "luat": [
+      18555,
+      20836
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18555,
+        "claim_text": "Thiên Lương ở cung Thiên Di thì ra ngoài được gần người sang quý và được quý nhân giúp đỡ thành toàn.",
+        "exact_quote": "Thiên-Lương\nRa ngoài được gần người sang quý. Nhất là được quý nhân thành toàn cho."
+      },
+      {
+        "rule_id": 20836,
+        "claim_text": "Cung Thiên Di có Thiên Lương thì khi xuất ngoại được gần gũi quý nhân.",
+        "exact_quote": "Có sao Thiên Lương xuất ngoại cận quí ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.LINH_TINH_HOA_TINH.NHA_CUA.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Linh Tinh",
+            "Hỏa Tinh"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Sửu",
+            "Mùi"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Việt",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Tham Lang",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Kiếp Sát",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Sửu, Mùi] Cung Điền Trạch tại Sửu có Linh Tinh, Hỏa Tinh tọa thủ gặp Thiên Việt, Tham Lang, Kiếp Sát hội hợp thì mất nhà, mất của phá sản.",
+    "luat": [
+      24789,
+      24790
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 5.0,
+    "_samples": [
+      {
+        "rule_id": 24789,
+        "claim_text": "Cung Điền Trạch tại Sửu có Linh Tinh, Hỏa Tinh tọa thủ gặp Thiên Việt, Tham Lang, Kiếp Sát hội hợp thì mất nhà, mất của phá sản.",
+        "exact_quote": "Cung Mệnh an tại Sửu, Mùi có Linh, Hỏa tọa thủ gặp Việt, Tham, Kiếp, Sát hội\nhợp tất bị thương vì đao kiếm súng ống nếu Điền Trạch có cách n"
+      },
+      {
+        "rule_id": 24790,
+        "claim_text": "Cung Điền Trạch tại Mùi có Linh Tinh, Hỏa Tinh tọa thủ gặp Thiên Việt, Tham Lang, Kiếp Sát hội hợp thì mất nhà, mất của phá sản.",
+        "exact_quote": "Cung Mệnh an tại Sửu, Mùi có Linh, Hỏa tọa thủ gặp Việt, Tham, Kiếp, Sát hội\nhợp tất bị thương vì đao kiếm súng ống nếu Điền Trạch có cách n"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.THIEN_MA_TRANG_SINH.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Mã",
+            "Tràng Sinh"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thiên Mã hội cùng Trường Sinh ở cung Tài Bạch thì giàu sang lừng danh thiên hạ.",
+    "luat": [
+      18410,
+      21079
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18410,
+        "claim_text": "Thiên Mã hội cùng Trường Sinh ở cung Tài Bạch thì giàu sang lừng danh thiên hạ.",
+        "exact_quote": "Ấy ai địch quốc tiếng đồn\nBởi vì Thiên-mã hội cùng Tràng-sinh"
+      },
+      {
+        "rule_id": 21079,
+        "claim_text": "Cung Tài Bạch có Thiên Mã hội cùng sao Trường Sinh thì giàu có lừng danh tiếng đồn địch quốc.",
+        "exact_quote": "c. Ấy ai địch quốc tiếng đồn\nBởi vì Thiên Mã hội cùng Tràng Sinh"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.THIEN_CO.PHUC_DUC.16",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Hợi",
+            "Tý",
+            "Sửu"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thiên Cơ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Hợi, Tý, Sửu] Bạc phúc, họ hàng ly tán.",
+    "luat": [
+      8769,
+      8770,
+      8771
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 8769,
+        "claim_text": "Bạc phúc, họ hàng ly tán.",
+        "exact_quote": "Đơn thủ tại Hợi, Tý, Sửu: bạc ung họ hàng ly tán."
+      },
+      {
+        "rule_id": 8770,
+        "claim_text": "Bạc phúc, họ hàng ly tán.",
+        "exact_quote": "Đơn thủ tại Hợi, Tý, Sửu: bạc ung họ hàng ly tán."
+      },
+      {
+        "rule_id": 8771,
+        "claim_text": "Bạc phúc, họ hàng ly tán.",
+        "exact_quote": "Đơn thủ tại Hợi, Tý, Sửu: bạc ung họ hàng ly tán."
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.CU_MON.NHA_CUA.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Cự Môn",
+          "in": [
+            "Vượng"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Cung Điền Trạch có Cự Môn vượng địa thì hoạnh phát về nhà đất.",
+    "luat": [
+      18858,
+      22464
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 18858,
+        "claim_text": "Cự Môn vượng địa ở cung Điền Trạch thì tự tạo lập điền sản và phát đạt nhanh chóng.",
+        "exact_quote": "Cự-Môn\nMiếu vượng, tự tạo lập và rất hoạnh phát."
+      },
+      {
+        "rule_id": 22464,
+        "claim_text": "Cung Điền Trạch có Cự Môn vượng địa thì hoạnh phát về nhà đất.",
+        "exact_quote": "Có sao Cự Môn miếu vượng hoạnh phát,"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.12",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thất Sát"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thất Sát"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Phúc nhẹ, cuộc đời dễ rơi vào cảnh được mặt này mất mặt kia, phải sớm ly hương mới đủ sống và yên ổn.",
+    "luat": [
+      15821,
+      15822
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 15821,
+        "claim_text": "Phúc nhẹ, cuộc đời dễ rơi vào cảnh được mặt này mất mặt kia, phải sớm ly hương mới đủ sống và yên ổn.",
+        "exact_quote": "Đơn thủ tại Tý Ngọ, tuy được hưởng phúc nhưng là phúc khinh. Cả cuộc đời gắn tiền\nvào thế “đắc hồ thử, thất hồ bỉ”, phải sớm ly hương mới có"
+      },
+      {
+        "rule_id": 15822,
+        "claim_text": "Phúc nhẹ, cuộc đời dễ rơi vào cảnh được mặt này mất mặt kia, phải sớm ly hương mới đủ sống và yên ổn.",
+        "exact_quote": "Đơn thủ tại Tý Ngọ, tuy được hưởng phúc nhưng là phúc khinh. Cả cuộc đời gắn tiền\nvào thế “đắc hồ thử, thất hồ bỉ”, phải sớm ly hương mới có"
+      }
+    ]
+  },
+  {
+    "id": "TV.NO_BOC.VU_KHUC_THAM_LANG.BAN_BE.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Nô Bộc",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Nô Bộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Tham Lang"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Vũ Khúc và Tham Lang đồng cung tại Nô Bộc thì người làm không được việc cho chủ.",
+    "luat": [
+      18703,
+      22312
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18703,
+        "claim_text": "Vũ Khúc và Tham Lang đồng cung tại Nô Bộc thì người làm không được việc cho chủ.",
+        "exact_quote": "Vũ-Khúc Tham-Lang\nKhông được việc cho chủ."
+      },
+      {
+        "rule_id": 22312,
+        "claim_text": "Vũ Khúc đi cùng Tham Lang ở cung Nô Bộc thì thuộc hạ chẳng giúp ích được việc gì.",
+        "exact_quote": "Có sao Vũ Khúc miếu địa hô một tiếng cả trăm người thưa ; cùng Thiên Phủ càng nhiều gia nhân\n; cùng Thất Sát bội chủ ; cùng Tham Lang chẳng "
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_THE.VU_KHUC_THAT_SAT.TINH_CAM.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phu Thê",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Phu Thê",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Thất Sát"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Vũ Khúc và Thất Sát đồng cung tại Phu Thê thì phải trải qua đôi ba lần mới thành vợ chồng.",
+    "luat": [
+      18266,
+      21621
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18266,
+        "claim_text": "Vũ Khúc và Thất Sát đồng cung tại Phu Thê thì phải trải qua đôi ba lần mới thành vợ chồng.",
+        "exact_quote": "Vũ-Khúc Thất-Sát\nPhải đôi ba lần mới bắc được nhịp cầu Ô-Thước."
+      },
+      {
+        "rule_id": 21621,
+        "claim_text": "Cung Phu Thê có Vũ Khúc và Thất Sát đồng cung chủ hôn nhân trải qua nhiều lần kết hợp mới yên lành.",
+        "exact_quote": "Vũ Khúc Thất Sát đồng hành\nBao lần hôn phối mới lành được chăng"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.THIEN_VIET.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Việt"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Dễ gặp may mắn và được quý nhân giúp đỡ về tiền bạc.",
+    "luat": [
+      9575,
+      25824
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 9575,
+        "claim_text": "Dễ kiếm tiền, hay gặp quý nhân giúp đỡ về tiền bạc.",
+        "exact_quote": "19 = THIÊN KHÔI, THIÊN VIỆT : Dễ kiếm tiền. Hay gặp quí nhân\ngiúp đỡ."
+      },
+      {
+        "rule_id": 25824,
+        "claim_text": "Dễ gặp may mắn và được quý nhân giúp đỡ về tiền bạc.",
+        "exact_quote": "Khôi Việt dễ gặp may từ quí nhân."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.THAT_SAT.PHUC_DUC.11",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thất Sát"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thất Sát"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân] Phải ly hương rời tổ nghiệp mới được hưởng phúc; họ hàng có nhiều người hiển đạt về binh nghiệp và con cái nối nghiệp cha.",
+    "luat": [
+      15817,
+      15818
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 15817,
+        "claim_text": "Phải ly hương rời tổ nghiệp mới được hưởng phúc; họ hàng có nhiều người hiển đạt về binh nghiệp và con cái nối nghiệp cha.",
+        "exact_quote": "Đơn thủ tại Dần Thân, tất phải ly hương, rời tổ, nghiệp mới được hưởng phúc. Họ\nhàng có nhiều người hiển đạt về binh nghiệp và con cái nối đ"
+      },
+      {
+        "rule_id": 15818,
+        "claim_text": "Phải ly hương rời tổ nghiệp mới được hưởng phúc; họ hàng có nhiều người hiển đạt về binh nghiệp và con cái nối nghiệp cha.",
+        "exact_quote": "Đơn thủ tại Dần Thân, tất phải ly hương, rời tổ, nghiệp mới được hưởng phúc. Họ\nhàng có nhiều người hiển đạt về binh nghiệp và con cái nối đ"
+      }
+    ]
+  },
+  {
+    "id": "TV.TU_TUC.THIEN_DONG.GIA_DINH.08",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tử Tức",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Tử Tức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Đồng"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thiên Đồng"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Thiên Đồng độc thủ cung Thìn ở Tử Tức chủ về hình khắc, khó nuôi con.",
+    "luat": [
+      19067,
+      19068
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 19067,
+        "claim_text": "Thiên Đồng độc thủ cung Thìn ở Tử Tức chủ về hình khắc, khó nuôi con.",
+        "exact_quote": "Độc thủ tại hai cung Thìn Tuất, chủ sự hình khắc, khó nuôi con."
+      },
+      {
+        "rule_id": 19068,
+        "claim_text": "Thiên Đồng độc thủ cung Tuất ở Tử Tức chủ về hình khắc, khó nuôi con.",
+        "exact_quote": "Độc thủ tại hai cung Thìn Tuất, chủ sự hình khắc, khó nuôi con."
+      }
+    ]
+  },
+  {
+    "id": "TV.HUYNH_DE.THIEN_LUONG.BAN_BE.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Huynh Đệ",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Huynh Đệ",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thiên Lương"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Có hai hoặc ba người anh em, khá giả và thuận hòa.",
+    "luat": [
+      10584,
+      10585
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 10584,
+        "claim_text": "Có hai hoặc ba người anh em, khá giả và thuận hòa.",
+        "exact_quote": "12 THIÊN LƯƠNG :\na— Đơn thủ tại Tý, Ngọ : hai hay ba người, khi giả và thuận hòa."
+      },
+      {
+        "rule_id": 10585,
+        "claim_text": "Có hai hoặc ba người anh em, khá giả và thuận hòa.",
+        "exact_quote": "12 THIÊN LƯƠNG :\na— Đơn thủ tại Tý, Ngọ : hai hay ba người, khi giả và thuận hòa."
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.THIEN_PHU_VU_KHUC.NHA_CUA.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Phủ",
+            "Vũ Khúc"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thiên Phủ, Vũ Khúc ở Điền Trạch thì có nhà cửa to lớn, giàu sang.",
+    "luat": [
+      22445,
+      25952
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 22445,
+        "claim_text": "Thiên Phủ đi cùng Vũ Khúc ở cung Điền Trạch thì biết bảo vệ gia nghiệp.",
+        "exact_quote": "Có sao Thiên Phủ nhiều đất cát vườn ruộng ; cùng Tử Vi càng hay ; cùng Liêm Trinh, Vũ Khúc\nbiết bảo vệ gia nghiệp."
+      },
+      {
+        "rule_id": 25952,
+        "claim_text": "Thiên Phủ, Vũ Khúc ở Điền Trạch thì có nhà cửa to lớn, giàu sang.",
+        "exact_quote": "Cự Cơ giều có hảo boa\n\nThiên Phủ Vũ Khúc máy toả ngênh ngang."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_THE.PHUC_BINH.TINH_CAM.04",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phu Thê",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Phu Thê",
+      "all": [
+        {
+          "op": "gap_hoa",
+          "type": "Kỵ",
+          "kind": "toa"
+        },
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phục Binh"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Phu Thê có Hóa Kỵ và Phục Binh thì vợ chồng lúc ở lúc đi, không hòa thuận.",
+    "luat": [
+      18296,
+      24470
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 18296,
+        "claim_text": "Phục Binh và Hóa Kỵ đóng tại cung Phu Thê thì vợ chồng thường xuyên giận hờn lẫn nhau.",
+        "exact_quote": "Vợ chồng nay giận mai hờn\nPhục-binh Hóa-kỵ nơi tòa Phu Thê"
+      },
+      {
+        "rule_id": 24470,
+        "claim_text": "Cung Phu Thê có Hóa Kỵ và Phục Binh thì vợ chồng lúc ở lúc đi, không hòa thuận.",
+        "exact_quote": "Cung Thê có Hóa Kỵ, Phục Binh tất vợ chồng lúc ở lúc đi không được hòa thuận."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.PHA_QUAN_LIEM_TRINH.PHUC_DUC.05",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân",
+            "Liêm Trinh",
+            "Điếu Khách",
+            "Tang Môn"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Mão",
+            "Dậu"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Mão, Dậu] Mồ mả khó tránh khỏi bị rễ cây đâm xuyên qua.",
+    "luat": [
+      15925,
+      21241,
+      15926,
+      21242
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 15925,
+        "claim_text": "Mồ mả khó tránh khỏi bị rễ cây đâm xuyên qua.",
+        "exact_quote": "Rể cây khôn tránh khỏi đường\nPhá liêm Mão Dậu Điếu Tang một tòa"
+      },
+      {
+        "rule_id": 21241,
+        "claim_text": "Cung Phúc Đức tại Mão có Phá Quân, Liêm Trinh, Điếu Khách, Tang Môn tụ hội thì mồ mả khó tránh khỏi bị rễ cây đâm xuyên.",
+        "exact_quote": "Rễ cây khôn tránh khỏi đường\nPhá Liêm Mão Dậu Điếu Tang một toà"
+      },
+      {
+        "rule_id": 15926,
+        "claim_text": "Mồ mả khó tránh khỏi bị rễ cây đâm xuyên qua.",
+        "exact_quote": "Rể cây khôn tránh khỏi đường\nPhá liêm Mão Dậu Điếu Tang một tòa"
+      },
+      {
+        "rule_id": 21242,
+        "claim_text": "Cung Phúc Đức tại Dậu có Phá Quân, Liêm Trinh, Điếu Khách, Tang Môn tụ hội thì mồ mả khó tránh khỏi bị rễ cây đâm xuyên.",
+        "exact_quote": "Rễ cây khôn tránh khỏi đường\nPhá Liêm Mão Dậu Điếu Tang một toà"
+      }
+    ]
+  },
+  {
+    "id": "TV.QUAN_LOC.CHI.CONG_VIEC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Quan Lộc",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Quan Lộc",
+      "all": [
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Đồng",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Thiên Lương",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân] Thiên Đồng và Thiên Lương hội chiếu ở cung Dần tại Quan Lộc thì từ tay trắng mà sau trở nên sang giàu.",
+    "luat": [
+      18827,
+      18828
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 18827,
+        "claim_text": "Thiên Đồng và Thiên Lương hội chiếu ở cung Dần tại Quan Lộc thì từ tay trắng mà sau trở nên sang giàu.",
+        "exact_quote": "Đồng Lương hội chiếu Dần Thân\nKhi xưa bạch thủ mà nay sang giầu"
+      },
+      {
+        "rule_id": 18828,
+        "claim_text": "Thiên Đồng và Thiên Lương hội chiếu ở cung Thân tại Quan Lộc thì từ tay trắng mà sau trở nên sang giàu.",
+        "exact_quote": "Đồng Lương hội chiếu Dần Thân\nKhi xưa bạch thủ mà nay sang giầu"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAT_ACH.THAI_KIEP_SAT.SUC_KHOE.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tật Ách",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Tật Ách",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thai",
+            "Kiếp Sát",
+            "Mộc Dục"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nữ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Số nữ ở cung Tật Ách có Thai gặp Kiếp Sát, Mộc Dục thì sinh đẻ khó khăn.",
+    "luat": [
+      6180,
+      14086
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 6180,
+        "claim_text": "Đàn bà có sao Thai hội cùng Kiếp Sát và Mộc Dục đóng ở Mệnh, Tật Ách hay Tử Tức thì khi sinh nở phải đề phòng sản nạn hiểm nghèo, sinh đẻ khó khăn nguy hại tính mạng.",
+        "exact_quote": "73. Thai phùng Sát, Dục, tu phòng sản phụ:\nKiếp, Cơ, ngộ Hỏa tất ngộ Hỏa tai"
+      },
+      {
+        "rule_id": 14086,
+        "claim_text": "Số nữ ở cung Tật Ách có Thai gặp Kiếp Sát, Mộc Dục thì sinh đẻ khó khăn.",
+        "exact_quote": "*Thai phùng Sát Dục tu phòng sản phụ. (Số nữ ở Tật\nÁch hay Tử tức có Thai gặp Kiếp Sát Mộc Dục sanh đẻ khó\nkhăn.)"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.DIA_KIEP_DIA_KHONG.TIEN_BAC.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Địa Kiếp",
+            "Địa Không"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Tài Bạch có Địa Kiếp, Địa Không tọa thủ là người nghèo hèn.",
+    "luat": [
+      6106,
+      21080,
+      24725
+    ],
+    "so_sach": 3,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.585,
+    "_samples": [
+      {
+        "rule_id": 6106,
+        "claim_text": "Sinh lai bần tiện khi Địa Kiếp, Địa Không lâm vào cung Tài Bạch hoặc Phúc Đức, chủ về sinh ra nghèo khó cơ hàn thiếu thốn.",
+        "exact_quote": "8. Sinh lai bần tiện Kiếp, Không lâm Tài, Phúc chi Hương"
+      },
+      {
+        "rule_id": 21080,
+        "claim_text": "Cung Tài Bạch gặp Địa Kiếp, Địa Không thì nghèo hèn.",
+        "exact_quote": "e. Nghèo hèn bởi tại Kiếp Không\nDương Đà, Linh Hỏa long đong bôn trì."
+      },
+      {
+        "rule_id": 24725,
+        "claim_text": "Cung Tài Bạch có Địa Kiếp, Địa Không tọa thủ là người nghèo hèn.",
+        "exact_quote": "Cung Tài Bạch hay Phúc Đức có Kiếp, Không tọa thủ là người nghèo hèn tuy nhiên\nnếu cung Phúc Đức vô chính diện được Kiếp, Không hoặc Kinh Đà"
+      }
+    ]
+  },
+  {
+    "id": "TV.NO_BOC.LOC_TON.TIEN_BAC.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Nô Bộc",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Nô Bộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Lộc Tồn"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Lộc Tồn ở cung Nô Bộc thì bản thân phải bôn ba, xuôi ngược vất vả mới làm ra tiền tài.",
+    "luat": [
+      13353,
+      21602
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 13353,
+        "claim_text": "Lộc Tồn ở cung Nô Bộc thì bản thân phải bôn ba, xuôi ngược vất vả mới làm ra tiền tài.",
+        "exact_quote": "*Lộc cư Nô bộc bực mình\n\nĐông Tây suôi ngược mới sinh tiền tài."
+      },
+      {
+        "rule_id": 21602,
+        "claim_text": "Lộc Tồn cư cung Nô Bộc chủ người phải bôn ba xuôi ngược vất vả bực mình mới kiếm ra tiền tài.",
+        "exact_quote": "61. Lộc cư nô bộc bực mình\nĐông tây xuôi ngược mới sinh tiền tài"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.DA_LA.GIA_DINH.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Đà La"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Cung Phụ Mẫu có sao Đà La thì ngay từ tuổi trẻ đã hình khắc cha mẹ.",
+    "luat": [
+      18993,
+      22278
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18993,
+        "claim_text": "Đà La ở cung Phụ Mẫu thì hồi nhỏ hình khắc cha mẹ.",
+        "exact_quote": "Đà-La\nHồi nhỏ hình khắc cha mẹ"
+      },
+      {
+        "rule_id": 22278,
+        "claim_text": "Cung Phụ Mẫu có sao Đà La thì ngay từ tuổi trẻ đã hình khắc cha mẹ.",
+        "exact_quote": "Có sao Đà La tuổi trẻ đã hình khắc phụ mẫu."
+      }
+    ]
+  },
+  {
+    "id": "TV.NO_BOC.THAI_DUONG.BAN_BE.03",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Nô Bộc",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Nô Bộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Thái Dương",
+          "in": [
+            "Hãm"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Thái Dương hãm địa ở cung Nô Bộc thì người giúp việc hay tôi tớ lúc ở lúc đi không bền.",
+    "luat": [
+      18632,
+      22384
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 18632,
+        "claim_text": "Thái Dương hãm địa ở cung Nô Bộc thì không có duyên với thuộc hạ, nếu có chỉ gây oán với chủ.",
+        "exact_quote": "Thái-Dương\nMiếu vượng làm ích cho chủ."
+      },
+      {
+        "rule_id": 22384,
+        "claim_text": "Thái Dương hãm địa ở cung Nô Bộc thì người giúp việc hay tôi tớ lúc ở lúc đi không bền.",
+        "exact_quote": "Con em lúc ở lúc đi\nBởi sao Nhật Nguyệt hãm vì Nô cung"
+      }
+    ]
+  },
+  {
+    "id": "TV.THIEN_DI.THAI_DUONG.CONG_VIEC.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Thiên Di",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Thiên Di",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Thường không kế thừa được tổ nghiệp, phải ly hương lập nghiệp mới thành công.",
+    "luat": [
+      19237,
+      25604
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 19237,
+        "claim_text": "Thái Dương đóng ở cung Thiên Di thì thường rời bỏ tổ nghiệp, đi xa lập nghiệp làm ăn.",
+        "exact_quote": "Thái Dương ở cung Thiên Di thường ly tổ nghiệp đi xa làm ăn."
+      },
+      {
+        "rule_id": 25604,
+        "claim_text": "Thường không kế thừa được tổ nghiệp, phải ly hương lập nghiệp mới thành công.",
+        "exact_quote": "*Thái Dương tại Thiên Di, di căn hoán diệp. (Thái\nDương vào cung Thiên Di thường không kế tiếp được tổ\nnghiệp, phải rời quê hương bán quán m"
+      }
+    ]
+  },
+  {
+    "id": "TV.TU_TUC.THAI_DUONG.CON_CAI.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tử Tức",
+    "chu_de": "con_cai",
+    "dieu_kien": {
+      "palace": "Tử Tức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tỵ",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thái Dương"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tỵ, Ngọ] Có từ năm con trở lên, sau đều quý hiển; con trai nhiều hơn con gái.",
+    "luat": [
+      10239,
+      10240,
+      10241
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 10239,
+        "claim_text": "Có từ năm con trở lên, sau đều quý hiển; con trai nhiều hơn con gái.",
+        "exact_quote": "5=THÁI DƯƠNG :\n\na— Đơn thủ tại Thìn, Ty, Ngọ : từ năm con trở lên. Sau đều\n\nquí hiển. Con trai nhiều hơn con gái. Nếu sinh con đầu lòng tất\n"
+      },
+      {
+        "rule_id": 10240,
+        "claim_text": "Có từ năm con trở lên, sau đều quý hiển; con trai nhiều hơn con gái.",
+        "exact_quote": "5=THÁI DƯƠNG :\n\na— Đơn thủ tại Thìn, Ty, Ngọ : từ năm con trở lên. Sau đều\n\nquí hiển. Con trai nhiều hơn con gái. Nếu sinh con đầu lòng tất\n"
+      },
+      {
+        "rule_id": 10241,
+        "claim_text": "Có từ năm con trở lên, sau đều quý hiển; con trai nhiều hơn con gái.",
+        "exact_quote": "5=THÁI DƯƠNG :\n\na— Đơn thủ tại Thìn, Ty, Ngọ : từ năm con trở lên. Sau đều\n\nquí hiển. Con trai nhiều hơn con gái. Nếu sinh con đầu lòng tất\n"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_THE.TU_VI.TINH_CAM.14",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phu Thê",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Phu Thê",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử Vi"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Tử Vi ở Tý tại cung Phu Thê là vị trí của người vợ hiền hậu, chung lưng một dạ đến khi bạc đầu.",
+    "luat": [
+      12115,
+      12116
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 12115,
+        "claim_text": "Tử Vi ở Tý tại cung Phu Thê là vị trí của người vợ hiền hậu, chung lưng một dạ đến khi bạc đầu.",
+        "exact_quote": "Còn Thê muốn được chung lưng một dạ đến khi bạc đầu nếu là bên dương của\nlưỡng nghi thì phải là Tử Vi Tí Ngọ, Thiên Phủ Tỵ Hợi hay Tử Phủ đồ"
+      },
+      {
+        "rule_id": 12116,
+        "claim_text": "Tử Vi ở Ngọ tại cung Phu Thê là vị trí của người vợ hiền hậu, chung lưng một dạ đến khi bạc đầu.",
+        "exact_quote": "Còn Thê muốn được chung lưng một dạ đến khi bạc đầu nếu là bên dương của\nlưỡng nghi thì phải là Tử Vi Tí Ngọ, Thiên Phủ Tỵ Hợi hay Tử Phủ đồ"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.THIEN_LUONG.GIA_DINH.10",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Cha mẹ bất hòa, hay xa cách, sớm lìa bỏ một trong hai thân hoặc không thể sống chung lâu dài.",
+    "luat": [
+      8666,
+      8667
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 8666,
+        "claim_text": "Cha mẹ bất hòa, hay xa cách, sớm lìa bỏ một trong hai thân hoặc không thể sống chung lâu dài.",
+        "exact_quote": "c — Đơn thủ tại Ty, Hợi : hai thân bất hòa, hay xa cách\nnhau. Sớm lìa bỏ một trong hai thân. Nếu không, cha mẹ và con\ncũng không thể sống ch"
+      },
+      {
+        "rule_id": 8667,
+        "claim_text": "Cha mẹ bất hòa, hay xa cách, sớm lìa bỏ một trong hai thân hoặc không thể sống chung lâu dài.",
+        "exact_quote": "c — Đơn thủ tại Ty, Hợi : hai thân bất hòa, hay xa cách\nnhau. Sớm lìa bỏ một trong hai thân. Nếu không, cha mẹ và con\ncũng không thể sống ch"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_THE.PHA_QUAN.TINH_CAM.07",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phu Thê",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Phu Thê",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "tuan"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Phu Thê có Phá Quân gặp Tuần chủ hôn nhân trắc trở, có lấy được cũng phải qua ba lần mới thành.",
+    "luat": [
+      21619,
+      23132
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 21619,
+        "claim_text": "Cung Phu Thê có Phá Quân gặp Tuần chủ hôn nhân trắc trở, có lấy được cũng phải qua ba lần mới thành.",
+        "exact_quote": "74. Phá Quân Tuần Triệt lâm vào (cung phối)\nCó chăng thì cũng ba tao mới thành"
+      },
+      {
+        "rule_id": 23132,
+        "claim_text": "Cung Phu Thê có Phá Quân gặp Tuần lâm vào thì hôn nhân khó thành, có thành cũng phải trải qua ba lần dang dở.",
+        "exact_quote": "Phá Quân, Tuần Triệt làm vào ( phu cung )\nCó chăng thì cũng ba tao mới thành"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.VU_KHUC.TIEN_BAC.11",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn",
+            "Tuất"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Vũ Khúc"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Thìn, Tuất] Vũ Khúc đơn thủ tại Thìn thì giàu có lớn.",
+    "luat": [
+      9504,
+      9505
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 9504,
+        "claim_text": "Vũ Khúc đơn thủ tại Thìn thì giàu có lớn.",
+        "exact_quote": "a~— Đơn thủ tại Thìn, Tuất : giàu có lớn."
+      },
+      {
+        "rule_id": 9505,
+        "claim_text": "Vũ Khúc đơn thủ tại Tuất thì giàu có lớn.",
+        "exact_quote": "a~— Đơn thủ tại Thìn, Tuất : giàu có lớn."
+      }
+    ]
+  },
+  {
+    "id": "TV.TU_TUC.THIEN_CO.CON_CAI.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tử Tức",
+    "chu_de": "con_cai",
+    "dieu_kien": {
+      "palace": "Tử Tức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Ngọ",
+            "Mùi"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thiên Cơ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Ngọ, Mùi] Chủ về có hai người con.",
+    "luat": [
+      10250,
+      10251,
+      10252
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 10250,
+        "claim_text": "Chủ về có hai người con.",
+        "exact_quote": "6ú- THIÊN CƠ :\na — Đơn thủ tại Ty, Ngọ, Mùi : hai con,"
+      },
+      {
+        "rule_id": 10251,
+        "claim_text": "Chủ về có hai người con.",
+        "exact_quote": "6ú- THIÊN CƠ :\na — Đơn thủ tại Ty, Ngọ, Mùi : hai con,"
+      },
+      {
+        "rule_id": 10252,
+        "claim_text": "Chủ về có hai người con.",
+        "exact_quote": "6ú- THIÊN CƠ :\na — Đơn thủ tại Ty, Ngọ, Mùi : hai con,"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.THANH_LONG_LONG_DUC.PHUC_DUC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thanh Long",
+            "Long Đức"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thanh Long và Long Đức đồng cư ở cung Phúc Đức chủ về nhà có mồ mả kết phát.",
+    "luat": [
+      12535,
+      20466
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 12535,
+        "claim_text": "Song Long cư cung Phúc Đức là hợp cách nhất, nhà có mồ mả phát đều cho cả nam lẫn nữ và thành đạt lâu dài.",
+        "exact_quote": "Song Long cư cung Phúc-đức là hợp cách nhất là nhà có mả phát đều cho nam nữ, mà\nthành đạt lâu dài."
+      },
+      {
+        "rule_id": 20466,
+        "claim_text": "Thanh Long và Long Đức đồng cư ở cung Phúc Đức chủ về nhà có mồ mả kết phát.",
+        "exact_quote": "Thanh Long với Long Đức\nđồng cư ở Phúc Đức cung là nhà có mồ mả kết phái."
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.THAI_DUONG_LOC_TON.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương",
+            "Lộc Tồn"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Tài Bạch có Thái Dương cùng Lộc Tồn thì đại phú.",
+    "luat": [
+      18304,
+      21003
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18304,
+        "claim_text": "Thái Dương cùng Lộc Tồn đồng cư ở cung Tài Bạch thì tuy phải lo toan suy tính nhưng đắc tài đại phú.",
+        "exact_quote": "Thái-Dương\nNhập miếu tất được Tài-Bạch phong thịnh. Hãm địa lao lực bất tọa. Cùng Lộc Tồn\nđồng cư “thao tâm đắc tài chi đại phú”."
+      },
+      {
+        "rule_id": 21003,
+        "claim_text": "Cung Tài Bạch có Thái Dương cùng Lộc Tồn thì đại phú.",
+        "exact_quote": "cùng Lộc Tồn đại phú ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.QUAN_LOC.LIEM_TRINH.CONG_VIEC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Quan Lộc",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Quan Lộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Liêm Trinh"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Liêm Trinh cư cung Quan Lộc chủ chấp chưởng binh quyền quý hiển.",
+    "luat": [
+      12235,
+      19356
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 12235,
+        "claim_text": "Liêm Trinh cư cung Quan Lộc chủ chấp chưởng binh quyền quý hiển.",
+        "exact_quote": "Cư Quan-lộc chấp chưởng binh quyền qúy hiển."
+      },
+      {
+        "rule_id": 19356,
+        "claim_text": "Liêm Trinh đóng tại cung Quan Lộc thì có uy quyền.",
+        "exact_quote": "tại cung Quan lộc có uy quyền,"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.VU_KHUC_THIEN_PHU.TIEN_BAC.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Thiên Phủ"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Vũ Khúc và Thiên Phủ đồng cung tại Tài Bạch thì suốt một đời giàu có phú túc.",
+    "luat": [
+      9506,
+      18386
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 9506,
+        "claim_text": "Vũ Khúc và Thiên Phủ đồng cung thì rất giàu có, giữ của bền vững, thường làm quan tài chính.",
+        "exact_quote": "b — Phủ đồng cung : rất giàu có, giữ của bền vững. Thường\nlàm quan về tài chánh, hay giữ kho tàng."
+      },
+      {
+        "rule_id": 18386,
+        "claim_text": "Vũ Khúc và Thiên Phủ đồng cung tại Tài Bạch thì suốt một đời giàu có phú túc.",
+        "exact_quote": "Vũ-Khúc Thiên-Phủ\nMột đời phú túc."
+      }
+    ]
+  },
+  {
+    "id": "TV.TU_TUC.CU_MON_LOC_TON.GIA_DINH.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tử Tức",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Tử Tức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn",
+            "Lộc Tồn"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Tử Tức có Cự Môn đồng cung Lộc Tồn tất không có con nối dõi.",
+    "luat": [
+      12944,
+      23869
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 12944,
+        "claim_text": "Cung Tử Tức có Cự Môn đồng cung với Lộc Tồn thì đến tuổi già không có con cái nối dõi.",
+        "exact_quote": "*Cự phùng Tôn tứ cát xứ tang hung, ưu nhập tử cung\nvô nhị tổng lão. (Cự Môn đứng bên Lộc Tồn tuy tốt nhưng có\n\nhung hểm ẩn bên trong, nếu ha"
+      },
+      {
+        "rule_id": 23869,
+        "claim_text": "Cung Tử Tức có Cự Môn đồng cung Lộc Tồn tất không có con nối dõi.",
+        "exact_quote": "38. CỰ PHÙNG TỒN TÚ CÁT XỨ TOÀN HUNG, ƯU NHẬP TỬ CUNG, VÔ\nNHI TỐNG LÃO\nCung Mệnh có Cự toạ thủ gặp Lộc Tồn đồng cung rất xấu nếu cung Tử Tức"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.TA_PHU.GIA_DINH.03",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tả Phù"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Tả Phù"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Cung Phụ Mẫu có Tả Phù đơn thủ thì được nhờ phúc của cha mẹ.",
+    "luat": [
+      18977,
+      22271
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 18977,
+        "claim_text": "Tả Phù độc thủ cung Phụ Mẫu thì không khắc cha mẹ.",
+        "exact_quote": "Tả-Phụ\nĐộc thủ bất khắc."
+      },
+      {
+        "rule_id": 22271,
+        "claim_text": "Cung Phụ Mẫu có Tả Phù đơn thủ thì được nhờ phúc của cha mẹ.",
+        "exact_quote": "Có sao Tả Phu độc thủ nhơ phúc cha mẹï,"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_THE.THAI.TINH_CAM.03",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phu Thê",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Phu Thê",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thai"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Đào Hoa",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Sao Thai mà gặp Đào Hoa ở cung Phu Thê thì thường ăn ở tiền dâm hậu thú rồi mới thành vợ chồng.",
+    "luat": [
+      18286,
+      21159
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 18286,
+        "claim_text": "Sao Thai gặp Đào Hoa ở cung Phu Thê chủ về việc ăn ở với nhau trước rồi mới cưới hỏi thành vợ chồng.",
+        "exact_quote": "Sao Thai mà ngộ Đào Hoa\nTiền dâm hậu thú mới ra vợ chồng"
+      },
+      {
+        "rule_id": 21159,
+        "claim_text": "Sao Thai mà gặp Đào Hoa ở cung Phu Thê thì thường ăn ở tiền dâm hậu thú rồi mới thành vợ chồng.",
+        "exact_quote": "b) Sao Thai mà Ngộ Đào Hoa\nTiền dân hậu thú mới ra vợ chồng."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.THIEN_PHU.PHUC_DUC.06",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Phủ"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Sửu",
+            "Mùi",
+            "Mão",
+            "Dậu"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thiên Phủ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Sửu, Mùi, Mão, Dậu] Phúc lộc kém dồi dào; nếu tha hương lập nghiệp sẽ đủ dùng và an thân.",
+    "luat": [
+      15766,
+      15767,
+      15768,
+      15769
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 15766,
+        "claim_text": "Phúc lộc kém dồi dào; nếu tha hương lập nghiệp sẽ đủ dùng và an thân.",
+        "exact_quote": "Đơn thủ tại Sửu, Mùi, Mão, Dậu chủ phúc lộc kém rồi rào. Nếu tha hương lập nghiệp\nsẽ được túc dụng an thân."
+      },
+      {
+        "rule_id": 15767,
+        "claim_text": "Phúc lộc kém dồi dào; nếu tha hương lập nghiệp sẽ đủ dùng và an thân.",
+        "exact_quote": "Đơn thủ tại Sửu, Mùi, Mão, Dậu chủ phúc lộc kém rồi rào. Nếu tha hương lập nghiệp\nsẽ được túc dụng an thân."
+      },
+      {
+        "rule_id": 15768,
+        "claim_text": "Phúc lộc kém dồi dào; nếu tha hương lập nghiệp sẽ đủ dùng và an thân.",
+        "exact_quote": "Đơn thủ tại Sửu, Mùi, Mão, Dậu chủ phúc lộc kém rồi rào. Nếu tha hương lập nghiệp\nsẽ được túc dụng an thân."
+      },
+      {
+        "rule_id": 15769,
+        "claim_text": "Phúc lộc kém dồi dào; nếu tha hương lập nghiệp sẽ đủ dùng và an thân.",
+        "exact_quote": "Đơn thủ tại Sửu, Mùi, Mão, Dậu chủ phúc lộc kém rồi rào. Nếu tha hương lập nghiệp\nsẽ được túc dụng an thân."
+      }
+    ]
+  },
+  {
+    "id": "TV.THIEN_DI.LOC_TON.CONG_VIEC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Thiên Di",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Thiên Di",
+      "all": [
+        {
+          "op": "gap_hoa",
+          "type": "Lộc",
+          "kind": "toa"
+        },
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Lộc Tồn"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Người nổi tiếng về tài học và văn chương.",
+    "luat": [
+      14656,
+      14657
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 14656,
+        "claim_text": "Người nổi tiếng về tài học và văn chương.",
+        "exact_quote": "*Hóa Lộc Tí Ngọ vị Thiên Di, Phu Tử văn chương\ncái thể. (Thiên Di đóng Tí Ngọ mà có sơng Lộc là người nổi\ntiếng về tải học.)"
+      },
+      {
+        "rule_id": 14657,
+        "claim_text": "Người nổi tiếng về tài học và văn chương.",
+        "exact_quote": "*Hóa Lộc Tí Ngọ vị Thiên Di, Phu Tử văn chương\ncái thể. (Thiên Di đóng Tí Ngọ mà có sơng Lộc là người nổi\ntiếng về tải học.)"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.KINH_DUONG.GIA_DINH.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Kình Dương"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Cung Phụ Mẫu có sao Kình Dương thì sớm bị hình khắc cha mẹ.",
+    "luat": [
+      18991,
+      22277
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18991,
+        "claim_text": "Kình Dương ở cung Phụ Mẫu thì thuở nhỏ hình khắc cha mẹ.",
+        "exact_quote": "Kình-Dương\nẤu thời hình khắc."
+      },
+      {
+        "rule_id": 22277,
+        "claim_text": "Cung Phụ Mẫu có sao Kình Dương thì sớm bị hình khắc cha mẹ.",
+        "exact_quote": "Có sao Kinh Dương tảo hình khắc."
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.THAI_DUONG.NHA_CUA.11",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tuất",
+            "Hợi",
+            "Tý"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thái Dương"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tuất, Hợi, Tý] Không có nhà đất. May mắn lắm về già mới có chút ít.",
+    "luat": [
+      8975,
+      8976,
+      8977
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 8975,
+        "claim_text": "Không có nhà đất. May mắn lắm về già mới có chút ít.",
+        "exact_quote": "b - Đơn thủ tại Tuất, Hợi, Tý : không có nhà đất May mắn\nlắm về già mới có chút ít."
+      },
+      {
+        "rule_id": 8976,
+        "claim_text": "Không có nhà đất. May mắn lắm về già mới có chút ít.",
+        "exact_quote": "b - Đơn thủ tại Tuất, Hợi, Tý : không có nhà đất May mắn\nlắm về già mới có chút ít."
+      },
+      {
+        "rule_id": 8977,
+        "claim_text": "Không có nhà đất. May mắn lắm về già mới có chút ít.",
+        "exact_quote": "b - Đơn thủ tại Tuất, Hợi, Tý : không có nhà đất May mắn\nlắm về già mới có chút ít."
+      }
+    ]
+  },
+  {
+    "id": "TV.THIEN_DI.THIEN_DONG.BAN_BE.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Thiên Di",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Thiên Di",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Đồng"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Cung Thiên Di có sao Thiên Đồng thì khi xuất ngoại có quý nhân phù trợ.",
+    "luat": [
+      18542,
+      20785
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18542,
+        "claim_text": "Thiên Đồng ở cung Thiên Di thì đi ra ngoài được gần bậc quý nhân và làm ăn phát đạt.",
+        "exact_quote": "Thiên-Đồng\nXuất ngoại được ở gần bậc quý và làm ăn phát đạt."
+      },
+      {
+        "rule_id": 20785,
+        "claim_text": "Cung Thiên Di có sao Thiên Đồng thì khi xuất ngoại có quý nhân phù trợ.",
+        "exact_quote": "Có sao Thiên Đồng xuất ngoại có quí nhân phù trợ ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.VU_KHUC_THIEN_TUONG.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Thiên Tướng"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Vũ Khúc và Thiên Tướng đồng cung tại Tài Bạch thì tiền tài phong thịnh.",
+    "luat": [
+      9508,
+      18388,
+      21007
+    ],
+    "so_sach": 3,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.585,
+    "_samples": [
+      {
+        "rule_id": 9508,
+        "claim_text": "Vũ Khúc và Thiên Tướng đồng cung thì của cải chồng chất, hay gặp quý nhân nâng đỡ.",
+        "exact_quote": "d— Tướng đồng cung : của cải chồng chất, hay gặp quí nhân\nnâng đỡ."
+      },
+      {
+        "rule_id": 18388,
+        "claim_text": "Vũ Khúc và Thiên Tướng đồng cung tại Tài Bạch thì tiền tài phong thịnh.",
+        "exact_quote": "Vũ-Khúc Thiên-Tướng\nTài-bạch phong thịnh."
+      },
+      {
+        "rule_id": 21007,
+        "claim_text": "Cung Tài Bạch có Vũ Khúc cùng Thiên Tướng thì gặp nhiều quý nhân giúp đỡ về tiền bạc.",
+        "exact_quote": "cùng Thiên Tướng, Tài Bạch gặp nhiều quí nhân giúp đỡ ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.HUYNH_DE.VU_KHUC_THIEN_TUONG.GIA_DINH.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Huynh Đệ",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Huynh Đệ",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Thiên Tướng"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Vũ Khúc và Thiên Tướng đồng cung tại Huynh Đệ thì chỉ có hai anh em.",
+    "luat": [
+      10556,
+      18142
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 10556,
+        "claim_text": "Có hai người anh em.",
+        "exact_quote": "c—Tướng đồng cung : hai người."
+      },
+      {
+        "rule_id": 18142,
+        "claim_text": "Vũ Khúc và Thiên Tướng đồng cung tại Huynh Đệ thì chỉ có hai anh em.",
+        "exact_quote": "Vũ-Khúc Thiên-Tướng\nĐược hai anh em thôi."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.THIEN_CO_THIEN_LUONG.PHUC_DUC.04",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ",
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Thìn"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Văn Xương",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Thái Tuế",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "Phúc Đức tại Thìn nếu có Thiên Cơ, Thiên Lương tọa thủ cùng Văn Xương, Thái Tuế hội hợp thì con cháu làm nên vinh hiển, uy quyền hiển hách.",
+    "luat": [
+      23241,
+      24694
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 23241,
+        "claim_text": "Phúc Đức tại Thìn nếu có Thiên Cơ, Thiên Lương tọa thủ cùng Văn Xương, Thái Tuế hội hợp thì con cháu làm nên vinh hiển, uy quyền hiển hách.",
+        "exact_quote": "35. PHÚC TOẠ THIÊN LA ƯU KIẾN SÁT ĐÀ KÌNH, PHÁ HỎA, TANG, TỬ\nKIẾP THỊ NHƯỢC SUY CỐT TÁN TÀI HAO XUẤT NGOẠI VÔ ÂM TỬ LỘ\nHẠNH LAI NHẬT, NGUYỄT"
+      },
+      {
+        "rule_id": 24694,
+        "claim_text": "Cung Phúc Đức tại Thìn nếu được Thiên Cơ, Thiên Lương đồng cung cùng Văn Xương, Thái Tuế hội hợp thì con cháu phát đạt, danh tiếng lừng lẫy đời đời vinh hiển.",
+        "exact_quote": "Cung Phúc đức an tại Thìn có Kình, Đà, Kiếp, Sát, Địa, Kiếp, Phá, Hỏa, Tang, Tử\nhội hợp tất hài cốt tiền nhân bị thất lạc tiền, tài hao hụt "
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_THE.THIEN_PHU.TINH_CAM.09",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phu Thê",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Phu Thê",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Phủ"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tỵ, Hợi] Thiên Phủ ở Tỵ tại cung Phu Thê là vị trí của người vợ hiền hậu, chung lưng một dạ đến khi bạc đầu.",
+    "luat": [
+      12117,
+      12118
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 12117,
+        "claim_text": "Thiên Phủ ở Tỵ tại cung Phu Thê là vị trí của người vợ hiền hậu, chung lưng một dạ đến khi bạc đầu.",
+        "exact_quote": "Còn Thê muốn được chung lưng một dạ đến khi bạc đầu nếu là bên dương của\nlưỡng nghi thì phải là Tử Vi Tí Ngọ, Thiên Phủ Tỵ Hợi hay Tử Phủ đồ"
+      },
+      {
+        "rule_id": 12118,
+        "claim_text": "Thiên Phủ ở Hợi tại cung Phu Thê là vị trí của người vợ hiền hậu, chung lưng một dạ đến khi bạc đầu.",
+        "exact_quote": "Còn Thê muốn được chung lưng một dạ đến khi bạc đầu nếu là bên dương của\nlưỡng nghi thì phải là Tử Vi Tí Ngọ, Thiên Phủ Tỵ Hợi hay Tử Phủ đồ"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.HUU_BAT.PHUC_DUC.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Hữu Bật"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Suốt đời thụ hưởng phúc lộc toàn mỹ.",
+    "luat": [
+      15846,
+      21220
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 15846,
+        "claim_text": "Suốt đời thụ hưởng phúc lộc toàn mỹ.",
+        "exact_quote": "Bình sinh thụ hưởng phúc lộc toàn mỹ."
+      },
+      {
+        "rule_id": 21220,
+        "claim_text": "Cung Phúc Đức có Hữu Bật thì bình sinh phúc lộc toàn mỹ; được cát tinh phù trợ thì suốt đời không lo âu; bị Dương Đà, Linh Hỏa, Không Kiếp thì lao tâm vất vả.",
+        "exact_quote": "Có sao Hữu bật bình sinh phúc lộc toàn mỹ được cát tinh phù suốt đời không lo ; bị Dương đà,\nLinh hoả, Không Kiếp lao tâm vất vả."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_THE.THIEN_TUONG.TINH_CAM.05",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phu Thê",
+    "chu_de": "tinh_cam",
+    "dieu_kien": {
+      "palace": "Phu Thê",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Tướng"
+          ]
+        },
+        {
+          "op": "gioi",
+          "is": "Nam"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Nam mệnh có Thiên Tướng ở cung Phu Thê thì lấy được vợ đẹp, hiền thục.",
+    "luat": [
+      12986,
+      18200
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 12986,
+        "claim_text": "Nam mệnh có sao Thiên Tướng tọa thủ cung Phu Thê tất sẽ cưới được người vợ đảm đang, quán xuyến mọi việc.",
+        "exact_quote": "*Thiên Tướng tôi hỉ cư Thê vị. (Nam mạng có Thiên\nTướng đồng Thê cung tất gặp người vợ đảm lược quán\nxuyên)."
+      },
+      {
+        "rule_id": 18200,
+        "claim_text": "Nam mệnh có Thiên Tướng ở cung Phu Thê thì lấy được vợ đẹp, hiền thục.",
+        "exact_quote": "Thiên-Tướng\nTrai lấy vợ đẹp hiền thục"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.DAI_HAO_DIA_KIEP.PHUC_DUC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Đại Hao",
+            "Địa Kiếp"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Phúc Đức có Đại Hao, Địa Kiếp thì thường cô đơn, thanh bạch.",
+    "luat": [
+      24895,
+      26000
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 24895,
+        "claim_text": "Cung Phúc Đức có Đại Hao, Địa Kiếp đồng cung là người cô độc và nghèo.",
+        "exact_quote": "Cung Tài Bạch hay Phúc Đức có Hao, Kiếp tọa thủ đồng cung là người cô độc lại\nnghèo nếu Mệnh được đa Quý tính quần tu vận làm nên phi trường"
+      },
+      {
+        "rule_id": 26000,
+        "claim_text": "Cung Phúc Đức có Đại Hao, Địa Kiếp thì thường cô đơn, thanh bạch.",
+        "exact_quote": "Tải Phúc nhi phùng Hao Kiếp đơn ảnh cô bản. (Cung\nTài hay Phúc Đức mà có hai sao: Hao, Kiếp thường cô đơn\nthanh bạch."
+      }
+    ]
+  },
+  {
+    "id": "TV.TAT_ACH.THIEN_PHU.SUC_KHOE.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tật Ách",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Tật Ách",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Phủ"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Sao Thiên Phủ đóng tại cung Tật Ách (Giải Ách) thì ít gặp bệnh tật hiểm nghèo.",
+    "luat": [
+      4457,
+      21295,
+      22547
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 4457,
+        "claim_text": "Thiên Phủ ở Tật Ách là sao cứu giải rất mạnh mẽ, giúp né tránh hoặc giảm trừ được nhiều hiểm họa tai ách và bệnh tật nan y.",
+        "exact_quote": "Thiên Phủ là sao giải rất mạnh, giúp né tránh hay giảm được nhiều tai họa, bệnh tật."
+      },
+      {
+        "rule_id": 21295,
+        "claim_text": "Sao Thiên Phủ đóng tại cung Tật Ách (Giải Ách) thì ít gặp bệnh tật hiểm nghèo.",
+        "exact_quote": "52. Thiên Phủ lâm giải ách nhi vô bệnh\nĐịa Kiếp lâm phúc đức nhi hữu tai.\n(Sao Thiên Phủ đóng cung Giải Ách thì ít bệnh tật hiểm nghèo."
+      },
+      {
+        "rule_id": 22547,
+        "claim_text": "Cung Tật Ách có sao Thiên Phủ thì thân thể mạnh khỏe, gặp tai nạn dễ được cứu giải.",
+        "exact_quote": "Có sao Thiên Phủ mạnh khỏe, gặp tai nạn dễ cứu ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.QUAN_LOC.PHA_QUAN.CONG_VIEC.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Quan Lộc",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Quan Lộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Phá Quân",
+          "in": [
+            "Miếu"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Phá Quân miếu địa ở cung Quan Lộc thì theo nghiệp võ hiên ngang hiển hách.",
+    "luat": [
+      18759,
+      20957
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 18759,
+        "claim_text": "Phá Quân miếu địa ở cung Quan Lộc thì theo nghiệp võ hiên ngang hiển hách.",
+        "exact_quote": "Phá-Quân\nMiếu vượng, võ hiệp hiên ngang."
+      },
+      {
+        "rule_id": 20957,
+        "claim_text": "Cung Quan Lộc có Phá Quân ở miếu địa thì theo võ chức oai phong hiên ngang.",
+        "exact_quote": "Có sao Phá Quân miếu vượng vũ chức hiên ngang ;"
+      }
+    ]
+  },
+  {
+    "id": "TV.TU_TUC.THAM_LANG.GIA_DINH.03",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tử Tức",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Tử Tức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tham Lang"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Tham Lang"
+        },
+        {
+          "op": "nhom",
+          "group": "cát tinh",
+          "kind": "gap",
+          "min_count": 2
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Thân] Sinh hạ được hai con hiển đạt, nhưng tính tình xung khắc với cha mẹ.",
+    "luat": [
+      15569,
+      15570
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 15569,
+        "claim_text": "Sinh hạ được hai con hiển đạt, nhưng tính tình xung khắc với cha mẹ.",
+        "exact_quote": "Sao Tham-Lang độc thủ tại cung Dần, hoặc cung Thân nếu có nhiều cát tinh ba\nphương phụ chiếu, sinh hạ hai con hiển đạt, nhưng tính tình xung"
+      },
+      {
+        "rule_id": 15570,
+        "claim_text": "Sinh hạ được hai con hiển đạt, nhưng tính tình xung khắc với cha mẹ.",
+        "exact_quote": "Sao Tham-Lang độc thủ tại cung Dần, hoặc cung Thân nếu có nhiều cát tinh ba\nphương phụ chiếu, sinh hạ hai con hiển đạt, nhưng tính tình xung"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.THIEN_LUONG.PHUC_DUC.12",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Lương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Hợi"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thiên Lương"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Hợi] Phúc nhẹ phận mỏng, hay gặp tai kiếp, thay đổi chủ hướng sinh sống, phải sớm ly hương hoặc phiêu bạt; họ hàng suy mạt, nam dễ lãng tử, nữ dễ lẳng lơ lỡ dở hôn nhân.",
+    "luat": [
+      15810,
+      15811
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 15810,
+        "claim_text": "Phúc nhẹ phận mỏng, hay gặp tai kiếp, thay đổi chủ hướng sinh sống, phải sớm ly hương hoặc phiêu bạt; họ hàng suy mạt, nam dễ lãng tử, nữ dễ lẳng lơ lỡ dở hôn nhân.",
+        "exact_quote": "Đơn thủ tại Tý, Hợi cung, chủ phúc nhẹ, phận mỏng, hay gặp tai kiếp hay thay đổi\nchủ hướng và công việc sinh sống số phải sớm ly hương, hoặc"
+      },
+      {
+        "rule_id": 15811,
+        "claim_text": "Phúc nhẹ phận mỏng, hay gặp tai kiếp, thay đổi chủ hướng sinh sống, phải sớm ly hương hoặc phiêu bạt; họ hàng suy mạt, nam dễ lãng tử, nữ dễ lẳng lơ lỡ dở hôn nhân.",
+        "exact_quote": "Đơn thủ tại Tý, Hợi cung, chủ phúc nhẹ, phận mỏng, hay gặp tai kiếp hay thay đổi\nchủ hướng và công việc sinh sống số phải sớm ly hương, hoặc"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.PHA_QUAN.PHUC_DUC.09",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Phá Quân"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tý",
+            "Ngọ"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Phá Quân"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Tý, Ngọ] Nên rời tổ nghiệp để được hưởng cả phúc lẫn thọ; trong họ ngành trưởng phải gánh tai kiếp nghèo khó ly tán thì các ngành khác mới khá giả.",
+    "luat": [
+      15832,
+      15833
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 15832,
+        "claim_text": "Nên rời tổ nghiệp để được hưởng cả phúc lẫn thọ; trong họ ngành trưởng phải gánh tai kiếp nghèo khó ly tán thì các ngành khác mới khá giả.",
+        "exact_quote": "Đơn thủ tại Tý Ngọ, nên rời tổ nghiệp để được hưởng cả phúc lẫn thọ. Trong tộc\nthuộc, riêng ngành trưởng, phải gánh mọi tai kiếp, nghèo nàn,"
+      },
+      {
+        "rule_id": 15833,
+        "claim_text": "Nên rời tổ nghiệp để được hưởng cả phúc lẫn thọ; trong họ ngành trưởng phải gánh tai kiếp nghèo khó ly tán thì các ngành khác mới khá giả.",
+        "exact_quote": "Đơn thủ tại Tý Ngọ, nên rời tổ nghiệp để được hưởng cả phúc lẫn thọ. Trong tộc\nthuộc, riêng ngành trưởng, phải gánh mọi tai kiếp, nghèo nàn,"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHUC_DUC.CHIEU.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phúc Đức",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Phúc Đức",
+      "all": [
+        {
+          "op": "chieu",
+          "star": "Đại Hao",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Tiểu Hao",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Song Hao hội tại cung Phúc Đức thì tiền bạc tán nhiều tụ ít, khó mà giàu có được.",
+    "luat": [
+      18406,
+      18415,
+      21076
+    ],
+    "so_sach": 2,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 4.0,
+    "_samples": [
+      {
+        "rule_id": 18406,
+        "claim_text": "Đại Hao và Tiểu Hao hội ở cung Phúc Đức thì tiền bạc tán nhiều tụ ít, khó mà giàu có.",
+        "exact_quote": "Song Hao Hội tại Phúc Tài\nTán nhiều tụ ít mấy ai nên giầu"
+      },
+      {
+        "rule_id": 18415,
+        "claim_text": "Đại Hao và Tiểu Hao lâm vào cung Phúc Đức thì vất vả lo toan mà vẫn uổng công giữ tiền.",
+        "exact_quote": "Song Hao lâm đến Phúc Tài\nNhọc lòng uổng phí công ai giữ tiền"
+      },
+      {
+        "rule_id": 21076,
+        "claim_text": "Song Hao hội tại cung Phúc Đức thì tiền bạc tán nhiều tụ ít, khó mà giàu có được.",
+        "exact_quote": "a. Song Hao hội tại Phúc, Tài\nTán nhiều tụ ít mấy ai nên giầu."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.THAI_DUONG.PHUC_DUC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "phuc_duc",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Mão",
+            "Thìn",
+            "Tỵ",
+            "Ngọ"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "[Tại/Tuổi Dần, Mão, Thìn, Tỵ, Ngọ] Cha mẹ giàu có, quý hiển và sống lâu; lợi cho cha nhiều hơn cho mẹ.",
+    "luat": [
+      8606,
+      8607,
+      8608,
+      8609,
+      8610
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 8606,
+        "claim_text": "Cha mẹ giàu có, quý hiển và sống lâu; lợi cho cha nhiều hơn cho mẹ.",
+        "exact_quote": "Tọa thủ tại Dần, Mão, Thìn, Ty, Ngọ : hai thân giàu có,\nquí hiển và sống lâu. lợi ích cho cha nhiều hơn cho mẹ."
+      },
+      {
+        "rule_id": 8607,
+        "claim_text": "Cha mẹ giàu có, quý hiển và sống lâu; lợi cho cha nhiều hơn cho mẹ.",
+        "exact_quote": "Tọa thủ tại Dần, Mão, Thìn, Ty, Ngọ : hai thân giàu có,\nquí hiển và sống lâu. lợi ích cho cha nhiều hơn cho mẹ."
+      },
+      {
+        "rule_id": 8608,
+        "claim_text": "Cha mẹ giàu có, quý hiển và sống lâu; lợi cho cha nhiều hơn cho mẹ.",
+        "exact_quote": "Tọa thủ tại Dần, Mão, Thìn, Ty, Ngọ : hai thân giàu có,\nquí hiển và sống lâu. lợi ích cho cha nhiều hơn cho mẹ."
+      },
+      {
+        "rule_id": 8609,
+        "claim_text": "Cha mẹ giàu có, quý hiển và sống lâu; lợi cho cha nhiều hơn cho mẹ.",
+        "exact_quote": "Tọa thủ tại Dần, Mão, Thìn, Ty, Ngọ : hai thân giàu có,\nquí hiển và sống lâu. lợi ích cho cha nhiều hơn cho mẹ."
+      },
+      {
+        "rule_id": 8610,
+        "claim_text": "Cha mẹ giàu có, quý hiển và sống lâu; lợi cho cha nhiều hơn cho mẹ.",
+        "exact_quote": "Tọa thủ tại Dần, Mão, Thìn, Ty, Ngọ : hai thân giàu có,\nquí hiển và sống lâu. lợi ích cho cha nhiều hơn cho mẹ."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.VU_KHUC_THAM_LANG.GIA_DINH.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Tham Lang"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "EXCEPTION",
+    "tom_y": "Vũ Khúc đi cùng Tham Lang tại cung Phụ Mẫu thì khỏi khắc cha mẹ.",
+    "luat": [
+      22179
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 22179,
+        "claim_text": "Vũ Khúc đi cùng Tham Lang tại cung Phụ Mẫu thì khỏi khắc cha mẹ.",
+        "exact_quote": "Có sao Vũ khúc sớm khắc cha mẹ, nhưng nếu xa cha mẹ thì khỏi khắc : cùng Tham Lang hay\nThất Sát thì khỏi khắc:"
+      }
+    ]
+  },
+  {
+    "id": "TV.HUYNH_DE.CU_MON.GIA_DINH.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Huynh Đệ",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Huynh Đệ",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Cự Môn"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 1,
+    "loai": "BASE",
+    "tom_y": "Chị em gái thường nhiều hơn anh em trai.",
+    "luat": [
+      10514
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 10514,
+        "claim_text": "Chị em gái thường nhiều hơn anh em trai.",
+        "exact_quote": "Cung Huynh Đệ có Chính diệu Bắc Đẩu tỉnh tọa thủ như :\nThái ng Tham Lang, Cự Môn, Liêm Trinh, Vũ Khúc, Phá Quân :\nchị em gái nhiều hơn anh e"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.THAI_DUONG.GIA_DINH.08",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thái Dương"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Thái Dương",
+          "in": [
+            "Hãm"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Hỏa Tinh",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thái Dương hãm địa ở cung Phụ Mẫu thêm Hỏa Tinh thì sớm khắc cả cha lẫn mẹ.",
+    "luat": [
+      22172
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 22172,
+        "claim_text": "Thái Dương hãm địa ở cung Phụ Mẫu thêm Hỏa Tinh thì sớm khắc cả cha lẫn mẹ.",
+        "exact_quote": "Có sao Thái Dương hãm địa khắc cha thêm Dương Đà, Linh Hoả, Không Kiếp tảo khắc cả cha lẫn\nmẹ:"
+      }
+    ]
+  },
+  {
+    "id": "TV.HUYNH_DE.TA_PHU_HUU_BAT.GIA_DINH.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Huynh Đệ",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Huynh Đệ",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tả Phù",
+            "Hữu Bật"
+          ]
+        },
+        {
+          "op": "khong",
+          "atom": {
+            "op": "sang_sua_chinh_tinh"
+          }
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thêm một người anh chị em.",
+    "luat": [
+      10606
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 10606,
+        "claim_text": "Thêm một người anh chị em.",
+        "exact_quote": "b - Nhiều sao mờ ám xấu xa: thêm một người."
+      }
+    ]
+  },
+  {
+    "id": "TV.NO_BOC.THIEN_CO.BAN_BE.08",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Nô Bộc",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Nô Bộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Cơ"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Hỏa Tinh",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Nô Bộc có Thiên Cơ bị Hỏa Tinh xâm phạm thì gặp toàn kẻ phản phúc khó chơi.",
+    "luat": [
+      22298
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 22298,
+        "claim_text": "Cung Nô Bộc có Thiên Cơ bị Hỏa Tinh xâm phạm thì gặp toàn kẻ phản phúc khó chơi.",
+        "exact_quote": "Có sao Thiên Cơ miếu địa vượng chủ, hãm cung oán chủ ; cùng Thái Âm rong choi lười nhác ; bi\nKinh Đà, Linh Hoả, Kiếp Không gặp toàn loại phả"
+      }
+    ]
+  },
+  {
+    "id": "TV.TU_TUC.TU_VI_THIEN_PHU.GIA_DINH.04",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tử Tức",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Tử Tức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử Vi",
+            "Thiên Phủ",
+            "Thiên Tướng",
+            "Thất Sát",
+            "Phá Quân",
+            "Tham Lang"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Tử Vi ở Tử có cả trai lẫn gái, đắc địa cùng Phủ Tướng thì đông con và khá giả; với Thất Sát khó nuôi, ít con muộn con; cùng Phá Tham thì ít con và xung khắc với cha mẹ.",
+    "luat": [
+      4520
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 4520,
+        "claim_text": "Tử Vi ở Tử có cả trai lẫn gái, đắc địa cùng Phủ Tướng thì đông con và khá giả; với Thất Sát khó nuôi, ít con muộn con; cùng Phá Tham thì ít con và xung khắc với cha mẹ.",
+        "exact_quote": "Tọa thủ ở Tử, sẽ có cả con trai lẫn con gái. Đắc địa trở lên hay đồng cung với Phủ, Tướng thì\nđông con và con khá giả.\nVới Thất Sát thì khó "
+      }
+    ]
+  },
+  {
+    "id": "TV.NO_BOC.VU_KHUC_THIEN_TUONG.BAN_BE.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Nô Bộc",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Nô Bộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Thiên Tướng"
+          ]
+        },
+        {
+          "op": "khong",
+          "atom": {
+            "op": "sang_sua_chinh_tinh"
+          }
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Danh chức nhỏ thấp nhưng vẫn gặp được nhiều người dìu dắt, nâng đỡ.",
+    "luat": [
+      9123
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 9123,
+        "claim_text": "Danh chức nhỏ thấp nhưng vẫn gặp được nhiều người dìu dắt, nâng đỡ.",
+        "exact_quote": "Vũ, Tướng mờ ám xấu xa : có danh chức, nhưng nhỏ thấp,\nluy vậy, vẫn gặp được nhiều người dìu dắt, nâng dỡ."
+      }
+    ]
+  },
+  {
+    "id": "TV.TU_TUC.THIEN_TUONG.GIA_DINH.03",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tử Tức",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Tử Tức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Tướng"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ"
+          ]
+        },
+        {
+          "op": "don_thu",
+          "star": "Thiên Tướng"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "trung",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Tử Tức tại Tỵ có Thiên Tướng tọa thủ là số có chừng 4 người con.",
+    "luat": [
+      2414
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 2414,
+        "claim_text": "Cung Tử Tức tại Tỵ có Thiên Tướng tọa thủ là số có chừng 4 người con.",
+        "exact_quote": "Cung Tử Tức ở Tỵ\nLà số có nhiều nhất là 4 con."
+      }
+    ]
+  },
+  {
+    "id": "TV.TAI_BACH.THIEN_KHOI_THIEN_VIET.TIEN_BAC.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tài Bạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Tài Bạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Khôi",
+            "Thiên Việt"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Tài Bạch có Thiên Khôi, Thiên Việt thì sống trong sự thanh cao mà vẫn phong túc, tiền bạc dễ dàng kiếm được.",
+    "luat": [
+      21075
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 21075,
+        "claim_text": "Cung Tài Bạch có Thiên Khôi, Thiên Việt thì sống trong sự thanh cao mà vẫn phong túc, tiền bạc dễ dàng kiếm được.",
+        "exact_quote": "Có sao Khôi Việt sống trong sự thanh cao mà vẫn phong túc, tiền bạc dễ dãi kiếm được."
+      }
+    ]
+  },
+  {
+    "id": "TV.NO_BOC.LIEM_TRINH.BAN_BE.03",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Nô Bộc",
+    "chu_de": "ban_be",
+    "dieu_kien": {
+      "palace": "Nô Bộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Liêm Trinh"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Liêm Trinh",
+          "in": [
+            "Vượng"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Liêm Trinh vượng địa ở cung Nô Bộc thì có nhiều người giúp việc và đều được việc.",
+    "luat": [
+      18640
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 18640,
+        "claim_text": "Liêm Trinh vượng địa ở cung Nô Bộc thì có nhiều người giúp việc và đều được việc.",
+        "exact_quote": "Liêm-Trinh\nMiếu vượng có nhiều và đều được công được việc."
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.THIEN_PHU_TU_VI.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Phủ",
+            "Tử Vi",
+            "Vũ Khúc",
+            "Liêm Trinh"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Tỵ",
+            "Hợi",
+            "Sửu",
+            "Mùi",
+            "Mão",
+            "Dậu"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Hầu hết các vị trí của Thiên Phủ ở Tài Điền đều rất đẹp đẽ phát tài, đặc biệt tại Tỵ Hợi hoặc đồng cung với Tử Vi, Vũ Khúc, Liêm Trinh; tại Sửu Mùi Mão Dậu thì tài lộc kém rực rỡ hơn đôi chút.",
+    "luat": [
+      4456
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 4456,
+        "claim_text": "Hầu hết các vị trí của Thiên Phủ ở Tài Điền đều rất đẹp đẽ phát tài, đặc biệt tại Tỵ Hợi hoặc đồng cung với Tử Vi, Vũ Khúc, Liêm Trinh; tại Sửu Mùi Mão Dậu thì tài lộc kém rực rỡ hơn đôi chút.",
+        "exact_quote": "Hầu hết các vị trí của Phủ ở Tài/Điền đều rất đẹp, đặc biệt là ở Tỵ Hợi, hay đồng cung với Tử,\nVũ, Liêm. Tại Sửu Mùi Mão Dậu thì kém hơn một"
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.THIEN_TUONG.GIA_DINH.04",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Tướng"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Kình Dương",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Đà La",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Hỏa Tinh",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Linh Tinh",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Địa Không",
+          "kind": "hoi"
+        },
+        {
+          "op": "chieu",
+          "star": "Địa Kiếp",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thiên Tướng ở cung Phụ Mẫu gặp Lục Sát tinh thì sớm bị hình khắc cha mẹ.",
+    "luat": [
+      18966
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 7.0,
+    "_samples": [
+      {
+        "rule_id": 18966,
+        "claim_text": "Thiên Tướng ở cung Phụ Mẫu gặp Lục Sát tinh thì sớm bị hình khắc cha mẹ.",
+        "exact_quote": "Thiên-Tướng\nMiếu vượng, cha mẹ đều khang kiện. Gia Dương Đà Hỏa Linh Không Kiếp sớm bị\nkhắc."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.THIEN_MA.TIEN_BAC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "tien_bac",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "gap_hoa",
+          "type": "Lộc",
+          "kind": "toa"
+        },
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thiên Mã"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cha mẹ rất khá giả, nhưng con cái nên ở xa cha mẹ.",
+    "luat": [
+      8711
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 8711,
+        "claim_text": "Cha mẹ rất khá giả, nhưng con cái nên ở xa cha mẹ.",
+        "exact_quote": "a— Lộc : cha mẹ rất khá giả. Nhưng con nên ở xa cha mẹ."
+      }
+    ]
+  },
+  {
+    "id": "TV.TU_TUC.CU_MON_THIEN_DONG.GIA_DINH.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tử Tức",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Tử Tức",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Cự Môn",
+            "Thiên Đồng"
+          ]
+        },
+        {
+          "op": "nhom",
+          "group": "cát tinh",
+          "kind": "gap",
+          "min_count": 2
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Có được ba con, nhưng khi trưởng thành con cái sớm ở riêng và không hòa thuận.",
+    "luat": [
+      15586
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 15586,
+        "claim_text": "Có được ba con, nhưng khi trưởng thành con cái sớm ở riêng và không hòa thuận.",
+        "exact_quote": "Cùng sao Thiên-Đồng đồng cung, có nhiều cát tinh phụ chiếu sẽ có được ba con."
+      }
+    ]
+  },
+  {
+    "id": "TV.TAT_ACH.GAP_HOA.SUC_KHOE.04",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tật Ách",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Tật Ách",
+      "all": [
+        {
+          "op": "gap_hoa",
+          "type": "Lộc",
+          "kind": "toa"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Có tác dụng cứu giải tương tự Hóa Khoa.",
+    "luat": [
+      9316
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 9316,
+        "claim_text": "Có tác dụng cứu giải tương tự Hóa Khoa.",
+        "exact_quote": "4 = HÓA LỘC, LỘC TỒN, BÁC SĨ : cũng như Hóa Khoa."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.VU_KHUC_THIEN_PHU.GIA_DINH.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Vũ Khúc",
+            "Thiên Phủ"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Vũ Khúc",
+          "in": [
+            "Vượng"
+          ]
+        },
+        {
+          "op": "trang_thai",
+          "star": "Thiên Phủ",
+          "in": [
+            "Vượng"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "tot",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Vũ Khúc và Thiên Phủ vượng địa ở cung Phụ Mẫu thì cha mẹ con cái vui vẻ đề huề.",
+    "luat": [
+      19013
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 3.0,
+    "_samples": [
+      {
+        "rule_id": 19013,
+        "claim_text": "Vũ Khúc và Thiên Phủ vượng địa ở cung Phụ Mẫu thì cha mẹ con cái vui vẻ đề huề.",
+        "exact_quote": "Vũ-Khúc Thiên-Phủ\nMiếu vượng cha mẹ, con cái vui thú đề huề"
+      }
+    ]
+  },
+  {
+    "id": "TV.QUAN_LOC.LINH_TINH_THIEN_HU.CONG_VIEC.01",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Quan Lộc",
+    "chu_de": "cong_viec",
+    "dieu_kien": {
+      "palace": "Quan Lộc",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Linh Tinh",
+            "Thiên Hư",
+            "Địa Không",
+            "Địa Kiếp",
+            "Thiên Hình",
+            "Đại Hao"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Linh Tinh gặp Thiên Hư, Không Kiếp hoặc Hình Hao ở Quan Lộc là số không có công danh sự nghiệp.",
+    "luat": [
+      3662
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 1.0,
+    "_samples": [
+      {
+        "rule_id": 3662,
+        "claim_text": "Linh Tinh gặp Thiên Hư, Không Kiếp hoặc Hình Hao ở Quan Lộc là số không có công danh sự nghiệp.",
+        "exact_quote": "- Linh Tinh, Thiên Hư, Địa Không, Địa Kiếp hoặc các sao Thiên Hình, Đại Hao, công danh không có."
+      }
+    ]
+  },
+  {
+    "id": "TV.PHU_MAU.THAT_SAT.GIA_DINH.05",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Phụ Mẫu",
+    "chu_de": "gia_dinh",
+    "dieu_kien": {
+      "palace": "Phụ Mẫu",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Thất Sát"
+          ]
+        },
+        {
+          "op": "chi",
+          "in": [
+            "Dần",
+            "Thân",
+            "Tý",
+            "Ngọ",
+            "Thìn",
+            "Tuất"
+          ]
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Thất Sát ở Phụ Mẫu cha mẹ luôn xung khắc không hợp tính con; tại Dần Thân cha mẹ quý hiển và thọ; tại Tý Ngọ kém thọ; ở Thìn Tuất hoặc cùng Liêm Vũ cha mẹ vất vả đau ốm yểu mệnh; cùng Tử Vi cha mẹ giàu sang nhưng gia đình bất hòa ly tán.",
+    "luat": [
+      4316
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 4316,
+        "claim_text": "Thất Sát ở Phụ Mẫu cha mẹ luôn xung khắc không hợp tính con; tại Dần Thân cha mẹ quý hiển và thọ; tại Tý Ngọ kém thọ; ở Thìn Tuất hoặc cùng Liêm Vũ cha mẹ vất vả đau ốm yểu mệnh; cùng Tử Vi cha mẹ giàu sang nhưng gia đình bất hòa ly tán.",
+        "exact_quote": "i. ở Phụ:\nBất luận ở đâu, cha mẹ cũng xung khắc hoặc không hợp tính với con. Tuy nhiên, cha mẹ quý\nhiển và thọ nếu Sát ở Dần Thân; kém thọ n"
+      }
+    ]
+  },
+  {
+    "id": "TV.TAT_ACH.LIEM_TRINH.SUC_KHOE.02",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Tật Ách",
+    "chu_de": "suc_khoe",
+    "dieu_kien": {
+      "palace": "Tật Ách",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Liêm Trinh"
+          ]
+        },
+        {
+          "op": "hoa",
+          "star": "Liêm Trinh",
+          "type": "Kỵ"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "xau",
+    "muc": 2,
+    "loai": "BASE",
+    "tom_y": "Khi có bệnh tật dễ dẫn đến việc phải phẫu thuật.",
+    "luat": [
+      14569
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 14569,
+        "claim_text": "Khi có bệnh tật dễ dẫn đến việc phải phẫu thuật.",
+        "exact_quote": "Liêm Kị đóng Tật Ách khi\nbệnh hoạn dễ đưa đến giải phẫu"
+      }
+    ]
+  },
+  {
+    "id": "TV.DIEN_TRACH.TU_VI.NHA_CUA.08",
+    "mon": "tu_vi",
+    "phai": "nam_phai",
+    "cung": "Điền Trạch",
+    "chu_de": "nha_cua",
+    "dieu_kien": {
+      "palace": "Điền Trạch",
+      "all": [
+        {
+          "op": "toa_thu",
+          "stars": [
+            "Tử Vi"
+          ]
+        },
+        {
+          "op": "chieu",
+          "star": "Địa Kiếp",
+          "kind": "hoi"
+        }
+      ],
+      "con_lai": []
+    },
+    "cuc": "hai_mat",
+    "muc": 3,
+    "loai": "BASE",
+    "tom_y": "Cung Điền Trạch có Tử Vi nhưng bị Địa Kiếp xâm phạm thì điền sản lúc còn lúc bán.",
+    "luat": [
+      22398
+    ],
+    "so_sach": 1,
+    "do_chac": "theo_sach",
+    "diem_uu_tien": 2.0,
+    "_samples": [
+      {
+        "rule_id": 22398,
+        "claim_text": "Cung Điền Trạch có Tử Vi nhưng bị Địa Kiếp xâm phạm thì điền sản lúc còn lúc bán.",
+        "exact_quote": "Có sao Tử Vi ruộng vườn tốt tươi ; bị Hỏa Linh, Dương Đà, Không Kiếp lúc còn lúc bán ;"
+      }
+    ]
+  }
+]

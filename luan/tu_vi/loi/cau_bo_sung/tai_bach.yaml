@@ -1,0 +1,1922 @@
+# Thư viện câu bổ sung cung Tài Bạch (WP6, Nam phái)
+muc_loi:
+  - id: "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13741]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù có đôi chút vướng mắc xen vào, nguồn tài chính của bạn vẫn hanh thông để hưởng cảnh giàu có sung túc suốt đời."
+      - "Nền tảng tài chính của bạn đủ vững để vượt qua cản trở nhỏ. Nhờ vậy, cuộc sống vật chất luôn dư dả và sung túc trọn đời."
+  - id: "TV.TAI_BACH.GAP_HOA.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9580, 25832]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc của bạn dễ bị hao tán, khó giữ nguyên vẹn được lâu."
+      - "Bạn hay gặp cảnh tiền vào rồi lại tản đi, khó tụ lại thành khoản dư."
+  - id: "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13739]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tiền bạc của bạn hanh thông, nền tảng vững vàng nên dễ hưởng cuộc sống giàu có, sung túc suốt đời."
+      - "Chuyện tài chính của bạn thuận lợi và ổn định, giúp bạn giữ được nếp sống dư dả, sung túc cả đời."
+  - id: "TV.TAI_BACH.VU_KHUC.TIEN_BAC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21010]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc đến tay bạn thường khó tích tụ lại thành khoản dư lâu dài."
+      - "Việc tích lũy tiền bạc của bạn không thuận lợi, khó giữ được thành khoản tích trữ."
+  - id: "TV.TAI_BACH.VAN_KHUC.TIEN_BAC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18349]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ có thêm nguồn thu nhờ người tốt giúp đỡ giúp sức và mở đường về tài chính."
+      - "Chuyện tiền bạc của bạn thường có người tốt nâng đỡ, mang lại khoản lợi đáng kể."
+  - id: "TV.TAI_BACH.HUU_BAT.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18355]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tiền bạc của bạn khá sung túc và thường nhận được nguồn lợi từ người tốt giúp đỡ."
+      - "Nhờ có người nâng đỡ đúng lúc, bạn dễ thu về những khoản tiền bạc đáng kể và sống dư dả."
+  - id: "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21060]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài chính của bạn dễ rơi vào cảnh túng thiếu, chật vật và nghèo khổ."
+      - "Bạn khó tạo dựng sự dư dả, chuyện tiền bạc thường xuyên thiếu trước hụt sau và vất vả."
+  - id: "TV.TAI_BACH.GAP_HOA.TIEN_BAC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18361]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn giữ lối sống liêm khiết trong chuyện tiền bạc, từ giữa đời trở đi sẽ thấy hài lòng suốt quãng đời còn lại."
+      - "Với lối sống ngay thẳng và không màng lợi nhỏ, càng về trung niên chuyện tiền bạc của bạn càng ổn định và vừa lòng."
+  - id: "TV.TAI_BACH.GAP_HOA.TIEN_BAC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24460]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tình hình tài chính của bạn nhìn chung rất tốt đẹp và thuận lợi."
+      - "Chuyện tiền bạc của bạn có nhiều dấu hiệu tốt đẹp và hanh thông."
+  - id: "TV.TAI_BACH.VAN_XUONG.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18343]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Vận tài chính của bạn khởi sắc mạnh mẽ và ngày càng khởi sắc."
+      - "Đà phát triển tiền bạc của bạn rất mạnh, giúp tài chính thêm phần sung túc."
+  - id: "TV.TAI_BACH.TA_PHU.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18354]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có cơ hội gia tăng thu nhập nhờ sự giúp sức từ người tốt giúp đỡ."
+      - "Cuộc sống vật chất của bạn khá đầy đủ, lại hay gặp người tốt mang tới nguồn lợi tài chính."
+  - id: "TV.TAI_BACH.THAI_DUONG_THAI_AM.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18383]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có khả năng tạo ra nguồn thu lớn theo chiều hướng khởi đầu ít rồi tăng dần về sau."
+      - "Thời gian đầu tiền bạc của bạn tích lũy còn khiêm tốn. Càng về sau, quy mô tài chính càng mở rộng và phát đạt mạnh."
+  - id: "TV.TAI_BACH.LIEM_TRINH.TIEN_BAC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21019]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ bất ngờ có được những khoản tiền nằm ngoài kế hoạch dự tính."
+      - "Dòng tiền của bạn thỉnh thoảng xuất hiện các khoản thu đột xuất khó đoán trước."
+  - id: "TV.TAI_BACH.THIEN_LUONG.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21047]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thu nhập của bạn thường chỉ vừa đủ trang trải ăn uống qua ngày, khó có khoản dư."
+      - "Chuyện tiền bạc của bạn dừng ở mức đắp đổi sinh hoạt hằng ngày chứ chưa tích trữ được."
+  - id: "TV.TAI_BACH.VAN_XUONG.TIEN_BAC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21061]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tài chính của bạn vốn đã giàu có, khi gặp thêm nhiều thuận lợi thì vận tiền bạc càng khởi sắc."
+      - "Bạn dễ đạt cảnh sung túc và giàu có. Nhờ nhiều yếu tố nâng đỡ, dòng tiền của bạn càng thêm khởi sắc mạnh mẽ."
+  - id: "TV.TAI_BACH.VAN_XUONG.TIEN_BAC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21063]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tiền bạc của bạn dễ rơi vào cảnh thanh bạch nhưng nghèo túng."
+      - "Bạn dễ đối diện với tình trạng thu nhập eo hẹp, đời sống vật chất khá túng thiếu."
+  - id: "TV.TAI_BACH.LINH_TINH.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18376, 21074]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn phải lao lực vất vả mới kiếm ra tiền và thường sống cảnh đơn độc, chật vật qua ngày."
+      - "Đời sống vật chất của bạn khá khắc khổ, mọi khoản thu đều phải đánh đổi bằng công sức nhọc nhằn."
+  - id: "TV.TAI_BACH.THAI_DUONG.TIEN_BAC.09"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24244]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù đôi lúc gặp phải yếu tố cản trở, bạn vẫn giữ được cuộc sống giàu sang."
+      - "Những va vấp hay cản trở bên ngoài không ngăn được việc bạn hưởng cuộc sống giàu sang."
+  - id: "TV.TAI_BACH.VU_KHUC.TIEN_BAC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [12220]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc của bạn trồi sụt thất thường như dòng nước, dễ được chỗ này lại mất chỗ kia."
+      - "Tài chính của bạn biến động mạnh, vừa kiếm được lại dễ hao tán theo kiểu được trước hỏng sau."
+  - id: "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [12777]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc của bạn rất dễ hao hụt liên miên và khó lòng giữ lại bên mình."
+      - "Khả năng giữ tiền của bạn bị suy giảm mạnh, các khoản tích lũy cứ vơi dần và khó tụ lại."
+  - id: "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21025]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện tiền bạc của bạn dễ lên xuống thất thường, lúc làm ăn suôn sẻ nhưng cũng dễ hao hụt đột ngột."
+      - "Đường tài chính khó giữ ổn định lâu dài vì vận tiền bạc thường xuyên xoay chuyển giữa được và mất."
+  - id: "TV.TAI_BACH.THIEN_TUONG.TIEN_BAC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21052]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thu nhập của bạn dễ trồi sụt thất thường, tiền vừa kiếm được cũng khó tích giữ lâu dài trong tay."
+      - "Quá trình gây dựng tài chính hay gặp biến động lúc được lúc mất, khiến khoản tích lũy khó giữ bền."
+  - id: "TV.TAI_BACH.GAP_HOA.TIEN_BAC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18360]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn giữ nếp sống thanh liêm trong chuyện tiền bạc, từ giữa đời trở đi sẽ hài lòng với cuộc sống của mình."
+      - "Nhờ lối sống ngay thẳng và chừng mực, chuyện tiền bạc ban đầu tuy chậm nhưng từ trung niên trở đi sẽ như ý."
+  - id: "TV.TAI_BACH.CHI.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [10692, 10695]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Cách kiếm tiền của bạn mang nét riêng, chịu tác động cân xứng từ các yếu tố bên ngoài."
+      - "Chuyện tài chính của bạn hình thành thế cân bằng riêng dưới ảnh hưởng qua lại từ bên ngoài."
+  - id: "TV.TAI_BACH.THIEN_HINH.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3344]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có khả năng kiếm tiền nhờ đôi tay khéo léo, sự tinh xảo và năng khiếu học theo kỹ thuật rất nhanh."
+      - "Nguồn thu của bạn thường gắn với công việc thủ công tỉ mỉ, đòi hỏi hoa tay và khả năng mô phỏng chuẩn xác."
+  - id: "TV.TAI_BACH.THAI_AM.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14572]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi bỏ vốn đầu tư, bạn dễ gặp thua lỗ do quyết định còn vội vàng và tính toán chưa thật sự kỹ lưỡng."
+      - "Việc thiếu sáng suốt khi cân nhắc các con số khiến những khoản đầu tư của bạn hay rơi vào thế thiệt thòi."
+  - id: "TV.TAI_BACH.PHA_QUAN.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18340]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài chính của bạn dễ rơi vào cảnh túng thiếu nặng nề, rất khó tích lũy và giữ được phần dư."
+      - "Tiền bạc thường xuyên eo hẹp, khiến đời sống vật chất của bạn khó tránh khỏi nhiều phen chật vật."
+  - id: "TV.TAI_BACH.THAI_DUONG_THAI_AM.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21002]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Đường tiền bạc của bạn có đà bứt phá mạnh mẽ, dễ tạo dựng được nguồn thu dồi dào và phát tài lớn."
+      - "Khả năng tạo lập tài sản của bạn rất đáng kể, dễ đạt bước tiến lớn về quy mô tiền bạc."
+  - id: "TV.TAI_BACH.THIEN_HINH.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [21632]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn là người có ý thức bảo vệ tài sản và biết cách giữ gìn tiền bạc rất cẩn thận."
+      - "Thói quen cân nhắc kỹ trước khi chi tiêu giúp bạn quản lý và giữ gìn tiền bạc rất vững."
+  - id: "TV.TAI_BACH.THAM_LANG.TIEN_BAC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [23611]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc và đồ đạc của bạn dễ bị thất thoát ngoài ý muốn do sơ hở để kẻ gian lấy mất."
+      - "Bạn cần chú ý bảo quản tài sản cá nhân cẩn thận, tránh tình trạng hao hụt vì nạn mất cắp."
+  - id: "TV.TAI_BACH.HOA_TINH.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18375, 21072]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn phải bỏ ra rất nhiều công sức và trải qua không ít vất vả mới kiếm được đồng tiền."
+      - "Con đường mưu sinh đòi hỏi sự nhọc nhằn bền bỉ, bù lại khi gặp duyên may nâng đỡ vẫn có thể tạo ra thu nhập."
+  - id: "TV.TAI_BACH.LOC_TON.TIEN_BAC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18364]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi hội tụ nhiều yếu tố nâng đỡ, đường tiền bạc của bạn rất thuận lợi và dễ đạt mức giàu có lớn."
+      - "Nhờ có nhiều điều kiện cát lành trợ giúp, bạn có cơ hội gây dựng khối tài sản lớn và sung túc."
+  - id: "TV.TAI_BACH.CU_MON.TIEN_BAC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21042]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nền tảng tài chính và cơ nghiệp của bạn dễ đối mặt với nguy cơ sứt mẻ hoặc hao tán lớn."
+      - "Những biến động mạnh từ hoàn cảnh có thể khiến sự nghiệp và nguồn tích lũy bạn gây dựng bị phá vỡ."
+  - id: "TV.TAI_BACH.VAN_KHUC.TIEN_BAC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21065]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù có nguồn thu vào nhưng tiền bạc trong tay bạn thường khó đọng lại thành khoản tích lũy lâu bền."
+      - "Dòng tiền thường vào rồi lại ra nhanh chóng, khiến việc giữ vốn và để dành gặp nhiều trở ngại."
+  - id: "TV.TAI_BACH.THAI_TUE.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [5692]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn hợp nghề luật sư, giáo sư hay thẩm phán, và dễ theo hướng đối lập nếu làm chính trị. Trong môi trường làm việc, bạn hay phê bình người khác nên cũng thường xuyên đối mặt với sự chỉ trích ngược lại."
+      - "Con đường kiếm tiền của bạn gắn với công việc pháp lý, giảng dạy hoặc vai trò phản biện rõ nét. Tính cách hay chỉ trích đồng nghiệp cũng kéo theo không ít lời công kích nhắm vào bạn."
+  - id: "TV.TAI_BACH.THIEN_KHOI.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9574, 25823]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn khá thuận lợi trong việc kiếm tiền nhờ thường xuyên gặp may mắn và có người nâng đỡ đúng lúc."
+      - "Vận may tài chính của bạn thường gắn liền với sự hỗ trợ kịp thời từ người tốt giúp đỡ xung quanh."
+  - id: "TV.TAI_BACH.LINH_TINH.TIEN_BAC.06"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [21633, 25835]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nhờ tính cách chi tiêu rất dè sẻn và biết thắt chặt ngân sách, bạn tích lũy dần để trở nên giàu có."
+      - "Thói quen sống tằn tiện giúp bạn giữ được phần lớn tiền bạc làm ra và từng bước tạo dựng sự sung túc."
+  - id: "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16478]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Tài chính của bạn giống như kho chứa thiếu cửa khóa, tiền bạc dễ thất thoát và khó tích tụ lâu dài."
+      - "Tiền làm ra khó có chỗ giữ vững vàng, dễ rơi vào cảnh hao hụt cả phần tự dựng lẫn tài sản gia đình để lại."
+  - id: "TV.TAI_BACH.THIEN_PHU.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [16479]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nguồn lực tài chính thường suy yếu, làm bạn khó giữ vững thành quả tự lập lẫn tài sản cha mẹ truyền lại."
+      - "Từ đầu đến cuối, việc bảo toàn cơ nghiệp riêng hay phần tài sản kế thừa từ gia đình đều gặp nhiều trắc trở."
+  - id: "TV.TAI_BACH.LIEM_TRINH_THIEN_PHU.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18396]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tình hình tài chính của bạn có nhiều cơ hội phát triển mạnh, dễ hướng tới cuộc sống giàu có và sung túc."
+      - "Khi hội đủ điều kiện thuận lợi, bạn có khả năng gây dựng khối tài sản lớn để tận hưởng đời sống xa hoa."
+  - id: "TV.TAI_BACH.TU_VI.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20990]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi tài chính gặp nhiều tác động bất lợi, tiền bạc của bạn khó bề khởi sắc."
+      - "Sự sung túc về tiền bạc của bạn dễ bị kìm hãm, khó tăng trưởng mạnh mẽ."
+  - id: "TV.TAI_BACH.VAN_KHUC.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3148]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Gặp nhiều may mắn bạn dễ gây dựng cuộc sống khá giả, còn lúc trắc trở dù hao tiền vẫn có người giúp đỡ."
+      - "Tiền bạc của bạn khá lên khi gặp vận tốt, nhưng nếu gặp cảnh chật vật hao hụt thì vẫn có người chung tay nâng đỡ."
+  - id: "TV.TAI_BACH.VAN_KHUC.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9573]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường thích đánh bạc khi đụng tới chuyện tiền bạc."
+      - "Trong chuyện tiền nong, bạn khá dễ bị cuốn vào sở thích đánh bạc."
+  - id: "TV.TAI_BACH.HUU_BAT.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9577]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có đường làm giàu khá thuận lợi và thường gặp người giúp đỡ về chuyện tiền bạc."
+      - "Trên con đường tài chính, bạn thường nhận được sự hỗ trợ kịp thời từ người khác để dễ làm giàu."
+  - id: "TV.TAI_BACH.HUU_BAT.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18353]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Trong mọi hoàn cảnh, chuyện tiền bạc của bạn đều giữ được sự sung túc và đầy đủ."
+      - "Bạn thường duy trì được nguồn tài chính ổn định, tiền bạc nhìn chung khá dư dả."
+  - id: "TV.TAI_BACH.GAP_HOA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9578]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có duyên kiếm tiền khá nhẹ nhàng và giữ được cuộc sống sung túc suốt đời."
+      - "Khả năng tạo ra thu nhập đến với bạn khá dễ dàng, giúp tài chính luôn sung túc lâu dài."
+  - id: "TV.TAI_BACH.GAP_HOA.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18362]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn giữ được lối sống thanh cao, từ tuổi trung niên trở đi luôn vừa ý về chuyện tiền bạc."
+      - "Lối sống của bạn thiên về sự thanh cao, còn tiền bạc từ giữa đời trở đi thường được như ý."
+  - id: "TV.TAI_BACH.TU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [5358, 6004, 6508]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường cất giấu tài sản kín đáo hoặc giữ nếp sống rất cần kiệm, chắt bóp để giữ tiền."
+      - "Trong chi tiêu, bạn rất cẩn trọng và biết giữ tiền, thường có khoản tích lũy bí mật cho riêng mình."
+  - id: "TV.TAI_BACH.TRANG_SINH.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1842, 3873]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nguồn tiền bạc của bạn khá dồi dào, giúp nền tảng tài chính phát triển vững chắc và hưng thịnh."
+      - "Bạn có khả năng tạo dựng dòng tiền phong phú, giữ cho tài chính luôn ổn định và đi lên."
+  - id: "TV.TAI_BACH.THIEN_MA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3268, 22137]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có năng lực kiếm tiền tốt và thường tạo dựng được tiền bạc nhờ sự năng động, chịu khó di chuyển."
+      - "Chuyện tài chính của bạn gắn liền với sự xông xáo, càng chịu khó đi lại làm ăn càng dễ ra tiền."
+  - id: "TV.TAI_BACH.LINH_TINH.TINH_CACH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25621]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi tài chính gặp hoàn cảnh khó khăn, tính cách của bạn dễ bị ảnh hưởng theo hướng quá chi li và keo kiệt."
+      - "Chuyện tiền bạc không thuận có thể khiến bạn trở nên chặt chẽ quá mức, thậm chí hơi bủn xỉn."
+  - id: "TV.TAI_BACH.GAP_HOA.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [6105]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Cả công việc lẫn chuyện tiền bạc của bạn đều dễ đạt đến độ nổi bật và sung túc bậc nhất."
+      - "Bạn có nền tảng thuận lợi để vừa nắm vị thế vững vàng trong sự nghiệp vừa hưởng đời sống dư dả, vẻ vang."
+  - id: "TV.TAI_BACH.CU_MON.CON_CAI.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "con_cai"
+    cuc: "trung"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14389]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Phương diện con cái của bạn mang dáng dấp thế đứng ở giữa, nối tiếp khá chặt chẽ với hoàn cảnh xung quanh."
+      - "Chuyện con cái của bạn nằm trong một liên kết liền mạch, có sự tiếp nối rõ nét trước sau."
+  - id: "TV.TAI_BACH.GAP_HOA.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [14638]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi năng lực quản lý và vận may tài chính cùng song hành, cuộc đời bạn dễ đạt mức sung túc, rạng rỡ."
+      - "Bạn có nền tảng tài chính rất mạnh, mở ra một cuộc sống đầy đủ, sang trọng và nhiều thành tựu."
+  - id: "TV.TAI_BACH.TU_VI_THAT_SAT.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18378]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi gặp may mắn và được nhiều người giúp đỡ, tiền bạc của bạn dễ có bước tăng tiến bất ngờ."
+      - "Nhờ vận may cùng sự trợ giúp đúng lúc từ xung quanh, thu nhập của bạn có thể bật lên ngoài dự tính."
+  - id: "TV.TAI_BACH.THIEN_CO.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [20999]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi tài chính vấp phải nhiều lực cản nặng nề, bạn rất dễ đối mặt nguy cơ mất vốn và phá sản."
+      - "Trong tình huống bất lợi dồn dập, chuyện làm ăn của bạn có rủi ro hụt vốn dẫn đến phá sản."
+  - id: "TV.TAI_BACH.DA_LA.TIEN_BAC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24667]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi trở ngại và sự hao hụt cùng lúc ập đến, tiền bạc của bạn dễ rơi vào cảnh túng thiếu."
+      - "Chuyện tài chính gặp nhiều lực cản cộng thêm hao tán khiến bạn khó tránh khỏi chật vật tiền bạc khó, thiếu trước hụt sau."
+  - id: "TV.TAI_BACH.NGUYET_DUC.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3228]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường giữ sự ngay thẳng khi kiếm tiền và dễ nhận được thiện cảm, hỗ trợ từ mọi người."
+      - "Chuyện tiền bạc của bạn gắn với cách làm ăn lương thiện, nên hay có người sẵn lòng giúp đỡ."
+  - id: "TV.TAI_BACH.THIEN_KHOC.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3407]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc kiếm tiền của bạn thường khá gian nan, dễ gặp cảnh hao hụt tài sản và hay phải lo âu vì tiền."
+      - "Áp lực tài chính dễ khiến bạn buồn phiền nhiều khi nguồn thu chật vật mà tiền bạc lại hay tiêu tán."
+  - id: "TV.TAI_BACH.DIA_KIEP.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [3603]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Lúc gặp thời bạn phất nhanh nhờ cách làm ăn phi pháp, táo bạo rồi sớm đổ vỡ, còn khi kém vận lại dễ trắng tay."
+      - "Thuận cảnh giúp bạn kiếm tiền chớp nhoáng bằng đường liều lĩnh nhưng khó giữ lâu, còn nghịch cảnh dễ đẩy tài chính về cảnh cùng cực."
+  - id: "TV.TAI_BACH.VAN_XUONG.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "trung"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9572]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ bị thu hút bởi việc đánh bạc."
+      - "Bạn thường thích thú với chuyện đánh bạc."
+  - id: "TV.TAI_BACH.TA_PHU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9576]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có thuận lợi để làm giàu và thường gặp người sẵn lòng hỗ trợ về tiền bạc."
+      - "Con đường tài chính của bạn khá hanh thông, dễ tạo dựng giàu sang. Khi cần xoay xở tiền nong, bạn thường có người đứng ra giúp sức."
+  - id: "TV.TAI_BACH.TA_PHU.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18352]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nguồn tiền bạc của bạn nhìn chung luôn ở mức sung túc, đủ đầy."
+      - "Bạn thường duy trì được tài chính dư dả trong nhiều hoàn cảnh khác nhau."
+  - id: "TV.TAI_BACH.DIA_KIEP.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13644]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ngay từ khi mới sinh ra, bạn đã phải đối mặt với cảnh sống nghèo khó."
+      - "Thuở mới lọt lòng, hoàn cảnh tiền bạc quanh bạn đã sớm rơi vào túng thiếu."
+  - id: "TV.TAI_BACH.LOC_TON.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13476, 18363, 20144]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có khả năng tích lũy rất mạnh, tiền bạc dồi dào và cất giữ được nhiều tài sản giá trị."
+      - "Năng lực giữ tiền vững vàng giúp bạn đạt mức giàu có lớn, trong nhà dễ tích tụ nhiều tài sản quý."
+  - id: "TV.TAI_BACH.LOC_TON.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13613, 20127, 21420]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn dễ gặt hái sự giàu có nhờ biết tích góp bền bỉ, gây dựng nguồn dự trữ tiền bạc sung túc."
+      - "Khả năng vun vén tài chính vững vàng giúp bạn từng bước sở hữu khối tài sản tích lũy lớn và bền."
+  - id: "TV.TAI_BACH.THIEN_VIET.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9575, 25824]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ kiếm tiền và thường gặp may nhờ được người tốt giúp đỡ về tài chính."
+      - "Con đường tiền bạc của bạn khá thuận lợi. Nhiều lúc bạn gặp may mắn và nhận được sự hỗ trợ thiết thực từ người tốt giúp đỡ."
+  - id: "TV.TAI_BACH.KINH_DUONG.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9564]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi có nền tảng vững vàng nâng đỡ, bạn lại kiếm tiền rất nhanh và dễ dàng trong lúc biến động, loạn lạc."
+      - "Nhờ thế cục thuận lợi làm điểm tựa, bạn xoay xở thu về tiền bạc nhanh chóng ngay giữa bối cảnh rối ren."
+  - id: "TV.TAI_BACH.DA_LA.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9565]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu có nền tảng tài chính thuận lợi làm tựa, bạn vẫn kiếm tiền nhanh gọn ngay cả lúc thời cuộc loạn lạc."
+      - "Khi thế đứng đủ vững vàng, những giai đoạn rối ren lại là dịp bạn kiếm tiền khá nhanh và dễ dàng."
+  - id: "TV.TAI_BACH.LINH_TINH.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9569]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi có nền tảng thuận lợi nâng đỡ, bạn kiếm tiền rất nhanh nhưng tiền cũng hao tán chóng vánh."
+      - "Trong thế tài chính thuận lợi, tiền bạc vào tay bạn rất lẹ song cũng dễ thất thoát trong thời gian ngắn."
+  - id: "TV.TAI_BACH.DIA_KIEP.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9571]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi có nền tảng thuận lợi, bạn dễ buôn bán táo bạo để giàu nhanh buổi đầu rồi lại lụn bại bất ngờ."
+      - "Nhờ thế cục hanh thông làm tựa, bạn phất lên nhanh qua cách làm ăn táo bạo, nhưng về sau dễ sa sút bất ngờ."
+  - id: "TV.TAI_BACH.KINH_DUONG.TIEN_BAC.08"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21068]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn thường có duyên gặp những khoản thu bất ngờ ngoài dự tính."
+      - "Tài chính của bạn hay xuất hiện cơ hội bất ngờ phát tài với những khoản lợi nhuận lớn."
+  - id: "TV.TAI_BACH.DA_LA.TIEN_BAC.12"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [21070]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ đón nhận những khoản tiền bất ngờ ập đến ngoài kế hoạch thông thường."
+      - "Nguồn thu của bạn thường có những đợt tăng vọt đột ngột từ các cơ hội bất ngờ."
+  - id: "TV.TAI_BACH.DAO_HOA.CONG_VIEC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3197]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ gặp may mắn trong sự nghiệp và tiền bạc nhờ sự hỗ trợ của người khác phái. Tuy vậy, nếu vướng thêm các dấu hiệu bất lợi, chuyện tình cảm có thể kéo theo rắc rối hại đến bản thân."
+      - "Sự giúp sức từ người khác giới thường mang lại cho bạn nhiều thuận lợi về công việc lẫn thu nhập. Ngược lại, khi gặp hoàn cảnh xấu đi kèm, chuyện ái tình lại dễ khiến bạn chịu tổn hại."
+  - id: "TV.TAI_BACH.DAO_HOA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3204]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc kiếm tiền của bạn rất thuận lợi, tiền bạc tiêu hết rồi lại có. Bạn nam dễ nhờ tài năng, cơ nghiệp bên vợ, còn bạn nữ nhờ dung mạo, tài nghệ hoặc hợp tác với người khác giới."
+      - "Bạn nam hay được nhờ cơ nghiệp bên vợ, còn bạn nữ kiếm tiền tốt nhờ nhan sắc, tài nghệ hay hợp tác khác giới. Nhờ vậy, dòng tiền của bạn luôn xoay vòng đều đặn, cứ vơi rồi lại đầy."
+  - id: "TV.TAI_BACH.TIEU_HAO.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3366]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc của bạn rất dễ bị hao tán, vừa cầm vào tay đã có dịp phải chi tiêu hết sạch."
+      - "Bạn thường rơi vào cảnh túng thiếu vì tiền làm ra không giữ được lâu, luôn phát sinh các khoản phải ăn tiêu liên tục."
+  - id: "TV.TAI_BACH.TIEU_HAO.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24888]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thu nhập của bạn thường ít hơn mức chi tiêu nên rất khó để tích góp thành giàu có."
+      - "Bạn thường kiếm ít mà tiêu nhiều, dẫn đến việc tiền bạc khó giữ và không thể giàu lên được."
+  - id: "TV.TAI_BACH.TIEU_HAO.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24892]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạn làm ra bao nhiêu đều dễ hao hụt bấy nhiêu, khiến cuộc sống rơi vào cảnh thiếu thốn."
+      - "Khả năng giữ tiền của bạn khá kém. Thu nhập dù có cũng sớm thất thoát sạch, dễ dẫn đến chật vật tiền bạc túng."
+  - id: "TV.TAI_BACH.TIEU_HAO.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25822]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài chính của bạn thường xuyên gặp bất lợi do dễ bị hao tán."
+      - "Bạn khó giữ được dòng tiền ổn định vì nguồn thu rất dễ bị hao tán."
+  - id: "TV.TAI_BACH.DA_LA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [3531]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn xoay xở kiếm tiền rất nhanh giữa lúc cạnh tranh rối ren, nhưng gặp nhiều trắc trở dồn dập lại dễ mất sạch vì tiền."
+      - "Giữa cảnh thị trường náo loạn bạn dễ kiếm tiền nhanh, song gặp thêm nhiều trắc trở lại dễ hao sạch và vướng sự cố vì tiền."
+  - id: "TV.TAI_BACH.LINH_TINH.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3671]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc của bạn dễ vào nhanh rồi ra nhanh, lúc có lúc không và rất khó giữ. Nếu gặp thêm nhiều yếu tố hao tán, tài chính càng dễ cạn sạch."
+      - "Nguồn thu thường lên xuống thất thường, kiếm được đột ngột nhưng cũng dễ mất đi bất ngờ. Trường hợp bất lợi chồng chất có thể khiến bạn không giữ nổi đồng nào."
+  - id: "TV.TAI_BACH.QUAN_PHU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3721]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn hợp kiếm tiền qua ngành luật, tư pháp hoặc các lĩnh vực mang tính thi đấu, cạnh tranh. Đổi lại, chuyện tiền bạc dễ vướng kiện cáo, lường gạt hay bị phản bội."
+      - "Thu nhập có thể đến từ nghề tư vấn pháp lý hoặc môi trường tranh đua quyết liệt. Tuy nhiên, bạn cần dè chừng rủi ro bị lừa gạt, phản bội hoặc kiện cáo liên quan đến tiền."
+  - id: "TV.TAI_BACH.THIEN_KHOI.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18358]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn giữ lối sống thanh cao nhưng từ trung niên trở đi vẫn luôn hài lòng, dư dả về tiền bạc."
+      - "Dù sống thanh cao và không quá chạy theo vật chất, từ tuổi trung niên trở đi bạn vẫn vừa ý về tiền bạc suốt đời."
+  - id: "TV.TAI_BACH.DAI_HAO.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9586]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn dễ ham mê đỏ đen, chi tiêu phung phí và khó dứt khỏi một thói quen gây nghiện nào đó."
+      - "Xu hướng tiêu xài hoang phí và thích đánh bạc khiến tiền bạc khó tích lũy. Ngoài ra, bạn cũng dễ vướng vào tình trạng nghiện ngập một thú vui nào đó."
+  - id: "TV.TAI_BACH.DAI_HAO.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24887]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Thu nhập của bạn thường ít hơn mức chi tiêu nên rất khó làm giàu."
+      - "Bạn thường rơi vào cảnh kiếm ít mà tiêu nhiều, khó lòng tích lũy để trở nên giàu có."
+  - id: "TV.TAI_BACH.DAI_HAO.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [24891]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc làm ra bao nhiêu cũng dễ hao hụt hết, khiến cuộc sống rơi vào cảnh túng thiếu."
+      - "Khả năng giữ tiền gặp bất lợi lớn khi bạn kiếm được đến đâu lại tiêu hao đến đó. Tình trạng hụt trước thiếu sau kéo dài dễ dẫn đến chật vật tiền bạc."
+  - id: "TV.TAI_BACH.DAI_HAO.TIEN_BAC.04"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25821]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Chuyện hao hụt tiền bạc dễ xảy ra, khiến việc tích lũy gặp nhiều trở ngại."
+      - "Dòng tiền của bạn thường thất thoát và hao tán liên tục."
+  - id: "TV.TAI_BACH.THIEN_QUY.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9588]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn hay được người khác hỗ trợ tiền bạc và thường có phần tài sản thừa kế."
+      - "Khi cần thiết, bạn dễ nhận được sự giúp đỡ về mặt tiền bạc từ xung quanh. Ngoài ra, bạn cũng thường được hưởng tài sản thừa tự để lại."
+  - id: "TV.TAI_BACH.BENH.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14056]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Suy nghĩ thiếu thực tế dễ làm kế hoạch kiếm tiền chệch hướng, và nếu gặp thêm trở ngại bạn còn dễ tốn tiền vì ốm đau."
+      - "Ý chí tìm tiền thiếu tính thực tế khiến tài chính khó vững, khi vướng thêm nhiều trắc trở lại hay hao tốn vì bệnh tật."
+  - id: "TV.TAI_BACH.BENH_PHU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14146]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Việc buôn bán trong ngành dược thường mang lại lợi nhuận thuận lợi cho bạn."
+      - "Nếu kinh doanh các mặt hàng thuộc ngành dược, bạn rất dễ thu được lợi ích tài chính."
+  - id: "TV.TAI_BACH.DA_LA.TIEN_BAC.07"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [21642]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài chính dễ rơi vào cảnh thiếu thốn, có lúc phải làm những nghề lao động vất vả như buôn bán củi than."
+      - "Cuộc sống dễ gặp cảnh đói rách, thiếu trước hụt sau. Để mưu sinh, bạn có thể phải làm những nghề vất vả như củi than."
+  - id: "TV.TAI_BACH.PHUC_BINH.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [1833, 3338]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường xuyên đối mặt nguy cơ mất trộm hoặc bị hao hụt tiền bạc. Tài sản cũng dễ thất thoát do bị người khác ăn chận, giựt hụi hoặc lừa gạt chiếm đoạt."
+      - "Tiền bạc khó giữ yên vì dễ bị mất trộm hoặc thất thoát bất ngờ. Rủi ro bị người khác ăn chận, giựt hụi hay lừa gạt chiếm đoạt tài sản xảy ra khá thường xuyên."
+  - id: "TV.TAI_BACH.THIEN_MA_TRANG_SINH.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [18410, 21079]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có khả năng tạo dựng sự giàu sang lớn đến mức vang danh khắp thiên hạ."
+      - "Khả năng tạo ra khối tài sản lớn rất nổi bật, giúp bạn giàu sang nức tiếng gần xa."
+  - id: "TV.TAI_BACH.DAI_HAO_DIA_KIEP.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [24893, 25999]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường sống cô đơn và giữ nếp sống thanh bạch, đạm bạc. Tiền bạc nếu có cũng khó bền vững, dễ đến nhanh rồi lại tan nhanh."
+      - "Nếp sống của bạn mang nét thanh bạch nhưng khá cô độc và lặng lẽ. Dòng tiền cũng thiếu sự ổn định lâu dài, dễ gặp cảnh kiếm nhanh mất nhanh."
+  - id: "TV.TAI_BACH.DA_LA.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi thiếu nền tảng sáng sủa nâng đỡ, tiền bạc dễ thiếu thốn, hao tán và khiến bạn phải xoay xở theo cách mờ ám, phi nghĩa."
+      - "Khi tổng thể thiếu phần sáng sủa, bạn dễ rơi vào cảnh túng thiếu, phá tán và phải xoay xở bằng những cách mờ ám, phi nghĩa."
+  - id: "TV.TAI_BACH.HONG_LOAN.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [9584]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Phái nữ thường khá sẵn tiền và dễ kiếm thu nhập nhờ lợi thế về nhan sắc."
+      - "Với bạn nữ, lợi thế về nhan sắc giúp việc kiếm tiền trở nên suôn sẻ và dư dả hơn."
+  - id: "TV.TAI_BACH.VAN_XUONG.TIEN_BAC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18344]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tiền bạc của bạn dễ bị phá hao, khó giữ được sự ổn định lâu dài."
+      - "Xu hướng hao hụt và thất thoát khiến nguồn tiền tích lũy bị suy giảm đáng kể."
+  - id: "TV.TAI_BACH.DA_LA.TIEN_BAC.05"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [18370]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Dù việc kiếm sống khá vất vả, bạn vẫn tích tụ được tiền bạc nếu giữ thói quen cần kiệm."
+      - "Con đường tài chính đòi hỏi nhiều công sức và sự chịu khó bền bỉ. Bù lại, lối sống tiết kiệm và cần cù vẫn giúp bạn gom góp được tài sản."
+  - id: "TV.TAI_BACH.TRANG_SINH.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14021]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài sản của bạn thường tích tụ ngày càng đầy đặn và duy trì bền vững."
+      - "Khả năng tích lũy tốt giúp nguồn lực tài chính ngày càng đầy đặn và ổn định theo năm tháng."
+  - id: "TV.TAI_BACH.THIEN_MA.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9581]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường dễ kiếm được tiền khi đi làm ăn hoặc lập nghiệp ở phương xa."
+      - "Việc làm ăn ở phương xa thường mang lại cho bạn nhiều cơ hội kiếm tiền thuận lợi."
+  - id: "TV.TAI_BACH.THIEN_MA.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25252]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Tài vận của bạn có điểm sáng rõ rệt, lúc gặp thời phát đạt thì tiền bạc vào nhanh như ngựa chạy."
+      - "Chuyện tiền bạc của bạn khá hanh thông, cứ vào dịp phát đạt là thu nhập lại đổ về dồn dập."
+  - id: "TV.TAI_BACH.CO_THAN.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3374]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có khả năng nắm giữ và quản lý tiền bạc rất chặt chẽ, giúp tài sản luôn vững vàng và khó bị tiêu tán."
+      - "Tiền bạc vào tay bạn thường được giữ rất chắc nhờ thói quen quản lý chặt chẽ, ít khi bị thất thoát."
+  - id: "TV.TAI_BACH.CO_THAN.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9582]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn sống khá chắt bóp trong chi tiêu nhưng lại rất khéo léo trong việc giữ gìn tài sản."
+      - "Thói quen tiêu xài dè sẻn giúp bạn bảo toàn tiền bạc rất khéo, ít khi để thất thoát."
+  - id: "TV.TAI_BACH.DAU_QUAN.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3440]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Bạn có năng lực giữ gìn tài sản lâu bền nhờ cách quản lý tài chính chặt chẽ và tiêu xài rất kỹ lưỡng."
+      - "Việc cầm giữ tiền bạc của bạn khá vững vàng, từng khoản chi đều được cân nhắc kỹ để tài sản bền lâu."
+  - id: "TV.TAI_BACH.DAU_QUAN.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [11240]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn biết cách thu vén chi tiêu hợp lý và giữ gìn tiền bạc rất cẩn thận, không để hao hụt."
+      - "Tài chính của bạn được chăm chút kỹ như người nội trợ khéo thu vén, giúp giữ vững tiền nong và tài sản."
+  - id: "TV.TAI_BACH.LUU_HA.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3466]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn khá dễ kiếm tiền, nhưng dòng tiền lại thất thường vì vào nhanh mà ra cũng rất nhanh."
+      - "Thu nhập của bạn thường đến không quá khó, song tiền bạc lại lên xuống thất thường và khó giữ được lâu."
+  - id: "TV.TAI_BACH.DIA_KHONG.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [3567]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu gặp thế thuận, bạn phát lên rất nhanh nhờ lối làm ăn táo bạo, đầu cơ nhưng rồi cũng nhanh chóng sụp đổ. Khi bất lợi, bạn dễ rơi vào cảnh trắng tay, túng thiếu."
+      - "Tiền bạc đến với bạn có thể bùng lên chớp nhoáng từ những lối đi mạo hiểm, khuất tất rồi lại mất sạch nhanh chóng. Nếu hoàn cảnh bất lợi, bạn rất dễ rơi vào cảnh tay trắng, túng thiếu."
+  - id: "TV.TAI_BACH.TRANG_SINH.PHUC_DUC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "phuc_duc"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [5319]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nguồn tiền bạc của bạn thường khá dồi dào, giúp đời sống vật chất có nền tảng sung túc."
+      - "Bạn có đường tài chính dồi dào, dễ tạo dựng được nguồn thu ổn định và dư dả."
+  - id: "TV.TAI_BACH.QUA_TU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 1
+    xung_ho: "ban"
+    rule_ids: [9583]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn có phần tính toán chi li khi tiêu xài, nhưng đổi lại rất giỏi giữ gìn tiền bạc."
+      - "Tính cách tiết kiệm chặt chẽ khiến bạn chi tiêu dè dặt và giữ tài sản rất chắc tay."
+  - id: "TV.TAI_BACH.DIA_KHONG.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [13645]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Ngay từ lúc mới sinh ra, bạn đã phải chịu chật vật tiền bạc khó, thiếu thốn về tiền bạc."
+      - "Xuất phát điểm về tiền bạc của bạn khá chật vật, từ nhỏ đã sớm trải qua cảnh túng thiếu."
+  - id: "TV.TAI_BACH.MO.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [14066]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn rất dễ tích lũy tài sản; dù thu nhập khiêm tốn cũng không đến mức túng quẫn, còn khi khá giả thì giữ được lâu bền."
+      - "Khả năng gom góp và giữ tiền của bạn khá tốt, giúp người ít tiền vẫn đủ sống và người giàu có giữ vững được thành quả."
+  - id: "TV.TAI_BACH.CO_THAN.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25804]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường e dè, thiếu sự phóng khoáng khi dùng tiền nên dễ tự làm lỡ những cơ hội tốt."
+      - "Cách chi tiêu quá dè dặt khiến bạn khó quyết đoán trong chuyện tiền bạc và hay bỏ lỡ thời cơ."
+  - id: "TV.TAI_BACH.QUA_TU.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25805]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi cần xuất tiền, bạn ít khi giữ được sự rộng rãi dứt khoát và vì vậy dễ để vuột mất cơ hội."
+      - "Sự do dự và quá cân nhắc khi dùng tiền thường khiến bạn bỏ lỡ nhiều cơ hội tốt."
+  - id: "TV.TAI_BACH.GIAP.TIEN_BAC.03"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [13752]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Nếu không thăng tiến nổi bật trên con đường sự nghiệp, bạn cũng sẽ phát đạt mạnh mẽ và có nguồn tiền bạc dồi dào."
+      - "Bạn dễ đạt thành tựu lớn về một trong hai mặt: hoặc sự nghiệp thăng tiến vững vàng, hoặc tiền bạc phát triển dồi dào."
+  - id: "TV.TAI_BACH.THIEN_DIEU.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [21470, 21511, 25825]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn cần rất cẩn trọng vì sự sa đà vào cờ bạc hoặc rượu chè dễ kéo theo tổn thất nặng nề cho tiền bạc và sự nghiệp."
+      - "Thói quen mê bài bạc hay rượu chè là rủi ro lớn nhất có thể gây hao hụt tài sản và sinh nhiều hệ lụy cho bạn."
+  - id: "TV.TAI_BACH.DIA_KHONG.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [9570]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Khi nền tảng thuận lợi, bạn dễ giàu lên nhanh chóng nhờ buôn bán táo bạo, mờ ám, nhưng về sau lại sụp đổ bất ngờ."
+      - "Nếu có nền tảng thuận lợi, tiền bạc buổi đầu dễ phát nhanh theo lối mạo hiểm, nhưng về sau lại sụp đổ bất ngờ."
+  - id: "TV.TAI_BACH.HONG_LOAN.TIEN_BAC.02"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [9585]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Với bạn nam, con đường tiền bạc thường có sự nâng đỡ đáng kể từ người vợ hoặc nhân tình."
+      - "Nếu bạn là nam, tài chính của bạn dễ được hưởng lợi hoặc có thêm nguồn tiền nhờ vợ hay người tình."
+  - id: "TV.TAI_BACH.HOA_TINH.TINH_CACH.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tinh_cach"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [25620]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Khi tài chính rơi vào hoàn cảnh khó khăn, tính cách của bạn dễ trở nên dè sẻn và có phần bủn xỉn."
+      - "Chuyện tiền bạc kém thuận thường tác động sang tính tình, khiến bạn trở nên keo kiệt và tính toán chi li."
+  - id: "TV.TAI_BACH.THIEN_HU.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "xau"
+    muc: 2
+    xung_ho: "ban"
+    rule_ids: [3431]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-flash-audit"
+      ngay: "2026-11-30"
+    loi:
+      - "Bạn thường gặp khó khăn trong việc kiếm và tích lũy tiền bạc, dễ rơi vào cảnh hao hụt nên hay lo âu về kinh tế."
+      - "Tiền bạc của bạn hay bị hao tán và khó giữ lại, khiến tâm lý thường xuyên phải bận tâm, lo lắng chuyện chi tiêu."
+  - id: "TV.TAI_BACH.KINH_DUONG.TIEN_BAC.01"
+    phai: "nam_phai"
+    loai: "cau_bo_sung"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    xung_ho: "ban"
+    rule_ids: [3500]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "antigravity-wp6-cleanup"
+      ngay: "2026-12-03"
+    loi:
+      - "Gặp thế thuận bạn dễ kiếm tiền lúc thời cuộc náo loạn, còn khi sa sút lại hay thiếu thốn và phải xoay xở bằng cách mạnh bạo."
+      - "Nền tảng vững giúp bạn thu lợi tốt trong cảnh rối ren, nhưng rơi vào hoàn cảnh khó khăn lại hay hao tiền và hành xử quyết liệt."
