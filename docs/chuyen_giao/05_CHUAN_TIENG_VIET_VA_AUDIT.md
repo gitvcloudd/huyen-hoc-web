@@ -38,6 +38,8 @@ Gốc của cả bảy kiểu là cùng một thói: **viết từ dữ kiện r
 - **Không dùng ẩn dụ tự đặt.** Ẩn dụ phải là cách nói người Việt quen ("có lộc ăn", "tay hòm chìa khóa", "đứng mũi chịu sào").
 - **Ví dụ đời thường** đáng giá hơn tính từ: "bạn là người được nhờ giữ quỹ" hay hơn "bạn đáng tin cậy về tài chính".
 - **Không lặp khuôn mở đầu**: hai câu liền nhau không bắt đầu bằng cùng một cụm; một chương không quá hai câu mở bằng "Bạn".
+- **Câu nối đúng mạch** *(bổ sung 29/11 theo WP3)*: chỉ dùng câu nối đầu đoạn khi nối hai ý **cùng một chủ đề**; khi chuyển sang chủ đề mới thì mở đoạn trực tiếp bằng câu tự nhiên của chủ đề đó.
+- **Không lộ thuật ngữ kỹ thuật nội bộ** *(bổ sung 29/11 theo WP3)*: tên hai môn viết thống nhất là **`Tử Vi`** và **`Bát Tự`**. Không đưa ký hiệu hay từ dịch máy nội bộ ra giao diện hoặc bài đọc (`đoạn lõi`, `câu bổ sung`, `phiếu luận`, `cơ chế C`, `dòng Nền`, `cửa sổ`, `làm sáng`, `nói thẳng`).
 - **Hán Việt vừa phải**: dùng khi nó là lời thường ("sự nghiệp", "tính cách"), tránh khi có lời thuần Việt gọn hơn ("trở lực" → "cản trở", "phát huy" → "dùng được").
 - **Dấu câu**: dấu phẩy để ngắt ý, không để nối ba bốn mệnh đề; dấu hai chấm khi giải thích; không dùng dấu gạch dài.
 

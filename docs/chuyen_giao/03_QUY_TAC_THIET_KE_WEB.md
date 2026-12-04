@@ -47,14 +47,13 @@ Muốn đổi một dòng trong bảng này: viết đề xuất vào `docs/de_x
 - Dòng văn tối đa khoảng 760 px, cỡ khoảng 17 px, dòng thưa (1,7).
 - Mỗi chương mở bằng một câu tóm ý, in đậm hơn, rồi mới vào đoạn.
 - Đoạn ngắn, 3–5 câu. Không gạch đầu dòng trong văn luận, trừ các thẻ riêng (Hợp/Khó, Nên làm).
-- **Nhãn độ chắc** ở tab căn cứ: ba mức dùng chung cho mọi môn, theo đúng ba mức skill Bát tự R12 đã dùng (sửa 27/11, vì không sửa được skill và hai bộ nhãn trên cùng trang sẽ rối):
-  - **Nói thẳng**: nhiều căn cứ cùng chiều, hoặc nhiều sách cùng nói;
-  - **Có điều kiện**: đúng khi kèm một điều kiện, nói rõ điều kiện đó;
-  - **Xu hướng**: suy luận, hoặc vùng máy chưa chắc (nghề, thời điểm).
-  - Bài nền Tử Vi đổi sang ba mức này: `so_sach` ≥ 2 và không có CAVEAT thì "Nói thẳng"; có CAVEAT hoặc EXCEPTION đi kèm thì "Có điều kiện"; `do_chac = xu_huong` thì "Xu hướng".
+- **Nhãn độ chắc** ở tab căn cứ *(đã cập nhật 29/11 theo WP3)*: ba mức dùng chung cho mọi môn:
+  - **Rõ nét** *(tên cũ "Nói thẳng")*: nhiều căn cứ cùng chiều, hoặc nhiều sách cùng nói (`so_sach >= 2` và không có CAVEAT/EXCEPTION);
+  - **Tùy điều kiện** *(tên cũ "Có điều kiện")*: đúng khi kèm một điều kiện hoặc ngoại lệ đi kèm, nói rõ điều kiện đó;
+  - **Xu hướng**: nguồn đơn lẻ hoặc suy luận có giới hạn (`do_chac = xu_huong`).
+  - Tuyệt đối **không** gắn nhãn kỹ thuật (`Đoạn lõi`, `Câu bổ sung`, mã chủ đề không dấu) hay nhãn độ chắc lên cột **Đọc bài**; các thông tin đó chỉ nằm ở tab/ô **Xem căn cứ**.
   - Nguồn gốc (theo mấy sách, đã kiểm ngoài mẫu hay chưa) ghi thành một dòng nhỏ riêng trong ô căn cứ, không gộp vào nhãn.
-  - Nhãn R12 viết "nói kèm điều kiện"; trên giao diện rút thành "Có điều kiện".
-- Bài nền (không AI) và bài AI có **cùng khung chương**, để người đọc đổi qua lại không lạc. Đầu bài ghi nhỏ: "Bài nền, bộ luật bản x.y" hoặc "Bài viết bởi AI từ bài nền và căn cứ".
+- Bài nền (không AI) và bài AI có **cùng khung chương**, để người đọc đổi qua lại không lạc. Đầu bài ghi nhỏ: `"Luận giải theo sách"` hoặc `"Bài viết sâu bởi AI từ căn cứ sách"` *(thay dòng kỹ thuật cũ "Bài nền, bộ luật bản x.y")*.
 - Câu không có căn cứ không được hiện trong bài nền.
 
 ## 6. Trạng thái trang

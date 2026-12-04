@@ -9,11 +9,11 @@ Tên trang: **Vấn Thiên Các** (một chỗ duy nhất: `TEN_TRANG` trong `we
 ## Phần 1. Hiện trạng trong mười dòng
 
 1. Trang chủ, trang nhập, khung chung (thanh đầu, theme, "Lá số đã lập" có xóa, hoàn tác, xuất, nhập, Hỏi AI, Chia sẻ) chạy đủ. Kiểm tự động trên Chromium và WebKit, đã xem bằng mắt.
-2. Trang Tử Vi chuyển nguyên PA4. So điểm ảnh khung lá số với PA4: 15/18 ca trùng (khác dưới 0,5% điểm ảnh), 3 ca lệch do làm tròn ở theme Tối. Nhãn tab đã đổi theo `05` mục 4.
+2. Trang Tử Vi chuyển nguyên PA4 (bố cục lá số giữ khung PA4), **đã nối bộ luận nền 12 cung thật (WP7, 03/12/2026)** chạy tại chỗ bằng TypeScript thay cho văn luận mẫu. Nhãn tab theo `05` mục 4.
 3. Trang Bát tự đủ giao diện (bàn tứ trụ, đường nối, ngũ hành, thước vận, khung luận hai chế độ, tương tác hai chiều). Kiểm tự động, đã xem bằng mắt ở ba theme.
 4. Bộ tính Bát tự là script Python thật; lúc dựng chép vào `web/bo-tinh/bat_tu` sau khi kiểm SHA-256 với bản gốc. Kết quả qua web trùng từng byte với chạy tay.
 5. Năm xem theo ngày hiện tại (giờ Việt Nam), ranh năm do bộ tính quyết. Thông tin sinh nằm ở phần `#` của đường dẫn, không lên máy chủ.
-6. Bài luận chỉ có cho lá số giả (bài mẫu viết tay) và ba ca người thật (chỉ ở máy nhà). Hồ sơ khác hiện "Phần luận tự động chưa nối".
+6. **Tử Vi đã có bài luận nền thật (Nam phái, 13 chương)** kèm mục "Căn cứ sách" tải lười trích dẫn nguyên văn theo cung. Riêng Bát tự mới có bài cho lá số giả và ba ca người thật (chỉ ở máy nhà); hồ sơ mới vẫn hiện "Chưa có bài luận cho hồ sơ này" cho tới WP8.
 7. "Đang luận" và "lỗi" chạy bằng dữ liệu giả lập (`?gia=dang`, `?gia=loi`). Đường ống luận thật là Việc 3.
 8. Có lớp mã vào trang tối thiểu (`MA_VAO_TRANG`). Chưa có lớp riêng tư đầy đủ (F8).
 9. Chưa triển khai Vercel (D8 hoãn); các bước dự kiến ở Phần 10. Hỏi AI chưa nối. Xem hợp, Thư viện, Phương pháp là trang "Sắp có".
@@ -24,7 +24,7 @@ Tên trang: **Vấn Thiên Các** (một chỗ duy nhất: `TEN_TRANG` trong `we
 **Môi trường đã dùng** (Windows 11, Git Bash và PowerShell):
 - Node 26.8.2, npm 11.19.1. Node chạy thẳng `.ts` trong các script kiểm (type stripping), cần Node ≥ 23.6.
 - Python 3.15.1, gọi bằng `python` trên Windows, `python3` nơi khác; đổi bằng biến `BAT_TU_PYTHON`. Script bộ tính chỉ dùng thư viện chuẩn.
-- Đường dẫn kho có dấu cách: luôn đặt trong ngoặc kép. Mọi lệnh dưới đây chạy trong thư mục `web/`.
+- Đường dẫn kho có dấu cách: luôn đặt trong ngoặc kép. Mọi lệnh dưới đây chạy trong thư mục `web/`. Trên PowerShell Windows nếu bị chặn `ExecutionPolicy` đối với `npm.ps1`/`npx.ps1`, dùng `npm.cmd` và `npx.cmd`.
 - Playwright 1.62.1 nằm trong `devDependencies`. Lần đầu cần tải trình duyệt: `npx playwright install chromium webkit`.
 
 **Lệnh** (thời gian đo trên máy làm việc, phiên Việc 2b):
@@ -66,9 +66,11 @@ web/
 │   └── tranh/              tranh trang chủ (.webp)
 ├── scripts/
 │   ├── chep_bo_tinh.mjs    kiểm SHA-256 và chép engine/bat_tu vào bo-tinh/ (prebuild)
+│   ├── chep_goi_luan.mjs   kiểm SHA-256 và chép luan/goi/tu_vi/v1 vào public/goi-luan/ (prebuild)
 │   ├── chep_css_pa4.mjs    chép CSS PA4 vào src/styles/pa4 (không sửa tay các tệp đó)
 │   ├── phong_han.mjs       tạo lại tập con phông chữ Hán
 │   ├── bieu_tuong.mjs      dựng hai phương án biểu tượng, favicon, ảnh Open Graph
+│   ├── tu-vi/              kiểm khớp 50 vector Python ↔ TS (`kiem_khop_luan.mjs`)
 │   ├── bat-tu/             kiểm khớp bộ tính, bộ đổi, căn cứ; dựng bài mẫu
 │   └── kiem/               kiểm giao diện (Playwright), chụp ảnh; chung.mjs dùng chung; gia/ tệp giả để kiểm
 └── src/
@@ -95,7 +97,8 @@ web/
     │   ├── phien-ban.ts    dòng phiên bản
     │   ├── theme.ts        theme, script chạy trước lần vẽ đầu, theme-color
 │   ├── in.ts           trang in: theme Sáng, đầu và chân trang, ẩn tên khi in và tải
-    │   ├── tuvi/           core (lập số), hinh (đo vẽ), luan (bài luận mẫu)
+    │   ├── tuvi/           core (lập số), hinh (đo vẽ), luan (tiện ích tab, Tứ Hóa, danh sách từ điển)
+    │   ├── luan/tu-vi/     bộ luận nền TS (`tvdsl`, `khop`, `chon`, `viet`, `tai-goi`, `sha256`, `dac-trung`)
     │   └── bat-tu/         phieu, doi, can-cu, ve-duong, van, chay-py
     └── styles/             fonts (kèm phông chữ Hán), pa4/ (chép), ngu-hanh.css, site.css, bat-tu.css, in.css (trang in A4)
 ```
@@ -131,7 +134,7 @@ web/
 
 **Năm xem:** Tử Vi `namXemTuVi()` (năm âm lịch của hôm nay); Bát tự gửi `hom_nay` cho Python, `chon_nam_xem` chạy bộ tính rồi lùi một năm nếu hôm nay trước lưu niên đầu (Lập Xuân). Trang ghi `nx` lên đường dẫn.
 
-**Tử Vi:** `@nhatnguyet/ziwei` 0.4.0, `@nhatnguyet/am-lich` 0.4.0 → `lib/tuvi/core.ts` → `hinh.ts` → `LaSo.tsx`, `TrangTuVi.tsx`. Giờ đồng hồ dùng nguyên (không đổi múi giờ). Bài luận là bản mẫu (`luan.ts`).
+**Tử Vi:** `@nhatnguyet/ziwei` 0.4.0, `@nhatnguyet/am-lich` 0.4.0 → `lib/tuvi/core.ts` → `hinh.ts` → `LaSo.tsx`, `TrangTuVi.tsx`. Giờ đồng hồ dùng nguyên (không đổi múi giờ). **Bài luận nền WP7:** `tai-goi.ts` tải `/goi-luan/tu_vi/v1/{y_luan,loi}.json` (chép lúc dựng từ `luan/goi/tu_vi/v1` qua `chep_goi_luan.mjs`), `luanTuViNen()` (`src/lib/luan/tu-vi/`) sinh 13 chương ngay trên trình duyệt, còn `can_cu/<slug>.json` được tải lười khi mở mục "Căn cứ sách".
 
 **Bát tự:**
 - máy nhà: `POST /api/bat-tu` (thân tối đa 2 KB) → `chay-py.ts` chạy `python -X utf8 api/bat_tu.py` trong thư mục gốc `web/`, hạn chờ 30 giây → JSON;
@@ -158,6 +161,7 @@ Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng c�
 | Hậu trường | `node scripts/kiem/kiem_hau_truong.mjs [nhóm]` | A1–A7, B1–B9 của `YEU_CAU_HAU_TRUONG.md`, trợ năng (lối bỏ qua, đọc tên chữ căn cứ), mã vào trang (máy chủ riêng ở cổng 3102, mã sinh ngẫu nhiên), bản chép bộ tính | mọi mục đạt | chưa có | 109/109, 100 s |
 | Kiểm khớp bộ tính | `BAT_TU_CA_MAU=1 node scripts/bat-tu/kiem_khop.mjs` (máy chủ chạy không có biến này thì chỉ chạy lá số giả) | phieu.json, phieu_may.json qua web so với chạy thẳng script | trùng từng byte | 4/4, 5 s | 4/4, 6 s |
 | Bộ đổi bài luận | `node scripts/bat-tu/kiem_doi.mjs` | đổi phiếu luận và bài của ba ca | khớp `BAO_CAO.md` của gói | 3/3 | 3/3, dưới 1 s |
+| Kiểm khớp luận Tử Vi | `node scripts/tu-vi/kiem_khop_luan.mjs` | SHA-256 15/15 tệp, 50 vector (650 chương) TS vs Python, 100% `can_cu_ids` | khớp từng byte, `< 1.000 ms` | chưa có | **WP7 (03/12):** 50/50 khớp từng byte, TB 17,9 ms (max 35,4 ms), 0 thiếu căn cứ |
 | Căn cứ → chữ | `node scripts/bat-tu/kiem_can_cu.mjs` | tỉ lệ chip tra được ô | ghi số | 367/554 (66%) | 367/554 (66%) |
 | Tương phản | `node scripts/kiem/kiem_tuong_phan.mjs dong` | 87 cặp biến mỗi theme và chữ thật trên nền thật, 19 trang/trạng thái × 3 theme | chữ 4,5:1 (lớn 3:1), nét 3:1 | đạt hết | đạt hết, 102 s |
 | Trợ năng | `node scripts/kiem/kiem_tro_nang.mjs` | vùng chạm 44 px, tên nút, nhãn ô nhập, alt ảnh ở khổ 390; **mới:** không tràn ngang ở khổ 390, thêm trang 404 và trang nhập mã; phóng 200% | 0 chỗ sai | đạt hết | đạt hết, 37 s |
@@ -171,9 +175,9 @@ Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng c�
 | Bộ ảnh Việc 2b | `node scripts/kiem/chup_2b.mjs ../docs/thiet_ke/viec2b_anh` | 11 trạng thái × 1440, 390 × 3 theme, cộng ảnh hai phương án biểu tượng; báo tràn ngang, lỗi console | không tràn, không lỗi | chưa có | 66 ảnh và ảnh biểu tượng, không tràn, không lỗi (sau khi sửa thanh đầu ở 390), khoảng 3 phút |
 | Bộ ảnh Việc 2 | `node scripts/kiem/chup.mjs <thư mục> [khổ] [theme] [trạng thái]` | bộ ảnh của Việc 2 | không tràn, không lỗi | 90 ảnh, không lỗi | không chạy lại (bộ Việc 2b thay) |
 
-Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việc 2b không phép kiểm nào tụt.
+Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việc 2b không phép kiểm nào tụt. Ngày 29/11/2026 Antigravity đã chạy lại toàn bộ Phần 2 và Phần 5 khi nhận việc (chi tiết ở `docs/chuyen_giao/BAO_CAO_NHAN_VIEC.md`): dựng `14,18 s`, lint `28,43 s`, kiểu `5,40 s`; 15 phép kiểm Phần 5 đều khớp kết quả Việc 2b.
 
-**Kiểm tự động trên GitHub** (`.github/workflows/kiem-web.yml`, từ Việc 2b Giai đoạn 7): mỗi lần đẩy lên mọi nhánh và mỗi pull request, trên Ubuntu: lint, kiểu, dựng, kiểm khớp (lá số giả), hậu trường, tương tác Tử Vi, tương tác Bát tự, trợ năng trên Chromium và WebKit; khoảng 7 phút. Bước đầu thất bại nếu `BAT_TU_CA_MAU` được đặt. Các bộ dài (đường nối, ô cung, so điểm ảnh, tương phản, bộ ảnh) vẫn chạy ở máy nhà. Bật bảo vệ nhánh `main`: hướng dẫn ở `VIEC2B_BAO_CAO.md`, Giai đoạn 7. Thêm một bộ kiểm vào máy kiểm: thêm một bước `run:` trong tệp workflow, giữ tổng thời gian dưới 8 phút.
+**Kiểm tự động trên GitHub** (`.github/workflows/kiem-web.yml`, từ Việc 2b Giai đoạn 7, bổ sung `kiem_khop_luan.mjs` ở WP7): mỗi lần đẩy lên mọi nhánh và mỗi pull request, trên Ubuntu: lint, kiểu, dựng, kiểm khớp (lá số giả), kiểm khớp luận Tử Vi 50 vector, hậu trường, tương tác Tử Vi, tương tác Bát tự, trợ năng trên Chromium và WebKit; khoảng 7 phút. Bước đầu thất bại nếu `BAT_TU_CA_MAU` được đặt. Các bộ dài (đường nối, ô cung, so điểm ảnh, tương phản, bộ ảnh) vẫn chạy ở máy nhà. Bật bảo vệ nhánh `main`: hướng dẫn ở `VIEC2B_BAO_CAO.md`, Giai đoạn 7. Thêm một bộ kiểm vào máy kiểm: thêm một bước `run:` trong tệp workflow, giữ tổng thời gian dưới 8 phút.
 
 **Ảnh chuẩn so điểm ảnh:** `so_tu_vi.mjs` dựng ảnh từ `docs/thiet_ke/phuong_an/pa4_kieu_ouranic.html` mỗi lần chạy, so với trang Next.js, ảnh lệch ghi vào `docs/thiet_ke/viec2_anh/so_tu_vi/`. Chỉ so khung lá số; hàng tab Tử Vi (đổi nhãn ở Việc 2b) nằm ngoài khung nên không làm lệch. Đổi giao diện Tử Vi có chủ đích thì sửa nguồn PA4 cho khớp.
 
@@ -229,7 +233,7 @@ Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới của Tử Vi. Việ
 | Dữ liệu giả lập | `?gia=dang`, `?gia=loi`, `?gia=nem` (ném lỗi để kiểm trang lỗi); bài mẫu viết tay | nên sửa ở Việc 3 | thay bằng đường ống thật | `api/bat-tu/bai/route.ts`, `KetQua.tsx`, `du-lieu/bat-tu-mau/` |
 | Hàm Python trên Vercel | chưa chạy thử | chặn khi triển khai | Phần 10 | `api/bat_tu.py` |
 | Can trụ giờ 23:00–23:59 | Bát tự lấy can theo ngày hôm sau (Nhâm Tý), ô giữa lá số Tử Vi ghi Canh Tý; ngày giống nhau | chờ người dùng (D12) | thống nhất một cách nếu người dùng chọn | `lib/tuvi/core.ts`, bộ tính |
-| Chữ chưa gom | bài mẫu Tử Vi, chữ bản vẽ PA4 | đã chốt có lý do | gom khi thay bằng bộ luận nền | Phần 3 |
+| Chữ chưa gom | chữ bản vẽ PA4 (`LaSo.tsx`); `phan-tich.tsx` đã bỏ chữ luận mẫu ở WP7 | đã chốt có lý do | giữ chữ PA4 theo `so_tu_vi.mjs` | Phần 3 |
 | `KhayLaSo`, `TabChuong` chưa tách | viết thẳng trong trang môn | để sau | tách khi làm môn thứ ba | `TrangTuVi.tsx`, `TrangBatTu.tsx` |
 | Trụ vận cạnh tứ trụ | chưa có | để sau | thêm cột vận | `BanTuTru.tsx` |
 | In bài | đầu, chân và số trang dùng `@page` margin boxes, chỉ Chrome, Edge có; nơi khác không có số trang | chấp nhận | | `src/styles/in.css`, `src/lib/in.ts` |
