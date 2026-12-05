@@ -16,6 +16,7 @@ import { duongDan, GIA_TU_VI } from "@/lib/ho-so";
 import { CUNG, GRID, lap, mod, quanHe } from "@/lib/tuvi/core";
 import { useReveal } from "@/lib/use-reveal";
 import ThienBanSvg from "./ThienBanSvg";
+import { ChuTrienDiaChi, LinhThuCoDai, THAP_NHI_GIAP } from "./linh-thu-trien";
 
 const MAU_LA_SO = lap({
   lich: GIA_TU_VI.lich,
@@ -68,26 +69,11 @@ const NHOM_CONG_CU = [
   },
 ] as const;
 
-const CON_GIAP_12 = [
-  { chi: "Tý", ten: "Chuột", han: "子", namChinh: 1996, namMau: "1984 · 1996 · 2008" },
-  { chi: "Sửu", ten: "Trâu", han: "丑", namChinh: 1997, namMau: "1985 · 1997 · 2009" },
-  { chi: "Dần", ten: "Hổ", han: "寅", namChinh: 1986, namMau: "1986 · 1998 · 2010" },
-  { chi: "Mão", ten: "Mèo", han: "卯", namChinh: 1987, namMau: "1987 · 1999 · 2011" },
-  { chi: "Thìn", ten: "Rồng", han: "辰", namChinh: 1988, namMau: "1988 · 2000 · 2012" },
-  { chi: "Tỵ", ten: "Rắn", han: "巳", namChinh: 1989, namMau: "1989 · 2001 · 2013" },
-  { chi: "Ngọ", ten: "Ngựa", han: "午", namChinh: 1990, namMau: "1978 · 1990 · 2002" },
-  { chi: "Mùi", ten: "Dê", han: "未", namChinh: 1991, namMau: "1979 · 1991 · 2003" },
-  { chi: "Thân", ten: "Khỉ", han: "申", namChinh: 1992, namMau: "1980 · 1992 · 2004" },
-  { chi: "Dậu", ten: "Gà", han: "酉", namChinh: 1993, namMau: "1981 · 1993 · 2005" },
-  { chi: "Tuất", ten: "Chó", han: "戌", namChinh: 1994, namMau: "1982 · 1994 · 2006" },
-  { chi: "Hợi", ten: "Lợn", han: "亥", namChinh: 1995, namMau: "1983 · 1995 · 2007" },
-] as const;
-
 function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
   const [latIdx, setLatIdx] = useState<number | null>(null);
   const ds = useMemo(
     () =>
-      CON_GIAP_12.map((g) => {
+      THAP_NHI_GIAP.map((g) => {
         const kq = xemTuoiNhanh(g.namChinh, "nam", namAm);
         return { ...g, kq };
       }),
@@ -121,7 +107,10 @@ function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
                   {/* Mặt trước sáng */}
                   <div className="cg-face cg-truoc">
                     {laNamNay ? <span className="cg-badge-nam">Năm {namAm}</span> : null}
-                    <span className="cg-han han" lang="zh" aria-hidden="true">{g.han}</span>
+                    <div className="cg-hinh" aria-hidden="true">
+                      <LinhThuCoDai idx={idx} className="cg-thu" />
+                      <ChuTrienDiaChi idx={idx} className="cg-trien" />
+                    </div>
                     <h3>Tuổi {g.chi}</h3>
                     <p className="cg-con">Con {g.ten}</p>
                     <p className="cg-nam">{g.namMau}</p>

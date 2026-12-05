@@ -27,7 +27,7 @@ import KhungLuan, { ChuaCo, DangLuan, LoiLuan, type Che, type TrangThaiBai } fro
 
 const MON_TRANG = "bat-tu";
 const ICO = {
-  tai: <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5L8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
+  tai: <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5L8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
 };
 const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:767px)").matches;
 const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;

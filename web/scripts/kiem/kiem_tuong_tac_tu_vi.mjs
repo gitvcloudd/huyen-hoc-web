@@ -99,6 +99,8 @@ console.log("\n== Trang chủ 5 khối Vòng 2 và Trang nhập 3 bước (1440)
   await den(p, "/");
   const hc = await p.evaluate(() => ({
     badges: document.querySelectorAll(".tb-nut").length,
+    linhThu: document.querySelectorAll(".tb-nut .tb-nut-thu").length,
+    trienChi: document.querySelectorAll(".tb-trien-chi").length,
     pillsThua: document.querySelectorAll(".alt-tb-pills").length,
     sunOrb: document.querySelectorAll(".alt-sun-orb").length,
     tools: document.querySelectorAll(".alt-tool-card").length,
@@ -107,12 +109,13 @@ console.log("\n== Trang chủ 5 khối Vòng 2 và Trang nhập 3 bước (1440)
     conGiap: document.querySelectorAll(".cg-card").length,
     mini: document.querySelectorAll(".alt-mini-cell").length,
   }));
-  ok(hc.badges === 12 && hc.pillsThua === 0 && hc.sunOrb === 1 && hc.tools === 3 && hc.gio === 12 && hc.hd === 6 && hc.conGiap === 12 && hc.mini === 12,
-    "trang chủ Vòng 2: 12 huy hiệu đối xoay (0 nút thừa), Mặt Trời Bézier, 3 nhóm công cụ, 12 canh giờ, 12 thẻ con giáp 3D, bàn 4×4", JSON.stringify(hc));
+  ok(hc.badges === 12 && hc.linhThu === 12 && hc.trienChi === 12 && hc.pillsThua === 0 && hc.sunOrb === 1 && hc.tools === 3 && hc.gio === 12 && hc.hd === 6 && hc.conGiap === 12 && hc.mini === 12,
+    "trang chủ Vòng 3: 12 con giáp cổ đại, 12 chữ Triện (0 nút thừa), Mặt Trời Bézier, 3 nhóm công cụ, 12 canh giờ, 12 thẻ con giáp 3D, bàn 4×4", JSON.stringify(hc));
 
   await p.locator(".tb-ban").hover(); await p.waitForTimeout(100);
-  await p.locator(".tb-nut", { hasText: "Quan Lộc" }).click(); await p.waitForTimeout(200);
-  ok(/Quan Lộc/.test(await p.locator(".tb-tam").innerText()), "chọn huy hiệu trên Thiên Bàn: tâm hiện cung Quan Lộc");
+  await p.locator(".tb-nut", { hasText: "Ngọ" }).click(); await p.waitForTimeout(200);
+  const tamTxt = await p.locator(".tb-tam").innerText();
+  ok(/Tuổi Ngọ/.test(tamTxt) && /Ngựa/.test(tamTxt), "chọn con giáp trên Thiên Bàn: tâm hiện Tuổi Ngọ · Ngựa", tamTxt.replace(/\s+/g, " "));
 
   await p.locator(".cg-card", { hasText: "Tuổi Ngọ" }).locator(".cg-flip-btn").click(); await p.waitForTimeout(200);
   ok(await p.locator(".cg-card.is-lat").count() === 1 && /Thái Tuế/.test(await p.locator(".cg-card.is-lat .cg-sau").innerText()), "lật thẻ 3D Tuổi Ngọ hiện Thái Tuế / Tam Tai thật");

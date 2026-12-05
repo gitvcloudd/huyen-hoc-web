@@ -268,6 +268,7 @@ svg.lines .dot.goc{fill:var(--son)}
   min-height:44px;padding:6px 16px;border:1px solid var(--rule);border-radius:99px;
   background:var(--card);font-size:13.5px;font-weight:500;color:var(--ink2);white-space:nowrap;
 }
+.tv-pill-btn svg,.tv-ve-laso svg{width:15px;height:15px;flex-shrink:0}
 .lay button[aria-pressed="true"]{background:var(--c-pick-bg);border-color:var(--c-pick-edge);color:var(--c-pick-fg);font-weight:700}
 .tv-pill-btn:hover,.tv-ve-laso:hover{border-color:var(--gold);color:var(--ink)}
 .tv-pill-pri{background:var(--c-btn-dark);border-color:var(--c-btn-dark);color:var(--c-btn-dark-fg);font-weight:600}
@@ -463,6 +464,10 @@ details.fold .in p{margin:0 0 10px}
   .tv-van-3{grid-template-columns:minmax(0,1fr)}
   .tv-tuhoa-4{grid-template-columns:repeat(2,minmax(0,1fr))}
   .vc .tv-ng-12{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .lay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+  .lay button{padding:6px 6px;font-size:12.5px}
+  .tv-ls-act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+  .tv-ls-act #taiM{grid-column:1 / -1}
   .tv-tang4{padding:22px 14px}
   .tv-ai-in{padding:0 10px 12px}
 }

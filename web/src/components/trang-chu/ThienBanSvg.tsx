@@ -1,38 +1,16 @@
 "use client";
-/* Vòng Thiên Bàn đồng tâm 4 lớp + 12 huy hiệu tròn đối xoay mang 12 cung Tử Vi.
-   - Bỏ hẳn dải 12 nút chữ nhật thừa bên dưới vòng.
-   - 4 lớp SVG q3 (100s thuận, 24+72 vạch), q2 (150s ngược, 12 Địa Chi 子–亥), q1 (240s thuận, 20 Thiên Can 甲–癸, ẩn <=640px), q4 (18s thuận).
-   - 12 huy hiệu tròn 76px (56px mobile) xoay theo q1 nhưng nút con xoay ngược 240s để chữ luôn đứng thẳng; hover/focus tạm dừng cả vòng.
-   - Tâm nổi 38% (44% mobile) cross-fade giữa lịch âm hôm nay và cung đang chọn/rê. */
-import { useState } from "react";
+/* Vòng xoay Thiên Bàn đồng tâm 4 lớp với 12 con giáp phong cách cổ đại Á Đông & chữ Tiểu Triện xoay bên trong.
+   - 4 lớp SVG q3 (100s thuận, 24+72 vạch đo), q2 (150s ngược, 12 Địa Chi chữ Tiểu Triện 子–亥),
+     q1 (240s thuận, 20 Thiên Can chữ Tiểu Triện 甲–癸, ẩn <= 640px), q4 (18s thuận).
+   - 12 ô tròn đối xoay 76px (56px mobile) chứa linh thú khắc nét cổ đại + tên Địa Chi, hover/focus tạm dừng cả vòng.
+   - Tâm nổi 38% (44% mobile) cross-fade giữa Âm lịch hôm nay và thông tin canh giờ · phương vị · vận niên con giáp đang chọn. */
+import { useMemo, useState } from "react";
 import Link from "next/link";
 import { TRANG_CHU } from "@/chu/vi";
-import { GIA_TU_VI, thamSo } from "@/lib/ho-so";
 import type { ThongTinNgay } from "@/lib/lich/lich";
-import { tabOf } from "@/lib/tuvi/luan";
+import { xemTuoiNhanh } from "@/lib/lich/xem-tuoi";
+import { ChuTrienDiaChi, ChuTrienThienCan, LinhThuCoDai, THAP_NHI_GIAP } from "./linh-thu-trien";
 
-export const CUNG_THIEN_BAN: readonly {
-  ten: string;
-  han: string;
-  chiMauIdx: number;
-  moTa: string;
-}[] = [
-  { ten: "Mệnh", han: "命", chiMauIdx: 11, moTa: "Bản mệnh, tính cách và khuynh hướng tổng quát của cả đời." },
-  { ten: "Phụ Mẫu", han: "父", chiMauIdx: 0, moTa: "Cha mẹ, bề trên, thầy dạy và giấy tờ học vấn." },
-  { ten: "Phúc Đức", han: "福", chiMauIdx: 1, moTa: "Phúc phần dòng họ, đời sống tinh thần và sự an yên." },
-  { ten: "Điền Trạch", han: "田", chiMauIdx: 2, moTa: "Nhà cửa, đất đai, chỗ ở và tài sản tích lũy lâu dài." },
-  { ten: "Quan Lộc", han: "官", chiMauIdx: 3, moTa: "Công việc, sự nghiệp, vị thế nghề nghiệp và cách làm việc." },
-  { ten: "Nô Bộc", han: "奴", chiMauIdx: 4, moTa: "Bạn bè, cộng sự, đồng nghiệp và người hỗ trợ." },
-  { ten: "Thiên Di", han: "遷", chiMauIdx: 5, moTa: "Những lúc đi xa, chuyển chỗ và cách xã hội nhìn nhận." },
-  { ten: "Tật Ách", han: "疾", chiMauIdx: 6, moTa: "Thể trạng, sức khỏe và cách ứng phó khi gặp biến cố." },
-  { ten: "Tài Bạch", han: "財", chiMauIdx: 7, moTa: "Tiền bạc, nguồn thu nhập và thói quen giữ của." },
-  { ten: "Tử Tức", han: "子", chiMauIdx: 8, moTa: "Con cái, người nối tiếp và những gì bạn tạo dựng." },
-  { ten: "Phu Thê", han: "夫", chiMauIdx: 9, moTa: "Tình duyên, hôn nhân và sự đồng hành lâu dài." },
-  { ten: "Huynh Đệ", han: "兄", chiMauIdx: 10, moTa: "Anh chị em trong nhà và người ngang hàng gần gũi." },
-];
-
-const THIEN_CAN_HAN = ["甲", "乙", "丙", "丁", "戊", "己", "庚", "辛", "壬", "癸"] as const;
-const DIA_CHI_HAN = ["子", "丑", "寅", "卯", "辰", "巳", "午", "未", "申", "酉", "戌", "亥"] as const;
 const f2 = (n: number) => n.toFixed(2);
 
 export default function ThienBanSvg({
@@ -44,12 +22,18 @@ export default function ThienBanSvg({
   chonCung: number | null;
   onChonCung: (i: number | null) => void;
 }) {
-  const [hoverCung, setHoverCung] = useState<number | null>(null);
-  const hienIdx = hoverCung ?? chonCung;
-  const muc = hienIdx != null ? CUNG_THIEN_BAN[hienIdx] : null;
-  const linkMau = muc
-    ? `/ho-so/${GIA_TU_VI.ma}/tu-vi#${thamSo({ ...GIA_TU_VI, nx: 2026 })}&c=${tabOf(muc.ten)}&cung=${muc.chiMauIdx}`
-    : `/ho-so/${GIA_TU_VI.ma}/tu-vi#${thamSo({ ...GIA_TU_VI, nx: 2026 })}`;
+  const [hoverIdx, setHoverIdx] = useState<number | null>(null);
+  const hienIdx = hoverIdx ?? chonCung;
+  const muc = hienIdx != null ? THAP_NHI_GIAP[hienIdx] : null;
+  const chiNamIdx = useMemo(() => {
+    const idx = THAP_NHI_GIAP.findIndex((g) => g.chi === ngay.canChiNam.chi);
+    return idx >= 0 ? idx : 0;
+  }, [ngay.canChiNam.chi]);
+
+  const kqMuc = useMemo(
+    () => (muc ? xemTuoiNhanh(muc.namChinh, "nam", ngay.am.year) : null),
+    [muc, ngay.am.year]
+  );
 
   return (
     <div className="tb-wrap">
@@ -57,7 +41,7 @@ export default function ThienBanSvg({
         className="tb-ban"
         role="region"
         aria-label={TRANG_CHU.vongThienBan}
-        onMouseLeave={() => setHoverCung(null)}
+        onMouseLeave={() => setHoverIdx(null)}
       >
         {/* Hệ vòng đồng tâm SVG 600×600 */}
         <svg viewBox="0 0 600 600" className="tb-svg" aria-hidden="true">
@@ -86,7 +70,7 @@ export default function ThienBanSvg({
             })}
           </g>
 
-          {/* Lớp q1: 20 chữ Thiên Can 甲–癸 lặp đôi (ẩn ở <= 640px) */}
+          {/* Lớp q1: 20 chữ Tiểu Triện Thiên Can 甲–癸 lặp đôi (ẩn ở <= 640px) */}
           <g className="tb-q1">
             <circle cx="300" cy="300" r="232" fill="none" stroke="var(--line-vach)" strokeWidth="1" />
             {Array.from({ length: 20 }, (_, k) => {
@@ -94,41 +78,37 @@ export default function ThienBanSvg({
               const x = +(300 + 212 * Math.cos(a)).toFixed(2);
               const y = +(300 + 212 * Math.sin(a)).toFixed(2);
               return (
-                <text
+                <g
                   key={k}
-                  className="tb-can han"
-                  x={x}
-                  y={y}
-                  textAnchor="middle"
-                  dominantBaseline="central"
-                  transform={`rotate(${k * 18} ${x} ${y})`}
+                  className="tb-trien-can"
+                  transform={`translate(${x} ${y}) rotate(${k * 18}) translate(-8 -10)`}
                 >
-                  {THIEN_CAN_HAN[k % 10]}
-                </text>
+                  <svg width="16" height="20" viewBox="0 0 24 30" overflow="visible">
+                    <ChuTrienThienCan idx={k % 10} />
+                  </svg>
+                </g>
               );
             })}
           </g>
 
-          {/* Lớp q2: vòng chấm 190, vòng 146 và 12 Địa Chi 子–亥 xoay ngược */}
+          {/* Lớp q2: vòng chấm 190, vòng 144 và 12 chữ Tiểu Triện Địa Chi 子–亥 xoay ngược */}
           <g className="tb-q2">
             <circle cx="300" cy="300" r="190" fill="none" stroke="var(--gold)" strokeWidth="1.2" strokeDasharray="2 6" opacity="0.65" />
-            <circle cx="300" cy="300" r="146" fill="none" stroke="var(--line-vach)" strokeWidth="1" />
-            {DIA_CHI_HAN.map((ch, k) => {
+            <circle cx="300" cy="300" r="144" fill="none" stroke="var(--line-vach)" strokeWidth="1" />
+            {THAP_NHI_GIAP.map((g, k) => {
               const a = ((k * 30 - 90) * Math.PI) / 180;
-              const x = +(300 + 168 * Math.cos(a)).toFixed(2);
-              const y = +(300 + 168 * Math.sin(a)).toFixed(2);
+              const x = +(300 + 167 * Math.cos(a)).toFixed(2);
+              const y = +(300 + 167 * Math.sin(a)).toFixed(2);
               return (
-                <text
-                  key={ch}
-                  className="tb-chi han"
-                  x={x}
-                  y={y}
-                  textAnchor="middle"
-                  dominantBaseline="central"
-                  transform={`rotate(${k * 30} ${x} ${y})`}
+                <g
+                  key={g.chi}
+                  className="tb-trien-chi"
+                  transform={`translate(${x} ${y}) rotate(${k * 30}) translate(-11 -14)`}
                 >
-                  {ch}
-                </text>
+                  <svg width="22" height="28" viewBox="0 0 28 36" overflow="visible">
+                    <ChuTrienDiaChi idx={k} />
+                  </svg>
+                </g>
               );
             })}
           </g>
@@ -140,29 +120,30 @@ export default function ThienBanSvg({
           </g>
         </svg>
 
-        {/* 12 huy hiệu tròn đối xoay mang 12 cung Tử Vi */}
+        {/* 12 ô tròn đối xoay mang 12 con giáp cổ đại Á Đông */}
         <ul className="tb-cc" aria-label={TRANG_CHU.vongThienBan}>
-          {CUNG_THIEN_BAN.map((c, k) => {
+          {THAP_NHI_GIAP.map((g, k) => {
             const rad = (k * 30 * Math.PI) / 180;
             const left = (50 + 41 * Math.sin(rad)).toFixed(3) + "%";
             const top = (50 - 41 * Math.cos(rad)).toFixed(3) + "%";
             const pinned = chonCung === k;
             const active = hienIdx === k;
+            const laNamNay = g.chi === ngay.canChiNam.chi;
             return (
-              <li key={c.ten} style={{ left, top }}>
+              <li key={g.chi} style={{ left, top }}>
                 <button
                   type="button"
-                  className={`tb-nut${active ? " is-active" : ""}`}
+                  className={`tb-nut${active ? " is-active" : ""}${laNamNay ? " is-namnay" : ""}`}
                   aria-pressed={pinned}
-                  aria-label={`Cung ${c.ten}`}
-                  onMouseEnter={() => setHoverCung(k)}
-                  onFocus={() => setHoverCung(k)}
-                  onBlur={() => setHoverCung((cur) => (cur === k ? null : cur))}
+                  aria-label={`Tuổi ${g.chi} (${g.ten})`}
+                  onMouseEnter={() => setHoverIdx(k)}
+                  onFocus={() => setHoverIdx(k)}
+                  onBlur={() => setHoverIdx((cur) => (cur === k ? null : cur))}
                   onClick={() => onChonCung(pinned ? null : k)}
                 >
                   <span className="tb-nut-in">
-                    <i className="tb-nut-han han" lang="zh" aria-hidden="true">{c.han}</i>
-                    <b className="tb-nut-ten">{c.ten}</b>
+                    <LinhThuCoDai idx={k} className="tb-nut-thu" />
+                    <b className="tb-nut-ten">{g.chi}</b>
                   </span>
                 </button>
               </li>
@@ -172,7 +153,9 @@ export default function ThienBanSvg({
 
         {/* Tâm tròn nổi 38% (44% mobile) cross-fade */}
         <div className="tb-tam" aria-live="polite">
-          <span className="tb-tam-chim han" lang="zh" aria-hidden="true">命</span>
+          <span className="tb-tam-chim" aria-hidden="true">
+            <ChuTrienDiaChi idx={hienIdx ?? chiNamIdx} />
+          </span>
 
           <div className={`tb-tam-lop${!muc ? " is-show" : ""}`}>
             <span className="tb-tam-eb">{TRANG_CHU.amLichHomNay}</span>
@@ -183,16 +166,19 @@ export default function ThienBanSvg({
             </span>
           </div>
 
-          <div className={`tb-tam-lop${muc ? " is-show" : ""}`}>
-            {muc ? (
+          <div className={`tb-tam-lop${muc && kqMuc ? " is-show" : ""}`}>
+            {muc && kqMuc ? (
               <>
-                <span className="tb-tam-eb">
-                  Cung <span className="han" lang="zh">{muc.han}</span>
-                </span>
-                <strong className="tb-tam-ten">{muc.ten}</strong>
-                <p className="tb-tam-mo">{muc.moTa}</p>
-                <Link className="tb-tam-link" href={linkMau}>
-                  Xem trên lá số mẫu →
+                <span className="tb-tam-eb">ĐỊA CHI · GIỜ {muc.gio}</span>
+                <strong className="tb-tam-ten">
+                  Tuổi {muc.chi} · {muc.ten}
+                </strong>
+                <p className="tb-tam-mo">
+                  {muc.phuong} · Hành {muc.hanh}
+                  {kqMuc.thaiTue.pham ? ` · Năm ${ngay.am.year}: ${kqMuc.thaiTue.loai}` : ""}
+                </p>
+                <Link className="tb-tam-link" href={`/xem-tuoi?nam=${muc.namChinh}`}>
+                  Xem vận tuổi {muc.chi} →
                 </Link>
               </>
             ) : null}

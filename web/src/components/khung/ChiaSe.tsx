@@ -42,7 +42,7 @@ export default function ChiaSe({ hs }: { hs: HoSo }) {
   return (
     <div className="cs" ref={goc}>
       <button ref={nut} type="button" className="cs-b" aria-haspopup="dialog" aria-expanded={mo} onClick={(e) => { e.stopPropagation(); setBao(""); setMo(!mo); }}>
-        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6.5 9.5l3-3M7 4.5l1.2-1.2a2.6 2.6 0 013.7 3.7L10.7 8.2M9 11.5l-1.2 1.2a2.6 2.6 0 01-3.7-3.7L5.3 7.8" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
+        <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M6.5 9.5l3-3M7 4.5l1.2-1.2a2.6 2.6 0 013.7 3.7L10.7 8.2M9 11.5l-1.2 1.2a2.6 2.6 0 01-3.7-3.7L5.3 7.8" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>
         <span>{C.nut}</span>
       </button>
       {mo ? (

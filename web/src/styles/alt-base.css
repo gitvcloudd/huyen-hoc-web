@@ -125,7 +125,7 @@ p.pb{margin:4px 0 0}
   background:var(--paper);font-size:13.5px;color:var(--ink2);white-space:nowrap;
 }
 .cs-b:hover,.tai-b:hover{color:var(--ink);border-color:var(--gold);background:var(--soft)}
-.cs-b svg,.tai-b svg{width:16px;height:16px}
+.cs-b svg,.tai-b svg{width:16px;height:16px;flex-shrink:0}
 .cs-m{width:min(320px,calc(100vw - 24px))}
 .cs-nhac{margin:2px 2px 8px;font-size:13.5px;line-height:1.5;color:var(--ink)}
 .cs-ten{margin:0 0 6px}
@@ -163,13 +163,16 @@ p.pb{margin:4px 0 0}
   box-shadow:0 2px 6px var(--shadow-2);
 }
 
-.tl{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
-.tl button{
-  min-height:44px;padding:6px 14px;border:1px solid var(--rule);border-radius:999px;
-  background:var(--paper);font-size:13px;font-weight:500;color:var(--ink2);white-space:nowrap;
-  transition:border-color .2s var(--ease-ui),background-color .2s var(--ease-ui);
+.tl{
+  display:inline-flex;flex-wrap:wrap;gap:4px;align-items:center;
+  padding:3px;border-radius:12px;background:var(--c-seg-track);border:1px solid var(--rule);
 }
-.tl button:hover:not(:disabled){border-color:var(--gold);color:var(--ink)}
+.tl button{
+  min-height:44px;padding:0 12px;border:1px solid transparent;border-radius:9px;
+  background:transparent;font-size:13px;font-weight:500;color:var(--ink2);white-space:nowrap;
+  transition:border-color .2s var(--ease-ui),background-color .2s var(--ease-ui),color .2s var(--ease-ui);
+}
+.tl button:hover:not(:disabled){border-color:var(--gold);color:var(--ink);background:var(--paper)}
 .tl button[aria-pressed="true"]{
   background:var(--c-pick-bg);border-color:var(--c-pick-edge);
   color:var(--c-pick-fg);font-weight:700;

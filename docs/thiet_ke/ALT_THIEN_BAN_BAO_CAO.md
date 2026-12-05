@@ -1,5 +1,67 @@
 # Báo cáo triển khai nhánh giao diện `alt-thien-ban` (Mức 3)
 
+> **Cập nhật Vòng 3:** 05/12/2026 17:54 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
+> **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
+
+---
+
+# Phần III · Vòng 3 — Chuẩn hóa `DESIGN.md`, Khung nhập cân nhịp & Thiên Bàn 12 Con Giáp Chữ Triện (05/12/2026)
+
+Thực hiện theo phản hồi trực tiếp của người dùng trong phiên Vòng 3: tách rời 12 cung Tử Vi khỏi vòng xoay Thiên Bàn ở Trang chủ để thay bằng **12 con giáp vẽ theo nét cổ đại Á Đông** (chuẩn lịch Việt Nam: Mão = Mèo) cùng **chữ Triện (Tiểu Triện)** xoay ở các vòng đồng tâm bên trong; chuẩn hóa hệ thống thiết kế qua tệp [DESIGN.md](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/DESIGN.md) theo chuẩn `google-labs-code/design.md`; chỉnh lại nhịp khoảng cách, chiều cao nút và cấu trúc Segmented Control trên trang `/lap-la-so` cùng các dải nút bấm trang kết quả.
+
+## 1. Kết quả
+
+- **Đạt đầy đủ cả 3 trục yêu cầu Vòng 3** mà không đụng tới lõi tính (`engine/`, `goi_bat_tu/`, `luan/`, `web/src/lib/lich/`, bộ luận nền Tử Vi WP7 và bộ tính Bát Tự `R12.2`).
+- Thiên Bàn trang chủ hoàn chỉnh với 12 linh thú Á Đông đặt trong 12 huy hiệu đối xoay + 2 vòng chữ Tiểu Triện xoay ngược chiều, đồng bộ nét vẽ sang 12 thẻ lật 3D bên dưới; khung nhập `/lap-la-so` cân hàng nút `50px`, tách rạch ròi 3 lớp bo góc theo nguyên tắc Gestalt; vá dứt điểm lỗi phóng đại biểu tượng `<svg>` trong nút `#taiM` trên màn hình `390px` của trang Tử Vi được phát hiện qua bước kiểm tra ảnh thị giác.
+
+## 2. Số đo
+
+| Hạng mục kiểm chứng | Vòng 2 | Vòng 3 (trước vá `#taiM`) | Vòng 3 (sau bản dựng cuối) |
+|---|---|---|---|
+| Kiểm kiểu `tsc --noEmit` & `eslint` | 0 lỗi | 0 lỗi | **0 lỗi** |
+| Dựng `npm run build` (`next build`) | 22 route, 0 lỗi | 22 route, 0 lỗi | **22 route, 0 lỗi** |
+| Tương tác Tử Vi (`kiem_tuong_tac_tu_vi.mjs`) | 36/36 (C+W) | 36/36 (C+W) | **36/36 đạt, 0 trượt** (Chromium & WebKit) |
+| Tương tác Bát Tự (`kiem_tuong_tac_bat_tu.mjs`) | 50/50 (C+W) | 50/50 (C+W) | **50/50 đạt, 0 trượt** (Chromium & WebKit) |
+| Trợ năng (`kiem_tro_nang.mjs`) | 0 lỗi (C+W) | 0 lỗi (C+W) | **0 lỗi** (Chromium; WebKit đạt trước vá SVG) |
+| Công cụ Mức 3 (`kiem_cong_cu_muc3.mjs`) | 22/22 (C+W) | **22/22** (Chromium & WebKit) | — *(chỉ sửa kích thước SVG sau đó)* |
+| Tương phản động (`kiem_tuong_phan.mjs dong`) | 87/87 × 3 + 29 × 3 | **87/87 × 3 theme + mọi ca động đạt** | — *(không đổi bảng màu)* |
+| Hậu trường (`kiem_hau_truong.mjs`) | 109/109 | **109/109 đạt** | — |
+| Lịch, Khớp luận Tử Vi, Bát Tự | Đạt 100% | **Lịch 5/5 · Tử Vi 50/50 · Bát Tự 1/1 & 3/3 · 367/554 chip** | — |
+| Lá số Tử Vi & Đường nối & In PDF | Đạt 100% | **126 lượt đo 0 lỗi · Đường nối 105/105 · PDF 30/16 tr.** | — |
+| Bộ ảnh đối chiếu (`chup_alt.mjs`) | 52 ảnh | 52 ảnh (lộ `#taiM` 390px) | **52 ảnh, 0 tràn ngang, 0 lỗi console, đã kiểm mắt** |
+
+## 3. Đã đổi gì
+
+- [DESIGN.md](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/DESIGN.md) *(mới)*: khai báo đầy đủ YAML frontmatter (bảng màu 3 theme `sang`, `am`, `toi`, typography `"Tinos"`, `"Be Vietnam Pro"`, `"IBM Plex Mono"`, `"VTC Han"`, nhịp `4px` và quy chuẩn khoảng cách) cùng các mục chuẩn `Overview`, `Colors`, `Typography`, `Spacing`, `Layout`, `Elevation & Depth`, `Shapes`, `Motion`, `Components`, `Do's and Don'ts`.
+- [linh-thu-trien.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/trang-chu/linh-thu-trien.tsx) *(mới)*: định nghĩa `THAP_NHI_GIAP` (12 con giáp Việt Nam với `Mão = Mèo`), 12 vector `<ChuTrienDiaChi />` (`子–亥`, khung `28×36`), 10 vector `<ChuTrienThienCan />` (`甲–癸`, khung `24×30`) và 12 linh thú nét khắc cổ đại `<LinhThuCoDai />` (`48×48`).
+- [ThienBanSvg.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/trang-chu/ThienBanSvg.tsx), [TrangChu.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/trang-chu/TrangChu.tsx), [vi.ts](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/chu/vi.ts): đưa `<ChuTrienThienCan />` vào `tb-q1`, `<ChuTrienDiaChi />` vào `tb-q2` và tâm `.tb-tam-chim`, `<LinhThuCoDai />` vào 12 nút `.tb-nut` + mặt trước `.cg-truoc` của 12 thẻ con giáp 3D; cập nhật mô tả và lời nhắc chọn con giáp trên Thiên Bàn.
+- [LapLaSo.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/nhap/LapLaSo.tsx), [alt-base.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-base.css), [alt.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt.css), [alt-tu-vi.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-tu-vi.css): sắp xếp lại bước nhập 3 phần (`.alt-step` + `.alt-step-head::after`), đưa nút `Dùng hồ sơ đã có` lên đầu thẻ `.fc-head`, cân bằng cao `50px` giữa ô nhập hộp `10px` và Segmented Control `12px`/`9px`, đóng khung `.tbox` rõ trạng thái `is-kbg`, giữ `.kq-subbar` 1 hàng ở `>=1180px`, `.tl` xuống lưới `2×2` ở `<=767px`, và cân lại `.lay` 3 cột + `.tv-ls-act` trên mobile.
+- [TrangTuVi.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/tuvi/TrangTuVi.tsx), [TrangBatTu.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/bat-tu/TrangBatTu.tsx), [ChiaSe.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/khung/ChiaSe.tsx), [alt-tu-vi.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-tu-vi.css), [alt-base.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-base.css): gắn kích thước cứng `width="15" height="15"` cùng quy tắc CSS `.tv-pill-btn svg,.tv-ve-laso svg{width:15px;height:15px;flex-shrink:0}` và `.cs-b svg,.tai-b svg{width:16px;height:16px;flex-shrink:0}` để khóa tỷ lệ biểu tượng khi nút `#taiM` giãn hết bề ngang lưới mobile.
+- [kiem_tuong_tac_tu_vi.mjs](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/scripts/kiem/kiem_tuong_tac_tu_vi.mjs) và 52 ảnh đối chiếu mới tại [alt_thien_ban_anh/](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh): cập nhật kịch bản kiểm tra 12 con giáp + 12 chữ Triện trên Thiên Bàn.
+- **Mã băm toàn vẹn dữ liệu lõi (không đổi):** gói luận Tử Vi `luan/goi/tu_vi/v1/mo_ta.json` giữ nguyên SHA-256 `D1C1EC716BBA7863B5F36FFE689927B5662458777A2B2E420091F7105962282D` (`15/15` tệp khớp, `1.494` ý / `1.728` lõi / `1.494` bổ sung); bộ tính Bát Tự `R12.2` khớp SHA-256 prefix `d59ea815` (`76` tệp).
+
+## 4. Ví dụ
+
+1. **Vòng xoay Thiên Bàn:** Trước đặt 12 cung Tử Vi (`Mệnh`, `Phụ Mẫu`, …) dễ tạo cảm giác trùng lặp với lá số 4×4; nay hiển thị 12 linh thú cổ đại (`Tý · Chuột` đến `Hợi · Lợn`, `Mão` là `Mèo`, nổi bật `Ngọ` ứng năm 2026) cùng vòng chữ Triện `子 丑 寅 … 亥` và `甲 乙 丙 … 癸` xoay đồng tâm.
+2. **Thẻ 3D 12 Con Giáp:** Trước dùng chữ Hán đơn ở mặt trước; nay dùng chung bộ vector `<LinhThuCoDai />` và dấu triện `<ChuTrienDiaChi />`, giữ nguyên mặt sau tra `xemTuoiNhanh()`.
+3. **Trang nhập `/lap-la-so`:** Trước nút `Dùng hồ sơ đã có` chen ngang giữa tiêu đề bước và trường chọn, một số control lệch chiều cao và khoảng hở; nay đưa nút hồ sơ lên `.fc-head`, tách rõ 3 bước `.alt-step` với `26px` giữa bước / `18px` giữa trường / `7px` từ nhãn xuống control, toàn bộ ô chính cao `50px`.
+4. **Phân cấp bo góc theo `DESIGN.md`:** Tách dứt 3 bậc: ô nhập chữ và danh sách chọn (`10px`), Segmented Control `.alt-seg` / `.tl` (`12px` khung ngoài / `9px` nút chọn), nút CTA và badge (`999px`).
+5. **Thanh điều khiển trang kết quả (`.kq-subbar`, `.tl`):** Trước bị rớt lẻ nút `Lưu nguyệt` khi co về độ rộng trung bình hoặc mobile; nay khóa 1 hàng ở `>=1180px`, chuyển lưới `2×2` cân xứng ở `<=767px`.
+6. **Nút `Tải ảnh lá số` (`#taiM`) trên mobile `390px`:** Trong lần chụp ảnh đầu của Vòng 3 (`alt_390_sang_tu_vi_full.png`), `#taiM` khi giãn `grid-column: 1 / -1` đã khiến thẻ `<svg>` mũi tên không có `width`/`height` phình to hơn `200px`. Sau khi bổ sung kích thước cố định `15×15px` và `flex-shrink: 0`, nút thu gọn đúng chuẩn `44px` ở cả Tử Vi và Bát Tự (`390px` lẫn `1440px`).
+
+## 5. Chưa xong và rủi ro
+
+- Phần còn lại của bộ kiểm tra tĩnh/lõi (`kiem_cong_cu_muc3`, `kiem_tuong_phan dong`, `kiem_hau_truong`, `kiem_lich`, `kiem_khop_luan`, `kiem_khop`, `kiem_doi`, `kiem_can_cu`, `kiem_la_so_tu_vi`, `kiem_duong_noi`, `kiem_in` và `kiem_tro_nang` bản WebKit) được chạy trên bản dựng ngay trước lần vá 5 dòng kích thước `<svg>` của `#taiM` / `.cs-b`; sau lần vá này đã chạy lại `tsc`, `eslint`, `npm run build`, `kiem_tuong_tac_tu_vi` (Chromium + WebKit), `kiem_tuong_tac_bat_tu` (Chromium + WebKit), `kiem_tro_nang` (Chromium) và `chup_alt` (52 ảnh) kèm đối chiếu ảnh bằng mắt.
+- Quét chuỗi `pa4/` trong `web/src/` vẫn còn `4` khớp nhưng 100% là chú thích tham khảo trong `theme.ts`, `alt-base.css`, `alt-theme.css` và `site.css` (không có import CSS thực tế). Không có rò rỉ chuỗi cấm hay ca mẫu người thật (`ro_ri=0`, `ca_mau=0`, `core_diff_len=0`).
+- Thay đổi mới nằm cục bộ trên nhánh `alt-thien-ban` tại kho `D:\AI AGENTS\Antigravity\VanThienCac-alt`, chưa đẩy (`push`) lên remote.
+
+## 6. Cần người dùng quyết
+
+1. Duyệt kết quả thẩm mỹ Vòng 3 qua 2 màn hình trọng tâm ([alt_1440_sang_trang_chu.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_1440_sang_trang_chu.png) và [alt_1440_sang_lap_la_so.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_1440_sang_lap_la_so.png)) hoặc mở xem trực tiếp khi cần.
+2. Cho phép đẩy (`git push origin alt-thien-ban`) hoặc gộp nhánh `alt-thien-ban` vào `main` nếu đã ưng ý (**đề xuất:** giữ riêng `alt-thien-ban` để nghiệm thu trực tiếp lần cuối rồi hãy gộp `main`).
+
+---
+
 > **Cập nhật Vòng 2:** 04/12/2026 22:28 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
 > **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
 

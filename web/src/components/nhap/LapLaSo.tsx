@@ -1,8 +1,8 @@
 "use client";
-/* Trang lập lá số 3 bước (alt-thien-ban):
-   壹 Người xem (môn, tên, giới tính, dùng hồ sơ đã có)
-   貳 Ngày giờ sinh (Ngày → Tháng → Năm, Dương/Âm + tháng nhuận, lưới 6×2 12 canh giờ + giờ:phút, không biết giờ, múi giờ 1947–1975 / nước ngoài)
-   參 Năm xem & mở lá số (năm xem mặc định tự động theo hôm nay để khớp ranh Lập Xuân/Tết, nút CTA, lá số mẫu). */
+/* Trang lập lá số 3 bước (Vòng 3 theo DESIGN.md):
+   壹 Người xem (môn, dùng hồ sơ đã có, họ tên & giới tính thẳng hàng 50px)
+   貳 Ngày giờ sinh (Ngày → Tháng → Năm, Dương/Âm + tháng nhuận, khay 12 canh giờ + giờ:phút, không biết giờ, múi giờ)
+   參 Năm xem & mở lá số (mặc định tự động theo hôm nay khớp ranh Lập Xuân/Tết, nút CTA, lá số mẫu). */
 import { KHUNG, NHAP as C } from "@/chu/vi";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -139,161 +139,192 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
         <span className="fc-goc fc-goc-tr" aria-hidden="true" />
         <span className="fc-goc fc-goc-bl" aria-hidden="true" />
         <span className="fc-goc fc-goc-br" aria-hidden="true" />
-        <div className="fc-t">{C.tieuDeForm}</div>
+
+        <div className="fc-head">
+          <h2 className="fc-t">{C.tieuDeForm}</h2>
+          {ds.length ? (
+            <div className="fc-co">
+              <button type="button" aria-expanded={moDs} onClick={() => setMoDs(!moDs)}>
+                {C.dungHoSo} ({ds.length})
+              </button>
+            </div>
+          ) : null}
+        </div>
+
+        {ds.length && moDs ? (
+          <div className="fc-ds">
+            <ul>
+              {ds.map((x) => (
+                <li key={x.ma}>
+                  <button type="button" onClick={() => router.push(duongDan(x, monMo))}>
+                    <span>{x.ten || ngayHien(x)}</span>
+                    <small>{ngayHien(x, true)} · {x.gt === "nu" ? "nữ" : "nam"}</small>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
 
         {/* Bước 1: Người xem */}
-        <fieldset className="alt-step">
-          <legend className="alt-step-head">
+        <div className="alt-step" role="group" aria-labelledby="buoc-1-head">
+          <div className="alt-step-head" id="buoc-1-head">
             <span className="han alt-step-num" lang="zh" aria-hidden="true">壹</span>
             <b>{C.buoc1}</b>
-          </legend>
-
-          <span className="l" id="monL">{C.xemTruoc}</span>
-          <div className="mon-chon" role="group" aria-labelledby="monL">
-            {MON_CHON.map(([k, t]) => <button key={k} type="button" aria-pressed={mon === k} onClick={() => setMon(k)}>{t}</button>)}
           </div>
 
-          {ds.length ? (
-            <>
-              <div className="fc-co"><button type="button" aria-expanded={moDs} onClick={() => setMoDs(!moDs)}>{C.dungHoSo}</button></div>
-              {moDs ? (
-                <div className="fc-ds"><ul>{ds.map((x) => (
-                  <li key={x.ma}><button type="button" onClick={() => router.push(duongDan(x, monMo))}><span>{x.ten || ngayHien(x)}</span><small>{ngayHien(x, true)} · {x.gt === "nu" ? "nữ" : "nam"}</small></button></li>
-                ))}</ul></div>
-              ) : null}
-            </>
-          ) : null}
-
-          <div className="alt-step-row2">
-            <div>
-              <label className="l" htmlFor="ten">{C.ten}</label>
-              <input type="text" id="ten" placeholder={C.tenVd} autoComplete="off" value={ten} onChange={(e) => setTen(e.target.value)} />
+          <div className="alt-step-body">
+            <div className="fc-field">
+              <span className="l" id="monL">{C.xemTruoc}</span>
+              <div className="mon-chon alt-seg" role="group" aria-labelledby="monL">
+                {MON_CHON.map(([k, t]) => <button key={k} type="button" aria-pressed={mon === k} onClick={() => setMon(k)}>{t}</button>)}
+              </div>
             </div>
-            <div>
-              <span className="l" id="gtL">{C.gioiTinh}</span>
-              <div className="sx" role="group" aria-labelledby="gtL" {...(loi?.o === "gt" ? { "aria-describedby": "loi-nhap" } : {})}>
-                <button type="button" data-o="gt" aria-pressed={gt === "nam"} onClick={() => setGt("nam")}>{C.nam_}</button>
-                <button type="button" aria-pressed={gt === "nu"} onClick={() => setGt("nu")}>{C.nu}</button>
+
+            <div className="alt-step-row2">
+              <div className="fc-field">
+                <label className="l" htmlFor="ten">{C.ten}</label>
+                <input type="text" id="ten" placeholder={C.tenVd} autoComplete="off" value={ten} onChange={(e) => setTen(e.target.value)} />
+              </div>
+              <div className="fc-field">
+                <span className="l" id="gtL">{C.gioiTinh}</span>
+                <div className="sx alt-seg" role="group" aria-labelledby="gtL" {...(loi?.o === "gt" ? { "aria-describedby": "loi-nhap" } : {})}>
+                  <button type="button" data-o="gt" aria-pressed={gt === "nam"} onClick={() => setGt("nam")}>{C.nam_}</button>
+                  <button type="button" aria-pressed={gt === "nu"} onClick={() => setGt("nu")}>{C.nu}</button>
+                </div>
               </div>
             </div>
           </div>
-        </fieldset>
+        </div>
 
         {/* Bước 2: Ngày giờ sinh */}
-        <fieldset className="alt-step">
-          <legend className="alt-step-head">
+        <div className="alt-step" role="group" aria-labelledby="buoc-2-head">
+          <div className="alt-step-head" id="buoc-2-head">
             <span className="han alt-step-num" lang="zh" aria-hidden="true">貳</span>
             <b>{C.buoc2}</b>
-          </legend>
-
-          <div className="row">
-            <span className="l" id="lichL">{C.ngaySinh(lich === "am")}</span>
-            <div className="tg" role="group" aria-labelledby="lichL">
-              <button type="button" aria-pressed={lich === "duong"} onClick={() => setLich("duong")}>{C.duongLich}</button>
-              <button type="button" aria-pressed={lich === "am"} onClick={() => setLich("am")}>{C.amLich}</button>
-            </div>
           </div>
 
-          <div className="g3">
-            <select aria-label={C.ngaySinhO} data-o="d" {...loiO("d")} value={d} onChange={(e) => setD(e.target.value)}>
-              <option value="">{C.ngay}</option>
-              {Array.from({ length: 31 }, (_, k) => <option key={k} value={k + 1}>{C.ngaySo(k + 1)}</option>)}
-            </select>
-            <select aria-label={C.thangSinh} data-o="m" {...loiO("m")} value={m} onChange={(e) => setM(e.target.value)}>
-              <option value="">{C.thang}</option>
-              {Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>{C.thangSo(k + 1)}</option>)}
-            </select>
-            <select aria-label={C.namSinh} data-o="y" {...loiO("y")} value={y} onChange={(e) => setY(e.target.value)}>
-              <option value="">{C.nam}</option>
-              {yrs.map((k) => <option key={k} value={k}>{k}</option>)}
-            </select>
-          </div>
-          {lich === "am" ? <label className="ck"><input type="checkbox" checked={nhuan} onChange={(e) => setNhuan(e.target.checked)} /> {C.thangNhuan}</label> : null}
-
-          <span className="l">{C.gioSinh}</span>
-          <div className="tbox">
-            <div className="alt-canh-grid" role="group" aria-label={C.chonCanhGio}>
-              {CHI.map((tenChi, i) => {
-                const active = !kbg && h !== "" && ci === i;
-                return (
-                  <button
-                    key={tenChi}
-                    type="button"
-                    aria-pressed={active}
-                    onClick={() => { setKbg(false); setH(String(GIO_DAU_CANH[i])); setMi("0"); }}
-                  >
-                    <b>{tenChi}</b>
-                    <small>{GIO[i]}</small>
-                  </button>
-                );
-              })}
-            </div>
-            <div className="g2">
-              <select aria-label={C.gioSinhO} data-o="h" {...loiO("h")} value={h} disabled={kbg} onChange={(e) => setH(e.target.value)}>
-                <option value="">{C.gio}</option>
-                {Array.from({ length: 24 }, (_, k) => <option key={k} value={k}>{C.gioSo(k)}</option>)}
-              </select>
-              <select aria-label={C.phut} value={mi} disabled={kbg} onChange={(e) => setMi(e.target.value)}>
-                {Array.from({ length: 12 }, (_, k) => <option key={k} value={k * 5}>{C.phutSo(k * 5)}</option>)}
-              </select>
-            </div>
-            <p className="gio-r" aria-live="polite">
-              {kbg ? <>{C.lapTheo} <b>giờ {CHI[ci]}</b> ({GIO[ci]})</> : h === "" ? <>{C.chonGio}</> : <>{String(h).padStart(2, "0")}:{String(mi).padStart(2, "0")} {C.thuoc} <b>giờ {CHI[ci]}</b> ({GIO[ci]})</>}
-            </p>
-          </div>
-          <p className="gio-chu">{C.gioTy}</p>
-          <label className="ck"><input type="checkbox" checked={kbg} onChange={(e) => setKbg(e.target.checked)} /> {C.khongBietGio}</label>
-
-          <div className="alt-subfold">
-            <label className="ck"><input type="checkbox" checked={nuocNgoai} onChange={(e) => { setNuocNgoai(e.target.checked); setDoiVe7(null); }} /> {C.nuocNgoai}</label>
-            {nuocNgoai ? (
-              <div className="mg">
-                <label className="l" htmlFor="vung">{C.muiGio}</label>
-                <select id="vung" data-o="vung" {...loiO("vung")} value={vung} onChange={(e) => setVung(e.target.value)}>
-                  <option value="">{C.chonMuiGio}</option>
-                  {dsVung.map((v) => <option key={v} value={v}>{v.replace(/_/g, " ")}</option>)}
+          <div className="alt-step-body">
+            <div className="fc-field">
+              <div className="fc-field-top">
+                <span className="l" id="lichL">{C.ngaySinh(lich === "am")}</span>
+                <div className="tg alt-seg" role="group" aria-labelledby="lichL">
+                  <button type="button" aria-pressed={lich === "duong"} onClick={() => setLich("duong")}>{C.duongLich}</button>
+                  <button type="button" aria-pressed={lich === "am"} onClick={() => setLich("am")}>{C.amLich}</button>
+                </div>
+              </div>
+              <div className="g3">
+                <select aria-label={C.ngaySinhO} data-o="d" {...loiO("d")} value={d} onChange={(e) => setD(e.target.value)}>
+                  <option value="">{C.ngay}</option>
+                  {Array.from({ length: 31 }, (_, k) => <option key={k} value={k + 1}>{C.ngaySo(k + 1)}</option>)}
                 </select>
-                {lnn != null ? <p className="mg-r" aria-live="polite">{C.muiGioLucDo(vung.split("/").pop()?.replace(/_/g, " ") || vung, utc(lnn))}</p> : null}
+                <select aria-label={C.thangSinh} data-o="m" {...loiO("m")} value={m} onChange={(e) => setM(e.target.value)}>
+                  <option value="">{C.thang}</option>
+                  {Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>{C.thangSo(k + 1)}</option>)}
+                </select>
+                <select aria-label={C.namSinh} data-o="y" {...loiO("y")} value={y} onChange={(e) => setY(e.target.value)}>
+                  <option value="">{C.nam}</option>
+                  {yrs.map((k) => <option key={k} value={k}>{k}</option>)}
+                </select>
+              </div>
+              {lich === "am" ? <label className="ck"><input type="checkbox" checked={nhuan} onChange={(e) => setNhuan(e.target.checked)} /> {C.thangNhuan}</label> : null}
+            </div>
+
+            <div className="fc-field">
+              <span className="l">{C.gioSinh}</span>
+              <div className={`tbox${kbg ? " is-kbg" : ""}`}>
+                <div className="alt-canh-grid" role="group" aria-label={C.chonCanhGio}>
+                  {CHI.map((tenChi, i) => {
+                    const active = !kbg && h !== "" && ci === i;
+                    return (
+                      <button
+                        key={tenChi}
+                        type="button"
+                        aria-pressed={active}
+                        onClick={() => { setKbg(false); setH(String(GIO_DAU_CANH[i])); setMi("0"); }}
+                      >
+                        <b>{tenChi}</b>
+                        <small>{GIO[i]}</small>
+                      </button>
+                    );
+                  })}
+                </div>
+                <div className="g2">
+                  <select aria-label={C.gioSinhO} data-o="h" {...loiO("h")} value={h} disabled={kbg} onChange={(e) => setH(e.target.value)}>
+                    <option value="">{C.gio}</option>
+                    {Array.from({ length: 24 }, (_, k) => <option key={k} value={k}>{C.gioSo(k)}</option>)}
+                  </select>
+                  <select aria-label={C.phut} value={mi} disabled={kbg} onChange={(e) => setMi(e.target.value)}>
+                    {Array.from({ length: 12 }, (_, k) => <option key={k} value={k * 5}>{C.phutSo(k * 5)}</option>)}
+                  </select>
+                </div>
+                <p className="gio-r" aria-live="polite">
+                  {kbg ? <>{C.lapTheo} <b>giờ {CHI[ci]}</b> ({GIO[ci]})</> : h === "" ? <>{C.chonGio}</> : <>{String(h).padStart(2, "0")}:{String(mi).padStart(2, "0")} {C.thuoc} <b>giờ {CHI[ci]}</b> ({GIO[ci]})</>}
+                </p>
+              </div>
+              <p className="gio-chu">{C.gioTy}</p>
+              <label className="ck"><input type="checkbox" checked={kbg} onChange={(e) => setKbg(e.target.checked)} /> {C.khongBietGio}</label>
+            </div>
+
+            <div className="alt-subfold">
+              <label className="ck"><input type="checkbox" checked={nuocNgoai} onChange={(e) => { setNuocNgoai(e.target.checked); setDoiVe7(null); }} /> {C.nuocNgoai}</label>
+              {nuocNgoai ? (
+                <div className="mg fc-field">
+                  <label className="l" htmlFor="vung">{C.muiGio}</label>
+                  <select id="vung" data-o="vung" {...loiO("vung")} value={vung} onChange={(e) => setVung(e.target.value)}>
+                    <option value="">{C.chonMuiGio}</option>
+                    {dsVung.map((v) => <option key={v} value={v}>{v.replace(/_/g, " ")}</option>)}
+                  </select>
+                  {lnn != null ? <p className="mg-r" aria-live="polite">{C.muiGioLucDo(vung.split("/").pop()?.replace(/_/g, " ") || vung, utc(lnn))}</p> : null}
+                </div>
+              ) : null}
+              <div className="fc-field">
+                <label className="l" htmlFor="noi">{C.noiSinh}</label>
+                <input type="text" id="noi" placeholder={C.noiSinhVd} autoComplete="off" value={noi} onChange={(e) => setNoi(e.target.value)} />
+              </div>
+            </div>
+
+            {hoiMien ? (
+              <div className="mg fc-field">
+                <span className="l" id="mienL">{C.hoiMien}</span>
+                <div className="sx alt-seg" role="group" aria-labelledby="mienL" {...(loi?.o === "mien" ? { "aria-describedby": "loi-nhap" } : {})}>
+                  <button type="button" data-o="mien" aria-pressed={mien === "bac"} onClick={() => setMien("bac")}>{C.mienBac}</button>
+                  <button type="button" aria-pressed={mien === "nam"} onClick={() => setMien("nam")}>{C.mienNam}</button>
+                </div>
+                <p className="mg-r">{C.mienGhiChu}</p>
               </div>
             ) : null}
-            <label className="l" htmlFor="noi">{C.noiSinh}</label>
-            <input type="text" id="noi" placeholder={C.noiSinhVd} autoComplete="off" value={noi} onChange={(e) => setNoi(e.target.value)} />
+            {lvn && lvn.lech !== 7 && h !== "" && !kbg ? (
+              <p className="mg-canh" role="status">
+                {C.canhGio(lvn.ghiChu, utc(lvn.lech))} {lich === "duong" ? <>{C.doiGioHoi} <button type="button" onClick={doiGio}>{C.doiGioNut}</button></> : C.doiGioAm} {C.khongDoi}
+              </p>
+            ) : null}
+            {doiVe7 ? <p className="mg-canh" role="status">{C.daDoi(`${doiVe7.h.padStart(2, "0")}:${doiVe7.mi.padStart(2, "0")}`, `${doiVe7.d}/${doiVe7.m}/${doiVe7.y}`)} <button type="button" onClick={() => { setY(doiVe7.y); setM(doiVe7.m); setD(doiVe7.d); setH(doiVe7.h); setMi(doiVe7.mi); setDoiVe7(null); }}>{C.hoanLai}</button></p> : null}
           </div>
-
-          {hoiMien ? (
-            <div className="mg">
-              <span className="l" id="mienL">{C.hoiMien}</span>
-              <div className="sx" role="group" aria-labelledby="mienL" {...(loi?.o === "mien" ? { "aria-describedby": "loi-nhap" } : {})}>
-                <button type="button" data-o="mien" aria-pressed={mien === "bac"} onClick={() => setMien("bac")}>{C.mienBac}</button>
-                <button type="button" aria-pressed={mien === "nam"} onClick={() => setMien("nam")}>{C.mienNam}</button>
-              </div>
-              <p className="mg-r">{C.mienGhiChu}</p>
-            </div>
-          ) : null}
-          {lvn && lvn.lech !== 7 && h !== "" && !kbg ? (
-            <p className="mg-canh" role="status">
-              {C.canhGio(lvn.ghiChu, utc(lvn.lech))} {lich === "duong" ? <>{C.doiGioHoi} <button type="button" onClick={doiGio}>{C.doiGioNut}</button></> : C.doiGioAm} {C.khongDoi}
-            </p>
-          ) : null}
-          {doiVe7 ? <p className="mg-canh" role="status">{C.daDoi(`${doiVe7.h.padStart(2, "0")}:${doiVe7.mi.padStart(2, "0")}`, `${doiVe7.d}/${doiVe7.m}/${doiVe7.y}`)} <button type="button" onClick={() => { setY(doiVe7.y); setM(doiVe7.m); setD(doiVe7.d); setH(doiVe7.h); setMi(doiVe7.mi); setDoiVe7(null); }}>{C.hoanLai}</button></p> : null}
-        </fieldset>
+        </div>
 
         {/* Bước 3: Năm xem & mở lá số */}
-        <fieldset className="alt-step">
-          <legend className="alt-step-head">
+        <div className="alt-step" role="group" aria-labelledby="buoc-3-head">
+          <div className="alt-step-head" id="buoc-3-head">
             <span className="han alt-step-num" lang="zh" aria-hidden="true">參</span>
             <b>{C.buoc3}</b>
-          </legend>
-          <label className="l" htmlFor="nxChon">{C.namXemHan}</label>
-          <select id="nxChon" value={nxChon} onChange={(e) => setNxChon(e.target.value)}>
-            <option value="">{C.namXemTuDong}</option>
-            {yrsXem.map((k) => <option key={k} value={k}>{C.namXemSo(k)}</option>)}
-          </select>
-        </fieldset>
+          </div>
+          <div className="alt-step-body">
+            <div className="fc-field">
+              <label className="l" htmlFor="nxChon">{C.namXemHan}</label>
+              <select id="nxChon" value={nxChon} onChange={(e) => setNxChon(e.target.value)}>
+                <option value="">{C.namXemTuDong}</option>
+                {yrsXem.map((k) => <option key={k} value={k}>{C.namXemSo(k)}</option>)}
+              </select>
+            </div>
+          </div>
+        </div>
 
-        <button className="go alt-cta-shimmer" type="submit">{maSua ? C.lapLai : C.lap}</button>
-        <p className="err" id="loi-nhap" role="alert" hidden={!loi}>{loi?.t}</p>
-        <p className="fc-mau">{C.muonXem} <Link href={duongDan(mau, monMo)}>{C.xemMau}</Link> ({ngayHien(mau)}, {mau.gio}, {mau.gt === "nu" ? "nữ" : "nam"}; {C.khongPhai}).</p>
+        <div className="fc-foot">
+          <button className="go alt-cta-shimmer" type="submit">{maSua ? C.lapLai : C.lap}</button>
+          <p className="err" id="loi-nhap" role="alert" hidden={!loi}>{loi?.t}</p>
+          <p className="fc-mau">{C.muonXem} <Link href={duongDan(mau, monMo)}>{C.xemMau}</Link> ({ngayHien(mau)}, {mau.gio}, {mau.gt === "nu" ? "nữ" : "nam"}; {C.khongPhai}).</p>
+        </div>
       </form>
     </section>
   );
