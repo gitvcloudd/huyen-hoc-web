@@ -11,16 +11,16 @@ Cần bốn thông tin: ngày sinh, giờ sinh (giờ đồng hồ nơi sinh), g
 - **Sinh ở nước ngoài:** hỏi thành phố, rồi nhập `--tz` theo giờ chuẩn nơi đó tại thời điểm sinh, kể cả giờ mùa hè nếu có.
 - **Sinh ở Nam bán cầu** (Úc, New Zealand, Nam Mỹ, Nam Phi...): một số sách (Bát tự trân bảo) khuyên đảo nguyệt lệnh vì mùa ngược, ví dụ tháng Mão thành Dậu. Script không tự đổi. Báo người xem điểm này trong bảng dữ kiện đầu bài, luận theo lá số script in, và nói rõ phần điều hậu (nóng lạnh) có thể đọc ngược.
 - **Không nhớ giờ sinh:** xem mục 4.
-- **Chỉ có Tứ Trụ, không có ngày sinh:** chạy `--tim-ngay "Bính Tý, Canh Dần, Đinh Dậu, Đinh Mùi"`; script liệt kê các ngày dương lịch và khung giờ cho ra đúng bốn trụ đó trong 1900 đến 2100. Hỏi người xem chọn ngày đúng rồi chạy như bình thường. Nếu không có ngày nào, Tứ Trụ người xem đưa bị sai (can tháng hoặc can giờ không khớp), hãy báo lại.
-- **Năm xem:** mặc định là năm hiện tại. Lưu Niên tính 5 năm từ năm xem (`--so-nam 5`).
+- **Chỉ có Tứ Trụ, không có ngày sinh:** chạy `--tim-ngay "Giáp Tuất, Nhâm Thân, Canh Ngọ, Canh Thìn"`; script liệt kê các ngày dương lịch và khung giờ cho ra đúng bốn trụ đó trong 1900 đến 2100. Hỏi người xem chọn ngày đúng rồi chạy như bình thường. Nếu không có ngày nào, Tứ Trụ người xem đưa bị sai (can tháng hoặc can giờ không khớp), hãy báo lại.
+- **Năm xem:** mặc định là năm hiện tại. Lưu Niên mặc định tính 5 năm từ năm xem (`--so-nam 5`; nhận giá trị từ `1` đến `20`).
 
 ## 2. Chạy script
 
 ```
-python3 scripts/bazi_calc.py --ngay 1996-03-01 --gio 14:45 --gioi nu --nam-xem 2026
-python3 scripts/bazi_calc.py --ngay 1996-01-12 --gio 14:45 --gioi nu --am-lich --nam-xem 2026
+python3 scripts/bazi_calc.py --ngay 1994-08-12 --gio 07:20 --gioi nu --nam-xem 2026
+python3 scripts/bazi_calc.py --ngay 1994-07-06 --gio 07:20 --gioi nu --am-lich --nam-xem 2026
 python3 scripts/bazi_calc.py --tu-kiem
-python3 scripts/bazi_calc.py --ngay 1996-03-01 --gio 14:45 --gioi nu --nam-xem 2026 --json --luu phieu.json
+python3 scripts/bazi_calc.py --ngay 1994-08-12 --gio 07:20 --gioi nu --nam-xem 2026 --json --luu phieu.json
 ```
 
 Trên Gemini Web, thay `scripts/` bằng `r12/scripts/` sau khi chạy đoạn chuẩn bị ở `SKILL.md` mục 3. Luôn lưu thêm bản JSON (`--json --luu phieu.json`): `kiem_bai.py` cần tệp này để đối chiếu năm, tuổi và Can Chi trong bài.

@@ -3,7 +3,7 @@
 ## 1. Cách viết một chương
 
 1. Lấy các kết luận của chương trong Phiếu luận, kết luận mức Riêng trước. Đoạn đầu chương mở bằng nét chân dung riêng liên quan nhất tới chương, không mở bằng nhận xét chung như "bạn là người có ý chí".
-2. Mỗi kết luận quan trọng thành một đoạn, hoặc hai kết luận gần nhau gom thành một đoạn. Đoạn được dựng quanh **cảnh** của kết luận: điều gì xảy ra, ở đâu, với ai, vì sao nó lặp lại ở người này. Lý do viết bằng lời đời thường.
+2. Mỗi kết luận quan trọng thành một đoạn, hoặc hai kết luận gần nhau gom thành một đoạn. Đoạn được dựng quanh **cảnh** của kết luận: điều gì xảy ra, ở đâu, với ai, vì sao nó lặp lại ở người này. Lý do viết bằng lời đời thường. Ở Chương 1 đến Chương 9, cuối mỗi đoạn viết từ kết luận trong Phiếu luận ghi thẻ ẩn `<!-- K1.2 -->` hoặc `<!-- K1.2 K1.4 -->`; đoạn chuyển ý hoặc câu miễn trừ không viết từ kết luận nào thì không gắn thẻ.
 3. Đổi cách dựng đoạn. Có đoạn đi từ cảnh tới kết luận, có đoạn đi từ kết luận tới cảnh, có đoạn so hai giai đoạn tuổi. Không lặp một khuôn cho mọi đoạn (nêu nét tính cách, "tuy nhiên, mặt trái là...", "hệ quả là...", rồi lời khuyên). Không phải đoạn nào cũng cần mặt trái, và không phải đoạn nào cũng cần lời khuyên: lời khuyên chỉ viết khi Phiếu luận ghi một việc làm cụ thể cho đúng cơ chế đó, và tối đa khoảng một phần ba số đoạn kết bằng lời khuyên.
 4. Mỗi câu thêm một thông tin mới. Không diễn một ý thành nhiều câu đồng nghĩa. Chiều sâu đến từ cảnh và điều kiện cụ thể, không đến từ độ dài.
 5. Trước khi viết một ý, xem Sổ ý: ý đó có chương chủ ở chương khác thì không viết lại. Cơ chế mạnh nhất của lá số dễ bị kể lại ở mọi chương; chỉ chương chủ được kể nó.
@@ -16,8 +16,8 @@ Bài luận viết thành một tệp Markdown đúng định dạng dưới đ�
 
 ```
 # LUẬN BÁT TỰ TỔNG QUAN
-Nữ mệnh sinh 14 giờ 45 ngày 01/03/1996, nơi sinh Tiền Giang
-Bính Tý · Canh Dần · Đinh Dậu · Đinh Mùi
+Nữ mệnh sinh 07 giờ 20 ngày 12/08/1994, nơi sinh Đà Nẵng
+Giáp Tuất · Nhâm Thân · Canh Ngọ · Canh Thìn
 
 ## Dữ kiện đã khóa
 | Hạng mục | Dữ kiện |

@@ -119,10 +119,10 @@ Phép khởi vận trong *Thiên Lý Mệnh Cảo* và tập 01 mô tả quy ư�
 - Không ấn định “hai năm trước và sau chuyển vận đều xấu” thành quy tắc chung.
 - Muốn luận ứng kỳ theo tuổi và năm cụ thể, cần **lịch Đại Vận có cơ sở**, lưu niên, phương pháp tính tuổi/khởi vận và múi giờ đối với mốc sinh.
 
-**Hai ví dụ quy đổi khởi vận để tự kiểm phép tính:**
+**Hai ví dụ quy đổi khởi vận để tự kiểm phép tính (lá số giả):**
 
-1. `30/05/1998 11:30`, năm Mậu Dần, **Dương Nam đi thuận**. Tiết kế tiếp Mang Chủng `06/06/1998 04:13`, chênh `6 ngày 16 giờ 43 phút = 6.6965278 ngày`. Chia 3 được `2.2321759 năm`, quy đổi xấp xỉ `2 năm 2 tháng 24 ngày` nếu lấy 1 tháng quy đổi = 30 ngày. Không được viết thành khoảng 2 năm 2 tháng chỉ vì bỏ phần giờ.
-2. Cùng thời điểm sinh nhưng **Dương Nữ đi nghịch**, đếm về Lập Hạ `06/05/1998 00:03`, chênh `24 ngày 11 giờ 27 phút = 24.4770833 ngày`. Chia 3 được `8.1590278 năm`, xấp xỉ `8 năm 1 tháng 27 ngày`.
+1. `18/05/1992 09:30`, năm Nhâm Thân, **Dương Nam đi thuận**. Tiết kế tiếp Mang Chủng `05/06/1992 17:22`, chênh `18 ngày 7 giờ 52 phút = 18.3278 ngày`. Chia 3 được `6.1093 năm`, quy đổi `6 năm 1 tháng 9 ngày` nếu lấy 1 tháng quy đổi = 30 ngày. Không được viết thành khoảng 6 năm 1 tháng chỉ vì bỏ phần giờ.
+2. Cùng thời điểm sinh nhưng **Dương Nữ đi nghịch**, đếm về Lập Hạ `05/05/1992 13:08`, chênh `12 ngày 20 giờ 22 phút = 12.8486 ngày`. Chia 3 được `4.2829 năm`, quy đổi `4 năm 3 tháng 12 ngày`.
 
 Khi nguồn/hệ khác dùng quy tắc làm tròn khác, ghi rõ quy ước. Không âm thầm đổi 23–24 ngày thành một mốc đẹp hơn để khớp hồ sơ.
 

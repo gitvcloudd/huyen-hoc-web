@@ -57,7 +57,7 @@ console.log("== Máy tính 1440");
   // Xem căn cứ
   await p.locator('[data-che="cancu"]').click(); await cho(p);
   ok(await p.locator(".bt-vb p").first().innerText() === docBai, "Xem căn cứ giữ nguyên văn đoạn đầu chương");
-  ok(await p.locator(".bt-le .bt-k").count() === 3, "Xem căn cứ: ô căn cứ cuối chương liệt kê ba kết luận K1.x");
+  ok(await p.locator(".bt-le .bt-k").count() === 6, "Xem căn cứ: ô căn cứ cuối chương liệt kê sáu kết luận K1.x");
   const chip = p.locator(".bt-le .bt-chip-c", { hasText: "C3" }).first();
   await chip.hover(); await cho(p); s = await tt(p);
   ok(s.sang.length > 0 && await p.locator("#ban.is-sang").count() === 1, "rê chip C3: chữ căn cứ sáng, phần còn lại mờ", s.sang);

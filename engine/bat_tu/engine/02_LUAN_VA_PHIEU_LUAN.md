@@ -50,14 +50,15 @@ Chân dung riêng là xương sống của bài: Tóm tắt tổng quan dựng t
 
 Mỗi chương phải có ít nhất một nửa số kết luận ở mức Riêng, và chương mở bằng kết luận Riêng. Kết luận Nhóm chỉ làm nền, nói trong một hai câu. Một chương mà sàng xong chỉ còn ít kết luận thì viết ngắn, không bù bằng kết luận đại trà.
 
-Mỗi kết luận giữ lại ghi sáu phần:
+Mỗi kết luận giữ lại ghi bảy phần:
 
 1. **Lời đời thường:** câu kết luận như sẽ xuất hiện trong bài.
-2. **Căn cứ:** cơ chế, chữ, trụ, hệ lý pháp.
-3. **Mức và độ chắc:** Riêng hay Nhóm; nói thẳng (nhiều căn cứ độc lập cùng hướng), nói kèm điều kiện, hoặc xu hướng (một căn cứ).
-4. **Cảnh:** một tình huống cụ thể trong đời sống mà người đọc tự nhận ra được (ở chỗ làm, trong nhà, với tiền, với người yêu). Mỗi cảnh chỉ dùng một lần trong cả Phiếu luận; hai kết luận không dùng chung một cảnh.
-5. **Điều kiện và hệ quả:** khi nào nó rõ lên, khi nào dịu đi, nó dẫn tới đâu. Chỉ ghi lời khuyên khi có một việc làm cụ thể gắn với đúng cơ chế này; nếu lời khuyên áp được cho bất kỳ ai thì không ghi.
-6. **Mốc thời gian:** nếu kết luận đổi theo Đại Vận hoặc năm, ghi mốc.
+2. **Căn cứ (chuẩn chip):** cơ chế, mã thẻ, chữ + trụ (`Canh ngày`, `Nhâm tháng`), quan hệ khớp nguyên văn Phiếu lá số (`Giáp xung Canh`), hoặc vận kèm thời gian (`Mậu Thìn (đại vận 2026–2036)`).
+3. **Lý giải (`lý:`):** một hai câu giải thích bằng lời dễ hiểu vì sao cấu trúc lá số dẫn tới kết luận đó, không chỉ dán mã cơ chế.
+4. **Mức và độ chắc:** Riêng hay Nhóm; chỉ dùng đúng một trong ba chuỗi viết thường: `nói thẳng` (nhiều căn cứ độc lập cùng hướng), `nói kèm điều kiện`, hoặc `xu hướng` (một căn cứ).
+5. **Cảnh:** một tình huống cụ thể trong đời sống mà người đọc tự nhận ra được (ở chỗ làm, trong nhà, với tiền, với người yêu). Mỗi cảnh chỉ dùng một lần trong cả Phiếu luận; hai kết luận không dùng chung một cảnh.
+6. **Điều kiện và hệ quả:** khi nào nó rõ lên, khi nào dịu đi, nó dẫn tới đâu. Chỉ ghi lời khuyên khi có một việc làm cụ thể gắn với đúng cơ chế này; nếu lời khuyên áp được cho bất kỳ ai thì không ghi.
+7. **Mốc thời gian:** nếu kết luận đổi theo Đại Vận hoặc năm, ghi mốc.
 
 Số lượng thường gặp sau khi sàng: Chương 1 đến Chương 6 mỗi chương khoảng 6 đến 12 kết luận; Chương 7, 8, 9 mỗi chương khoảng 3 đến 6. Đây không phải chỉ tiêu. Câu hỏi đời thường nào lá số không đủ căn cứ thì ghi "không đủ căn cứ" để bài nói ngắn và thẳng điều đó.
 
@@ -83,14 +84,19 @@ Ghi vào tệp `phieu_luan.md` đúng định dạng dưới đây. Mỗi kết 
 NC | nhật chủ: <can ngày và cách năng lượng của can này vận hành> | thân: <vượng hay nhược, vì sao> | dòng khí: <hành vượng nhất chảy về đâu> | đầu ra: <chữ nhận và xả khí vượng, ở trụ nào, tĩnh hay động> | vướng: <đầu ra bị xung, hại, hợp, chặn ra sao, hoặc không> | hỉ kỵ: ... | điều hậu: ...
 NEN | cách: <mã loại cách trong bảng vận, ví dụ LK-6> | lấy theo: <thấu hay bản khí; nếu hai cách lấy khác nhau, vì sao chọn cách này> | dụng: <hành> | hỉ: <hành, ...> | kỵ: <hành, ...> | so máy: <đồng ý ứng viên của phieu_may, hoặc khác vì ...>
 KN | <chép nguyên dòng KN do phieu_may.py bước 2 in ra>
+DG | câu: <một câu định giọng riêng tóm người này bằng lời đời thường, 10 đến 35 từ>
 Cách cục ...; nút thắt lớn nhất ...
+## Bộ máy lá số
+BM_NEN | lời: <1–2 câu đời thường tóm nền, thế lực và dòng khí> | căn cứ: Canh ngày; Thân tháng; Nhâm tháng
+BM_CAN | lời: <1–2 câu về nút thắt thiên can, hoặc nói rõ thiên can thông suốt> | căn cứ: Giáp xung Canh
+BM_CHI | lời: <1–2 câu về trục địa chi> | căn cứ: Tuất xung Thìn; Tuất Ngọ bán hợp Hỏa
 ## Cơ chế
 C1 | kỹ thuật: ... | đời thường: ... | chương chủ: 4 | biểu hiện riêng: Ch.2 ...
 ## Chân dung riêng
 P1 | <nét riêng, viết thành câu đầy đủ> | không phải: <nét trái ngược mà người này không có> | từ: NC, C1
 ## Chương 1
-K1.1 | Riêng | lời: <câu kết luận như sẽ viết trong bài> | căn cứ: C1; Tý phá Dậu; TT-03 | cảnh: <một tình huống cụ thể, ít nhất 12 từ> | điều kiện: <khi nào rõ, khi nào dịu, dẫn tới đâu> | việc nên làm: <việc cụ thể hoặc -> | mốc: <năm hoặc đại vận, hoặc -> | độ chắc: nói thẳng
-K1.2 | Nhóm | lời: ... | căn cứ: ... | cảnh: ... | điều kiện: ... | việc nên làm: - | mốc: - | độ chắc: xu hướng
+K1.1 | Riêng | lời: <câu kết luận như sẽ viết trong bài> | căn cứ: C1 (TT-03); Tý phá Dậu; Giáp năm | lý: <1–2 câu giải thích bằng lời đời thường vì sao lá số dẫn tới kết luận này> | cảnh: <một tình huống cụ thể, ít nhất 12 từ> | điều kiện: <khi nào rõ, khi nào dịu, dẫn tới đâu> | việc nên làm: <việc cụ thể hoặc -> | mốc: <năm hoặc đại vận, hoặc -> | độ chắc: nói thẳng
+K1.2 | Nhóm | lời: ... | căn cứ: Canh ngày (TH-01) | lý: ... | cảnh: ... | điều kiện: ... | việc nên làm: - | mốc: - | độ chắc: xu hướng
 Không đủ căn cứ: <câu hỏi đời thường lá số không trả lời được>
 ## Chương 2
 ...
@@ -116,9 +122,10 @@ N2027 | ...
 
 Quy định mà script kiểm:
 
-- Có dòng `NC` đủ các trường. 3 đến 6 cơ chế, mỗi cơ chế có chương chủ. 5 đến 7 nét chân dung, mỗi nét có trường "không phải:" và trỏ tới ít nhất hai căn cứ (cơ chế hoặc `NC`); ít nhất hai nét trỏ tới `NC`.
+- Có dòng `NC` đủ các trường, dòng `DG` (câu định giọng riêng 10 đến 35 từ) và khối `## Bộ máy lá số` đủ ba dòng `BM_NEN`, `BM_CAN`, `BM_CHI`. 3 đến 6 cơ chế, mỗi cơ chế có chương chủ. 5 đến 7 nét chân dung, mỗi nét có trường "không phải:" và trỏ tới ít nhất hai căn cứ (cơ chế hoặc `NC`); ít nhất hai nét trỏ tới `NC`.
 - Số kết luận tối thiểu: Chương 1 đến 5 mỗi chương 6, Chương 6 là 5, Chương 7 đến 9 mỗi chương 3, trừ khi có dòng "Không đủ căn cứ" cho câu hỏi còn thiếu. Ít nhất một nửa ở mức Riêng; kết luận đầu chương ở mức Riêng.
-- Căn cứ phải trỏ tới cơ chế có thật hoặc chữ có thật. Mọi quan hệ viết dạng "Tý phá Dậu", "Dần xung Thân" phải có trong Phiếu lá số; quan hệ tự nghĩ ra sẽ bị bắt.
+- Mỗi kết luận `K` phải có trường `lý:` giải thích bằng lời đời thường (ít nhất 8 từ), trường `độ chắc:` thuộc đúng một trong ba chuỗi `nói thẳng`, `nói kèm điều kiện`, `xu hướng`.
+- **Chuẩn chip `căn cứ:` (mục tiêu ≥ 85% tra được trên bàn tứ trụ):** các chip ngăn bởi `;`, viết dưới dạng `C<số>` / `NC` (có thể ghi mã thẻ trong ngoặc đơn như `C1 (TT-03)`), hoặc `chữ + trụ` (`Canh ngày`, `Thân tháng`, `Đinh trong Ngọ ngày`), hoặc quan hệ khớp nguyên văn `quan_he_nguyen_cuc` trong `phieu.json`, hoặc `can chi + (đại vận|lưu niên) + năm` (ví dụ `Mậu Thìn (đại vận 2026–2036)`, `Bính Ngọ (lưu niên 2026)`). Mọi quan hệ viết dạng "Tý phá Dậu", "Dần xung Thân" phải có trong Phiếu lá số; quan hệ tự nghĩ ra sẽ bị bắt.
 - Mỗi cảnh dùng một lần. Cụm đại trà như "ý chí vững vàng", "tư duy thực tế", "coi trọng gia đình", "cân bằng công việc", "khám định kỳ" không được nằm trong lời kết luận hay nét chân dung.
 - Chương 3 có dòng `D3` mô tả công việc theo sáu chiều và hình thức làm việc. Trục tạo giá trị phải là nhóm Thập Thần thật sự có lực trong lá số; nếu Thực Thương là trục thì nói tay nghề, sản phẩm tự làm ra, phong cách riêng, không ép thành công việc văn phòng.
 - Chương 7 có dòng `H7` ghi hướng chính, danh sách hệ và thiên lệch toàn cục làm căn cứ.

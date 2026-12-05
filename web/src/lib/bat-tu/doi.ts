@@ -15,12 +15,21 @@ export type ChanDung = { ma: string; net: string; khongPhai: string; tu: string 
 export type CuaSo = { tu: string; den: string; y: string };
 export type NamVan = { nam: number; chuDe: string; cuaSo: CuaSo[]; viecNenLam: string };
 export type ChuongPL = { so: number; k: KetLuan[]; khongDu: string[]; d3?: Truong; t5?: Truong; h7?: Truong };
+export type MucBoMay = { loi: string; canCu: string };
+export type BoMayLaSo = { nen?: MucBoMay; can?: MucBoMay; chi?: MucBoMay };
 export type PhieuLuan = {
-  nc?: Truong; nen?: Truong; kn?: Truong; dv?: string;
+  nc?: Truong; nen?: Truong; kn?: Truong; dv?: string; dinhGiong?: string; boMay?: BoMayLaSo;
   coChe: CoChe[]; chanDung: ChanDung[]; soY: string[]; chuong: ChuongPL[]; nam: NamVan[];
   /** trường giao diện cần mà phiếu chưa có (để báo "Cần dự án Bát Tự làm") */
   thieu: string[];
 };
+
+const DO_CHAC_MAP: Record<string, string> = {
+  "nói thẳng": "Rõ nét",
+  "nói kèm điều kiện": "Tùy điều kiện",
+  "xu hướng": "Xu hướng",
+};
+export const doChacHienThi = (s?: string) => (s ? DO_CHAC_MAP[s.trim().toLowerCase()] || s : "");
 
 /** Tách các ô "trường: giá trị" (giống fields() của kiem_phieu.py: tên trường 1–20 ký tự, viết thường). */
 export function truong(parts: string[]): Truong {
@@ -40,13 +49,23 @@ function theoMuc(txt: string) {
   return sec;
 }
 
-export function doiPhieuLuan(txt: string): PhieuLuan {
+export function doiPhieuLuan(txt: string, bai?: BaiLuan): PhieuLuan {
   const sec = theoMuc(txt);
   const lay = (ten: string) => Object.entries(sec).find(([k]) => k.toLowerCase().startsWith(ten.toLowerCase()))?.[1];
   const dongMa = (ds: string[] | undefined, ma: string) => (ds || []).find((l) => new RegExp(`^${ma}\\s*\\|`).test(l));
   const nen = lay("Nền") || [];
   const tr = (l?: string) => (l ? truong(tach(l).slice(1)) : undefined);
-  const out: PhieuLuan = { nc: tr(dongMa(nen, "NC")), nen: tr(dongMa(nen, "NEN")), kn: tr(dongMa(nen, "KN")), coChe: [], chanDung: [], soY: lay("Sổ ý") || [], chuong: [], nam: [], thieu: [] };
+  const bmLines = lay("Bộ máy lá số") || lay("Bộ máy");
+  const bmMuc = (ma: string): MucBoMay | undefined => {
+    const f = tr(dongMa(bmLines, ma));
+    return f ? { loi: f["lời"] || "", canCu: f["căn cứ"] || "" } : undefined;
+  };
+  const boMay: BoMayLaSo | undefined = bmLines ? { nen: bmMuc("BM_NEN"), can: bmMuc("BM_CAN"), chi: bmMuc("BM_CHI") } : undefined;
+  const out: PhieuLuan = {
+    nc: tr(dongMa(nen, "NC")), nen: tr(dongMa(nen, "NEN")), kn: tr(dongMa(nen, "KN")),
+    dinhGiong: tr(dongMa(nen, "DG"))?.["câu"], boMay,
+    coChe: [], chanDung: [], soY: lay("Sổ ý") || [], chuong: [], nam: [], thieu: [],
+  };
   for (const l of lay("Cơ chế") || []) {
     const m = l.match(/^(C\d+)\s*\|/); if (!m) continue;
     const f = truong(tach(l).slice(1));
@@ -86,17 +105,20 @@ export function doiPhieuLuan(txt: string): PhieuLuan {
     }
     out.nam.push({ nam: +m[1], chuDe: f["chủ đề"] || "", cuaSo, viecNenLam: f["việc nên làm"] || "" });
   }
-  // Những gì giao diện cần mà R12.2 chưa ghi
+  // Kiểm tra các trường R12.3 giao diện cần (giữ ghi nhận phần còn thiếu trên phiếu R12.0 cũ)
   const tatCaK = out.chuong.flatMap((c) => c.k);
   if (!tatCaK.some((k) => k.ly)) out.thieu.push('Kết luận chưa có trường lý giải "ly:" (giao diện dùng trường "căn cứ").');
-  out.thieu.push("Phiếu chưa ghi đoạn nào của bài viết từ kết luận nào (giao diện để ô căn cứ ở cuối mỗi chương).");
-  if (!txt.match(/^##\s+Bộ máy/m)) out.thieu.push('Chưa có khối "Bộ máy lá số" (Nền, Nút thắt thiên can, Trục địa chi); giao diện dùng dòng NỀN và các dòng C.');
+  const coMaK = bai
+    ? bai.chuong.some((c) => c.khoi.some((k) => k.kieu === "doan" && !!k.maK?.length) || c.muc.some((m) => m.khoi.some((k) => k.kieu === "doan" && !!k.maK?.length)))
+    : !!out.boMay;
+  if (!coMaK) out.thieu.push("Phiếu chưa ghi đoạn nào của bài viết từ kết luận nào (giao diện để ô căn cứ ở cuối mỗi chương).");
+  if (!out.boMay) out.thieu.push('Chưa có khối "Bộ máy lá số" (Nền, Nút thắt thiên can, Trục địa chi); giao diện dùng dòng NỀN và các dòng C.');
   if (!out.nen) out.thieu.push("Thiếu dòng NEN (Dụng, Hỉ, Kỵ): không vẽ vòng ngoài của vòng ngũ hành.");
   return out;
 }
 
 /* ---------------- Bài luận ---------------- */
-export type Khoi = { kieu: "doan"; text: string } | { kieu: "ds"; so: boolean; muc: string[] } | { kieu: "bang"; dau: string[]; hang: string[][] };
+export type Khoi = { kieu: "doan"; text: string; maK?: string[] } | { kieu: "ds"; so: boolean; muc: string[] } | { kieu: "bang"; dau: string[]; hang: string[][] };
 export type MucBai = { ten: string; khoi: Khoi[]; con: MucBai[] };
 export type ChuongBai = { so: number; ten: string; khoi: Khoi[]; muc: MucBai[] };
 export type BaiLuan = { tieuDe: string; mo: MucBai[]; chuong: ChuongBai[] };
@@ -120,7 +142,13 @@ function khoiTu(dong: string[]): Khoi[] {
       while (i < dong.length) { const x = dong[i].match(/^\s*(?:([-*])|(\d+)\.)\s+(.*)$/); if (!x || !!x[2] !== so) break; muc.push(x[3]); i++; }
       i--; out.push({ kieu: "ds", so, muc }); continue;
     }
-    out.push({ kieu: "doan", text: l.replace(/^>\s?/, "").trim() });
+    const raw = l.replace(/^>\s?/, "").trim();
+    const maK: string[] = [];
+    const text = raw.replace(/\s*<!--\s*([^>]+?)\s*-->/g, (_, inner: string) => {
+      for (const m of inner.matchAll(/\bK\d+\.\d+\b/g)) maK.push(m[0]);
+      return "";
+    }).trim();
+    if (text) out.push(maK.length ? { kieu: "doan", text, maK } : { kieu: "doan", text });
   }
   return out;
 }

@@ -18,7 +18,7 @@ except Exception:
     pass
 from collections import Counter
 
-VERSION = 'R12-kiem 2.0'
+VERSION = 'R12-kiem 2.1'
 
 CHUONG = [
     ('Chương 1. Bản thể, tính cách và con đường học tập',
@@ -128,9 +128,11 @@ def main(argv=None):
         if not any(s['ten'] == ten for s in sec):
             loi.append('Khung: thiếu phần "%s".' % ten)
 
-    # Thân bài: mọi dòng văn xuôi từ Tóm tắt đến hết, trừ bảng và tiêu đề
+    # Thân bài: mọi dòng văn xuôi từ Tóm tắt đến hết, trừ bảng và tiêu đề (bỏ thẻ ẩn <!-- K... --> khỏi thân kiểm văn)
     start = next((s['dong'] for s in sec if s['ten'] == 'Tóm tắt tổng quan'), 0)
-    body = [(i, l) for i, l in enumerate(lines, 1) if i > start and l.strip() and not l.startswith('#') and not is_table(l)]
+    raw_body = [(i, l) for i, l in enumerate(lines, 1) if i > start and l.strip() and not l.startswith('#') and not is_table(l)]
+    body = [(i, re.sub(r'\s*<!--\s*[^>]+\s*-->', '', l).rstrip()) for i, l in raw_body]
+    body = [(i, l) for i, l in body if l.strip()]
     body_text = '\n'.join(l for i, l in body)
 
     # 2. Thuật ngữ trong thân bài
@@ -265,7 +267,7 @@ def main(argv=None):
     sao = [x for x in sao if x[1] >= 12]
     if sao:
         nhac.append('Từ lặp nhiều, kiểm xem có đang dán một nhãn lên mọi chương: %s.' % ', '.join('"%s" %d lần' % x for x in sao))
-    doan = [d.strip() for d in '\n'.join(l if not (l.startswith('#') or is_table(l)) else '' for l in lines[start:]).split('\n\n') if len(words(d)) > 30]
+    doan = [d.strip() for d in '\n'.join('' if (l.startswith('#') or is_table(l)) else re.sub(r'\s*<!--\s*[^>]+\s*-->', '', l) for l in lines[start:]).split('\n\n') if len(words(d)) > 30]
     if doan:
         kl = sum(1 for d in doan if re.search(r'(?<![a-zà-ỹ])(nên|cần|hãy)(?![a-zà-ỹ])', (sentences(d) or [''])[-1].lower()))
         if kl / len(doan) > 0.4:
@@ -356,7 +358,25 @@ def main(argv=None):
             if p['can_chi'] not in dau:
                 loi.append('Phần đầu bài thiếu trụ %s %s.' % (p['tru'], p['can_chi']))
 
-    # Báo cáo
+    # 7b. A2: kiểm thẻ ẩn <!-- K... --> nối đoạn bài với kết luận trong Phiếu luận
+    if a.phieu_luan:
+        pl_txt = open(a.phieu_luan, encoding='utf-8').read()
+        k_ton_tai = set(re.findall(r'^(K\d+\.\d+)\s*\|', pl_txt, re.M))
+        k_rieng = set(re.findall(r'^(K\d+\.\d+)\s*\|\s*Riêng\b', pl_txt, re.M | re.I))
+        k_trong_bai = []
+        for l in lines:
+            for m_tag in re.finditer(r'<!--\s*([^>]+?)\s*-->', l):
+                ma_ds = re.findall(r'\bK\d+\.\d+\b', m_tag.group(1))
+                k_trong_bai.extend(ma_ds)
+        if not k_trong_bai:
+            loi.append('Bài luận chưa có thẻ ẩn nối đoạn văn với kết luận (dạng <!-- K1.1 -->).')
+        else:
+            sai_ma = sorted(set(k_trong_bai) - k_ton_tai)
+            if sai_ma:
+                loi.append('Thẻ <!-- K... --> trỏ tới kết luận không có trong Phiếu luận: %s.' % ', '.join(sai_ma))
+            thieu_rieng = sorted(k_rieng - set(k_trong_bai))
+            if thieu_rieng:
+                loi.append('Kết luận mức Riêng chưa xuất hiện trong thẻ <!-- K... --> của bài luận: %s.' % ', '.join(thieu_rieng))
     print('KIỂM BÀI (%s): %s' % (VERSION, a.bai))
     print('Độ dài thân bài: %d từ. Theo chương: %s.' % (tong, ', '.join('C%d %d' % (k + 1, n) for k, n in enumerate(per))))
     print('Câu: %d, trung bình %.1f từ, dài nhất %d từ.' % (len(sents), sum(lens) / max(1, len(lens)), max(lens)))

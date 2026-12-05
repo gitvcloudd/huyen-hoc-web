@@ -28,7 +28,8 @@ export async function GET(req: Request) {
   try {
     const j = JSON.parse(kq.out);
     if (j.chua) return Response.json({ trang_thai: "chua" });
-    return Response.json({ trang_thai: "xong", nguon: j.nguon, phieu_luan: doiPhieuLuan(j.phieu_luan), bai: doiBaiLuan(j.bai_luan) }, { headers: { "cache-control": "no-store" } });
+    const bai = doiBaiLuan(j.bai_luan);
+    return Response.json({ trang_thai: "xong", nguon: j.nguon, phieu_luan: doiPhieuLuan(j.phieu_luan, bai), bai }, { headers: { "cache-control": "no-store" } });
   } catch {
     return Response.json({ trang_thai: "loi", loi: "Không đọc được bài luận." }, { status: 500 });
   }

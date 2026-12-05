@@ -8,7 +8,7 @@ Trong `TRA_NGAY_1900_2050.csv`, tìm hàng `thang=YYYY-MM` rồi đọc đúng c
 
 **Checksum độc lập 1900–2050:** đánh số Lục Thập Hoa Giáp với `Giáp Tý = 0 ... Quý Hợi = 59`. Mốc `1900-01-01 = Giáp Tuất = index 10`. Với ngày Gregory cần tra, tính `N = số ngày kể từ 1900-01-01`, rồi `index = (N + 10) mod 60`. Nếu có code/calculator, dùng phép này để đối chiếu bảng. Nếu bảng và checksum không khớp, **dừng fact pass**; không tự chọn một bên. Checksum chỉ kiểm trụ ngày, không thay quy tắc múi giờ/biên ngày.
 
-Mốc tự kiểm: `1900-01-01 Giáp Tuất`, `1900-02-01 Ất Tỵ`, `1998-05-30 Đinh Sửu`, `2000-01-01 Mậu Ngọ`, `2026-11-05 Quý Mùi`, `2050-12-31 Ất Dậu`.
+Mốc tự kiểm: `1900-01-01 Giáp Tuất`, `1900-02-01 Ất Tỵ`, `1988-06-15 Tân Sửu`, `2000-01-01 Mậu Ngọ`, `2026-11-05 Quý Mùi`, `2050-12-31 Ất Dậu`.
 
 ## 2. Tra trụ năm và tháng (theo 12 Tiết)
 

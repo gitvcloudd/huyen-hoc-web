@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Bước sau NỀN: mô hình chọn dụng, hỉ, kỵ (theo hành); script tính lại các mục phụ thuộc hỉ kỵ,
 để mọi miền dùng chung một lựa chọn (tài liệu 06, 08, 09, 11).
-Dùng: python kiem_nen.py "Mậu Dần - Đinh Tỵ - Đinh Sửu - Bính Ngọ" --dung Thổ --hi Kim --ky Mộc,Thủy"""
+Dùng: python kiem_nen.py "Giáp Tuất - Nhâm Thân - Canh Ngọ - Canh Thìn" --dung Hỏa --hi Mộc,Thủy --ky Kim,Thổ"""
 import sys, os, argparse, json
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, H)
 from dac_trung import CAN, CHI, HANH_CAN, TANG, SINH, KHAC, tinh, parse

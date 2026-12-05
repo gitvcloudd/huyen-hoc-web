@@ -28,7 +28,8 @@ from mien_khac import dich_ma, khong_vong
 from kiem_nen import kiem as kiem_nen
 from to_cong import tt_can
 
-VERSION = 'R12-may 1.1'
+VERSION = 'R12-may 1.2'
+HOP_DONG = '1.0'
 HANH = ['Mộc', 'Hỏa', 'Thổ', 'Kim', 'Thủy']
 PREFIX = {'Chính Quan': 'CQ', 'Tài': 'TA', 'Ấn': 'AN', 'Thực Thần': 'TH', 'Thất Sát': 'SA', 'Thương Quan': 'TG', 'Dương Nhận': 'DN', 'Lộc Kiếp': 'LK'}
 MA_VAN = {m: (t, d) for m, t, d, n in V}
@@ -77,7 +78,7 @@ def chay(P, nen=None):
     bk = TEN[tt_can(nc, TANG[tru[1][1]][0])]
     ma_bk = [m for m, t, d, n in V if bk != cu['cach'] and m.startswith(PREFIX.get(bk, '??') + '-')]
     hn = hon_nhan(tru, gioi)
-    R = {'script': VERSION, 'tu_tru': [c + ' ' + z for c, z in tru], 'gioi': gioi,
+    R = {'script': {'phien_ban': VERSION, 'hop_dong': HOP_DONG}, 'tu_tru': [c + ' ' + z for c, z in tru], 'gioi': gioi,
          'luc_ngu_hanh': {h: round(v, 3) for h, v in f['tl'].items()},
          'the_tinh_cach_may': sorted(set(tt + hoa)), 'f14': f14,
          'cach_may': {'cach': cu['cach'], 'chu': cu['chu'], 'cach_lay': cu['cach_lay'], 'than': cu['than'],
@@ -105,7 +106,8 @@ def chay(P, nen=None):
 
 def in_md(R):
     L = []; w = L.append; c = R['cach_may']
-    w('# PHIẾU MÁY R12 (%s)%s\n' % (R['script'], ', bước 2' if R['nen'] else ', bước 1'))
+    pb = R['script']['phien_ban'] if isinstance(R.get('script'), dict) else R.get('script')
+    w('# PHIẾU MÁY R12 (%s)%s\n' % (pb, ', bước 2' if R['nen'] else ', bước 1'))
     w('Tứ trụ: ' + ' | '.join(R['tu_tru']) + '; giới: ' + R['gioi'] + '\n')
     w('## Đo được\n')
     w('- Lực ngũ hành: ' + ', '.join(f'{h} {v:.0%}' for h, v in sorted(R['luc_ngu_hanh'].items(), key=lambda x: -x[1])))
