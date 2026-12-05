@@ -110,7 +110,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Nếu bạn là nữ, chuyện vợ chồng và con cái tác động rất mạnh đến cảm nhận hạnh phúc của bạn. Khi cả hai mảng này trục trặc, bạn dễ thấy đời sống nặng nề và thiếu trọn vẹn."
+      - "Chuyện vợ chồng và con cái tác động rất mạnh đến cảm nhận hạnh phúc của bạn. Khi cả hai mảng này trục trặc, bạn dễ thấy đời sống nặng nề và thiếu trọn vẹn."
       - "Với bạn là nữ, sự êm ấm trong hôn nhân và đường con cái giữ vai trò then chốt. Nếu cả hai phía đều kém thuận, niềm vui và sự bình yên trong đời dễ bị ảnh hưởng rõ rệt."
   - id: "TV.TU_TUC.CHIEU.GIA_DINH.08"
     phai: "nam_phai"
@@ -510,7 +510,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Nếu bạn là nữ, chuyện sinh nở dễ gặp khó khăn nên cần theo dõi sức khỏe và chuẩn bị thật kỹ."
+      - "Chuyện sinh nở dễ gặp khó khăn nên cần theo dõi sức khỏe và chuẩn bị thật kỹ."
       - "Với bạn là nữ, giai đoạn sinh sản có thể vất vả hơn bình thường, bạn nên cẩn trọng và thăm khám đều đặn."
   - id: "TV.TU_TUC.THAT_SAT.GIA_DINH.03"
     phai: "nam_phai"
@@ -928,22 +928,6 @@ muc_loi:
     loi:
       - "Gia đình bạn dễ có nhiều con trai, sau này các con đều giỏi giang và có vị thế đáng nể."
       - "Bạn có duyên sinh nhiều bé trai, lớn lên con cái thường thành đạt và mang lại niềm tự hào cho gia đình."
-  - id: "TV.TU_TUC.THAI.GIA_DINH.03"
-    phai: "nam_phai"
-    loai: "cau_bo_sung"
-    chu_de: "gia_dinh"
-    cuc: "hai_mat"
-    muc: 3
-    xung_ho: "trung_tinh"
-    rule_ids: [22673]
-    soat:
-      trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-flash-audit"
-      ngay: "2026-12-01"
-    loi:
-      - "Chuyện con cái của bạn dễ phát sinh tình huống có con riêng hoặc con từ mối quan hệ ngoài hôn nhân chính thức."
-      - "Trong gia đình bạn có thể xuất hiện chuyện con khác dòng hoặc có thêm con ngoài cuộc hôn nhân hiện tại."
   - id: "TV.TU_TUC.THAI.GIA_DINH.05"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1422,8 +1406,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-12-01"
     loi:
-      - "Bạn thường có con khá muộn nhưng bù lại con cái sau này có cuộc sống khá giả. Trong chuyện gia đình, bạn cũng dễ có thêm con ngoài cuộc hôn nhân chính."
-      - "Chuyện con cái của bạn đến chậm hơn người khác, song các con lớn lên đều vững vàng về kinh tế. Ngoài ra, bạn thường có duyên sinh con với người vợ hoặc mối quan hệ thứ hai."
+      - "Bạn thường có con khá muộn, nhưng bù lại con cái sau này có cuộc sống khá giả."
+      - "Chuyện con cái của bạn đến chậm hơn người khác, song các con lớn lên đều vững vàng về kinh tế."
   - id: "TV.TU_TUC.LINH_TINH.CON_CAI.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"

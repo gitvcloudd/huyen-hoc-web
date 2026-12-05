@@ -431,7 +431,7 @@ muc_loi:
       ngay: "2026-11-30"
     loi:
       - "Bạn thường được cấp trên tin tưởng giao phó những trọng trách quan trọng và dài hạn."
-      - "Sự nghiệp của bạn luôn có người tốt giúp đỡ dẫn dắt giúp việc thăng chức trở nên thuận lợi."
+      - "Sự nghiệp của bạn luôn có người tốt dẫn dắt, giúp việc thăng chức trở nên thuận lợi."
   - id: "TV.QUAN_LOC.THAI_TUE.CONG_VIEC.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -830,7 +830,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Trên con đường sự nghiệp, bạn luôn có những cộng sự đắc lực và người tốt giúp đỡ tận tình hỗ trợ."
+      - "Trên con đường sự nghiệp, bạn luôn có những cộng sự đắc lực và người tốt tận tình hỗ trợ."
       - "Bạn thường xuyên nhận được sự hậu thuẫn mạnh mẽ từ mọi người để đạt tới thành công."
   - id: "TV.QUAN_LOC.HUU_BAT.CONG_VIEC.01"
     phai: "nam_phai"
@@ -863,7 +863,7 @@ muc_loi:
       ngay: "2026-12-01"
     loi:
       - "Bạn là người có thực tài nên việc thi cử, thăng tiến chức vụ luôn thuận lợi và có nhiều người nâng đỡ."
-      - "Trên bước đường sự nghiệp, năng lực thật sự cùng sự giúp sức từ người tốt giúp đỡ giúp bạn dễ đạt vị trí mong muốn."
+      - "Trên bước đường sự nghiệp, năng lực thật sự cùng sự giúp sức từ người tốt giúp bạn dễ đạt vị trí mong muốn."
   - id: "TV.QUAN_LOC.NGUYET_DUC.TIEN_BAC.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"

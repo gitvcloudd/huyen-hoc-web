@@ -222,8 +222,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Sự nâng đỡ từ những yếu tố thiện lành giúp các rủi ro sức khỏe của bạn được xoa dịu như đã sắp sẵn."
-      - "Bạn thường thoát khỏi nhiều tình huống nguy hiểm một cách êm thấm nhờ có phúc khí che chở sẵn từ trước."
+      - "Khi gặp chuyện không may về sức khỏe, bạn thường gặp người cứu giúp kịp thời nên tai qua nạn khỏi nhẹ nhàng."
+      - "Bạn thường thoát khỏi nhiều tình huống nguy hiểm một cách êm thấm nhờ gặp đúng thầy đúng thuốc lúc cần."
   - id: "TV.TAT_ACH.CU_MON.SUC_KHOE.07"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -398,8 +398,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Nếu bạn là nữ, vùng sinh sản và phụ khoa là khu vực nhạy cảm rất dễ phát sinh các vấn đề sức khỏe."
-      - "Với bạn nữ, việc chăm sóc sức khỏe sinh sản định kỳ rất quan trọng vì bộ phận này dễ gặp trục trặc."
+      - "Vùng sinh sản và phụ khoa là khu vực nhạy cảm rất dễ phát sinh các vấn đề sức khỏe."
+      - "Việc chăm sóc sức khỏe sinh sản định kỳ rất quan trọng vì bộ phận này dễ gặp trục trặc."
   - id: "TV.TAT_ACH.THAM_LANG.SUC_KHOE.07"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -446,8 +446,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Nếu bạn là nữ, quá trình sinh nở có thể gặp nhiều vất vả nên cần chuẩn bị và theo dõi y tế kỹ."
-      - "Với bạn nữ, chuyện sinh sản thường tiềm ẩn vài trở ngại nên việc khám thai định kỳ cẩn thận là rất cần thiết."
+      - "Quá trình sinh nở có thể gặp nhiều vất vả nên cần chuẩn bị và theo dõi y tế kỹ."
+      - "Chuyện sinh sản thường tiềm ẩn vài trở ngại nên việc khám thai định kỳ cẩn thận là rất cần thiết."
   - id: "TV.TAT_ACH.GAP_HOA.SUC_KHOE.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"
@@ -1566,8 +1566,8 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Nếu bạn là nữ, tình trạng máu loãng dễ dẫn đến nguy cơ mất nhiều máu khi sinh nở."
-      - "Với bạn nữ, cần đặc biệt lưu ý theo dõi y tế khi sinh sản để phòng biến chứng băng huyết."
+      - "Tình trạng máu loãng dễ dẫn đến nguy cơ mất nhiều máu khi sinh nở."
+      - "Cần đặc biệt lưu ý theo dõi y tế khi sinh sản để phòng biến chứng băng huyết."
   - id: "TV.TAT_ACH.THIEN_MA.SUC_KHOE.01"
     phai: "nam_phai"
     loai: "cau_bo_sung"

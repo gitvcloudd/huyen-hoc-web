@@ -351,7 +351,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Chuyện nhà cửa và đất đai của bạn rất khó ổn định, phần tài sản nhà đất cha mẹ để lại thường dễ bị bán hết hoặc hao tán. Bạn cũng gặp nhiều trở ngại khi muốn lập một chốn an cư lâu bền, nên nơi ăn chốn ở hay phải thay đổi liên miên. Sau những lần hao hụt ở giai đoạn đầu, bạn mới có cơ hội từng bước gây dựng lại điền sản từ hai bàn tay mình."
+      - "Chuyện nhà cửa và đất đai của bạn rất khó ổn định, phần nhà đất của cha mẹ để lại thường dễ bị bán hết hoặc hao tán. Bạn cũng gặp nhiều trở ngại khi muốn lập một chốn an cư lâu bền, nên nơi ăn chốn ở hay phải thay đổi liên miên. Sau những lần hao hụt ở giai đoạn đầu, bạn mới có cơ hội từng bước gây dựng lại điền sản từ hai bàn tay mình."
   - id: "TV.DIEN_TRACH.LOI.THAI_DUONG_CU_MON.DAN"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -479,7 +479,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Chuyện nhà cửa và đất đai của bạn gặp nhiều bất lợi, phần tài sản nhà đất cha mẹ hay tổ tiên để lại rất khó giữ. Ở giai đoạn đầu, tài sản gia đình thường dễ bị bán hết hoặc hao tán sạch trước khi bạn kịp ổn định cuộc sống. Con đường tạo lập nhà đất của bạn nhiều trắc trở, phải qua giai đoạn hao tán trước mới mong gây dựng lại về sau."
+      - "Chuyện nhà cửa và đất đai của bạn gặp nhiều bất lợi, phần nhà đất của cha mẹ hay tổ tiên để lại rất khó giữ. Ở giai đoạn đầu, tài sản gia đình thường dễ bị bán hết hoặc hao tán sạch trước khi bạn kịp ổn định cuộc sống. Con đường tạo lập nhà đất của bạn nhiều trắc trở, phải qua giai đoạn hao tán trước mới mong gây dựng lại về sau."
   - id: "TV.DIEN_TRACH.LOI.THAI_AM.MAO"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -639,7 +639,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn vốn có duyên được thừa hưởng sẵn tài sản nhà đất nhà cửa từ tổ tiên để lại. Nền tảng ban đầu khá đầy đặn, nhưng việc giữ gìn tài sản lâu dài lại gặp nhiều khó khăn. Càng về sau, cơ nghiệp này càng dễ hao hụt và sa sút, khó giữ được sự bền vững như trước."
+      - "Bạn vốn có duyên được thừa hưởng sẵn nhà cửa, đất đai từ tổ tiên để lại. Nền tảng ban đầu khá đầy đặn, nhưng việc giữ gìn tài sản lâu dài lại gặp nhiều khó khăn. Càng về sau, cơ nghiệp này càng dễ hao hụt và sa sút, khó giữ được sự bền vững như trước."
   - id: "TV.DIEN_TRACH.LOI.PHA_QUAN.THIN"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1103,7 +1103,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn có nền tảng nhà cửa và đất đai rất vững vàng, dễ giữ gìn trọn vẹn tài sản do thế hệ trước để lại. Không chỉ bảo toàn được cơ ngơi cũ, bạn còn giúp cơ ngơi của gia đình gia đình ngày càng khởi sắc và phát triển ổn định. Nơi ăn chốn ở của bạn luôn mang lại cảm giác tốt lành, giúp gia đạo thêm phúc khí và bình an lâu dài."
+      - "Bạn có nền tảng nhà cửa và đất đai rất vững vàng, dễ giữ gìn trọn vẹn tài sản do thế hệ trước để lại. Không chỉ bảo toàn được cơ ngơi cũ, bạn còn giúp cơ ngơi của gia đình ngày càng khởi sắc và phát triển ổn định. Nơi ăn chốn ở của bạn luôn mang lại cảm giác tốt lành, giúp gia đạo thêm phúc khí và bình an lâu dài."
   - id: "TV.DIEN_TRACH.LOI.TU_VI.NGO"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1439,7 +1439,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Đường nhà cửa và đất đai của bạn gặp nhiều thử thách, phần tài sản nhà đất cha mẹ hay tổ tiên để lại rất khó giữ. Ở giai đoạn đầu, tài sản gia đình thường dễ bị bán hết hoặc hao tán sạch trước khi cuộc sống vào guồng ổn định. Bạn phải tự vượt qua quãng thời gian mất mát và biến động ban đầu rồi mới có thể gây dựng lại nhà đất về sau."
+      - "Đường nhà cửa và đất đai của bạn gặp nhiều thử thách, phần nhà đất của cha mẹ hay tổ tiên để lại rất khó giữ. Ở giai đoạn đầu, tài sản gia đình thường dễ bị bán hết hoặc hao tán sạch trước khi cuộc sống vào guồng ổn định. Bạn phải tự vượt qua quãng thời gian mất mát và biến động ban đầu rồi mới có thể gây dựng lại nhà đất về sau."
   - id: "TV.DIEN_TRACH.LOI.THAI_AM.DAU"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1551,7 +1551,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn vốn có duyên được thừa hưởng phần cơ ngơi của gia đình về nhà cửa và đất đai từ gia đình truyền lại. Tuy nhiên, tài sản nhà đất cũ này khó giữ bền vững mà dễ bị hao tán hoặc suy giảm ở giai đoạn về sau. Khi bạn tự tay thu xếp và chăm chút lại chốn ở của mình, đất đai nhà cửa vẫn có thể tươi tốt hơn."
+      - "Bạn vốn có duyên được thừa hưởng phần cơ ngơi nhà đất từ gia đình truyền lại. Tuy nhiên, tài sản nhà đất cũ này khó giữ bền vững mà dễ bị hao tán hoặc suy giảm ở giai đoạn về sau. Khi bạn tự tay thu xếp và chăm chút lại chốn ở của mình, đất đai nhà cửa vẫn có thể tươi tốt hơn."
   - id: "TV.DIEN_TRACH.LOI.VU_KHUC_THAT_SAT.DAU"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -1599,7 +1599,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Bạn vốn được thừa hưởng phần tài sản nhà đất nhà cửa khá sung túc từ tổ tiên để lại. Ban đầu cơ ngơi gia đình tương đối đầy đặn, nhưng việc giữ gìn tài sản lâu dài lại gặp nhiều trở ngại. Càng về sau, cơ nghiệp ấy càng dễ hao tán và sa sút, khó giữ được sự bền vững như trước."
+      - "Bạn vốn được thừa hưởng phần nhà cửa, đất đai khá sung túc từ tổ tiên để lại. Ban đầu cơ ngơi gia đình tương đối đầy đặn, nhưng việc giữ gìn tài sản lâu dài lại gặp nhiều trở ngại. Càng về sau, cơ nghiệp ấy càng dễ hao tán và sa sút, khó giữ được sự bền vững như trước."
   - id: "TV.DIEN_TRACH.LOI.PHA_QUAN.TUAT"
     phai: "nam_phai"
     loai: "doan_loi"
@@ -2287,7 +2287,7 @@ muc_loi:
       nguoi_soat: "antigravity-flash-audit"
       ngay: "2026-11-30"
     loi:
-      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn ít có duyên thụ hưởng sẵn ngay từ đầu mà thường phải tách ra tự mình tạo lập cơ ngơi mới. Dù vậy, bạn vẫn biết cách giữ gìn phần tài sản thế hệ trước để lại khi đã có đủ sự trưởng thành. Nhờ kết hợp giữa tự lập và nền tảng gia đình, cơ ngơi của gia đình nhà đất về sau vẫn có nhịp khởi sắc."
+      - "Chuyện nhà cửa, đất đai và nơi ở của bạn dễ đổi theo hoàn cảnh chung, gắn với người xung quanh, chậm ổn định giai đoạn đầu. Bạn ít có duyên thụ hưởng sẵn ngay từ đầu mà thường phải tách ra tự mình tạo lập cơ ngơi mới. Dù vậy, bạn vẫn biết cách giữ gìn phần tài sản thế hệ trước để lại khi đã có đủ sự trưởng thành. Nhờ kết hợp giữa tự lập và nền tảng gia đình, cơ ngơi nhà đất của gia đình về sau vẫn có nhịp khởi sắc."
   - id: "TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG"
     phai: "nam_phai"
     loai: "doan_loi"

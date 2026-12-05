@@ -711,6 +711,54 @@ muc_thay:
     dung: "sự thuận lợi, nâng đỡ"
     nguon: "wp6_audit_50_v3"
     muc: canh_bao
+  - tranh: "rất dám"
+    dung: "mạnh dạn"
+    nguon: "muc9_2_nguoi_dung"
+    muc: chan
+  - tranh: "bản lĩnh tự tôn"
+    dung: "lòng tự tôn và bản lĩnh vững vàng"
+    nguon: "muc9_2_nguoi_dung"
+    muc: chan
+  - tranh: "tính cách chi tiêu"
+    dung: "thói quen chi tiêu"
+    nguon: "muc9_2_nguoi_dung"
+    muc: chan
+  - tranh: "người tốt giúp đỡ hỗ trợ"
+    dung: "người tốt hỗ trợ"
+    nguon: "muc9_2_rap_chu"
+    muc: chan
+  - tranh: "người tốt giúp đỡ nâng đỡ"
+    dung: "người tốt nâng đỡ"
+    nguon: "muc9_2_rap_chu"
+    muc: chan
+  - tranh: "người tốt giúp đỡ giúp"
+    dung: "người tốt giúp"
+    nguon: "muc9_2_rap_chu"
+    muc: chan
+  - tranh: "đất đai và đất đai"
+    dung: "nhà cửa và đất đai"
+    nguon: "muc9_2_rap_chu"
+    muc: chan
+  - tranh: "cơ ngơi của gia đình gia đình"
+    dung: "cơ ngơi của gia đình"
+    nguon: "muc9_2_rap_chu"
+    muc: chan
+  - tranh: "vị trí thay trưởng"
+    dung: "đứng ra gánh vác việc họ như con trưởng"
+    nguon: "muc9_2_rap_chu"
+    muc: chan
+  - tranh: "sinh khí thuận lợi"
+    dung: "phúc ấm gia đình"
+    nguon: "muc9_2_rap_chu"
+    muc: chan
+  - tranh: "yếu tố thiện lành"
+    dung: "gặp người cứu giúp kịp thời"
+    nguon: "muc9_2_rap_chu"
+    muc: chan
+  - tranh: "con ngoài cuộc hôn nhân"
+    dung: "(để ở căn cứ, không đưa vào bài)"
+    nguon: "muc9_2_nhay_cam"
+    muc: chan
 
 # Danh sách từ nhạy cảm theo 05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 6 (D1).
 # Không đưa vào bài nền (chặn tuyệt đối), chỉ giữ ở tab căn cứ.

@@ -42,6 +42,23 @@ def _atom_set(y: dict) -> set[str]:
 
 _HEADCOUNT_HIGH = ("đông con", "nhiều con", "đông anh chị em", "nhiều anh chị em", "năm anh em", "nhiều thành viên")
 _HEADCOUNT_LOW = ("ít con", "hiếm muộn", "không con", "ít anh chị em", "không có anh chị em", "thưa vắng")
+_ACCUM_HIGH = (
+    "dễ tích lũy", "tích lũy tài chính", "tích lũy tài sản", "tích lũy dần", "tích lũy được",
+    "khéo tích lũy", "giỏi giữ", "khéo giữ", "giữ vững tiền", "giữ gìn tiền bạc", "giữ gìn tài sản",
+    "cầm giữ tiền bạc", "tài sản bền lâu", "giữ được lâu bền", "dễ trở nên giàu có", "tạo dựng sự khá giả",
+    "gây dựng khối tài sản lớn", "vừa ý về chuyện tiền bạc", "hài lòng suốt quãng đời",
+    "từ trung niên trở đi sẽ như ý", "ổn định và vừa lòng", "tạo dựng nhà cửa khá dễ dàng",
+    "sở hữu rất nhiều đất đai", "cơ ngơi đẹp đẽ, cao rộng",
+)
+_ACCUM_LOW = (
+    "khó tích lũy", "khó tích tụ", "khó để tích góp", "khó giữ bền", "khó giữ được lâu", "khó lòng giữ lại",
+    "không giữ được lâu", "không giữ nổi", "chẳng giữ nổi", "trắng tay", "túng thiếu", "nghèo túng",
+    "nghèo khó", "cảnh túng quẫn", "hao hụt liên miên", "nguồn tiền tích lũy bị suy giảm",
+    "vừa đủ trang trải ăn uống qua ngày", "vừa đủ ăn qua ngày", "buổi đầu dựng nhà gặp nhiều trắc trở",
+)
+_INHERIT_HIGH = ("thừa hưởng", "hưởng phần cơ ngơi", "di sản gia đình", "cha mẹ để lại", "tổ tiên truyền lại", "tổ tiên để lại")
+_INHERIT_LOW = ("không truyền lại", "không truyền sang", "không được thừa hưởng", "khó hưởng tài sản", "không được hưởng cơ ngơi")
+_CLASH_AXES = ((_HEADCOUNT_HIGH, _HEADCOUNT_LOW), (_ACCUM_HIGH, _ACCUM_LOW), (_INHERIT_HIGH, _INHERIT_LOW))
 
 
 def _item_text_blob(item: dict) -> str:
@@ -50,13 +67,16 @@ def _item_text_blob(item: dict) -> str:
     return f"{tom} {lois}".lower()
 
 
-def _is_headcount_clash(a: dict, b: dict) -> bool:
+def _is_direct_clash(a: dict, b: dict) -> bool:
     ta, tb = _item_text_blob(a), _item_text_blob(b)
-    a_hi = any(k in ta for k in _HEADCOUNT_HIGH)
-    a_lo = any(k in ta for k in _HEADCOUNT_LOW)
-    b_hi = any(k in tb for k in _HEADCOUNT_HIGH)
-    b_lo = any(k in tb for k in _HEADCOUNT_LOW)
-    return (a_hi and b_lo) or (a_lo and b_hi)
+    for hi_kw, lo_kw in _CLASH_AXES:
+        a_hi = any(k in ta for k in hi_kw)
+        a_lo = any(k in ta for k in lo_kw)
+        b_hi = any(k in tb for k in hi_kw)
+        b_lo = any(k in tb for k in lo_kw)
+        if (a_hi and b_lo) or (a_lo and b_hi):
+            return True
+    return False
 
 
 def _words(s: str) -> set[str]:
@@ -155,7 +175,7 @@ def chon_cung(sup_matched: list[dict], *, max_cau: int = 4, max_moi_chu_de: int 
                 for x_item in xaus:
                     if x_item["y"]["id"] in drop_ids:
                         continue
-                    if _is_headcount_clash(t_item, x_item):
+                    if _is_direct_clash(t_item, x_item):
                         if x_item["diem"] >= t_item["diem"]:
                             drop_ids.add(t_item["y"]["id"])
                             break
