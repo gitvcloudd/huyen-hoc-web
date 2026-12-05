@@ -8,7 +8,7 @@ Manh Phái chia rõ hai nhóm chữ. **Chữ hỗ trợ việc học:** Quan Sá
 
 | Mã | Mẫu cấu trúc | Lời đời thường | Nguồn |
 | --- | --- | --- | --- |
-| HV-01 | Quan phối Ấn; hoặc Thất Sát phối Ấn hoặc bị chế phục | Bạn học hành có nền nếp, thi cử khá thuận lợi và dễ theo con đường bằng cấp chính quy. | Manh Phái bằng cấp, mục Quan Sát |
+| HV-01 | Quan phối Ấn; hoặc Thất Sát phối Ấn hoặc bị chế phục | Bạn học hành có nề nếp, thi cử khá thuận lợi và dễ theo con đường bằng cấp chính quy. | Manh Phái bằng cấp, mục Quan Sát |
 | HV-02 | Thất Sát không chế không hóa | Bạn thường học tập theo từng đợt dồn sức hoặc khi có áp lực thúc đẩy, dễ chán nản bỏ ngang nếu sức ép kéo dài quá lâu. | Manh Phái bằng cấp, mục Quan Sát |
 | HV-03 | Ấn có công (Ấn chế Thực Thương, Ấn hóa Sát, Ấn nhập mộ khố tác công) | Bạn có khả năng nghiên cứu sâu và phù hợp đi theo con đường học thuật, chuyên môn cao. | Manh Phái bằng cấp, mục Ấn; ví dụ tiến sĩ |
 | HV-04 | Ấn có mà không tác công, hoặc dụng thần là Ấn mà Ấn chỉ hư thấu | Bạn hiểu biết rộng nhưng ngại khuôn khổ thi cử bài bản, nên bằng cấp bên ngoài thường không phản ánh hết năng lực thật. | Manh Phái bằng cấp, mục Ấn; mục hư thấu |
@@ -17,7 +17,7 @@ Manh Phái chia rõ hai nhóm chữ. **Chữ hỗ trợ việc học:** Quan Sá
 | HV-07 | Thương Quan phối Tài hoặc Tỷ Kiếp, không có Ấn, Quan phối | Bạn ít hợp với cách học sách vở thuần túy, thường tiếp thu nhanh nhất qua thực hành trực tiếp và làm nghề thực tế. | Manh Phái bằng cấp, mục Thương Quan; ví dụ không theo bằng cấp chính quy |
 | HV-08 | Tài tinh vượng mà Ấn yếu (Tài phá Ấn); ngoại lệ: Ấn quá vượng thì Tài khắc Ấn lại giúp học | Thời đi học bạn dễ bị phân tâm sang chuyện kiếm tiền sớm, công việc làm thêm hoặc chuyện tình cảm cá nhân. | Manh Phái bằng cấp, mục Tài |
 | HV-09 | Tỷ Kiếp vượng ở năm, tháng, không có Quan Ấn tác công | Bạn thích sinh hoạt tập thể và vận động hơn là ngồi yên đọc sách, nên hợp môi trường rèn luyện thể chất hoặc kỷ luật đội nhóm. | Manh Phái bằng cấp, mục Tỷ Kiếp; ví dụ quân đội |
-| HV-10 | Thiên hướng môn: Kim Thủy chủ lý; Mộc Hỏa chủ văn; Thực Thần chủ ngôn ngữ; Quan Sát chủ khoa học tự nhiên | Thiên hướng học tập của bạn nghiêng rõ về nhóm môn phù hợp với tổ hợp ngũ hành nổi trội của lá số (đối chiếu thêm ở phần Riêng). | Manh Phái bằng cấp, khác biệt khối xã hội và tự nhiên |
+| HV-10 | Thiên hướng môn: Kim Thủy chủ lý; Mộc Hỏa chủ văn; Thực Thần chủ ngôn ngữ; Quan Sát chủ khoa học tự nhiên | Thiên hướng học tập của bạn nghiêng rõ về nhóm môn phù hợp với thế mạnh tự nhiên của mình (đối chiếu cụ thể ở phần phân tích riêng). | Manh Phái bằng cấp, khác biệt khối xã hội và tự nhiên |
 
 **Nối với vận:** sách cho nhiều ví dụ đỗ đạt ở năm hợp Sát hoặc hóa Sát (Canh Ngọ năm hợp Sát; vận Giáp Dần hóa Sát), và học kém khi thiếu niên không gặp vận Quan Ấn hỗ trợ. Nên bảng vận cho tuổi 6 đến 22 tra thêm câu: vận và năm có giúp chữ đại diện cho việc học (Quan Sát, Ấn, Thực) phát huy tác dụng không. Phiếu R12 chỉ đưa câu này khi người xem còn trong tuổi học hoặc khi hỏi về giai đoạn đã qua để đối chiếu.
 

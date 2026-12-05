@@ -103,7 +103,7 @@ Nguồn: bản dịch trong `evidence/SOURCE_REAUDIT.md` và `SOURCE_DIFFERENTIA
 
 - **Mẫu:** Mộc làm nhật chủ hoặc khối chính, sinh mùa hạ hoặc Hỏa rất vượng; có Thủy có gốc hoặc Thìn thổ thu Hỏa.
 - **Kết quả:** TC.NN mềm, có chừng mực; TC.CX đều.
-- **Lời đời thường:** Bạn cư xử lịch thiệp, biết nhường nhịn và giữ phép tắc với người xung quanh mà vẫn giữ vững lập trường của mình.
+- **Lời đời thường:** Bạn cư xử lịch thiệp, biết nhường nhịn và giữ phép tắc với người xung quanh mà vẫn bền vững với lập trường của mình.
 - **Nguồn:** "Mộc chạy phương Nam mà sợ hãi yếu đuối"; ca 410 (tr.175 đến 176).
 
 ### TT-08. Mộc tiết khí quá mức sang Hỏa, không cứu
@@ -117,7 +117,7 @@ Nguồn: bản dịch trong `evidence/SOURCE_REAUDIT.md` và `SOURCE_DIFFERENTIA
 
 - **Mẫu:** Kim vượng (mùa thu hoặc có Thân, Dậu); có Thủy tiết, nhất là tọa chi ngày hoặc thấu can.
 - **Kết quả:** TC.NQ dứt khoát; TC.KK tự đặt khung; TC.TN phân rõ; gánh việc lớn có phương pháp.
-- **Lời đời thường:** Bạn ăn nói thẳng thắn nhưng biết giữ chừng mực, dám quyết những việc khó và làm mọi thứ theo trình tự rõ ràng, bên trong giữ nguyên tắc vững mà bên ngoài vẫn chu đáo.
+- **Lời đời thường:** Bạn ăn nói thẳng thắn nhưng biết giữ chừng mực, dám quyết những việc khó và làm mọi thứ theo trình tự rõ ràng, bên trong giữ nguyên tắc mà bên ngoài vẫn chu đáo.
 - **Nguồn:** "Kim thấy thủy để lưu thông"; ca 412 (tr.176).
 
 ### TT-10. Kim suy, Thủy tràn

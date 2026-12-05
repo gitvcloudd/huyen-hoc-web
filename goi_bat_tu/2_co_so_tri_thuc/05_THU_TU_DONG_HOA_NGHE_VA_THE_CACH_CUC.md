@@ -46,7 +46,7 @@ Nguồn: bản bình chú của Từ Nhạc Ngô trong kho, chương 31 đến 4
 | CC-02 | Tài cách, thân cường, Tài vượng sinh Quan, không Thương Quan, không Sát hỗn | Bạn có năng lực điều phối nguồn lực hoặc kinh doanh thực tế để gây dựng vị thế vững vàng. | NG.KD, NG.DN | ch.33, tr.156 |
 | CC-03 | Tài cách, Tài vượng mà thân nhược | Tiền bạc và quy mô lớn dễ thành gánh nặng nếu bạn ôm đồm một mình; bạn nên làm cùng cộng sự hoặc dựa vào nền tảng tổ chức thay vì tự bỏ vốn lớn. | TCH.HAO góp vốn, nghĩa vụ | ch.33, tr.156 (Từ chú: "thân nhược tuy có Tài cũng không thể gánh được") |
 | CC-04 | Ấn cách, thân Ấn đều vượng, dùng Thực Thương tiết tú | Bạn có điều kiện phát huy rõ năng lực chuyên môn và kiến thức của mình qua giảng dạy, tư vấn hoặc công việc sáng tạo. | NG.DV, NG.TN, NG.TD | ch.35, tr.167 |
-| CC-05 | Ấn cách, Ấn nhiều, gặp Tài thấu căn khinh | Bạn hợp làm việc trong các tổ chức hoặc đơn vị có phần quản lý ngân sách, nguồn lực ở mức vừa phải. | NG.NN, NG.DN | ch.9, đoạn tổng hợp cách thành |
+| CC-05 | Ấn cách, Ấn nhiều, gặp Tài thấu căn khinh | Bạn hợp làm việc trong các tổ chức hoặc đơn vị có bộ phận quản lý ngân sách, nguồn lực ở quy mô vừa phải. | NG.NN, NG.DN | ch.9, đoạn tổng hợp cách thành |
 | CC-06 | Ấn khinh mà Tài trọng phá Ấn | Đường học hành bài bản hoặc chỗ dựa ban đầu của bạn dễ bị gián đoạn, nên bạn thường phải tự lập sớm. | — | ch.35, Từ chú tr.168 |
 | CC-07 | Thực Thần cách, Thực sinh Tài, thân cường | Bạn có khả năng trực tiếp tạo ra sản phẩm hoặc dịch vụ chất lượng và bán được ra thị trường. | NG.KD, NG.TN | ch.37, tr.172 |
 | CC-08 | Thực tàng, Thương lộ | Tính cách của bạn khá cứng rắn, thẳng thắn và quyết đoán khi xử lý công việc. | — | ch.37, tr.172 |

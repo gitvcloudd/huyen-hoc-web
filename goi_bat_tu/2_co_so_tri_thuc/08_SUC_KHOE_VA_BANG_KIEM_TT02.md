@@ -17,7 +17,7 @@ Kiểm độc lập ở tài liệu 04 cho thấy "trọc" không đo được b
 
 **Thanh khô** là trạng thái khác, không phải trọc: nhật chủ vô căn, hoặc dụng thần vô khí dù cục nhìn sạch. Nhâm Thiết Tiều nói thà trong thanh có trọc còn hơn thanh mà khô. Thêm mục:
 
-| K1 | Dụng thần vô căn, không được sinh | lực dụng thần ≤ ngưỡng thấp, không có chữ sinh kề | Mọi việc bề ngoài có vẻ gọn gàng nhưng lực giữ lâu chưa thật dày, bạn cần xây dựng nền tảng từng bước chắc chắn. | Trọc Khí, Nhâm chú |
+| K1 | Dụng thần vô căn, không được sinh | lực dụng thần ≤ ngưỡng thấp, không có chữ sinh kề | Mọi việc bề ngoài có vẻ gọn gàng nhưng sức bền giữ thành quả lâu dài chưa thật vững, bạn cần xây dựng nền tảng từng bước chắc chắn. | Trọc Khí, Nhâm chú |
 
 **Cách dùng:** mô hình ghi mục nào trúng. Một mục: nói "có một điểm cần tháo gỡ", không nói cả cục trọc. Từ hai mục trở lên: TT-02 có hiệu lực, lời đời thường là "cuộc sống có nhiều giai đoạn lên xuống đòi hỏi bạn kiên trì tháo gỡ từng bước". Câu then chốt cần mang sang phần thời gian: vận khử được chữ gây trở ngại là giai đoạn thuận lợi hơn (Nhâm: "gặp vận khử trọc khí cũng có cơ khởi phát"), nên mỗi mục trúng phải ghi chữ gây trở ngại là chữ nào để bảng vận (`van_tra.py`) đánh dấu vận tương ứng.
 
@@ -37,8 +37,8 @@ Ranh giới (giữ nguyên `engine/04` và quy tắc dự án): không chẩn đ
 | --- | --- | --- | --- |
 | SK-01 | Ngũ hành hòa: vượng thần có đường tiết, nhược thần có căn được phù, chỉ cần một thần có lực chế hóa đúng | Nền tảng thể trạng của bạn nhìn chung ổn định và ít khi suy sụp kéo dài vì bệnh vặt. | Bệnh Tật, nguyên chú và Nhâm chú |
 | SK-02 | Khí huyết loạn: hai hành tương chiến trên dưới (can khắc chi trong cùng trụ, trụ kề khắc nhau), hỉ nghịch gặp thuận | Thể trạng của bạn đôi lúc hơi thất thường, dễ cảm thấy mệt mỏi theo từng đợt làm việc căng. | Bệnh Tật, "Huyết khí loạn" |
-| SK-03 | Hành thái quá khắc ngược (hỏa vượng thủy khô, thủy vượng thổ trôi, thổ vượng mộc gãy, kim vượng hỏa hư, mộc vượng kim mẻ) | Nhóm cơ quan ứng với hành bị lấn át là vùng nhạy cảm hơn cả, bạn nên chủ động chăm sóc và nghỉ ngơi đều đặn. | Bệnh Tật, Nhâm chú |
-| SK-04 | Kỵ thần tàng ở địa chi, không bị chế, hóa, xung, tán, khắc hành của một tạng (kỵ Mộc nhập Thổ, kỵ Hỏa nhập Kim, kỵ Thổ nhập Thủy, kỵ Kim nhập Mộc, kỵ Thủy nhập Hỏa) | Nhóm cơ quan chịu tác động kéo dài của hành kỵ là điểm cần theo dõi thường xuyên và giữ nếp sinh hoạt lành mạnh. | Bệnh Tật, "Kỵ thần nhập ngũ tạng" |
+| SK-03 | Hành thái quá khắc ngược (hỏa vượng thủy khô, thủy vượng thổ trôi, thổ vượng mộc gãy, kim vượng hỏa hư, mộc vượng kim mẻ) | Nhóm cơ quan nhạy cảm nhất là vùng bạn cần chủ động chăm sóc và giữ nếp nghỉ ngơi đều đặn. | Bệnh Tật, Nhâm chú |
+| SK-04 | Kỵ thần tàng ở địa chi, không bị chế, hóa, xung, tán, khắc hành của một tạng (kỵ Mộc nhập Thổ, kỵ Hỏa nhập Kim, kỵ Thổ nhập Thủy, kỵ Kim nhập Mộc, kỵ Thủy nhập Hỏa) | Nhóm cơ quan chịu áp lực kéo dài là điểm cần theo dõi thường xuyên và giữ nếp sinh hoạt lành mạnh. | Bệnh Tật, "Kỵ thần nhập ngũ tạng" |
 | SK-05 | Khách thần (kỵ nhẹ) lộ ở thiên can, không có gốc | Bạn thỉnh thoảng hay bị mệt vặt thoáng qua rồi tự hồi phục, ít khi kéo dài hay để lại hậu quả nặng. | Bệnh Tật, "Khách thần du lục kinh" |
 | SK-06 | Thấp thổ quá nặng hoặc táo thổ quá nặng (F05) | Cơ thể bạn khá nhạy với thay đổi thời tiết ẩm hoặc khô nóng, trong đó hệ tiêu hóa thường phản ứng sớm nhất. | Bệnh Tật ví dụ Đinh sinh cuối hạ, táo thổ; tài liệu 03 F05 |
 

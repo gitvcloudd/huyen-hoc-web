@@ -24,7 +24,7 @@ Tài có mặt mà không thành tiền của mình. Lời đời thường gộ
 
 | Mã | Mẫu | Nguyên nhân viết ra được |
 | --- | --- | --- |
-| TI-11 | Tài trọng mà Thực Thương nhiều | Bạn xoay xở nhiều đầu việc nên doanh thu có tăng nhưng chi phí đầu tư và vận hành theo việc cũng lớn theo. |
+| TI-11 | Tài trọng mà Thực Thương nhiều | Bạn xoay xở nhiều đầu việc nên doanh thu có tăng nhưng chi phí đầu tư và vận hành cũng lớn theo. |
 | TI-12 | Tài khinh, hỉ Thực Thương mà Ấn vượng chặn Thực Thương | Bạn có nhiều ý tưởng chuyên môn tốt nhưng còn dè dặt, ngại đưa sản phẩm ra thị trường để tạo thành nguồn thu thật. |
 | TI-13 | Tài khinh Kiếp trọng, không có Thực Thương nối | Tiền bạc kiếm được dễ bị chia sẻ cho người thân, bạn bè hoặc hao hụt qua việc hợp tác thiếu rạch ròi. |
 | TI-14 | Tài nhiều hỉ Kiếp mà Quan chế Kiếp | Bạn cần cộng sự chia sẻ gánh nặng công việc nhưng quy định hoặc hoàn cảnh lại buộc bạn phải tự gánh nhiều hơn. |
