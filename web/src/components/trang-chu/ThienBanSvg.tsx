@@ -81,9 +81,9 @@ export default function ThienBanSvg({
                 <g
                   key={k}
                   className="tb-trien-can"
-                  transform={`translate(${x} ${y}) rotate(${k * 36}) translate(-7.5 -9)`}
+                  transform={`translate(${x} ${y}) rotate(${k * 36}) translate(-8 -8)`}
                 >
-                  <svg width="15" height="18" viewBox="0 0 40 48" overflow="visible">
+                  <svg width="16" height="16" viewBox="0 0 48 48" overflow="visible">
                     <ChuTrienThienCan idx={k} />
                   </svg>
                 </g>
@@ -103,9 +103,9 @@ export default function ThienBanSvg({
                 <g
                   key={g.chi}
                   className="tb-trien-chi"
-                  transform={`translate(${x} ${y}) rotate(${k * 30}) translate(-11 -13.5)`}
+                  transform={`translate(${x} ${y}) rotate(${k * 30}) translate(-12.5 -12.5)`}
                 >
-                  <svg width="22" height="27" viewBox="0 0 40 48" overflow="visible">
+                  <svg width="25" height="25" viewBox="0 0 48 48" overflow="visible">
                     <ChuTrienDiaChi idx={k} />
                   </svg>
                 </g>

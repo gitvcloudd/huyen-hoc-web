@@ -1,11 +1,65 @@
 # Báo cáo triển khai nhánh giao diện `alt-thien-ban` (Mức 3)
 
-> **Cập nhật Vòng 3.1:** 05/12/2026 19:21 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
+> **Cập nhật Vòng 3.2:** 05/12/2026 21:01 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
 > **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
 
 ---
 
+# Phần V · Vòng 3.2 — Hoàn thiện 22 Ấn Chữ Điền Thể Đặc Khối `48×48` & Chuẩn hóa Dấu Thanh Quốc Ngữ (05/12/2026)
+
+Thực hiện theo phản hồi trực tiếp của người dùng sau Vòng 3.1: nghiên cứu thêm các mẫu **Chữ Điền Thể / Ấn Triện Quốc Ngữ** thực tế để sửa lỗi dấu thanh (`Tuất` bị dốc xuống phải thành `Tuầt`, `Ất` thành `Ầt`), đồng thời dựng lại toàn bộ **22 con dấu chữ Điền Thể** (`12` Địa Chi `Tý`–`Hợi` + `10` Thiên Can `Giáp`–`Quý`) theo đúng mỹ học ấn triện vuông `1:1` đặc khối, có nhịp cao thấp và bù đắp không gian âm dương hài hòa.
+
+## 1. Kết quả
+
+- **Đạt trọn vẹn yêu cầu thẩm mỹ chữ Điền Thể Việt và toàn bộ bộ kiểm kỹ thuật trên bản dựng cuối**: sửa dứt điểm hướng dấu `sắc` (`/`) ở toàn bộ các chữ mang thanh sắc (`Tuất`, `Ất`, `Tý`, `Giáp`, `Bính`, `Mậu`, `Quý`), chuyển cả 22 ấn chữ từ lối nét mảnh `40×48` sang **khối đa giác đặc (`fillRule="nonzero"`) trên khuôn ấn vuông `48×48`** với mật độ mực `65–72%`, khe âm hẹp đều `~2,2` đơn vị và bố cục lồng chữ cổ điển.
+- Dựng sạch `tsc`, `eslint`, `npm run build` (`22` route, `0` lỗi), vượt `100%` kiểm tự động trên cổng `3101` (`kiem_tuong_tac_tu_vi` `36/36` C+W, `kiem_tro_nang` `0` lỗi C+W, `kiem_tuong_phan dong` `87/87` × 3 theme + mọi ca động đạt) và chụp lại đủ `52` ảnh đối chiếu (`0` tràn ngang, `0` lỗi console).
+
+## 2. Số đo
+
+| Hạng mục kiểm chứng | Vòng 3.1 | Vòng 3.2 (bản dựng cuối) |
+|---|---|---|
+| Khuôn ấn & quy tắc tô chữ Điền Thể | Chữ nhật `40×48`, nét đơn mảnh | **Ấn vuông `48×48` (`1:1`), đa giác đặc `fillRule="nonzero"`** |
+| Độ chuẩn dấu thanh Quốc ngữ (`22/22` ấn) | Lệch dấu `sắc` ở `Tuất`, `Ất` | **`22/22` chuẩn xác (`sắc` `/`, `huyền` `\`, `hỏi`, `ngã`, `nặng` gạch đáy)** |
+| Mật độ mực & khe âm trong lòng ấn (`3..45`) | Thưa (`~35–42%`), cao thấp rời rạc | **`65–72%` mực đặc, khe âm đồng nhất `~2,2`, căng kín trần `y=3` → đáy `y=45`** |
+| Kiểm kiểu `tsc --noEmit` & `eslint` | 0 lỗi | **0 lỗi** |
+| Dựng `npm run build` (`next build`) | 22 route, 0 lỗi | **22 route, 0 lỗi** |
+| Tương tác Tử Vi (`kiem_tuong_tac_tu_vi.mjs`) | 36/36 (C+W) | **36/36 đạt, 0 trượt** (Chromium & WebKit) |
+| Trợ năng (`kiem_tro_nang.mjs`) | 0 lỗi (C+W) | **Tất cả đạt, 0 lỗi** (Chromium & WebKit) |
+| Tương phản động (`kiem_tuong_phan.mjs dong`) | 87/87 × 3 + ca động đạt | **87/87 × 3 theme + mọi ca động đạt** |
+| Bộ ảnh đối chiếu (`chup_alt.mjs`) | 52 ảnh | **52 ảnh, 0 tràn ngang, 0 lỗi console, đã kiểm mắt Sáng & Tối** |
+
+## 3. Đã đổi gì
+
+- [linh-thu-trien.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/trang-chu/linh-thu-trien.tsx): thiết kế lại trọn bộ `22` path chữ Điền Thể trong `TRIEN_VIET_CHI` (`Tý`–`Hợi`) và `TRIEN_VIET_CAN` (`Giáp`–`Quý`) trên hệ quy chiếu vuông `viewBox="0 0 48 48"`, chuyển `ChuTrienDiaChi` và `ChuTrienThienCan` sang `fillRule="nonzero"` (đa giác dương thuận chiều kim đồng hồ kết hợp lỗ âm ngược chiều kim đồng hồ để loại bỏ triệt để hiện tượng đục trắng giao nhau của `evenodd`). Áp dụng quy tắc tạo hình học từ các bản mẫu **Chữ Điền Thể Quốc ngữ**: trụ dọc dày (`~4,5–5,2`), xà ngang thanh (`~3,8–4,2`), mũ `^` vát đỉnh phẳng, dấu `sắc` hình thang vươn chéo lên góc phải trên, dấu `nặng` dạng thanh gạch ngang vững dưới chân chữ, và kỹ thuật **bù đắp âm dương** (mái che `T`, đuôi `Q` đỡ chân `u`, xếp tầng 2 lớp `[T/u]`, `[N/H]`, `[n/H]`).
+- [ThienBanSvg.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/trang-chu/ThienBanSvg.tsx): đồng bộ khung đặt ấn chữ Điền Thể sang tỷ lệ vuông `1:1` — vòng Thiên Can `tb-q1` (`r = 138`) dùng `16×16` (`translate(-8 -8)`), vòng Địa Chi `tb-q2` (`r = 178.5`) dùng `25×25` (`translate(-12.5 -12.5)`), giữ thoáng hoàn toàn với các đường quỹ đạo đồng tâm.
+- [alt.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt.css): cập nhật kích thước hiển thị ấn vuông `.cg-trien` trên 12 thẻ con giáp 3D thành `23×23px` (màn hình lớn) và `18×18px` (điện thoại `≤ 767px`), chữ Điền Thể chìm ở tâm Thiên Bàn `.tb-tam-chim svg` thành `56%×56%`.
+- [DESIGN.md](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/DESIGN.md): bổ sung đặc tả hình học ấn vuông Điền Thể `48×48` (`fill-rule="nonzero"`, tỷ lệ trụ dọc/ngang, quy tắc dấu thanh và bù đắp âm dương).
+- **Mã băm toàn vẹn dữ liệu lõi (không đổi):** gói luận Tử Vi `v1/mo_ta.json` SHA-256 `D1C1EC716BBA7863B5F36FFE689927B5662458777A2B2E420091F7105962282D` (`15/15` tệp); bộ tính Bát Tự `R12.2` SHA-256 prefix `d59ea815` (`76` tệp).
+
+## 4. Ví dụ
+
+1. **Ấn `Tuất` (sửa lỗi `Tuầt` & cân bằng 3 cột):** Trước đây nét thanh bị kéo từ `(22.5, 3.5)` xuống `(27, 6)` trong hệ tọa độ SVG nên thành dấu `huyền` (`Tuầt`), và 4 chữ cái dàn ngang chật hẹp; nay chia 3 cột cân xứng: cột trái xếp tầng `[T / u]` vuông vức, cột giữa `ấ` có mũ `^` vát đỉnh và **dấu `sắc` (`/`) vươn cao lên góc phải trên**, cột phải chữ `t` kéo suốt chiều cao `y = 3..45`.
+2. **Ấn `Ất` (sửa dấu `sắc` trên mũ `Â`):** Trước dấu thanh nghiêng xuống phải dễ đọc nhầm sang `Ầt`; nay thân `Â` đứng vững bên trái kết hợp mũ `^` lệch trái nhường khoảng âm phải trên cho nêm dấu `sắc` (`/`) hướng rõ lên đỉnh phải, bên cạnh cột `t` có thanh ngang cân trục.
+3. **Ấn `Thân` & `Tân` (mái chữ `T` che lồng âm dương):** Cánh ngang trên của chữ `T` vươn sang phải che trên đầu chữ `h`/`â` (ở `Thân`) và che thẳng trên mũ `â` (ở `Tân`), vừa triệt tiêu khoảng trống thừa phía trên chữ thấp vừa tạo thế gài khóa đặc trưng của chữ Điền Thể.
+4. **Ấn `Quý` (đuôi chữ `Q` quét ngang đỡ đáy):** Vòng chữ `Q` khoét lòng vuông bên trái, phần đuôi đáy kéo dài ngang suốt dưới chân cụm `[u | ý]` ở cao độ `y = 40.8..45`, nâng đỡ toàn khối chữ thay vì để chân `u` và `ý` hẫng rời.
+5. **Ấn `Bính`, `Đinh`, `Canh` & `Nhâm` (xếp tầng phụ âm kép):** Phụ âm cuối `-nh` được xếp chồng 2 tầng `[n / H]` ở nửa phải con dấu (song hành suốt chiều cao với `Bí-`, `Đi-`, `Ca-` ở nửa trái); tương tự `Nhâm` xếp chồng `[N / H]` bên trái đối trọng với `[â | m]` bên phải, giữ độ dày nét đồng đều không bị bẹt.
+6. **Ấn `Tý` & `Tỵ` (thân `T` dạng phướn rủ mở góc trái dưới):** Thay vì đóng khung kín dễ lẫn với chữ `O`/`U`, chân chữ `T` uốn móc gập ở nửa trên–trái và chừa khe âm mở ở góc trái dưới, đối xứng chiều cao với `ý` (có dấu `sắc` `/`) và `ỵ` (có thanh `nặng` gạch ngang dưới chân).
+
+## 5. Chưa xong và rủi ro
+
+- Tương tự Vòng 3.1, hai ảnh chụp toàn trang di động `alt_390_sang_trang_chu_full.png` và `alt_390_toi_trang_chu_full.png` (`3×` DPR, cao `19.164 px`) vẫn chạm ngưỡng cắt bộ đệm GPU `16.384 px` của Chromium khi kết xuất PNG đơn lẻ (trên trình duyệt thực và trong bộ kiểm tự động hiển thị đầy đủ `100%`).
+- Đã đóng máy chủ cổng `3101` và kiểm sạch mọi bất biến (`port3101_listen=0`, `ro_ri=0`, `ca_mau=0`, `core_diff_len=0`; các mẫu tham khảo chữ Điền Thể chỉ lưu ở thư mục nháp ngoài kho Git). Nhánh `alt-thien-ban` mới lưu commit cục bộ, chưa `push`.
+
+## 6. Cần người dùng quyết
+
+1. Xem lại bộ ấn chữ Điền Thể mới trên Trang chủ tại [alt_1440_sang_trang_chu.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_1440_sang_trang_chu.png) và [alt_1440_toi_trang_chu.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_1440_toi_trang_chu.png) để xác nhận độ cân đối và thần thái chữ Triện Việt đã ưng ý.
+2. Cho phép đẩy nhánh `alt-thien-ban` lên kho riêng tư `origin` hoặc gộp vào `main` khi đã duyệt.
+
+---
+
 # Phần IV · Vòng 3.1 — Chữ Triện Việt Điền Thể, 12 Linh Thú Mộc Bản & Chuẩn hóa toàn diện giao diện điện thoại (05/12/2026)
+
+> *(Đã thay phần tạo hình 22 chữ Điền Thể ở Phần V · Vòng 3.2 bên trên: chuyển từ nét mảnh `40×48` sang khối đa giác đặc `48×48` `fillRule="nonzero"`, sửa chuẩn dấu `sắc` ở `Tuất`/`Ất` và bù đắp cân bằng âm dương).*
 
 Thực hiện theo phản hồi trực tiếp của người dùng sau Vòng 3 kèm 3 ảnh đối chiếu mẫu:
 1. Thay toàn bộ chữ Hán Tiểu Triện trên Thiên Bàn và thẻ 3D sang đúng **chữ Triện Việt (Điền Thể Quốc ngữ)** — tạo hình chữ tiếng Việt (`Tý`–`Hợi`, `Giáp`–`Quý`) trong khuôn ấn chữ nhật đứng.

@@ -86,7 +86,7 @@ Vấn Thiên Các theo đuổi tinh thần **Thư tịch Á Đông đương đ�
 
 - **Cảm giác bề mặt:** ấm áp như giấy dó cổ (`#F3EDE2` ở Sáng, `#EEE4D2` ở Ấm) hoặc trang sách sơn mài huyền mặc về đêm (`#0E0C0A` ở Tối), có hạt giấy nhẹ `feTurbulence` (tắt hoàn toàn khi in A4).
 - **Nhịp thở & thứ bậc:** ưu tiên khoảng trống có chủ đích giữa các khối chức năng hơn là chèn thêm viền hay huy hiệu. Năng lượng thị giác tập trung vào một điểm nhấn đỏ son/vàng kim duy nhất trên mỗi vùng nhìn.
-- **Đồ hình & chữ Triện Việt:** sử dụng nét khắc mộc bản Á Đông âm dương (`fill-rule="evenodd"`) cho linh thú thập nhị Địa Chi và **chữ Triện Việt (Điền Thể Quốc ngữ)** tạo hình các tên tiếng Việt (`Tý`–`Hợi`, `Giáp`–`Quý`) trong khuôn ấn chữ nhật đứng cho vòng xoay Thiên Bàn thay vì chữ Hán Tiểu Triện.
+- **Đồ hình & chữ Triện Việt:** sử dụng nét khắc mộc bản Á Đông âm dương (`fill-rule="evenodd"`) cho linh thú thập nhị Địa Chi và **chữ Triện Việt (Điền Thể Quốc ngữ đặc khối)** tạo hình đa giác đặc (`fill-rule="nonzero"`) các tên tiếng Việt (`Tý`–`Hợi`, `Giáp`–`Quý`) trong khuôn ấn vuông `48×48` (mọi cột khóa phẳng trần–đáy, bù đắp âm dương mái `T`/đế `Q`/chồng tầng `n-H`, chuẩn hướng dấu `sắc` `/` và `huyền` `\`) cho vòng xoay Thiên Bàn.
 
 ## Colors
 
