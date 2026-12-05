@@ -232,7 +232,7 @@ function TongQuan({ bai }: { bai: BaiLuan }) {
   );
 }
 
-/** "Bộ máy lá số" (chỉ ở tab căn cứ). R12.3 đọc trực tiếp khối ## Bộ máy lá số (BM_NEN, BM_CAN, BM_CHI); R12.0 dựng dự phòng từ NỀN, NC và các dòng C. */
+/** "Cấu trúc lá số" (chỉ ở tab căn cứ). R12.4 đọc trực tiếp khối ## Cấu trúc lá số (tương thích ngược ## Bộ máy lá số, BM_NEN, BM_CAN, BM_CHI); R12.0 dựng dự phòng từ NỀN, NC và các dòng C. */
 function BoMay() {
   const { p, may, qh, pl } = useNC();
   const nc = pl?.nc || {}, nen = pl?.nen || {}, bm = pl?.boMay;
@@ -251,7 +251,7 @@ function BoMay() {
         <Vung as="article" className="bt-the" o={hop(nenChips)}>
           <h4>{L.nen}</h4>
           {bm?.nen?.loi ? <p>{bm.nen.loi}</p> : null}
-          {dong([[L.nenDong.nhatChu, nc["nhật chủ"]], [L.nenDong.than, nc["thân"]], [L.nenDong.dongKhi, nc["dòng khí"]], [L.nenDong.dauRa, nc["đầu ra"]], [L.nenDong.vuong, nc["vướng"]], [L.nenDong.dieuHau, nc["điều hậu"]], [L.nenDong.cach, cachHien ? L.layTheo(cachHien, nen["lấy theo"] || "?") : undefined], [L.nenDong.soMay, soMayHien]])}
+          {dong([[L.nenDong.nhatChu, nc["nhật chủ"]], [L.nenDong.than, nc["thân"]], [L.nenDong.dongKhi, nc["hướng sinh hóa"] || nc["dòng khí"]], [L.nenDong.dauRa, nc["biểu hiện"] || nc["đầu ra"]], [L.nenDong.vuong, nc["điểm vướng"] || nc["vướng"]], [L.nenDong.dieuHau, nc["điều hậu"]], [L.nenDong.cach, cachHien ? L.layTheo(cachHien, nen["lấy theo"] || "?") : undefined], [L.nenDong.soMay, soMayHien]])}
           <Chips nho ds={nenChips} />
         </Vung>
         {(["can", "chi"] as const).map((t) => {
