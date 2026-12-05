@@ -5,9 +5,9 @@ description: Luận Bát Tự (Tứ Trụ) bằng tiếng Việt từ ngày gi�
 
 # Luận Bát Tự R12
 
-Phiên bản gói: `R12.2`. Các script đi kèm in `R11-calc 1.2`, `R12-may 1.1`, `R12-phieu 2.0`, `R12-kiem 2.0`, `R11-docx 1.0`.
+Phiên bản gói: `R12.3`. Các script đi kèm in `R11-calc 1.3`, `R12-may 1.2`, `R12-phieu 2.1`, `R12-kiem 2.1`, `R11-docx 1.0`; hợp đồng phiếu `1.0` (`HOP_DONG_PHIEU.md`).
 
-R12 thêm Phiếu máy (`phieu_may.py`) và thẻ tri thức (`knowledge/`): máy làm phần đếm được, mô hình chốt một dòng NỀN rồi luận mọi chương từ đó, mỗi kết luận ghi mã thẻ và độ chắc.
+R12.3 giữ trọn phương pháp luận R12.2 (Phiếu máy `phieu_may.py` và thẻ tri thức `knowledge/`), bổ sung chuẩn đầu ra rõ cho giao diện (câu định giọng `DG`, khối `Bộ máy lá số`, lý giải `lý:` ở từng kết luận, thẻ nối đoạn `<!-- K... -->`, chip căn cứ kèm chữ + trụ, khóa 3 nhãn độ chắc) và cờ `--so-nam` cho `bazi_calc.py`.
 
 **Trên Windows:** nếu `python3` không chạy (Windows hay trỏ `python3` vào cửa hàng ứng dụng) thì dùng `python`. Không dùng dấu `>` để ghi tệp vì PowerShell ghi sai bảng mã; mọi script đã có tham số ghi tệp riêng (`--luu`, `--ra`). Script tự in tiếng Việt bằng UTF-8.
 
@@ -67,11 +67,11 @@ Tài liệu phương pháp trong `references/` chỉ mở khi cần kiểm một
 Mọi script chỉ cần Python 3, không cần cài thư viện.
 
 - **Nền tảng có thư mục skill** (Claude, Antigravity, Gemini Web khi skill được cài qua phần cài đặt skill): chạy trực tiếp `python3 <thư mục skill>/scripts/<tên script>.py`. Không cần đoạn mã dưới đây.
-- **Khi skill chỉ có dưới dạng tệp ZIP tải vào cuộc trò chuyện:** lần đầu trong mỗi cuộc trò chuyện, chạy đoạn sau trong công cụ Python. Đoạn này tìm đúng gói `R12.2`, giải nén vào `./r12/` và chạy tự kiểm. Từ đó gọi script bằng `python3 r12/scripts/<tên script>.py`.
+- **Khi skill chỉ có dưới dạng tệp ZIP tải vào cuộc trò chuyện:** lần đầu trong mỗi cuộc trò chuyện, chạy đoạn sau trong công cụ Python. Đoạn này tìm đúng gói `R12.3`, giải nén vào `./r12/` và chạy tự kiểm. Từ đó gọi script bằng `python3 r12/scripts/<tên script>.py`.
 
 ```python
 import glob, os, zipfile, hashlib, subprocess, sys
-CAN = 'R12.2'
+CAN = 'R12.3'
 def dung_goi(z):
     try:
         with zipfile.ZipFile(z) as f:
