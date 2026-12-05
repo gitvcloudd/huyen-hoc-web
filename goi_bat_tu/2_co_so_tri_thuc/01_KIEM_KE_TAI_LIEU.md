@@ -15,11 +15,11 @@ Cơ sở tri thức R12 phải bù đúng chỗ thiếu này: tầng tri thức 
 | `evidence/SOURCE_REAUDIT.md` (RA01 đến RA24) | khoảng 12.900 từ, trích Trích Thiên Tủy bản dịch có số trang PDF | Tầng B: tính tình (chương 24, tr.173 đến 179 gần như đủ), nguyên lưu, cương nhu, phấn ức, lục thân, hôn nhân, điều hậu |
 | `evidence/SOURCE_DIFFERENTIATION.md` (DF01 đến DF14) | khoảng 11.900 từ | Tầng B: chức năng trợ lực, Ấn, Tỷ Kiếp, tính tình đổi theo vận |
 | `evidence/SOURCE_A3` đến `SOURCE_E_CROSS_AUDIT` | khoảng 22.000 từ | Ranh giới theo miền (học, gia đình, con cái, địa vị, sức khỏe, pháp lý, di chuyển, vận) và mệnh lệ có kết quả |
-| `references/02` đến `11`, `15`, `16`, `19` | khoảng 19.000 từ | Tầng C: thứ tự luận, điều kiện tương tác can chi, cách cục thành bại, dụng thần phân hệ, Manh phái khách chủ, tố công |
+| `references/02` đến `11`, `15`, `16`, `19` | khoảng 19.000 từ | Tầng C: thứ tự luận, điều kiện tương tác can chi, cách cục thành bại, dụng thần phân hệ, Manh Phái khách chủ, tố công |
 | `rules/nen/*.csv` | 10 bảng đã kiểm | Nền tính toán, đã nằm trong `bazi_calc.py` |
 | `rules/dung_than/BANG_TRA_120_DIEU_HAU.csv` | 120 ô, 116 ô `SOURCE_PENDING` | Chưa dùng được làm căn cứ chắc |
 
-**Phát hiện quan trọng:** chương Tính Tình của Trích Thiên Tủy (bản trong `evidence`, tr.173 đến 179) có sẵn một hệ thống đọc tính cách theo dòng khí, gồm khoảng 20 mệnh lệ (ca 401 đến 422). Quy tắc mình đưa vào R11.7 cho ca Vũ Quang Trung (lửa quá mạnh được thấp thổ Sửu thu thì người điềm, không phô) chính là câu "hỏa liệt mà tính táo... dụng thấp thổ để nhuận" kèm ca 405 và 416 trong chương này. Nghĩa là quy tắc đó có nguồn, không phải khớp riêng một ca. Tầng tính cách của R12 sẽ dựng từ toàn bộ chương này.
+**Phát hiện quan trọng:** chương Tính Tình của Trích Thiên Tủy (bản trong `evidence`, tr.173 đến 179) có sẵn một hệ thống đọc tính cách theo chiều sinh tiết ngũ hành, gồm khoảng 20 mệnh lệ (ca 401 đến 422). Quy tắc mình đưa vào R11.7 cho một ca mẫu (hỏa quá mạnh được thấp thổ Sửu thu thì tính tình điềm tĩnh, không phô trương) chính là câu "hỏa liệt mà tính táo... dụng thấp thổ để nhuận" kèm ca 405 và 416 trong chương này. Nghĩa là quy tắc đó có nguồn sách rõ ràng, không phải suy đoán riêng một ca. Tầng tính cách của R12 sẽ dựng từ toàn bộ chương này.
 
 ## 3. Kho sách gốc
 
@@ -35,5 +35,5 @@ Cách xử lý tạm thời:
 
 1. **Tri thức tích cực có điều kiện** cho chín miền (xem mục 1).
 2. **Không gian kết quả hiện đại:** sách cổ nói khoa cử, làm quan, binh nghiệp; người đọc hôm nay có hàng chục kiểu nghề, kiểu gia đình, kiểu quan hệ. Phải có bảng chuyển từ chức năng cổ sang các khả năng hiện đại (Tầng A).
-3. **Đặc trưng cấu trúc tính được bằng máy:** điểm lực ngũ hành theo mùa và vị trí, hành vượng nhất, đường tiết, kích thần, thấp thổ hay táo thổ, đầu ra tĩnh hay động. Hiện `bazi_calc.py` chưa tính những thứ này, nên mô hình phải tự ước lượng.
+3. **Đặc trưng cấu trúc tính được bằng máy:** điểm lực ngũ hành theo mùa và vị trí, hành vượng nhất, đường sinh tiết, hành khắc xung vào khối vượng, thấp thổ hay táo thổ, biểu hiện thấu can hay ẩn tàng trong chi. Hiện `bazi_calc.py` chưa tính những phần này, nên mô hình phải tự ước lượng.
 4. **Chuyển lời cổ sang lời hiện đại trung tính:** sách cổ dùng nhãn đạo đức ("hung bạo vô lễ", "tiểu nhân", "lòng dạ đàn bà"). Thẻ phải chuyển thành hành vi quan sát được và bỏ phán xét.

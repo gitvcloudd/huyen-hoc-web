@@ -16,4 +16,4 @@ Chỉ nạp nhóm liên quan đến câu hỏi đang giải. Đây là trích đ
 
 [E_CROSS_AUDIT](../evidence/SOURCE_E_CROSS_AUDIT.md): E001, E002, E003, E004, E005, E006, E007, E008, E009.
 
-Đọc thêm [SOURCE_REAUDIT](../evidence/SOURCE_REAUDIT.md) cho RA01–RA24 và [đường giải](15_DUONG_GIAI_VA_PHAM_VI.md). Thẻ ngắn kế thừa chỉ là mẩu nhắc; dùng phần Coherent source unit khi so mệnh lệ. Không lấy chart của ca kế tiếp trong một mẩu cắt làm chart của ca đang bàn. RULE_ONLY không là một analogue đủ dữ kiện.
+Đọc thêm [SOURCE_REAUDIT](../evidence/SOURCE_REAUDIT.md) cho RA01–RA24 và [đường giải](15_DUONG_GIAI_VA_PHAM_VI.md). Thẻ ngắn kế thừa chỉ là mẩu nhắc; dùng phần đơn vị trích liền mạch khi so mệnh lệ. Không lấy lá số của ca kế tiếp trong một mẩu cắt làm lá số của ca đang bàn. Mẩu quy tắc đơn lẻ (`RULE_ONLY`) không phải ca đối chiếu tương đồng đủ dữ kiện.

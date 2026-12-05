@@ -21,7 +21,7 @@
 
 ## 2. Cách đọc lá số
 
-- **Tính cách** đọc theo thứ tự ở `engine/02` mục 8 (dòng khí và đầu ra trước, nhãn Thập Thần sau), từ toàn cục: mùa sinh, cường nhược, đường sinh, chế, tiết, dẫn, và chỗ có lực. Không lấy hình tượng một hành làm tính tình (Hỏa mạnh chưa phải nóng tính, Thủy mạnh chưa phải mềm mỏng). Cương nhu không trùng âm dương.
+- **Tính cách** đọc theo thứ tự ở `engine/02` mục 8 (hướng sinh hóa và biểu hiện trước, nhãn Thập Thần sau), từ toàn cục: mùa sinh, cường nhược, đường sinh, chế, tiết, dẫn, và chỗ có lực. Không lấy hình tượng một hành làm tính tình (Hỏa mạnh chưa phải nóng tính, Thủy mạnh chưa phải mềm mỏng). Cương nhu không trùng âm dương.
 - **Điều kiện phát huy và bị kìm** đọc theo trạng thái thông hay tắc của hỉ dụng (Trích Thiên Tủy gọi là phấn và ức). Khi đường hỉ dụng thông, năng lực phát huy; khi bị chặn hoặc mất lực, người đó bị kìm. Không dùng thuật ngữ này trong bài cho người xem.
 - **Cách quyết định và phản ứng** cần cầu nối từ chức năng của thần cụ thể (Tài, Quan Sát, Thực Thương, Ấn, Tỷ Kiếp) tới hành vi. Không suy ra rút lui hay tranh cãi chỉ vì cục bị tắc.
 - **Phần bền và phần đổi:** đặc điểm thuộc cấu trúc nguyên cục giữ suốt đời; đại vận có thể đổi môi trường phát huy hoặc đổi đường đi của cùng một chức năng.

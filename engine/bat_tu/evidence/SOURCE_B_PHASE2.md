@@ -1,6 +1,6 @@
 # Thẻ nguồn B_PHASE2
 
-Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. CASE có đủ phần chart/điều kiện mới dùng làm analogue; RULE_ONLY là nền nguyên lý. Lời nguồn thuật khác dữ kiện đã xác minh, Project inference khác lời nguồn. Không đổi chart hoặc nhập ca kế tiếp.
+Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. Hồ sơ ca bệnh (`CASE`) có đủ lá số và điều kiện mới dùng làm ca đối chiếu tương đồng; quy tắc đơn lẻ (`RULE_ONLY`) chỉ là nền nguyên lý. Lời sách nguồn thuật lại khác với dữ kiện đã xác minh; nhận xét dự án khác với lời sách nguồn. Không sửa lá số hay gộp ca kế tiếp.
 
 ## B201
 
@@ -8,7 +8,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 3 - Phụ Mẫu
@@ -54,7 +54,7 @@ lò, ngày giờ gặp Kiếp, tất phá bại.
 không phú cũng quý; là kỵ thần của nhật chủ, không bần cũng tiện, nên xem xét kỹ càng.
 ```
 
-Project inference: Nguyên chú đã yêu cầu linh hoạt ngoài sao cha mẹ.
+Nhận xét dự án: Nguyên chú đã yêu cầu linh hoạt ngoài sao cha mẹ.
 
 Giới hạn: 
 
@@ -64,7 +64,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 3 - Phụ Mẫu
@@ -110,7 +110,7 @@ lò, ngày giờ gặp Kiếp, tất phá bại.
 không phú cũng quý; là kỵ thần của nhật chủ, không bần cũng tiện, nên xem xét kỹ càng.
 ```
 
-Project inference: Nhâm chú phản bác tính cứng của phép sao cha mẹ trong nguyên chú.
+Nhận xét dự án: Nhâm chú phản bác tính cứng của phép sao cha mẹ trong nguyên chú.
 
 Giới hạn: 
 
@@ -120,7 +120,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 3 - Phụ Mẫu
@@ -166,7 +166,7 @@ lò, ngày giờ gặp Kiếp, tất phá bại.
 không phú cũng quý; là kỵ thần của nhật chủ, không bần cũng tiện, nên xem xét kỹ càng.
 ```
 
-Project inference: Năm tháng với ngày giờ phối hợp quyết định quan hệ hậu thuẫn trong phép này.
+Nhận xét dự án: Năm tháng với ngày giờ phối hợp quyết định quan hệ hậu thuẫn trong phép này.
 
 Giới hạn: 
 
@@ -176,7 +176,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 242 - Đinh Tị - Tân Hợi - Mậu Tý - Mậu Ngọ
@@ -188,7 +188,7 @@ vận Đinh Mùi, vận chuyển nam phương, liên tiếp Bính Ngọ là 20 n
 doanh đều đạt thành tựu to lớn, phát tài hơn 10 vạn.
 ```
 
-Project inference: Ca242 phân tổ nghiệp, thế hệ cha và tự thân vận sau; không gộp xuất thân với thành tựu.
+Nhận xét dự án: Ca242 phân tổ nghiệp, thế hệ cha và tự thân vận sau; không gộp xuất thân với thành tựu.
 
 Giới hạn: Source-reported case, not independently verified biography or universal prediction rule.; Original spelling and all source chart data retained; no outcome-based repairs.
 
@@ -198,7 +198,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 4 - Huynh Đệ
@@ -242,7 +242,7 @@ Lưu Bá Ôn – Nhậm Thiết Tiều                    Tuvilyso.org          
 thật kỹ.
 ```
 
-Project inference: Kiếp có thể trợ lực trong câu hỏi huynh đệ.
+Nhận xét dự án: Kiếp có thể trợ lực trong câu hỏi huynh đệ.
 
 Giới hạn: 
 
@@ -252,7 +252,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 4 - Huynh Đệ
@@ -296,7 +296,7 @@ Lưu Bá Ôn – Nhậm Thiết Tiều                    Tuvilyso.org          
 thật kỹ.
 ```
 
-Project inference: Chức năng hóa giải cạnh tranh thay vì mặc định Kiếp xấu.
+Nhận xét dự án: Chức năng hóa giải cạnh tranh thay vì mặc định Kiếp xấu.
 
 Giới hạn: 
 
@@ -306,7 +306,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 244 - Đinh Hợi - Nhâm Dần - Bính Tý - Đinh Dậu
@@ -318,7 +318,7 @@ Hợi hợp mà hóa Ấn, lấy tạp thành ơn. Chi giờ Dậu Tài tinh, si
 liền học hành, hơn nữa anh yêu em kính.
 ```
 
-Project inference: Ca244 hậu nghiệm hỗ trợ lẫn nhau; không chuyển số anh em của ca thành rule.
+Nhận xét dự án: Ca244 hậu nghiệm hỗ trợ lẫn nhau; không biến số anh chị em của ca thành quy tắc chung.
 
 Giới hạn: Source-reported case, not independently verified biography or universal prediction rule.; Original spelling and all source chart data retained; no outcome-based repairs.
 
@@ -328,13 +328,13 @@ LT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Càn tạo : Cha mẹ ly dịgiáp giáp ất giáp ( ngọ mùi thân dậu ) tuất tuất dậu thânĐại vận : Ngày 4 tháng 12 khởi vận Ất bính đinh mậu kỷ canh tân nhâm Hợi tý sửu dần mão thìn tị ngọ Số tuổi 4 15 25 35 45 55 65 75Năm phân 97.4 2008 2018 2028 2038 2048 2058 2068giáp là cướp , nơi này khi mẫu nhìn , mà tài là tuất , khi phụ nhìn . tài trước khi mộ gốc khắc phụ , nhưng dậu tuất xuyên , tỏ rõ muốn rời khỏi phụ , không có duyên phận , không nhất định là khắc chết . giáp mẫu phục ngâm đến lúc đó thượng , rơi vào thân địa , thân khi cha ghẻ . cố theo mẫu tái giá .
 ```
 
-Project inference: Nguồn phân xa cách cha với cái chết; không suy tử vong từ quan hệ yếu.
+Nhận xét dự án: Nguồn phân xa cách cha với cái chết; không suy tử vong từ quan hệ yếu.
 
 Giới hạn: Lowercase and spelling preserved; parentheses are retained without assuming they are extra natal columns.
 
@@ -344,13 +344,13 @@ LT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Khôn tạo : Cha mẹ khí nuôi Kỷ tân bính quý ( thìn tị tuất hợi ) Tị mùi thân tịĐại vận : Ngày 29 tháng 9 khởi vậnNhâm quý giáp ất bính đinh mậu kỷ Thân dậu tuất hợi tý sửu dần mão Số tuổi 1 12 22 32 42 52 62 72Năm phân 1989 2000 2010 2020 2030 2040 2050 2060Thương quan ngồi mẫu quan hệ không tốt, năm ất hợi cha mẹ nháo ly hôn, năm đinh sửu ly dị. Phụ thân tìm người thứ ba, tìm người bạn gái. mình sống ở nhà bà nội. Phân tích : Kỷ tị là mẹ, thân là cha, một thân phối hai tị, trên giờ tị là bạn gái cha. Năm hợi xung phá tị thân hợp, tượng cha mẹ chia lìa. Mẫu mang thương quan, không nuôi mình. Phụ tinh hợp tinh, không nghĩ đến mình. Bính tân hợp đến nguyệt lệnh, mùi là bà nội .
 ```
 
-Project inference: Nữ ca Kỷ Tị sống với bà: owner, người chăm sóc và nơi ở khác sao cha/mẹ đơn giản.
+Nhận xét dự án: Nữ ca Kỷ Tị sống với bà: chủ sở hữu, người chăm sóc và nơi ở là các yếu tố khác với phép nhìn sao cha mẹ đơn thuần.
 
 Giới hạn: Residence/care by grandmother is reported; ownership of the residence is not supplied.; Printed ages/year rows retained even where chronological spacing or typing appears anomalous; no repairs.
 
@@ -360,13 +360,13 @@ MP; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 4, tứ trụ cung vị hoàn đại biểu bất đồng tuổi tác cùng bất đồng quan hệ , trụ năm đại biểu người ngoài, bề trên hoặc người già; trụ tháng đại biểu cùng học, đồng sự, lãnh đạo; nhật chi đại biểu người vô cùng thân cận; trụ giờ đại biểu thế hệ sau, đệ tử, bạn bè, thuộc hạ.
 ```
 
-Project inference: Cung vị đa role trong Manh phái, không chung một tác nhân.
+Nhận xét dự án: Cung vị đảm nhận nhiều vai trò trong Manh Phái, không quy về một tác nhân duy nhất.
 
 Giới hạn: 
 
@@ -376,13 +376,13 @@ TB; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Kỳ 6. Luận về “chủ, khách” trong bát tự"Khách chủ" là mệnh học trọng yếu nhất , chư thư chưa bao giờ bàn về và. Ta tại 《 Phong Tập 》 hướng dẫn đọc lần đầu công bố, nhưng chưa tường tận bàn về. Đầu tiên, lấy nhật chủ là chủ, can chi khác là khách; với lại lấy nhật trụ là chủ, trụ khác là khách; với lại lấy nhật thì là chủ, năm tháng là khách; lấy kề sát nhật chủ là chủ, rời xa nhật chủ là khách; tái lấy bát tự là chủ, đại vận lưu niên là khách; cuối cùng lấy bát tự, đại vận là chủ, thái tuế là khách. Tiếp theo, lấy lục thần xem, lộc ấn tỷ kiên là chủ, các thần khác là khách; thực thần, tài tinh là chủ, sát nhận kiếp là khách. Cuối cùng, lấy dụng thần hỉ thần là chủ, kỵ thần cừu thần là khách.Như vậy khách chủ quan hệ rất phức tạp ,yêu cầu biến thông. Lấy ta là chủ, thân nhân là khách, cha mẹ ta đối với ta là người khác, nhưng đối với nhà của ta lại là nhất bộ phận, theo thân duyên quan hệ , càng bàng hệ thân quyến càng gần "Khách" và rời xa "Chủ" . Như vậy tòng trong bát tự có thể nhận biết cát hoặc hung chuyện là phát sinh tại chính mình hay là thân nhân. Đồng thời khả lấy phân biệt cát hung tính chất và nghiêm trọng trình độ. Vì sao thọ chi tinh xác định là nhật chủ, lộc, ấn, thực thần và tài tinh, bởi vì chúng nó là "Chủ ", là cùng tánh mạng thân thiết.
 ```
 
-Project inference: Khách Chủ tương đối theo đơn vị xét, không cố định chỉ năm tháng/ngày giờ.
+Nhận xét dự án: Khách Chủ tương đối theo đơn vị xét, không cố định chỉ năm tháng/ngày giờ.
 
 Giới hạn: 
 
@@ -392,12 +392,12 @@ LT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 ● Càn tạo : Cha mẹ ly dịtân mậu canh kỷ ( ngọ mùi dần mão ) hợi tuất dần mãoĐại vận : 8 tuổi vận đinh bính ất giápdậu thân mùi ngọTrải qua : Thân dậu vận không học tập, đánh nhau. Năm kỷ tị 19 tuổi có đại sự xảy ra, đánh giáo viên, sau bồi thường tiền rồi bị đuổi học. Cha mẹ năm quý mùi khi hắn mới ba tuổi ly hôn, sống cùng mẹ. Phân tích : Hợi là mẹ, mão là cha. Vì sao mão làm cha, bởi vì mão hợp tuất, hợp đến cung vị phụ thân. Hợi bị tuất khắc mà hợp đến dần, ý xa cách cha, dần là cha dượng.
 ```
 
-Project inference: Ca có xung đột, hệ quả học và gia đình; nguồn kể không chứng minh quan hệ nhân quả gia đình gây bạo lực.
+Nhận xét dự án: Ca có xung đột, hệ quả học và gia đình; nguồn kể không chứng minh quan hệ nhân quả gia đình gây bạo lực.
 
 Giới hạn: Source reports compensation and expulsion, not a criminal conviction.; The shared source case does not establish a causal link from parental divorce to violence.

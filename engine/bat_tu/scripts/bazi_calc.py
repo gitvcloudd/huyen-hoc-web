@@ -14,7 +14,7 @@ Cách dùng:
 
 Dữ liệu VSOP87D: Bretagnon & Francou (1988), rút gọn các số hạng nhỏ.
 """
-VERSION = 'R11-calc 1.3'
+VERSION = 'R11-calc 1.4'
 HOP_DONG = '1.0'
 
 
@@ -434,7 +434,7 @@ def pair_relations(a, b):
         x = '%s xung %s (lục xung)' % (CHI[ba], CHI[bb])
         kho = [KHO[c] for c in (ba, bb) if c in KHO]
         if kho:
-            x += '; chạm %s, cần xét điều kiện mở khố' % ' và '.join(kho)
+            x += '; tác động vào %s, cần xét điều kiện mở khố' % ' và '.join(kho)
         out.append(x)
         if sa is not None and sb is not None and (frozenset((sa, sb)) in CAN_XUNG or
                                                    (HANH_CAN[sa] + 2) % 5 == HANH_CAN[sb] or (HANH_CAN[sb] + 2) % 5 == HANH_CAN[sa]):
@@ -888,7 +888,7 @@ def render(c, dh):
     if dh:
         a('- Ô %s (%s sinh tháng %s), mức nguồn %s.' % (dh['id'], dh['day_stem'], dh['month_branch'], dh['source_grade']))
         a('- Dụng chính ứng viên: %s' % dh['candidate_main'])
-        a('- Hỷ ứng viên: %s' % dh['candidate_favorable'])
+        a('- Hỉ ứng viên: %s' % dh['candidate_favorable'])
         a('- Kỵ ứng viên: %s' % dh['candidate_unfavorable'])
         a('- Cách dùng: %s' % dh['use_rule'])
     else:

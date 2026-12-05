@@ -31,7 +31,7 @@ Cách Dương Nhận, Kiến Lộc, Nguyệt Kiếp và ngoại cách cần **b�
 
 **Lượt 3: tìm cứu ứng.** Khi Quan gặp Thương, có thể có Ấn chế Thương theo phối trí; khi Tài gặp Kiếp, có thể nhờ Thực hóa Kiếp sinh Tài hoặc Quan chế Kiếp; khi Ấn gặp Tài có thể có Kiếp giải hoặc phối trí không hại nhau. Cứu ứng có tác dụng thật hay chỉ là một thần xuất hiện phải xét tiếp can thấu, căn khí, quan hệ, vận.
 
-**“Thành cách” là kết quả xét điều kiện trong một lá số cụ thể, không phải nhãn cố định từ bảng tên cách.
+**“Thành cách” là kết quả xét điều kiện trong một lá số cụ thể, không phải nhãn cố định từ bảng tên cách.**
 
 ## 4. Phân biệt các đường Sát
 
@@ -65,7 +65,7 @@ Chỉ khi đã xác lập **cơ chế thành/bại/cứu ứng của nguyên c�
 ## 8. Bảng quyết định trường phái và loại kết luận
 
 1. Nếu câu hỏi về tổng thể, nghề nghiệp, dụng thần: thử trục Tử Bình và Cách Cục, nhưng nếu cấu trúc mệnh cục cho thấy căn khí/điều hậu chi phối thì phải xét điều kiện ấy.
-2. Nếu cơ chế về Khách–Chủ, cung vị, làm công nổi bật: có thể chọn Manh Phái làm trục chính, còn Cách Cục làm đối chiếu khi có ích. Không buộc cả hai phải cho chung một câu.
+2. Nếu cơ chế về Khách–Chủ, cung vị, tác công (tố công) nổi bật: có thể chọn Manh Phái làm trục chính, còn Cách Cục làm đối chiếu khi có ích. Không buộc cả hai phải cho chung một câu.
 3. Nếu đọc Điều Hậu: điều hậu chỉ được chọn trục chính khi nó thực sự là nút thắt theo nhật can + tiết sinh; không buộc hiện diện trong mọi bài luận.
 4. Bất kỳ trục nào cũng không được nhảy từ một thần đơn lẻ sang phán đoán cụ thể khi thiếu tiền đề, nhưng khi đủ dữ kiện phải đưa ra được **nhận định xu hướng đời sống rõ ràng**, không chỉ liệt kê thuật ngữ.
 

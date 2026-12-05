@@ -20,7 +20,7 @@ Hợp có thể là hợp tác, ràng buộc hoặc làm thay đổi quan hệ k
 | Đinh – Nhâm | Mộc | phát hiện có hợp, **chưa xét hóa** |
 | Mậu – Quý | Hỏa | phát hiện có hợp, **chưa xét hóa** |
 
-**Dị biệt trường phái quan trọng:** Trong *Manh phái sơ, Trung, Cao cấp mệnh lý học.docx*, phần **Lễ 3: Thiên Can ngũ hợp**, tác giả nêu rõ **“Thiên Can ngũ hợp chỉ nói hợp không nói hóa”** khi triển khai cách luận Manh Phái. Vì thế, nếu trục luận đang chọn là Manh Phái, ngũ hợp dùng để xét chiếm hữu, ràng buộc, hợp tác hoặc hành vi Tố Công; không ép đối tượng phải chứng minh “chân hóa khí” theo công thức của Tử Bình. Ngược lại, nếu theo nhánh Tử Bình bàn hóa cách, phải xét điều kiện thành hóa. Hai cách gọi đều cần ghi nguồn và phạm vi, không gộp thành một phép tính mặc định.
+**Dị biệt trường phái quan trọng:** trong sách *Manh Phái Sơ, Trung, Cao Cấp Mệnh Lý Học*, phần **Lệ 3: Thiên Can ngũ hợp**, tác giả nêu rõ **“Thiên Can ngũ hợp chỉ nói hợp không nói hóa”** khi triển khai cách luận Manh Phái. Vì thế, nếu trục luận đang chọn là Manh Phái, ngũ hợp dùng để xét chiếm hữu, ràng buộc, hợp tác hoặc hành vi Tố Công; không ép đối tượng phải chứng minh “chân hóa khí” theo công thức của Tử Bình. Ngược lại, nếu theo nhánh Tử Bình bàn hóa cách, phải xét điều kiện thành hóa. Hai cách gọi đều cần ghi nguồn và phạm vi, không gộp thành một phép tính mặc định.
 
 **Điều kiện để chuyển lên nhận định hóa khí:** kiểm Nguyệt Lệnh có trợ khí dự kiến không, chi có phù hợp cục ấy không, đối tượng hợp có căn và có bị can khác tranh hợp hay khắc phá không, hợp có phải chỉ trói nhau, giả hóa hay thật hóa theo sách đang dùng. Bốn điều kiện “chân hóa” trong Refcheck chưa được đối chiếu trọn câu Hán, nên không gắn một công thức duy nhất cho mọi trường hợp.
 
@@ -31,7 +31,7 @@ Hợp có thể là hợp tác, ràng buộc hoặc làm thay đổi quan hệ k
 | Cặp chi | Nhận diện | Điều kiện luận tiếp |
 |---|---|---|
 | Tý – Sửu | lục hợp | có thể xét ràng buộc/thổ theo một số nguồn, chưa tự đổi Thủy–Thổ |
-| Dần – Hợi | lục hợp | xét Mộc và can tàng/khí gốc; với Manh có thể xét hợp trói |
+| Dần – Hợi | lục hợp | xét Mộc và can tàng/khí gốc; với Manh Phái có thể xét hợp trói |
 | Mão – Tuất | lục hợp | xét hướng Hỏa và trạng thái chi |
 | Thìn – Dậu | lục hợp | xét hướng Kim, kho và gốc |
 | Tỵ – Thân | lục hợp | xét hướng Thủy, đồng thời có thể thuộc quan hệ hình trong bộ phái khác |
@@ -108,13 +108,13 @@ Cần giữ một chuỗi kiểm tra tối thiểu:
 1. **Sự kiện hình thức:** “Tỵ–Hợi xung, trụ tháng/trụ ngày”.
 2. **Vị trí:** quan hệ với cung ngày, cung tháng, can tàng nào, Khách/Chủ phân bổ ra sao.
 3. **Bối cảnh:** tháng sinh, căn khí, lực và các hợp/xung khác có thể thay kết quả.
-4. **Thuật pháp:** Tử Bình dùng nó trong thành bại cách cục; Manh dùng xét Tố Công và cung vị; Điều Hậu có thể xem ảnh hưởng khí hậu nếu phù hợp.
+4. **Thuật pháp:** Tử Bình dùng nó trong thành bại cách cục; Manh Phái dùng xét Tố Công và cung vị; Điều Hậu có thể xem ảnh hưởng khí hậu nếu phù hợp.
 5. **Lời kết:** một hoặc vài xu hướng có điều kiện, giải thích được vì sao ưu tiên hướng chính.
 6. **Thời gian:** chỉ nêu khi có Đại Vận/Lưu Niên và quy tắc ứng kỳ tương ứng. Không suy từ xung trong nguyên cục thành “năm X chắc chắn xảy ra”.
 
 ## 10. Đầu ra dành cho Skill và ledger chat/DOCX
 
-Tầng dữ kiện của tập 03 trả `relationships[]` với vị trí trụ, loại quan hệ, `school` nếu là dị bản và `condition`. Tầng cơ chế luận trả nhận định **ứng viên**, chưa là dự báo. Khi ghi kết luận có mã ở ledger phiên 2, bắt buộc lưu `fact_ids`, `rule_ids`, phép luận chủ đạo và điều kiện kiểm. Như vậy, hỏi riêng hôn nhân và hỏi tài vận không được tùy ý đảo ý nghĩa của cùng một xung/hợp mà không ghi lý do.
+Tầng dữ kiện của tập 03 trả danh sách quan hệ `relationships[]` với vị trí trụ, loại quan hệ, nhãn trường phái nếu là dị bản và điều kiện kèm theo. Tầng cơ chế luận trả nhận định **ứng viên**, chưa là dự báo. Khi ghi kết luận có mã ở hồ sơ nhận định phiên 2, bắt buộc lưu mã dữ kiện `fact_ids`, mã quy tắc `rule_ids`, phép luận chủ đạo và điều kiện kiểm. Như vậy, hỏi riêng hôn nhân và hỏi tài vận không được tùy ý đảo ý nghĩa của cùng một xung/hợp mà không ghi lý do.
 
 Ví dụ trong cuộc trò chuyện: “Dần–Hợi có lục hợp, nhưng cung ngày Hợi đồng thời chịu Tỵ–Hợi xung. Vì vậy chưa thể coi hợp này luôn thuận. Theo Manh Phái, cần xét xem mối quan hệ nào thực hiện công và công thần có bị phá hay không.”
 
@@ -138,13 +138,13 @@ Ví dụ trong cuộc trò chuyện: “Dần–Hợi có lục hợp, nhưng cu
 - kho kiểm toán dự án lưu bảng lớn, mệnh lệ và khẩu quyết bản gốc để tra chéo.
 
 **Kết luận nghiệp vụ:** tập 03 cung cấp sự chính xác của *quan hệ và vị trí*, còn tác dụng của nó đối với một lá số phải đi qua điều kiện nguồn và phép luận. Nhận diện càng đầy đủ càng giúp người luận lựa chọn cơ chế chính; **không biến nhiều nhãn thành một lời phán chắc**.
-## 12. Relation ngoài matrix
+## 12. Quan hệ ngoài ma trận
 
-Nếu `MA_TRAN_144_CAP_CHI.csv` trả `không có quan hệ trong bảng đang xét`, model không được tự nhập một quan hệ từ trí nhớ chung vào fact layer.
+Nếu `MA_TRAN_144_CAP_CHI.csv` trả `không có quan hệ trong bảng đang xét`, mô hình không được tự nhập một quan hệ từ trí nhớ chung vào tầng dữ kiện.
 
-Một phép bán hợp, củng hợp, phá hoặc kỹ thuật school-specific ngoài matrix chỉ được dùng khi:
-- ghi school/method;
-- có source pointer trong gói;
+Một phép bán hợp, củng hợp, phá hoặc kỹ thuật riêng của từng trường phái ngoài ma trận chỉ được dùng khi:
+- ghi rõ trường phái và phương pháp;
+- có chỉ dẫn tài liệu nguồn trong gói;
 - nêu điều kiện;
-- không nâng nó thành cục hoàn chỉnh nếu source chưa cho.
+- không nâng nó thành cục hoàn chỉnh nếu tài liệu nguồn chưa cho phép.
 

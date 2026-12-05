@@ -21,13 +21,13 @@ Tính cách tách thành các trục độc lập. Mỗi trục có hai cực v�
 | TC.NL | Hướng năng lượng | bộc ra ngoài: nói, làm, phản ứng nhanh | dồn vào trong: làm sâu, ít phô |
 | TC.PV | Phạm vi chú ý | rộng, ôm nhiều việc | hẹp, một việc đến tận cùng |
 | TC.NQ | Nhịp quyết định | nhanh, dứt khoát | chậm, cân nhắc kỹ |
-| TC.CC | Căn cứ quyết định | cảm nhận và trực giác | tính toán lợi hại, hoặc theo chuẩn mực |
-| TC.KK | Quan hệ với khuôn khổ | dựa vào khung có sẵn | tự đặt khung, hoặc phá khung |
-| TC.TC | Mức tự lực | cần người dẫn, cần chỗ dựa | tự lực hoàn toàn, ngại nhờ |
-| TC.BD | Cách biểu đạt | bằng lời, giỏi trình bày | bằng sản phẩm, ít lời |
-| TC.EP | Phản ứng khi bị ép | nhịn, thuận theo | lùi về tự làm, hoặc đối đầu trực diện |
-| TC.SS | Phản ứng khi bị so sánh | lờ đi | âm thầm vượt, hoặc công khai tranh |
-| TC.GN | Phản ứng khi không được ghi nhận | tự thỏa mãn với việc mình làm | ấm ức ngầm, hoặc đòi hỏi thẳng |
+| TC.CC | Căn cứ quyết định | cảm nhận và trực giác | tính toán lợi hại hoặc theo chuẩn mực |
+| TC.KK | Quan hệ với khuôn khổ | dựa vào khung có sẵn | tự đặt nguyên tắc hoặc phá bỏ khuôn mẫu cũ |
+| TC.TC | Mức tự lực | cần người hướng dẫn, cần chỗ dựa | tự lực hoàn toàn, ngại nhờ vả |
+| TC.BD | Cách biểu đạt | nói năng lưu loát, giỏi trình bày | thể hiện qua sản phẩm thực tế, ít nói |
+| TC.EP | Phản ứng khi bị ép | nhường nhịn, thuận theo | lùi về tự làm hoặc phản ứng trực diện |
+| TC.SS | Phản ứng khi bị so sánh | bỏ qua, không để tâm | âm thầm cố gắng vượt lên hoặc cạnh tranh công khai |
+| TC.GN | Phản ứng khi không được ghi nhận | tự hài lòng với việc mình làm | ấm ức trong lòng hoặc đòi hỏi công bằng thẳng thắn |
 | TC.AT | Quan hệ với rủi ro | ưa an toàn | chấp nhận mạo hiểm |
 | TC.CX | Độ ổn định cảm xúc | đều, ít dao động | dao động theo việc, dễ bùng |
 | TC.TCH | Tiêu chuẩn với bản thân | dễ chấp nhận | khắt khe, cầu toàn |
@@ -48,7 +48,7 @@ Thêm hai lớp: **phần bền** (giữ suốt đời theo cấu trúc nguyên 
 | HT.UD | Biến kiến thức thành việc: nhanh; cần thời gian thực hành; giỏi lý thuyết hơn thực hành |
 | HT.MT | Môi trường hợp: lớp đông có khuôn; nhóm nhỏ; một thầy một trò; tự học |
 
-## A3. Gia đình gốc, bạn bè và cộng sự (Chương 2)
+## A3. Gia đình bên cha mẹ, bạn bè và cộng sự (Chương 2)
 
 | Mã | Mục |
 | --- | --- |
@@ -84,9 +84,9 @@ Thêm hai lớp: **phần bền** (giữ suốt đời theo cấu trúc nguyên 
 
 | Mã | Chiều | Các giá trị |
 | --- | --- | --- |
-| NG.SP | Sản phẩm đầu ra | vật làm ra bằng tay; dịch vụ cho người; văn bản và hồ sơ; quyết định và điều phối; con số và tiền; tri thức và đào tạo |
-| NG.KG | Không gian | một mình; nhóm nhỏ; đông người; di chuyển nhiều |
-| NG.NH2 | Nhịp | dồn từng đợt; đều theo ca; tập trung dài; xử lý nhiều việc nhỏ |
+| NG.SP | Sản phẩm công việc | sản phẩm làm bằng tay nghề; dịch vụ cho người dùng; văn bản và hồ sơ; điều phối và ra quyết định; con số và tài chính; tri thức và đào tạo |
+| NG.KG | Không gian | làm một mình; nhóm nhỏ; đông người; di chuyển nhiều |
+| NG.NH2 | Nhịp độ công việc | dồn sức theo từng đợt; làm đều theo ca; tập trung dài hạn; xử lý nhiều việc nhỏ |
 | NG.QH | Quan hệ | với cấp trên trong tổ chức; với khách trực tiếp; với đối tác; ít quan hệ |
 | NG.TCH | Tự chủ và thước đo | làm theo chỉ đạo, đo bằng hoàn thành; tự quyết, đo bằng kết quả; tự chịu, đo bằng thu nhập |
 | NG.QT | Quy trình hay tay nghề | theo quy trình chuẩn; tay nghề và phong cách riêng; pha cả hai |
@@ -103,7 +103,7 @@ Thêm hai lớp: **phần bền** (giữ suốt đời theo cấu trúc nguyên 
 | TCH.NH | Nhịp thu: đều; theo đợt lớn; thất thường |
 | TCH.HAO | Kênh hao: chi cho người thân; góp vốn; cho vay, bảo lãnh; chi để giữ vị trí hoặc hình ảnh; chi cho đồ nghề và nâng cấp; chi theo cảm hứng; rủi ro hợp đồng và thỏa thuận miệng; chi phí cố định cao |
 | TCH.GIU | Cách giữ tiền hợp: tách tài khoản; trích cố định ngay khi thu; giữ tài sản hữu hình; để người khác quản (chỉ khi có căn cứ) |
-| TCH.QH | Tiền với người khác: gánh gia đình gốc; tiền chung với bạn đời; tiền với cộng sự; tiền với bạn bè |
+| TCH.QH | Tiền với người khác: gánh vác cho cha mẹ và gia đình; tiền chung với bạn đời; tiền bạc với cộng sự; tiền bạc với bạn bè |
 | TCH.GD | Tích lũy theo giai đoạn: trước và sau từng mốc đại vận |
 
 ## A6. Tình cảm và hôn nhân (Chương 5 và Chương 9 cũ)
@@ -134,7 +134,7 @@ Thêm hai lớp: **phần bền** (giữ suốt đời theo cấu trúc nguyên 
 | Mã | Mục |
 | --- | --- |
 | SK.HE | Nhóm hệ theo ngũ hành: Mộc (gan, mật, gân); Hỏa (tim, tuần hoàn, mắt, giấc ngủ); Thổ (tiêu hóa, cơ bắp); Kim (hô hấp, da, đại tràng); Thủy (thận, tiết niệu, xương, tai, nội tiết) |
-| SK.DK | Điều kiện làm rõ: thức khuya; căng thẳng kéo dài; ăn uống thất thường; ít vận động; môi trường nóng, lạnh, ẩm, khô; làm việc tư thế cố định |
+| SK.DK | Yếu tố dễ làm phát sinh vấn đề: thức khuya; căng thẳng kéo dài; ăn uống thất thường; ít vận động; môi trường quá nóng, lạnh, ẩm hoặc khô; làm việc một tư thế cố định |
 | SK.TD | Thời điểm cần để ý: đại vận, năm, mùa trong năm |
 | SK.TT | Tinh thần: căng thẳng tích tụ; bùng phát; mất ngủ (không chẩn đoán tâm lý) |
 
@@ -144,9 +144,9 @@ Thêm hai lớp: **phần bền** (giữ suốt đời theo cấu trúc nguyên 
 | --- | --- |
 | NO.QQ | Gần quê hay xa quê: ở lại quê; lên thành phố; đi xa tỉnh khác; ra nước ngoài (chỉ là khả năng, cần căn cứ mạnh) |
 | NO.DC | Số lần đổi chỗ ở: ít; nhiều theo việc; một lần lớn |
-| NO.HT | Hình thức ở: ở cùng gia đình gốc; ở riêng; ở cùng gia đình bạn đời (không suy sở hữu nhà đất) |
+| NO.HT | Hình thức ở: ở cùng cha mẹ; ở riêng; ở cùng gia đình bạn đời (không suy sở hữu nhà đất) |
 | NO.VI | Di chuyển vì việc: đi lại thường xuyên; công tác dài; làm việc tại nhà |
-| NO.TS | Quan hệ với tài sản cư trú: chỉ nói thái độ và rủi ro thỏa thuận, không nói mua bán cụ thể |
+| NO.TS | Quan hệ với nhà đất: chỉ nói thái độ tích lũy và rủi ro thỏa thuận, không nói chuyện mua bán cụ thể |
 
 ## A10. Nguyên tắc, giấy tờ và tranh chấp (Chương 9)
 

@@ -18,7 +18,7 @@ except Exception:
     pass
 from collections import Counter
 
-VERSION = 'R12-kiem 2.1'
+VERSION = 'R12-kiem 2.2'
 
 CHUONG = [
     ('Chương 1. Bản thể, tính cách và con đường học tập',
@@ -37,13 +37,13 @@ CHUONG = [
      ['Con cái và mối quan hệ với thế hệ sau', 'Hậu vận và hai mặt của tuổi trung niên, cao niên']),
     ('Chương 7. Sức khỏe', []),
     ('Chương 8. Di chuyển, nơi ở và tài sản cư trú', []),
-    ('Chương 9. Nguyên tắc làm việc, giấy tờ', []),
+    ('Chương 9. Nguyên tắc làm việc, giấy tờ và trách nhiệm', []),
     ('Chương 10. Đại vận, lưu niên và tổng kết', ['Bảng tóm tắt các đại vận', 'Diễn giải từng năm', 'Tổng kết']),
 ]
 
 THUAT_NGU = ['Tỷ Kiên', 'Tỉ Kiên', 'Kiếp Tài', 'Thực Thần', 'Thương Quan', 'Chính Tài', 'Thiên Tài', 'Chính Quan',
              'Thất Sát', 'Chính Ấn', 'Thiên Ấn', 'Kiêu Thần', 'Nhật chủ', 'Nhật Chủ', 'Nguyệt lệnh', 'Nguyệt Lệnh',
-             'Dụng thần', 'Dụng Thần', 'Hỷ thần', 'Kỵ thần', 'tàng can', 'thấu can', 'thông căn', 'Tỷ Kiếp', 'Quan Sát',
+             'Dụng thần', 'Dụng Thần', 'Hỉ thần', 'Hỷ thần', 'Kỵ thần', 'tàng can', 'thấu can', 'thông căn', 'Tỷ Kiếp', 'Quan Sát',
              'Thực Thương', 'Tài tinh', 'Quan tinh', 'phục ngâm', 'phản ngâm', 'tam hợp', 'tam hội', 'lục hợp', 'lục xung',
              'lục hại', 'tam hình', 'Dịch Mã', 'Không Vong', 'Đào Hoa', 'Quý Nhân', 'Trường Sinh', 'Đế Vượng',
              'cung phu', 'cung thê', 'cung phối ngẫu', 'trụ năm', 'trụ tháng', 'trụ ngày', 'trụ giờ', 'thân vượng',
@@ -61,6 +61,7 @@ PHONG_DAI = ['chắc chắn', 'nhất định sẽ', 'thời điểm vàng', 'đ
 HOA_MY = ['ngọn lửa', 'ngọn đèn', 'dòng sông', 'hạt giống', 'bông hoa', 'con thuyền', 'bản giao hưởng', 'hành trình',
           'bầu trời', 'ánh sáng', 'viên ngọc', 'thanh kiếm', 'cơn gió', 'mặt trời', 'bức tranh', 'chương mới',
           'cánh cửa', 'vũ điệu', 'giai điệu']
+CUM_DICH_MAY = ['gia đình gốc', 'đặt lên bàn', 'đưa lên bàn', 'sụp sức', 'cửa sổ tháng', 'cửa sổ biến động', 'cửa sổ đáng']
 TU_XUNG = [r'(?<!cái )(?<!Cái )\btôi\b', r'\bchúng tôi\b', r'\bchúng ta\b']
 
 
@@ -113,7 +114,8 @@ def main(argv=None):
         if k >= len(chuong):
             break
         c = chuong[k]
-        if not c['ten'].startswith(ten):
+        hop_c9 = (k == 8 and c['ten'].startswith('Chương 9. Nguyên tắc làm việc, giấy tờ'))
+        if not c['ten'].startswith(ten) and not hop_c9:
             loi.append('Khung dòng %d: tiêu đề "%s" không đúng mẫu "%s".' % (c['dong'], c['ten'], ten))
         idx = sec.index(c)
         subs = []
@@ -149,6 +151,10 @@ def main(argv=None):
         hits = [i for i, l in body if re.search(p, l, re.I)]
         if hits:
             loi.append('Người viết tự xưng (%s), dòng %s.' % (re.sub(r'\(\?<![^)]*\)|\\b', '', p), ', '.join(map(str, hits[:8]))))
+    for cum in CUM_DICH_MAY:
+        hits = [i for i, l in body if cum in l.lower()]
+        if hits:
+            loi.append('Cụm diễn đạt dịch máy hoặc gượng trong thân bài "%s", dòng %s.' % (cum, ', '.join(map(str, hits[:8]))))
 
     # 3. Dấu câu và trình bày
     for i, l in body:
@@ -218,7 +224,7 @@ def main(argv=None):
         t5 = ' '.join(l for x in sec[j:k] for i, l in x['than'])
         t5l = t5.lower()
         for m in re.finditer(r'(?<![a-zà-ỹđ])năm (\d{4})[^.]{0,40}?(cưới|kết hôn|chia tay|ly hôn|lấy vợ|lấy chồng)', t5l):
-            loi.append('Chương 5 gắn năm %s với "%s"; chỉ nói khoảng năm chuyện tình cảm được đặt lên bàn.' % (m.group(1), m.group(2)))
+            loi.append('Chương 5 gắn năm %s với "%s"; chỉ nói khoảng năm chuyện tình cảm có bước tiến hoặc thay đổi đáng chú ý.' % (m.group(1), m.group(2)))
         if not re.search(r'(kể|chia sẻ|cho biết|gửi)[^.]{0,80}(mốc|năm)', t5l):
             loi.append('Chương 5 thiếu câu mời người xem kể một mốc thật (năm gặp người yêu, năm chia tay, năm về sống chung).')
         if a.phieu_luan:
@@ -239,11 +245,11 @@ def main(argv=None):
         t = ' '.join(l for i, l in x['than'] if l.strip() and not is_table(l))
         n = len(words(t))
         if n < 200:
-            loi.append('%s: %d từ, cần khoảng 250 đến 450 từ với chủ đề năm và cửa sổ tháng.' % (x['ten'].split(',')[0], n))
+            loi.append('%s: %d từ, cần khoảng 250 đến 450 từ với chủ đề năm và mốc tháng.' % (x['ten'].split(',')[0], n))
         elif n > 600:
             nhac.append('%s: %d từ, dài hơn mức 250 đến 450 từ.' % (x['ten'].split(',')[0], n))
         if not re.search(r'(ngày \d{1,2} tháng \d{1,2}|\d{1,2}/\d{1,2})', t):
-            loi.append('%s: chưa có cửa sổ tháng ghi ngày cụ thể theo bảng Lưu Nguyệt.' % x['ten'].split(',')[0])
+            loi.append('%s: chưa có mốc tháng ghi ngày cụ thể theo bảng Lưu Nguyệt.' % x['ten'].split(',')[0])
         if P and x['ten'][4:8].isdigit():
             yy = next((y for y in P.get('luu_nien', []) if str(y['nam']) == x['ten'][4:8]), None)
             if yy and yy.get('luu_nguyet'):

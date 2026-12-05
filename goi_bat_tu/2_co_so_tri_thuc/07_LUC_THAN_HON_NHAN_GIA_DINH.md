@@ -23,35 +23,35 @@ Ngày 24/11/2026 (cập nhật: tình cảm trước hôn nhân đặt ngang hà
 
 Phần lớn người xem còn trẻ: có người đang yêu lâu mà chưa cưới, có người chưa muốn cưới, có người độc thân. Vì vậy chương tình cảm có **hai tầng ngang nhau**: tầng yêu đương (cách yêu, nhịp các mối quan hệ, ai hợp) và tầng đời sống chung lâu dài (thẻ HN ở mục 3). Thẻ HN áp cho cả người yêu lâu năm và sống chung, không chỉ cho vợ chồng.
 
-Căn cứ để tách hai tầng có sẵn trong Manh phái (dòng 831–837): **sao phối ngẫu là người yêu, cung phối ngẫu là đời sống vợ chồng.** Năm làm động sao mà cung chưa động thì "muốn nói luyến ái"; sao và cung cùng động mới là kết hôn. Nếu sao không có liên hệ gì với cung thì "đương trước kết hôn người yêu xem".
+Căn cứ để tách hai tầng có sẵn trong Manh Phái (dòng 831–837): **sao phối ngẫu là người yêu, cung phối ngẫu là đời sống vợ chồng.** Năm làm động sao mà cung chưa động là dấu hiệu có người tìm hiểu hoặc bắt đầu yêu đương; sao và cung cùng động mới là bước vào kết hôn. Nếu sao không có liên hệ gì với cung thì xem như người yêu trước hôn nhân chứ chưa hẳn là bạn đời lâu dài.
 
 **Nguyên tắc viết:**
 
 - Không mặc định người xem đã kết hôn, sẽ kết hôn hay muốn kết hôn. Độc thân là một trạng thái trung tính, không viết như thiếu sót.
-- Năm tình cảm: tối đa hai năm mỗi khung 5 năm, có lý do bằng chữ cụ thể, nói ở mức chủ đề được đặt lên bàn (mục 7). Không bao giờ viết "năm cưới".
-- Khi người xem cho bối cảnh (đang yêu, độc thân, đã cưới) thì tái luận theo bối cảnh đó; khi chưa có thì viết cho cả ba trường hợp trong một câu ngắn, không viết ba đoạn.
+- Năm tình cảm: tối đa hai năm mỗi khung 5 năm, có lý do bằng chữ cụ thể, nói ở mức chủ đề được tính tới nghiêm túc (mục 7). Không bao giờ viết "năm cưới".
+- Khi người xem cho bối cảnh (đang yêu, độc thân, đã cưới) thì đối chiếu theo bối cảnh đó; khi chưa có thì viết cho cả ba trường hợp trong một câu ngắn, không viết ba đoạn.
 
 | Mã | Mẫu cấu trúc | Lời đời thường | Nguồn |
 | --- | --- | --- | --- |
-| TY-01 | Năm: can hoặc chi năm là sao phối ngẫu, hoặc can năm hợp sao; cung phối ngẫu chưa động | (chỉ dùng khi tái luận có mốc thật, xem mục 7) năm chạm chuyện tình cảm | MP dòng 831–837; kiểm ngoài mẫu gần ngẫu nhiên |
-| TY-02 | Năm: sao mạnh động (như TY-01) và cung phối ngẫu cùng động (xung, hợp, hình, hại, phá cung), hoặc can năm hợp nhật chủ | (chỉ dùng khi tái luận có mốc thật, xem mục 7) năm chạm cả người và đời sống chung | MP dòng 831–837; kiểm ngoài mẫu gần ngẫu nhiên |
-| TY-03 | (độ chắc thấp, kiểm không ủng hộ) Sao phối ngẫu ở trụ năm, tháng, có lực (nam Tài, nữ phu tinh); hoặc năm tháng củng cục sao | duyên đến sớm, dễ có mối quan hệ nghiêm túc từ trẻ | MP mệnh lệ 3988, 4016, 4024 |
-| TY-04 | (độ chắc thấp, kiểm không ủng hộ) Tỷ Kiếp ở nguyệt lệnh và lộ can; nữ: Thương Thực cao lộ có căn ở năm tháng; sao phối ngẫu chỉ ở trụ giờ | ưu tiên bản thân, việc học, việc làm trước; chuyện gắn bó đến muộn hơn bạn bè cùng tuổi | MP mệnh lệ 3992, 4006, 4031 |
-| TY-05 | Cung hoặc sao bị hợp trói: nhật trụ thiên địa hợp, sao và cung tự hợp, cung bị chữ khác hợp giữ | quan hệ dễ kéo dài mà chưa chốt; cần một biến cố hoặc một năm "mở" (năm xung chỗ hợp) để bước tiếp | MP mệnh lệ 4047, 4051, 4063, 4070: "hợp chỗ gặp xung là ứng kỳ" |
-| TY-06 | Sao phối ngẫu không nối với cung (không hợp, không ở trong cung, không hợp nhật chủ) | có yêu đương, nhưng chuyển thành gắn bó lâu dài cần thời gian; dễ có vài mối trước khi ổn định | MP dòng 836 |
-| TY-07 | Nữ: Lộc hợp Thương Quan, Quan Sát hoặc Tài; Lộc gặp tam hợp (không phải hợp vào cung) | có sức hút, nhiều người để ý; nên rõ ràng ranh giới để tránh hiểu lầm | MP dòng 2364 ("lộc trói đào hoa") |
-| TY-08 | Trụ ngày và trụ giờ đều mang Ấn hoặc Lộc; hoặc sao chính vị tự hợp mà thiên tinh vượng thấu ("mò trăng đáy nước") | thiên về tự lập, đặt tiêu chuẩn cao; có thể độc thân lâu và thấy ổn với điều đó | MP độc thân tổ hợp, mệnh lệ 3896–3966 |
-| TY-10 | Vị trí sao phối ngẫu: trụ năm; trụ tháng; trụ giờ; trụ giờ hợp trụ tháng | lần lượt: dễ gặp người ở xa hoặc hơn tuổi; quen qua lớp học, chỗ làm, đồng hương; tự do quen nhau, người kém tuổi hoặc đến muộn; qua người lớn giới thiệu | Lục thân cao cấp, Cung vị chi tượng |
-| TY-11 | Tài ở trụ năm, tháng (cả nam lẫn nữ) | có mối quan hệ sớm; thời đi học dễ phân tâm (nối HV-08) | Lục thân cao cấp, Khái niệm |
-| TY-09 | Năm xung hoặc mở mộ nơi chứa sao, cung không được hợp giữ; cần thêm một nguồn | mối quan hệ dễ đổi hướng hoặc xa cách; nói như khả năng, kèm điều giữ được | MP dòng 760 (một ví dụ, độ chắc thấp) |
+| TY-01 | Năm: can hoặc chi năm là sao phối ngẫu, hoặc can năm hợp sao; cung phối ngẫu chưa động | Trong năm này chuyện tình cảm của bạn dễ có chuyển biến mới, như quen người hợp ý hoặc bắt đầu rung động (chỉ dùng làm gợi ý xu hướng khi có mốc thực tế). | Manh Phái dòng 831–837; kiểm ngoài mẫu gần ngẫu nhiên |
+| TY-02 | Năm: sao mạnh động (như TY-01) và cung phối ngẫu cùng động (xung, hợp, hình, hại, phá cung), hoặc can năm hợp nhật chủ | Trong năm này chuyện tình cảm vừa có đối tượng rõ ràng vừa thúc đẩy bước chuyển sang gắn bó, chung sống hoặc xác lập mối quan hệ (chỉ dùng làm gợi ý xu hướng khi có mốc thực tế). | Manh Phái dòng 831–837; kiểm ngoài mẫu gần ngẫu nhiên |
+| TY-03 | (độ chắc thấp, kiểm không ủng hộ) Sao phối ngẫu ở trụ năm, tháng, có lực (nam Tài, nữ phu tinh); hoặc năm tháng củng cục sao | Duyên tình cảm của bạn thường đến sớm và bạn dễ có mối quan hệ nghiêm túc từ khi còn trẻ. | Manh Phái mệnh lệ 3988, 4016, 4024 |
+| TY-04 | (độ chắc thấp, kiểm không ủng hộ) Tỷ Kiếp ở nguyệt lệnh và lộ can; nữ: Thương Thực cao lộ có căn ở năm tháng; sao phối ngẫu chỉ ở trụ giờ | Bạn thường ưu tiên việc học, công việc và bản thân trước, nên chuyện gắn bó lâu dài thường đến muộn hơn bạn bè cùng lứa. | Manh Phái mệnh lệ 3992, 4006, 4031 |
+| TY-05 | Cung hoặc sao bị hợp trói: nhật trụ thiên địa hợp, sao và cung tự hợp, cung bị chữ khác hợp giữ | Mối quan hệ của bạn dễ kéo dài ở trạng thái lưng chừng mà chưa chốt được, thường cần một biến cố rõ ràng hoặc năm giải hợp để bước tiếp. | Manh Phái mệnh lệ 4047, 4051, 4063, 4070: "hợp chỗ gặp xung là ứng kỳ" |
+| TY-06 | Sao phối ngẫu không nối với cung (không hợp, không ở trong cung, không hợp nhật chủ) | Bạn có duyên yêu đương nhưng để chuyển thành sự gắn bó lâu dài thường cần nhiều thời gian, có thể trải qua vài mối tình trước khi ổn định. | Manh Phái dòng 836 |
+| TY-07 | Nữ: Lộc hợp Thương Quan, Quan Sát hoặc Tài; Lộc gặp tam hợp (không phải hợp vào cung) | Bạn có sức hút tự nhiên nên dễ được nhiều người chú ý, vì vậy càng cần giữ ranh giới rõ ràng để tránh hiểu lầm tình cảm. | Manh Phái dòng 2364 ("lộc trói đào hoa") |
+| TY-08 | Trụ ngày và trụ giờ đều mang Ấn hoặc Lộc; hoặc sao chính vị tự hợp mà thiên tinh vượng thấu ("mò trăng đáy nước") | Bạn có xu hướng sống tự lập và đặt tiêu chuẩn cao trong tình cảm, nên có thể chọn độc thân khá lâu và thấy thoải mái với lựa chọn đó. | Manh Phái độc thân tổ hợp, mệnh lệ 3896–3966 |
+| TY-10 | Vị trí sao phối ngẫu: trụ năm; trụ tháng; trụ giờ; trụ giờ hợp trụ tháng | Tùy vị trí sao phối ngẫu mà bạn dễ gặp người hơn tuổi hoặc ở xa, quen qua bạn học đồng nghiệp, quen người kém tuổi một cách tự nhiên, hoặc được người lớn giới thiệu. | Lục thân cao cấp, Cung vị chi tượng |
+| TY-11 | Tài ở trụ năm, tháng (cả nam lẫn nữ) | Bạn dễ nảy sinh tình cảm sớm, nên thời đi học cần giữ tập trung để không bị phân tâm bởi chuyện yêu đương. | Lục thân cao cấp, Khái niệm |
+| TY-09 | Năm xung hoặc mở mộ nơi chứa sao, cung không được hợp giữ; cần thêm một nguồn | Mối quan hệ tình cảm của bạn dễ thay đổi hướng hoặc có giai đoạn xa cách nếu đôi bên thiếu sự chủ động giữ gìn. | Manh Phái dòng 760 (một ví dụ, độ chắc thấp) |
 
 ### Phương pháp chọn năm tình cảm (luận từng ca, Manh phái và Lục thân cao cấp)
 
 1. Sao phối ngẫu: nam lấy Tài (thiếu Tài thì Thực Thương); nữ lấy Quan Sát (thiếu thì Tài). Trong lá số, chọn MỘT chữ cụ thể làm người chính: chữ có liên hệ rõ nhất với cung phối ngẫu.
 2. Cung phối ngẫu: chi trụ ngày. Phó cung: chữ cùng ngũ hành với cung xuất hiện ở chỗ khác.
 3. Sao và cung có liên hệ khi: sao ngồi trên cung hoặc cung mang sao (can chi liền), tương sinh, lục hợp, tam hợp, củng hợp, can ngũ hợp, hoặc xung. Hình, hại, phá là có vấn đề.
-4. Năm ứng (ứng kỳ): năm hoặc vận đem sao và cung lại với nhau bằng hợp; nếu nguyên cục đã hợp (bị trói) thì năm xung mở chỗ hợp là năm ứng; sao nhập mộ thì năm xung mộ; năm phá bỏ chữ cản trở; vận đang khắc, hình sao thì chặn, qua vận đó mới thành; sao xuất hiện nhiều thì năm làm tổn sao là năm ứng. Năm chỉ động sao: chuyện yêu đương; sao và cung cùng động: quan hệ xác lập. Năm xung, phá sao đang gắn bó: dễ chia tay.
-5. Can chi đại biểu nhau: Giáp-Hợi,Dần; Ất-Mão,Mùi,Thìn; Bính-Dần,Tỵ; Đinh-Ngọ,Tuất,Mùi; Mậu-Tỵ,Tuất,Thìn; Kỷ-Ngọ,Mùi,Sửu; Canh-Thân; Tân-Dậu,Sửu; Nhâm-Hợi,Thân; Quý-Tý,Thìn,Sửu. Khố đại biểu: Sửu~Thân Dậu, Thìn~Hợi Tý, Mùi~Dần Mão, Tuất~Tỵ Ngọ. Năm có thể hợp động hoặc xung động chữ trong lá số (ví dụ năm Tỵ hợp động Thân, xung động Hợi).
+4. Năm ứng kỳ (thời điểm dễ phát sinh chuyển biến): năm hoặc đại vận đưa sao và cung lại gần nhau qua quan hệ hợp; nếu nguyên cục bị hợp giữ thì năm xung mở là năm chuyển biến; sao nhập mộ thì chờ năm xung mở mộ; năm phá bỏ chữ cản trở; đại vận đang khắc, hình sao thì cản trở, qua vận đó mới thuận; sao xuất hiện nhiều thì năm chế bớt sao là năm ứng. Năm chỉ tác động vào sao thường là chuyện mới quen hoặc rung động; khi sao và cung cùng chuyển động thì mối quan hệ dễ xác lập rõ ràng. Năm xung, phá sao đang gắn bó thì tình cảm dễ rạn nứt.
+5. Can chi đại biểu nhau: Giáp với Hợi, Dần; Ất với Mão, Mùi, Thìn; Bính với Dần, Tỵ; Đinh với Ngọ, Tuất, Mùi; Mậu với Tỵ, Tuất, Thìn; Kỷ với Ngọ, Mùi, Sửu; Canh với Thân; Tân với Dậu, Sửu; Nhâm với Hợi, Thân; Quý với Tý, Thìn, Sửu. Khố đại biểu gồm: Sửu ứng với Thân, Dậu; Thìn ứng với Hợi, Tý; Mùi ứng với Dần, Mão; Tuất ứng với Tỵ, Ngọ. Năm có thể hợp hoặc xung làm động chữ tương ứng trong lá số (ví dụ năm Tỵ hợp với Thân, xung với Hợi).
 6. Đại vận làm nền: cùng một năm, vận mở thì dễ ứng, vận chặn thì khó ứng.
 
 **Nối với nền:** sao người yêu của nam là Tài, nên năm Tài là hỉ thì chuyện tình cảm và chuyện tiền cùng thuận; năm Tài là kỵ thì dễ "tình đi kèm chi phí". Với nữ, phu tinh nối với dụng thần (mục 3), nên năm làm mạnh dụng thần thường cũng là năm gặp người hợp.
@@ -62,36 +62,36 @@ Lời cổ được chuyển sang hành vi trung tính và mức độ. Không d
 
 | Mã | Mẫu cấu trúc | Lời đời thường | Nguồn |
 | --- | --- | --- | --- |
-| HN-01 | Cung phối ngẫu (chi ngày) an tĩnh và hữu dụng: không bị hình, xung, hại, phá, không bị chữ khác hợp mất | đời sống chung ổn định; bạn đời là chỗ dựa thật | Manh phái, hảo hôn nhân 1 |
-| HN-02 | Cung phối ngẫu chế khử được sao phối ngẫu (nam: Tỷ Kiếp ở cung chế Tài; nữ: Thương Quan ở cung chế Quan), chế sạch | mình là người cầm trịch trong nhà nhưng quan hệ vẫn bền | Manh phái, hảo hôn nhân 2 |
-| HN-03 | Như HN-02 nhưng chế không được | cọ xát quyền quyết trong nhà kéo dài | Manh phái, hảo hôn nhân 2 (vế sau) |
-| HN-04 | Cung phối ngẫu là kỵ thần, bị sao phối ngẫu chế | bạn đời giúp mình bớt đi chính điểm yếu của mình | Manh phái, hảo hôn nhân 3 |
-| HN-05 | Cung phối ngẫu hữu dụng mà bị hình, xung, hại, phá, hoặc bị hợp với chữ không phải sao phối ngẫu | quan hệ có điểm cọ rõ; mức nặng nhẹ theo mức phá | Manh phái, kém hôn nhân 1 |
-| HN-06 | Cung phối ngẫu là kỵ thần không được chế, hoặc là dụng thần mà bị phá | bạn đời khó là chỗ dựa; cần thỏa thuận rõ vai trò | Manh phái, kém hôn nhân 2 |
-| HN-07 | Tỷ Kiếp tranh sao phối ngẫu (Tỷ Kiếp kề hoặc hợp sao phối ngẫu, nhiều Tỷ Kiếp) | dễ có người thứ ba chen vào đời sống chung, hoặc gặp người đã có quá khứ hôn nhân; nói như rủi ro cần giữ ranh giới, không khẳng định | Manh phái, kém hôn nhân 3 |
-| HN-08 | Sao phối ngẫu hợp vào cung phối ngẫu | người bạn đời hướng về mình, gắn bó | Manh phái, các ví dụ hảo hôn nhân |
-| HN-09 | Cung phối ngẫu hợp Ấn: hôn nhân qua người lớn giới thiệu | gặp nhau qua người lớn, người quen giới thiệu | Manh phái, ví dụ Mão Tuất hợp |
-| HN-10 | Nam: Tài là hỉ thần, Tài và hỉ thần không đố kỵ | vợ có năng lực, giúp được việc nhà và việc làm | Trích Thiên Tủy, Phu Thê, nguyên chú |
-| HN-11 | Nam: Tài khinh không Quan, Tỷ Kiếp nhiều; hoặc Tài trọng thân nhược không Tỷ Kiếp | quan hệ vợ chồng chịu áp lực lớn (tiền, quyền quyết) | Trích Thiên Tủy, Phu Thê, Nhâm chú |
-| HN-12 | Nam: Kiếp Nhận vượng, Tài khinh, có Thực Thương (Thực Thương nối Kiếp sang Tài) | vợ hiền, quan hệ không bị tổn | Trích Thiên Tủy, Phu Thê, Nhâm chú |
-| HN-13 | Nam: thân cường Sát nhẹ Tài sinh Sát, hoặc Quan khinh Thương trọng Tài hóa Thương, hoặc Ấn trùng điệp Tài đắc khí | vợ giỏi, có thể nhờ vợ mà khá lên | Trích Thiên Tủy, Phu Thê, Nhâm chú |
-| HN-14 | Nam: Sát trọng thân khinh Tài đảng Sát, hoặc Quan nhiều dụng Ấn mà Tài phá Ấn, hoặc Thương Quan bội Ấn mà Tài đắc cục | chuyện tiền và chuyện vợ dễ kéo nhau thành gánh nặng | Trích Thiên Tủy, Phu Thê, Nhâm chú |
-| HN-15 | Nữ: phu tinh xác định theo bảng Nhâm (mục 1); phu tinh vượng mà thanh | chồng có năng lực, đời sống chung yên | Trích Thiên Tủy, Nữ Mệnh |
-| HN-16 | Nữ: Quan suy, không Tài, Tỷ Kiếp vượng hoặc Ấn trọng | mình mạnh hơn chồng trong nhà; dễ lấn át nếu không để ý | Trích Thiên Tủy, Nữ Mệnh, Nhâm chú |
-| HN-17 | Nữ: Quan suy, Tài ẩn, nhật chủ cường, Thương Quan trọng; hoặc Quan vượng Ấn khinh | áp lực lớn lên quan hệ vợ chồng | Trích Thiên Tủy, Nữ Mệnh, Nhâm chú |
-| HN-18 | Nữ thân vượng không Quan, Tài đắc lệnh đắc cục | "thượng cách": tự chủ kinh tế, hôn nhân không bị phụ thuộc | Trích Thiên Tủy, Nữ Mệnh, Nhâm chú |
+| HN-01 | Cung phối ngẫu (chi ngày) an tĩnh và hữu dụng: không bị hình, xung, hại, phá, không bị chữ khác hợp mất | Đời sống chung của bạn khá ổn định và bạn đời thường là chỗ dựa đáng tin cậy. | Manh phái, hảo hôn nhân 1 |
+| HN-02 | Cung phối ngẫu chế khử được sao phối ngẫu (nam: Tỷ Kiếp ở cung chế Tài; nữ: Thương Quan ở cung chế Quan), chế sạch | Bạn thường là người cầm trịch các quyết định chính trong nhà nhưng tình cảm vợ chồng vẫn bền chặt. | Manh phái, hảo hôn nhân 2 |
+| HN-03 | Như HN-02 nhưng chế không được | Trong gia đình dễ kéo dài cảnh giằng co xem ai là người nắm quyền quyết định chính. | Manh phái, hảo hôn nhân 2 (vế sau) |
+| HN-04 | Cung phối ngẫu là kỵ thần, bị sao phối ngẫu chế | Bạn đời giúp bạn bù trừ và tiết chế bớt chính những điểm yếu trong tính cách của bạn. | Manh phái, hảo hôn nhân 3 |
+| HN-05 | Cung phối ngẫu hữu dụng mà bị hình, xung, hại, phá, hoặc bị hợp với chữ không phải sao phối ngẫu | Đời sống vợ chồng dễ có va chạm quan điểm rõ rệt, mức độ nặng nhẹ tùy theo mức xung khắc của các trụ. | Manh phái, kém hôn nhân 1 |
+| HN-06 | Cung phối ngẫu là kỵ thần không được chế, hoặc là dụng thần mà bị phá | Bạn đời khó làm chỗ dựa vững chắc cho bạn, nên hai người càng cần thống nhất rõ ràng vai trò ngay từ đầu. | Manh phái, kém hôn nhân 2 |
+| HN-07 | Tỷ Kiếp tranh sao phối ngẫu (Tỷ Kiếp kề hoặc hợp sao phối ngẫu, nhiều Tỷ Kiếp) | Mối quan hệ dễ chịu áp lực từ sự xen ngang của người thứ ba hoặc liên quan tới người từng có gia đình, vì vậy bạn cần giữ ranh giới rõ ràng. | Manh phái, kém hôn nhân 3 |
+| HN-08 | Sao phối ngẫu hợp vào cung phối ngẫu | Người bạn đời luôn hướng về bạn và có sự gắn bó chặt chẽ trong sinh hoạt chung. | Manh phái, các ví dụ hảo hôn nhân |
+| HN-09 | Cung phối ngẫu hợp Ấn: hôn nhân qua người lớn giới thiệu | Bạn có duyên gặp người phù hợp qua sự mai mối của người lớn tuổi hoặc người quen giới thiệu. | Manh phái, ví dụ Mão Tuất hợp |
+| HN-10 | Nam: Tài là hỉ thần, Tài và hỉ thần không đố kỵ | Người vợ thường tháo vát, có năng lực và hỗ trợ thiết thực cho cả việc nhà lẫn công việc của bạn. | Trích Thiên Tủy, Phu Thê, nguyên chú |
+| HN-11 | Nam: Tài khinh không Quan, Tỷ Kiếp nhiều; hoặc Tài trọng thân nhược không Tỷ Kiếp | Quan hệ vợ chồng dễ chịu áp lực lớn từ chuyện tiền bạc và việc phân chia quyền quyết định trong nhà. | Trích Thiên Tủy, Phu Thê, Nhâm chú |
+| HN-12 | Nam: Kiếp Nhận vượng, Tài khinh, có Thực Thương (Thực Thương nối Kiếp sang Tài) | Người vợ hiền hòa, khéo vun vén nên đời sống gia đình giữ được sự êm ấm, ít bị sứt mẻ. | Trích Thiên Tủy, Phu Thê, Nhâm chú |
+| HN-13 | Nam: thân cường Sát nhẹ Tài sinh Sát, hoặc Quan khinh Thương trọng Tài hóa Thương, hoặc Ấn trùng điệp Tài đắc khí | Bạn đời giỏi giang và có thực lực, nhờ có sự đồng hành của vợ mà cuộc sống và sự nghiệp của bạn thêm khởi sắc. | Trích Thiên Tủy, Phu Thê, Nhâm chú |
+| HN-14 | Nam: Sát trọng thân khinh Tài đảng Sát, hoặc Quan nhiều dụng Ấn mà Tài phá Ấn, hoặc Thương Quan bội Ấn mà Tài đắc cục | Áp lực tài chính và mâu thuẫn vợ chồng dễ kéo theo nhau, làm cuộc sống chung trở nên nặng nề hơn. | Trích Thiên Tủy, Phu Thê, Nhâm chú |
+| HN-15 | Nữ: phu tinh xác định theo bảng Nhâm (mục 1); phu tinh vượng mà thanh | Người chồng có năng lực vững vàng nên đời sống hôn nhân của bạn nhìn chung yên ổn, ít sóng gió. | Trích Thiên Tủy, Nữ Mệnh |
+| HN-16 | Nữ: Quan suy, không Tài, Tỷ Kiếp vượng hoặc Ấn trọng | Bạn thường là người có phần cứng cỏi và chủ động hơn chồng trong nhà, nên cần lắng nghe để tránh vô tình lấn át bạn đời. | Trích Thiên Tủy, Nữ Mệnh, Nhâm chú |
+| HN-17 | Nữ: Quan suy, Tài ẩn, nhật chủ cường, Thương Quan trọng; hoặc Quan vượng Ấn khinh | Đời sống hôn nhân dễ gặp nhiều sức ép từ sự khác biệt tính cách hoặc gánh nặng hoàn cảnh bên ngoài. | Trích Thiên Tủy, Nữ Mệnh, Nhâm chú |
+| HN-18 | Nữ thân vượng không Quan, Tài đắc lệnh đắc cục | Bạn tự chủ về kinh tế và giữ được vị thế độc lập, không bị phụ thuộc vào bạn đời trong hôn nhân. | Trích Thiên Tủy, Nữ Mệnh, Nhâm chú |
 
-**Nối với nền (tài liệu 06):** Nhâm Thiết Tiều viết "phu tinh nữ mệnh tức là dụng thần". Nghĩa là với nữ, hôn nhân và con đường chính của đời đi chung một chữ; vận làm dụng thần mạnh lên thường cũng là giai đoạn chuyện chồng con thuận. Với nam, Tài nối tiền với vợ: vận Tài là hỉ thì cả tiền lẫn quan hệ vợ chồng cùng thuận, là kỵ thì cùng có áp lực.
+**Nối với nền (tài liệu 06):** Nhâm Thiết Tiều viết "phu tinh nữ mệnh tức là dụng thần". Nghĩa là với nữ, khi phu tinh trùng khớp dụng thần thì hôn nhân và con đường chính của đời đi chung một hướng; vận làm dụng thần mạnh lên thường cũng là giai đoạn chuyện chồng con thuận. Với nam, Tài nối tiền với vợ: vận Tài là hỉ thì cả tiền lẫn quan hệ vợ chồng cùng thuận, là kỵ thì cùng có áp lực.
 
-## 4. Thẻ cha mẹ và gốc gác
+## 4. Thẻ cha mẹ và xuất thân
 
 | Mã | Mẫu | Lời đời thường | Nguồn |
 | --- | --- | --- | --- |
-| GD-01 | Trụ năm và trụ tháng có ích cho nguyệt lệnh, không bị tổn (hỉ thần ở năm, tháng) | gia đình gốc vững, có chỗ dựa | Trích Thiên Tủy, Phụ Mẫu, nguyên chú; Tử Bình Chân Thuyên ch.23: "đề cương đắc lực hoặc niên can hữu dụng chủ phụ mẫu song toàn" |
-| GD-02 | Năm, tháng Quan Ấn tương sinh; ngày, giờ không có Tài, Thương phạm | được bề trên che chở, đi lên từ nền gia đình | Phụ Mẫu, Nhâm chú |
-| GD-03 | Năm, tháng Quan Ấn tương sinh; ngày, giờ hình, xung, phá | nền gia đình tốt nhưng đời mình đi khác, khó giữ nếp cũ | Phụ Mẫu, Nhâm chú |
-| GD-04 | Năm Tài tháng Ấn, nhật chủ hỉ Ấn, ngày giờ gặp Quan Ấn | mình là người vực lại gia đình | Phụ Mẫu, Nhâm chú |
-| GD-05 | Nhật chủ hỉ Ấn mà ngày giờ gặp Tài phá; hoặc hỉ Quan mà ngày giờ gặp Thương | đời mình rời xa nếp nhà, tự lập theo hướng khác | Phụ Mẫu, Nhâm chú (bỏ nhãn "bại tổ nhục tông") |
+| GD-01 | Trụ năm và trụ tháng có ích cho nguyệt lệnh, không bị tổn (hỉ thần ở năm, tháng) | Gia đình bên cha mẹ có nền tảng ổn định, nên từ nhỏ bạn thường có chỗ dựa vững vàng. | Trích Thiên Tủy, Phụ Mẫu, nguyên chú; Tử Bình Chân Thuyên ch.23: "đề cương đắc lực hoặc niên can hữu dụng chủ phụ mẫu song toàn" |
+| GD-02 | Năm, tháng Quan Ấn tương sinh; ngày, giờ không có Tài, Thương phạm | Bạn được người lớn trong nhà che chở và có điều kiện đi lên từ nền tảng của gia đình. | Phụ Mẫu, Nhâm chú |
+| GD-03 | Năm, tháng Quan Ấn tương sinh; ngày, giờ hình, xung, phá | Nền tảng gia đình khá tốt, nhưng bản thân bạn thường chọn lối đi riêng và tự lập thay vì giữ nếp cũ. | Phụ Mẫu, Nhâm chú |
+| GD-04 | Năm Tài tháng Ấn, nhật chủ hỉ Ấn, ngày giờ gặp Quan Ấn | Bạn là người có khả năng gánh vác và giúp gia đình khôi phục vị thế tốt đẹp hơn. | Phụ Mẫu, Nhâm chú |
+| GD-05 | Nhật chủ hỉ Ấn mà ngày giờ gặp Tài phá; hoặc hỉ Quan mà ngày giờ gặp Thương | Cuộc sống của bạn thường tách khỏi nếp cũ của gia đình để tự lập thân theo con đường riêng. | Phụ Mẫu, Nhâm chú (bỏ nhãn "bại tổ nhục tông") |
 
 Ranh giới: không nói cha mẹ mất, không nói "khắc cha, khắc mẹ" (chính Nhâm Thiết Tiều bác chữ "khắc" ở đây).
 
@@ -99,10 +99,10 @@ Ranh giới: không nói cha mẹ mất, không nói "khắc cha, khắc mẹ" (
 
 | Mã | Mẫu | Lời đời thường | Nguồn |
 | --- | --- | --- | --- |
-| AE-01 | Sát vượng không Thực, Kiếp hợp Sát; hoặc Sát vượng Thực khinh, Tỷ địch Sát | anh chị em, bạn bè là người đỡ mình lúc áp lực | Huynh Đệ, Nhâm chú |
-| AE-02 | Tài khinh Kiếp trọng | anh chị em, cộng sự dễ chia phần, tranh lợi | Huynh Đệ |
-| AE-03 | Tài Quan vượng, Tỷ Kiếp ra giúp nhật chủ | anh em đỡ được nhau | Huynh Đệ, nguyên chú |
-| AE-04 | Thân vượng, Tỷ Kiếp lộ, không có Quan | anh em ít đỡ được nhau, mỗi người một ngả | Huynh Đệ, nguyên chú |
+| AE-01 | Sát vượng không Thực, Kiếp hợp Sát; hoặc Sát vượng Thực khinh, Tỷ địch Sát | Anh chị em hoặc bạn bè là những người sẵn sàng đứng ra đỡ đần bạn lúc gặp áp lực lớn. | Huynh Đệ, Nhâm chú |
+| AE-02 | Tài khinh Kiếp trọng | Khi làm chung hoặc đụng tới quyền lợi vật chất, anh chị em và cộng sự dễ nảy sinh chuyện tranh chấp, tị nạnh. | Huynh Đệ |
+| AE-03 | Tài Quan vượng, Tỷ Kiếp ra giúp nhật chủ | Anh chị em trong nhà hòa thuận và nâng đỡ được nhau trong cuộc sống. | Huynh Đệ, nguyên chú |
+| AE-04 | Thân vượng, Tỷ Kiếp lộ, không có Quan | Anh chị em thường mỗi người một hướng tự lo, ít có điều kiện hỗ trợ trực tiếp cho nhau. | Huynh Đệ, nguyên chú |
 
 Thẻ AE dùng chung cho bạn bè, cộng sự (Tầng A3: XH.CS, XH.XD), vì Tỷ Kiếp mang cả ba nghĩa (tài liệu 06, Trục 2).
 
@@ -110,9 +110,9 @@ Thẻ AE dùng chung cho bạn bè, cộng sự (Tầng A3: XH.CS, XH.XD), vì T
 
 | Mã | Mẫu | Lời đời thường | Nguồn |
 | --- | --- | --- | --- |
-| CC2-01 | Sao con (theo mục 1, xét cả hai phái) là hỉ thần, cung giờ yên | quan hệ với con thuận, con là niềm vui | Con cái, nguyên chú và Nhâm chú |
-| CC2-02 | Sao con bị tổn, hoặc kỵ thần chiếm cung giờ | nuôi dạy con tốn sức; cần kiên nhẫn | Con cái |
-| CC2-03 | Thực Thương là hỉ, có thể là học trò, tác phẩm | thế hệ sau theo nghĩa rộng: học trò, người học nghề, tác phẩm | `evidence/SOURCE_C_PHASE3` C308 |
+| CC2-01 | Sao con (theo mục 1, xét cả hai phái) là hỉ thần, cung giờ yên | Mối quan hệ giữa bạn và con cái khá hòa thuận, con cái thường là nguồn vui tinh thần lớn. | Con cái, nguyên chú và Nhâm chú |
+| CC2-02 | Sao con bị tổn, hoặc kỵ thần chiếm cung giờ | Việc nuôi dạy và đồng hành cùng con cái tốn nhiều tâm sức, đòi hỏi bạn phải thật kiên nhẫn. | Con cái |
+| CC2-03 | Thực Thương là hỉ, có thể là học trò, tác phẩm | Thế hệ tiếp nối của bạn còn mở rộng sang học trò, người được bạn dìu dắt nghề hoặc những tác phẩm tâm huyết. | `evidence/SOURCE_C_PHASE3` C308 |
 
 Ranh giới: không suy số con, giới tính con, khả năng sinh con.
 
@@ -120,7 +120,7 @@ Ranh giới: không suy số con, giới tính con, khả năng sinh con.
 
 Nhãn đọc tay từ lời sách Manh phái, không sửa thẻ theo kết quả. Mẫu nhỏ và do tác giả sách chọn để minh họa, nên chỉ xem là kiểm hướng.
 
-**Nguyên cục:** tín hiệu cọ (HN-05, HN-07 hoặc cung xung sao) có ở 23 trên 24 ca hôn nhân kém, nhưng cũng có ở cả 3 ca hôn nhân tốt. Nghĩa là máy không phân biệt được tốt xấu nếu chưa có hỉ kỵ: ca 3648 và 3652 tốt chính vì cung là dụng thần xung khử sao kỵ, đúng mẫu HN-04 của Manh phái. Kết luận giống miền nghề: **máy liệt kê cấu trúc, mô hình phán bằng dòng NỀN.** Cũng vì vậy script ghi riêng nhãn "HN-02/04/06 cần xét hỉ kỵ" khi cung đánh vào chính nơi có sao.
+**Nguyên cục:** dấu hiệu xung khắc (HN-05, HN-07 hoặc cung xung sao) có ở 23 trên 24 ca hôn nhân kém, nhưng cũng có ở cả 3 ca hôn nhân tốt. Nghĩa là máy không phân biệt được tốt xấu nếu chưa có hỉ kỵ: ca 3648 và 3652 tốt chính vì cung là dụng thần xung khử sao kỵ, đúng mẫu HN-04 của Manh phái. Kết luận giống miền nghề: **máy liệt kê cấu trúc, mô hình phán bằng dòng NỀN.** Cũng vì vậy script ghi riêng nhãn "HN-02/04/06 cần xét hỉ kỵ" khi cung đánh vào chính nơi có sao.
 
 **Thời điểm, trên tập dựng thẻ (Manh phái):** năm kết hôn là TY-02 ở 9 trên 10 ca, nền 27%.
 
@@ -143,7 +143,7 @@ Mọi số dưới đây chạy với bộ quan hệ của `bazi_calc.py` (`nguy
 **Kết luận:** quy tắc đếm theo loại Thập Thần không dự báo được năm, giai đoạn hay độ sớm muộn của chuyện tình cảm. Khi luận, sách chọn **một chữ cụ thể** làm người yêu hoặc bạn đời, rồi xét đại vận có chặn hay mở, mộ khố có được xung không. Đây là phán đoán từng ca, giống miền nghề. Vì vậy:
 
 - Cột tình cảm trong bảng Lưu Niên chỉ là **danh sách năm chạm sao hoặc cung**, không phải dự báo. Bài viết lần đầu không gán chuyện tình cảm vào một năm cụ thể chỉ dựa trên cột này.
-- **Quyết định sau trao đổi với người dùng (24/11):** vẫn nói năm tình cảm, vì đây là phần người trẻ quan tâm nhất, nhưng làm đúng tầm: mỗi khung Lưu Niên 5 năm chọn **tối đa hai năm**, xếp thứ tự; mỗi năm ghi lý do bằng chữ cụ thể (chữ đại diện người yêu được kéo ra, chỗ đang bị giữ được mở); nói ở mức "chủ đề tình cảm được đặt lên bàn" (gặp người mới, mối quan hệ rõ ràng hơn, hoặc phải quyết tiếp hay dừng); không nói năm cưới, năm chia tay; cuối chương mời người xem kể một mốc thật. Cách chọn năm là luận từng ca theo phương pháp ở mục 2, không phải đếm máy; độ mạnh của lời viết theo kết quả kiểm mù ở mục 7.
+- **Quyết định sau trao đổi với người dùng (24/11):** vẫn nói năm tình cảm, vì đây là phần người trẻ quan tâm nhất, nhưng làm đúng tầm: mỗi khung Lưu Niên 5 năm chọn **tối đa hai năm**, xếp thứ tự; mỗi năm ghi lý do bằng chữ cụ thể (chữ đại diện người yêu được kích hoạt, chỗ đang bị hợp giữ được mở ra); nói ở mức "chủ đề tình cảm được tính tới nghiêm túc" (gặp người mới, mối quan hệ rõ ràng hơn, hoặc cân nhắc đi tiếp hay dừng lại); không nói năm cưới, năm chia tay; cuối chương mời người xem kể một mốc thật. Cách chọn năm là luận từng ca theo phương pháp ở mục 2, không phải đếm máy; độ mạnh của lời viết theo kết quả kiểm mù ở mục 7.
 - Khi người xem cho mốc thật (năm gặp, năm chia tay), tái luận dùng bảng để giải thích mốc đó và chọn chữ cụ thể làm người yêu, rồi mới nói về các năm sau. Đây là chỗ bảng có ích nhất.
 - Thẻ TY-03, TY-04 (sớm, muộn) hạ xuống độ chắc thấp, chỉ dùng khi tái luận. Thẻ TY-05 đến TY-11 tả cách yêu và cách gặp, chưa có bộ kiểm riêng, ghi độ chắc vừa phải và viết ở mức xu hướng.
 
@@ -158,7 +158,7 @@ Lục thân cao cấp còn cho thêm tượng cung vị dùng được cho TY.BD
 
 Lời giải của mô hình đọc rất thuyết phục (nêu đúng chữ, đúng hợp xung theo sách) nhưng không trúng hơn chọn bừa. Mẫu nhỏ, đáp án là ca minh họa của sách, và người luận là mô hình chứ không phải thầy, nên chưa phải kết luận cuối. Nhưng đến nay **chưa có cách nào, máy hay mô hình, chọn năm tình cảm tốt hơn chọn bừa.**
 
-**Hệ quả cho cách viết:** giữ hình thức đã thống nhất với người dùng (tối đa hai năm mỗi khung, có lý do, nói ở mức "chủ đề tình cảm được đặt lên bàn"), vì hình thức này hấp dẫn và với người trẻ thường trúng khoảng một nửa số lần. Nhưng lời viết phải mềm ("dễ", "có thể"), không đưa ra như điều chắc, và luôn kèm lời mời kể mốc thật. Mốc thật người xem gửi lại sẽ là bộ kiểm tốt nhất về sau.
+**Hệ quả cho cách viết:** giữ hình thức đã thống nhất với người dùng (tối đa hai năm mỗi khung, có lý do, nói ở mức "chuyện tình cảm có bước tiến hoặc thay đổi đáng chú ý"), vì hình thức này hấp dẫn và với người trẻ thường trúng khoảng một nửa số lần. Nhưng lời viết phải mềm ("dễ", "có thể"), không đưa ra như điều chắc, và luôn kèm lời mời kể mốc thật. Mốc thật người xem gửi lại sẽ là bộ kiểm tốt nhất về sau.
 
 ## 8. Việc tiếp theo cho miền này
 

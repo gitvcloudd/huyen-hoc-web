@@ -57,7 +57,7 @@ def kiem(tru, dung, hi, ky):
     sinh_ke = [y for x in dung_o for y in O if y[3] == MAU[dung] and ke(x, y)]
     if tl[dung] < 0.08 and not sinh_ke: res['K'].append('K1')
     # F13: dụng thần nhiều (TT-17)
-    if len(set([dung] + list(hi))) >= 4 or len(dung_o) >= 5: res['F13'] = 'TT-17 ứng viên (hỉ dụng trải từ bốn hành hoặc dụng thần ở từ năm ô)'
+    if len(set([dung] + list(hi))) >= 4 or len(dung_o) >= 5: res['F13'] = 'TT-17 ứng viên (hỉ dụng phân tán từ bốn hành hoặc dụng thần xuất hiện từ năm ô)'
     # CH: so lực phe hỉ dụng với phe kỵ; luôn xếp được một mức
     phe_hi = tl[dung] + sum(tl[h] for h in hi if h != dung); phe_ky = sum(tl[h] for h in ky)
     r = phe_hi / phe_ky if phe_ky else 9

@@ -1,8 +1,8 @@
 # Nguồn của `engine/bat_tu/`
 
-- **Phiên bản gói:** R12.3 (gói Claude, ngày 05/12/2026). Script in `R11-calc 1.3`, `R12-may 1.2`, `R12-phieu 2.1`, `R12-kiem 2.1`, `R11-docx 1.0`; hợp đồng phiếu `1.0` (`HOP_DONG_PHIEU.md`).
-- **Tệp gốc:** `goi_bat_tu/1_skill_R12.3/LUAN_BAT_TU_R12.3_CLAUDE_2026-12-05.zip`
-- **SHA-256:** `EEBCC9E39BE8BE8D549ED0F474A5694C015A3EB70108618213283CB5E4B318A6`
+- **Phiên bản gói:** R12.4 (gói Claude & Antigravity, ngày 05/12/2026). Script in `R11-calc 1.4`, `R12-may 1.3`, `R12-phieu 2.2`, `R12-kiem 2.2`, `R11-docx 1.0`; hợp đồng phiếu `1.0` (`HOP_DONG_PHIEU.md`).
+- **Tệp gốc:** `goi_bat_tu/1_skill_R12.4/LUAN_BAT_TU_R12.4_2026-12-05.zip`
+- **SHA-256:** `DD0FFBA5E794F80848E3EC406E619D336129BFBCF14EA38C97F6677C790CCE74`
 - **Giải nén:** ngày 05/12/2026, lấy nội dung thư mục `luan-bat-tu-r12/` trong zip đặt thẳng vào đây (76 tệp).
 - **Bản gốc để sửa:** `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE` (dự án "Bát Tự").
 

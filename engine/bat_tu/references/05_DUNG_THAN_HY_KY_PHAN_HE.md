@@ -20,7 +20,7 @@ Trong *Tử Bình Chân Thuyên*, chương **Luận Dụng Thần**, Thẩm Hi�
 2. **Cách ứng viên:** Tài, Quan, Ấn, Thực, Sát, Thương; cùng các trường hợp Kiến Lộc, Nguyệt Kiếp, Dương Nhận hoặc ngoại cách. Không đồng nhất “bản khí tháng” với đáp án cuối: thấu/tàng và hội chi có thể làm biến chuyển cấu trúc.
 3. **Thuận và nghịch dụng:** theo *Tử Bình Chân Thuyên* nhóm Tài, Quan, Ấn, Thực thường xét theo hướng thuận dụng; Sát, Thương, Kiếp, Nhận thường xét chế hóa/nghịch dụng. Đây là **nguyên tắc sử dụng trong cách cục**, không phải tuyên bố ai có thần “hung” là người xấu.
 4. **Thành/bại/cứu ứng:** chỉ xác nhận cách thành sau khi xem phương tiện bảo vệ, điểm phá, thần cứu; cần xét vị trí, khí lực, trụ, can thấu, hợp xung.
-5. **Hỷ/kỵ theo cơ chế:** thần nào thực sự giúp giữ cách/giải bệnh; thần nào cản đường đó; có biến chuyển trong vận không. Không đóng đinh một hành là “hỷ cả đời” mà không xét điều kiện.
+5. **Hỉ/kỵ theo cơ chế:** thần nào thực sự giúp giữ cách/giải bệnh; thần nào cản đường đó; có biến chuyển trong vận không. Không đóng đinh một hành là “hỉ cả đời” mà không xét điều kiện.
 
 *Ví dụ từ sách:* Tử Bình Chân Thuyên Bình Chú, PDF tr.70–73, dùng các trường hợp “Tài vượng sinh Quan”, “Tài gặp Thực sinh”, “Quan gặp Thương”, “Thực gặp Kiêu”, “trong bại có thành nhờ cứu ứng” để buộc xét **quan hệ phối trí**, không dùng một bảng điểm xếp hạng cách.
 
