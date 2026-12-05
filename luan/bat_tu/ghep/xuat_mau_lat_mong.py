@@ -33,7 +33,7 @@ CAU_MAU_CHON = [
     ("BT.LOI.AT.MAO", 0),     # Ất - Xuân
     ("BT.LOI.AT.DAU", 0),     # Ất - Thu
     ("BT.LOI.BINH.NGO", 0),   # Bính - Hạ
-    ("BT.LOI.BINH.TY", 2),    # Bính - Đông
+    ("BT.LOI.BINH.TY", 0),    # Bính - Đông
     ("BT.LOI.DINH.MAO", 0),   # Đinh - Xuân
     ("BT.LOI.DINH.NGO", 1),   # Đinh - Hạ
     ("BT.LOI.MAU.THIN", 0),   # Mậu - Xuân
@@ -433,6 +433,8 @@ def main() -> int:
         item = loi_by_id[lid]
         sents = lint_chu.split_sentences(" ".join(str(x) for x in item["loi"]))
         cau = sents[sent_idx]
+        if re.match(r"^(Tuy nhiên|Dù vậy|Thế nhưng|Mặt khác|Có điều|Ngược lại|Cũng chính vì)\b", cau):
+            raise AssertionError(f"Câu trích {lid}[{sent_idx}] mở bằng liên từ phụ thuộc câu trước: {cau}")
         lres = lint_chu.lint_text(
             cau, tu_dien_chan=t_chan, tu_dien_canh_bao=t_cb,
             tu_nhay_cam=t_nhay_cam, cho_phep_sao_cung=False,

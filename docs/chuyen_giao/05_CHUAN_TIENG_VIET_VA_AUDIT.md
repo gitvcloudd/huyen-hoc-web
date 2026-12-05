@@ -42,6 +42,9 @@ Gốc của cả bảy kiểu là cùng một thói: **viết từ dữ kiện r
 - **Không lộ thuật ngữ kỹ thuật nội bộ** *(bổ sung 29/11 theo WP3)*: tên hai môn viết thống nhất là **`Tử Vi`** và **`Bát Tự`**. Không đưa ký hiệu hay từ dịch máy nội bộ ra giao diện hoặc bài đọc (`đoạn lõi`, `câu bổ sung`, `phiếu luận`, `cơ chế C`, `dòng Nền`, `cửa sổ`, `làm sáng`, `nói thẳng`).
 - **Hán Việt vừa phải**: dùng khi nó là lời thường ("sự nghiệp", "tính cách"), tránh khi có lời thuần Việt gọn hơn ("trở lực" → "cản trở", "phát huy" → "dùng được").
 - **Dấu câu**: dấu phẩy để ngắt ý, không để nối ba bốn mệnh đề; dấu hai chấm khi giải thích; không dùng dấu gạch dài.
+- **Tương quan nhân quả giữa hai mệnh đề** *(bổ sung 05/12 từ góp ý WP8.1)*: Khi dùng từ nối nhân quả/tác động (*giúp, khiến, tạo cho, rèn cho, nên, vì*), vế trước và vế sau phải ăn nhập theo lẽ thường đời sống; không lấy thời tiết hay vật chất (*gió thu, nắng hạ, chất kim, mặt đất...*) làm nguyên nhân sinh ra nét tính cách xã hội (*gu thẩm mỹ, đầu óc thương mại, nhạy bén tiền bạc, lòng tự tôn...*). Các nét tính cách suy từ Thập Thần phải viết thẳng từ chủ ngữ `"Bạn"`.
+- **Không dịch đen Ngũ Hành trái khí hậu thực tế** *(bổ sung 05/12)*: Không dịch tháng Hợi/Tý (hành Thủy) thành *"dòng nước lớn đầu đông / dòng nước đổ về"*; không dịch Điều Hầu thành lời khuyên uống nước hay thiếu độ ẩm.
+- **Câu trích mẫu đứng lẻ** *(bổ sung 05/12)*: Không trích riêng câu bắt đầu bằng liên từ chuyển ý (*Tuy nhiên, Dù vậy, Thế nhưng, Mặt khác, Có điều*) khi không kèm câu phía trước.
 
 ## 3. Bảng thay từ (khởi đầu)
 
