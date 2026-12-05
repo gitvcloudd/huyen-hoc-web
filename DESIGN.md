@@ -50,7 +50,7 @@ typography:
   body: "\"Be Vietnam Pro\", system-ui, sans-serif"
   mono: "\"IBM Plex Mono\", ui-monospace, monospace"
   han: "\"VTC Han\", \"Noto Serif CJK SC\", \"Songti SC\", serif"
-  sealVector: "SVG Tiểu Triện (Thuyết Văn Giải Tự)"
+  sealVector: "SVG Chữ Triện Việt (Điền Thể Quốc ngữ)"
 spacing:
   unit: "4px"
   labelToControl: "7px"
@@ -86,7 +86,7 @@ Vấn Thiên Các theo đuổi tinh thần **Thư tịch Á Đông đương đ�
 
 - **Cảm giác bề mặt:** ấm áp như giấy dó cổ (`#F3EDE2` ở Sáng, `#EEE4D2` ở Ấm) hoặc trang sách sơn mài huyền mặc về đêm (`#0E0C0A` ở Tối), có hạt giấy nhẹ `feTurbulence` (tắt hoàn toàn khi in A4).
 - **Nhịp thở & thứ bậc:** ưu tiên khoảng trống có chủ đích giữa các khối chức năng hơn là chèn thêm viền hay huy hiệu. Năng lượng thị giác tập trung vào một điểm nhấn đỏ son/vàng kim duy nhất trên mỗi vùng nhìn.
-- **Đồ hình & chữ cổ:** sử dụng nét khắc mộc bản Á Đông cho linh thú thập nhị Địa Chi và chữ **Tiểu Triện** (*Thuyết Văn Giải Tự*) bằng vector cho vòng xoay Thiên Bàn thay vì nhồi chữ Tống thể thông thường.
+- **Đồ hình & chữ Triện Việt:** sử dụng nét khắc mộc bản Á Đông âm dương (`fill-rule="evenodd"`) cho linh thú thập nhị Địa Chi và **chữ Triện Việt (Điền Thể Quốc ngữ)** tạo hình các tên tiếng Việt (`Tý`–`Hợi`, `Giáp`–`Quý`) trong khuôn ấn chữ nhật đứng cho vòng xoay Thiên Bàn thay vì chữ Hán Tiểu Triện.
 
 ## Colors
 
@@ -121,7 +121,7 @@ typeScale:
 - **Tiêu đề thư tịch (`--f-disp`, Tinos):** dùng cho H1, H2, tiêu đề bước biểu mẫu, tên cung lớn và ngày âm dương trọng tâm. Không đặt cỡ nhỏ dưới `16px`.
 - **Thân bài & điều khiển (`--f-ui`, Be Vietnam Pro):** dùng cho toàn bộ nhãn nút, ô nhập, mô tả và luận giải, bảo đảm dấu tiếng Việt sắc nét.
 - **Số liệu lịch & Can Chi (`--f-mono`, IBM Plex Mono):** dùng `lining-nums tabular-nums` để cột giờ sinh, năm xem và bảng lịch thẳng hàng.
-- **Chữ Hán & Tiểu Triện:** chữ Hán thường dùng `--f-han` (`VTC Han`, tập con `96` ký tự tự chứa); riêng vòng xoay Thiên Bàn trang chủ dùng **SVG Tiểu Triện** nét tròn cổ đại thay cho font chữ in thông thường.
+- **Chữ Hán & Chữ Triện Việt:** chữ Hán trên bàn lá số dùng `--f-han` (`VTC Han`, tập con `96` ký tự tự chứa); riêng vòng xoay Thiên Bàn và thẻ 12 con giáp trang chủ dùng **SVG Chữ Triện Việt (Điền Thể Quốc ngữ)** cho 12 Địa Chi và 10 Thiên Can.
 
 ## Spacing
 
@@ -162,7 +162,7 @@ elevation:
 
 Phân biệt rạch ròi **ba hình thái bo góc** để chấm dứt tình trạng mọi phần tử đều vo tròn `999px` như nhau:
 
-- **Ô nhập liệu (`input`, `select`) & ô canh giờ (`.alt-canh-grid button`):** bo góc **`10px`**, viền hộp **4 cạnh đồng nhất** (`1px solid var(--line)` hoặc `var(--rule)`), cao `50px` trên desktop (`46px` mobile). Cấm trộn `input` chỉ gạch chân đáy với `select` viền 4 cạnh trong cùng một biểu mẫu.
+- **Ô nhập liệu (`input`, `select`) & ô canh giờ (`.alt-canh-grid button`):** bo góc **`10px`**, viền hộp **4 cạnh đồng nhất** (`1px solid var(--line)` hoặc `var(--rule)`), cao `50px` trên desktop (`46px`–`48px` mobile). Mọi thẻ `<select>` bắt buộc tắt mũi tên mặc định của hệ điều hành (`appearance: none`) và gắn mũi tên SVG căn giữa lề phải chuẩn xác theo theme (`right 11px center` trên desktop, `right 8px center` trên lưới hẹp mobile); cấm dùng bo `999px` cho `<select>`.
 - **Khay lựa chọn loại trừ (Segmented Control — `.mon-chon`, `.sx`, `.tg`, `.tl`):** vỏ khay bo **`12px`** (`padding: 3px; gap: 4px; background: var(--c-seg-track); border: 1px solid var(--rule)`), nút chọn bên trong bo **`9px`**, `min-height: 44px`. Tổng chiều cao khay `50px` thẳng hàng tuyệt đối với ô nhập `input`/`select`.
 - **Nút hành động chính (CTA), nút tiện ích đơn lẻ & huy hiệu trạng thái:** giữ dáng viên thuốc **`999px`** (`min-height: 44px` hoặc `54px` cho CTA chính).
 

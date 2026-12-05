@@ -1,11 +1,75 @@
 # Báo cáo triển khai nhánh giao diện `alt-thien-ban` (Mức 3)
 
-> **Cập nhật Vòng 3:** 05/12/2026 17:54 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
+> **Cập nhật Vòng 3.1:** 05/12/2026 19:21 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
 > **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
 
 ---
 
+# Phần IV · Vòng 3.1 — Chữ Triện Việt Điền Thể, 12 Linh Thú Mộc Bản & Chuẩn hóa toàn diện giao diện điện thoại (05/12/2026)
+
+Thực hiện theo phản hồi trực tiếp của người dùng sau Vòng 3 kèm 3 ảnh đối chiếu mẫu:
+1. Thay toàn bộ chữ Hán Tiểu Triện trên Thiên Bàn và thẻ 3D sang đúng **chữ Triện Việt (Điền Thể Quốc ngữ)** — tạo hình chữ tiếng Việt (`Tý`–`Hợi`, `Giáp`–`Quý`) trong khuôn ấn chữ nhật đứng.
+2. Vẽ mới hoàn toàn **12 linh thú mộc bản Á Đông cổ đại** (khắc âm dương `fill-rule="evenodd"`, vân mây xoắn cổ đại, chuẩn lịch Việt Nam `Mão = Mèo`, `Sửu = Trâu`) thay cho bộ nét mảnh cũ.
+3. Sửa dứt điểm toàn bộ lỗi lệch trục, rớt nút mồ côi, lệch mũi tên `<select>` và lệch đường kẻ lưới chia ô trên giao diện điện thoại (`390px`).
+
+## 1. Kết quả
+
+- **Đạt trọn vẹn cả 3 yêu cầu thẩm mỹ và kỹ thuật trên đúng bản dựng cuối** (`0` lỗi `tsc`/`eslint`/`build`, `100%` bộ kiểm tương tác, trợ năng, tương phản động, lá số Tử Vi, đường nối Bát Tự và in PDF đạt trên cổng `3101`).
+- Bộ 22 chữ Triện Việt Điền Thể (`12` Địa Chi + `10` Thiên Can) và 12 linh thú mộc bản hiển thị sắc nét, tách rãnh đồng tâm thoáng hoàn toàn trên Thiên Bàn (`r = 138` và `r = 178.5`), không va chạm với 12 huy hiệu tròn; toàn bộ màn hình điện thoại `390px` thẳng mép trái–phải `100%`, mũi tên `<select>` căn giữa đều và các đường kẻ lưới ô phẳng hàng đến từng pixel.
+
+## 2. Số đo
+
+| Hạng mục kiểm chứng | Vòng 3 | Vòng 3.1 (bản dựng cuối) |
+|---|---|---|
+| Kiểm kiểu `tsc --noEmit` & `eslint` | 0 lỗi | **0 lỗi** |
+| Dựng `npm run build` (`next build`) | 22 route, 0 lỗi | **22 route, 0 lỗi** |
+| Tương tác Tử Vi (`kiem_tuong_tac_tu_vi.mjs`) | 36/36 (C+W) | **36/36 đạt, 0 trượt** (Chromium & WebKit) |
+| Tương tác Bát Tự (`kiem_tuong_tac_bat_tu.mjs`) | 50/50 (C+W) | **50/50 đạt, 0 trượt** (Chromium & WebKit) |
+| Công cụ Mức 3 (`kiem_cong_cu_muc3.mjs`) | 22/22 (C+W) | **22/22 đạt, 0 trượt** (Chromium & WebKit) |
+| Trợ năng (`kiem_tro_nang.mjs`) | 0 lỗi | **Tất cả đạt, 0 lỗi** (Chromium & WebKit, cả 390px & phóng 200%) |
+| Tương phản động (`kiem_tuong_phan.mjs dong`) | 87/87 × 3 + 29 × 3 | **87/87 × 3 theme + mọi ca động đạt** |
+| Lá số Tử Vi (`kiem_la_so_tu_vi.mjs`) | 126 lượt đo 0 lỗi | **Tất cả đạt** (3 theme × 5 khổ × 7 lá số, 0 cắt chữ / ô tràn / `<44px`) |
+| Đường nối Bát Tự (`kiem_duong_noi.mjs`) | 105/105 | **105/105 ca đạt** |
+| Xuất in PDF (`kiem_in.mjs`) | 30 / 16 trang | **Tất cả đạt** (Tử Vi 30 trang, Bát Tự 16 trang, nền trắng, ẩn tên) |
+| Bộ ảnh đối chiếu (`chup_alt.mjs`) | 52 ảnh | **52 ảnh, 0 tràn ngang, 0 lỗi console, đã kiểm mắt từng màn hình** |
+
+## 3. Đã đổi gì
+
+- [linh-thu-trien.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/trang-chu/linh-thu-trien.tsx): thay thế bộ chữ Hán Tiểu Triện và linh thú nét mảnh bằng `TRIEN_VIET_CHI` (`12` chữ Triện Việt Điền Thể `Tý`–`Hợi`, khuôn ấn `40×48`), `TRIEN_VIET_CAN` (`10` chữ Triện Việt `Giáp`–`Quý`) và `LINH_THU_MOC_BAN` (`12` linh thú khắc mộc bản âm dương vector hóa Bezier mượt trên `viewBox="0 0 128 128"`, `fillRule="evenodd"`).
+- [ThienBanSvg.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/trang-chu/ThienBanSvg.tsx): bố trí lại rãnh đồng tâm để không chạm mép trong của 12 huy hiệu tròn (`r ≈ 206.7`): vòng `tb-q1` đặt 10 ấn Thiên Can Triện Việt tại `r = 138` (`15×18`), quỹ đạo chấm vàng + sao chu du `.tb-q4` tại `r = 156`, vòng `tb-q2` đặt 12 ấn Địa Chi Triện Việt tại `r = 178.5` (`22×27`), đường biên ngoài `r = 201`; chữ chìm ở tâm dùng `khungAn={false}`.
+- [alt-base.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-base.css): áp dụng quy tắc toàn cục `appearance: none` cho mọi thẻ `<select>` kèm biểu tượng mũi tên SVG căn giữa lề phải chuẩn xác theo theme (`#463D35` ở Sáng/Ấm, `#D8CCB6` ở Tối; `right 11px` trên desktop, `right 8px` trên mobile).
+- [alt.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt.css), [TrangXemTuoi.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/lich/TrangXemTuoi.tsx):
+  - Bỏ bo `999px` trên toàn bộ `<select>` và ô tìm kiếm hồ sơ, thống nhất bo hộp `10px`; neo nổi `.cg-badge-nam` (`Năm 2026`) lên mép trên thẻ để 12 thẻ con giáp 3D thẳng tắp đường cơ sở; nâng vùng chạm `Nam/Nữ` của `/xem-tuoi` lên Segmented Control `52px` (`button >= 44px`).
+  - Chuẩn hóa toàn bộ bố cục điện thoại `≤ 767px`: `.kq-subbar` thẳng mép `100%` qua cả 5 hàng (`.mon-sw` 2 cột, `.tl` `2×2` đủ viền 4 ô, hàng hành động `1fr 44px 1fr`, `.mtabs` 3 cột); `/lich-van-nien` xếp `← Hôm trước | Hôm nay | Hôm sau →` gọn 1 hàng, Lịch tháng cân trục `2×2` + chấm Hoàng đạo `5.5px` không chạm số; `/chon-ngay-tot` lưới chẵn `2×3`; `/ho-so` lưới công cụ `2×2` + thao tác hồ sơ `1fr 1fr auto 44px` trên 1 hàng; lưới `6×2` canh giờ Trang chủ bỏ `translateY(-6px)` và cố định dòng phụ để 6 ô phẳng tắp.
+- [BanTuTru.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/bat-tu/BanTuTru.tsx), [bat-tu.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/bat-tu.css): sửa số hàng `subgrid` từ `8/6` về đúng `7/5` phần tử con thực tế của `.bt-tru`, đồng nhất `border-top: 2.5px` và `min-height: 24px` cho `.bt-tt` để 4 ô Thiên Can, Địa Chi và vạch ngăn Tàng Can thẳng hàng tuyệt đối trên cả 4 trụ; nút `#taiM` trên Bát Tự mobile rộng `100%`.
+- [alt-tu-vi.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-tu-vi.css): khóa `.c-head` trong `@container laso (max-width:640px)` thành lưới 2 dòng cố định để đường kẻ ngang đầu ô cung thẳng hàng qua cả 4 cột, và thêm `order: 2` cho `.tv-ls-act #taiM` để xóa 2 khoảng trống cạnh nút `Phóng to 2×` và `Ẩn ngày sinh`.
+- [DESIGN.md](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/DESIGN.md): cập nhật quy chuẩn chữ Triện Việt Điền Thể và quy tắc mũi tên `<select>` tùy biến.
+- **Mã băm toàn vẹn dữ liệu lõi (không đổi):** gói luận Tử Vi `v1/mo_ta.json` SHA-256 `D1C1EC716BBA7863B5F36FFE689927B5662458777A2B2E420091F7105962282D` (`15/15` tệp); bộ tính Bát Tự `R12.2` SHA-256 prefix `d59ea815` (`76` tệp).
+
+## 4. Ví dụ
+
+1. **Chữ Triện trên Thiên Bàn:** Trước viết chữ Hán Tiểu Triện (`子 丑 寅 卯...`) không đúng yêu cầu chữ Triện Việt và bị huy hiệu tròn đè khuất ở rãnh `r = 211`; nay viết chữ Quốc ngữ lối **Điền Thể** (`[Tý]`, `[Sửu]`, `[Dần]`, `[Mão]`... ở `r = 178.5` và `[Giáp]`–`[Quý]` ở `r = 138`), thoáng sạch 100%.
+2. **12 icon con giáp:** Trước là nét mảnh đơn giản; nay là 12 linh thú khắc mộc bản âm dương (`Tý` chuột vân mây, `Sửu` trâu sừng trăng khuyết, `Dần` hổ Hàng Trống, `Mão` mèo đeo vòng cổ, `Thìn` rồng Lý–Trần, `Hợi` lợn Đông Hồ xoáy âm dương...).
+3. **Đầu trang kết quả mobile (`.kq-subbar` trên `390px`):** Trước có 5 hàng thò thụt lệch mép, `.mon-sw` nằm lửng bên trái và `.tl` chỉ hiện viền ở 1 ô đang chọn; nay cả 5 hàng căng khít `100%` bề ngang, `.tl` hiện đủ viền 4 ô cân đối `50% / 50%`.
+4. **Bàn Tứ Trụ Bát Tự mobile (`390px`):** Trước trụ `Ngày` lệch hàng ngang với 3 trụ còn lại do lệch `border-top` `3px` vs `2px` và khai dư `span 8` cho 7 phần tử; nay 4 ô `[甲] [壬] [庚] [庚]`, `[戌] [申] [午] [辰]` và đường kẻ Tàng Can thẳng tắp trên một đường ngang.
+5. **Trang `/lich-van-nien` mobile (`390px`):** Trước nút `Hôm sau →` và `Đổi ngày âm–dương` rớt lẻ xuống dòng dưới, `<select>` bo `999px` làm mũi tên hệ điều hành dính sát viền cong; nay `← Hôm trước | Hôm nay | Hôm sau →` nằm gọn 1 hàng, 3 ô `<select>` bo `10px` căng `100%` với mũi tên SVG căn giữa thoáng.
+6. **Cụm nút dưới lá số Tử Vi mobile (`.tv-ls-act`):** Trước `#taiM` chèn giữa làm `[+ Phóng to 2×]` và `[Ẩn ngày sinh]` tách thành 2 hàng hở trống nửa phải; nay hai nút phụ ghép đôi `50% / 50%` trên 1 hàng và `[↓ Tải ảnh lá số]` trải trọn `100%` hàng dưới.
+
+## 5. Chưa xong và rủi ro
+
+- Trong tệp ảnh chụp toàn trang di động `alt_390_sang_trang_chu_full.png` và `alt_390_toi_trang_chu_full.png` (`3×` DPR, cao `19.164 px`), phần đuôi ảnh từ mốc `16.384 px` trở xuống bị trắng do giới hạn bộ đệm texture GPU của Chromium khi xuất ảnh PNG đơn lẻ (trên trình duyệt thực tế hiển thị đầy đủ và `kiem_tuong_tac_tu_vi.mjs` + `kiem_tro_nang.mjs` kiểm tra trực tiếp bàn 4×4 cuối trang đạt `100%`).
+- Không phát sinh rò rỉ chuỗi cấm hay thay đổi dữ liệu lõi (`port3101_listen=0`, `ro_ri=0`, `ca_mau=0`, `core_diff_len=0`). Nhánh `alt-thien-ban` mới lưu cục bộ, chưa `push`.
+
+## 6. Cần người dùng quyết
+
+1. Xem lại các ảnh mới chụp tại [alt_thien_ban_anh/](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh) (đặc biệt [alt_1440_sang_trang_chu.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_1440_sang_trang_chu.png), [alt_390_sang_bat_tu.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_390_sang_bat_tu.png), [alt_390_sang_lich_ngay.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_390_sang_lich_ngay.png), [alt_390_sang_tu_vi_full.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_390_sang_tu_vi_full.png)) để xác nhận kiểu chữ Triện Việt, bộ 12 con giáp và bố cục điện thoại đã vừa ý.
+2. Cho phép đẩy lên `origin/alt-thien-ban` hoặc gộp vào `main` khi đã duyệt.
+
+---
+
 # Phần III · Vòng 3 — Chuẩn hóa `DESIGN.md`, Khung nhập cân nhịp & Thiên Bàn 12 Con Giáp Chữ Triện (05/12/2026)
+
+> *(Đã thay ở Phần IV · Vòng 3.1 bên trên: chuyển chữ Hán Tiểu Triện sang chữ Triện Việt Điền Thể Quốc ngữ, thay 12 icon nét mảnh bằng bộ linh thú mộc bản âm dương và chuẩn hóa lại toàn bộ lưới/mũi tên trên điện thoại).*
 
 Thực hiện theo phản hồi trực tiếp của người dùng trong phiên Vòng 3: tách rời 12 cung Tử Vi khỏi vòng xoay Thiên Bàn ở Trang chủ để thay bằng **12 con giáp vẽ theo nét cổ đại Á Đông** (chuẩn lịch Việt Nam: Mão = Mèo) cùng **chữ Triện (Tiểu Triện)** xoay ở các vòng đồng tâm bên trong; chuẩn hóa hệ thống thiết kế qua tệp [DESIGN.md](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/DESIGN.md) theo chuẩn `google-labs-code/design.md`; chỉnh lại nhịp khoảng cách, chiều cao nút và cấu trúc Segmented Control trên trang `/lap-la-so` cùng các dải nút bấm trang kết quả.
 

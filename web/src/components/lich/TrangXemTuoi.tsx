@@ -51,7 +51,7 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
             </label>
             <div className="alt-gt-group">
               <span className="alt-lbl" id="xt-gt">{C.gioiTinh}</span>
-              <div className="sx" role="group" aria-labelledby="xt-gt">
+              <div className="sx alt-seg" role="group" aria-labelledby="xt-gt">
                 <button type="button" aria-pressed={gt === "nam"} onClick={() => setGt("nam")}>Nam</button>
                 <button type="button" aria-pressed={gt === "nu"} onClick={() => setGt("nu")}>Nữ</button>
               </div>

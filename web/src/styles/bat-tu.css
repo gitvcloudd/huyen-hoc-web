@@ -38,7 +38,7 @@
 .bt-tru{
   position:relative;display:grid;grid-template-rows:subgrid;justify-items:center;align-content:start;
   min-width:0;padding:clamp(12px,1.8cqi,18px) clamp(6px,1.4cqi,14px) clamp(10px,1.6cqi,16px);
-  background:var(--paper);border:1px solid var(--rule);border-top:2px solid var(--gold);border-radius:14px;
+  background:var(--paper);border:1px solid var(--rule);border-top:2.5px solid var(--gold);border-radius:14px;
   text-align:center;overflow:hidden;
   animation:vtc-tru-vao .65s var(--ease) var(--stagger,0ms) both;
 }
@@ -49,7 +49,7 @@
   font-size:4.25rem;line-height:1;color:var(--gold);opacity:.10;pointer-events:none;user-select:none;
 }
 .bt-tru.is-ngay{
-  border-color:var(--gold);border-top:3px solid var(--son);
+  border-color:var(--gold);border-top-color:var(--son);
   box-shadow:0 0 0 1px var(--gold),0 14px 30px -16px rgba(var(--gold-rgb),.55);
 }
 .bt-tru.is-ngay .bt-tt{
@@ -57,9 +57,10 @@
 }
 [data-theme="toi"] .bt-tru.is-ngay .bt-tt{color:#120F0C}
 
+.bt-th{display:grid;gap:2px;align-content:start}
 .bt-th b{display:block;font-family:var(--f-disp);font-size:clamp(14px,2.1cqi,18px);font-weight:400;color:var(--ink)}
-.bt-th small{display:block;margin-top:1px;font-size:clamp(10.5px,1.5cqi,12.5px);line-height:1.3;color:var(--ink2)}
-.bt-tt{align-self:end;font-size:clamp(11px,1.65cqi,13.5px);font-weight:600;color:var(--ink2);line-height:1.25}
+.bt-th small{display:block;margin-top:0;font-size:clamp(10px,1.5cqi,12.5px);line-height:1.28;color:var(--ink2)}
+.bt-tt{display:inline-flex;align-items:center;justify-content:center;min-height:24px;align-self:center;font-size:clamp(11px,1.65cqi,13.5px);font-weight:600;color:var(--ink2);line-height:1.2}
 
 .bt-oc{display:grid;justify-items:center;gap:2px;min-width:0}
 .bt-o{
@@ -409,8 +410,13 @@
 
 @media (max-width:767px){
   .bt-page{padding-top:16px;gap:22px}
+  .bt-head-row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:stretch}
+  .bt-head-act,.bt-head-act #taiM{width:100%}
+  .bt-head-act #taiM{border-radius:10px}
   .bt-ban{padding-left:6px;padding-right:6px;border-radius:14px}
+  .bt-cot{column-gap:5px}
   .bt-tru{border-radius:10px;padding:10px 4px}
+  .bt-th small{font-size:9.6px;line-height:1.22}
   .bt-tru-chi-bg{font-size:2.4rem}
   .bt-nc-card{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding:22px 18px;gap:18px}
   .bt-nc-chips{justify-content:center}

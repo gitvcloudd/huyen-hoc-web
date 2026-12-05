@@ -1,8 +1,8 @@
 "use client";
-/* Vòng xoay Thiên Bàn đồng tâm 4 lớp với 12 con giáp phong cách cổ đại Á Đông & chữ Tiểu Triện xoay bên trong.
-   - 4 lớp SVG q3 (100s thuận, 24+72 vạch đo), q2 (150s ngược, 12 Địa Chi chữ Tiểu Triện 子–亥),
-     q1 (240s thuận, 20 Thiên Can chữ Tiểu Triện 甲–癸, ẩn <= 640px), q4 (18s thuận).
-   - 12 ô tròn đối xoay 76px (56px mobile) chứa linh thú khắc nét cổ đại + tên Địa Chi, hover/focus tạm dừng cả vòng.
+/* Vòng xoay Thiên Bàn đồng tâm 4 lớp với 12 con giáp mộc bản Á Đông cổ đại & chữ Triện Việt (Điền Thể Quốc ngữ).
+   - 4 lớp SVG q3 (100s thuận, 24+72 vạch đo), q2 (150s ngược, 12 Địa Chi chữ Triện Việt Tý–Hợi),
+     q1 (240s thuận, 20 Thiên Can chữ Triện Việt Giáp–Quý, ẩn <= 640px), q4 (18s thuận).
+   - 12 ô tròn đối xoay 76px (56px mobile) chứa linh thú mộc bản + tên Địa Chi, hover/focus tạm dừng cả vòng.
    - Tâm nổi 38% (44% mobile) cross-fade giữa Âm lịch hôm nay và thông tin canh giờ · phương vị · vận niên con giáp đang chọn. */
 import { useMemo, useState } from "react";
 import Link from "next/link";
@@ -70,42 +70,42 @@ export default function ThienBanSvg({
             })}
           </g>
 
-          {/* Lớp q1: 20 chữ Tiểu Triện Thiên Can 甲–癸 lặp đôi (ẩn ở <= 640px) */}
+          {/* Lớp q1: 10 chữ Triện Việt Thiên Can Giáp–Quý trên quỹ đạo trong r=138 (ẩn ở <= 640px, không chạm 12 huy hiệu ngoài) */}
           <g className="tb-q1">
-            <circle cx="300" cy="300" r="232" fill="none" stroke="var(--line-vach)" strokeWidth="1" />
-            {Array.from({ length: 20 }, (_, k) => {
-              const a = ((k * 18 - 90) * Math.PI) / 180;
-              const x = +(300 + 212 * Math.cos(a)).toFixed(2);
-              const y = +(300 + 212 * Math.sin(a)).toFixed(2);
+            <circle cx="300" cy="300" r="122" fill="none" stroke="var(--line-vach)" strokeWidth="1" opacity="0.7" />
+            {Array.from({ length: 10 }, (_, k) => {
+              const a = ((k * 36 - 90) * Math.PI) / 180;
+              const x = +(300 + 138 * Math.cos(a)).toFixed(2);
+              const y = +(300 + 138 * Math.sin(a)).toFixed(2);
               return (
                 <g
                   key={k}
                   className="tb-trien-can"
-                  transform={`translate(${x} ${y}) rotate(${k * 18}) translate(-8 -10)`}
+                  transform={`translate(${x} ${y}) rotate(${k * 36}) translate(-7.5 -9)`}
                 >
-                  <svg width="16" height="20" viewBox="0 0 24 30" overflow="visible">
-                    <ChuTrienThienCan idx={k % 10} />
+                  <svg width="15" height="18" viewBox="0 0 40 48" overflow="visible">
+                    <ChuTrienThienCan idx={k} />
                   </svg>
                 </g>
               );
             })}
           </g>
 
-          {/* Lớp q2: vòng chấm 190, vòng 144 và 12 chữ Tiểu Triện Địa Chi 子–亥 xoay ngược */}
+          {/* Lớp q2: vòng chấm r=156, vòng r=201 và 12 chữ Triện Việt Địa Chi Tý–Hợi tại r=178 xoay ngược */}
           <g className="tb-q2">
-            <circle cx="300" cy="300" r="190" fill="none" stroke="var(--gold)" strokeWidth="1.2" strokeDasharray="2 6" opacity="0.65" />
-            <circle cx="300" cy="300" r="144" fill="none" stroke="var(--line-vach)" strokeWidth="1" />
+            <circle cx="300" cy="300" r="201" fill="none" stroke="var(--line-vach)" strokeWidth="1" />
+            <circle cx="300" cy="300" r="156" fill="none" stroke="var(--gold)" strokeWidth="1.2" strokeDasharray="2 6" opacity="0.65" />
             {THAP_NHI_GIAP.map((g, k) => {
               const a = ((k * 30 - 90) * Math.PI) / 180;
-              const x = +(300 + 167 * Math.cos(a)).toFixed(2);
-              const y = +(300 + 167 * Math.sin(a)).toFixed(2);
+              const x = +(300 + 178.5 * Math.cos(a)).toFixed(2);
+              const y = +(300 + 178.5 * Math.sin(a)).toFixed(2);
               return (
                 <g
                   key={g.chi}
                   className="tb-trien-chi"
-                  transform={`translate(${x} ${y}) rotate(${k * 30}) translate(-11 -14)`}
+                  transform={`translate(${x} ${y}) rotate(${k * 30}) translate(-11 -13.5)`}
                 >
-                  <svg width="22" height="28" viewBox="0 0 28 36" overflow="visible">
+                  <svg width="22" height="27" viewBox="0 0 40 48" overflow="visible">
                     <ChuTrienDiaChi idx={k} />
                   </svg>
                 </g>
@@ -113,10 +113,10 @@ export default function ThienBanSvg({
             })}
           </g>
 
-          {/* Lớp q4: điểm sao chu du */}
+          {/* Lớp q4: điểm sao chu du trên quỹ đạo chấm vàng r=156 (không khuất sau huy hiệu) */}
           <g className="tb-q4">
-            <circle cx="300" cy="94" r="10" fill="var(--son)" opacity="0.16" />
-            <circle cx="300" cy="94" r="4" fill="var(--son)" />
+            <circle cx="300" cy="144" r="8" fill="var(--son)" opacity="0.16" />
+            <circle cx="300" cy="144" r="3.5" fill="var(--son)" />
           </g>
         </svg>
 
@@ -154,7 +154,7 @@ export default function ThienBanSvg({
         {/* Tâm tròn nổi 38% (44% mobile) cross-fade */}
         <div className="tb-tam" aria-live="polite">
           <span className="tb-tam-chim" aria-hidden="true">
-            <ChuTrienDiaChi idx={hienIdx ?? chiNamIdx} />
+            <ChuTrienDiaChi idx={hienIdx ?? chiNamIdx} khungAn={false} />
           </span>
 
           <div className={`tb-tam-lop${!muc ? " is-show" : ""}`}>
