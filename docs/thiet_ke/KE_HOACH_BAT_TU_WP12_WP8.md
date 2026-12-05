@@ -101,58 +101,58 @@ Lưu bản JSON đầu ra mẫu của `bazi_calc.py` R12.2 (tham số mặc đ�
 
 Vì `BAT_TU_WORKSPACE` **không có Git**:
 
-- [ ] **Giữ nguyên, không chạm** `08_R11_CLAUDE\1_DUNG_NGAY\LUAN_BAT_TU_R12.2_CLAUDE_2026-11-24.zip` (xác minh lại SHA-256 bắt đầu bằng `D59EA815...`).
-- [ ] Giải nén zip R12.2 vào thư mục làm việc riêng:  
+- [x] **Giữ nguyên, không chạm** `08_R11_CLAUDE\1_DUNG_NGAY\LUAN_BAT_TU_R12.2_CLAUDE_2026-11-24.zip` (xác minh lại SHA-256 bắt đầu bằng `D59EA815...`).
+- [x] Giải nén zip R12.2 vào thư mục làm việc riêng:  
   `BAT_TU_WORKSPACE\08_R11_CLAUDE\3_PHAT_TRIEN\build_R12.3\luan-bat-tu-r12\`
-- [ ] Đọc `SKILL.md`, `02_CHANGELOG` (nếu có), toàn bộ `scripts/*.py` (`bazi_calc.py`, `phieu_may.py`, `kiem_phieu.py`, `kiem_bai.py`, `xuat_docx.py`, `scripts/r12/*.py`) và các tệp Markdown nêu trong `A1–A11` trước khi sửa.
+- [x] Đọc `SKILL.md`, `02_CHANGELOG` (nếu có), toàn bộ `scripts/*.py` (`bazi_calc.py`, `phieu_may.py`, `kiem_phieu.py`, `kiem_bai.py`, `xuat_docx.py`, `scripts/r12/*.py`) và các tệp Markdown nêu trong `A1–A11` trước khi sửa.
 
 ### 2.3 Danh sách hạng mục cần thực hiện trong `build_R12.3\luan-bat-tu-r12\`
 
 1. **`A6` — Tham số số năm lưu niên trong `bazi_calc.py`:**
-   - [ ] Thêm cờ CLI `--so-nam <N>` (mặc định **`5`**, giữ nguyên kiểu và cấu trúc đầu ra; kiểm tra biên hợp lý ví dụ `1..20`).
-   - [ ] Xác minh khi **không truyền** `--so-nam` (hoặc `--so-nam 5`), đầu ra khớp **từng byte** với R12.2 (ngoại trừ trường phiên bản hợp đồng `C1.3` nếu thêm vào `script` — tách rõ và ghi CHANGELOG để giải thích minh bạch).
+   - [x] Thêm cờ CLI `--so-nam <N>` (mặc định **`5`**, giữ nguyên kiểu và cấu trúc đầu ra; kiểm tra biên hợp lý ví dụ `1..20`).
+   - [x] Xác minh khi **không truyền** `--so-nam` (hoặc `--so-nam 5`), đầu ra khớp **từng byte** với R12.2 (ngoại trừ trường phiên bản hợp đồng `C1.3` nếu thêm vào `script` — tách rõ và ghi CHANGELOG để giải thích minh bạch).
 2. **`A11` — Gỡ toàn bộ ngày sinh, tên, nơi sinh của người thật khỏi skill:**
-   - [ ] Thay ca tự kiểm cuối `scripts/bazi_calc.py` bằng ca giả nhưng **giữ đủ 3 tính chất kỹ thuật cần kiểm**: Dương Nam đại vận thuận, Âm Nữ, và ca sinh sát tiết khí.
-   - [ ] Rà và thay ví dụ ca thật trong 4 tệp tài liệu:
+   - [x] Thay ca tự kiểm cuối `scripts/bazi_calc.py` bằng ca giả nhưng **giữ đủ 3 tính chất kỹ thuật cần kiểm**: Dương Nam đại vận thuận, Âm Nữ, và ca sinh sát tiết khí.
+   - [x] Rà và thay ví dụ ca thật trong 4 tệp tài liệu:
      - `engine/01_TINH_VA_KHOA_DU_KIEN.md`
      - `engine/06_KHUNG_BAI_LUAN.md` *(gỡ cả nơi sinh thật)*
      - `references/01_LICH_PHAP_LAP_TRU_THUC_HANH.md`
      - `calendar/HUONG_DAN_TRA_2_BANG.md` *(thay cả mốc lịch ví dụ gắn với ca thật nêu ở mục A11 của `DE_XUAT` sang một ngày giả khác cùng chức năng tra bảng)*
-   - [ ] Quét grep toàn bộ thư mục `build_R12.3\` để đảm bảo **0 vết** ngày sinh, tên, nơi sinh của 3 ca trong `3_ca_mau_R12.0/` và `NGAY_CAM` trong `sinh_la_so_gia_bat_tu.py`.
+   - [x] Quét grep toàn bộ thư mục `build_R12.3\` để đảm bảo **0 vết** ngày sinh, tên, nơi sinh của 3 ca trong `3_ca_mau_R12.0/` và `NGAY_CAM` trong `sinh_la_so_gia_bat_tu.py`.
 3. **`A1–A5, A7` — Chuẩn hóa định dạng phiếu luận và bài luận (không đổi nội dung luận R12.2):**
-   - [ ] **`A1`:** Quy định bắt buộc trường `ly:` (`lý:` / `ly:`) cho từng kết luận `K` — 1–2 câu giải thích bằng lời dễ hiểu vì sao lá số dẫn tới kết luận đó (không chỉ dán mã cơ chế).
-   - [ ] **`A2`:** Quy định thẻ ẩn nối đoạn văn `bai_luan.md` với kết luận `K`: `<!-- K1.2 K1.4 -->` đặt cuối đoạn viết từ các `K` đó (đoạn không từ `K` nào thì không ghi).
-   - [ ] **`A3`:** Chuẩn hóa khối `## Bộ máy lá số` trong phiếu luận gồm 3 phần: *Nền*, *Nút thắt thiên can*, *Trục địa chi* (mỗi phần 1–2 câu + danh sách chip căn cứ đúng chuẩn `A5`).
-   - [ ] **`A4`:** Thêm trường **câu định giọng** riêng (1 câu tóm người này) trong phiếu luận.
-   - [ ] **`A5`:** Chuẩn hóa quy ước ghi chip căn cứ nhằm đạt **≥ 85%** tra khớp trên bàn tứ trụ:
+   - [x] **`A1`:** Quy định bắt buộc trường `ly:` (`lý:` / `ly:`) cho từng kết luận `K` — 1–2 câu giải thích bằng lời dễ hiểu vì sao lá số dẫn tới kết luận đó (không chỉ dán mã cơ chế).
+   - [x] **`A2`:** Quy định thẻ ẩn nối đoạn văn `bai_luan.md` với kết luận `K`: `<!-- K1.2 K1.4 -->` đặt cuối đoạn viết từ các `K` đó (đoạn không từ `K` nào thì không ghi).
+   - [x] **`A3`:** Chuẩn hóa khối `## Bộ máy lá số` trong phiếu luận gồm 3 phần: *Nền*, *Nút thắt thiên can*, *Trục địa chi* (mỗi phần 1–2 câu + danh sách chip căn cứ đúng chuẩn `A5`).
+   - [x] **`A4`:** Thêm trường **câu định giọng** riêng (1 câu tóm người này) trong phiếu luận.
+   - [x] **`A5`:** Chuẩn hóa quy ước ghi chip căn cứ nhằm đạt **≥ 85%** tra khớp trên bàn tứ trụ:
      - `chữ + trụ` (ví dụ: `"Canh ngày"`, `"Thân tháng"`, `"Nhâm tháng"`), **hoặc**
      - chuỗi quan hệ khớp đúng `quan_he_nguyen_cuc` trong `phieu.json`, **hoặc**
      - `can chi + (đại vận|lưu niên) + năm` (ví dụ: `"Mậu Thìn (đại vận 2024–2033)"`).
-   - [ ] **`A7`:** Khóa cố định đúng 3 chuỗi nhãn độ chắc được phép trong tài liệu định dạng phiếu: `"nói thẳng"`, `"nói kèm điều kiện"`, `"xu hướng"`. *(Lưu ý: `web/` giữ trách nhiệm ánh xạ hiển thị sang nhãn WP3 `"Rõ nét"`, `"Tùy điều kiện"`, `"Xu hướng"` — không đổi 3 chuỗi gốc trong skill.)*
+   - [x] **`A7`:** Khóa cố định đúng 3 chuỗi nhãn độ chắc được phép trong tài liệu định dạng phiếu: `"nói thẳng"`, `"nói kèm điều kiện"`, `"xu hướng"`. *(Lưu ý: `web/` giữ trách nhiệm ánh xạ hiển thị sang nhãn WP3 `"Rõ nét"`, `"Tùy điều kiện"`, `"Xu hướng"` — không đổi 3 chuỗi gốc trong skill.)*
 4. **`A10` — Cập nhật cổng kiểm của skill:**
-   - [ ] `scripts/kiem_phieu.py`: kiểm đủ `A1` (`ly:` không rỗng), `A3` (`## Bộ máy lá số`), `A4` (câu định giọng), `A5` (cảnh báo/chặn chip căn cứ sai mẫu), `A7` (chặn nhãn độ chắc ngoài 3 chuỗi cố định).
-   - [ ] `scripts/kiem_bai.py`: kiểm `A2` (mọi mã `K` trong `<!-- ... -->` đều tồn tại trong phiếu luận; mọi `K` loại `"Riêng"` xuất hiện ít nhất 1 lần).
-   - [ ] Chạy thử kiểm thử đơn vị (kể cả `co_so_tri_thuc\nguyen_mau\test_*.py` nếu áp dụng) bảo đảm không vỡ logic R12.2.
+   - [x] `scripts/kiem_phieu.py`: kiểm đủ `A1` (`ly:` không rỗng), `A3` (`## Bộ máy lá số`), `A4` (câu định giọng), `A5` (cảnh báo/chặn chip căn cứ sai mẫu), `A7` (chặn nhãn độ chắc ngoài 3 chuỗi cố định).
+   - [x] `scripts/kiem_bai.py`: kiểm `A2` (mọi mã `K` trong `<!-- ... -->` đều tồn tại trong phiếu luận; mọi `K` loại `"Riêng"` xuất hiện ít nhất 1 lần).
+   - [x] Chạy thử kiểm thử đơn vị (kể cả `co_so_tri_thuc\nguyen_mau\test_*.py` nếu áp dụng) bảo đảm không vỡ logic R12.2.
 5. **`C1.1–C1.3` — Hợp đồng dữ liệu cố định cho `WP8`:**
-   - [ ] **`C1.1`:** Tạo `HOP_DONG_PHIEU.md` trong gói skill, mô tả tên, kiểu, ý nghĩa, ví dụ và cam kết ổn định cho đầy đủ **18 khóa** của `phieu.json` (`am_lich`, `canh_bao`, `dai_van`, `dau_vao`, `dich_ma`, `dieu_hau`, `khoi_van`, `khong_vong`, `luu_nien`, `nguyet_lenh`, `nhat_chu`, `quan_he_nguyen_cuc`, `ranh_gio`, `script`, `thong_can`, `tiet`, `to_hop_ba_chu`, `tu_tru`) và **15 khóa** của `phieu_may.json` (`cach_may`, `dai_van`, `dich_ma_manh_phai`, `dich_ma_tu_binh`, `f14`, `gioi`, `khong_vong`, `kiem_nen`, `luc_ngu_hanh`, `luc_than`, `luu_nien`, `nen`, `script`, `the_tinh_cach_may`, `tu_tru`).
-   - [ ] **`C1.2`:** Khóa ổn định toàn bộ mã thẻ trong `co_so_the.json` (**150 thẻ**) và **48 mẫu vận**; ghi rõ quy tắc: đổi/bỏ mã phải ghi CHANGELOG và tăng phiên bản hợp đồng; đánh dấu rõ danh sách **5 thẻ không được ủng hộ qua kiểm chứng ngoài mẫu** (dẫn về `12_BANG_KIEM_NGOAI_MAU.md`).
-   - [ ] **`C1.3`:** Ghi rõ phiên bản hợp đồng (ví dụ `hop_dong: "1.0"`) và phiên bản bộ tính vào trường phiên bản đầu ra của `bazi_calc.py` và `phieu_may.py` (kiểm tra trước cách `web/src/lib/bat-tu/` đang đọc trường `phien_ban` / `script` để tương thích trơn tru).
+   - [x] **`C1.1`:** Tạo `HOP_DONG_PHIEU.md` trong gói skill, mô tả tên, kiểu, ý nghĩa, ví dụ và cam kết ổn định cho đầy đủ **18 khóa** của `phieu.json` (`am_lich`, `canh_bao`, `dai_van`, `dau_vao`, `dich_ma`, `dieu_hau`, `khoi_van`, `khong_vong`, `luu_nien`, `nguyet_lenh`, `nhat_chu`, `quan_he_nguyen_cuc`, `ranh_gio`, `script`, `thong_can`, `tiet`, `to_hop_ba_chu`, `tu_tru`) và **15 khóa** của `phieu_may.json` (`cach_may`, `dai_van`, `dich_ma_manh_phai`, `dich_ma_tu_binh`, `f14`, `gioi`, `khong_vong`, `kiem_nen`, `luc_ngu_hanh`, `luc_than`, `luu_nien`, `nen`, `script`, `the_tinh_cach_may`, `tu_tru`).
+   - [x] **`C1.2`:** Khóa ổn định toàn bộ mã thẻ trong `co_so_the.json` (**150 thẻ**) và **48 mẫu vận**; ghi rõ quy tắc: đổi/bỏ mã phải ghi CHANGELOG và tăng phiên bản hợp đồng; đánh dấu rõ danh sách **5 thẻ không được ủng hộ qua kiểm chứng ngoài mẫu** (dẫn về `12_BANG_KIEM_NGOAI_MAU.md`).
+   - [x] **`C1.3`:** Ghi rõ phiên bản hợp đồng (ví dụ `hop_dong: "1.0"`) và phiên bản bộ tính vào trường phiên bản đầu ra của `bazi_calc.py` và `phieu_may.py` (kiểm tra trước cách `web/src/lib/bat-tu/` đang đọc trường `phien_ban` / `script` để tương thích trơn tru).
 6. **`A8` — Cập nhật `phieu_may.json` của 3 ca mẫu cục bộ:**
-   - [ ] Chạy lại `phieu_may.py` R12.3 cho 3 ca mẫu ở `BAT_TU_WORKSPACE` (chỉ giữ cục bộ, **không** đưa vào bản dựng, không chụp ảnh, không lộ dữ liệu trong commit log / báo cáo). Ghi nhận phiên bản bộ tính ở đầu tệp.
+   - [x] Chạy lại `phieu_may.py` R12.3 cho 3 ca mẫu ở `BAT_TU_WORKSPACE` (chỉ giữ cục bộ, **không** đưa vào bản dựng, không chụp ảnh, không lộ dữ liệu trong commit log / báo cáo). Ghi nhận phiên bản bộ tính ở đầu tệp.
 7. **Cập nhật phiên bản & đóng gói zip R12.3:**
-   - [ ] Cập nhật số phiên bản `R12.3` và ghi đầy đủ `CHANGELOG` (liệt kê rõ `A1–A8, A10, A11, C1.1–C1.3`).
-   - [ ] Đóng gói `LUAN_BAT_TU_R12.3_CLAUDE_2026-12-XX.zip` đặt tại `BAT_TU_WORKSPACE\08_R11_CLAUDE\1_DUNG_NGAY\`:
+   - [x] Cập nhật số phiên bản `R12.3` và ghi đầy đủ `CHANGELOG` (liệt kê rõ `A1–A8, A10, A11, C1.1–C1.3`).
+   - [x] Đóng gói `LUAN_BAT_TU_R12.3_CLAUDE_2026-12-XX.zip` đặt tại `BAT_TU_WORKSPACE\08_R11_CLAUDE\1_DUNG_NGAY\`:
      - **Bắt buộc** dùng zip chuẩn **unencrypted store/deflate** (khuyến nghị `zipfile.ZipFile(..., compression=zipfile.ZIP_DEFLATED)` bằng Python, chuẩn hóa đường dẫn `/` và giữ thư mục gốc `luan-bat-tu-r12/` chứa `SKILL.md`) để `web/scripts/chep_bo_tinh.mjs` tự giải nén và đối chiếu từng byte sạch sẽ.
-   - [ ] Tính SHA-256 của tệp zip (`Get-FileHash -Algorithm SHA256`).
+   - [x] Tính SHA-256 của tệp zip (`Get-FileHash -Algorithm SHA256`).
 
 ### 2.4 Phát hành sang kho website (**1 cam kết riêng**)
 
 Theo đúng mục 5 của `DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`:
 
-- [ ] Chép zip vào `goi_bat_tu/1_skill_R12.3/` (giữ nguyên thư mục cũ hoặc ghi rõ thay thế theo quy ước `goi_bat_tu/DANH_MUC.md`).
-- [ ] Giải nén sạch sang `engine/bat_tu/` (không sót tệp mồ côi của R12.2, không chứa `__pycache__`).
-- [ ] Cập nhật `engine/bat_tu/NGUON.md` đúng 3 trường `chep_bo_tinh.mjs` đang đọc (`**Phiên bản gói:**`, `**Tệp gốc:**`, `**SHA-256:**`) và cập nhật `goi_bat_tu/DANH_MUC.md`.
-- [ ] Chạy kiểm tra ngay tại `web/`:
+- [x] Chép zip vào `goi_bat_tu/1_skill_R12.3/` (giữ nguyên thư mục cũ hoặc ghi rõ thay thế theo quy ước `goi_bat_tu/DANH_MUC.md`).
+- [x] Giải nén sạch sang `engine/bat_tu/` (không sót tệp mồ côi của R12.2, không chứa `__pycache__`).
+- [x] Cập nhật `engine/bat_tu/NGUON.md` đúng 3 trường `chep_bo_tinh.mjs` đang đọc (`**Phiên bản gói:**`, `**Tệp gốc:**`, `**SHA-256:**`) và cập nhật `goi_bat_tu/DANH_MUC.md`.
+- [x] Chạy kiểm tra ngay tại `web/`:
   ```powershell
   node scripts/chep_bo_tinh.mjs
   node scripts/bat-tu/kiem_khop.mjs
@@ -160,7 +160,7 @@ Theo đúng mục 5 của `DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`:
   node scripts/bat-tu/kiem_can_cu.mjs
   ```
   - **Cổng dừng:** Nếu `kiem_khop.mjs` khác R12.2 ở bất kỳ phép tính nào ngoài trường `phien_ban`/`hop_dong` đã ghi trong CHANGELOG thì **dừng ngay**, điều tra trước khi commit.
-- [ ] Tạo **1 cam kết riêng chỉ chứa nâng cấp skill** (tách hoàn toàn khỏi sửa mã web ở GĐ 2), ví dụ: `Nâng bản chép skill Bát Tự từ R12.2 lên R12.3 (WP12a)`.
+- [x] Tạo **1 cam kết riêng chỉ chứa nâng cấp skill** (tách hoàn toàn khỏi sửa mã web ở GĐ 2), ví dụ: `Nâng bản chép skill Bát Tự từ R12.2 lên R12.3 (WP12a)`.
 
 ---
 
@@ -168,20 +168,20 @@ Theo đúng mục 5 của `DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`:
 
 **Nhánh Git:** tiếp tục trên `wp12-r12-3`.
 
-- [ ] **Chạy `A9` (bài R12.3 thật cho lá số giả `12/08/1994 07:20` nữ):**
+- [x] **Chạy `A9` (bài R12.3 thật cho lá số giả `12/08/1994 07:20` nữ):**
   - Chạy bộ tính R12.3 cho `12/08/1994 07:20` nữ (không dùng dữ liệu người thật).
   - Sinh đầy đủ `phieu_luan.md` và `bai_luan.md` đúng định dạng R12.3 (có `ly:`, `<!-- K... -->`, `## Bộ máy lá số`, câu định giọng, chip căn cứ chuẩn `A5`, đúng 3 nhãn độ chắc `A7`, cuối Chương 7 có nguyên văn `KHUYEN_CAO_7`).
   - Xác nhận **đạt 100%** cả `kiem_phieu.py` lẫn `kiem_bai.py`.
-- [ ] **Cập nhật bộ đọc trên `web/` (giữ tương thích ngược R12.0):**
+- [x] **Cập nhật bộ đọc trên `web/` (giữ tương thích ngược R12.0):**
   - Đọc kỹ `web/src/lib/bat-tu/doi.ts`, `web/src/lib/bat-tu/can-cu.ts`, `web/src/lib/bat-tu/phieu.ts` và `web/api/bat_tu.py`.
   - Đảm bảo `doi.ts` đọc trọn vẹn `ly:`, `<!-- K... -->`, `## Bộ máy lá số`, **câu định giọng** (`A4`), và 3 nhãn `A7` (ánh xạ hiển thị WP3: `"Rõ nét"`, `"Tùy điều kiện"`, `"Xu hướng"`), đồng thời vẫn mở được bài R12.0 cục bộ khi `BAT_TU_CA_MAU=1`.
   - Cập nhật `can-cu.ts` khớp chip chuẩn `A5` (`chữ + trụ`, chuỗi `quan_he_nguyen_cuc`, `can chi + (đại vận|lưu niên) + năm`).
   - Nếu thước vận muốn hiển thị nhiều hơn 5 năm, kiểm tra `web/api/bat_tu.py` xem có cần truyền `--so-nam` hay giữ mặc định `5` (chỉ đổi khi kiểm chứng không vỡ bố cục `ThuocVan.tsx` và các test hiện hành).
-- [ ] **Sinh lại `bat-tu-mau.json`:**
+- [x] **Sinh lại `bat-tu-mau.json`:**
   - Dùng script dựng mẫu trong `web/scripts/bat-tu/` (kiểm tra tên tệp thực tế, ví dụ `dung_mau.mjs`) từ bài R12.3 thật của `12/08/1994 07:20` nữ.
-- [ ] **Hoàn tất phần web của `A11` (`kiem_khop.mjs`):**
+- [x] **Hoàn tất phần web của `A11` (`kiem_khop.mjs`):**
   - Tách ngày giờ sinh 3 ca người thật ra khỏi đường chạy mặc định của `web/scripts/bat-tu/kiem_khop.mjs`: mặc định (trên CI và máy không bật cờ) chỉ kiểm trên lá số giả (`12/08/1994 07:20` nữ + các ca giả Dương Nam / Âm Nữ / sát tiết); chỉ chạy thêm 3 ca thật khi có biến môi trường `BAT_TU_CA_MAU=1` và tệp cục bộ tồn tại.
-- [ ] **Kiểm chứng đầy đủ `WP12`:**
+- [x] **Kiểm chứng đầy đủ `WP12`:**
   - `node scripts/bat-tu/kiem_khop.mjs` → PASS (cả mặc định lẫn khi có `BAT_TU_CA_MAU=1` ở máy nhà).
   - `node scripts/bat-tu/kiem_doi.mjs` → PASS, không cảnh báo thiếu trường mới trên bài mẫu `12/08/1994 07:20` nữ.
   - `node scripts/bat-tu/kiem_can_cu.mjs` → đạt **≥ 85%** chip tra được (ghi rõ số trước ~66% → số sau).
@@ -189,7 +189,7 @@ Theo đúng mục 5 của `DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`:
   - `npx.cmd eslint .` → `0` lỗi, `0` cảnh báo.
   - `npm.cmd run build` → sạch.
   - Khởi động cổng `3100` và chạy `node scripts/kiem/kiem_tuong_tac_bat_tu.mjs` (và kiểm tra `kiem_hau_truong.mjs`, `kiem_in.mjs` nếu ảnh hưởng bài mẫu).
-- [ ] **Tài liệu & gộp nhánh:**
+- [x] **Tài liệu & gộp nhánh:**
   - Ghi `BAT_TU_WORKSPACE\03_HANDOFF\RESPONSE_WP12_R12.3_2026-12-XX.md`.
   - Ghi `docs/chuyen_giao/BAO_CAO_WP12.md` đủ 6 mục chuẩn `02` mục 5 (kèm bảng số đo trước/sau và SHA-256 zip R12.3).
   - Đánh dấu `[x]` hai ô đầu của `WP12` trong `docs/chuyen_giao/06_GOI_VIEC_DOT_1.md` (giữ ô Nhóm B chưa đánh dấu vì chờ `D5`).
@@ -202,19 +202,19 @@ Theo đúng mục 5 của `DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`:
 
 **Nhánh Git:** tạo `wp8-bat-tu-nen` từ `main` (sau khi đã gộp `wp12-r12-3`).
 
-- [ ] **Tái sinh bộ 50 lá số giả bằng R12.3:**
+- [x] **Tái sinh bộ 50 lá số giả bằng R12.3:**
   - Chạy `python luan/bat_tu/kiem/sinh_la_so_gia_bat_tu.py` để cập nhật `luan/bat_tu/kiem/ca/la_so_gia_50.json` theo đúng hợp đồng R12.3 (`C1`). Xác nhận trải đều 10 Nhật chủ, 12 Nguyệt lệnh, 2 giới tính, nhiều năm sinh, **0 trùng ngày sinh người thật** (`NGAY_CAM`).
-- [ ] **Dựng lớp trích đặc trưng chuẩn (`luan/bat_tu/dac_trung/`):**
+- [x] **Dựng lớp trích đặc trưng chuẩn (`luan/bat_tu/dac_trung/`):**
   - `DINH_DANG.md`: mô tả lược đồ đặc trưng phẳng rút từ `phieu.json` + `phieu_may.json`, bám sát `HOP_DONG_PHIEU.md` (dùng chung cho cả Python và TypeScript ở GĐ 5).
   - `chuyen_doi.py`: chuyển `(phieu, phieu_may)` → đặc trưng chuẩn tất định, không suy diễn Dụng/Hỉ/Kỵ; kiểm chạy qua `50/50` lá số trong `la_so_gia_50.json`.
-- [ ] **Soạn `luan/bat_tu/loi/nhat_chu_nguyet_lenh.yaml` — đủ `120` đoạn lõi (`10` Can × `12` Chi):**
+- [x] **Soạn `luan/bat_tu/loi/nhat_chu_nguyet_lenh.yaml` — đủ `120` đoạn lõi (`10` Can × `12` Chi):**
   - Định dạng YAML theo `04` mục 6 (`id`, `loai: doan_loi`, `loi`, `chu_de`, `cuc`, `muc`, `xung_ho: ban`, `can_cu`, `soat`).
   - Độ dài mỗi đoạn **3–5 câu** tiếng Việt tự nhiên, viết mới hoàn toàn theo `05_CHUAN_TIENG_VIET_VA_AUDIT.md` (tham khảo ý từ tri thức R12 và sách, ghi mã thẻ/nguồn làm căn cứ, **không chép nguyên văn**).
   - Khắc họa rõ bản chất Nhật chủ đặt vào tiết khí/khí hậu của Nguyệt lệnh; tránh rập khuôn một kiểu mở câu; tránh nhồi thuật ngữ Hán–Việt chưa giải nghĩa.
   - **Không** nhắc Dụng thần, Hỉ thần, Kỵ thần; **không** phán định mệnh cứng nhắc.
   - Chạy `python luan/chung/lint_chu.py` đạt **`chan = 0`** trên toàn bộ 120 đoạn.
   - Tự soát và chấm điểm `soat.trung_thanh: dat` + `soat.tu_nhien` (`1–5`).
-- [ ] **Xuất 5 bài mẫu lát mỏng hai cột:**
+- [x] **Xuất 5 bài mẫu lát mỏng hai cột:**
   - Chọn **5 lá số giả khác nhau rõ** (khác ngũ hành Nhật chủ, khác mùa sinh, có nam và nữ).
   - Xuất ra `luan/bat_tu/kiem/mau_lat_mong/*.html` + `index.html`: mỗi trang gồm 2 cột (*đoạn văn người đọc thấy* | *đặc trưng & căn cứ từng câu*).
   - Soạn kèm 20 câu trích tiêu biểu để người dùng lướt nhanh.

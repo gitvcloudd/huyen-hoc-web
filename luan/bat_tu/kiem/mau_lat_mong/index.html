@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WP8.1 · Lát mỏng 120 đoạn lõi Nhật chủ × Nguyệt lệnh</title>
+<style>
+:root {
+  --bg: #f8f5ee;
+  --card: #fffdf8;
+  --ink: #241f1c;
+  --muted: #6e6259;
+  --line: #e4dccf;
+  --accent: #a8322a;
+  --accent-soft: #f9ebe8;
+  --ok-bg: #e7f3ec;
+  --ok-ink: #1e6b43;
+  --cond-bg: #fcf2dc;
+  --cond-ink: #8a5a14;
+  --trend-bg: #eef0f6;
+  --trend-ink: #3c4b75;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.68;
+}
+header {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+header h1 {
+  margin: 0;
+  font-size: 18px;
+  color: var(--accent);
+}
+header nav a {
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 6px 11px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-left: 6px;
+  display: inline-block;
+}
+header nav a.active, header nav a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.container {
+  max-width: 1280px;
+  margin: 22px auto;
+  padding: 0 20px 36px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 22px;
+}
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 17px;
+  color: var(--accent);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+.panel h3 {
+  margin: 16px 0 8px;
+  font-size: 15px;
+  color: var(--ink);
+}
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+.pillar {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 10px;
+  text-align: center;
+}
+.pillar .pos { font-size: 12px; color: var(--muted); }
+.pillar .cc { font-size: 16px; font-weight: 700; margin: 2px 0; }
+.pillar .tt { font-size: 12px; color: var(--accent); }
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.chip {
+  display: inline-block;
+  font-size: 12.5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.prose-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.item-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-left: 3px solid transparent;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.item-btn:hover { background: #fbf7f0; }
+.item-btn.active {
+  background: var(--accent-soft);
+  border-color: #ebc9c4;
+  border-left-color: var(--accent);
+}
+.item-idx {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-right: 6px;
+}
+.cite-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+.cite-card.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.conf-thang { background: var(--ok-bg); color: var(--ok-ink); }
+.conf-dk { background: var(--cond-bg); color: var(--cond-ink); }
+.conf-xu { background: var(--trend-bg); color: var(--trend-ink); }
+.kv { font-size: 13px; color: var(--muted); margin: 4px 0; }
+.kv strong { color: var(--ink); }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #fff; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+th { background: #f3ede2; }
+.quote-item {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+}
+.quote-meta { font-size: 12.5px; color: var(--muted); margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>WP8.1 · Lát mỏng Bát Tự (120 đoạn lõi Nhật chủ × Nguyệt lệnh)</h1>
+  <nav><a href="index.html" class="active">Tổng quan WP8.1</a><a href="01_moc_thu_nu.html" class="">Mẫu 1</a><a href="02_hoa_xuan_nam.html" class="">Mẫu 2</a><a href="03_tho_xuan_nu.html" class="">Mẫu 3</a><a href="04_kim_ha_nam.html" class="">Mẫu 4</a><a href="05_thuy_dong_nu.html" class="">Mẫu 5</a></nav>
+</header>
+<div class="container">
+  <section class="panel" style="margin-bottom:20px;">
+    <h2>1. Số đo nền WP8.1</h2>
+    <div class="meta-row">
+      <span class="chip">Bộ lá số giả R12.3: 50/50 lá số</span>
+      <span class="chip">Kho đoạn lõi: 120/120 đoạn (10 Can × 12 Chi)</span>
+      <span class="chip">Độ phủ 50 lá số: 50/50 khớp</span>
+      <span class="chip">lint_chu.py: chan=0 · canh_bao=0</span>
+      <span class="chip">Ràng buộc WP8.1: 0 Dụng/Hỉ/Kỵ · 0 ca người thật</span>
+    </div>
+    <h2>2. Năm bài mẫu hai cột (bấm để xem từng câu &amp; căn cứ)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Bài mẫu</th><th>Mã lá số giả</th><th>Nhật chủ</th>
+          <th>Nguyệt lệnh</th><th>Giới tính</th><th>Mã lõi &amp; Ô ĐH</th><th>Độ dài</th>
+        </tr>
+      </thead>
+      <tbody><tr><td><a href="01_moc_thu_nu.html">Mẫu 1 · Mộc sinh giữa thu (Nữ)</a></td><td>BT_GIA_42</td><td>Ất (Mộc)</td><td>Dậu · giữa thu</td><td>Nữ</td><td>BT.LOI.AT.DAU · DH-020</td><td>4 câu / 86 chữ</td></tr><tr><td><a href="02_hoa_xuan_nam.html">Mẫu 2 · Hỏa sinh giữa xuân (Nam)</a></td><td>BT_GIA_37</td><td>Đinh (Hỏa)</td><td>Mão · giữa xuân</td><td>Nam</td><td>BT.LOI.DINH.MAO · DH-038</td><td>4 câu / 91 chữ</td></tr><tr><td><a href="03_tho_xuan_nu.html">Mẫu 3 · Thổ sinh cuối xuân (Nữ)</a></td><td>BT_GIA_46</td><td>Kỷ (Thổ)</td><td>Thìn · cuối xuân</td><td>Nữ</td><td>BT.LOI.KY.THIN · DH-063</td><td>4 câu / 91 chữ</td></tr><tr><td><a href="04_kim_ha_nam.html">Mẫu 4 · Kim sinh giữa hạ (Nam)</a></td><td>BT_GIA_25</td><td>Tân (Kim)</td><td>Ngọ · giữa hạ</td><td>Nam</td><td>BT.LOI.TAN.NGO · DH-089</td><td>4 câu / 89 chữ</td></tr><tr><td><a href="05_thuy_dong_nu.html">Mẫu 5 · Thủy sinh cuối đông (Nữ)</a></td><td>BT_GIA_04</td><td>Nhâm (Thủy)</td><td>Sửu · cuối đông</td><td>Nữ</td><td>BT.LOI.NHAM.SUU · DH-108</td><td>4 câu / 94 chữ</td></tr></tbody>
+    </table>
+  </section>
+  <section class="panel">
+    <h2>3. Hai mươi câu trích tiêu biểu (phủ 10 Thiên Can × 4 mùa)</h2>
+    <div class="quote-item"><div class="quote-meta"><strong>#01 · BT.LOI.GIAP.DAN</strong> · Giáp ngày / Dần tháng (Xuân) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Hơi thở đầu xuân tiếp thêm sức bật thẳng thắn giúp bạn dám khởi xướng việc mới và đứng mũi chịu sào cho tập thể.</div></div><div class="quote-item"><div class="quote-meta"><strong>#02 · BT.LOI.GIAP.TY</strong> · Giáp ngày / Tý tháng (Đông) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Giữa mùa đông lạnh giá, bạn mang dáng dấp thân cây đứng lặng đợi nắng, bề ngoài điềm tĩnh nhưng bên trong giữ nhiều dự định dài hơi.</div></div><div class="quote-item"><div class="quote-meta"><strong>#03 · BT.LOI.AT.MAO</strong> · Ất ngày / Mão tháng (Xuân) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Giữa mùa xuân xanh tốt, bạn giàu sức sống, nhanh nhạy trước cái đẹp và có khả năng xoay xở tài tình qua mọi tình huống.</div></div><div class="quote-item"><div class="quote-meta"><strong>#04 · BT.LOI.AT.DAU</strong> · Ất ngày / Dậu tháng (Thu) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Không khí giữa thu trong lạnh tạo cho bạn gu thẩm mỹ tinh tường, sự cầu toàn và ý thức tự giữ gìn phẩm giá rất cao.</div></div><div class="quote-item"><div class="quote-meta"><strong>#05 · BT.LOI.BINH.NGO</strong> · Bính ngày / Ngọ tháng (Hạ) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Giữa trưa hè nắng chói chang mang lại cho bạn khí chất mạnh mẽ, dám nghĩ lớn làm lớn và tinh thần dẫn dắt quyết đoán.</div></div><div class="quote-item"><div class="quote-meta"><strong>#06 · BT.LOI.BINH.TY</strong> · Bính ngày / Tý tháng (Đông) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Tuy nhiên, sức nặng kỷ luật quanh mình đôi lúc khiến tinh thần bạn căng thẳng và mất đi sự hồn nhiên vốn có.</div></div><div class="quote-item"><div class="quote-meta"><strong>#07 · BT.LOI.DINH.MAO</strong> · Đinh ngày / Mão tháng (Xuân) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Sinh vào giữa xuân ấm áp, tâm trí bạn nhạy bén, giàu cảm thụ tinh tế và biết cách lắng nghe tâm tư của người đối diện.</div></div><div class="quote-item"><div class="quote-meta"><strong>#08 · BT.LOI.DINH.NGO</strong> · Đinh ngày / Ngọ tháng (Hạ) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Bạn nhanh trí, hào hiệp với bằng hữu và có sức ảnh hưởng rõ rệt khi dẫn dắt công việc chung.</div></div><div class="quote-item"><div class="quote-meta"><strong>#09 · BT.LOI.MAU.THIN</strong> · Mậu ngày / Thìn tháng (Xuân) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Nền đất ẩm cuối xuân giúp bạn tạo dựng phong thái đĩnh đạc, bao dung và trở thành chỗ dựa đáng tin cậy cho bạn bè.</div></div><div class="quote-item"><div class="quote-meta"><strong>#10 · BT.LOI.MAU.HOI</strong> · Mậu ngày / Hợi tháng (Đông) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Đầu đông dòng nước đổ về mạnh mẽ giúp đầu óc bạn linh hoạt với chuyện tính toán nguồn lực và nhạy bén trước cơ hội mới.</div></div><div class="quote-item"><div class="quote-meta"><strong>#11 · BT.LOI.KY.THIN</strong> · Kỷ ngày / Thìn tháng (Xuân) · <span class="badge conf-thang">Rõ nét</span></div><div>Đất ẩm cuối xuân có đủ hơi ấm lẫn mạch nước ngầm giúp bạn vừa thực tế vừa giàu sức nuôi dưỡng ý tưởng dài hơi.</div></div><div class="quote-item"><div class="quote-meta"><strong>#12 · BT.LOI.KY.DAU</strong> · Kỷ ngày / Dậu tháng (Thu) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Giữa thu khí sắc bén khơi dậy gu thẩm mỹ tinh tế và khả năng diễn đạt gãy gọn ẩn sau vẻ điềm đạm thường ngày của bạn.</div></div><div class="quote-item"><div class="quote-meta"><strong>#13 · BT.LOI.CANH.TI</strong> · Canh ngày / Tỵ tháng (Hạ) · <span class="badge conf-thang">Rõ nét</span></div><div>Lò lửa đầu hè tôi rèn chất thép giúp bạn chín chắn sớm, có khát vọng vươn lên rõ ràng và khả năng chịu áp lực cực tốt.</div></div><div class="quote-item"><div class="quote-meta"><strong>#14 · BT.LOI.CANH.HOI</strong> · Canh ngày / Hợi tháng (Đông) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Dòng nước lớn đầu đông rửa sạch lớp bụi bên ngoài để lộ tư duy sắc sảo, giàu lòng trắc ẩn và khả năng biểu đạt lôi cuốn.</div></div><div class="quote-item"><div class="quote-meta"><strong>#15 · BT.LOI.TAN.NGO</strong> · Tân ngày / Ngọ tháng (Hạ) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Nắng rực giữa mùa hạ đặt chất kim mỏng nhẹ vào môi trường thử lửa, khiến bạn vừa tự tôn vừa rất nhạy cảm trước áp lực.</div></div><div class="quote-item"><div class="quote-meta"><strong>#16 · BT.LOI.TAN.THAN</strong> · Tân ngày / Thân tháng (Thu) · <span class="badge conf-thang">Rõ nét</span></div><div>Đầu thu khí mát trong trẻo nâng đỡ nét sáng sủa, tư duy mạch lạc và khả năng tự chủ cao của bạn trong công việc chuyên môn.</div></div><div class="quote-item"><div class="quote-meta"><strong>#17 · BT.LOI.NHAM.DAN</strong> · Nhâm ngày / Dần tháng (Xuân) · <span class="badge conf-thang">Rõ nét</span></div><div>Nước đầu xuân tưới rừng cây nảy lộc giúp bạn giàu sức sáng tạo, hào phóng và giỏi làm ra sản phẩm thật.</div></div><div class="quote-item"><div class="quote-meta"><strong>#18 · BT.LOI.NHAM.SUU</strong> · Nhâm ngày / Sửu tháng (Đông) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Mặt nước cuối đông phủ sương lạnh cho bạn vẻ ngoài điềm tĩnh, sâu sắc và thói quen quan sát kỹ trước khi lên tiếng.</div></div><div class="quote-item"><div class="quote-meta"><strong>#19 · BT.LOI.QUY.MUI</strong> · Quý ngày / Mùi tháng (Hạ) · <span class="badge conf-dk">Tùy điều kiện</span></div><div>Cuối hạ đất khô nóng thử thách sức bền của dòng nước nhỏ, rèn cho bạn tính tự lập cao và thói quen dự phòng kỹ trước khi làm.</div></div><div class="quote-item"><div class="quote-meta"><strong>#20 · BT.LOI.QUY.DAU</strong> · Quý ngày / Dậu tháng (Thu) · <span class="badge conf-thang">Rõ nét</span></div><div>Sương trắng giữa thu lắng đọng thành mạch nước trong ngần tạo cho bạn óc phân tích tinh tế, gu thẩm mỹ cao và lối sống ngăn nắp.</div></div>
+  </section>
+</div>
+</body>
+</html>
