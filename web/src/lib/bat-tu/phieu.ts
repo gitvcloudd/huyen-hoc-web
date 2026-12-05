@@ -37,12 +37,12 @@ export type Phieu = {
   dich_ma: { co_trong_nguyen_cuc: string[] };
   khoi_van: { chieu: string; quy_doi: string; ngay_khoi_van: string };
   dai_van: DaiVan[]; luu_nien: NamLuu[]; canh_bao: string[];
-  script: { phien_ban: string };
+  script: { phien_ban: string; hop_dong?: string; sha256?: string };
 };
 export type PhieuMay = {
   luc_ngu_hanh: Record<string, number>;
   cach_may: { cach: string; chu: string; cach_lay: string; than: string; ma_van: string[] };
-  nen: unknown; script?: unknown;
+  nen: unknown; script?: string | { phien_ban: string; hop_dong?: string };
 };
 
 /* ---------------- Quan hệ nguyên cục → đường nối ---------------- */

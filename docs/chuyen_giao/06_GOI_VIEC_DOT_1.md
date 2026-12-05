@@ -160,8 +160,8 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 
 **Chủ:** Antigravity, làm ở `BAT_TU_WORKSPACE` (không làm ở kho website). **Đọc:** `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`.
 
-- [ ] Nhóm A (A1–A10) và C1 theo đề xuất, phát hành R12.3.
-- [ ] Đưa R12.3 sang website theo mục 5 của đề xuất, ghi số đo trước và sau của bốn bộ kiểm.
+- [x] Nhóm A (A1–A10) và C1 theo đề xuất, phát hành R12.3. *(Hoàn tất 05/12/2026 tại `BAT_TU_WORKSPACE\08_R11_CLAUDE\3_PHAT_TRIEN\build_R12.3\`, đóng gói `LUAN_BAT_TU_R12.3_CLAUDE_2026-12-05.zip` SHA-256 `EEBCC9E39BE8BE8D549ED0F474A5694C015A3EB70108618213283CB5E4B318A6`, thêm `HOP_DONG_PHIEU.md` hợp đồng `1.0`, chạy `A8` cho 3 ca cục bộ và `A9` cho lá số giả `12/08/1994 07:20` nữ đạt `kiem_phieu 2.1` & `kiem_bai 2.1`, gỡ sạch dữ kiện người thật `A11`.)*
+- [x] Đưa R12.3 sang website theo mục 5 của đề xuất, ghi số đo trước và sau của bốn bộ kiểm. *(Phát hành tách riêng ở commit `32f5824`, cập nhật `doi.ts`/`can-cu.ts`/`phieu.ts`/`KhungLuan.tsx`/`kiem_khop.mjs`, `kiem_can_cu` mẫu giả `100%`, `kiem_khop` `4/4` & `7/7`, `kiem_tuong_tac_bat_tu` `55/55`, `kiem_hau_truong` `110/110`, `kiem_in` đạt 100%, `0` rò rỉ. Báo cáo ở `docs/chuyen_giao/BAO_CAO_WP12.md`.)*
 - [ ] Nhóm B khi người dùng đã quyết D5.
 
 WP8 (bài nền Bát tự v1) dựa trên hợp đồng dữ liệu C1, nên làm C1 trước WP8.
