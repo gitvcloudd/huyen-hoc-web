@@ -42,12 +42,47 @@ function Inl({ s }: { s: string }) {
   const phan = sachMaBang(s).split(/(\*\*[^*]+\*\*)/g);
   return <>{phan.map((x, i) => (/^\*\*[^*]+\*\*$/.test(x) ? <strong key={i}>{x.slice(2, -2)}</strong> : x))}</>;
 }
-function Khois({ ds, bo, tinhO }: { ds: Khoi[]; bo?: (s: string) => boolean; tinhO?: (maK?: string[]) => { o: string[]; qh?: string } | null }) {
+function bocDamCauDau(s: string): string {
+  const t = s.trim();
+  if (!t || t.includes("**")) return t;
+  const m = t.match(/^(.+?[.!?])(\s+[\s\S]+)$/);
+  return m ? `**${m[1]}**${m[2]}` : `**${t}**`;
+}
+
+function gopKhoiDoan(ds: Khoi[], bo?: (s: string) => boolean, damMoDau = false): Khoi[] {
+  const out: Khoi[] = [];
+  for (const k of ds) {
+    if (k.kieu === "doan" && bo?.(k.text)) continue;
+    if (k.kieu === "doan" && out.length > 0) {
+      const prev = out[out.length - 1];
+      if (prev.kieu === "doan" && prev.text.length < 280) {
+        const gopMaK = [...new Set([...(prev.maK || []), ...(k.maK || [])])];
+        out[out.length - 1] = {
+          kieu: "doan",
+          text: `${prev.text.trim()} ${k.text.trim()}`,
+          ...(gopMaK.length ? { maK: gopMaK } : {}),
+        };
+        continue;
+      }
+    }
+    out.push(k.kieu === "doan" ? { ...k, text: k.text.trim() } : k);
+  }
+  if (damMoDau) {
+    const idxDau = out.findIndex((x) => x.kieu === "doan");
+    if (idxDau >= 0 && out[idxDau].kieu === "doan") {
+      const d0 = out[idxDau] as Extract<Khoi, { kieu: "doan" }>;
+      out[idxDau] = { ...d0, text: bocDamCauDau(d0.text) };
+    }
+  }
+  return out;
+}
+
+function Khois({ ds, bo, tinhO, damMoDau = false }: { ds: Khoi[]; bo?: (s: string) => boolean; tinhO?: (maK?: string[]) => { o: string[]; qh?: string } | null; damMoDau?: boolean }) {
+  const dsGop = gopKhoiDoan(ds, bo, damMoDau);
   return (
     <>
-      {ds.map((k, i) => {
+      {dsGop.map((k, i) => {
         if (k.kieu === "doan") {
-          if (bo?.(k.text)) return null;
           const v = tinhO?.(k.maK);
           return v && (v.o.length || v.qh) ? <Vung key={i} as="p" o={v.o} qh={v.qh}><Inl s={k.text} /></Vung> : <p key={i}><Inl s={k.text} /></p>;
         }
@@ -62,7 +97,7 @@ function Khois({ ds, bo, tinhO }: { ds: Khoi[]; bo?: (s: string) => boolean; tin
 }
 function Muc({ m, bo, tinhO, cap = 3 }: { m: MucBai; bo?: (s: string) => boolean; tinhO?: (maK?: string[]) => { o: string[]; qh?: string } | null; cap?: 3 | 4 }) {
   const H = cap === 3 ? "h3" : "h4";
-  return <section className="bt-muc"><H>{m.ten}</H><Khois ds={m.khoi} bo={bo} tinhO={tinhO} />{m.con.map((c, i) => <Muc key={i} m={c} bo={bo} tinhO={tinhO} cap={4} />)}</section>;
+  return <section className="bt-muc"><H>{m.ten}</H><Khois ds={m.khoi} bo={bo} tinhO={tinhO} damMoDau={cap === 3} />{m.con.map((c, i) => <Muc key={i} m={c} bo={bo} tinhO={tinhO} cap={4} />)}</section>;
 }
 
 /* ---------- chip căn cứ ---------- */
@@ -191,7 +226,7 @@ function TongQuan({ bai, nguon, onChayAi, dangBatAi, loiBatAi }: { bai: BaiLuan;
           {loiBatAi ? <p className="bt-loi-c" role="alert">{loiBatAi}</p> : null}
         </div>
       ) : null}
-      <div className="bt-vb">{conLai.map((s, i) => <p key={i} className="sum"><Inl s={s} /></p>)}</div>
+      <div className="bt-vb">{conLai.map((s, i) => <p key={i} className="sum"><Inl s={bocDamCauDau(s)} /></p>)}</div>
       {khac.map((m, i) => <div key={i} className="bt-vb"><Muc m={m} /></div>)}
 
       {pl?.chanDung.length ? (

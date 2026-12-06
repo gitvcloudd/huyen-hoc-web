@@ -41,13 +41,13 @@ Muốn đổi một dòng trong bảng này: viết đề xuất vào `docs/de_x
 - Chữ giao diện để trong **một tệp chữ** (`web/src/chu/vi.ts` hoặc tương tự), không rải trong thành phần. Soát chữ là soát tệp đó.
 - Câu ngắn, động từ trước. Nút nói việc sẽ xảy ra: "Lập lá số", "Xem căn cứ", "Tải bài", không phải "OK", "Gửi".
 - **Không dùng thuật ngữ khi có lời thường**; khi cần thuật ngữ (Hóa Kỵ, Thất Sát, dụng thần) thì có chú giải khi rê chuột hoặc chạm. Bỏ các nhãn kỹ thuật/nội bộ kiểu `"Xem trước"`, `"tính tự động"`, `"(Esc)"`, mã bảng kiểu `(LK-3)` khỏi chữ cho người đọc; chuỗi phiên bản kỹ thuật đặt ở `/phuong-phap` thay cho chân trang.
-- **Thanh tab chương (Hướng 2, chốt ở Việc 1):** Không đặt hộp xám segmented-control bao quanh thanh tab nhiều dòng. Dùng nút pill tối giản xếp 2 hàng cân đối (**6 + 7** cho Tử Vi, kèm dòng phụ đề `.ch-phu` dưới tiêu đề chương; **6 + 5** cho Bát Tự).
+- **Thanh tab chương *(đã thay 07/12/2026 theo yêu cầu đối chiếu trực tiếp với Ouranic; bản cũ Việc 1 bỏ nền xám và cắt cứng 6+7 / 6+5)*:** Dùng hộp khung nền xám nhạt bo góc `12px` trải kín **100% chiều ngang cột phải** (mép trái thẳng `.big`, mép phải thẳng cụm nút `[ ⤢ ] [ ⤓ ]`), các nút tab tự dàn đều hết bề ngang hàng trước khi xuống hàng kế tiếp, tab đang chọn nổi nền thẻ sáng (`--c-seg-on`) có bóng nhẹ.
 - **Thiên Bàn Tử Vi & chọn vận:** Thiên Bàn hiện nạp âm bản mệnh (`napAm`) và thuận/nghịch lý, Mệnh/Cục đồng hay khắc (`thuanLy`, `menhCuc`). Chỉ đặt một cụm chọn Đại hạn/Lưu niên/Lưu nguyệt phía trên lá số và ẩn khi đang xem `Bản mệnh`.
 
 ## 5. Bài luận trên trang
 
-- Dòng văn tối đa khoảng 760 px, cỡ khoảng 17 px, dòng thưa (1,7).
-- Mỗi chương mở bằng một câu tóm ý, in đậm hơn, rồi mới vào đoạn.
+- *(Đã thay 07/12/2026 theo yêu cầu đối chiếu Ouranic; bản cũ khóa dòng văn tối đa 760 px cỡ 17 px)*: Khung đọc, hộp tiến độ AI và các thẻ tóm tắt trải kín **100% chiều ngang cột phải** thẳng trục với thanh tab; cỡ chữ thân `16 px`, dòng thoáng (`1,8`), tiêu đề chương gọn `21–25 px` đậm kèm đường kẻ phân cách.
+- Mỗi đoạn văn chính gom liền mạch (tránh tách vụn từng câu ngắn 1 dòng), **in đậm câu luận điểm mở đầu ngay trong đoạn**, bên dưới có khối tóm tắt trọng tâm một câu kẻ vạch dọc trái (`.one`).
 - Đoạn ngắn, 3–5 câu. Không gạch đầu dòng trong văn luận, trừ các thẻ riêng (Hợp/Khó, Nên làm).
 - **Nhãn độ chắc** ở tab căn cứ *(đã cập nhật 29/11 theo WP3)*: ba mức dùng chung cho mọi môn:
   - **Rõ nét** *(tên cũ "Nói thẳng")*: nhiều căn cứ cùng chiều, hoặc nhiều sách cùng nói (`so_sach >= 2` và không có CAVEAT/EXCEPTION);

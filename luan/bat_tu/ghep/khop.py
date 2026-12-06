@@ -599,7 +599,7 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
     if cach_uv.get("cach"):
         co_che.append({
             "ma": "C1",
-            "kyThuat": f"{cc_co_ban} · Cách máy ứng viên: {cach_uv['cach']} ({cach_uv.get('cach_lay', 'chờ xét')})",
+            "kyThuat": f"{cc_co_ban} · Định hướng cách cục sơ bộ: {cach_uv['cach']} ({cach_uv.get('cach_lay', 'chờ xét')})",
             "doiThuong": f"Trục khí tháng {nl['chi']} định hướng cách tạo giá trị chủ đạo trong công việc",
             "chuongChu": 3,
             "bieuHien": "Học đúng hướng sở trường, tránh ôm đồm việc trái tính",
@@ -634,16 +634,22 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
             "bieuHien": "Chủ động chuẩn bị sức khỏe và lịch trình cho những đợt thay đổi nơi làm việc",
         })
 
-    # Chân dung từ thẻ tính cách đã khớp (gán chuỗi chip A5 trong truong 'tu')
+    # Chân dung từ thẻ tính cách đã khớp (gán chuỗi chip A5 trong truong 'tu', mỗi thẻ một câu đối chứng riêng)
+    khong_phai_mau = [
+        "Làm việc tùy hứng, thiếu chuẩn mực riêng khi đứng trước sức ép",
+        "Thụ động chờ thời hoặc khép kín hoàn toàn khỏi tập thể",
+        "Dễ buông xuôi cam kết khi hoàn cảnh chung thay đổi bất ngờ",
+    ]
     chan_dung: list[dict[str, Any]] = []
     for uv in ung_vien:
         if uv["id"].startswith("BT.TT.THE.") and len(chan_dung) < 3:
             item = uv["item"]
             cd_str = str(item.get("ly") or item["loi"][0]).strip()
+            idx_cd = len(chan_dung)
             chan_dung.append({
-                "ma": f"CD{len(chan_dung) + 1}",
+                "ma": f"CD{idx_cd + 1}",
                 "net": cd_str,
-                "khongPhai": "Chậm rãi thụ động hoặc tách rời hoàn toàn khỏi môi trường chung",
+                "khongPhai": khong_phai_mau[idx_cd % len(khong_phai_mau)],
                 "tu": uv["can_cu"],
             })
     if not chan_dung:
@@ -654,13 +660,21 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
             "tu": cc_co_ban,
         })
 
-    # Tóm tắt 4 điểm chính cho mở bài
+    # Tóm tắt 2 đoạn đầy đặn cho mở bài Tổng quan (mỗi câu <= 25 chữ qua cổng lint_chu, không lộ thuật ngữ máy)
     cach_txt = cach_uv.get("cach") or "đặc trưng hỗn hợp"
+    phan_yeu = (
+        f"còn {', '.join(yeu_khuyet)} khá mỏng nên cần chú ý bồi đắp thêm qua sinh hoạt hằng ngày"
+        if yeu_khuyet
+        else "các hành còn lại phân bố tương đối hài hòa"
+    )
+    phan_qh = (
+        f"Tương tác giữa cặp trụ {qh_noi_bat[0][0]} làm nhịp sống và các mối quan hệ chuyển biến rõ theo từng chặng tuổi."
+        if qh_noi_bat
+        else "Bốn trụ ít va đập mạnh nên các bước chuyển hoàn cảnh thường diễn ra tuần tự, vừa sức."
+    )
     so_y = [
-        f"Nhật chủ {nc['can']} ({nc['hanh']}), sinh tháng {nl['chi']} ({nl['mua']}); cân bằng lực ở ngưỡng {nh.get('nhan_than_may', 'trung bình')}.",
-        f"Trục hành trội là {hanh_troi}" + (f"; các hành cần bồi đắp thêm gồm {', '.join(yeu_khuyet)}." if yeu_khuyet else "; năm hành phân bố khá đều."),
-        f"Hướng tạo giá trị theo cách máy ứng viên nghiêng về {cach_txt}, trụ Tháng nổi bật {tt_lo.get('thang') or 'hòa khí'}.",
-        "Bài luận nền mô tả quy luật Ngũ hành, Thập thần và tương tác nguyên cục, chưa chốt nhóm hành thuận nghịch chuyên sâu.",
+        f"Nhật chủ {nc['can']} ({nc['hanh']} {nc['am_duong']}) sinh vào tháng {nl['chi']} ({nl['mua']}), sức mạnh bản mệnh ở mức {nh.get('nhan_than_may', 'trung bình')}. Trên bốn trụ, hành {hanh_troi} chiếm tỷ trọng nổi trội nhất; {phan_yeu}. Sự phân bố này tạo nên nét riêng trong cách bạn dùng sức lực, làm việc và nghỉ ngơi hằng ngày.",
+        f"Trong công việc, lá số nghiêng về hướng {cach_txt} kết hợp cùng điểm nhấn {tt_lo.get('thang') or 'hòa khí'} ở trụ Tháng. {phan_qh} Khi đi đúng sở trường chuyên môn và biết giữ chừng mực lúc giao vận, bạn dễ đứng vững lâu dài.",
     ]
 
     # d3 & h7 đúng khóa KhungLuan.tsx

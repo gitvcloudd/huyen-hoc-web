@@ -227,11 +227,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
           </div>
           {ai ? null : (
             <div className="tabs" role="tablist" aria-label={C.chuDe} onKeyDown={tabPhim}>
-              {[TABS.slice(0, 6), TABS.slice(6)].map((hang, hi) => (
-                <div key={hi} className="tabs-hang" role="presentation">
-                  {hang.map(([k, t, cung]) => <button key={k} type="button" role="tab" data-tab={k} aria-selected={tab === k} tabIndex={tab === k ? 0 : -1} title={C.cung(cung)} onClick={() => chonTab(k)}>{t}</button>)}
-                </div>
-              ))}
+              {TABS.map(([k, t, cung]) => <button key={k} type="button" role="tab" data-tab={k} aria-selected={tab === k} tabIndex={tab === k ? 0 : -1} title={C.cung(cung)} onClick={() => chonTab(k)}>{t}</button>)}
             </div>
           )}
           {ai ? <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} mon="tu-vi" nguCanh={nguCanhAi} />
