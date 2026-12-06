@@ -45,6 +45,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const [lanTai, setLanTai] = useState(0);
   const [dangBatAi, setDangBatAi] = useState(false);
   const [loiBatAi, setLoiBatAi] = useState<string | null>(null);
+  const [tienDoTam, setTienDoTam] = useState<TienDo | null>(null);
   const [goiBatTu, setGoiBatTu] = useState<GoiBatTu | null>(null);
   const [ttGoi, setTtGoi] = useState<"dang" | "xong" | "loi">("dang");
   const [lanTaiGoi, setLanTaiGoi] = useState(0);
@@ -113,15 +114,19 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
       .then((j: TrangThaiBai) => {
         if (huy) return;
         if (!gia && j.trang_thai === "nen") {
+          if (j.loi_ai) setLoiBatAi(j.loi_ai);
           const luu = docAiCucBo(hs.ma, khoaAi);
           if (luu?.trang_thai === "xong" && luu.phieu_luan && luu.bai) {
+            setTienDoTam(null);
             setBai({ trang_thai: "xong", nguon: "ai", phieu_luan: luu.phieu_luan, bai: luu.bai });
             return;
           }
-          if (luu?.trang_thai === "dang" && luu.tien_do && j.co_ai) {
-            setBai({ trang_thai: "dang", che_do: "buoc", tien_do: luu.tien_do, phieu_luan: luu.phieu_luan, bai: luu.bai });
-            return;
+          const coTep = !!(luu?.tep_da_co && Object.keys(luu.tep_da_co).length > 0);
+          if (luu?.trang_thai === "dang") {
+            if (coTep) ghiAiCucBo(hs.ma, { ...luu, trang_thai: "tam_dung" });
+            else xoaAiCucBo(hs.ma);
           }
+          setTienDoTam(coTep && luu?.tien_do ? luu.tien_do : null);
         }
         setBai(j.trang_thai ? j : { trang_thai: "loi", loi: C.duLieuLa });
         if (j.trang_thai === "dang" && j.che_do !== "buoc") hen = setTimeout(tai, 6000);
@@ -159,6 +164,8 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
         if (huy) return;
         if (j?.trang_thai === "xong") {
           ghiAiCucBo(hs.ma, { khoa_sinh: khoaAi, trang_thai: "xong", phieu_luan: j.phieu_luan, bai: j.bai });
+          setTienDoTam(null);
+          setNguonDoc("sau");
           setBai(j);
           return;
         }
@@ -175,10 +182,31 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
           setNhipBuoc((n) => n + 1);
           return;
         }
-        setBai({ trang_thai: "loi", loi: (j && "loi" in j && j.loi) || C.loiKichHoatAi });
+        const coTep = !!(luuCu?.tep_da_co && Object.keys(luuCu.tep_da_co).length > 0);
+        if (coTep && luuCu) {
+          ghiAiCucBo(hs.ma, { ...luuCu, trang_thai: "tam_dung" });
+          setTienDoTam(luuCu.tien_do || null);
+        } else {
+          xoaAiCucBo(hs.ma);
+          setTienDoTam(null);
+        }
+        setLoiBatAi((j && "loi" in j && j.loi) || C.loiKichHoatAi);
+        setNguonDoc("nen");
+        setBai({ trang_thai: "nen", co_ai: true });
       })
       .catch(() => {
-        if (!huy) setBai({ trang_thai: "loi", loi: C.khongKetNoi });
+        if (huy) return;
+        const coTep = !!(luuCu?.tep_da_co && Object.keys(luuCu.tep_da_co).length > 0);
+        if (coTep && luuCu) {
+          ghiAiCucBo(hs.ma, { ...luuCu, trang_thai: "tam_dung" });
+          setTienDoTam(luuCu.tien_do || null);
+        } else {
+          xoaAiCucBo(hs.ma);
+          setTienDoTam(null);
+        }
+        setLoiBatAi(C.khongKetNoi);
+        setNguonDoc("nen");
+        setBai({ trang_thai: "nen", co_ai: true });
       });
     return () => { huy = true; };
   }, [dangChayBuoc, nhipBuoc, ls, hs, khoaAi]);
@@ -212,7 +240,8 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   }, [la, goiBatTu, hs.ma, namXem]);
 
   const coBaiSau = bai.trang_thai === "xong";
-  const dangXemNen = (bai.trang_thai === "nen") || (coBaiSau && nguonDoc === "nen");
+  const dangLuanThat = bai.trang_thai === "dang" && !gia && !!kqNen;
+  const dangXemNen = (bai.trang_thai === "nen") || ((coBaiSau || dangLuanThat) && nguonDoc === "nen");
   const pl: PhieuLuan | null = dangXemNen
     ? (kqNen?.phieu_luan || null)
     : (bai.trang_thai === "xong" || bai.trang_thai === "dang" ? bai.phieu_luan || null : null);
@@ -264,23 +293,28 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
       .then((r) => r.json())
       .then((j: TrangThaiBai) => {
         if (j?.trang_thai === "dang") {
+          setNguonDoc("sau");
           if (j.che_do === "buoc") {
             const luuCu = docAiCucBo(hs.ma, khoaAi);
+            const coTep = !!(luuCu?.tep_da_co && Object.keys(luuCu.tep_da_co).length > 0);
+            const td = coTep && luuCu?.tien_do ? luuCu.tien_do : j.tien_do;
             ghiAiCucBo(hs.ma, {
               khoa_sinh: khoaAi,
               trang_thai: "dang",
-              tien_do: j.tien_do,
+              tien_do: td,
               phieu_luan: luuCu?.phieu_luan,
               bai: luuCu?.bai,
               tep_da_co: luuCu?.tep_da_co || {},
             });
-            setBai(j);
+            setBai({ ...j, tien_do: td });
             setNhipBuoc((n) => n + 1);
           } else {
             setBai(j);
             setLanTai((n) => n + 1);
           }
         } else if (j?.trang_thai === "xong") {
+          setTienDoTam(null);
+          setNguonDoc("sau");
           setBai(j);
         } else {
           setLoiBatAi((j && "loi" in j && j.loi) || C.loiKichHoatAi);
@@ -289,6 +323,20 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
       .catch(() => setLoiBatAi(C.loiKichHoatAi))
       .finally(() => setDangBatAi(false));
   }, [dangBatAi, la, hs, namXem, khoaAi]);
+
+  const dungAiSau = useCallback(() => {
+    const luuCu = docAiCucBo(hs.ma, khoaAi);
+    const coTep = !!(luuCu?.tep_da_co && Object.keys(luuCu.tep_da_co).length > 0);
+    if (coTep && luuCu) {
+      ghiAiCucBo(hs.ma, { ...luuCu, trang_thai: "tam_dung" });
+      setTienDoTam(luuCu.tien_do || (bai.trang_thai === "dang" ? bai.tien_do : null));
+    } else {
+      xoaAiCucBo(hs.ma);
+      setTienDoTam(null);
+    }
+    setNguonDoc("nen");
+    setBai({ trang_thai: "nen", co_ai: true });
+  }, [hs.ma, khoaAi, bai]);
 
   const datMTab = useCallback((t: MTab) => { setMtab(t); setAi(t === "ai"); window.scrollTo(0, 0); }, []);
   const veLuan = useCallback(() => {
@@ -352,8 +400,8 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
     return vi === "tang" ? DOC_SANG.tang(x.tang_can[+(k || 0)]?.can || "", TEN_TRU[tr]) : DOC_SANG.chu(vi === "can" ? x.can : x.chi, TEN_TRU[tr]);
   }));
   const tenFile = `bat-tu-${hs.d.split("-").reverse().join("-")}`;
-  const coTab = (bai.trang_thai === "xong" || bai.trang_thai === "nen") && !!baiL;
-  const choIn = !la || bai.trang_thai === "tai" || ((bai.trang_thai === "nen" || (coBaiSau && nguonDoc === "nen")) && !baiL && ttGoi === "dang");
+  const coTab = (bai.trang_thai === "xong" || dangXemNen) && !!baiL;
+  const choIn = !la || bai.trang_thai === "tai" || (dangXemNen && !baiL && ttGoi === "dang");
   const tabPhim = (e: React.KeyboardEvent<HTMLDivElement>) => {
     const it = [...e.currentTarget.querySelectorAll<HTMLButtonElement>("[data-chuong]")], k = it.indexOf(document.activeElement as HTMLButtonElement);
     if (k < 0 || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
@@ -394,9 +442,9 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
               <button type="button" aria-pressed={!ai} onClick={() => setAi(false)}>{Q.phanTich}</button>
               <button type="button" aria-pressed={ai} onClick={() => { setAi(true); if (!laMobile() && matchMedia("(max-width:1100px)").matches) requestAnimationFrame(() => rc.current?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth" })); }}>{Q.hoiAI}</button>
             </div>
-            {!ai && coBaiSau ? (
+            {!ai && (coBaiSau || dangLuanThat) ? (
               <div className="bt-nguon" role="group" aria-label={C.nguonLuan}>
-                <button type="button" data-nguon="sau" aria-pressed={nguonDoc === "sau"} onClick={() => setNguonDoc("sau")}>{C.baiSau}</button>
+                <button type="button" data-nguon="sau" aria-pressed={nguonDoc === "sau"} onClick={() => setNguonDoc("sau")}>{coBaiSau ? C.baiSau : C.tienDoAi}</button>
                 <button type="button" data-nguon="nen" aria-pressed={nguonDoc === "nen"} onClick={() => setNguonDoc("nen")}>{C.baiNen}</button>
               </div>
             ) : null}
@@ -436,17 +484,29 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
                     ? <LoiLuan loi={C.khongTaiGoi} onThuLai={thuLaiGoi} />
                     : <p className="dang-tai">{C.dangTaiBai}</p>
                 )
-                : bai.trang_thai === "dang" ? (
+                : !dangXemNen && bai.trang_thai === "dang" ? (
                   dangMo != null && baiL ? (
                     <>
                       <button type="button" className="bt-lui" onClick={() => setDangMo(null)}>{C.tienDo}</button>
                       <KhungLuan {...nc} chuong={CHUONG_TAB.find((x) => x[2] === dangMo)?.[0] || "tong"} bai={baiL} van={van} chon={chon} nguon={nguonHien} onBoChon={() => setChon(null)} />
                     </>
-                  ) : <DangLuan td={bai.tien_do} mo={dangMo} onMo={setDangMo} />
+                  ) : <DangLuan td={bai.tien_do} mo={dangMo} onMo={setDangMo} onDocNen={dangLuanThat ? () => setNguonDoc("nen") : undefined} onDung={dangLuanThat ? dungAiSau : undefined} />
                 )
                 : baiL ? (
                   <div role="tabpanel" id="bt-panel" aria-labelledby={`tab-${chuong}`}>
-                    <KhungLuan {...nc} chuong={chuong} bai={baiL} van={van} chon={chon} nguon={nguonHien} onChayAi={!coBaiSau && bai.trang_thai === "nen" && bai.co_ai ? chayAiSau : undefined} dangBatAi={dangBatAi} loiBatAi={loiBatAi} onBoChon={() => setChon(null)} />
+                    <KhungLuan
+                      {...nc}
+                      chuong={chuong}
+                      bai={baiL}
+                      van={van}
+                      chon={chon}
+                      nguon={nguonHien}
+                      onChayAi={dangLuanThat ? () => setNguonDoc("sau") : (!coBaiSau && bai.trang_thai === "nen" && bai.co_ai ? chayAiSau : undefined)}
+                      nhanNutAi={dangLuanThat && bai.trang_thai === "dang" ? C.dangChayAiNen(bai.tien_do.xong, bai.tien_do.tong) : (tienDoTam ? C.tiepTucAi(tienDoTam.xong, tienDoTam.tong) : undefined)}
+                      dangBatAi={dangBatAi}
+                      loiBatAi={loiBatAi}
+                      onBoChon={() => setChon(null)}
+                    />
                   </div>
                 )
                 : ttGoi === "loi" ? <LoiLuan loi={C.khongTaiGoi} onThuLai={thuLaiGoi} />
@@ -490,7 +550,7 @@ function ghiPhien(k: string, v: { phieu: string; phieu_may: string }) {
 }
 type LuuAiBT = {
   khoa_sinh: string;
-  trang_thai: "dang" | "xong";
+  trang_thai: "dang" | "tam_dung" | "xong";
   tien_do?: TienDo;
   phieu_luan?: PhieuLuan;
   bai?: BaiLuan;
@@ -506,6 +566,9 @@ function docAiCucBo(ma: string, khoaSinhBam: string): LuuAiBT | null {
 }
 function ghiAiCucBo(ma: string, v: LuuAiBT) {
   try { localStorage.setItem(`hh-ai-bt:${ma}`, JSON.stringify(v)); } catch { /* đầy bộ nhớ: bỏ qua */ }
+}
+function xoaAiCucBo(ma: string) {
+  try { localStorage.removeItem(`hh-ai-bt:${ma}`); } catch { /* bỏ qua */ }
 }
 const dvCuaNam = (p: Phieu, y: number) => { const i = p.dai_van.findIndex((d) => { const [a, b] = namDV(d); return a <= y && y < b; }); return i >= 0 ? i : null; };
 

@@ -18,7 +18,7 @@ export type TrangThaiBai =
   | { trang_thai: "tai" }
   | { trang_thai: "xong"; phieu_luan: PhieuLuan; bai: BaiLuan; nguon?: string }
   | { trang_thai: "dang"; tien_do: TienDo; phieu_luan?: PhieuLuan; bai?: BaiLuan; che_do?: "buoc" }
-  | { trang_thai: "nen"; co_ai?: boolean }
+  | { trang_thai: "nen"; co_ai?: boolean; loi_ai?: string }
   | { trang_thai: "loi"; loi: string };
 export type TienDo = { xong: number; tong: number; chuong: { so: number; ten: string; trang_thai: "xong" | "dang" | "cho" }[]; cap_nhat?: string };
 export type Che = "doc" | "cancu";
@@ -192,7 +192,7 @@ function OCanCu({ k }: { k: KetLuan }) {
 }
 
 /* ---------- Tổng quan ---------- */
-function TongQuan({ bai, nguon, onChayAi, dangBatAi, loiBatAi }: { bai: BaiLuan; nguon?: string; onChayAi?: () => void; dangBatAi?: boolean; loiBatAi?: string | null }) {
+function TongQuan({ bai, nguon, onChayAi, nhanNutAi, dangBatAi, loiBatAi }: { bai: BaiLuan; nguon?: string; onChayAi?: () => void; nhanNutAi?: string; dangBatAi?: boolean; loiBatAi?: string | null }) {
   const { p, may, qh, pl, che, onChuong } = useNC();
   const tom = bai.mo.find((m) => /^Tóm tắt/i.test(m.ten));
   const doan = (tom?.khoi || []).filter((k): k is Extract<Khoi, { kieu: "doan" }> => k.kieu === "doan").map((k) => k.text);
@@ -222,7 +222,7 @@ function TongQuan({ bai, nguon, onChayAi, dangBatAi, loiBatAi }: { bai: BaiLuan;
       {nguon === "nen" ? (
         <div className="bt-nen-hang">
           <p className="bt-nen-ghi">{L.ghiChuNen}</p>
-          {onChayAi ? <button type="button" className="bt-chay-ai" disabled={dangBatAi} onClick={onChayAi}>{dangBatAi ? BT_C.dangKichHoatAi : BT_C.chayAi}</button> : null}
+          {onChayAi ? <button type="button" className="bt-chay-ai" disabled={dangBatAi} onClick={onChayAi}>{dangBatAi ? BT_C.dangKichHoatAi : (nhanNutAi || BT_C.chayAi)}</button> : null}
           {loiBatAi ? <p className="bt-loi-c" role="alert">{loiBatAi}</p> : null}
         </div>
       ) : null}
@@ -479,11 +479,17 @@ function VanTrinh({ bai, van }: { bai: BaiLuan; van: ChonVan }) {
 }
 
 /* ---------- trạng thái ---------- */
-export function DangLuan({ td, mo, onMo }: { td: TienDo; mo: number | null; onMo: (so: number) => void }) {
+export function DangLuan({ td, mo, onMo, onDocNen, onDung }: { td: TienDo; mo: number | null; onMo: (so: number) => void; onDocNen?: () => void; onDung?: () => void }) {
   return (
     <section className="bt-dang" aria-live="polite">
       <h2>{L.dang.tieuDe}</h2>
       <p>{L.dang.moTa}</p>
+      {onDocNen || onDung ? (
+        <div className="bt-dang-act">
+          {onDocNen ? <button type="button" className="bt-dang-nen" onClick={onDocNen}>{L.dang.docBaiNen}</button> : null}
+          {onDung ? <button type="button" className="bt-dang-dung" onClick={onDung}>{L.dang.dungAi}</button> : null}
+        </div>
+      ) : null}
       <div className="bt-dang-t" role="progressbar" aria-valuemin={0} aria-valuemax={td.tong} aria-valuenow={td.xong} aria-label={L.dang.tienDo}><i style={{ width: `${(td.xong / td.tong) * 100}%` }} /></div>
       <p className="bt-dang-n">{L.dang.daXong(td.xong, td.tong)}</p>
       <ol className="bt-dang-ds">
@@ -508,16 +514,16 @@ export function LoiLuan({ loi, onThuLai }: { loi: string; onThuLai: () => void }
 }
 
 /* ---------- khung ---------- */
-export type KhungProps = NC & { chuong: string; bai: BaiLuan; van: ChonVan; chon: Chon | null; nguon?: string; onChayAi?: () => void; dangBatAi?: boolean; loiBatAi?: string | null; onBoChon: () => void };
+export type KhungProps = NC & { chuong: string; bai: BaiLuan; van: ChonVan; chon: Chon | null; nguon?: string; onChayAi?: () => void; nhanNutAi?: string; dangBatAi?: boolean; loiBatAi?: string | null; onBoChon: () => void };
 export default function KhungLuan(props: KhungProps) {
-  const { chuong, bai, van, chon, nguon, onChayAi, dangBatAi, loiBatAi, onBoChon } = props;
+  const { chuong, bai, van, chon, nguon, onChayAi, nhanNutAi, dangBatAi, loiBatAi, onBoChon } = props;
   const c = CHUONG_TAB.find((x) => x[0] === chuong);
   const cb = c && c[2] && c[2] <= 9 ? bai.chuong.find((x) => x.so === c[2]) : null;
   return (
     <Ctx.Provider value={props}>
       <div className="bt-noi" data-mode={props.che}>
         {chon ? <TheChon chon={chon} onDong={onBoChon} /> : null}
-        {chuong === "tong" ? <TongQuan bai={bai} nguon={nguon} onChayAi={onChayAi} dangBatAi={dangBatAi} loiBatAi={loiBatAi} /> : chuong === "van" ? <VanTrinh bai={bai} van={van} /> : cb ? <Chuong c={cb} /> : <p className="bt-kd">{L.chuaCoChuong}</p>}
+        {chuong === "tong" ? <TongQuan bai={bai} nguon={nguon} onChayAi={onChayAi} nhanNutAi={nhanNutAi} dangBatAi={dangBatAi} loiBatAi={loiBatAi} /> : chuong === "van" ? <VanTrinh bai={bai} van={van} /> : cb ? <Chuong c={cb} /> : <p className="bt-kd">{L.chuaCoChuong}</p>}
       </div>
     </Ctx.Provider>
   );

@@ -31,7 +31,7 @@ async function chayPyVercel(vao: unknown, base: string, han: number): Promise<{ 
       signal: AbortSignal.timeout(han),
     });
     const out = await r.text();
-    const code = r.status === 200 ? 0 : r.status === 400 || r.status === 413 ? 2 : 1;
+    const code = r.status === 200 ? 0 : r.status === 400 || r.status === 413 ? 2 : r.status === 503 ? 3 : 1;
     return { code, out, ms: Date.now() - t0 };
   } catch (e) {
     const isTimeout = e instanceof Error && (e.name === "TimeoutError" || e.name === "AbortError");
