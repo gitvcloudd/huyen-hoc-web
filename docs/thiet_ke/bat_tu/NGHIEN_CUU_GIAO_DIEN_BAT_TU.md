@@ -1,5 +1,7 @@
 # Nghiên cứu giao diện Bát tự cho website (Claude, 27/11/2026)
 
+> **Cập nhật 07/12/2026:** Toàn bộ kết luận thảo luận cải tổ giao diện Bát Tự + bộ ảnh và nguyên mẫu HTML xem trước mới nhất đã được lưu tại [GHI_CHU_CAI_TO_GIAO_DIEN_BAT_TU_2026-12-07.md](GHI_CHU_CAI_TO_GIAO_DIEN_BAT_TU_2026-12-07.md).
+
 > **21:30, 27/11:** Đặc tả để làm nay nằm ở `docs/thiet_ke/YEU_CAU_VIEC2.md`; tài liệu này chỉ còn giữ lý do. Có hai điểm đã đổi so với bên dưới:
 > - Đường nối đổi sang **kiểu dây ngoặc**, có chân thẳng đứng tới từng chữ (`anh/duong_noi_ngoac.png`).
 > - **Bát tự giàu màu hơn Tử Vi**: ngũ hành là bảng màu chính, có thêm vòng ngũ hành (mục 7 và 8 của YEU_CAU_VIEC2).
