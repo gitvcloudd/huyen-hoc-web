@@ -500,7 +500,7 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
   if (cachUv.cach) {
     coChe.push({
       ma: "C1",
-      kyThuat: `${ccCoBan} · Cách máy ứng viên: ${cachUv.cach} (${cachUv.cach_lay || "chờ xét"})`,
+      kyThuat: `${ccCoBan} · Định hướng cách cục sơ bộ: ${cachUv.cach} (${cachUv.cach_lay || "chờ xét"})`,
       doiThuong: `Trục khí tháng ${nl.chi} định hướng cách tạo giá trị chủ đạo trong công việc`,
       chuongChu: 3,
       bieuHien: "Học đúng hướng sở trường, tránh ôm đồm việc trái tính",
@@ -539,15 +539,21 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     });
   }
 
+  const khongPhaiMau = [
+    "Làm việc tùy hứng, thiếu chuẩn mực riêng khi đứng trước sức ép",
+    "Thụ động chờ thời hoặc khép kín hoàn toàn khỏi tập thể",
+    "Dễ buông xuôi cam kết khi hoàn cảnh chung thay đổi bất ngờ",
+  ];
   const chanDung: KetQuaKhopBatTu["chan_dung"] = [];
   for (const uv of ungVien) {
     if (uv.id.startsWith("BT.TT.THE.") && chanDung.length < 3) {
       const loiList = goi.loi[uv.id] || [];
       const cdStr = String(uv.y.ly || loiList[0] || "").trim();
+      const idxCd = chanDung.length;
       chanDung.push({
-        ma: `CD${chanDung.length + 1}`,
+        ma: `CD${idxCd + 1}`,
         net: cdStr,
-        khongPhai: "Chậm rãi thụ động hoặc tách rời hoàn toàn khỏi môi trường chung",
+        khongPhai: khongPhaiMau[idxCd % khongPhaiMau.length],
         tu: uv.can_cu,
       });
     }
@@ -562,12 +568,15 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
   }
 
   const cachTxt = cachUv.cach || "đặc trưng hỗn hợp";
+  const phanYeu = yeuKhuyet.length
+    ? `còn ${yeuKhuyet.join(", ")} khá mỏng nên cần chú ý bồi đắp thêm qua sinh hoạt hằng ngày`
+    : "các hành còn lại phân bố tương đối hài hòa";
+  const phanQh = qhNoiBat.length
+    ? `Tương tác giữa cặp trụ ${qhNoiBat[0][0]} làm nhịp sống và các mối quan hệ chuyển biến rõ theo từng chặng tuổi.`
+    : "Bốn trụ ít va đập mạnh nên các bước chuyển hoàn cảnh thường diễn ra tuần tự, vừa sức.";
   const soY = [
-    `Nhật chủ ${nc.can} (${nc.hanh}), sinh tháng ${nl.chi} (${nl.mua}); cân bằng lực ở ngưỡng ${nh.nhan_than_may || "trung bình"}.`,
-    `Trục hành trội là ${hanhTroi}` +
-      (yeuKhuyet.length ? `; các hành cần bồi đắp thêm gồm ${yeuKhuyet.join(", ")}.` : "; năm hành phân bố khá đều."),
-    `Hướng tạo giá trị theo cách máy ứng viên nghiêng về ${cachTxt}, trụ Tháng nổi bật ${ttLo.thang || "hòa khí"}.`,
-    "Bài luận nền mô tả quy luật Ngũ hành, Thập thần và tương tác nguyên cục, chưa chốt nhóm hành thuận nghịch chuyên sâu.",
+    `Nhật chủ ${nc.can} (${nc.hanh} ${nc.am_duong}) sinh vào tháng ${nl.chi} (${nl.mua}), sức mạnh bản mệnh ở mức ${nh.nhan_than_may || "trung bình"}. Trên bốn trụ, hành ${hanhTroi} chiếm tỷ trọng nổi trội nhất; ${phanYeu}. Sự phân bố này tạo nên nét riêng trong cách bạn dùng sức lực, làm việc và nghỉ ngơi hằng ngày.`,
+    `Trong công việc, lá số nghiêng về hướng ${cachTxt} kết hợp cùng điểm nhấn ${ttLo.thang || "hòa khí"} ở trụ Tháng. ${phanQh} Khi đi đúng sở trường chuyên môn và biết giữ chừng mực lúc giao vận, bạn dễ đứng vững lâu dài.`,
   ];
 
   const yeuChinh = yeuKhuyet[0] || hanhTroi;

@@ -19,6 +19,7 @@
 @import "@fontsource/fraunces/500.css";
 @import "@fontsource/fraunces/600.css";
 @import "@fontsource/fraunces/700.css";
+@import "@fontsource/fraunces/800.css";
 
 /* Chữ Hán tự chứa (YEU_CAU_HAU_TRUONG.md B1): tập con Noto Serif SC (OFL, public/phong/OFL.txt), 19,1 KB, 96 chữ,
    tạo bằng scripts/phong_han.mjs. font-display: block cho riêng phông này để chữ Hán không nháy phông máy. */

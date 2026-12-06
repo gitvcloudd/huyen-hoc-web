@@ -436,16 +436,15 @@ const extraCss = `
 
 /* Thanh điều khiển xem thử giao diện (chỉ có ở bản standalone, tự ẩn khi in) */
 .vtc-demo-bar {
-  position: sticky;
-  top: 0;
-  z-index: 900;
+  position: relative;
+  z-index: 70;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px 14px;
   padding: 8px 16px;
-  background: var(--bg-elev, #FAF6EE);
+  background: var(--paper, #FAF6EE);
   border-bottom: 1px solid var(--gold, #C49A45);
   box-shadow: 0 2px 10px rgba(24, 18, 10, 0.08);
   font-size: 13px;
@@ -469,12 +468,16 @@ const extraCss = `
 .vtc-demo-pill,
 .vtc-demo-thm,
 .vtc-demo-act {
-  min-height: 32px;
-  padding: 4px 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 6px 12px;
   border-radius: 999px;
   border: 1px solid var(--line, rgba(138, 108, 56, 0.28));
   background: transparent;
-  color: var(--fg, #1F1A14);
+  color: var(--ink, #1F1A14);
   font: inherit;
   cursor: pointer;
   transition: background 0.16s, color 0.16s, border-color 0.16s;
@@ -506,8 +509,8 @@ const extraCss = `
   padding: 11px 16px;
   border-radius: 10px;
   border: 1px solid var(--gold, #C49A45);
-  background: var(--bg-elev, #FAF6EE);
-  color: var(--fg, #1F1A14);
+  background: var(--paper, #FAF6EE);
+  color: var(--ink, #1F1A14);
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.18);
   font-size: 14px;
   line-height: 1.45;
@@ -522,7 +525,7 @@ const extraCss = `
 }
 @media (max-width: 767px) {
   .vtc-demo-bar { padding: 6px 10px; gap: 6px; }
-  .vtc-demo-nav { overflow-x: auto; flex-wrap: nowrap; max-width: 100%; padding-bottom: 2px; }
+  .vtc-demo-nav { overflow-x: auto; flex-wrap: nowrap; max-width: 100%; scrollbar-width: none; padding-bottom: 2px; }
   .vtc-demo-pill { white-space: nowrap; flex: 0 0 auto; }
 }
 @media print {
@@ -579,10 +582,98 @@ const clientJs = `
     setTimeout(function () { delete d.dataset.khaiMon; }, 1950);
   }
 
+  var saoAnchorEl = null;
+  var GRID_TV = [[4,3],[4,2],[4,1],[3,1],[2,1],[1,1],[1,2],[1,3],[1,4],[2,4],[3,4],[4,4]];
+
+  function dinhViLaSoTuVi() {
+    var ch = document.querySelector("#scr-tu-vi #ch");
+    var grid = ch && ch.querySelector(".grid");
+    if (!ch || !grid || !ch.getClientRects().length) return;
+    var g = grid.getBoundingClientRect(), w = ch.getBoundingClientRect();
+    var cs = getComputedStyle(ch);
+    var bwL = parseFloat(cs.borderLeftWidth) || 0, bwT = parseFloat(cs.borderTopWidth) || 0;
+    var ox = g.left - w.left - bwL, oy = g.top - w.top - bwT;
+    var u = parseFloat(cs.getPropertyValue("--u")) || (g.width / 831) || 1;
+    function ra(i) {
+      var el = grid.querySelector('.cell[data-i="' + i + '"]');
+      var r = el ? el.getBoundingClientRect() : g;
+      return { x: r.left - g.left, y: r.top - g.top, w: r.width, h: r.height };
+    }
+    ch.querySelectorAll(".tt-anchor[data-a]").forEach(function (anc) {
+      var a = +anc.getAttribute("data-a"), b = +anc.getAttribute("data-b");
+      var r1 = GRID_TV[a][0], c1 = GRID_TV[a][1], r2 = GRID_TV[b][0];
+      var x = 0, y = 0;
+      if (a !== b && r1 !== r2) {
+        var tren = r1 < r2 ? a : b, duoi = tren === a ? b : a;
+        var A = ra(tren), B = ra(duoi);
+        x = A.x + A.w / 2; y = (A.y + A.h + B.y) / 2;
+      } else if (a !== b && r1 === r2) {
+        var A2 = ra(a), B2 = ra(b);
+        x = (Math.min(A2.x + A2.w, B2.x + B2.w) + Math.max(A2.x, B2.x)) / 2;
+        var inset = Math.max(1, Math.round(1.5 * u));
+        y = r1 === 1 ? Math.min(A2.y + A2.h, B2.y + B2.h) - inset : Math.max(A2.y, B2.y) + inset;
+      } else {
+        var A3 = ra(a);
+        if (r1 === 1 || r1 === 4) { x = A3.x + A3.w / 2; y = r1 === 1 ? A3.y + A3.h - 13 * u : A3.y + 13 * u; }
+        else { x = c1 === 1 ? A3.x + A3.w - 28 * u : A3.x + 28 * u; y = A3.y + 13 * u; }
+      }
+      anc.style.left = (ox + x) + "px";
+      anc.style.top = (oy + y) + "px";
+    });
+    var svg = ch.querySelector("svg.lines");
+    if (svg) {
+      svg.setAttribute("width", String(g.width));
+      svg.setAttribute("height", String(g.height));
+      svg.style.left = ox + "px";
+      svg.style.top = oy + "px";
+      svg.style.setProperty("--lw", Math.max(1 / (window.devicePixelRatio || 1), 1.3 * u) + "px");
+      svg.style.setProperty("--da", (5 * u) + "px " + (4 * u) + "px");
+      if (tvSel === null) {
+        svg.innerHTML = "";
+      } else {
+        var th0 = (tvSel + 4) % 12, th1 = (tvSel + 8) % 12, xg = (tvSel + 6) % 12;
+        function C(i) { var r = ra(i); return [Math.round(r.x + r.w / 2) + 0.5, Math.round(r.y + r.h / 2) + 0.5]; }
+        function seg(i, j, cls) { var p1 = C(i), p2 = C(j); return '<line class="ln ' + cls + '" data-rel="' + cls.split(" ")[0] + '" x1="' + p1[0] + '" y1="' + p1[1] + '" x2="' + p2[0] + '" y2="' + p2[1] + '"/>'; }
+        function dot(i, cls) { var p0 = C(i); return '<circle class="dot ' + cls + '" cx="' + p0[0] + '" cy="' + p0[1] + '" r="' + Math.max(2, (cls === "goc" ? 3.8 : 2.8) * u).toFixed(2) + '"/>'; }
+        svg.innerHTML = seg(tvSel, th0, "tamhop") + seg(tvSel, th1, "tamhop") + seg(th0, th1, "tamhop tamhop-day") + seg(tvSel, xg, "xung") + dot(th0, "tamhop") + dot(th1, "tamhop") + dot(xg, "xung") + dot(tvSel, "goc");
+      }
+    }
+  }
+
   function dongSaoPop() {
     var pop = document.getElementById("tv-sao-pop");
     if (pop) pop.remove();
+    var bg = document.getElementById("tv-sao-bg");
+    if (bg) bg.remove();
+    saoAnchorEl = null;
   }
+
+  function capNhatSaoPop() {
+    var pop = document.getElementById("tv-sao-pop");
+    if (!pop || !saoAnchorEl || !saoAnchorEl.isConnected) return;
+    if (window.innerWidth <= 767) {
+      pop.style.left = "";
+      pop.style.top = "";
+      return;
+    }
+    var r = saoAnchorEl.getBoundingClientRect();
+    if (r.bottom < 72 || r.top > window.innerHeight - 24) {
+      dongSaoPop();
+      return;
+    }
+    var w = Math.min(344, window.innerWidth - 24);
+    var h = pop.offsetHeight || 220;
+    var left = Math.max(12, Math.min(window.innerWidth - w - 12, Math.round((r.left + r.right) / 2 - w / 2)));
+    var top = (window.innerHeight - r.bottom - 12 >= h + 8) ? Math.round(r.bottom + 8) : Math.max(12, Math.round(r.top - h - 8));
+    pop.style.left = left + "px";
+    pop.style.top = top + "px";
+  }
+
+  window.addEventListener("scroll", capNhatSaoPop, { passive: true, capture: true });
+  window.addEventListener("resize", function () {
+    capNhatSaoPop();
+    if (curScreen === "tu-vi") requestAnimationFrame(dinhViLaSoTuVi);
+  });
 
   function dongZoom() {
     var z = document.getElementById("zoom");
@@ -603,6 +694,7 @@ const clientJs = `
       b.setAttribute("aria-current", b.getAttribute("data-go") === id ? "true" : "false");
     });
     if (!giuViTriCuon) window.scrollTo({ top: 0, behavior: "auto" });
+    if (id === "tu-vi") requestAnimationFrame(dinhViLaSoTuVi);
   }
 
   function anhXaHrefSangManHinh(href) {
@@ -673,6 +765,7 @@ const clientJs = `
     }
     var lines = scr.querySelector("#fr svg.lines");
     if (lines && st.linesSvg !== undefined) lines.innerHTML = st.linesSvg;
+    requestAnimationFrame(dinhViLaSoTuVi);
     if (idx !== null && st.tab) chonTabTuVi(st.tab);
   }
 
@@ -689,10 +782,16 @@ const clientJs = `
 
     var cu = document.getElementById("tv-sao-pop");
     if (cu && cu.getAttribute("data-key") === key) {
-      cu.remove();
+      dongSaoPop();
       return;
     }
     dongSaoPop();
+    saoAnchorEl = targetEl;
+    var bg = document.createElement("div");
+    bg.id = "tv-sao-bg";
+    bg.className = "tv-sao-bg";
+    bg.setAttribute("aria-hidden", "true");
+    document.body.appendChild(bg);
     var pop = document.createElement("div");
     pop.id = "tv-sao-pop";
     pop.setAttribute("data-key", key);
@@ -701,16 +800,7 @@ const clientJs = `
     pop.setAttribute("aria-label", "Giải nghĩa sao " + ten);
     pop.innerHTML = html;
     document.body.appendChild(pop);
-
-    if (window.innerWidth > 767) {
-      var r = targetEl.getBoundingClientRect();
-      var w = Math.min(344, window.innerWidth - 24);
-      var h = pop.offsetHeight || 220;
-      var left = Math.max(12, Math.min(window.innerWidth - w - 12, Math.round((r.left + r.right) / 2 - w / 2)));
-      var top = (window.innerHeight - r.bottom - 12 >= h + 8) ? Math.round(r.bottom + 8) : Math.max(12, Math.round(r.top - h - 8));
-      pop.style.left = left + "px";
-      pop.style.top = top + "px";
-    }
+    capNhatSaoPop();
   }
 
   function moZoomTuVi() {

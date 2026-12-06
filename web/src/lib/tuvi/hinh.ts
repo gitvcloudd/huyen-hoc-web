@@ -186,6 +186,8 @@ export function ttTrong(wrap: HTMLElement, m: LaSo) {
 
     const wrapEl = document.createElement("div");
     wrapEl.className = `tt-anchor ${posCls}${loai.length > 1 ? " is-dong-vi" : ""}`;
+    wrapEl.dataset.a = String(a);
+    wrapEl.dataset.b = String(b);
     wrapEl.style.left = ox + x + "px";
     wrapEl.style.top = oy + y + "px";
     for (const k of loai) {

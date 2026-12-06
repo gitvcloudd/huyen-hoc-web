@@ -252,17 +252,19 @@
 .bt-nguon button,.bt-che button{min-width:44px;min-height:44px;padding:6px 16px;border:0;border-radius:99px;background:transparent;font-size:14px;color:var(--ink2)}
 .bt-nguon button[aria-pressed="true"],.bt-che button[aria-pressed="true"]{background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:700;box-shadow:0 2px 6px var(--shadow-2)}
 .bt-luan-than{margin-top:24px}
-.bt-nen-ghi{margin:0 0 18px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;background:var(--soft);font-size:14.5px;line-height:1.6;color:var(--ink2);max-width:72ch}
-.bt-nen-hang{max-width:72ch;margin:0 0 18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
-.bt-nen-hang .bt-nen-ghi{margin:0;width:100%}
-.bt-chay-ai{min-height:44px;min-width:44px;padding:9px 20px;border:0;border-radius:999px;background:var(--c-btn-dark);color:var(--c-btn-dark-fg);font-size:14px;font-weight:700;cursor:pointer}
+.bt-nen-ghi{width:100%;max-width:none;margin:0 0 18px;padding:10px 14px;border:1px solid var(--rule);border-left:3px solid var(--bt-nhan);border-radius:12px;background:var(--soft);font-size:14.5px;line-height:1.6;color:var(--ink2)}
+.bt-nen-hang{width:100%;max-width:none;margin:0 0 18px;padding:12px 16px;border:1px solid var(--rule);border-left:3px solid var(--bt-nhan);border-radius:12px;background:var(--soft);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px}
+.bt-nen-hang .bt-nen-ghi{flex:1 1 320px;margin:0;padding:0;border:0;border-radius:0;background:transparent;width:auto}
+.bt-nen-hang .bt-loi-c{flex-basis:100%;margin:0}
+.bt-chay-ai{flex:none;min-height:44px;min-width:44px;padding:9px 20px;border:0;border-radius:999px;background:var(--c-btn-dark);color:var(--c-btn-dark-fg);font-size:14px;font-weight:700;cursor:pointer}
 .bt-chay-ai:disabled{opacity:.6;cursor:wait}
 
-.bt-noi{container:luan/inline-size;margin-top:12px}
-.bt-vb{max-width:72ch}
-.bt-vb p,.bt-vb li{font-family:var(--f-read);font-size:17px;line-height:1.82;color:var(--ink)}
+.bt-noi{container:luan/inline-size;margin-top:12px;width:100%}
+.bt-vb{width:100%;max-width:none}
+.bt-vb p,.bt-vb li{font-family:var(--f-read);font-size:16.5px;line-height:1.82;color:var(--ink)}
 .bt-vb p{margin:0 0 16px}
-.bt-vb .sum{font-size:17.5px}
+.bt-vb p strong{font-weight:700;color:var(--ink)}
+.bt-vb .sum{font-size:17px}
 .bt-ds{margin:0 0 16px;padding-left:1.4em}
 .bt-ch-t{margin:4px 0 18px;font-family:var(--f-disp);font-size:clamp(24px,2.2vw,32px);font-weight:400;line-height:1.25;color:var(--ink)}
 .bt-muc h3{margin:30px 0 10px;font-family:var(--f-disp);font-size:21px;font-weight:400;line-height:1.35}
@@ -277,7 +279,7 @@
 .bt-dau-c{position:relative;display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
 .bt-dau-c span{padding:3px 10px;border:1px solid color-mix(in srgb,var(--hv) 35%,var(--rule));border-radius:999px;background:color-mix(in srgb,var(--paper) 78%,transparent);font-size:13px;color:var(--ink)}
 .bt-dau-c b{font-weight:600}
-.bt-dau .ttl{position:relative;max-width:30ch;margin:0;font-family:var(--f-disp);font-size:clamp(24px,2.5vw,32px);font-weight:400}
+.bt-dau .ttl{position:relative;max-width:none;margin:0;font-family:var(--f-disp);font-size:clamp(22px,2.3vw,30px);font-weight:400;line-height:1.3}
 
 .bt-net-r{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .bt-the{min-width:0;padding:14px 16px;border:1px solid var(--c-card-edge);border-radius:14px;background:var(--bg)}
@@ -306,7 +308,7 @@
 .bt-chip-c.k-quan-he,.bt-chip-c.k-co-che{border-color:var(--ink2)}
 .bt-chip-c.tat{border-style:dashed;color:var(--ink2);cursor:default}
 
-.bt-le{max-width:760px;margin-top:28px}
+.bt-le{width:100%;max-width:none;margin-top:28px}
 .bt-le-h{margin:0 0 10px;font-size:14px;font-weight:700;color:var(--ink)}
 .bt-le-h small{display:block;margin-top:2px;font-size:12.5px;font-weight:400;color:var(--ink2)}
 .bt-ks{list-style:none;margin:0;padding:0}
@@ -318,7 +320,7 @@
 .bt-k-loi{margin:6px 0 4px;font-size:14px;line-height:1.5;color:var(--ink)}
 .bt-k-ly{margin:0;font-size:13.5px;line-height:1.55;color:var(--ink2)}
 @container luan (min-width:980px){
-  .bt-ch.co-le{display:grid;grid-template-columns:minmax(0,72ch) minmax(260px,1fr);gap:36px;align-items:start}
+  .bt-ch.co-le{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:36px;align-items:start}
   .bt-ch.co-le .bt-le{position:sticky;top:132px;max-height:calc(100vh - 148px);overflow:auto;margin-top:0;padding-right:4px}
 }
 
@@ -373,7 +375,7 @@
 .bt-chon-q{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
 .bt-chon-q button{min-height:40px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:13px;color:var(--ink)}
 
-.bt-dang,.bt-loi,.bt-chua{max-width:760px;margin-top:18px;padding:20px 22px;border:1px solid var(--rule);border-radius:16px;background:var(--bg)}
+.bt-dang,.bt-loi,.bt-chua{width:100%;max-width:none;margin-top:18px;padding:20px 22px;border:1px solid var(--rule);border-radius:16px;background:var(--bg)}
 .bt-dang h2,.bt-loi h2,.bt-chua h2{margin:0 0 8px;font-family:var(--f-disp);font-size:22px;font-weight:400}
 .bt-dang p,.bt-loi p,.bt-chua p{margin:0 0 10px;font-size:15.5px;line-height:1.6;color:var(--ink2)}
 .bt-dang-t{height:8px;border-radius:4px;background:var(--soft);overflow:hidden;box-shadow:inset 0 0 0 1px var(--rule)}
@@ -408,7 +410,10 @@
 @media (prefers-reduced-motion:no-preference){ .bt-xuong i{animation:bt-nhip 1.6s ease-in-out infinite} }
 .pb-khay{margin:16px 0 0;text-align:right}
 
-@media (pointer:coarse){ .bt-tg{min-height:44px} .bt-chip-c,.bt-chon-q button{min-height:44px;min-width:44px;justify-content:center} }
+@media (pointer:coarse){ .bt-tg{min-height:44px} .bt-chip-c,.bt-chon-q button{min-height:44px;min-width:44px;justify-content:center} .bt-nhan::before{inset:-12px -6px} }
+@media (max-width:1024px){
+  .bt-luan{padding:28px 24px}
+}
 @media (prefers-reduced-motion:reduce){
   .bt-o,.bt-tg,.bt-g,.bt-nhan,.bt-vung{transition:none}
   .bt-tru,.bt-nc-ring,.bt-nc-glow,.bt-sinh,.bt-luc-track i,.bt-dang-ds li[data-tt="dang"] em::before{animation:none!important}
@@ -441,4 +446,12 @@
   .bt-cs li{grid-template-columns:minmax(0,1fr)}
   .bt-cs li small{grid-column:1}
   .bt-tv-dai .bt-v{min-width:76px}
+}
+@media (max-width:520px){
+  .bt-bang{font-size:13px}
+  .bt-bang th,.bt-bang td{padding:7px 6px}
+  .bt-bang thead th{font-size:12px}
+}
+@media (max-width:460px){
+  .bt-head-act{grid-template-columns:minmax(0,1fr)}
 }

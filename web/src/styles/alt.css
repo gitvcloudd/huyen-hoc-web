@@ -42,6 +42,7 @@
 .alt-btn-sec:hover{background:var(--soft);border-color:var(--gold)}
 
 @media (min-width:768px){
+  .alt-hero-cta .alt-btn-pri:first-child{margin-left:11px}
   .alt-btn-pri{
     overflow:visible;
     padding:0 26px 0 38px;
@@ -116,9 +117,9 @@
 .alt-hd-tag.is-thuong .alt-hd-dot{background:var(--gold);box-shadow:0 0 10px var(--gold)}
 
 .alt-nav-bar{
-  background:rgba(var(--bg-rgb),.82);
-  backdrop-filter:blur(14px) saturate(1.2);
+  background:rgba(var(--bg-rgb),.92);
   -webkit-backdrop-filter:blur(14px) saturate(1.2);
+  backdrop-filter:blur(14px) saturate(1.2);
   border-bottom:1px solid var(--rule);
 }
 .alt-nav-in{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}
@@ -867,9 +868,17 @@
   .alt-fc .go{border-radius:999px 8px 8px 999px}
 }
 .fc-mau{margin:0;text-align:center;font-size:13.5px;line-height:1.55;color:var(--ink2)}
-.fc-mau a{color:var(--son);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.fc-mau a{display:inline-flex;align-items:center;min-height:44px;color:var(--son);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+
+@media (pointer:coarse){
+  .alt-util-r a,.kq-subbar .mon-sw a,.kq-subbar .tl button,.alt-fc .tg.alt-seg button,.dl-l a,.ds-bao button,.mg-canh button{min-height:44px}
+}
 
 /* ---------- Responsive (Tablet & Mobile) ---------- */
+@media (max-width:1160px){
+  .alt-mn,.alt-nav-act .alt-cta{display:none}
+  .alt-menu-b{display:inline-flex}
+}
 @media (max-width:1080px){
   .alt-hero-grid,.alt-mh-grid,.n.alt-nhap{grid-template-columns:minmax(0,1fr)}
   .alt-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -1022,8 +1031,8 @@
   .alt-pp-btns>*{width:100%;min-height:48px}
 
   /* Thanh điều khiển kết quả (.kq-subbar) thẳng mép 100% ở cả 5 tầng */
-  .kq-subbar{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding-top:10px;padding-bottom:8px}
-  .kq-sub-left{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 10px;align-items:center;width:100%}
+  .kq-subbar{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding-top:8px;padding-bottom:6px}
+  .kq-sub-left{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 8px;align-items:center;width:100%}
   .kq-back{border-radius:10px;padding:0 12px}
   .kq-ho-so{justify-self:end;text-align:right;min-width:0}
   .kq-ho-so .dt{font-size:18px;justify-content:flex-end}
@@ -1049,9 +1058,13 @@
   .kq-sub-right .cs-b{width:44px;min-width:44px;padding:0;border-radius:10px;justify-content:center}
 
   .kq-mtabs-wrap{display:block}
-  .mtabs{gap:6px;padding:0 0 10px}
+  .mtabs{gap:6px;padding:0 0 8px}
   .mtabs button{border-radius:10px}
   .mg-canh button{min-height:44px}
+}
+@media (max-width:420px){
+  .alt-cal-wrap{padding:6px 3px;margin-inline:-6px}
+  .alt-cal-dow,.alt-cal-grid{gap:2px}
 }
 
 @media (max-width:640px){
@@ -1059,7 +1072,13 @@
   .tb-nut{left:-28px;top:-28px;width:56px;height:56px}
   .tb-nut-thu{width:27px;height:27px}
   .tb-nut-ten{font-size:9px}
-  .tb-tam{width:44%}
+  .tb-tam{width:46%}
+  .tb-tam-lop{inset:14% 11%;gap:1px}
+  .tb-tam-eb{font-size:9.5px;letter-spacing:.04em;max-width:15ch}
+  .tb-tam-ngay{font-size:clamp(1.75rem,7vw,2.2rem)}
+  .tb-tam-ten{font-size:clamp(1.05rem,4.2vw,1.3rem)}
+  .tb-tam-cc{font-size:12px}
+  .tb-tam-sub{font-size:11px;max-width:18ch}
   .tb-tam-mo{display:none}
 }
 

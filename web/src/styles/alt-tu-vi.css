@@ -377,6 +377,7 @@ button.tv-th-box.tv-sao-btn:hover,button.tv-th-box.tv-sao-btn[aria-expanded="tru
 .tv-th-box small{font-size:13px;color:var(--ink2)}
 
 /* ---------- Popover giải nghĩa sao Tử Vi (#tv-sao-pop) ---------- */
+.tv-sao-bg{display:none}
 .tv-sao-pop{
   position:fixed;z-index:95;width:min(344px,calc(100vw - 24px));
   padding:16px 18px;border:1.5px solid var(--gold);border-radius:16px;
@@ -423,13 +424,19 @@ button.tv-th-box.tv-sao-btn:hover,button.tv-th-box.tv-sao-btn[aria-expanded="tru
 .tv-luan-head em{font-style:italic;color:var(--son)}
 
 .tv-luan-than{margin-top:26px}
-.tv-bai-wrap{max-width:72ch}
+.tv-bai-wrap{width:100%;max-width:none}
 .chips2{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .chips2 .k,.chips2 .c{padding:3px 11px;border:1px solid var(--rule);border-radius:99px;font-size:12.5px;background:var(--bg);color:var(--ink2)}
-.tv-bai-wrap .ttl{margin:0 0 12px;font-family:var(--f-disp);font-size:clamp(1.8rem,2.8vw,2.45rem);font-weight:400;line-height:1.15;color:var(--ink)}
-.tv-bai-wrap .sum{margin:0 0 22px;font-family:var(--f-read);font-size:17px;line-height:1.75;color:var(--ink2)}
-.tv-bai-wrap .blk h3{margin:0 0 14px;font-family:var(--f-disp);font-size:21px;font-weight:400;color:var(--ink)}
-.tv-bai-wrap .blk p{margin:0 0 15px;font-family:var(--f-read);font-size:16.5px;line-height:1.75;color:var(--ink)}
+.tv-bai-wrap .ttl{margin:0 0 12px;font-family:var(--f-disp);font-size:clamp(1.75rem,2.6vw,2.35rem);font-weight:400;line-height:1.2;color:var(--ink)}
+.tv-bai-wrap .sum{margin:0 0 20px;font-family:var(--f-read);font-size:16.5px;line-height:1.78;color:var(--ink2)}
+.tv-bai-wrap .blk{margin-top:24px}
+.tv-bai-wrap .blk.tv-blk-dau{margin-top:14px}
+.tv-bai-wrap .blk h3{margin:0 0 12px;padding-bottom:8px;border-bottom:1px solid var(--rule);font-family:var(--f-disp);font-size:21px;font-weight:400;color:var(--ink)}
+.tv-bai-wrap .blk p{margin:0 0 15px;font-family:var(--f-read);font-size:16.5px;line-height:1.8;color:var(--ink)}
+.tv-bai-wrap .blk p strong{font-weight:700;color:var(--ink)}
+.tv-bai-wrap .blk .one{margin:4px 0 0;padding:4px 0 4px 18px;border-left:3px solid var(--son);font-family:var(--f-read);font-size:17px;line-height:1.72;color:var(--ink)}
+.tv-nhay-cung{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.tv-nhay-cung>span{font-size:13.5px;color:var(--ink2);margin-right:2px}
 .term{border-bottom:1px dotted var(--gold);cursor:help}
 
 .tv-tq-list{display:grid;gap:14px}
@@ -469,10 +476,11 @@ details.fold .in p{margin:0 0 10px}
 .tv-ai-in{padding:0 18px 18px}
 .pb-khay{margin-top:20px;text-align:right}
 
-/* ---------- Responsive (≤ 879px, ≤ 767px, ≤ 600px) ---------- */
+/* ---------- Responsive (≤ 1024px, ≤ 879px, ≤ 767px, ≤ 600px) ---------- */
 @media (max-width:1024px){
   .vc .tv-dai-12{grid-template-columns:repeat(6,minmax(0,1fr))}
   .vc .tv-nien-10{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .tv-tang4{padding:28px 24px}
 }
 
 @media (max-width:879px){
@@ -500,6 +508,8 @@ details.fold .in p{margin:0 0 10px}
   .c-head .ma{grid-row:1;grid-column:2;font-size:7.8px;margin-left:0}
   .c-head .mcc{grid-row:2;grid-column:1 / -1;font-size:7.8px}
   .an-menh,.an-than{width:12px;height:12px;font-size:8px}
+  .vcd{font-size:9px;line-height:1.2}
+  .vcd span{font-size:8px}
   .o-sao{grid-template-columns:minmax(0,1fr)!important;row-gap:1px;gap:1px 0}
   .o-sao .s{grid-column:1 / -1!important;grid-row:auto!important;white-space:normal;overflow:visible;line-height:1.24}
   .o-sao .s.phai{text-align:left}
@@ -538,9 +548,10 @@ details.fold .in p{margin:0 0 10px}
   .lay button{padding:6px 6px;font-size:12.5px;border-radius:10px;width:100%}
   .tv-ls-act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:100%}
   .tv-ls-act .tv-pill-btn{border-radius:10px;width:100%}
+  .tv-sao-bg{display:block;position:fixed;inset:0;z-index:94;background:rgba(14,12,10,.38)}
   .tv-sao-pop{left:12px;right:12px;bottom:12px;top:auto!important;width:auto;max-height:72vh;overflow:auto}
-  .tv-tang4{padding:22px 14px}
-  .tv-ai-in{padding:0 10px 12px}
+  .tv-tang4{padding:20px 14px}
+  .tv-ai-in{padding:0 8px 10px}
 }
 
 @media (max-width:600px){

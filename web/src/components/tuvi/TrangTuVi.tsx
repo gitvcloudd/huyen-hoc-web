@@ -162,7 +162,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
     }
     nutSaoRef.current = el;
     const r = el.getBoundingClientRect();
-    setSaoXem({ ...info, rect: { top: r.top, left: r.left, bottom: r.bottom, right: r.right } });
+    setSaoXem({ ...info, rect: { top: r.top, left: r.left, bottom: r.bottom, right: r.right }, el });
   }, [saoXem]);
 
   useEffect(() => {

@@ -11,6 +11,7 @@ export type ThongTinSaoMo = {
   hoa?: Hoa;
   cung?: string;
   rect: { top: number; left: number; bottom: number; right: number };
+  el?: HTMLElement | null;
 };
 
 const HANH_SLUG: Record<string, string> = {
@@ -124,21 +125,30 @@ export default function PopoverSao({
         setPos(null);
         return;
       }
+      const r = info.el && info.el.isConnected ? info.el.getBoundingClientRect() : info.rect;
+      if (info.el && info.el.isConnected && (r.bottom < 72 || r.top > window.innerHeight - 24)) {
+        onDong();
+        return;
+      }
       const w = Math.min(344, window.innerWidth - 24);
       const h = popRef.current?.offsetHeight || 240;
-      const center = (info.rect.left + info.rect.right) / 2;
+      const center = (r.left + r.right) / 2;
       const left = Math.max(12, Math.min(window.innerWidth - w - 12, Math.round(center - w / 2)));
-      const conDuoi = window.innerHeight - info.rect.bottom - 12;
+      const conDuoi = window.innerHeight - r.bottom - 12;
       const top =
         conDuoi >= h + 8
-          ? Math.round(info.rect.bottom + 8)
-          : Math.max(12, Math.round(info.rect.top - h - 8));
+          ? Math.round(r.bottom + 8)
+          : Math.max(12, Math.round(r.top - h - 8));
       setPos({ top, left });
     };
     tinhViTri();
     window.addEventListener("resize", tinhViTri);
-    return () => window.removeEventListener("resize", tinhViTri);
-  }, [info]);
+    window.addEventListener("scroll", tinhViTri, { passive: true, capture: true });
+    return () => {
+      window.removeEventListener("resize", tinhViTri);
+      window.removeEventListener("scroll", tinhViTri, true);
+    };
+  }, [info, onDong]);
 
   useEffect(() => {
     if (!info) return;
@@ -160,15 +170,17 @@ export default function PopoverSao({
   const isHam = info.br === "Hãm";
 
   return createPortal(
-    <div
-      id="tv-sao-pop"
-      ref={popRef}
-      className="tv-sao-pop khung-kep"
-      role="dialog"
-      aria-modal="false"
-      aria-label={`Giải nghĩa sao ${info.ten}`}
-      style={pos ? { top: `${pos.top}px`, left: `${pos.left}px` } : undefined}
-    >
+    <>
+      <div className="tv-sao-bg" aria-hidden="true" onClick={onDong} />
+      <div
+        id="tv-sao-pop"
+        ref={popRef}
+        className="tv-sao-pop khung-kep"
+        role="dialog"
+        aria-modal="false"
+        aria-label={`Giải nghĩa sao ${info.ten}`}
+        style={pos ? { top: `${pos.top}px`, left: `${pos.left}px` } : undefined}
+      >
       <div className="tv-sao-head">
         <div>
           <span className="tv-sao-nhom">{dt.laLuu ? "Sao lưu · " : ""}{dt.nhom}</span>
@@ -230,7 +242,8 @@ export default function PopoverSao({
           <span>{HOA_Y[info.hoa]}</span>
         </div>
       ) : null}
-    </div>,
+      </div>
+    </>,
     document.body,
   );
 }

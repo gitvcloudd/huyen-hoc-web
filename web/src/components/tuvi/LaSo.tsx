@@ -204,6 +204,7 @@ export function Cell({
               hoa: (saoEl.dataset.hoa as Hoa) || undefined,
               cung: p.name,
               rect: { top: r.top, left: r.left, bottom: r.bottom, right: r.right },
+              el: saoEl,
             });
           } else {
             onChonSao?.(null);
@@ -216,6 +217,7 @@ export function Cell({
             hoa: (saoEl.dataset.hoa as Hoa) || undefined,
             cung: p.name,
             rect: { top: r.top, left: r.left, bottom: r.bottom, right: r.right },
+            el: saoEl,
           });
         } else {
           onChonSao?.(null);

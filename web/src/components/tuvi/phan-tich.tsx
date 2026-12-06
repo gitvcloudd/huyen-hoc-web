@@ -96,6 +96,65 @@ function CanCuMucView({
   );
 }
 
+function DoanDamDau({ text }: { text: string }) {
+  const t = text.trim();
+  if (!t) return null;
+  const m = t.match(/^(.+?[.!?])(?:\s+([\s\S]+))?$/);
+  if (!m) return <p><strong>{term(t)}</strong></p>;
+  return (
+    <p>
+      <strong>{term(m[1])}</strong>
+      {m[2] ? <> {term(m[2])}</> : null}
+    </p>
+  );
+}
+
+const BAT_DAU_LIEN_TU_RX = /^(?:Bên cạnh đó|Ngoài ra|Thêm vào đó|Cùng với đó|Tuy vậy|Tuy nhiên|Có điều|Dù vậy|Mặt khác|Nhờ vậy|Vì thế|Nhờ đó|Song)\b/i;
+
+function noiCauMuot(ds: string[], lienTuMacDinh = ""): string {
+  const sach = ds.map((s) => s.trim()).filter(Boolean);
+  if (sach.length === 0) return "";
+  let kq = sach[0];
+  for (let i = 1; i < sach.length; i++) {
+    const tiep = sach[i];
+    if (i === 1 && lienTuMacDinh && !BAT_DAU_LIEN_TU_RX.test(tiep)) {
+      const haChu = tiep.length > 1 && tiep[1] === tiep[1].toLowerCase()
+        ? tiep.charAt(0).toLowerCase() + tiep.slice(1)
+        : tiep;
+      kq += ` ${lienTuMacDinh} ${haChu}`;
+    } else {
+      kq += ` ${tiep}`;
+    }
+  }
+  return kq;
+}
+
+function gomDoanCung(cacMuc: MucLuan[]): string[] {
+  if (!cacMuc.length) return [];
+  const loiChinh = cacMuc[0].text.trim();
+  const phu = cacMuc.slice(1);
+  if (!phu.length) return [loiChinh];
+
+  const thuan = phu.filter((x) => x.cuc === "tot" || x.cuc === "trung").map((x) => x.text.trim());
+  const luuY = phu.filter((x) => x.cuc !== "tot" && x.cuc !== "trung").map((x) => x.text.trim());
+
+  if (!luuY.length) {
+    if (thuan.length >= 3) {
+      const d1 = noiCauMuot([loiChinh, thuan[0]]);
+      const d2 = noiCauMuot(thuan.slice(1));
+      return d2.length >= 165 ? [d1, d2] : [noiCauMuot([d1, d2])];
+    }
+    return [noiCauMuot([loiChinh, ...thuan])];
+  }
+
+  const doan1 = noiCauMuot([loiChinh, ...thuan]);
+  const doan2 = noiCauMuot(luuY);
+  if (doan2.length < 165) {
+    return [noiCauMuot([doan1, doan2], "Tuy vậy,")];
+  }
+  return [doan1, doan2];
+}
+
 export function BaiLuan({
   m,
   tab,
@@ -167,8 +226,28 @@ export function BaiLuan({
   }, []);
 
   const dh = m.decades[Math.max(0, m.curDecade)];
-  const tomTatTongQuan = `Mệnh an ở ${m.palaces[m.life].chi}${p.major.length ? ` có ${va(p.major.map((s) => s.name))}` : ", vô chính diệu"}; Thân cư ${m.palaces[m.body].name}. ${m.amDuong}, ${m.cuc}, ${m.menhCuc ? m.menhCuc.charAt(0).toLowerCase() + m.menhCuc.slice(1) : ""}, ${m.thuanLy.toLowerCase()}. Đang ở đại hạn ${dh.fromAge}–${dh.toAge} tuổi.`;
-  const tomTatCung = chuong?.cau_mo || `Cung ${p.name} nói về ${CUNG[p.name]}.`;
+  const chMenh = baiNen?.chuong.find((c) => c.cung === "Mệnh") || null;
+  const chPhuc = baiNen?.chuong.find((c) => c.cung === "Phúc Đức") || null;
+  const tomTatTongQuan = `Mệnh an ở ${m.palaces[m.life].chi}${p.major.length ? ` có ${va(p.major.map((s) => s.name))}` : ", thuộc thế vô chính diệu"}, Thân cư ${m.palaces[m.body].name} (${m.amDuong}, ${m.cuc}, ${m.menhCuc ? m.menhCuc.charAt(0).toLowerCase() + m.menhCuc.slice(1) : ""}, ${m.thuanLy.toLowerCase()}). Hiện bạn đang ở đại hạn ${dh.fromAge}–${dh.toAge} tuổi tại cung ${dh.palace}.`;
+  const doanTong1 = chMenh?.cac_muc[0]?.text ? `${chMenh.cac_muc[0].text.trim()} ${tomTatTongQuan}` : tomTatTongQuan;
+  const dsMucTq = (chuong?.cac_muc || []).filter((x) => x.cung_dich !== "Mệnh").map((x) => x.text.trim());
+  const doanTong2 = dsMucTq.length > 0 ? noiCauMuot(dsMucTq) : (chPhuc?.cac_muc[0]?.text || "");
+  const cauMotCauTong = chMenh?.cau_mo
+    ? `${chMenh.cau_mo} Trọng tâm giai đoạn ${dh.fromAge}–${dh.toAge} tuổi hướng nhiều về chuyện ${CUNG[dh.palace] || dh.palace.toLowerCase()}.`
+    : tomTatTongQuan;
+
+  const doanCung = !tong && chuong ? gomDoanCung(chuong.cac_muc) : [];
+  const tenSaoCung = p.major.length
+    ? va(p.major.map((s) => `${s.name}${s.br ? ` (${s.br.toLowerCase()})` : ""}`))
+    : g.muon.length
+      ? `thế vô chính diệu mượn sức của ${va(g.muon.map((s) => s.name))} từ cung đối diện`
+      : "thế vô chính diệu";
+  const canBangHoi = g.cat.length > g.sat.length
+    ? `hội được nhiều cát tinh nâng đỡ (${g.cat.length} sao thuận / ${g.sat.length} sao thử thách) nên càng chủ động càng dễ mở đường thuận lợi`
+    : g.sat.length > g.cat.length
+      ? `đi kèm ${g.sat.length} sao thử thách đối trọng với ${g.cat.length} sao trợ lực, đòi hỏi sự kiên nhẫn và chuẩn bị kỹ trước mỗi quyết định lớn`
+      : `lực sao thuận và sao thử thách cân bằng nhau (${g.cat.length} cát / ${g.sat.length} sát), kết quả tùy thuộc lớn vào cách bạn làm từng bước vững vàng`;
+  const cauCotLoiCung = `Tại cung ${p.name} (${p.cc}), tổ hợp ${tenSaoCung} ${canBangHoi}.`;
 
   const allCanCuSet = new Set<number>();
   if (chuong) {
@@ -177,7 +256,9 @@ export function BaiLuan({
     }
   }
   const allCanCuCount = allCanCuSet.size;
-  const daCoMenhTrongTq = tong && !!chuong?.cac_muc.some((muc) => muc.cung_dich === "Mệnh");
+  const cacCungNhay = tong && chuong
+    ? [...new Set(["Mệnh", ...chuong.cac_muc.map((x) => x.cung_dich || "Mệnh")])]
+    : [];
 
   return (
     <div className="tv-bai-wrap">
@@ -187,14 +268,14 @@ export function BaiLuan({
           {p.major.length ? "" : " (mượn)"}
         </span>
         <span className="c">{C.baiNenNhan}</span>
-        {g.patterns.slice(0, 1).map((x) => <span key={x.name} className="c">{x.name}</span>)}
+        {g.patterns.slice(0, 2).map((x) => <span key={x.name} className="c">{x.name}</span>)}
       </div>
 
       <h1 className="ttl">{tong ? C.tongQuanTieuDe : `${nhanTab} · Cung ${p.name}`}</h1>
-      <p className="sum">{term(tong ? tomTatTongQuan : tomTatCung)}</p>
+      {!tong ? <p className="sum">Cung {p.name} nói về {CUNG[p.name]}.</p> : null}
 
-      <section className="blk">
-        <h3>{tong ? C.diemNoiBat : `Luận cung ${p.name}`}</h3>
+      <section className="blk tv-blk-dau">
+        {tong ? <h3>{C.diemNoiBat}</h3> : null}
         {!chuong ? (
           trangThaiLuan === "loi" ? (
             <div className="tv-luan-loi">
@@ -205,33 +286,31 @@ export function BaiLuan({
             <p>{C.dangTaiLuan}</p>
           )
         ) : tong ? (
-          <div className="tv-tq-list">
-            {chuong.cac_muc.map((muc, idx) => {
-              const cungDich = muc.cung_dich || "Mệnh";
-              return (
-                <article key={muc.y_luan_id || idx} className="tv-tq-item">
-                  <div className="tv-tq-head">
-                    <span className="tv-do-chac">{muc.nhan_do_chac}</span>
-                    {!moHet && onChonTab ? (
-                      <button type="button" className="tv-tq-go" onClick={() => onChonTab(tabDichChoCung(cungDich))}>
-                        {C.docCung(cungDich)}
-                      </button>
-                    ) : null}
-                  </div>
-                  <p>{muc.text}</p>
-                </article>
-              );
-            })}
-            {!moHet && onChonTab && !daCoMenhTrongTq ? (
-              <div className="tv-tq-more">
-                <button type="button" className="tv-tq-go" onClick={() => onChonTab("tc")}>{C.docMenh}</button>
+          <>
+            <DoanDamDau text={doanTong1} />
+            {doanTong2 ? <DoanDamDau text={doanTong2} /> : null}
+            {!moHet && onChonTab && cacCungNhay.length > 0 ? (
+              <div className="tv-nhay-cung">
+                <span>Xem chi tiết từng cung:</span>
+                {cacCungNhay.map((cungDich) => (
+                  <button key={cungDich} type="button" className="tv-tq-go" onClick={() => onChonTab(tabDichChoCung(cungDich))}>
+                    {cungDich === "Mệnh" ? C.docMenh : C.docCung(cungDich)}
+                  </button>
+                ))}
               </div>
             ) : null}
-          </div>
+          </>
         ) : (
-          chuong.cac_muc.map((muc, k) => <p key={muc.y_luan_id || k}>{muc.text}</p>)
+          doanCung.map((d, k) => <DoanDamDau key={k} text={d} />)
         )}
       </section>
+
+      {chuong ? (
+        <section className="blk">
+          <h3>{tong ? "Tóm tắt một câu" : "Điểm cốt lõi"}</h3>
+          <p className="one">{term(tong ? cauMotCauTong : cauCotLoiCung)}</p>
+        </section>
+      ) : null}
 
       <div className="tv-folds">
         <details className="fold" open={sel != null || moHet}>
