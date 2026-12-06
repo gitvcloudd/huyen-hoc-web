@@ -189,34 +189,23 @@ await p.waitForTimeout(200);
 const tvTabKeys = await p.evaluate(() =>
   [...document.querySelectorAll('[role="tab"][data-tab]')].map((b) => b.getAttribute("data-tab") || "")
 );
-const tvTabs = {};
-for (const k of tvTabKeys) {
-  await p.locator(`[role="tab"][data-tab="${k}"]`).click();
-  await p.waitForTimeout(50);
-  // Mở tạm "Căn cứ sách" để tải sẵn toàn bộ trích dẫn sách cổ vào DOM rồi đóng lại
-  const daMo = await p.evaluate(() => {
-    const folds = [...document.querySelectorAll(".tv-luan-than details.fold")];
-    const cc = folds.find((d) => (d.querySelector("summary")?.textContent || "").includes("Căn cứ sách"));
-    if (cc && !cc.open) {
-      cc.querySelector("summary")?.click();
-      return true;
-    }
-    return false;
-  });
-  if (daMo) {
-    await p.waitForFunction(() => {
-      const el = document.querySelector(".tv-luan-than");
-      return el && !el.innerText.includes("Đang tải căn cứ");
-    }, null, { timeout: 5000 }).catch(() => {});
-    await p.waitForTimeout(40);
-    await p.evaluate(() => {
-      const folds = [...document.querySelectorAll(".tv-luan-than details.fold")];
-      const cc = folds.find((d) => (d.querySelector("summary")?.textContent || "").includes("Căn cứ sách"));
-      if (cc && cc.open) cc.open = false;
-    });
-  }
-  tvTabs[k] = lamSachHtml(await p.evaluate(() => document.querySelector(".tv-luan-than")?.innerHTML || ""));
+// Mở tạm các mục "Căn cứ sách" trong chế độ liền mạch để nạp sẵn trích dẫn sách cổ vào DOM rồi đóng lại
+const canCuSummaries = await p.locator(".tv-luan-than details.fold > summary", { hasText: "Căn cứ sách" }).elementHandles();
+for (const sm of canCuSummaries) {
+  const dangMo = await sm.evaluate((el) => Boolean(el.closest("details")?.open));
+  if (!dangMo) await sm.click();
 }
+await p.waitForFunction(() => {
+  const el = document.querySelector(".tv-luan-than");
+  return el && !el.innerText.includes("Đang tải căn cứ");
+}, null, { timeout: 8000 }).catch(() => {});
+await p.waitForTimeout(60);
+await p.evaluate(() => {
+  document.querySelectorAll(".tv-luan-than details.fold").forEach((d) => {
+    if ((d.querySelector("summary")?.textContent || "").includes("Căn cứ sách")) d.open = false;
+  });
+});
+const tvTabs = {};
 await p.locator('[role="tab"][data-tab="tong"]').click();
 await p.waitForTimeout(50);
 
@@ -281,11 +270,7 @@ const tvZoomHtml = lamSachHtml(await p.evaluate(() => document.getElementById("z
 await p.keyboard.press("Escape");
 await p.waitForTimeout(60);
 
-// Gắn sẵn nội dung tab Tổng quan (đã nạp Căn cứ sách) vào màn Tử Vi gốc
-await p.evaluate((tongHtml) => {
-  const el = document.querySelector(".tv-luan-than");
-  if (el && tongHtml) el.innerHTML = tongHtml;
-}, tvTabs.tong || "");
+// Màn Tử Vi giữ sẵn đủ 13 chương liền mạch
 const htmlTuVi = await layHtmlManHinh(p);
 console.log(`  ✓ Đã chụp Tử Vi (${tvTabKeys.length} chương, ${Object.keys(tvStars).length} khóa sao, 12 cung)`);
 
@@ -333,14 +318,10 @@ for (const ng of dsNguonBt) {
   }
   for (const che of ["doc", "cancu"]) {
     await p.locator(`[data-che="${che}"]`).click();
-    await p.waitForTimeout(50);
-    for (const k of btTabKeys) {
-      await p.locator(`[role="tab"][data-chuong="${k}"]`).click();
-      await p.waitForTimeout(35);
-      btTabs[`${ng}:${che}:${k}`] = lamSachHtml(
-        await p.evaluate(() => document.getElementById("bt-panel")?.innerHTML || "")
-      );
-    }
+    await p.waitForTimeout(60);
+    btTabs[`${ng}:${che}`] = lamSachHtml(
+      await p.evaluate(() => document.getElementById("bt-panel")?.innerHTML || "")
+    );
   }
 }
 if (coNguonBt) await p.locator('[data-nguon="sau"]').click();
@@ -348,7 +329,7 @@ await p.locator('[data-che="doc"]').click();
 await p.locator('[role="tab"][data-chuong="tong"]').click();
 await p.waitForTimeout(60);
 const htmlBatTu = await layHtmlManHinh(p);
-console.log(`  ✓ Đã chụp Bát Tự (${btTabKeys.length} chương × ${dsNguonBt.length} nguồn × 2 chế độ)`);
+console.log(`  ✓ Đã chụp Bát Tự (${btTabKeys.length} chương liền mạch × ${dsNguonBt.length} nguồn × 2 chế độ)`);
 
 // 5. Lịch vạn niên (3 chế độ: Lịch ngày, Lịch tháng, Đổi ngày)
 await p.goto(BASE + "/lich-van-nien", { waitUntil: "networkidle" });
@@ -743,12 +724,12 @@ const clientJs = `
   // --- Tương tác Tử Vi ---
   function chonTabTuVi(k) {
     var scr = document.getElementById("scr-tu-vi");
-    if (!scr || !DATA.tvTabs[k]) return;
+    if (!scr) return;
     scr.querySelectorAll('[role="tab"][data-tab]').forEach(function (b) {
       b.setAttribute("aria-selected", b.getAttribute("data-tab") === k ? "true" : "false");
     });
-    var than = scr.querySelector(".tv-luan-than");
-    if (than) than.innerHTML = DATA.tvTabs[k];
+    var sec = scr.querySelector("#tv-sec-" + k);
+    if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   function chonCungTuVi(idx) {
@@ -831,7 +812,7 @@ const clientJs = `
   }
 
   // --- Tương tác Bát Tự ---
-  function capNhatBatTuPanel() {
+  function capNhatBatTuPanel(cuonChuong) {
     var scr = document.getElementById("scr-bat-tu");
     if (!scr) return;
     scr.querySelectorAll("[data-nguon]").forEach(function (b) {
@@ -844,8 +825,15 @@ const clientJs = `
       b.setAttribute("aria-selected", b.getAttribute("data-chuong") === btChuong ? "true" : "false");
     });
     var panel = scr.querySelector("#bt-panel");
-    var html = DATA.btTabs[btNguon + ":" + btChe + ":" + btChuong] || DATA.btTabs["sau:" + btChe + ":" + btChuong];
-    if (panel && html) panel.innerHTML = html;
+    var html = DATA.btTabs[btNguon + ":" + btChe] || DATA.btTabs["sau:" + btChe];
+    if (panel && html && (!cuonChuong || panel.getAttribute("data-key") !== btNguon + ":" + btChe)) {
+      panel.innerHTML = html;
+      panel.setAttribute("data-key", btNguon + ":" + btChe);
+    }
+    if (cuonChuong) {
+      var sec = scr.querySelector("#bt-sec-" + btChuong);
+      if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   }
 
   function toSangBanBatTu(dsO, maQh) {
@@ -1096,7 +1084,7 @@ const clientJs = `
       var chBtn = t.closest('#scr-bat-tu [role="tab"][data-chuong]');
       if (chBtn) {
         btChuong = chBtn.getAttribute("data-chuong") || "tong";
-        capNhatBatTuPanel();
+        capNhatBatTuPanel(true);
         return;
       }
       var veLasoBt = t.closest("#scr-bat-tu .tv-ve-laso");

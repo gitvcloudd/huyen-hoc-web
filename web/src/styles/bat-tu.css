@@ -217,7 +217,7 @@
 .bt-c-h{padding:0 6px;border-radius:5px;background:var(--hn);color:var(--hd)}
 
 /* ---------- Tầng 4: Thước vận trục móc hình thoi 45° ---------- */
-.bt-thuoc{display:grid;gap:14px}
+.bt-thuoc{container:thuoc/inline-size;display:grid;gap:14px}
 .bt-tv{min-width:0;padding:18px 20px 14px;background:var(--card);border:1px solid var(--rule);border-radius:18px;box-shadow:0 6px 20px -12px var(--shadow)}
 .bt-tv-h{margin:0 0 12px;font-size:13px;color:var(--ink2)}
 .bt-tv-h b{margin-right:8px;font-family:var(--f-disp);font-size:19px;font-weight:400;color:var(--ink)}
@@ -253,8 +253,8 @@
 .bt-t5{grid-row:2;margin:4px 0 0;padding:4px 8px;border:1px solid var(--line);border-radius:999px;background:var(--soft);font-size:12px;color:var(--ink);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bt-tv-ng .bt-tv-r{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:visible;padding-top:4px}
 .bt-tv-ng .bt-v{min-width:0}
-@container khay (min-width:720px){ .bt-tv-dai .bt-tv-r{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));overflow:visible} .bt-tv-dai .bt-v{min-width:0;padding-inline:4px} }
-@container khay (max-width:560px){ .bt-tv-ng .bt-tv-r{grid-template-columns:repeat(4,minmax(0,1fr))} .bt-tv-nien .bt-tv-r{grid-template-columns:repeat(5,minmax(0,1fr))} }
+@container thuoc (min-width:720px){ .bt-tv-dai .bt-tv-r{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));overflow:visible} .bt-tv-dai .bt-v{min-width:0;padding-inline:4px} }
+@container thuoc (max-width:560px){ .bt-tv-ng .bt-tv-r{grid-template-columns:repeat(4,minmax(0,1fr))} .bt-tv-nien .bt-tv-r{grid-template-columns:repeat(5,minmax(0,1fr))} }
 .bt-cb{margin:6px 2px 0;font-size:13px;line-height:1.5;color:var(--ink2)}
 
 /* ---------- Tầng 5: Khung luận thư tịch ---------- */
@@ -520,8 +520,10 @@
   .bt-bang th,.bt-bang td{padding:7px 6px}
   .bt-bang thead th{font-size:12px}
   .bt-o.bt-o-so{min-height:50px;padding:6px 6px}
-  .bt-o-han{position:absolute;right:4px;bottom:2px;font-size:18px;opacity:.14}
+  .bt-o-sub{font-size:9.5px;letter-spacing:-.01em}
+  .bt-o-han{position:absolute;right:4px;top:4px;font-size:16px;opacity:.18}
   .bt-o-thu{width:16px;height:16px}
+  .bt-chip span{padding:2px 5px;font-size:9.2px;line-height:1.22;white-space:normal;text-align:center}
 }
 @media (max-width:460px){
   .bt-head-act{grid-template-columns:minmax(0,1fr)}

@@ -57,6 +57,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
     return { tang: tg, d: soTrongKhoang(q.get("dh"), 0, m.decades.length - 1) ?? g.d, y: soTrongKhoang(q.get("ln"), 1900, 2200) ?? g.y, mo: soTrongKhoang(q.get("lt"), 1, 12) ?? 1 };
   });
   const [tab, setTab] = useState(() => { const c = docHash().get("c"); return c && TABS.some((x) => x[0] === c) ? c : "tong"; });
+  const [kieuDoc, setKieuDoc] = useState<"lien" | "mot">("lien");
   const [an, setAn] = useState<Set<string>>(new Set());
   const [mtab, setMtab] = useState<MTab>(() => (typeof location !== "undefined" && docHash().get("c") ? "luan" : "laso"));
   const [zoom, setZoom] = useState(false);
@@ -133,6 +134,16 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
     el.scrollIntoView({ behavior: reduce() ? "auto" : "smooth", block: "start" });
   }, []);
 
+  const chonTabVaCuon = useCallback((t: string) => {
+    setTab(t);
+    setMtab("luan");
+    if (kieuDoc === "lien") {
+      requestAnimationFrame(() => requestAnimationFrame(() => cuonSmooth(document.getElementById(`tv-sec-${t}`))));
+    } else {
+      cuonSmooth(rc.current);
+    }
+  }, [kieuDoc, cuonSmooth]);
+
   const select = useCallback((i: number | null, tuZoom = false) => {
     setSel(i);
     if (i == null) setSaoXem(null);
@@ -193,17 +204,15 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
       if (e.key !== "Escape" || (e.target as Element).closest("input,textarea,select,.thm-m")) return;
       if (taiMo) { e.preventDefault(); setTaiMo(false); taiB.current?.focus(); return; }
       if (zoom) { e.preventDefault(); setZoom(false); return; }
-      if (saoXem && (document.activeElement?.closest("#tv-sao-pop") || (nutSaoRef.current && document.activeElement === nutSaoRef.current))) {
+      if (saoXem) {
         e.preventDefault();
         setSaoXem(null);
         nutSaoRef.current?.focus();
         nutSaoRef.current = null;
         return;
       }
-      if (saoXem || sel != null) {
-        if (saoXem) setSaoXem(null);
-        nutSaoRef.current = null;
-        if (sel != null) select(null);
+      if (sel != null) {
+        select(null);
       }
     };
     document.addEventListener("keydown", f);
@@ -480,10 +489,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               <button
                 type="button"
                 className="alt-btn-pri"
-                onClick={() => {
-                  setTab(tabOf(cungXem.name));
-                  cuonSmooth(rc.current);
-                }}
+                onClick={() => chonTabVaCuon(tabOf(cungXem.name))}
               >
                 Đọc bài luận cung này ↓
               </button>
@@ -592,21 +598,37 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               <span className="alt-eyebrow">LUẬN GIẢI NGUYÊN CỤC · 13 CHƯƠNG</span>
               <h2 className="tv-luan-head">Bài luận theo sách <em>Nam phái</em></h2>
             </div>
-            <button type="button" className="tv-ve-laso" onClick={() => cuonSmooth(lcol.current)}>
-              ↑ Về lá số
-            </button>
-          </div>
-
-          <div className="tabs tabs-2h tabs-tv" role="tablist" aria-label={C.chuDe}>
-            {TABS.map(([k, t, cung]) => (
-              <button key={k} type="button" role="tab" data-tab={k} data-sub={cung} aria-selected={tab === k} title={C.cung(cung)} onClick={() => setTab(k)}>
-                {t}
+            <div className="tv-luan-top-r">
+              <div className="tv-kieu" role="group" aria-label="Kiểu hiển thị bài luận">
+                <button type="button" data-kieu="lien" aria-pressed={kieuDoc === "lien"} onClick={() => setKieuDoc("lien")}>Đọc liền mạch</button>
+                <button type="button" data-kieu="mot" aria-pressed={kieuDoc === "mot"} onClick={() => setKieuDoc("mot")}>Từng cung</button>
+              </div>
+              <button type="button" className="tv-ve-laso" onClick={() => cuonSmooth(lcol.current)}>
+                ↑ Về lá số
               </button>
-            ))}
+            </div>
           </div>
 
-          <div className="tv-luan-than">
-            <BaiLuan m={m} tab={tab} sel={sel} hep={hep} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onChonTab={(t) => setTab(t)} />
+          <div className={`tv-sach-grid${kieuDoc === "lien" ? " co-lien" : ""}`}>
+            <div className="tabs tabs-2h tabs-tv" role="tablist" aria-label={C.chuDe}>
+              {TABS.map(([k, t, cung]) => (
+                <button key={k} type="button" role="tab" data-tab={k} data-sub={cung} aria-selected={tab === k} title={C.cung(cung)} onClick={() => chonTabVaCuon(k)}>
+                  {t}
+                </button>
+              ))}
+            </div>
+
+            <div className="tv-luan-than">
+              {kieuDoc === "lien" ? (
+                TABS.map(([k]) => (
+                  <section key={k} id={`tv-sec-${k}`} className="tv-ch-sec" data-sec={k}>
+                    <BaiLuan m={m} tab={k} sel={sel} hep={hep} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onChonTab={chonTabVaCuon} />
+                  </section>
+                ))
+              ) : (
+                <BaiLuan m={m} tab={tab} sel={sel} hep={hep} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onChonTab={chonTabVaCuon} />
+              )}
+            </div>
           </div>
 
           {/* Ngăn Hỏi AI gọn riêng ở cuối phần luận (bỏ khung pill Ouranic ở đầu trang) */}

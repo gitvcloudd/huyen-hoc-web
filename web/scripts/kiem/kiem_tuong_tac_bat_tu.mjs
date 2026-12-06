@@ -22,8 +22,13 @@ console.log("== Máy tính 1440");
     an: document.querySelector(".bt-nc-han")?.textContent?.trim(),
     bars: document.querySelectorAll(".bt-luc-row").length,
     thoi: document.querySelectorAll(".bt-dv-thoi").length,
+    ncTop: document.querySelector(".bt-nc-card")?.getBoundingClientRect().top ?? 0,
+    banTop: document.getElementById("ban")?.getBoundingClientRect().top ?? 0,
+    ducKet: document.querySelectorAll(".bt-duc-ket").length,
+    lapTru: document.querySelectorAll(".bt-lap-tru").length,
   }));
-  ok(Boolean(v2.an) && v2.bars === 5 && v2.thoi >= 6, "Bát Tự Vòng 2: có Ấn Nhật chủ, 5 thanh lực, móc thoi Đại vận", JSON.stringify(v2));
+  ok(Boolean(v2.an) && v2.bars === 5 && v2.thoi >= 6 && v2.ncTop < v2.banTop && v2.ducKet === 1 && v2.lapTru === 1,
+    "Bát Tự 4 tầng mới: Tầng 1 Nhật chủ trên #ban, 5 thanh lực, móc thoi Đại vận ở Chương 10, Đúc kết & Lập 4 trụ", JSON.stringify(v2));
 
   await p.locator('.bt-o[data-o="thang-can"]').click(); await cho(p);
   let s = await tt(p);
@@ -57,18 +62,18 @@ console.log("== Máy tính 1440");
   await p.locator("#tl button", { hasText: "Bản mệnh" }).click(); await cho(p);
   ok(await p.locator('.bt-v[aria-pressed="true"]').count() === 0, "Bản mệnh gỡ chọn vận trên thước");
 
-  // Đọc bài vs Xem căn cứ & lề sticky ở 1440px (cuộn dọc 1240px rộng rãi!)
+  // Đọc bài vs Xem căn cứ & lề sticky ở 1440px (sách luận liền mạch + mục lục sticky!)
   await p.locator('[data-chuong="c1"]').click(); await cho(p);
-  ok(await p.locator(".bt-le, .bt-k").count() === 0, "Đọc bài: không chen ô căn cứ vào chương");
-  const docBai = await p.locator(".bt-vb p").first().innerText();
+  ok(await p.locator("#bt-sec-c1 .bt-le, #bt-sec-c1 .bt-k").count() === 0, "Đọc bài: không chen ô căn cứ vào chương");
+  const docBai = await p.locator("#bt-sec-c1 .bt-vb p").first().innerText();
   await p.locator('[data-che="cancu"]').click(); await cho(p);
-  ok(await p.locator(".bt-vb p").first().innerText() === docBai, "Xem căn cứ giữ nguyên văn đoạn đầu chương");
-  ok(await p.locator(".bt-le .bt-k").count() === 6, "Xem căn cứ: ô căn cứ liệt kê sáu kết luận K1.x");
+  ok(await p.locator("#bt-sec-c1 .bt-vb p").first().innerText() === docBai, "Xem căn cứ giữ nguyên văn đoạn đầu chương");
+  ok(await p.locator("#bt-sec-c1 .bt-le .bt-k").count() === 6, "Xem căn cứ: ô căn cứ liệt kê sáu kết luận K1.x");
 
-  const le = await p.evaluate(() => { const v = document.querySelector(".bt-ch .bt-vb").getBoundingClientRect(), l = document.querySelector(".bt-le").getBoundingClientRect(); return { pos: getComputedStyle(document.querySelector(".bt-le")).position, ben: l.left > v.right }; });
+  const le = await p.evaluate(() => { const v = document.querySelector("#bt-sec-c1 .bt-ch .bt-vb").getBoundingClientRect(), l = document.querySelector("#bt-sec-c1 .bt-le").getBoundingClientRect(); return { pos: getComputedStyle(document.querySelector("#bt-sec-c1 .bt-le")).position, ben: l.left > v.right }; });
   ok(le.pos === "sticky" && le.ben, "1440px: ô căn cứ nằm sticky ở lề phải cạnh thân bài", JSON.stringify(le));
 
-  const chip = p.locator(".bt-le .bt-chip-c", { hasText: "C3" }).first();
+  const chip = p.locator("#bt-sec-c1 .bt-le .bt-chip-c", { hasText: "C3" }).first();
   await chip.hover(); await cho(p); s = await tt(p);
   ok(s.sang.length > 0 && await p.locator("#ban.is-sang").count() === 1, "rê chip C3: chữ căn cứ sáng", s.sang);
   await p.mouse.move(5, 300); await cho(p); s = await tt(p); ok(s.sang === "", "rời chip: hết sáng");
@@ -76,8 +81,8 @@ console.log("== Máy tính 1440");
   await p.keyboard.press("Escape"); await cho(p); s = await tt(p); ok(s.sang === "", "Esc gỡ sáng");
 
   await p.locator('[data-chuong="tong"]').click(); await cho(p);
-  ok(await p.locator(".bt-bomay").count() === 1 && await p.locator(".bt-soi-k").count() === 4, "Tổng quan căn cứ: có Bộ máy lá số và 4 sợi chỉ");
-  await p.locator(".bt-soi-i").nth(3).hover(); await cho(p); s = await tt(p);
+  ok(await p.locator("#bt-sec-tong .bt-bomay").count() === 1 && await p.locator("#bt-sec-tong .bt-soi-k").count() === 4, "Tổng quan căn cứ: có Bộ máy lá số và 4 sợi chỉ");
+  await p.locator("#bt-sec-tong .bt-soi-i").nth(3).hover(); await cho(p); s = await tt(p);
   ok(s.sang.includes("nam-chi") && s.sang.includes("gio-chi"), "rê sợi chỉ C4 sáng Tuất năm, Thìn giờ", s.sang);
   await p.mouse.move(5, 300);
 
@@ -104,15 +109,15 @@ console.log("== Máy tính 1440");
   ok(s.tab === "c1", "phím mũi tên chuyển tab chương", s.tab);
 
   await p.locator('[data-chuong="c5"]').click(); await cho(p);
-  await p.locator(".bt-moc input").fill("2019"); await p.locator(".bt-moc button[type=submit]").click(); await cho(p);
+  await p.locator("#bt-sec-c5 .bt-moc input").fill("2019"); await p.locator("#bt-sec-c5 .bt-moc button[type=submit]").click(); await cho(p);
   await p.reload({ waitUntil: "networkidle" }); await p.waitForSelector(".tabs"); await p.locator('[data-chuong="c5"]').click(); await cho(p);
-  ok(await p.locator(".bt-moc-ds li").count() === 1, "mốc tình cảm lưu và giữ sau khi tải lại");
+  ok(await p.locator("#bt-sec-c5 .bt-moc-ds li").count() === 1, "mốc tình cảm lưu và giữ sau khi tải lại");
   await p.locator('[data-chuong="c7"]').click(); await cho(p);
-  ok(await p.locator(".bt-mt", { hasText: "Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ." }).count() === 1, "Sức khỏe: câu miễn trừ chuẩn");
+  ok(await p.locator("#bt-sec-c7 .bt-mt", { hasText: "Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ." }).count() === 1, "Sức khỏe: câu miễn trừ chuẩn");
   await p.locator('[data-chuong="c6"]').click(); await cho(p);
-  ok(await p.locator(".bt-kd", { hasText: "Lá số không trả lời được: số con" }).count() === 1, "Không đủ căn cứ: dòng nhạt cuối chương");
+  ok(await p.locator("#bt-sec-c6 .bt-kd", { hasText: "Lá số không trả lời được: số con" }).count() === 1, "Không đủ căn cứ: dòng nhạt cuối chương");
   await p.locator('[data-chuong="c3"]').click(); await cho(p);
-  ok(await p.locator(".bt-d3 h4").allInnerTexts().then((t) => t.join("|") === "Hợp, có điều kiện|Khó"), "Sự nghiệp: hai thẻ D3");
+  ok(await p.locator("#bt-sec-c3 .bt-d3 h4").allInnerTexts().then((t) => t.join("|") === "Hợp, có điều kiện|Khó"), "Sự nghiệp: hai thẻ D3");
   ok(p._loi.length === 0, "không lỗi console", p._loi.join(" | "));
   await ctx.close();
 }
@@ -126,7 +131,7 @@ console.log("== Chuyển Bài sâu / Bài nền trên mẫu 12/08/1994");
   ok(await p.locator(".bt-nen-ghi").count() === 1, "bấm Bài nền: hiện ghi chú bài nền");
   ok(await p.locator(".bt-luc-n").count() === 1, "bấm Bài nền: ẩn vòng ngoài Dụng/Hỉ/Kỵ");
   await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c1"]').click(); await cho(p, 300);
-  await p.locator(".bt-le .bt-chip-c").first().click(); await cho(p, 300);
+  await p.locator("#bt-sec-c1 .bt-le .bt-chip-c").first().click(); await cho(p, 300);
   ok((await tt(p)).sang.length > 0, "Bài nền tab căn cứ: bấm chip làm sáng chữ trên bàn");
   await p.locator('.bt-nguon [data-nguon="sau"]').click(); await cho(p, 400);
   ok(await p.locator(".bt-nen-ghi").count() === 0 && await p.locator(".bt-luc-n").count() === 0, "bấm lại Bài sâu: phục hồi bình thường");
@@ -145,12 +150,12 @@ console.log("== Hồ sơ giả mới lập: tự hiện Bài nền (0 .bt-chua)"
   const nutAiOk = nutAiCnt === 0 || await p.locator(".bt-chay-ai").evaluate((e) => { const r = e.getBoundingClientRect(); return r.height >= 44 && r.width >= 44; });
   ok(nutAiOk, "nút Luận chuyên sâu bằng AI (nếu bật khóa) đạt vùng chạm >= 44 px", `count=${nutAiCnt}`);
   await p.locator('[data-chuong="c7"]').click(); await cho(p, 300);
-  const c7Text = await p.locator("#bt-panel").innerText();
+  const c7Text = await p.locator("#bt-sec-c7").innerText();
   ok(c7Text.includes("Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ."), "Chương 7 có nguyên văn khuyến cáo");
   await p.locator('[data-chuong="van"]').click(); await cho(p, 300);
   ok(await p.locator(".bt-dv tbody tr").count() === 10 && await p.locator(".bt-nam").count() >= 5, "tab Vận trình có đủ 10 Đại vận và >= 5 Lưu niên");
   await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c1"]').click(); await cho(p, 300);
-  await p.locator(".bt-le .bt-chip-c").first().click(); await cho(p, 300);
+  await p.locator("#bt-sec-c1 .bt-le .bt-chip-c").first().click(); await cho(p, 300);
   ok((await tt(p)).sang.length > 0, "hồ sơ mới: bấm chip ở Xem căn cứ làm sáng ô trên bàn Tứ Trụ");
   ok(p._loi.length === 0, "hồ sơ mới: không lỗi console", p._loi.join(" | "));
   await ctx.close();
@@ -191,7 +196,7 @@ console.log("\n== Điện thoại 390");
   await p.locator('.bt-o[data-o="ngay-can"]').click(); await cho(p, 400); let s = await tt(p);
   ok(/Chữ Canh ở trụ Ngày/.test(s.chon), "chạm chữ cập nhật thẻ chữ và cuộn tới luận", s.chon);
   await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c4"]').click(); await cho(p, 300);
-  await p.locator(".bt-le .bt-chip-c", { hasText: "Giáp xung Canh" }).first().click(); await cho(p, 500); s = await tt(p);
+  await p.locator("#bt-sec-c4 .bt-le .bt-chip-c", { hasText: "Giáp xung Canh" }).first().click(); await cho(p, 500); s = await tt(p);
   ok(s.sang.includes("nam-can"), "chạm chip căn cứ sáng chữ trên bàn", s.sang);
   await p.locator('.bt-tv-nien [data-nam="2027"]').click(); await cho(p, 500); s = await tt(p);
   ok(s.tab === "van", "chạm lưu niên mở chương Vận trình");
@@ -210,7 +215,7 @@ console.log("== Chuyển Bài sâu / Bài nền trên mẫu 12/08/1994");
   ok(await p.locator(".bt-nen-ghi").count() === 1, "bấm Bài nền: hiện ghi chú bài nền");
   ok(await p.locator(".bt-luc-n").count() === 1, "bấm Bài nền: ẩn vòng ngoài Dụng/Hỉ/Kỵ");
   await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c1"]').click(); await cho(p, 300);
-  await p.locator(".bt-le .bt-chip-c").first().click(); await cho(p, 300);
+  await p.locator("#bt-sec-c1 .bt-le .bt-chip-c").first().click(); await cho(p, 300);
   ok((await tt(p)).sang.length > 0, "Bài nền tab căn cứ: bấm chip làm sáng chữ trên bàn");
   await p.locator('.bt-nguon [data-nguon="sau"]').click(); await cho(p, 400);
   ok(await p.locator(".bt-nen-ghi").count() === 0 && await p.locator(".bt-luc-n").count() === 0, "bấm lại Bài sâu: phục hồi bình thường");
@@ -229,12 +234,12 @@ console.log("== Hồ sơ giả mới lập: tự hiện Bài nền (0 .bt-chua)"
   const nutAiOk = nutAiCnt === 0 || await p.locator(".bt-chay-ai").evaluate((e) => { const r = e.getBoundingClientRect(); return r.height >= 44 && r.width >= 44; });
   ok(nutAiOk, "nút Luận chuyên sâu bằng AI (nếu bật khóa) đạt vùng chạm >= 44 px", `count=${nutAiCnt}`);
   await p.locator('[data-chuong="c7"]').click(); await cho(p, 300);
-  const c7Text = await p.locator("#bt-panel").innerText();
+  const c7Text = await p.locator("#bt-sec-c7").innerText();
   ok(c7Text.includes("Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ."), "Chương 7 có nguyên văn khuyến cáo");
   await p.locator('[data-chuong="van"]').click(); await cho(p, 300);
   ok(await p.locator(".bt-dv tbody tr").count() === 10 && await p.locator(".bt-nam").count() >= 5, "tab Vận trình có đủ 10 Đại vận và >= 5 Lưu niên");
   await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c1"]').click(); await cho(p, 300);
-  await p.locator(".bt-le .bt-chip-c").first().click(); await cho(p, 300);
+  await p.locator("#bt-sec-c1 .bt-le .bt-chip-c").first().click(); await cho(p, 300);
   ok((await tt(p)).sang.length > 0, "hồ sơ mới: bấm chip ở Xem căn cứ làm sáng ô trên bàn Tứ Trụ");
   ok(p._loi.length === 0, "hồ sơ mới: không lỗi console", p._loi.join(" | "));
   await ctx.close();

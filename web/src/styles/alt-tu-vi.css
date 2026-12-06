@@ -422,8 +422,26 @@ button.tv-th-box.tv-sao-btn:hover,button.tv-th-box.tv-sao-btn[aria-expanded="tru
 .tv-luan-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:18px}
 .tv-luan-head{margin:0;font-family:var(--f-disp);font-size:clamp(1.75rem,3vw,2.4rem);font-weight:400;color:var(--ink)}
 .tv-luan-head em{font-style:italic;color:var(--son)}
+.tv-luan-top-r{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.tv-kieu{display:inline-flex;padding:3px;border-radius:99px;background:var(--c-seg-track);box-shadow:inset 0 0 0 1px var(--c-seg-edge)}
+.tv-kieu button{min-width:44px;min-height:44px;padding:6px 16px;border:0;border-radius:99px;background:transparent;font-size:14px;color:var(--ink2)}
+.tv-kieu button[aria-pressed="true"]{background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:700;box-shadow:0 2px 6px var(--shadow-2)}
+.tv-sach-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;margin-top:14px}
+.tv-ch-sec{scroll-margin-top:104px}
+.tv-ch-sec+.tv-ch-sec{margin-top:34px;padding-top:30px;border-top:1px solid var(--rule)}
+@media (min-width:1060px){
+  .tv-sach-grid.co-lien{grid-template-columns:196px minmax(0,1fr);gap:28px;align-items:start}
+  .tv-sach-grid.co-lien .tabs-tv{
+    position:sticky;top:108px;max-height:calc(100vh - 124px);overflow:auto;
+    display:flex;flex-direction:column;align-items:stretch;gap:4px;
+    border:1px solid var(--rule);border-radius:14px;padding:10px;margin:0;background:var(--bg);
+  }
+  .tv-sach-grid.co-lien .tabs-tv button{
+    width:100%;justify-content:flex-start;text-align:left;min-height:40px;padding:7px 12px;border-radius:10px;font-size:13.5px;
+  }
+}
 
-.tv-luan-than{margin-top:26px}
+.tv-luan-than{margin-top:0;min-width:0}
 .tv-bai-wrap{width:100%;max-width:none}
 .chips2{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
 .chips2 .k,.chips2 .c{padding:3px 11px;border:1px solid var(--rule);border-radius:99px;font-size:12.5px;background:var(--bg);color:var(--ink2)}
@@ -551,6 +569,8 @@ details.fold .in p{margin:0 0 10px}
   .tv-sao-bg{display:block;position:fixed;inset:0;z-index:94;background:rgba(14,12,10,.38)}
   .tv-sao-pop{left:12px;right:12px;bottom:12px;top:auto!important;width:auto;max-height:72vh;overflow:auto}
   .tv-tang4{padding:20px 14px}
+  .tv-kieu{display:flex;width:100%}
+  .tv-kieu button{flex:1;min-height:44px}
   .tv-ai-in{padding:0 8px 10px}
 }
 

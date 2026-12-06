@@ -95,7 +95,7 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
                   C.nutCan(x.can, TEN_TRU[t], amDuong(x.can), x.hanh_can, ngay ? C.nhatChu.toLowerCase() : x.thap_than_can),
                   <>
                     <span className="bt-o-main">
-                      <b className="bt-o-ten">{x.can}</b>
+                      <b className="bt-ten bt-o-ten">{x.can}</b>
                       <small className="bt-o-sub">{amDuong(x.can)} {x.hanh_can}</small>
                     </span>
                     <span className="bt-o-han han" lang="zh">{hanChu(x.can)}</span>
@@ -110,7 +110,7 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
                   C.nutChi(x.chi, TEN_TRU[t], amDuong(x.chi), x.hanh_chi),
                   <>
                     <span className="bt-o-main">
-                      <b className="bt-o-ten">{x.chi}</b>
+                      <b className="bt-ten bt-o-ten">{x.chi}</b>
                       <small className="bt-o-sub">{amDuong(x.chi)} {x.hanh_chi}</small>
                     </span>
                     <LinhThuCoDai idx={chiSoChi(x.chi)} className="bt-o-thu" />

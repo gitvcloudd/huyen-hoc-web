@@ -1,7 +1,47 @@
 # Báo cáo triển khai nhánh giao diện `alt-thien-ban` (Mức 3)
 
-> **Cập nhật Vòng 3.6 (đồng bộ WP9/R12.5, Step-Tick Vercel D8 & xuất HTML standalone):** 06/12/2026 22:50 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
-> **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
+> **Cập nhật Vòng 4 (Đại tu Hệ màu 2 chế độ, Định danh đầu trang & Cải tổ 4 tầng Bát Tự + Đọc liền mạch):** 07/12/2026 04:06 (`+07:00`) · **Nhánh Git:** `main` · **Kho nguồn:** `d:\AI AGENTS\Antigravity\Huyen hoc cao cap`
+> **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (đã tắt sạch sau khi kiểm xong, `port3101_listen=0`).
+
+---
+
+# Phần X · Vòng 4 — Đại tu Hệ màu 2 Chế độ, Định danh Đầu trang & Cải tổ 4 Tầng Trang Bát Tự (07/12/2026)
+
+Thực hiện đồng bộ qua 4 đợt liên tiếp trên `main` nhằm giải quyết triệt để các vấn đề nền vàng gắt/tách band khi cuộn, đầu trang Tử Vi – Bát Tự giống nhau, form nhập lệch cột trái, và thứ tự ưu tiên trên trang Bát Tự theo thiết kế chuẩn [GHI_CHU_CAI_TO_GIAO_DIEN_BAT_TU_2026-12-07.md](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/docs/thiet_ke/bat_tu/GHI_CHU_CAI_TO_GIAO_DIEN_BAT_TU_2026-12-07.md):
+
+## 1. Kết quả chính
+
+1. **Chốt đúng 2 chế độ `Sáng` / `Tối` (bỏ hẳn theme `Ấm`) & làm dịu nền (`3600806`):**
+   - Gỡ toàn bộ `[data-theme="am"]` ở `theme.ts`, `ThemeMenu.tsx`, `alt-base.css`, `alt-theme.css`, `ngu-hanh.css`, `bat-tu.css`, `site.css`, `alt.css` và các kịch bản `scripts/kiem/`; chuyển nút chọn theme thành nút **bật/tắt 1 chạm `.thm-b`**.
+   - Tinh chỉnh chế độ Sáng: nền tổng thể giấy ngà nhẹ `--bg: #F3F0EA`, nền thẻ trắng sáng `--card: #FCFBF8` kèm ánh vàng mỏng `--card-sheen`, Header `--hdr-rgb: 252,251,248` & `--util-bg: #F8F6F1`, chuyển phân khu `.alt-sec-alt` dùng gradient tan vào nền (`linear-gradient`) bỏ viền cắt ngang.
+2. **Định danh riêng từng trang (`/tu-vi`, `/bat-tu`, `<DauTrang />`) & cân đối form nhập (`c63947c`):**
+   - Mở 2 tuyến riêng [tu-vi/page.tsx](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/web/src/app/tu-vi/page.tsx) và [bat-tu/page.tsx](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/web/src/app/bat-tu/page.tsx); cập nhật `ThanhDau.tsx`, `TrangChu.tsx`, `TrangXemTuoi.tsx` (giữ `/lap-la-so` tương thích ngược).
+   - Tạo [DauTrang.tsx](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/web/src/components/khung/DauTrang.tsx) (`.alt-hero-band` dùng grid CSS `64×64` không phụ thuộc URL ngoài, thẻ mẫu riêng cho 8 `loai`), gắn lên `LapLaSo.tsx`, `TrangLichVanNien.tsx`, `TrangChonNgayTot.tsx`, `TrangXemTuoi.tsx`, `TrangHoSo.tsx` và `phuong-phap/page.tsx`; cân lại `LapLaSo.tsx` theo trục `max-width: 980px` đưa danh sách hồ sơ xuống dưới dạng lưới 2 cột.
+3. **Cải tổ 4 tầng + Từ điển chạm + Sách luận liền mạch + 2 khối kết trên `/ho-so/[ma]/bat-tu` (`35f5f82` & tinh chỉnh Vòng 4):**
+   - Tạo từ điển bình dân [tu-dien.ts](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/web/src/lib/bat-tu/tu-dien.ts) (Nhật chủ, Địa chi, Thập thần, 12 Trường sinh, Hợp/Xung/Hình/Hại, Cung vị; `lint_chu.py`: `chan=0, canh_bao=0`).
+   - Đổi `BanTuTru.tsx` sang **4 thẻ sớ dọc liền mạch** (chữ Quốc ngữ `Tinos` làm chính + chữ Hán mờ bên phải giữ text node cho PDF + `<LinhThuCoDai />` + *Nạp âm* `@nhatnguyet/am-lich`), chỉnh `KhoiNguHanh.tsx` thẳng trục `84px` kèm hộp lưu ý chống hiểu nhầm bù màu/đồ hành, đặt `<TheChon />` gắn từ điển chạm ngay dưới `#ban`.
+   - Sắp xếp đúng thứ tự 4 tầng trong `TrangBatTu.tsx` & `KhungLuan.tsx`: Tầng 1 Nhật chủ & Nét riêng lên đầu → Tầng 2 Bàn 4 Trụ + Ngũ hành → Tầng 3 Sách luận liền mạch 11 chương (Mục lục dính `.tabs-bt` bên trái + công tắc `[Đọc liền mạch | Từng chương]`, hạ ngưỡng `@container luan (min-width: 740px)` giữ cột căn cứ sticky ở 1440px) → Tầng 4 `<ThuocVan />` (`container: thuoc/inline-size`) gắn đầu Chương 10 + 2 khối kết [KhoiKet.tsx](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/web/src/components/bat-tu/KhoiKet.tsx) (`KhoiDucKet` 2 cột & `PhuLucLapTru` `1–2–3–4` từ `phieu.json`). Giữ trọn trang 1 PDF.
+4. **Đồng bộ đọc liền mạch Tử Vi & sửa lỗi phát hiện từ đối chiếu:**
+   - Cập nhật `TrangTuVi.tsx`, `phan-tich.tsx` (`<h2 className="ttl">`) và `alt-tu-vi.css` với mục lục dính + 13 chương liền mạch và công tắc `.tv-kieu`.
+   - Vá focus `Escape` cho Popover 37 sao trên WebKit (`TrangTuVi.tsx#207`), `z-index` lưới mẫu Hero `/tu-vi`, và tinh chỉnh chữ Hán mờ góc phải trên + pill `Không vong (năm)` xuống dòng gọn trên mobile `390px`.
+
+## 2. Số đo kiểm chứng (trên cổng `3101`, đã tắt sạch sau khi xong)
+
+| Phép kiểm | Kết quả Vòng 4 |
+|---|---|
+| `npx.cmd tsc --noEmit -p .` & `npx.cmd eslint .` | **Đạt (`0` lỗi)** |
+| `python ..\luan\chung\lint_chu.py src\lib\bat-tu\tu-dien.ts` | **Đạt (`chan=0, canh_bao=0`)** |
+| `npm.cmd run build` (`Next.js 16.4.6`) | **Đạt (`26` route gồm `/tu-vi`, `/bat-tu`, `0` lỗi)** |
+| `kiem_tuong_phan.mjs` (tĩnh & `dong`) | **Đạt (`Sáng: 87/87`, `Tối: 87/87` + mọi ca động đạt)** |
+| `kiem_lich.mjs`, `tu-vi/kiem_khop_luan.mjs`, `bat-tu/kiem_khop.mjs` | **Đạt 100% (`0` lỗi; Tử Vi `50/50`)** |
+| `kiem_tuong_tac_tu_vi.mjs` (Chromium & WebKit) | **Chromium `42/42` · WebKit `42/42`** |
+| `kiem_tuong_tac_bat_tu.mjs` (Chromium & WebKit) | **Chromium `79/79` · WebKit `79/79`** *(bản sửa cuối Chromium xác nhận lại `79/79`)* |
+| `kiem_cong_cu_muc3.mjs` & `kiem_tro_nang.mjs` | **`22/22` · `0` lỗi trợ năng & phóng `200%`** |
+| `kiem_duong_noi.mjs` & `kiem_la_so_tu_vi.mjs` | **`70/70` ca (5 lá số × 7 khổ × 2 theme) · `100%` ô cung/Tuần Triệt** |
+| `kiem_hau_truong.mjs` | **`111/111` đạt** (gồm lớp mã `3102`, `bo-tinh`, `23:30` giờ Tý) |
+| `kiem_in.mjs` (PDF A4) | **Đạt 100%** (Tử Vi `29` tr., Bát Tự `28` tr. giữ trọn trang 1 + `甲戌壬申庚午辰` + `"Thân vượng hay nhược"`, Bài nền `17` tr.) |
+| `chup_alt.mjs` & Audit subagent | **`64` ảnh (`0` tràn ngang, `0` lỗi console; đã xóa `*_am_*`)** |
+| `xuat_standalone_alt.mjs` & kiểm ngoại tuyến `file:///` | **`3457.0 KB` (`0` lỗi console, `0` tràn ngang 1440/390, `0` rò rỉ `3_ca_mau`/khóa)** |
 
 ---
 

@@ -161,7 +161,7 @@ console.log("\n== Trang chủ 5 khối Vòng 2 và Trang nhập 3 bước (1440)
   await p.locator(".alt-mini-cell", { hasText: "Quan Lộc" }).click(); await p.waitForTimeout(150);
   ok(/Cung Quan Lộc/.test(await p.locator(".alt-mh-card").innerText()) && (await p.locator(".alt-mini-svg line").count()) === 4, "minh họa 4×4: bấm cung đổi tóm tắt và vẽ 4 tia");
 
-  await p.locator(".alt-tool-links a", { hasText: "Bát Tự Tứ Trụ" }).click(); await p.waitForURL(/lap-la-so\?mon=bat-tu/); await p.waitForTimeout(400);
+  await p.locator(".alt-tool-links a", { hasText: "Bát Tự Tứ Trụ" }).click(); await p.waitForURL(/\/(bat-tu|lap-la-so\?mon=bat-tu)/); await p.waitForTimeout(400);
   ok(await p.evaluate(() => document.querySelector('.mon-chon [aria-pressed="true"]').textContent === "Bát Tự"), "bấm lối tắt Bát Tự sang trang nhập chọn sẵn Bát Tự");
   ok((await p.locator(".alt-step").count()) === 3, "trang nhập có đủ 3 bước 壹 貳 參");
   await p.locator(".alt-canh-grid button", { hasText: "Tuất" }).click(); await p.waitForTimeout(100);

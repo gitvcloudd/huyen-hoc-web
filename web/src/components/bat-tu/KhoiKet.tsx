@@ -6,6 +6,11 @@ import type { HoSo } from "@/lib/ho-so";
 import { ngayHien } from "@/lib/ho-so";
 import type { Nen } from "./KhoiNguHanh";
 
+const vietHoaDau = (s: string) => {
+  const t = s.trim();
+  return t ? t.charAt(0).toUpperCase() + t.slice(1) : t;
+};
+
 export function KhoiDucKet({
   bai,
   pl,
@@ -64,7 +69,7 @@ export function KhoiDucKet({
           <h4>Nên làm &amp; Giữ thế mạnh</h4>
           {nenLam.length ? (
             <ul>
-              {nenLam.map((s, i) => <li key={i}>{s}</li>)}
+              {nenLam.map((s, i) => <li key={i}>{vietHoaDau(s)}</li>)}
             </ul>
           ) : (
             <p className="bt-dk-empty">Xem phần Thế mạnh và Nguyên tắc ứng xử ở trên để chọn hướng vừa sức.</p>
@@ -75,7 +80,7 @@ export function KhoiDucKet({
           <h4>Cần lưu ý tránh</h4>
           {canTranh.length ? (
             <ul>
-              {canTranh.map((s, i) => <li key={i}>{s}</li>)}
+              {canTranh.map((s, i) => <li key={i}>{vietHoaDau(s)}</li>)}
             </ul>
           ) : (
             <p className="bt-dk-empty">Giữ chừng mực trong các quyết định lớn ở năm nhiều xung động.</p>

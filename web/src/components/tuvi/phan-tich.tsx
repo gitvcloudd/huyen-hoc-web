@@ -271,7 +271,7 @@ export function BaiLuan({
         {g.patterns.slice(0, 2).map((x) => <span key={x.name} className="c">{x.name}</span>)}
       </div>
 
-      <h1 className="ttl">{tong ? C.tongQuanTieuDe : `${nhanTab} · Cung ${p.name}`}</h1>
+      <h2 className="ttl">{tong ? C.tongQuanTieuDe : `${nhanTab} · Cung ${p.name}`}</h2>
       {!tong ? <p className="sum">Cung {p.name} nói về {CUNG[p.name]}.</p> : null}
 
       <section className="blk tv-blk-dau">

@@ -640,15 +640,15 @@
 .alt-hb-tv{
   position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;
 }
-.alt-hb-tv-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:.5}
+.alt-hb-tv-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;opacity:.45}
 .alt-hb-tv-lines line{stroke:var(--son);stroke-width:.9;stroke-dasharray:2 2}
 .alt-hb-tv .c{
-  position:relative;z-index:1;padding:7px 4px;border-radius:7px;
+  position:relative;z-index:2;padding:7px 4px;border-radius:7px;
   border:1px solid var(--rule);background:var(--bg);
   text-align:center;font-size:11px;color:var(--ink2);line-height:1.25;
 }
 .alt-hb-tv .c.mid{
-  grid-column:2/4;grid-row:2/4;display:grid;place-content:center;gap:2px;
+  z-index:3;grid-column:2/4;grid-row:2/4;display:grid;place-content:center;gap:2px;
   background:var(--card);border-style:dashed;border-color:var(--gold);
 }
 .alt-hb-tv .c.mid b{font-size:10px;letter-spacing:.08em;color:var(--son)}
