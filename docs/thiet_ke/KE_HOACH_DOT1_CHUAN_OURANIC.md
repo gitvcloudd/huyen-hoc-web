@@ -47,3 +47,16 @@
   - `kiem_tro_nang.mjs` & `kiem_tuong_phan.mjs` → `0` lỗi trợ năng, đạt tương phản cả 3 theme `Sáng`, `Ấm`, `Tối`.
 - **Kiểm tra thị giác bằng ảnh chụp thực tế ở đúng khổ màn người dùng (`2048px` CSS) + `1440px` + `390px`:**
   - Chụp Tử Vi (`Tổng quan` & `Con cái`), Bát Tự (`Tổng quan` & `Sự nghiệp` & `Đang luận lá số này`), mở đọc trực tiếp so với `07_ouranic_the_chu_de.png` và `11_ouranic_van_ban_luan.png` trước khi gộp `main` và `git push`.
+
+---
+
+## 4. Bổ sung Đợt 1b (07/12/2026): Kiểm toán UX thực chiến & Responsive 7 khổ màn hình trên cả hai website (`main` & `alt-thien-ban`)
+
+| Hạng mục đo (846 lượt trên `360`, `390`, `768`, `1024`, `1280`, `1440`, `2048` × 3 theme) | Trước khi sửa | Sau khi sửa |
+|---|---|---|
+| Tràn ngang tài liệu trên `main` (`360px` trang chủ, `768px` & `1024px` `.top` / `.n-top`) | **68** lượt tràn (`+8px`..`+505px`), **186** nút bị cắt | **0** lượt tràn, **0** phần tử bị cắt |
+| Tràn ngang & cắt nút điều hướng trên `alt-thien-ban` (`768px` & `1024px` `.alt-nav-in`) | **117** lượt tràn (`+92px`..`+376px`), **408** nút bị `overflow-x: clip` cắt khuất | **0** lượt tràn, **0** phần tử bị cắt |
+| Tệp độc lập `alt_thien_ban_standalone.html` (tràn ngang, đè 2 thanh sticky, lệch `Triệt`) | **66** lượt tràn, đè sticky `112–122px`, `597` vùng chạm `32px`, trôi `Triệt` ở `768px` | **0** tràn, **0px** đè sticky, **0** nút `< 44px`, `Tuần/Triệt` định vị động chuẩn |
+| Thanh `.top` sticky trên điện thoại `360×800` & `390×844` (`main`) | Rớt 3 tầng lệch (`171px`, chiếm >21% chiều cao màn) | Gọn 2 tầng cân đối (**`121px`**, tiết kiệm `50px`) |
+| `PopoverSao` khi cuộn trang trên `alt-thien-ban` (`768px`–`2048px`) | Trôi lệch **`220px`** khỏi ngôi sao | **`0px`** (tự bám theo sao và tự đóng khi cuộn khuất) |
+| Kiểm điểm ảnh khung lá số `so_tu_vi.mjs` (`2048, 1440, 390` × 3 theme) | `18/18` | **`18/18`** (`0.006%–0.027%`) |

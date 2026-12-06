@@ -208,7 +208,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
           <div className="rhead">
             <div className="big" role="group" aria-label={Q.khungPhai}>
               <button type="button" aria-pressed={!ai} onClick={() => setTab(sel != null ? tabOf(m.palaces[sel].name) : tabL || "tong")}>{Q.phanTich}</button>
-              <button type="button" aria-pressed={ai} onClick={() => setTab("ai")}>{Q.hoiAI}</button>
+              <button type="button" aria-pressed={ai} onClick={() => { setTab("ai"); if (!laMobile() && matchMedia("(max-width:1100px)").matches) requestAnimationFrame(() => rc.current?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth" })); }}>{Q.hoiAI}</button>
             </div>
             <div className="ic">
               <button ref={moB} type="button" id="moB" aria-pressed={moRong} title={moRong ? Q.thuVeEsc : Q.moRong} aria-label={moRong ? Q.thuVe : Q.moRong} onClick={() => setMoRong(!moRong)}>{moRong ? ICO.thu : ICO.mo}</button>

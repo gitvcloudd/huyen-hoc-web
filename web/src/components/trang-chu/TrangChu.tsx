@@ -32,8 +32,8 @@ function MayTinh() {
     const size = () => {
       const H = hs.clientHeight, W = hs.clientWidth;
       if (!H || !W) return;
-      const ah = Math.max(240, Math.min(H * 0.56, 560)), aw = Math.min(ah * 0.77, W - 24), sec = ah + H * 0.1;
-      hs.style.setProperty("--art-h", ah + "px"); hs.style.setProperty("--art-w", aw + "px"); hs.style.setProperty("--sec", sec + "px"); hs.style.setProperty("--pad", Math.max(0, (H - sec) / 2) + "px");
+      const ah = Math.round(Math.max(240, Math.min(H * 0.56, 560))), aw = Math.round(Math.min(ah * 0.77, W - 24)), sec = Math.round(ah + H * 0.1);
+      hs.style.setProperty("--art-h", ah + "px"); hs.style.setProperty("--art-w", aw + "px"); hs.style.setProperty("--sec", sec + "px"); hs.style.setProperty("--pad", Math.ceil(Math.max(0, (H - sec) / 2)) + "px");
     };
     const paint = () => {
       const c = hs.scrollTop + hs.clientHeight / 2; let best = 0, bd = 1e9;
@@ -50,11 +50,15 @@ function MayTinh() {
     const onScroll = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); };
     hs.addEventListener("scroll", onScroll, { passive: true });
     const toK = (k: number, instant = false) => {
-      const s = secs[k], target = s.offsetTop + s.offsetHeight / 2 - hs.clientHeight / 2;
+      const s = secs[k];
+      if (!s) return;
+      const maxTop = Math.max(0, hs.scrollHeight - hs.clientHeight);
+      const target = Math.max(0, Math.min(maxTop, s.offsetTop + s.offsetHeight / 2 - hs.clientHeight / 2));
+      cur = k; setSpi(k);
       if (instant || reduce()) { hs.scrollTop = target; paint(); return; }
       const from = hs.scrollTop, t0 = performance.now(), D = 450, ease = (x: number) => 1 - Math.pow(1 - x, 3.2);
       hs.classList.add("is-auto");
-      const step = (now: number) => { const x = Math.min(1, (now - t0) / D); hs.scrollTop = from + (target - from) * ease(x); if (x < 1) requestAnimationFrame(step); else { hs.classList.remove("is-auto"); paint(); } };
+      const step = (now: number) => { const x = Math.min(1, (now - t0) / D); hs.scrollTop = from + (target - from) * ease(x); if (x < 1) requestAnimationFrame(step); else { hs.classList.remove("is-auto"); cur = k; setSpi(k); paint(); } };
       requestAnimationFrame(step);
     };
     toKRef.current = toK;

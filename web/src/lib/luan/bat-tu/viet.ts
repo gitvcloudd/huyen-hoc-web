@@ -96,7 +96,7 @@ function taoMucGioiThieu(dt: DacTrungBatTu, soY: string[]): MucBai[] {
     `Ngày giờ sinh địa phương: ${dk.gio_dia_phuong} (${dk.mui_gio || "UTC+7"}); giới tính ${gioi}.`,
     `Âm lịch quy đổi: ${dk.am_lich_chuoi}; tiết khí liền trước: ${dk.tiet_truoc} (${dk.luc_tiet_truoc}).`,
     `Nhật chủ: ${nc.can} (${nc.hanh} ${nc.am_duong}); Nguyệt lệnh: tháng ${nl.chi} (${nl.mua}, bản khí ${nl.ban_khi} - ${nl.hanh_ban_khi}).`,
-    `Mã nhóm lõi Nhật chủ - Nguyệt lệnh: ${dt.ma_nhom_loi}; năm xem hiện tại: ${dt.nam_xem}.`,
+    `Năm xem hiện tại: ${dt.nam_xem} (mốc vận hạn tính từ tiết Lập Xuân).`,
   ];
 
   return [

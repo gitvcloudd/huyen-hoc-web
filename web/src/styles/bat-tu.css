@@ -33,7 +33,7 @@ html[data-theme="am"] .bt-ban{border-color:var(--edge);box-shadow:0 1px 0 var(--
 .bt-tru::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--hv)}
 .bt-tru.is-ngay{border-color:var(--bt-nhan);box-shadow:0 0 0 1px var(--bt-nhan)}
 .bt-th b{display:block;font-size:clamp(13px,2.1cqi,15.5px);font-weight:700;color:var(--ink)}
-.bt-th small{display:block;margin-top:1px;font-size:clamp(10.5px,1.65cqi,12.5px);line-height:1.3;color:var(--ink2)}
+.bt-th small{display:block;margin-top:1px;font-size:clamp(10.5px,1.65cqi,12.5px);line-height:1.3;color:var(--ink2);text-wrap:balance}
 .bt-tt{align-self:end;font-size:clamp(11px,1.8cqi,13.5px);font-weight:600;color:var(--ink2);line-height:1.25}
 .bt-tru.is-ngay .bt-tt{color:var(--ink)}
 .bt-oc{display:grid;justify-items:center;gap:1px;min-width:0}
@@ -53,6 +53,7 @@ html[data-theme="am"] .bt-ban{border-color:var(--edge);box-shadow:0 1px 0 var(--
 .bt-ts b{font-size:clamp(12px,1.95cqi,14px);font-weight:600;color:var(--ink)}
 .bt-chip{display:flex;flex-wrap:wrap;justify-content:center;align-content:start;gap:3px;min-height:0}
 .bt-chip span{padding:1px 7px;border:1px solid var(--line);border-radius:999px;background:var(--soft);font-size:clamp(10.5px,1.6cqi,12px);line-height:1.3;color:var(--ink)}
+@container khay (max-width:400px){ .bt-th small{font-size:10px;line-height:1.22} .bt-chip span{padding:1px 5px;font-size:10px} }
 /* chữ sáng lên từ căn cứ; phần còn lại của bàn mờ đi */
 .bt-ban.is-sang .bt-o:not(.sang),.bt-ban.is-sang .bt-tg:not(.sang){opacity:.26}
 .bt-o.sang{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--hv)}
@@ -290,7 +291,7 @@ html[data-theme="am"] .bt-ban{border-color:var(--edge);box-shadow:0 1px 0 var(--
 .in-luan .bt-in-ch+.bt-in-ch{break-before:page}
 .in-luan .bt-chon{display:none}
 
-@media (pointer:coarse){ .bt-tg,.bt-che button,.bt-nguon button{min-height:44px} .bt-chip-c,.bt-chon-q button{min-height:44px;min-width:44px;justify-content:center} }
+@media (pointer:coarse){ .bt-tg,.bt-che button,.bt-nguon button{min-height:44px} .bt-chip-c,.bt-chon-q button{min-height:44px;min-width:44px;justify-content:center} .bt-nhan::before{inset:-12px -6px} }
 @media (prefers-reduced-motion:reduce){ .bt-o,.bt-tg,.bt-g,.bt-nhan,.bt-vung{transition:none} .bt-dang-ds li[data-tt="dang"] em::before{animation:none} }
 
 /* ---------- điện thoại ---------- */
@@ -316,6 +317,11 @@ html[data-theme="am"] .bt-ban{border-color:var(--edge);box-shadow:0 1px 0 var(--
   .bt-cs li{grid-template-columns:minmax(0,1fr)}
   .bt-cs li small{grid-column:1}
   .bt-tv-dai .bt-v{min-width:76px}
+}
+@media (max-width:520px){
+  .bt-bang{font-size:13px}
+  .bt-bang th,.bt-bang td{padding:7px 6px}
+  .bt-bang thead th{font-size:12px}
 }
 
 /* khung xương khi chờ bộ tính (YEU_CAU_HAU_TRUONG.md B4) */
