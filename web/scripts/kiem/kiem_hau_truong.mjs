@@ -452,6 +452,14 @@ if (lam("chep")) {
   const rAi = await fetch(BASE + "/api/hoi-ai", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ cau: "Tổng quan lá số này nổi bật điểm gì?", mon: "bat-tu", ngu_canh: "Nhật chủ Canh Kim sinh tháng Thân." }) });
   const jAi = await rAi.json();
   ok(rAi.ok && (jAi.chua_bat === true || (typeof jAi.tra_loi === "string" && jAi.tra_loi.length > 20)), "POST /api/hoi-ai trả lời hợp lệ (hoặc chua_bat khi thiếu khóa)", JSON.stringify(Object.keys(jAi)));
+  const rBuocSai = await fetch(BASE + "/api/bat-tu/buoc", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ma: "../sai" }) });
+  ok(rBuocSai.status === 400, "POST /api/bat-tu/buoc mã sai trả 400", String(rBuocSai.status));
+  const rBuocTepLa = await fetch(BASE + "/api/bat-tu/buoc", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ ma: "kiembuocvercel", hs: { lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }, tep_da_co: { "../etc/passwd": "x" } }),
+  });
+  ok(rBuocTepLa.status === 400, "POST /api/bat-tu/buoc chặn khóa tệp ngoài danh sách trắng", String(rBuocTepLa.status));
 }
 
 await b.close();

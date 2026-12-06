@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/bat_tu.py": {
+      "maxDuration": 60,
+      "includeFiles": "bo-tinh/bat_tu/**"
+    }
+  }
+}

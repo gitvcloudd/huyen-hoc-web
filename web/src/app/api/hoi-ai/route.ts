@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
+export const maxDuration = 60;
 const TOI_DA = 24 * 1024;
 const API_URL = "https://generativelanguage.googleapis.com/v1beta/interactions";
 const API_REV = "2026-05-20";
