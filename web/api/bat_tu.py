@@ -136,8 +136,46 @@ def chon_nam_xem(hs):
     return n, p, m
 
 
+def _chay_chi_phieu(hs, nam):
+    with tempfile.TemporaryDirectory() as tmp:
+        phieu, may = os.path.join(tmp, "phieu.json"), os.path.join(tmp, "phieu_may.json")
+        a, _ = lenh_lap(dict(hs, nam_xem=nam), phieu, may)
+        env = dict(os.environ, PYTHONIOENCODING="utf-8")
+        r = subprocess.run(a, cwd=tmp, env=env, capture_output=True, timeout=30)
+        if r.returncode != 0:
+            raise LoiBoTinh(r.stderr.decode("utf-8", "replace").strip()[-400:] or "script lỗi")
+        with open(phieu, "rb") as f:
+            return f.read().decode("utf-8")
+
+
+def _chon_nam_chi_phieu(hs):
+    if hs.get("nam_xem"):
+        try:
+            n = int(hs["nam_xem"])
+        except (TypeError, ValueError):
+            raise LoiNhap("Năm xem không hợp lệ.")
+        if not 1900 <= n <= 2200:
+            raise LoiNhap("Năm xem không hợp lệ.")
+        return n, _chay_chi_phieu(hs, n)
+    hn = _hom_nay(hs)
+    n = hn.year
+    p = _chay_chi_phieu(hs, n)
+    bd = _bat_dau_luu_nien(p)
+    if bd and hn < bd:
+        n -= 1
+        p = _chay_chi_phieu(hs, n)
+    return n, p
+
+
 class LoiBoTinh(RuntimeError):
     """Script bộ tính báo lỗi; chi tiết chỉ vào nhật ký máy chủ."""
+
+
+class LoiAi(RuntimeError):
+    """Bước luận chuyên sâu bằng AI gặp lỗi hoặc quá hạn chờ; câu báo dành cho người đọc."""
+
+
+MODELS_AI = os.environ.get("BAT_TU_MODELS_AI") or "gemini-3.5-flash-lite,gemini-3.1-flash-lite"
 
 
 def phien_ban():
@@ -285,7 +323,7 @@ def bat_dau_ai(vao):
     if vao.get("hom_nay"):
         hs["hom_nay"] = vao["hom_nay"]
 
-    _, p_str, _ = chon_nam_xem(hs)
+    _, p_str = _chon_nam_chi_phieu(hs)
     td_init = {
         "trang_thai": "dang",
         "tien_do": {
@@ -324,7 +362,7 @@ def bat_dau_ai(vao):
     _viet_json_tam(td_path, td_init)
 
     script = os.path.join(ENGINE, "scripts", "chay_tach_buoc.py")
-    cmd = [sys.executable, "-X", "utf8", script, "--phieu", phieu_path, "--out", thu_muc, "--tiep"]
+    cmd = [sys.executable, "-X", "utf8", script, "--phieu", phieu_path, "--out", thu_muc, "--models", MODELS_AI, "--tiep"]
     log_path = os.path.join(thu_muc, "chay.log")
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
     kw = {
@@ -422,10 +460,13 @@ def _chay_mot_buoc_trong_thu_muc(thu_muc, p_str, tep_da_co):
             f.write("")
 
     script = os.path.join(ENGINE, "scripts", "chay_tach_buoc.py")
-    cmd = [sys.executable, "-X", "utf8", script, "--phieu", phieu_path, "--out", thu_muc, "--buoc", buoc_ke, "--tiep"]
+    cmd = [sys.executable, "-X", "utf8", script, "--phieu", phieu_path, "--out", thu_muc, "--models", MODELS_AI, "--buoc", buoc_ke, "--tiep"]
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
     try:
-        r = subprocess.run(cmd, cwd=ENGINE, env=env, capture_output=True, timeout=55)
+        r = subprocess.run(cmd, cwd=ENGINE, env=env, capture_output=True, timeout=50)
+    except subprocess.TimeoutExpired as e:
+        ghi_nhat_ky(e)
+        raise LoiAi("Bước luận chuyên sâu bằng AI chạy quá thời gian chờ của máy chủ. Bạn vẫn đọc được Bài nền ngay, hoặc thử lại sau ít phút.")
     finally:
         if not os.path.isfile(pl_ok_p) and os.path.isfile(pl_p) and os.path.getsize(pl_p) == 0:
             try:
@@ -435,7 +476,10 @@ def _chay_mot_buoc_trong_thu_muc(thu_muc, p_str, tep_da_co):
 
     if r.returncode != 0:
         chi_tiet = (r.stderr.decode("utf-8", "replace") or r.stdout.decode("utf-8", "replace")).strip()[-400:]
-        raise LoiBoTinh(chi_tiet or f"bước {buoc_ke} lỗi")
+        ghi_nhat_ky(LoiBoTinh(chi_tiet or f"bước {buoc_ke} lỗi"))
+        if any(k in chi_tiet for k in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE")):
+            raise LoiAi("Máy AI đang bận hoặc chạm hạn mức miễn phí tạm thời. Bạn vẫn đọc được Bài nền ngay, hoặc thử lại sau ít phút.")
+        raise LoiAi("Chưa hoàn tất được bước luận chuyên sâu bằng AI ở lượt này. Bạn vẫn đọc được Bài nền ngay, hoặc thử lại sau.")
 
     if buoc_ke == "all" and os.path.isfile(pl_p) and os.path.isfile(bl_p):
         return {"xong": True, "nguon": "ai", "phieu_luan": _doc_tep(pl_p), "bai_luan": _doc_tep(bl_p)}
@@ -502,7 +546,7 @@ def chay_mot_buoc_ai(vao):
     if hs_in.get("nam_xem"):
         hs["nam_xem"] = hs_in["nam_xem"]
 
-    _, p_str, _ = chon_nam_xem(hs)
+    _, p_str = _chon_nam_chi_phieu(hs)
     if os.environ.get("VERCEL") == "1":
         with tempfile.TemporaryDirectory() as tmp:
             return _chay_mot_buoc_trong_thu_muc(tmp, p_str, tep_sach)
@@ -531,6 +575,8 @@ class handler(BaseHTTPRequestHandler):
             body, code = json.dumps(kq, ensure_ascii=False), 200
         except LoiNhap as e:
             body, code = json.dumps({"loi": str(e)}, ensure_ascii=False), 413 if "quá lớn" in str(e) else 400
+        except LoiAi as e:
+            body, code = json.dumps({"loi": str(e)}, ensure_ascii=False), 503
         except json.JSONDecodeError:
             body, code = json.dumps({"loi": "Yêu cầu không hợp lệ."}, ensure_ascii=False), 400
         except Exception as e:  # lỗi bộ tính: chi tiết vào nhật ký, trình duyệt chỉ nhận câu cho người đọc
@@ -560,6 +606,9 @@ if __name__ == "__main__":
     except LoiNhap as e:  # mã 2: lỗi nhập, câu báo đưa thẳng cho người đọc
         print(json.dumps({"loi": str(e)}, ensure_ascii=False))
         sys.exit(2)
+    except LoiAi as e:  # mã 3: lỗi bước AI, giữ câu báo tiếng Việt cho người đọc
+        print(json.dumps({"loi": str(e)}, ensure_ascii=False))
+        sys.exit(3)
     except json.JSONDecodeError:
         print(json.dumps({"loi": "Yêu cầu không hợp lệ."}, ensure_ascii=False))
         sys.exit(2)

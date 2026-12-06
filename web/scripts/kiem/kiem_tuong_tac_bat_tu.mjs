@@ -240,6 +240,28 @@ console.log("== Hồ sơ giả mới lập: tự hiện Bài nền (0 .bt-chua)"
   await ctx.close();
 }
 
+console.log("== Không khóa Bài nền khi bước AI lỗi hoặc dở dang");
+{
+  const { ctx, p } = await moTrang(b, 1440, "sang");
+  await p.route("**/api/bat-tu/bai?ma=kiemketai999*", (r) => r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ trang_thai: "nen", co_ai: true }) }));
+  await p.route("**/api/bat-tu/bai", (r) => r.request().method() === "POST"
+    ? r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ trang_thai: "dang", che_do: "buoc", tien_do: { xong: 0, tong: 10, chuong: Array.from({ length: 10 }, (_, i) => ({ so: i + 1, ten: `Chương ${i + 1}`, trang_thai: "cho" })) } }) })
+    : r.continue());
+  await p.route("**/api/bat-tu/buoc", (r) => r.fulfill({ status: 503, contentType: "application/json", body: JSON.stringify({ trang_thai: "loi", loi: "Máy AI đang bận thử nghiệm." }) }));
+  await vao(p, "/ho-so/kiemketai999/bat-tu#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026");
+  await p.waitForSelector(".bt-chay-ai", { timeout: 25000 });
+  await p.locator(".bt-chay-ai").click();
+  await p.waitForSelector(".bt-nen-hang .bt-loi-c", { timeout: 10000 });
+  ok(await p.locator(".bt-luan .tabs [role='tab']").count() === 11 && await p.locator(".bt-luan .bt-loi").count() === 0, "bước AI lỗi tự quay về Bài nền đủ 11 tab, không khóa màn lỗi");
+  ok((await p.locator(".bt-nen-hang .bt-loi-c").innerText()).includes("Máy AI đang bận thử nghiệm."), "hiện câu báo lỗi AI ngay trên Bài nền");
+  await p.reload({ waitUntil: "networkidle" });
+  await p.waitForSelector(".bt-luan .tabs", { timeout: 15000 });
+  ok(await p.locator(".bt-luan .tabs [role='tab']").count() === 11 && await p.locator(".bt-dang").count() === 0, "tải lại trang mở thẳng Bài nền, không kẹt trạng thái đang luận");
+  const loiAiTest = p._loi.filter((x) => !/503/.test(x));
+  ok(loiAiTest.length === 0, "không lỗi trang ngoài 503 giả lập AI", loiAiTest.join(" | "));
+  await ctx.close();
+}
+
 await b.close();
 console.log(`\n${dat} đạt, ${truot} trượt`);
 process.exit(truot ? 1 : 0);

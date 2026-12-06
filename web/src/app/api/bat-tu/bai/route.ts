@@ -30,7 +30,7 @@ export async function GET(req: Request) {
   if (kq.code !== 0) return Response.json({ trang_thai: "nen" }, { headers: { "cache-control": "no-store" } });
   try {
     const j = JSON.parse(kq.out);
-    if (j.loi_ai) return Response.json({ trang_thai: "loi", loi: j.loi_ai }, { headers: { "cache-control": "no-store" } });
+    if (j.loi_ai) return Response.json({ trang_thai: "nen", co_ai: true, loi_ai: j.loi_ai }, { headers: { "cache-control": "no-store" } });
     if (j.dang) {
       const res: Record<string, unknown> = { trang_thai: "dang", tien_do: j.tien_do };
       if (j.bai_luan) {

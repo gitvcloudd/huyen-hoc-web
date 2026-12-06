@@ -378,6 +378,10 @@
 .bt-dang,.bt-loi,.bt-chua{width:100%;max-width:none;margin-top:18px;padding:20px 22px;border:1px solid var(--rule);border-radius:16px;background:var(--bg)}
 .bt-dang h2,.bt-loi h2,.bt-chua h2{margin:0 0 8px;font-family:var(--f-disp);font-size:22px;font-weight:400}
 .bt-dang p,.bt-loi p,.bt-chua p{margin:0 0 10px;font-size:15.5px;line-height:1.6;color:var(--ink2)}
+.bt-dang-act{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.bt-dang-nen{min-height:44px;min-width:44px;padding:8px 18px;border:0;border-radius:999px;background:var(--c-btn-dark);color:var(--c-btn-dark-fg);font-size:14px;font-weight:700;cursor:pointer}
+.bt-dang-dung{min-height:44px;min-width:44px;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--soft);color:var(--ink);font-size:14px;font-weight:600;cursor:pointer}
+.bt-dang-dung:hover,.bt-dang-dung:focus-visible{border-color:var(--ink2)}
 .bt-dang-t{height:8px;border-radius:4px;background:var(--soft);overflow:hidden;box-shadow:inset 0 0 0 1px var(--rule)}
 .bt-dang-t i{display:block;height:100%;background:var(--bt-nhan)}
 .bt-dang-n{margin:6px 0 12px!important;font-family:var(--f-mono);font-size:13px!important}
