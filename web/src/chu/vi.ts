@@ -294,6 +294,10 @@ export const BAT_TU = {
   cachDoc: "Cách đọc",
   docBai: "Đọc bài",
   xemCanCu: "Xem căn cứ",
+  nguonLuan: "Bản luận",
+  baiSau: "Bài sâu",
+  baiNen: "Bài nền",
+  khongTaiGoi: "Không tải được dữ liệu luận nền.",
   anhKhay: "Ảnh lá số (PNG)",
   goiY: (nam: number | string) => [`Năm ${nam} công việc của mình thế nào?`, "Dụng thần của mình là gì, nên làm gì để bổ?", "Đại vận hiện tại nên để ý điều gì?"],
   chuong: "Chương",
@@ -325,7 +329,7 @@ export const BAT_TU = {
   nhatChuNho: " · Nhật chủ",
   dung: "Dụng", hi: "Hỉ", ky: "Kỵ", cach: "Cách",
   mayDo: "Tỉ lệ ngũ hành",
-  chuaDanhDau: "Chưa có bài luận nên chưa đánh dấu Dụng, Hỉ, Kỵ",
+  chuaDanhDau: "Bài nền chưa ấn định Dụng, Hỉ, Kỵ",
   vongDoi: "vòng đôi: Dụng", vongDon: "vòng đơn: Hỉ", vongDut: "vòng đứt: Kỵ",
   thanVuong: "Thân vượng hay nhược",
   nhatChuNac: (nac: string) => `Nhật chủ ${nac}`,
@@ -415,8 +419,7 @@ export const LUAN = {
     moDoc: "Đã xong · Mở đọc", dangViet: "Đang viết", cho: "Chờ",
   },
   loi: { tieuDe: "Chưa tải được bài luận", laSoVanDung: "Lá số bên cạnh vẫn đúng vì tính riêng.", thuLai: "Thử lại" },
-  /** Trạng thái "chưa có bài" (07_BAN_GIAO_MA_WEB.md: phải bỏ khi có bài nền). */
-  chua: { tieuDe: "Chưa có bài luận cho hồ sơ này.", moTa: "Hiện mới hiển thị lá số và các thông số cơ bản." },
+  ghiChuNen: "Đây là bản luận nền tự tổng hợp từ cấu trúc bốn trụ và cổ thư đã số hóa, trình bày xu hướng tổng quát và chưa ấn định Dụng, Hỉ hay Kỵ thần.",
   chuaCoChuong: "Bài chưa có chương này.",
 };
 
@@ -475,7 +478,7 @@ export const PHUONG_PHAP = {
       tieuDe: "Bát Tự và Tứ Trụ",
       doan: [
         "Bốn trụ, tàng can, quan hệ can chi, ngũ hành và đại vận được tính theo đúng tiết khí, đối khớp từ bộ tính của dự án.",
-        "Bài luận nền chung cho mọi hồ sơ Bát Tự sẽ được bổ sung tiếp ở chặng kế tiếp.",
+        "Cả Tử Vi và Bát Tự đều có bài luận nền tổng hợp trực tiếp trên trình duyệt kèm căn cứ từng đoạn.",
       ],
     },
     {

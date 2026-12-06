@@ -214,7 +214,7 @@ p.pb{margin:4px 0 0}
 @media (max-width:760px){
   .tabs,html[data-theme="am"] .tabs{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px;padding:0 0 8px}
   .tabs-hang{display:contents}
-  .tabs button,html[data-theme="am"] .tabs button{min-height:44px;min-width:44px;padding:7px 13px}
+  .tabs button,html[data-theme="am"] .tabs button{flex:none;min-height:44px;min-width:44px;padding:7px 13px}
 }
 
 /* Thu gọn form /lap-la-so trên màn đầu 1440x900 */

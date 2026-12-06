@@ -100,11 +100,13 @@ for (const mon of MON) {
   t = (await docPdf(r.buf)).trang.join("\n");
   ok(r.anChecked === "false" && t.includes(TEN), `${mon.ten}: đã chọn "Kèm tên" khi chia sẻ thì mặc định in tên`);
 }
-console.log("== Bát Tự chưa có bài: vẫn in được lá số");
+console.log("== Bát Tự hồ sơ mới (bài nền): in đủ lá số và bài nền");
 {
-  const r = await inPdf({ url: "/ho-so/kieminchuacobai/bat-tu#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026", theme: "sang", cho: "#ban .bt-tru" });
+  const r = await inPdf({ url: "/ho-so/kiemnenbattu/bat-tu#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026", theme: "sang", cho: ".bt-luan .tabs" });
   const { trang } = await docPdf(r.buf);
-  ok(trang.length === 1 && trang[0].includes("Vấn Thiên Các · Bát Tự · 19/9/1990"), "một trang lá số", `${trang.length} trang`);
+  const toanBo = trang.join(" ").replace(/\s+/g, " ");
+  ok(trang.length >= 4 && trang.length <= 25 && trang[0].includes("Vấn Thiên Các · Bát Tự · 19/9/1990"), "bài nền đủ trang in", `${trang.length} trang`);
+  ok(toanBo.includes("Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ."), "PDF bài nền có nguyên văn khuyến cáo Chương 7");
 }
 await b.close();
 console.log(truot ? `\nTRƯỢT ${truot}` : "\nTất cả đạt");

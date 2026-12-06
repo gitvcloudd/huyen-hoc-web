@@ -1,4 +1,4 @@
-import type { BaiLuan, ChuongBai, ChuongPL, DoChac, KetLuan, Khoi, MucBai, NamVan, PhieuLuan } from "../../bat-tu/doi.ts";
+import type { BaiLuan, ChuongBai, ChuongPL, KetLuan, Khoi, MucBai, NamVan, PhieuLuan } from "../../bat-tu/doi.ts";
 import { stableIndex } from "../tu-vi/sha256.ts";
 import { TT_SLUG } from "./khop.ts";
 import type { DacTrungBatTu, GoiBatTu, KetQuaBatTuNen, KetQuaKhopBatTu, UngVienBatTu } from "./types.ts";
@@ -166,7 +166,7 @@ export function vietBaiVaPhieu(
       if (uv.ma_the) truongK.ma_the = String(uv.ma_the);
 
       const dcRaw = uv.do_chac || "nói kèm điều kiện";
-      const doChac: DoChac = dcRaw === "nói thẳng" || dcRaw === "nói kèm điều kiện" || dcRaw === "xu hướng"
+      const doChac: string = dcRaw === "nói thẳng" || dcRaw === "nói kèm điều kiện" || dcRaw === "xu hướng"
         ? dcRaw
         : "nói kèm điều kiện";
 

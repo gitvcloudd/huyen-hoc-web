@@ -13,7 +13,7 @@ Tên trang: **Vấn Thiên Các** (một chỗ duy nhất: `TEN_TRANG` trong `we
 3. Trang Bát tự đủ giao diện (bàn tứ trụ, đường nối, ngũ hành, thước vận, khung luận hai chế độ, tương tác hai chiều). Kiểm tự động, đã xem bằng mắt ở ba theme.
 4. Bộ tính Bát tự là script Python thật; lúc dựng chép vào `web/bo-tinh/bat_tu` sau khi kiểm SHA-256 với bản gốc. Kết quả qua web trùng từng byte với chạy tay.
 5. Năm xem theo ngày hiện tại (giờ Việt Nam), ranh năm do bộ tính quyết. Thông tin sinh nằm ở phần `#` của đường dẫn, không lên máy chủ.
-6. **Tử Vi đã có bài luận nền thật (Nam phái, 13 chương)** kèm mục "Căn cứ sách" tải lười trích dẫn nguyên văn theo cung. Riêng Bát tự mới có bài cho lá số giả và ba ca người thật (chỉ ở máy nhà); hồ sơ mới vẫn hiện "Chưa có bài luận cho hồ sơ này" cho tới WP8.
+6. **Cả Tử Vi (Nam phái, 13 chương) lẫn Bát Tự (10 chương, `WP8`) đều đã có bài luận nền thật chạy tại chỗ trên trình duyệt**, kèm nút chuyển **Bài sâu / Bài nền** cho các hồ sơ có sẵn bài R12 (lá số giả `12/08/1994` và 3 ca cục bộ khi bật `BAT_TU_CA_MAU=1`), bỏ hẳn trạng thái `ChuaCo` (xem `BAO_CAO_WP8.md`).
 7. "Đang luận" và "lỗi" chạy bằng dữ liệu giả lập (`?gia=dang`, `?gia=loi`). Đường ống luận thật là Việc 3.
 8. Có lớp mã vào trang tối thiểu (`MA_VAO_TRANG`). Chưa có lớp riêng tư đầy đủ (F8).
 9. Chưa triển khai Vercel (D8 hoãn); các bước dự kiến ở Phần 10. Hỏi AI chưa nối. Xem hợp, Thư viện là trang "Sắp có"; `/phuong-phap` đã có nội dung về lịch pháp, hai môn, giới hạn đọc và dòng phiên bản kỹ thuật.
@@ -145,11 +145,11 @@ web/
 - trang lưu kết quả trong sessionStorage theo băm (hồ sơ, năm xem, phiên bản bộ tính);
 - kiểm khớp: `scripts/bat-tu/kiem_khop.mjs`, 4/4 ca trùng từng byte.
 
-**Bài R12, căn cứ → chữ, hợp đồng API "đang luận":** như Việc 2 (xem `VIEC2_BAO_CAO.md`, Giai đoạn 4, 5). `GET /api/bat-tu/bai?ma=` trả `trang_thai` `xong` | `dang` (kèm `tien_do`, chương đã xong) | `chua` | `loi`.
+**Bài R12, căn cứ → chữ, hợp đồng API "đang luận":** như Việc 2 (xem `VIEC2_BAO_CAO.md`, Giai đoạn 4, 5). `GET /api/bat-tu/bai?ma=` trả `trang_thai` `xong` | `dang` (kèm `tien_do`, chương đã xong) | `nen` | `loi` (riêng `nen` khi không có bài R12 tĩnh; `?gia=dang` / `?gia=loi` giữ nguyên để kiểm UI).
 
-**Trạng thái `chua`** ("Phần luận tự động chưa nối. Trang đang hiện lá số và các phép tính."): **phải bỏ khi có bài nền Bát tự** (WP8): hồ sơ nào cũng có bài nền ngay, API không còn trả `chua` cho hồ sơ lập từ trang nhập.
+**Trạng thái `chua` (`ChuaCo`):** **đã xóa bỏ hoàn toàn ở WP8.3b** (`06/12/2026`). Mọi hồ sơ Bát Tự lập từ trang nhập tự động tải gói `public/goi-luan/bat_tu/v1/` qua `taiGoiBatTu()` (`src/lib/luan/bat-tu/tai-goi.ts`) để dựng bài nền 11 tab ngay trên trình duyệt; các ca R12 có nút chuyển **"Bài sâu" / "Bài nền"**.
 
-**Chỗ cắm gói dữ liệu luận** (`04` mục 8): chưa có. Đề xuất như Việc 2: gói ở `web/src/du-lieu/goi-luan/` hoặc `GET /api/luan/goi`; bộ ghép ở `web/src/lib/luan/`; đầu ra đổi sang `PhieuLuan`, `BaiLuan` của `doi.ts`, trả qua `GET /api/bat-tu/bai` với `nguon: "nen"`.
+**Gói dữ liệu & bộ ghép Bát Tự nền (`WP8`):** nguồn ở `luan/goi/bat_tu/v1/` (`mo_ta.json`, `y_luan.json`, `loi.json`, `can_cu.json`), `chep_goi_luan.mjs` kiểm SHA-256 và chép sang `web/public/goi-luan/bat_tu/v1/`; bộ ghép TypeScript tại `web/src/lib/luan/bat-tu/*`.
 
 ## Phần 5. Kiểm tra
 
@@ -164,6 +164,7 @@ Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng c�
 | Kiểm khớp bộ tính | `BAT_TU_CA_MAU=1 node scripts/bat-tu/kiem_khop.mjs` (máy chủ chạy không có biến này thì chỉ chạy lá số giả) | phieu.json, phieu_may.json qua web so với chạy thẳng script | trùng từng byte | 4/4, 5 s | 4/4, 6 s |
 | Bộ đổi bài luận | `node scripts/bat-tu/kiem_doi.mjs` | đổi phiếu luận và bài của ba ca | khớp `BAO_CAO.md` của gói | 3/3 | 3/3, dưới 1 s |
 | Kiểm khớp luận Tử Vi | `node scripts/tu-vi/kiem_khop_luan.mjs` | SHA-256 15/15 tệp, 50 vector (650 chương) TS vs Python, 100% `can_cu_ids` | khớp từng byte, `< 1.000 ms` | chưa có | **WP7 (03/12):** 50/50 khớp từng byte, TB 17,9 ms (max 35,4 ms), 0 thiếu căn cứ |
+| Kiểm khớp luận Bát Tự | `node scripts/bat-tu/kiem_khop_luan.mjs` | SHA-256 `mo_ta.json` + 3 tệp, 50 vector TS vs Python, `KHUYEN_CAO_7`, loại trừ `TY-01..04, TY-09` | khớp từng byte, `< 50 ms`, chip `>= 85%` | chưa có | **WP8 (06/12):** 50/50 khớp từng byte, TB 6,86 ms (max 23,85 ms), chipMin 96,61% |
 | Căn cứ → chữ | `node scripts/bat-tu/kiem_can_cu.mjs` | tỉ lệ chip tra được ô | ghi số | 367/554 (66%) | 367/554 (66%) |
 | Tương phản | `node scripts/kiem/kiem_tuong_phan.mjs dong` | 87 cặp biến mỗi theme và chữ thật trên nền thật, 19 trang/trạng thái × 3 theme | chữ 4,5:1 (lớn 3:1), nét 3:1 | đạt hết | đạt hết, 102 s |
 | Trợ năng | `node scripts/kiem/kiem_tro_nang.mjs` | vùng chạm 44 px, tên nút, nhãn ô nhập, alt ảnh ở khổ 390; **mới:** không tràn ngang ở khổ 390, thêm trang 404 và trang nhập mã; phóng 200% | 0 chỗ sai | đạt hết | đạt hết, 37 s |
@@ -177,9 +178,9 @@ Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng c�
 | Bộ ảnh Việc 2b | `node scripts/kiem/chup_2b.mjs ../docs/thiet_ke/viec2b_anh` | 11 trạng thái × 1440, 390 × 3 theme, cộng ảnh hai phương án biểu tượng; báo tràn ngang, lỗi console | không tràn, không lỗi | chưa có | 66 ảnh và ảnh biểu tượng, không tràn, không lỗi (sau khi sửa thanh đầu ở 390), khoảng 3 phút |
 | Bộ ảnh Việc 2 | `node scripts/kiem/chup.mjs <thư mục> [khổ] [theme] [trạng thái]` | bộ ảnh của Việc 2 | không tràn, không lỗi | 90 ảnh, không lỗi | không chạy lại (bộ Việc 2b thay) |
 
-Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới và bố cục sau Việc 1. **Lần chạy mới nhất (04/12/2026, nhánh `viec1-giao-dien`):** `lint_chu` (`chan=0`), `tsc` (0 lỗi), `eslint` (0 lỗi), `next build`, `kiem_khop_luan` (`50/50`), `kiem_khop` (lá số giả `1/1`), `kiem_doi` (`3/3`), `kiem_can_cu`, `kiem_hau_truong` (`110/110`), `kiem_tuong_tac_tu_vi` (Chromium + WebKit `45/45`), `kiem_tuong_tac_bat_tu` (Chromium + WebKit `55/55`), `kiem_tro_nang` (Chromium + WebKit), `kiem_la_so_tu_vi`, `so_tu_vi` (`18/18` trùng sau khi lọc nhiễu ghép lớp/ClearType đơn kênh), `kiem_tuong_phan` (`87/87` × 3 theme), `kiem_duong_noi` (`105/105`), `kiem_in` (`Tử Vi` 29 trang × 3, `Bát Tự` 15 trang × 3) và `chup_2b.mjs ../docs/thiet_ke/viec1_anh` (67 ảnh) đều đạt hoàn toàn (`VIEC1_GIAO_DIEN_BAO_CAO.md`).
+Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới, bố cục sau Việc 1 và bài nền Bát Tự ở WP8. **Lần chạy mới nhất (06/12/2026, nhánh `wp8-bat-tu-nen`):** `lint_chu` (`chan=0` trên 7 YAML + `vi.ts`), `cham.py` (`50/50` đạt 10/10 cổng), rà soát 50 câu (`50/50`, TB `4,44/5`), `bat-tu/kiem_khop_luan.mjs` (`50/50` từng byte, TB `6,86 ms`), `tu-vi/kiem_khop_luan.mjs` (`50/50`), `tsc` (0 lỗi), `eslint` (0 lỗi), `next build`, `kiem_khop` (`4/4` giả + `7/7` cờ nhà), `kiem_doi` (`3/3`), `kiem_can_cu`, `kiem_hau_truong` (`110/110`), `kiem_tuong_tac_tu_vi` (`45/45`), `kiem_tuong_tac_bat_tu` (Chromium + WebKit `66/66`), `kiem_tro_nang` (Chromium, 0 lỗi trên 16 màn `390px` + `200%`), `kiem_tuong_phan` (`87/87` × 3 theme), `kiem_in` (`Tử Vi` 29 trang × 3, `Bát Tự` sâu 26 trang × 3, `Bát Tự nền` 17 trang) và 2 ảnh đối chiếu tại `docs/thiet_ke/wp8_anh/` đều đạt hoàn toàn (`BAO_CAO_WP8.md`).
 
-**Kiểm tự động trên GitHub** (`.github/workflows/kiem-web.yml`, từ Việc 2b Giai đoạn 7, bổ sung `kiem_khop_luan.mjs` ở WP7): mỗi lần đẩy lên mọi nhánh và mỗi pull request, trên Ubuntu: lint, kiểu, dựng, kiểm khớp (lá số giả), kiểm khớp luận Tử Vi 50 vector, hậu trường, tương tác Tử Vi, tương tác Bát tự, trợ năng trên Chromium và WebKit; khoảng 7 phút. Bước đầu thất bại nếu `BAT_TU_CA_MAU` được đặt. Các bộ dài (đường nối, ô cung, so điểm ảnh, tương phản, bộ ảnh) vẫn chạy ở máy nhà. Bật bảo vệ nhánh `main`: hướng dẫn ở `VIEC2B_BAO_CAO.md`, Giai đoạn 7. Thêm một bộ kiểm vào máy kiểm: thêm một bước `run:` trong tệp workflow, giữ tổng thời gian dưới 8 phút.
+**Kiểm tự động trên GitHub** (`.github/workflows/kiem-web.yml`, từ Việc 2b Giai đoạn 7, bổ sung `tu-vi/kiem_khop_luan.mjs` ở WP7 và `bat-tu/kiem_khop_luan.mjs` ở WP8): mỗi lần đẩy lên mọi nhánh và mỗi pull request, trên Ubuntu: lint, kiểu, dựng, kiểm khớp (lá số giả), kiểm khớp luận Tử Vi 50 vector, kiểm khớp luận Bát Tự 50 vector, hậu trường, tương tác Tử Vi, tương tác Bát tự, trợ năng trên Chromium và WebKit; khoảng 7–8 phút. Bước đầu thất bại nếu `BAT_TU_CA_MAU` được đặt. Các bộ dài (đường nối, ô cung, so điểm ảnh, tương phản, bộ ảnh) vẫn chạy ở máy nhà. Bật bảo vệ nhánh `main`: hướng dẫn ở `VIEC2B_BAO_CAO.md`, Giai đoạn 7. Thêm một bộ kiểm vào máy kiểm: thêm một bước `run:` trong tệp workflow, giữ tổng thời gian dưới 8 phút.
 
 **Ảnh chuẩn so điểm ảnh:** `so_tu_vi.mjs` dựng ảnh từ `docs/thiet_ke/phuong_an/pa4_kieu_ouranic.html` mỗi lần chạy, so với trang Next.js; nên truyền thư mục riêng (ví dụ `../docs/thiet_ke/viec1_anh/so_tu_vi`) để không ghi đè thư mục lịch sử `docs/thiet_ke/viec2_anh/so_tu_vi/`. Chỉ so khung lá số; đổi giao diện Tử Vi có chủ đích thì sửa nguồn PA4, dựng bằng `dung_pa4.mjs` rồi chép CSS bằng `chep_css_pa4.mjs`.
 
@@ -228,7 +229,7 @@ Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới và bố cục sau V
 
 | Mục | Mô tả | Mức | Cách sửa đề xuất | Tệp |
 |---|---|---|---|---|
-| Trạng thái "chưa có bài" | phải bỏ khi có bài nền Bát tự | nên sửa ở WP8 | API không trả `chua` cho hồ sơ lập từ trang nhập; bỏ `ChuaCo` | `KhungLuan.tsx`, `api/bat-tu/bai/route.ts` |
+| Trạng thái "chưa có bài" (`ChuaCo`) | ~~phải bỏ khi có bài nền Bát tự~~ | **Đã xong (WP8.3b)** | Đã xóa `ChuaCo` và nhánh `chua` cho hồ sơ nhập; `api/bat-tu/bai` trả `{ trang_thai: "nen" }` và trang dựng bài nền tại chỗ | `KhungLuan.tsx`, `api/bat-tu/bai/route.ts` |
 | Ô căn cứ theo đoạn | ở cuối chương, không theo đoạn | để sau | khi phiếu nối đoạn → K | `KhungLuan.tsx` |
 | Nhãn độ chắc | nhãn R12, không phải ba nhãn của yêu cầu | để sau | chờ dự án Bát Tự | `KhungLuan.tsx` |
 | Vùng chạm nhãn đường nối | 28–32 px (người dùng chốt giữ, D10) | đã chốt | giữ | `bat-tu.css` |
