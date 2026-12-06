@@ -2,7 +2,13 @@
 
 Chép từ `BAT_TU_WORKSPACE\08_R11_CLAUDE\` (bản gốc vẫn ở đó; sửa skill và tri thức thì sửa ở bản gốc rồi chép lại sang đây). Đọc kèm `..\docs\BAN_GIAO.md`.
 
-## 1_skill_R12.4/ — skill luận bản hiện hành (từ 05/12/2026)
+## 1_skill_R12.5/ — skill luận bản hiện hành (từ 06/12/2026)
+
+| Tệp | Dùng làm gì |
+| --- | --- |
+| `LUAN_BAT_TU_R12.5_2026-12-06.zip` (SHA-256 bắt đầu `d1f913534dc02d14`) | gói hiện hành cho Antigravity và đường AI tách bước (`R12.5`, hợp đồng `1.0`, `86` tệp). Bổ sung `prompts/` (`MANIFEST_BUOC.json` + 8 tệp prompt), `scripts/chay_tach_buoc.py` (`R12-api 1.0`, ẩn danh `B4`), `kiem_phieu.py` (`2.3` hỗ trợ `--buoc nen`), `kiem_bai.py` (`2.3` hỗ trợ `--chuong 1..10`, `tom-tat`); giữ nguyên 100% logic `R12.4` và `HOP_DONG_PHIEU.md` `1.0`. |
+
+## 1_skill_R12.4/ — bản tiền nhiệm (05/12/2026)
 
 | Tệp | Dùng làm gì |
 | --- | --- |

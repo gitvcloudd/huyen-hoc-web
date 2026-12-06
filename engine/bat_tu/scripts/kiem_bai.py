@@ -18,7 +18,7 @@ except Exception:
     pass
 from collections import Counter
 
-VERSION = 'R12-kiem 2.2'
+VERSION = 'R12-kiem 2.3'
 
 CHUONG = [
     ('Chương 1. Bản thể, tính cách và con đường học tập',
@@ -94,16 +94,241 @@ def sentences(text):
     return out
 
 
+def _kiem_van_phong(raw_body, loi, nhac):
+    """Kiểm luật văn phong thân bài chung trên một danh sách dòng văn xuôi đã bỏ tiêu đề/bảng."""
+    body = [(i, re.sub(r'\s*<!--\s*[^>]+\s*-->', '', l).rstrip()) for i, l in raw_body]
+    body = [(i, l) for i, l in body if l.strip()]
+    body_text = '\n'.join(l for i, l in body)
+    for t in THUAT_NGU:
+        pat = r'(?<![A-Za-zÀ-ỹ])' + re.escape(t) + r'(?![A-Za-zÀ-ỹ])'
+        hits = [i for i, l in body if re.search(pat, l)]
+        if hits:
+            loi.append('Thuật ngữ "%s" trong thân bài, dòng %s.' % (t, ', '.join(map(str, hits[:8]))))
+    for t in PHONG_DAI:
+        hits = [i for i, l in body if t in l.lower()]
+        if hits:
+            loi.append('Từ phóng đại hoặc xếp hạng "%s", dòng %s.' % (t, ', '.join(map(str, hits[:8]))))
+    for p in TU_XUNG:
+        hits = [i for i, l in body if re.search(p, l, re.I)]
+        if hits:
+            loi.append('Người viết tự xưng (%s), dòng %s.' % (re.sub(r'\(\?<![^)]*\)|\\b', '', p), ', '.join(map(str, hits[:8]))))
+    for cum in CUM_DICH_MAY:
+        hits = [i for i, l in body if cum in l.lower()]
+        if hits:
+            loi.append('Cụm diễn đạt dịch máy hoặc gượng trong thân bài "%s", dòng %s.' % (cum, ', '.join(map(str, hits[:8]))))
+    for i, l in body:
+        if '—' in l or ' – ' in l:
+            loi.append('Gạch ngang dài, dòng %d.' % i)
+        if re.search(r'\([^)]*\)', l) and not re.match(r'^\d+\.', l.strip()):
+            nhac.append('Ngoặc đơn giữa câu, dòng %d.' % i)
+        if re.search(r'[A-Za-zÀ-ỹ]/[A-Za-zÀ-ỹ]', l):
+            loi.append('Dấu "/" trong câu, dòng %d.' % i)
+        if re.match(r'^\s*[-*•]\s', l):
+            loi.append('Gạch đầu dòng trong thân bài, dòng %d.' % i)
+        if '!' in l:
+            nhac.append('Câu cảm thán, dòng %d.' % i)
+        for m in re.finditer(r'([^,.;:]{1,60}), (và|rồi|chứ|hơn là) ', l):
+            if len(words(m.group(1))) <= 8:
+                nhac.append('Dấu phẩy trước "%s" sau vế ngắn, dòng %d: "...%s, %s".' % (m.group(2), i, m.group(1)[-30:], m.group(2)))
+    for t in HOA_MY:
+        hits = [i for i, l in body if t in l.lower()]
+        if hits:
+            nhac.append('Hình ảnh ẩn dụ "%s", dòng %s: kiểm xem có thêm thông tin không.' % (t, ', '.join(map(str, hits[:5]))))
+    for t in ('khắc vợ', 'khắc chồng', 'khắc cha', 'khắc mẹ', 'tuổi thọ', 'đoản thọ', 'yểu mệnh', 'ngồi tù', 'tù tội', 'bần tiện', 'hèn kém'):
+        hits = [i for i, l in body for m in re.finditer(re.escape(t), l.lower()) if 'không' not in l.lower()[max(0, m.start() - 140):m.start()]]
+        if hits:
+            loi.append('Lời cổ hoặc ngoài ranh giới "%s", dòng %s.' % (t, ', '.join(map(str, hits[:8]))))
+    sents = sentences(body_text)
+    for s in sents:
+        if len(words(s)) > 60:
+            loi.append('Câu quá 60 từ (%d từ): "%s..."' % (len(words(s)), s[:80]))
+    return body, body_text, sents
+
+
+def kiem_chuong_le(a, lines, sec, P):
+    """Kiểm một phần tách bước (--chuong tom-tat hoặc 1..10)."""
+    loi, nhac = [], []
+    ch = a.chuong.strip().lower()
+    if ch == 'tom-tat':
+        if not any(s['ten'] == 'Tóm tắt tổng quan' for s in sec):
+            loi.append('Thiếu tiêu đề "## Tóm tắt tổng quan".')
+        raw_body = [(i, l) for i, l in enumerate(lines, 1) if l.strip() and not l.startswith('#') and not is_table(l)]
+        _, body_text, sents = _kiem_van_phong(raw_body, loi, nhac)
+        tong = len(words(body_text))
+        if tong < 80:
+            loi.append('Tóm tắt tổng quan quá ngắn (%d từ, cần >= 80 từ).' % tong)
+        elif tong > 500:
+            nhac.append('Tóm tắt tổng quan hơi dài (%d từ, nên gọn trong 150 đến 350 từ).' % tong)
+        print('KIỂM BÀI (%s) [tom-tat]: %s (%d từ, %d câu)' % (VERSION, a.bai, tong, len(sents)))
+        print('\nPHẢI SỬA (%d):' % len(loi))
+        for x in loi:
+            print('- ' + x)
+        print('\nNÊN XEM LẠI (%d):' % len(nhac))
+        for x in nhac[:30]:
+            print('- ' + x)
+        print('\nKẾT QUẢ CHƯƠNG tom-tat: ' + ('ĐẠT' if not loi else 'CHƯA ĐẠT'))
+        return 0 if not loi else 1
+
+    try:
+        k = int(ch)
+        if not 1 <= k <= 10:
+            raise ValueError()
+    except ValueError:
+        print('Tham số --chuong chỉ nhận "tom-tat" hoặc số từ 1 đến 10.', file=sys.stderr)
+        return 2
+
+    ten, tieu_muc = CHUONG[k - 1]
+    h1 = [s for s in sec if s['cap'] == 1]
+    if not h1:
+        loi.append('Thiếu tiêu đề chương "# %s".' % ten)
+        c = None
+    else:
+        c = h1[0]
+        hop_c9 = (k == 9 and c['ten'].startswith('Chương 9. Nguyên tắc làm việc, giấy tờ'))
+        if not c['ten'].startswith(ten) and not hop_c9:
+            loi.append('Tiêu đề dòng %d: "%s" không đúng mẫu "%s".' % (c['dong'], c['ten'], ten))
+        subs = [s['ten'] for s in sec[sec.index(c) + 1:] if s['cap'] == 2]
+        if subs != tieu_muc:
+            loi.append('Tiểu mục %s, cần đúng %s.' % (subs or 'không có', tieu_muc or 'không có tiểu mục'))
+
+    raw_body = [(i, l) for i, l in enumerate(lines, 1) if l.strip() and not l.startswith('#') and not is_table(l)]
+    body, body_text, sents = _kiem_van_phong(raw_body, loi, nhac)
+    for i, l in enumerate(lines, 1):
+        if is_table(l) and ('–' in l or '—' in l or re.search(r'\d\s*-\s*\d', l)):
+            loi.append('Dòng bảng %d dùng gạch nối cho khoảng thời gian hoặc tuổi; viết bằng chữ "đến".' % i)
+    tong = len(words(body_text))
+    if tong < (200 if k <= 6 else 120):
+        loi.append('Chương %d quá ngắn (%d từ).' % (k, tong))
+
+    pl_txt = open(a.phieu_luan, encoding='utf-8').read() if a.phieu_luan else ''
+    if pl_txt and k <= 9:
+        m3 = re.search(r'^D3\s*\|.*?hình thức:\s*([^|]+)', pl_txt, re.M)
+        ht = m3.group(1).lower() if m3 else ''
+        if not re.search(r'(tổ chức|làm thuê|công ty|cơ quan|doanh nghiệp|nhân viên)', ht):
+            vp = re.findall(r'(?<![a-zà-ỹđ])(cơ quan|công sở|cấp trên|sếp|buổi họp|cuộc họp|phòng ban|trưởng nhóm|lãnh đạo|văn phòng)(?![a-zà-ỹđ])', body_text.lower())
+            if len(vp) > 1:
+                loi.append('Chương %d dùng %d từ ngữ kiểu văn phòng (%s) khi D3 không ghi làm trong tổ chức.' % (k, len(vp), ', '.join(sorted(set(vp)))))
+        k_ton_tai = set(re.findall(r'^(K%d\.\d+)\s*\|' % k, pl_txt, re.M))
+        k_rieng = set(re.findall(r'^(K%d\.\d+)\s*\|\s*Riêng\b' % k, pl_txt, re.M | re.I))
+        k_trong_bai = []
+        for l in lines:
+            for m_tag in re.finditer(r'<!--\s*([^>]+?)\s*-->', l):
+                k_trong_bai.extend(re.findall(r'\bK\d+\.\d+\b', m_tag.group(1)))
+        if not k_trong_bai:
+            loi.append('Chương %d chưa có thẻ ẩn <!-- K%d.x -->.' % (k, k))
+        else:
+            sai_ma = sorted(set(k_trong_bai) - k_ton_tai)
+            if sai_ma:
+                loi.append('Thẻ <!-- K... --> trỏ sai chương hoặc không có trong Phiếu luận Chương %d: %s.' % (k, ', '.join(sai_ma)))
+            thieu_rieng = sorted(k_rieng - set(k_trong_bai))
+            if thieu_rieng:
+                loi.append('Kết luận mức Riêng của Chương %d chưa xuất hiện trong thẻ <!-- K... -->: %s.' % (k, ', '.join(thieu_rieng)))
+
+    if k == 5:
+        t5l = body_text.lower()
+        for m in re.finditer(r'(?<![a-zà-ỹđ])năm (\d{4})[^.]{0,40}?(cưới|kết hôn|chia tay|ly hôn|lấy vợ|lấy chồng)', t5l):
+            loi.append('Chương 5 gắn năm %s với "%s"; chỉ nói khoảng năm chuyện tình cảm có bước tiến hoặc thay đổi đáng chú ý.' % (m.group(1), m.group(2)))
+        if not re.search(r'(kể|chia sẻ|cho biết|gửi)[^.]{0,80}(mốc|năm)', t5l):
+            loi.append('Chương 5 thiếu câu mời người xem kể một mốc thật (năm gặp người yêu, năm chia tay, năm về sống chung).')
+        if pl_txt:
+            m5 = re.search(r'^T5\s*\|.*?khoảng năm:\s*([^|]+)', pl_txt, re.M)
+            if m5:
+                ys = re.findall(r'\d{4}', m5.group(1))
+                if ys and not all(y in body_text for y in (ys[0], ys[-1])):
+                    loi.append('Chương 5 chưa nói khoảng năm %s của dòng T5.' % m5.group(1).strip())
+
+    if k == 7:
+        t7 = ' '.join(l for _, l in raw_body)
+        if KHUYEN_CAO_7 not in t7:
+            loi.append('Chương 7 thiếu câu khuyến cáo đúng nguyên văn: "%s"' % KHUYEN_CAO_7)
+        for t in TRIEU_CHUNG:
+            if t in t7.lower():
+                loi.append('Chương 7 có triệu chứng hẹp hoặc tên bệnh: "%s".' % t)
+        if pl_txt:
+            m7 = re.search(r'^H7\s*\|.*?hệ:\s*([^|]+)', pl_txt, re.M)
+            he = [x.strip().lower() for x in m7.group(1).split(',') if x.strip()] if m7 else []
+            for sent in sentences(t7):
+                cl = sent.lower()
+                co_he = any(re.search(r'(?<![a-zà-ỹđ])' + re.escape(h) + r'(?![a-zà-ỹđ])', cl) for h in he)
+                khen = re.search(r'(?<![a-zà-ỹđ])(khá tốt|rất tốt|tốt|vững|ổn định|khỏe mạnh|dồi dào|bền bỉ)(?![a-zà-ỹđ])', cl)
+                khuyen = re.search(r'(?<![a-zà-ỹđ])(giữ|duy trì|nên|cần|hãy|để|tập)(?![a-zà-ỹđ])', cl)
+                if co_he and khen and not khuyen:
+                    loi.append('Chương 7 có câu khen hệ thuộc hướng chính (%s): "%s..."' % (', '.join(he), sent[:80]))
+
+    if k == 10:
+        nam_sec = [x for x in sec if x['cap'] == 3 and x['ten'].startswith('Năm ')]
+        for x in nam_sec:
+            t_nam = ' '.join(l for _, l in x['than'] if l.strip() and not is_table(l))
+            n_w = len(words(t_nam))
+            if n_w < 200:
+                loi.append('%s: %d từ, cần khoảng 250 đến 450 từ với chủ đề năm và mốc tháng.' % (x['ten'].split(',')[0], n_w))
+            if not re.search(r'(ngày \d{1,2} tháng \d{1,2}|\d{1,2}/\d{1,2})', t_nam):
+                loi.append('%s: chưa có mốc tháng ghi ngày cụ thể theo bảng Lưu Nguyệt.' % x['ten'].split(',')[0])
+            if P and x['ten'][4:8].isdigit():
+                yy = next((y for y in P.get('luu_nien', []) if str(y['nam']) == x['ten'][4:8]), None)
+                if yy and yy.get('luu_nguyet'):
+                    bd = {(int(m['tu'][:2]), int(m['tu'][3:5])) for m in yy['luu_nguyet']}
+                    kt = {(int(m['den'][:2]), int(m['den'][3:5])) for m in yy['luu_nguyet']}
+                    for d1, m1, d2, m2 in re.findall(r'ngày (\d{1,2}) tháng (\d{1,2})(?: năm \d{4})? đến ngày (\d{1,2}) tháng (\d{1,2})', t_nam):
+                        if (int(d1), int(m1)) not in bd:
+                            loi.append('%s: mốc bắt đầu ngày %s tháng %s không trùng ngày đầu tháng tiết nào trong bảng Lưu Nguyệt.' % (x['ten'].split(',')[0], d1, m1))
+                        if (int(d2), int(m2)) not in kt:
+                            loi.append('%s: mốc kết thúc ngày %s tháng %s không trùng ngày cuối tháng tiết nào trong bảng Lưu Nguyệt.' % (x['ten'].split(',')[0], d2, m2))
+        if P:
+            ln = {x['nam']: x for x in P['luu_nien']}
+            for s in [x for x in sec if x['cap'] == 3]:
+                m = re.match(r'^Năm (\d{4}), ([^,]+), (\d+) tuổi, (\d+) tuổi mụ$', s['ten'])
+                if not m:
+                    loi.append('Tiêu đề năm dòng %d sai mẫu "Năm YYYY, Can Chi, X tuổi, Y tuổi mụ".' % s['dong'])
+                    continue
+                y, cc, t1, t2 = int(m.group(1)), m.group(2).strip(), int(m.group(3)), int(m.group(4))
+                x = ln.get(y)
+                if not x:
+                    loi.append('Năm %d không có trong Phiếu lá số.' % y)
+                elif cc != x['can_chi'] or t1 != x['tuoi_duong_lich'] or t2 != x['tuoi_mu']:
+                    loi.append('Năm %d: bài ghi %s, %d tuổi, %d tuổi mụ; phiếu là %s, %d tuổi, %d tuổi mụ.' % (y, cc, t1, t2, x['can_chi'], x['tuoi_duong_lich'], x['tuoi_mu']))
+            if len([x for x in sec if x['cap'] == 3]) != len(ln):
+                loi.append('Có %d tiêu đề năm, phiếu có %d năm Lưu Niên.' % (len([x for x in sec if x['cap'] == 3]), len(ln)))
+            dv = [d['can_chi'] for d in P['dai_van']]
+            sb = next((x for x in sec if x['ten'] == 'Bảng tóm tắt các đại vận'), None)
+            bang = [l for _, l in (sb['than'] if sb else []) if is_table(l) and any(d in l for d in dv)]
+            thay = [d for d in dv if any(d in l for l in bang)]
+            if len(thay) < 6:
+                loi.append('Bảng đại vận chỉ có %d đại vận khớp Phiếu lá số (cần ít nhất 6 đến 8).' % len(thay))
+            else:
+                vt = [next(idx_b for idx_b, l in enumerate(bang) if d in l) for d in thay]
+                if vt != sorted(vt):
+                    loi.append('Thứ tự đại vận trong bảng không khớp Phiếu lá số.')
+        stk = next((x for x in sec if x['ten'] == 'Tổng kết'), None)
+        if stk:
+            so_nguyen_tac = sum(1 for _, l in stk['than'] if re.match(r'^\s*[1-5]\.\s', l))
+            if so_nguyen_tac < 5:
+                loi.append('Tiểu mục Tổng kết cần đủ 5 nguyên tắc hành động đánh số 1. đến 5. (hiện có %d).' % so_nguyen_tac)
+
+    print('KIỂM BÀI (%s) [chương %d]: %s (%d từ, %d câu)' % (VERSION, k, a.bai, tong, len(sents)))
+    print('\nPHẢI SỬA (%d):' % len(loi))
+    for x in loi:
+        print('- ' + x)
+    print('\nNÊN XEM LẠI (%d):' % len(nhac))
+    for x in nhac[:30]:
+        print('- ' + x)
+    print('\nKẾT QUẢ CHƯƠNG %d: %s' % (k, 'ĐẠT' if not loi else 'CHƯA ĐẠT'))
+    return 0 if not loi else 1
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('bai')
     ap.add_argument('--phieu-luan', help='Phiếu luận (để kiểm Chương 7 không khen ngược hệ của hướng chính)')
     ap.add_argument('--phieu', help='Phiếu lá số dạng JSON (bazi_calc.py --json --luu)')
+    ap.add_argument('--chuong', help='Chỉ kiểm một chương tách bước (1..10 hoặc tom-tat)')
     a = ap.parse_args(argv)
     lines = open(a.bai, encoding='utf-8').read().split('\n')
     sec = split_sections(lines)
     loi, nhac = [], []
     P = json.load(open(a.phieu, encoding='utf-8')) if a.phieu else None
+    if a.chuong:
+        return kiem_chuong_le(a, lines, sec, P)
 
     # 1. Khung bài
     h1 = [s for s in sec if s['cap'] == 1]
