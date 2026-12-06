@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ThanhDau, { ChanTrang } from "@/components/khung/ThanhDau";
+import DauTrang from "@/components/khung/DauTrang";
 import { KHUNG, PHUONG_PHAP_UI as C } from "@/chu/vi";
 import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 
@@ -11,12 +12,8 @@ export default function Page() {
     <div className="alt-page">
       <ThanhDau />
       <main id="noi-dung" className="alt-page-in">
+        <DauTrang loai="phuong-phap" nhan={C.nhan} tieuDe={C.tieuDe} moTa={C.moTa} />
         <div className="alt-in">
-          <header className="alt-pg-head">
-            <p className="alt-eyebrow">{C.nhan}</p>
-            <h1>{C.tieuDe}</h1>
-            <p className="alt-pg-sub">{C.moTa}</p>
-          </header>
 
           <article className="alt-pp-card khung-kep">
             <span className="fc-goc fc-goc-tl" aria-hidden="true" />

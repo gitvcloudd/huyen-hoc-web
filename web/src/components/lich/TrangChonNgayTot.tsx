@@ -1,6 +1,7 @@
 "use client";
 /* Trang Chọn ngày tốt (1 bộ lọc chung theo 6 loại việc + năm sinh gia chủ). */
 import { useMemo, useState } from "react";
+import DauTrang from "@/components/khung/DauTrang";
 import { CHON_NGAY_UI as C } from "@/chu/vi";
 import { locNgayTot, VIEC_CHON_NGAY, type LoaiViec } from "@/lib/lich/chon-ngay";
 import { dinhDangNgayDuong, yearCanChi } from "@/lib/lich/lich";
@@ -51,12 +52,8 @@ export default function TrangChonNgayTot() {
 
   return (
     <main id="noi-dung" className="alt-page-in">
+      <DauTrang loai="chon-ngay" nhan={C.nhan} tieuDe={C.tieuDe} moTa={C.moTa} />
       <div className="alt-in">
-        <header className="alt-pg-head">
-          <p className="alt-eyebrow">{C.nhan}</p>
-          <h1>{C.tieuDe}</h1>
-          <p className="alt-pg-sub">{C.moTa}</p>
-        </header>
 
         <section className="alt-filter-box khung-kep" aria-label={C.chonViec}>
           <div className="alt-viec-pills" role="group" aria-label={C.chonViec}>

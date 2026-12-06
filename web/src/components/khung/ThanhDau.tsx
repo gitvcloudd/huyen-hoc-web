@@ -15,8 +15,8 @@ import DaLap, { useDanhSach } from "./DaLap";
 import ThemeMenu from "./ThemeMenu";
 
 export const MUC_CHINH = [
-  { href: "/lap-la-so?mon=tu-vi", t: KHUNG.monTuVi, match: "/lap-la-so" },
-  { href: "/lap-la-so?mon=bat-tu", t: KHUNG.monBatTu, match: "" },
+  { href: "/tu-vi", t: KHUNG.monTuVi, match: "/tu-vi" },
+  { href: "/bat-tu", t: KHUNG.monBatTu, match: "/bat-tu" },
   { href: "/lich-van-nien", t: KHUNG.lichVanNien, match: "/lich-van-nien" },
   { href: "/chon-ngay-tot", t: KHUNG.chonNgayTot, match: "/chon-ngay-tot" },
   { href: "/xem-tuoi", t: KHUNG.xemTuoi, match: "/xem-tuoi" },
@@ -31,10 +31,10 @@ function NavChinh({ monMacDinh = null }: { monMacDinh?: string | null }) {
     <nav className="alt-mn" aria-label={KHUNG.menuMon}>
       {MUC_CHINH.map((x) => {
         const active =
-          x.href === "/lap-la-so?mon=tu-vi"
-            ? Boolean((pathname === "/lap-la-so" && monSearch === "tu-vi") || pathname?.endsWith("/tu-vi"))
-            : x.href === "/lap-la-so?mon=bat-tu"
-              ? Boolean((pathname === "/lap-la-so" && monSearch === "bat-tu") || pathname?.endsWith("/bat-tu"))
+          x.href === "/tu-vi"
+            ? Boolean(pathname === "/tu-vi" || (pathname === "/lap-la-so" && monSearch === "tu-vi") || pathname?.endsWith("/tu-vi"))
+            : x.href === "/bat-tu"
+              ? Boolean(pathname === "/bat-tu" || (pathname === "/lap-la-so" && monSearch === "bat-tu") || pathname?.endsWith("/bat-tu"))
               : Boolean(x.match && (x.match === "/ho-so" ? pathname === "/ho-so" : pathname === x.match));
         return (
           <Link key={x.href} href={x.href} aria-current={active ? "page" : undefined}>

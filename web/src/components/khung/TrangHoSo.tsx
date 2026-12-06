@@ -2,6 +2,7 @@
 /* Trang quản lý Hồ sơ đã lập (/ho-so): tìm kiếm, mở nhanh cả Tử Vi & Bát Tự, sửa giờ sinh, xóa/hoàn tác, xuất/nhập tệp JSON. */
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
+import DauTrang from "@/components/khung/DauTrang";
 import { DA_LAP, HO_SO_UI as C, KHUNG } from "@/chu/vi";
 import { useDanhSach } from "@/components/khung/DaLap";
 import { DS, DS_TOI_DA, duongDan, duongDanSua, ngayHien, nhapDanhSach, xuatDanhSach, type HoSo } from "@/lib/ho-so";
@@ -53,12 +54,8 @@ export default function TrangHoSo() {
 
   return (
     <main id="noi-dung" className="alt-page-in">
+      <DauTrang loai="ho-so" nhan={C.nhan} tieuDe={C.tieuDe} moTa={C.moTa} />
       <div className="alt-in">
-        <header className="alt-pg-head">
-          <p className="alt-eyebrow">{C.nhan}</p>
-          <h1>{C.tieuDe}</h1>
-          <p className="alt-pg-sub">{C.moTa}</p>
-        </header>
 
         <section className="alt-hs-box khung-kep">
           {!luuDuoc ? <p className="ds-chan">{DA_LAP.khongLuuDuoc}</p> : null}

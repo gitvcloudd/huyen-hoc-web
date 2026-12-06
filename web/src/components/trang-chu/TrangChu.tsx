@@ -33,8 +33,8 @@ const NHOM_CONG_CU = [
     ten: "Mệnh lý & Lá số",
     moTa: "Lập lá số theo ngày giờ sinh, lưu trạng thái đọc trên đường dẫn và trích dẫn sách gốc.",
     links: [
-      { han: "紫", ten: "Lá số Tử Vi Nam phái", href: "/lap-la-so?mon=tu-vi" },
-      { han: "八", ten: "Bát Tự Tứ Trụ điều hậu", href: "/lap-la-so?mon=bat-tu" },
+      { han: "紫", ten: "Lá số Tử Vi Nam phái", href: "/tu-vi" },
+      { han: "八", ten: "Bát Tự Tứ Trụ điều hậu", href: "/bat-tu" },
       { han: "樣", ten: "Xem thử lá số mẫu", href: duongDan(GIA_TU_VI, "tu-vi") },
     ],
   },
@@ -199,7 +199,7 @@ function MinhHoa4x4() {
         <p className="alt-mh-note">{C.minhHoaGhiChu}</p>
         <div className="alt-mh-act">
           <Link className="alt-btn-pri" href={duongDan(GIA_TU_VI, "tu-vi")}>{C.moTronLaSoMau}</Link>
-          <Link className="alt-btn-sec" href="/lap-la-so?mon=tu-vi">Lập lá số của bạn</Link>
+          <Link className="alt-btn-sec" href="/tu-vi">Lập lá số của bạn</Link>
         </div>
       </div>
 

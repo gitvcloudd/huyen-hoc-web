@@ -5,6 +5,7 @@
    3. Đổi ngày âm–dương 2 chiều (hỗ trợ tháng nhuận, kèm lối mở /lap-la-so) */
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import DauTrang from "@/components/khung/DauTrang";
 import { LICH_UI as C } from "@/chu/vi";
 import {
   congNgay,
@@ -70,12 +71,8 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
 
   return (
     <main id="noi-dung" className="alt-page-in">
+      <DauTrang loai="lich" nhan={C.nhan} tieuDe={C.tieuDe} moTa={C.moTa} />
       <div className="alt-in">
-        <header className="alt-pg-head">
-          <p className="alt-eyebrow">{C.nhan}</p>
-          <h1>{C.tieuDe}</h1>
-          <p className="alt-pg-sub">{C.moTa}</p>
-        </header>
 
         <div className="alt-subtabs" role="tablist" aria-label={C.tieuDe}>
           {C.cheDo.map((x) => (

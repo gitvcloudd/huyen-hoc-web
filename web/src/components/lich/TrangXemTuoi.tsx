@@ -3,6 +3,7 @@
    Có hộp chú thích học thuật nêu rõ đây là phép tra dân gian rút gọn theo năm sinh. */
 import { useMemo, useState } from "react";
 import Link from "next/link";
+import DauTrang from "@/components/khung/DauTrang";
 import { XEM_TUOI_UI as C } from "@/chu/vi";
 import { yearCanChi } from "@/lib/lich/lich";
 import { useHomNay } from "@/lib/lich/use-hom-nay";
@@ -32,12 +33,8 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
 
   return (
     <main id="noi-dung" className="alt-page-in">
+      <DauTrang loai="xem-tuoi" nhan={C.nhan} tieuDe={C.tieuDe} moTa={C.moTa} />
       <div className="alt-in">
-        <header className="alt-pg-head">
-          <p className="alt-eyebrow">{C.nhan}</p>
-          <h1>{C.tieuDe}</h1>
-          <p className="alt-pg-sub">{C.moTa}</p>
-        </header>
 
         <section className="alt-filter-box khung-kep" aria-label="Thông số xem tuổi">
           <div className="alt-filter-row">
@@ -70,8 +67,8 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
         <aside className="alt-note-box" role="note">
           <p>{C.luuYHocThuat}</p>
           <div className="alt-note-links">
-            <Link className="alt-btn-pri" href="/lap-la-so?mon=tu-vi">{C.moTuVi}</Link>
-            <Link className="alt-btn-sec" href="/lap-la-so?mon=bat-tu">{C.moBatTu}</Link>
+            <Link className="alt-btn-pri" href="/tu-vi">{C.moTuVi}</Link>
+            <Link className="alt-btn-sec" href="/bat-tu">{C.moBatTu}</Link>
           </div>
         </aside>
 

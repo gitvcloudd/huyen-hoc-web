@@ -8,6 +8,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { DanhSachDaLap, useDanhSach } from "@/components/khung/DaLap";
+import DauTrang from "@/components/khung/DauTrang";
 import { CHI, GIO } from "@/lib/tuvi/core";
 import { DS, docThamSo, duongDan, maHopLe, ngayHien, taoMa, GIA_BAT_TU, GIA_TU_VI, type HoSo, type Mon } from "@/lib/ho-so";
 import { loiNgay } from "@/lib/kiem-ngay";
@@ -123,18 +124,36 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
 
   const loiO = (o: O) => (loi?.o === o ? { "aria-invalid": true, "aria-describedby": "loi-nhap" } : {});
 
-  return (
-    <section className="n alt-nhap" id="noi-dung">
-      <div className="n-l">
-        <p className="n-eb">{C.nhanTren}</p>
-        <h1>{C.tieuDe}</h1>
-        <p className="sub">{C.moTa}</p>
-        <hr />
-        <div className="rc-h">{C.daLap} <span>{C.luuO}</span></div>
-        <DanhSachDaLap mon={monMo} />
-      </div>
+  const dauTrang =
+    mon === "tu-vi"
+      ? {
+          loai: "tu-vi" as const,
+          nhan: "TỬ VI ĐẨU SỐ NAM PHÁI",
+          tieuDe: "Lập lá số",
+          tieuDeNghieng: "Tử Vi",
+          moTa: "An đủ 12 cung, Tuần Triệt, sao lưu theo năm và 13 chương luận nền có dẫn nguồn sách gốc.",
+        }
+      : mon === "bat-tu"
+        ? {
+            loai: "bat-tu" as const,
+            nhan: "TỬ BÌNH TỨ TRỤ · ĐIỀU HẬU",
+            tieuDe: "Bản mệnh",
+            tieuDeNghieng: "Bát Tự",
+            moTa: "Dựng bốn trụ Năm Tháng Ngày Giờ theo tiết khí, cân lực ngũ hành, thước đại vận và bài luận 10 chương.",
+          }
+        : {
+            loai: "ca-hai" as const,
+            nhan: C.nhanTren,
+            tieuDe: C.tieuDe,
+            tieuDeNghieng: "hai môn",
+            moTa: C.moTa,
+          };
 
-      <form className="fc alt-fc khung-kep" onSubmit={gui} noValidate ref={form}>
+  return (
+    <main id="noi-dung" className="alt-page-in">
+      <DauTrang {...dauTrang} />
+      <section className="n alt-nhap">
+        <form className="fc alt-fc khung-kep" onSubmit={gui} noValidate ref={form}>
         <span className="fc-goc fc-goc-tl" aria-hidden="true" />
         <span className="fc-goc fc-goc-tr" aria-hidden="true" />
         <span className="fc-goc fc-goc-bl" aria-hidden="true" />
@@ -325,7 +344,12 @@ export default function LapLaSo({ monDau = "tu-vi" }: { monDau?: MonChon }) {
           <p className="err" id="loi-nhap" role="alert" hidden={!loi}>{loi?.t}</p>
           <p className="fc-mau">{C.muonXem} <Link href={duongDan(mau, monMo)}>{C.xemMau}</Link> ({ngayHien(mau)}, {mau.gio}, {mau.gt === "nu" ? "nữ" : "nam"}; {C.khongPhai}).</p>
         </div>
-      </form>
-    </section>
+        </form>
+        <section className="n-l" aria-label={C.daLap}>
+          <div className="rc-h">{C.daLap} <span>{C.luuO}</span></div>
+          <DanhSachDaLap mon={monMo} />
+        </section>
+      </section>
+    </main>
   );
 }

@@ -592,8 +592,99 @@
 @keyframes vtc-hien{to{opacity:.9}}
 
 /* ---------- Các trang công cụ Mức 3, Hồ sơ, Phương pháp ---------- */
-.alt-page-in{padding:36px 0 56px}
+.alt-page-in{padding:0 0 64px}
+.alt-page-in > .alt-in{padding-top:28px}
 .alt-pg-head{margin-bottom:24px}
+
+.alt-hero-band{
+  position:relative;overflow:hidden;padding:34px 0 38px;
+  background:linear-gradient(180deg,var(--hero-bg) 0%,var(--bg) 100%);
+}
+.alt-hero-band::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(var(--grid-line) 1px,transparent 1px),linear-gradient(90deg,var(--grid-line) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:linear-gradient(180deg,#000 58%,transparent 100%);
+  -webkit-mask-image:linear-gradient(180deg,#000 58%,transparent 100%);
+}
+.alt-hero-band::after{
+  content:"";position:absolute;top:-38%;right:4%;width:520px;height:400px;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(180,136,52,.11),transparent 72%);
+}
+.alt-hb-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(290px,.75fr);gap:32px;align-items:center;
+}
+.alt-hb-l h1{margin:0;font-family:var(--f-disp);font-size:clamp(2rem,3.8vw,2.95rem);font-weight:400;color:var(--ink);line-height:1.12}
+.alt-hb-l h1 em{font-style:italic;color:var(--son)}
+[data-theme="toi"] .alt-hb-l h1 em{color:var(--gold-hi)}
+.alt-hb-extra{margin-top:16px}
+.alt-hb-card{
+  padding:16px 18px;border-radius:16px;
+  border:1px solid var(--rule);background:var(--card);background-image:var(--card-sheen);
+  box-shadow:0 14px 32px -20px var(--shadow-2);
+}
+.alt-hb-cap{
+  display:flex;align-items:center;gap:8px;margin-bottom:12px;
+  padding-bottom:8px;border-bottom:1px solid var(--rule);
+}
+.alt-hb-cap .han{
+  display:inline-grid;place-items:center;min-width:28px;height:28px;padding:0 6px;
+  border-radius:8px;background:var(--son-s);border:1px solid var(--son);
+  color:var(--son);font-size:13px;line-height:1;
+}
+[data-theme="toi"] .alt-hb-cap .han{color:var(--gold-hi);border-color:var(--gold)}
+.alt-hb-cap b{font-size:11.5px;letter-spacing:.11em;color:var(--ink3);font-weight:700}
+
+/* Mini specimen Tử Vi */
+.alt-hb-tv{
+  position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;
+}
+.alt-hb-tv-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;opacity:.5}
+.alt-hb-tv-lines line{stroke:var(--son);stroke-width:.9;stroke-dasharray:2 2}
+.alt-hb-tv .c{
+  position:relative;z-index:1;padding:7px 4px;border-radius:7px;
+  border:1px solid var(--rule);background:var(--bg);
+  text-align:center;font-size:11px;color:var(--ink2);line-height:1.25;
+}
+.alt-hb-tv .c.mid{
+  grid-column:2/4;grid-row:2/4;display:grid;place-content:center;gap:2px;
+  background:var(--card);border-style:dashed;border-color:var(--gold);
+}
+.alt-hb-tv .c.mid b{font-size:10px;letter-spacing:.08em;color:var(--son)}
+.alt-hb-tv .c.mid small{font-size:10px;color:var(--ink3)}
+.alt-hb-tv .c.is-menh{background:var(--son-s);border-color:var(--son);color:var(--son);font-weight:700}
+.alt-hb-tv .c.is-chi{border-color:var(--gold);background:var(--gold-s);color:var(--ink);font-weight:600}
+
+/* Mini specimen Bát Tự */
+.alt-hb-bt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.alt-hb-tru{
+  display:grid;gap:2px;justify-items:center;padding:8px 4px;
+  border-radius:9px;border:1px solid var(--rule);background:var(--bg);
+}
+.alt-hb-tru.is-chu{border-color:var(--son);background:var(--son-s)}
+.alt-hb-tru small{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink3)}
+.alt-hb-tru b{font-family:var(--f-disp);font-size:13.5px;color:var(--ink);line-height:1.2}
+.alt-hb-tru .han{font-size:11.5px;color:var(--ink3);opacity:.72;margin-top:2px}
+.alt-hb-ngu{display:flex;height:6px;border-radius:99px;overflow:hidden;gap:2px}
+.alt-hb-ngu i{display:block;height:100%;border-radius:99px}
+.alt-hb-ngu .is-m{background:var(--h-m)}
+.alt-hb-ngu .is-h{background:var(--h-h)}
+.alt-hb-ngu .is-o{background:var(--h-o)}
+.alt-hb-ngu .is-k{background:var(--h-k)}
+.alt-hb-ngu .is-t{background:var(--h-t)}
+
+/* Mini specimen Cả hai & Utility */
+.alt-hb-dual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.alt-hb-dual>div{display:grid;gap:3px;padding:12px;border-radius:10px;border:1px solid var(--rule);background:var(--bg)}
+.alt-hb-dual .han{font-size:18px;color:var(--son)}
+[data-theme="toi"] .alt-hb-dual .han{color:var(--gold-hi)}
+.alt-hb-dual b{font-family:var(--f-disp);font-size:15px;color:var(--ink)}
+.alt-hb-dual small{font-size:12px;color:var(--ink3)}
+.alt-hb-list{margin:0;display:grid;gap:7px}
+.alt-hb-list>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:6px 10px;border-radius:8px;background:var(--bg);border:1px solid var(--rule)}
+.alt-hb-list dt{font-size:12.5px;color:var(--ink3)}
+.alt-hb-list dd{margin:0;font-size:13px;font-weight:600;color:var(--ink)}
 .alt-pg-head h1{margin:0;font-family:var(--f-disp);font-size:clamp(2rem,3.8vw,2.9rem);font-weight:400;color:var(--ink)}
 .alt-pg-sub{margin:8px 0 0;max-width:62ch;font-size:16px;line-height:1.7;color:var(--ink2)}
 
@@ -754,15 +845,17 @@
 
 /* ---------- Form lập lá số 3 bước (壹 貳 參) ---------- */
 .n.alt-nhap{
-  max-width:1240px;margin:0 auto;padding:34px 28px 56px;
-  display:grid;grid-template-columns:minmax(0,.82fr) minmax(380px,1.18fr);gap:44px;align-items:start;
+  max-width:980px;margin:0 auto;padding:24px 24px 64px;
+  display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:start;
 }
-.alt-nhap .n-l{padding-top:0}
-.alt-nhap .n-l h1{margin:0;font-family:var(--f-disp);font-size:clamp(2.2rem,4vw,3.1rem);font-weight:400;color:var(--ink);line-height:1.1}
-.alt-nhap .n-l .sub{margin:10px 0 18px;font-size:15.5px;color:var(--ink2)}
-.alt-nhap .n-l hr{border:0;border-top:1px solid var(--rule);margin:18px 0}
-.alt-nhap .rc-h{font-weight:600;color:var(--ink);margin-bottom:6px;display:flex;justify-content:space-between;align-items:baseline}
-.alt-nhap .rc-h span{font-size:12.5px;font-weight:400;color:var(--ink3)}
+.alt-nhap .n-l{
+  padding:22px 26px;border-radius:16px;
+  background:var(--card);background-image:var(--card-sheen);
+  border:1px solid var(--rule);
+}
+.alt-nhap .ds-l{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.alt-nhap .rc-h{font-family:var(--f-disp);font-size:18px;font-weight:400;color:var(--ink);margin-bottom:12px;display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.alt-nhap .rc-h span{font-family:var(--f-ui);font-size:12.5px;font-weight:400;color:var(--ink3)}
 
 .alt-fc{padding:36px 38px 34px;border-radius:20px;border:1px solid var(--gold);box-shadow:0 16px 40px -18px var(--shadow-2)}
 .fc-goc{position:absolute;width:14px;height:14px;pointer-events:none;border-color:var(--gold);border-style:solid;opacity:.82}
@@ -886,7 +979,7 @@
   .alt-menu-b{display:inline-flex}
 }
 @media (max-width:1080px){
-  .alt-hero-grid,.alt-mh-grid,.n.alt-nhap{grid-template-columns:minmax(0,1fr)}
+  .alt-hero-grid,.alt-mh-grid,.alt-hb-grid{grid-template-columns:minmax(0,1fr)}
   .alt-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .alt-xt-grid,.alt-doi-grid{grid-template-columns:minmax(0,1fr)}
   .alt-gio-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
@@ -1021,8 +1114,12 @@
   .alt-hs-act .alt-btn-sec{min-height:44px;padding:0 12px;font-size:13.5px;border-radius:10px;width:100%}
   .alt-hs-act .ds-x{width:44px;height:44px;border:1px solid var(--rule);border-radius:10px;background:var(--card)}
 
-  /* /lap-la-so */
-  .n.alt-nhap{padding:20px 14px 40px;gap:24px}
+  /* /lap-la-so & Đầu trang */
+  .alt-hero-band{padding:24px 0 26px}
+  .alt-hb-card{display:none}
+  .n.alt-nhap{padding:18px 14px 44px;gap:22px}
+  .alt-nhap .n-l{padding:18px 16px}
+  .alt-nhap .ds-l{grid-template-columns:minmax(0,1fr)}
   .alt-canh-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
   .alt-fc{padding:28px 16px 24px}
   .alt-fc select,.alt-fc input[type="text"]{min-height:48px}
