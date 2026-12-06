@@ -17,7 +17,7 @@ import type { ChonVan } from "./ThuocVan";
 export type TrangThaiBai =
   | { trang_thai: "tai" }
   | { trang_thai: "xong"; phieu_luan: PhieuLuan; bai: BaiLuan; nguon?: string }
-  | { trang_thai: "dang"; tien_do: TienDo; phieu_luan?: PhieuLuan; bai?: BaiLuan }
+  | { trang_thai: "dang"; tien_do: TienDo; phieu_luan?: PhieuLuan; bai?: BaiLuan; che_do?: "buoc" }
   | { trang_thai: "nen"; co_ai?: boolean }
   | { trang_thai: "loi"; loi: string };
 export type TienDo = { xong: number; tong: number; chuong: { so: number; ten: string; trang_thai: "xong" | "dang" | "cho" }[]; cap_nhat?: string };

@@ -285,6 +285,20 @@ def bat_dau_ai(vao):
     if vao.get("hom_nay"):
         hs["hom_nay"] = vao["hom_nay"]
 
+    _, p_str, _ = chon_nam_xem(hs)
+    td_init = {
+        "trang_thai": "dang",
+        "tien_do": {
+            "xong": 0,
+            "tong": 10,
+            "buoc": "khoi_tao",
+            "cap_nhat": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+            "chuong": [{"so": s, "ten": ten, "trang_thai": "cho"} for s, ten in CHUONG_TEN_AI],
+        },
+    }
+    if os.environ.get("VERCEL") == "1" or vao.get("che_do") == "buoc":
+        return {"dang": True, "che_do": "buoc", "tien_do": td_init["tien_do"]}
+
     thu_muc = os.path.join(LUU_AI, ma)
     os.makedirs(thu_muc, exist_ok=True)
     td_path = os.path.join(thu_muc, "tien_do.json")
@@ -304,21 +318,9 @@ def bat_dau_ai(vao):
         except Exception:
             pass
 
-    _, p_str, _ = chon_nam_xem(hs)
     phieu_path = os.path.join(thu_muc, "phieu.json")
     with open(phieu_path, "w", encoding="utf-8") as f:
         f.write(p_str)
-
-    td_init = {
-        "trang_thai": "dang",
-        "tien_do": {
-            "xong": 0,
-            "tong": 10,
-            "buoc": "khoi_tao",
-            "cap_nhat": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
-            "chuong": [{"so": s, "ten": ten, "trang_thai": "cho"} for s, ten in CHUONG_TEN_AI],
-        },
-    }
     _viet_json_tam(td_path, td_init)
 
     script = os.path.join(ENGINE, "scripts", "chay_tach_buoc.py")
@@ -344,14 +346,188 @@ def bat_dau_ai(vao):
     return {"dang": True, "tien_do": td_init["tien_do"]}
 
 
+_TEP_CHO_PHEP = re.compile(
+    r"^(dau_bai\.md|phieu_may\.json|phieu_luan\.md|bai_luan\.md|tien_do\.json|"
+    r"buoc/(phieu_may_b1\.json|phieu_may_b1_ai\.md|b1a\.md|b1a\.ok|phieu_may_b2_ai\.md|"
+    r"phieu_luan_dau\.md|b1b\.md|b1b\.ok|b1c\.md|phieu_luan\.ok|b3_tom_tat\.md|b3\.ok|c(0[1-9]|10)\.(md|ok)))$"
+)
+_THU_TU_BUOC = ["b1a", "b1b", "b1c", "c01", "c02", "c03", "c04", "c05", "c06", "c07", "c08", "c09", "c10", "b3", "all"]
+
+
+def _da_xong_buoc(thu_muc, b):
+    buoc = os.path.join(thu_muc, "buoc")
+    if b == "b1a":
+        return os.path.isfile(os.path.join(buoc, "b1a.ok")) and os.path.isfile(os.path.join(buoc, "b1a.md"))
+    if b == "b1b":
+        return os.path.isfile(os.path.join(buoc, "b1b.ok")) and os.path.isfile(os.path.join(buoc, "b1b.md"))
+    if b == "b1c":
+        return os.path.isfile(os.path.join(buoc, "phieu_luan.ok")) and os.path.isfile(os.path.join(thu_muc, "phieu_luan.md"))
+    if b.startswith("c") and len(b) == 3:
+        return os.path.isfile(os.path.join(buoc, f"{b}.ok")) and os.path.isfile(os.path.join(buoc, f"{b}.md"))
+    if b == "b3":
+        return os.path.isfile(os.path.join(buoc, "b3.ok")) and os.path.isfile(os.path.join(buoc, "b3_tom_tat.md"))
+    if b == "all":
+        return os.path.isfile(os.path.join(thu_muc, "bai_luan.md")) and os.path.isfile(os.path.join(thu_muc, "phieu_luan.md"))
+    return False
+
+
+def _gom_tep_buoc(thu_muc):
+    out = {}
+    for rel in (
+        "dau_bai.md",
+        "phieu_may.json",
+        "phieu_luan.md",
+        "tien_do.json",
+        "buoc/phieu_may_b1.json",
+        "buoc/phieu_may_b1_ai.md",
+        "buoc/b1a.md",
+        "buoc/b1a.ok",
+        "buoc/phieu_may_b2_ai.md",
+        "buoc/phieu_luan_dau.md",
+        "buoc/b1b.md",
+        "buoc/b1b.ok",
+        "buoc/b1c.md",
+        "buoc/phieu_luan.ok",
+        "buoc/b3_tom_tat.md",
+        "buoc/b3.ok",
+    ) + tuple(f"buoc/c{s:02d}.{ext}" for s in range(1, 11) for ext in ("md", "ok")):
+        p = os.path.join(thu_muc, *rel.split("/"))
+        if os.path.isfile(p):
+            out[rel] = _doc_tep(p)
+    return out
+
+
+def _chay_mot_buoc_trong_thu_muc(thu_muc, p_str, tep_da_co):
+    os.makedirs(os.path.join(thu_muc, "buoc"), exist_ok=True)
+    for rel, nd in tep_da_co.items():
+        dich = os.path.join(thu_muc, *rel.split("/"))
+        os.makedirs(os.path.dirname(dich), exist_ok=True)
+        with open(dich, "w", encoding="utf-8") as f:
+            f.write(nd)
+    phieu_path = os.path.join(thu_muc, "phieu.json")
+    with open(phieu_path, "w", encoding="utf-8") as f:
+        f.write(p_str)
+
+    buoc_ke = next((b for b in _THU_TU_BUOC if not _da_xong_buoc(thu_muc, b)), None)
+    pl_p = os.path.join(thu_muc, "phieu_luan.md")
+    bl_p = os.path.join(thu_muc, "bai_luan.md")
+    if buoc_ke is None:
+        return {"xong": True, "nguon": "ai", "phieu_luan": _doc_tep(pl_p), "bai_luan": _doc_tep(bl_p)}
+
+    # chay_tach_buoc.py đọc phieu_luan.md ở dòng 888 ngay cả khi chỉ chạy b1a/b1b; tạo tệp rỗng tạm rồi gỡ sau bước.
+    pl_ok_p = os.path.join(thu_muc, "buoc", "phieu_luan.ok")
+    tao_tam_pl = buoc_ke in ("b1a", "b1b") and not os.path.isfile(pl_p)
+    if tao_tam_pl:
+        with open(pl_p, "w", encoding="utf-8") as f:
+            f.write("")
+
+    script = os.path.join(ENGINE, "scripts", "chay_tach_buoc.py")
+    cmd = [sys.executable, "-X", "utf8", script, "--phieu", phieu_path, "--out", thu_muc, "--buoc", buoc_ke, "--tiep"]
+    env = dict(os.environ, PYTHONIOENCODING="utf-8")
+    try:
+        r = subprocess.run(cmd, cwd=ENGINE, env=env, capture_output=True, timeout=55)
+    finally:
+        if not os.path.isfile(pl_ok_p) and os.path.isfile(pl_p) and os.path.getsize(pl_p) == 0:
+            try:
+                os.remove(pl_p)
+            except OSError:
+                pass
+
+    if r.returncode != 0:
+        chi_tiet = (r.stderr.decode("utf-8", "replace") or r.stdout.decode("utf-8", "replace")).strip()[-400:]
+        raise LoiBoTinh(chi_tiet or f"bước {buoc_ke} lỗi")
+
+    if buoc_ke == "all" and os.path.isfile(pl_p) and os.path.isfile(bl_p):
+        return {"xong": True, "nguon": "ai", "phieu_luan": _doc_tep(pl_p), "bai_luan": _doc_tep(bl_p)}
+
+    buoc_tiep_nua = next((b for b in _THU_TU_BUOC if not _da_xong_buoc(thu_muc, b)), "all")
+    dang_chuong = int(buoc_tiep_nua[1:]) if buoc_tiep_nua.startswith("c") and len(buoc_tiep_nua) == 3 else None
+    chuong_ds = []
+    xong_n = 0
+    for s, ten in CHUONG_TEN_AI:
+        da_c = _da_xong_buoc(thu_muc, f"c{s:02d}")
+        if da_c:
+            xong_n += 1
+        tt_c = "xong" if da_c else ("dang" if s == dang_chuong else "cho")
+        chuong_ds.append({"so": s, "ten": ten, "trang_thai": tt_c})
+
+    tien_do = {
+        "xong": xong_n,
+        "tong": 10,
+        "buoc": buoc_tiep_nua,
+        "cap_nhat": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+        "chuong": chuong_ds,
+    }
+    out = {"dang": True, "che_do": "buoc", "tien_do": tien_do, "tep_da_co": _gom_tep_buoc(thu_muc)}
+    if os.path.isfile(pl_ok_p) and os.path.isfile(pl_p):
+        out["phieu_luan"] = _doc_tep(pl_p)
+    bai_tam = _ghep_bai_tam(thu_muc)
+    if bai_tam:
+        out["bai_luan"] = bai_tam
+    return out
+
+
+def chay_mot_buoc_ai(vao):
+    """Chạy đúng 1 bước R12.5 phục vụ Step-Tick Serverless trên Vercel Hobby (< 60s, không cần CSDL ngoài)."""
+    ma = str(vao.get("buoc_tiep") or "")
+    if not re.fullmatch(r"[a-z2-9]{8,24}", ma):
+        raise LoiNhap("Mã hồ sơ không đúng.")
+    tep_raw = vao.get("tep_da_co") or {}
+    if not isinstance(tep_raw, dict) or len(tep_raw) > 40:
+        raise LoiNhap("Dữ liệu bước không hợp lệ.")
+    tep_sach = {}
+    tong_byte = 0
+    for k, v in tep_raw.items():
+        if not isinstance(k, str) or not isinstance(v, str) or not _TEP_CHO_PHEP.fullmatch(k):
+            raise LoiNhap("Dữ liệu bước không hợp lệ.")
+        tong_byte += len(v.encode("utf-8"))
+        if tong_byte > 220000:
+            raise LoiNhap("Dữ liệu bước vượt giới hạn.")
+        tep_sach[k] = v
+    if not co_khoa_ai():
+        raise LoiNhap("Máy chủ chưa cấu hình khóa AI.")
+
+    hs_in = vao.get("hs") if isinstance(vao.get("hs"), dict) else vao
+    hs = {
+        "lich": "am" if hs_in.get("lich") == "am" else "duong",
+        "d": hs_in.get("d"),
+        "gio": hs_in.get("gio"),
+        "gt": "nu" if hs_in.get("gt") == "nu" else "nam",
+        "nhuan": bool(hs_in.get("nhuan")),
+    }
+    if hs_in.get("mien") in ("bac", "nam"):
+        hs["mien"] = hs_in["mien"]
+    if hs_in.get("tz") is not None:
+        hs["tz"] = hs_in["tz"]
+    if hs_in.get("nam_xem"):
+        hs["nam_xem"] = hs_in["nam_xem"]
+
+    _, p_str, _ = chon_nam_xem(hs)
+    if os.environ.get("VERCEL") == "1":
+        with tempfile.TemporaryDirectory() as tmp:
+            return _chay_mot_buoc_trong_thu_muc(tmp, p_str, tep_sach)
+    thu_muc = os.path.join(LUU_AI, ma)
+    return _chay_mot_buoc_trong_thu_muc(thu_muc, p_str, tep_sach)
+
+
 class handler(BaseHTTPRequestHandler):
     def do_POST(self):
         try:
             n = int(self.headers.get("content-length") or 0)
-            if n > 2048:
+            if n > 262144:
                 raise LoiNhap("Yêu cầu quá lớn.")
-            hs = json.loads(self.rfile.read(n).decode("utf-8") or "{}")
-            kq = bat_dau_ai(hs) if isinstance(hs, dict) and "chay_ai" in hs else lap_phieu(hs)
+            raw = self.rfile.read(n).decode("utf-8") or "{}"
+            hs = json.loads(raw)
+            if not (isinstance(hs, dict) and "buoc_tiep" in hs) and n > 2048:
+                raise LoiNhap("Yêu cầu quá lớn.")
+            if isinstance(hs, dict) and "buoc_tiep" in hs:
+                kq = chay_mot_buoc_ai(hs)
+            elif isinstance(hs, dict) and "chay_ai" in hs:
+                kq = bat_dau_ai(hs)
+            elif isinstance(hs, dict) and "bai" in hs:
+                kq = doc_bai(hs["bai"])
+            else:
+                kq = lap_phieu(hs)
             body, code = json.dumps(kq, ensure_ascii=False), 200
         except LoiNhap as e:
             body, code = json.dumps({"loi": str(e)}, ensure_ascii=False), 413 if "quá lớn" in str(e) else 400
@@ -372,7 +548,9 @@ class handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     try:
         vao = json.loads(sys.stdin.read() or "{}")
-        if isinstance(vao, dict) and "chay_ai" in vao:
+        if isinstance(vao, dict) and "buoc_tiep" in vao:
+            kq = chay_mot_buoc_ai(vao)
+        elif isinstance(vao, dict) and "chay_ai" in vao:
             kq = bat_dau_ai(vao)
         elif isinstance(vao, dict) and "bai" in vao:
             kq = doc_bai(vao["bai"])

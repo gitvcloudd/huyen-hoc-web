@@ -22,7 +22,7 @@ import { dvHienTai, namDV } from "@/lib/bat-tu/van";
 import BanTuTru, { ChuGiai, XuongBan, type Chon } from "./BanTuTru";
 import KhoiNguHanh, { docNen } from "./KhoiNguHanh";
 import ThuocVan, { type ChonVan } from "./ThuocVan";
-import KhungLuan, { DangLuan, LoiLuan, type Che, type TrangThaiBai } from "./KhungLuan";
+import KhungLuan, { DangLuan, LoiLuan, type Che, type TienDo, type TrangThaiBai } from "./KhungLuan";
 import { luanBatTuNen, taiGoiBatTu, type GoiBatTu } from "@/lib/luan/bat-tu";
 
 const ICO = {
@@ -104,16 +104,84 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
       .catch(() => { if (!huy) setLs({ loi: C.khongGoi }); });
     return () => { huy = true; };
   }, [khoaSinh, nxDau]);
-  // Bài luận; lúc đang luận thì hỏi lại mỗi 10 giây
+  // Bài luận; lúc đang luận (tiến trình máy nhà) thì hỏi lại mỗi 6 giây; ở chế độ Step-Tick ("buoc") do useEffect bên dưới điều phối.
+  const khoaAi = useMemo(() => khoaPhien(khoaSinh, 0, "ai-r12-5"), [khoaSinh]);
   useEffect(() => {
     let huy = false, hen: ReturnType<typeof setTimeout> | undefined;
     const tai = () => fetch(`/api/bat-tu/bai?ma=${hs.ma}${gia ? `&gia=${gia}` : ""}`, { cache: "no-store" })
       .then((r) => r.json())
-      .then((j: TrangThaiBai) => { if (huy) return; setBai(j.trang_thai ? j : { trang_thai: "loi", loi: C.duLieuLa }); if (j.trang_thai === "dang") hen = setTimeout(tai, 6000); })
+      .then((j: TrangThaiBai) => {
+        if (huy) return;
+        if (!gia && j.trang_thai === "nen") {
+          const luu = docAiCucBo(hs.ma, khoaAi);
+          if (luu?.trang_thai === "xong" && luu.phieu_luan && luu.bai) {
+            setBai({ trang_thai: "xong", nguon: "ai", phieu_luan: luu.phieu_luan, bai: luu.bai });
+            return;
+          }
+          if (luu?.trang_thai === "dang" && luu.tien_do && j.co_ai) {
+            setBai({ trang_thai: "dang", che_do: "buoc", tien_do: luu.tien_do, phieu_luan: luu.phieu_luan, bai: luu.bai });
+            return;
+          }
+        }
+        setBai(j.trang_thai ? j : { trang_thai: "loi", loi: C.duLieuLa });
+        if (j.trang_thai === "dang" && j.che_do !== "buoc") hen = setTimeout(tai, 6000);
+      })
       .catch(() => { if (!huy) setBai({ trang_thai: "loi", loi: C.khongKetNoi }); });
     tai();
     return () => { huy = true; clearTimeout(hen); };
-  }, [hs.ma, gia, lanTai]);
+  }, [hs.ma, gia, lanTai, khoaAi]);
+
+  // Điều phối Step-Tick Serverless (/api/bat-tu/buoc) từng bước (< 60s/bước) cho Vercel Hobby, lưu tiến độ ở trình duyệt.
+  const dangChayBuoc = bai.trang_thai === "dang" && bai.che_do === "buoc";
+  const [nhipBuoc, setNhipBuoc] = useState(0);
+  useEffect(() => {
+    if (!dangChayBuoc || !ls || "loi" in ls) return;
+    let huy = false;
+    const nx = ls.p.luu_nien[0]?.nam ?? hs.nx;
+    const luuCu = docAiCucBo(hs.ma, khoaAi);
+    const body = {
+      ma: hs.ma,
+      hs: {
+        lich: hs.lich,
+        d: hs.d,
+        gio: hs.gio || null,
+        gt: hs.gt,
+        nhuan: !!hs.nhuan,
+        ...(hs.mien ? { mien: hs.mien } : {}),
+        ...(hs.tz !== undefined ? { tz: hs.tz } : {}),
+        ...(nx ? { nam_xem: nx } : {}),
+      },
+      tep_da_co: luuCu?.tep_da_co || {},
+    };
+    fetch("/api/bat-tu/buoc", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
+      .then((r) => r.json())
+      .then((j: TrangThaiBai & { tep_da_co?: Record<string, string> }) => {
+        if (huy) return;
+        if (j?.trang_thai === "xong") {
+          ghiAiCucBo(hs.ma, { khoa_sinh: khoaAi, trang_thai: "xong", phieu_luan: j.phieu_luan, bai: j.bai });
+          setBai(j);
+          return;
+        }
+        if (j?.trang_thai === "dang") {
+          ghiAiCucBo(hs.ma, {
+            khoa_sinh: khoaAi,
+            trang_thai: "dang",
+            tien_do: j.tien_do,
+            phieu_luan: j.phieu_luan,
+            bai: j.bai,
+            tep_da_co: j.tep_da_co || luuCu?.tep_da_co || {},
+          });
+          setBai({ trang_thai: "dang", che_do: "buoc", tien_do: j.tien_do, phieu_luan: j.phieu_luan, bai: j.bai });
+          setNhipBuoc((n) => n + 1);
+          return;
+        }
+        setBai({ trang_thai: "loi", loi: (j && "loi" in j && j.loi) || C.loiKichHoatAi });
+      })
+      .catch(() => {
+        if (!huy) setBai({ trang_thai: "loi", loi: C.khongKetNoi });
+      });
+    return () => { huy = true; };
+  }, [dangChayBuoc, nhipBuoc, ls, hs, khoaAi]);
 
   // Nạp gói luận nền Bát Tự (trình duyệt) một lần, hỗ trợ thử lại nếu mất mạng.
   useEffect(() => {
@@ -195,16 +263,32 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
     fetch("/api/bat-tu/bai", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
       .then((r) => r.json())
       .then((j: TrangThaiBai) => {
-        if (j?.trang_thai === "dang" || j?.trang_thai === "xong") {
+        if (j?.trang_thai === "dang") {
+          if (j.che_do === "buoc") {
+            const luuCu = docAiCucBo(hs.ma, khoaAi);
+            ghiAiCucBo(hs.ma, {
+              khoa_sinh: khoaAi,
+              trang_thai: "dang",
+              tien_do: j.tien_do,
+              phieu_luan: luuCu?.phieu_luan,
+              bai: luuCu?.bai,
+              tep_da_co: luuCu?.tep_da_co || {},
+            });
+            setBai(j);
+            setNhipBuoc((n) => n + 1);
+          } else {
+            setBai(j);
+            setLanTai((n) => n + 1);
+          }
+        } else if (j?.trang_thai === "xong") {
           setBai(j);
-          setLanTai((n) => n + 1);
         } else {
           setLoiBatAi((j && "loi" in j && j.loi) || C.loiKichHoatAi);
         }
       })
       .catch(() => setLoiBatAi(C.loiKichHoatAi))
       .finally(() => setDangBatAi(false));
-  }, [dangBatAi, la, hs, namXem]);
+  }, [dangBatAi, la, hs, namXem, khoaAi]);
 
   const datMTab = useCallback((t: MTab) => { setMtab(t); setAi(t === "ai"); window.scrollTo(0, 0); }, []);
   const veLuan = useCallback(() => {
@@ -407,6 +491,25 @@ const docPhienChu = (k: string) => { try { return sessionStorage.getItem(k); } c
 const ghiPhienChu = (k: string, v: string) => { try { sessionStorage.setItem(k, v); } catch { /* bỏ qua */ } };
 function ghiPhien(k: string, v: { phieu: string; phieu_may: string }) {
   try { sessionStorage.setItem(k, JSON.stringify(v)); } catch { /* đầy hoặc bị chặn: lần sau tính lại */ }
+}
+type LuuAiBT = {
+  khoa_sinh: string;
+  trang_thai: "dang" | "xong";
+  tien_do?: TienDo;
+  phieu_luan?: PhieuLuan;
+  bai?: BaiLuan;
+  tep_da_co?: Record<string, string>;
+};
+function docAiCucBo(ma: string, khoaSinhBam: string): LuuAiBT | null {
+  try {
+    const v = localStorage.getItem(`hh-ai-bt:${ma}`);
+    if (!v) return null;
+    const j = JSON.parse(v) as LuuAiBT;
+    return j?.khoa_sinh === khoaSinhBam ? j : null;
+  } catch { return null; }
+}
+function ghiAiCucBo(ma: string, v: LuuAiBT) {
+  try { localStorage.setItem(`hh-ai-bt:${ma}`, JSON.stringify(v)); } catch { /* đầy bộ nhớ: bỏ qua */ }
 }
 const dvCuaNam = (p: Phieu, y: number) => { const i = p.dai_van.findIndex((d) => { const [a, b] = namDV(d); return a <= y && y < b; }); return i >= 0 ? i : null; };
 

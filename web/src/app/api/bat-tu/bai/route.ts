@@ -8,6 +8,8 @@ import { chayPy } from "@/lib/bat-tu/chay-py";
 import { doiBaiLuan, doiPhieuLuan } from "@/lib/bat-tu/doi";
 import { GIA_BAT_TU } from "@/lib/ho-so";
 
+export const maxDuration = 60;
+
 const TEN = ["Bản thể, tính cách và con đường học tập", "Gia đình, cha mẹ và các mối quan hệ xã hội", "Sự nghiệp, vị thế và cách tạo ra giá trị", "Tài chính, thu nhập và tích lũy", "Tình cảm, bạn đời và gia đình riêng", "Con cái, thế hệ sau và hậu vận", "Sức khỏe", "Di chuyển, nơi ở và tài sản cư trú", "Nguyên tắc làm việc, giấy tờ và trách nhiệm", "Đại vận, lưu niên và tổng kết"];
 function giaLap(ma: string, gia: string) {
   if (gia === "loi") return Response.json({ trang_thai: "loi", loi: "Máy luận đang bận (lỗi giả lập)." }, { status: 503 });
@@ -23,7 +25,8 @@ export async function GET(req: Request) {
   if (!/^[a-z2-9]{8,24}$/.test(ma)) return Response.json({ trang_thai: "loi", loi: "Mã hồ sơ không đúng." }, { status: 400 });
   if (gia === "dang" || gia === "loi") return giaLap(ma, gia);
   if (ma === GIA_BAT_TU.ma) return Response.json({ trang_thai: "xong", ...mau });
-  const kq = await chayPy({ bai: ma });
+  const origin = new URL(req.url).origin;
+  const kq = await chayPy({ bai: ma }, { origin });
   if (kq.code !== 0) return Response.json({ trang_thai: "nen" }, { headers: { "cache-control": "no-store" } });
   try {
     const j = JSON.parse(kq.out);
@@ -67,11 +70,17 @@ export async function POST(req: Request) {
   if (vao.mien === "bac" || vao.mien === "nam") hs.mien = vao.mien;
   if (vao.tz !== undefined && vao.tz !== null && vao.tz !== "") hs.tz = vao.tz;
   if (vao.nam_xem) hs.nam_xem = vao.nam_xem;
-  const kq = await chayPy(hs);
+  if (vao.che_do === "buoc") hs.che_do = "buoc";
+  const kq = await chayPy(hs, { origin: new URL(req.url).origin });
   if (kq.code === 0) {
     try {
       const j = JSON.parse(kq.out);
-      if (j.dang) return Response.json({ trang_thai: "dang", tien_do: j.tien_do }, { headers: { "cache-control": "no-store" } });
+      if (j.dang) {
+        return Response.json(
+          { trang_thai: "dang", tien_do: j.tien_do, ...(j.che_do === "buoc" ? { che_do: "buoc" as const } : {}) },
+          { headers: { "cache-control": "no-store" } },
+        );
+      }
       if (j.bai_luan) {
         const bai = doiBaiLuan(j.bai_luan);
         return Response.json({ trang_thai: "xong", nguon: j.nguon || "ai", phieu_luan: doiPhieuLuan(j.phieu_luan, bai), bai }, { headers: { "cache-control": "no-store" } });
