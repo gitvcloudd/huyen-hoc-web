@@ -97,6 +97,9 @@ jobs:
       - name: Kiểm khớp bộ luận Tử Vi (50 vector)
         run: node scripts/tu-vi/kiem_khop_luan.mjs
 
+      - name: Kiểm khớp bộ luận Bát Tự (50 vector)
+        run: node scripts/bat-tu/kiem_khop_luan.mjs
+
       - name: Kiểm hậu trường
         run: node scripts/kiem/kiem_hau_truong.mjs
 

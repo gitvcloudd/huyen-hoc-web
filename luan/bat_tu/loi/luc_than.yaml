@@ -1,0 +1,708 @@
+# Kho lời Bát Tự nền v1: Lục thân (Cha mẹ, Anh chị em - Ch.2; Phối ngẫu - Ch.5; Con cái - Ch.6)
+# Loại trừ hoàn toàn 5 thẻ TY-01, TY-02, TY-03, TY-04, TY-09; không phán số con hay định mệnh.
+
+muc_loi:
+  # ==================== CUNG PHỐI NGẪU THEO 10 THẬP THẦN (Chương 5) ====================
+  - id: "BT.LT.CUNG.TY_KIEN"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Tỷ Kiên"
+    ly: "Bản khí cung ngày là Tỷ Kiên, người bạn đời có cá tính ngang hàng và khá độc lập."
+    viec_nen_lam: "Thống nhất cách phân công việc nhà và ngân sách riêng ngay từ lúc mới dọn về chung."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Người bạn đời phù hợp với bạn thường có tính cách thẳng thắn, tự lập và không quen phụ thuộc hoàn toàn vào nửa kia. Khi sống chung, cả hai giống hai người bạn đồng hành ngang hàng hơn là một bên dẫn dắt một bên nghe theo."
+      - "Bạn dễ gắn bó với người có lập trường riêng và biết tự lo công việc của mình. Tuy vậy, do cả hai đều quen tự quyết nên những lúc bất đồng chuyện nhỏ, bạn cần chủ động nhường một bước để tránh tranh thắng thua trong nhà."
+
+  - id: "BT.LT.CUNG.KIEP_TAI"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Kiếp Tài"
+    ly: "Bản khí cung ngày là Kiếp Tài nhắc tới sự bộc trực, đôi lúc dễ va chạm về tiền chung nếu thiếu quy ước."
+    viec_nen_lam: "Tách rõ khoản chi chung của gia đình với quỹ riêng từng người để giữ sự thoải mái."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Trong đời sống chung, sự thẳng tính của bạn và bạn đời giúp mọi khúc mắc dễ nói ra sớm chứ ít giữ ấm ức âm thầm. Điều cần chú ý là cách chi tiêu và hỗ trợ họ hàng hai bên cần bàn rõ từ đầu để tránh hiểu lầm."
+      - "Người đi cùng bạn thường nhiệt tình với gia đình và bạn bè nhưng đôi khi hơi vội trong các khoản chi bất ngờ. Đặt ra quy tắc cùng thống nhất trước mọi khoản chi lớn sẽ giúp tình cảm đôi bên bền lâu hơn."
+
+  - id: "BT.LT.CUNG.THUC_THAN"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Thực Thần"
+    ly: "Bản khí cung ngày là Thực Thần gợi ý không khí gia đình nhẹ nhàng, biết chăm chút sinh hoạt hằng ngày."
+    viec_nen_lam: "Duy trì những bữa cơm chung ấm cúng và các sở thích thư giãn cùng nhau mỗi tuần."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn coi trọng sự êm ấm và thoải mái trong ngôi nhà chung, thích những buổi trò chuyện nhẹ nhàng bên bữa cơm hơn là không khí nặng nề nguyên tắc. Người đi cùng bạn thường có nét hiền hòa, biết quan tâm tới cảm xúc sinh hoạt hằng ngày."
+      - "Trong tình cảm, bạn dễ giữ sự gắn bó nhờ cách chăm sóc thiết thực và sự kiên nhẫn lắng nghe đối phương. Dù bận rộn công việc đến đâu, một vài khoảnh khắc thư giãn chung cuối tuần cũng đủ nuôi dưỡng thiện cảm dài lâu."
+
+  - id: "BT.LT.CUNG.THUONG_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Thương Quan"
+    ly: "Bản khí cung ngày là Thương Quan gắn với gu thẩm mỹ cao và sự nhạy cảm với lời nói của người thương."
+    viec_nen_lam: "Góp ý nhẹ nhàng vào cách làm thay vì phê bình gay gắt trước mặt người khác."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn đặt tiêu chuẩn khá tinh tế trong giao tiếp với người thương và nhanh nhận ra những thay đổi nhỏ trong thái độ của họ. Khi tâm trạng không vui, lời nói sắc sảo của bạn vô tình dễ làm không khí gia đình căng lên nhanh chóng."
+      - "Người gắn bó dài lâu với bạn cần đủ khéo léo để trân trọng tài năng riêng của bạn nhưng vẫn giữ được sự tôn trọng lẫn nhau. Tập thói quen nói thẳng điều mình mong muốn một cách dịu giọng sẽ giảm rất nhiều hiểu lầm."
+
+  - id: "BT.LT.CUNG.THIEN_TAI"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Thiên Tài"
+    ly: "Bản khí cung ngày là Tài cởi mở, mẫu bạn đời thường nhanh nhẹn và thực tế trong đối ngoại."
+    viec_nen_lam: "Cùng thống nhất kế hoạch tài chính dài hạn và giữ ranh giới rõ trong giao lưu bên ngoài."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có xu hướng bị thu hút bởi người tháo vát, cởi mở trong giao tiếp và biết xoay xở thực tế ngoài xã hội. Đời sống chung sẽ khá linh hoạt và giàu trải nghiệm mới nếu hai người cùng chia sẻ mục tiêu làm ăn hay đi lại."
+      - "Người bạn đời thường hào phóng với bạn bè và có góc nhìn thực tế về tiền bạc lẫn cách đối nhân xử thế. Đôi bên chỉ cần giữ sự minh bạch trong giao lưu xã hội và lịch trình đi lại để giữ lòng tin trọn vẹn."
+
+  - id: "BT.LT.CUNG.CHINH_TAI"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Chính Tài"
+    ly: "Bản khí cung ngày là Chính Tài biểu hiện mẫu bạn đời chăm lo chu đáo, coi trọng nền nếp thực tế của gia đình."
+    viec_nen_lam: "Trân trọng những đóng góp âm thầm hằng ngày và giữ sự minh bạch về kế hoạch chung."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn hợp gắn bó với người sống thực tế, biết thu vén việc nhà cửa chu đáo và nghiêm túc với trách nhiệm chung. Đời sống hôn nhân thường xoay quanh những kế hoạch thiết thực như giữ chuyện thu chi ổn định và xây tổ ấm bền vững."
+      - "Sự chân thành, chung thủy và lối sống có chừng mực là điểm tựa chính giúp mối quan hệ của bạn đi đường dài. Tuy đôi lúc đối phương hơi kỹ tính chuyện vặt trong nhà, sự chu toàn đó lại giúp nền tảng gia đình rất vững."
+
+  - id: "BT.LT.CUNG.THAT_SAT"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Thất Sát"
+    ly: "Bản khí cung ngày mang tính quyết liệt cao, bạn đời mạnh mẽ nhưng đôi lúc dễ mang áp lực về nhà."
+    viec_nen_lam: "Tách áp lực công việc ngoài cửa trước khi vào nhà và tôn trọng nhịp riêng của nhau."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Người bạn đời thường có cá tính mạnh, tác phong dứt khoát và không ngại đứng ra bảo vệ người thân lúc có biến cố. Mặt cần dung hòa là khi cả hai cùng mệt vì công việc bên ngoài, cách nói ngắn gọn dứt khoát dễ bị hiểu thành gay gắt."
+      - "Trong tình cảm, bạn hay nể những người có bản lĩnh xử lý việc lớn thay vì kiểu quá mềm yếu thiếu lập trường. Giữ nguyên tắc không tranh cãi lúc đang nóng giúp hai người tránh va chạm không đáng có."
+
+  - id: "BT.LT.CUNG.CHINH_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Chính Quan"
+    ly: "Bản khí cung ngày là Chính Quan gợi ra việc bạn đề cao sự đứng đắn, trách nhiệm và chữ tín trong hôn nhân."
+    viec_nen_lam: "Giữ thái độ tôn trọng thẳng thắn nhưng vẫn chừa nét mềm mại trong đời sống riêng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn đề cao sự đứng đắn, giữ chữ tín và tinh thần trách nhiệm ở người đi cùng mình trên chặng đường dài. Đời sống gia đình nhờ vậy thường có nếp sống quy củ, rõ ràng vai trò và được người thân hai bên tin cậy."
+      - "Bạn dễ tìm thấy sự nể trọng ở một người biết giữ phép tắc và chín chắn khi giải quyết chuyện gia đình. Thêm chút cởi mở chia sẻ cảm xúc mềm mỏng sẽ giúp bầu không khí ở nhà đỡ khô khan hơn."
+
+  - id: "BT.LT.CUNG.THIEN_AN"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Thiên Ấn"
+    ly: "Bản khí cung ngày là Thiên Ấn gắn với người tinh ý, kín đáo nhưng đôi khi hay suy nghĩ một mình."
+    viec_nen_lam: "Khuyến khích đối phương nói rõ điều chưa hài lòng thay vì tự đoán ý nhau trong im lặng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Người bạn đời thường có trực giác tốt, hiểu biết sâu nhưng cách bộc lộ tình cảm hay kín đáo và hơi thất thường theo tâm trạng. Trong nhà, đôi bên hợp kiểu tôn trọng không gian yên tĩnh của nhau hơn là ồn ào phô trương."
+      - "Bạn dễ đồng cảm với người có chiều sâu suy nghĩ và sống khá độc lập về đời sống tinh thần. Khi thấy đối phương ít nói hơn thường ngày, chủ động hỏi han nhẹ nhàng sẽ phá vỡ khoảng lặng rất nhanh."
+
+  - id: "BT.LT.CUNG.CHINH_AN"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lục thân cung phối ngẫu - Chính Ấn"
+    ly: "Bản khí cung ngày là Chính Ấn biểu hiện sự bao dung, chăm sóc và cảm giác an tâm khi ở cạnh nhau."
+    viec_nen_lam: "Chia sẻ cân bằng việc chăm sóc gia đình để tránh một người ôm hết phần lo toan."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn tìm kiếm sự bình yên, tin cậy và cảm giác được che chở tinh thần trong mối quan hệ lâu dài. Người bạn đời thường sống có tình nghĩa, biết nhường nhịn và lo lắng chu đáo cho sức khỏe lẫn nếp sinh hoạt của bạn."
+      - "Không khí gia đình riêng của bạn thiên về sự nhẹ nhàng, bền bỉ và trọng nghĩa tình hơn là những cung bậc quá kịch tính. Tuy vậy, bạn vẫn nên chủ động chia sẻ trách nhiệm thường nhật để đối phương không thấy nặng gánh."
+
+  # ==================== TRẠNG THÁI SAO PHỐI NGẪU (Chương 5) ====================
+  - id: "BT.LT.SAO.TRONG_CUNG"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vị trí sao phối ngẫu ngay tại trụ Ngày"
+    ly: "Dấu hiệu sao phối ngẫu hiện diện ngay trong chi Ngày nói lên việc người bạn đời có vị trí gần gũi trực diện với bản thân."
+    viec_nen_lam: "Dành thời gian chất lượng cho người thương ngay giữa lịch làm việc bận rộn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Trong đời sống riêng, bạn coi trọng sự đồng hành sát cánh cùng người thương và dễ đặt bạn đời ở vị trí ưu tiên trong các quyết định lớn. Sự gắn bó từ những việc nhỏ hằng ngày giúp tình cảm hai người thêm chắc chắn."
+      - "Khi đã chọn gắn bó nghiêm túc, bạn có xu hướng xây dựng tổ ấm gọn ghẽ và ít thích tách rời quá lâu vì công việc. Duy trì thói quen lắng nghe chuyện hằng ngày của đối phương sẽ giữ được độ ấm lâu bền."
+
+  - id: "BT.LT.SAO.LO_NAM_THANG"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "TY-10"
+    nguon_can_cu:
+      - "Vị trí sao phối ngẫu ở trụ Năm hoặc trụ Tháng (TY-10)"
+    ly: "Dấu hiệu phối ngẫu hiện diện ở trụ Năm hoặc Tháng gợi ra khả năng nhân duyên nảy nở qua học tập, công việc hoặc môi trường quen biết."
+    viec_nen_lam: "Mở lòng kết nối qua các hoạt động nghề nghiệp, hội nhóm chuyên môn hoặc người thân giới thiệu."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Những mối quan hệ đáng tin cậy của bạn thường bắt nguồn từ môi trường học tập, đồng nghiệp cùng ngành hoặc qua lời giới thiệu của người quen biết từ trước. Khi hai người có cùng bối cảnh sinh hoạt hay công việc, sự thấu hiểu hình thành khá tự nhiên."
+      - "Bạn dễ chú ý tới người cùng nhịp trao đổi trong công việc hoặc những người đã từng cùng vượt qua một dự án chung. Tạo cơ hội giao lưu lành mạnh trong cộng đồng nghề nghiệp là cách tự nhiên để mở rộng kết nối tình cảm."
+
+  - id: "BT.LT.SAO.LO_GIO"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "TY-10"
+    nguon_can_cu:
+      - "Vị trí sao phối ngẫu tập trung ở trụ Giờ (TY-10)"
+    ly: "Dấu hiệu sao phối ngẫu nghiêng về trụ Giờ gợi ra xu hướng chín chắn chậm rãi trước khi cam kết lâu dài."
+    viec_nen_lam: "Giữ tiêu chuẩn rõ ràng nhưng cho đôi bên cơ hội tìm hiểu thực tế qua thời gian."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn không phải kiểu người dễ rung động vội vàng rồi quyết định chóng vánh trong chuyện hôn nhân. Khi nền tảng công việc và nhận thức cá nhân đã chín muồi hơn, sự gắn bó bạn chọn thường bền chặt và thực tế."
+      - "Trong chuyện tình cảm, bạn hay đặt sự ổn định đường dài lên trước những cảm xúc bồng bột nhất thời. Đừng tự tạo áp lực phải chạy theo mốc tuổi của người khác, hãy chọn đúng người phù hợp với nhịp sống của mình."
+
+  - id: "BT.LT.SAO.AN"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Sao phối ngẫu mờ hoặc ẩn trong nguyên cục"
+    ly: "Nguyên cục ít dấu hiệu phối ngẫu lộ rõ nên chuyện tình cảm cần sự chủ động mở lòng nhiều hơn."
+    viec_nen_lam: "Chủ động bày tỏ thiện cảm rõ ràng và mở rộng vòng giao tiếp thay vì chờ đợi thụ động."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có xu hướng dồn nhiều tâm sức cho công việc và đời sống cá nhân nên tín hiệu tình cảm ít khi tự tìm đến ồ ạt. Khi gặp người hợp ý, bạn cần chủ động bày tỏ sự quan tâm rõ ràng hơn thay vì giữ kín trong lòng."
+      - "Chuyện gắn bó đôi lứa của bạn thường phụ thuộc lớn vào sự chủ động sắp xếp thời gian và mức độ cởi mở của chính bạn. Tham gia thêm các hoạt động cộng đồng nhẹ nhàng giúp bạn tăng cơ hội gặp người cùng tần số."
+
+  # ==================== THẺ LỤC THÂN AN TOÀN (HN-01,05,07,08,09 & TY-05,06,08) ====================
+  - id: "BT.LT.THE.HN-01"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "HN-01"
+    nguon_can_cu:
+      - "Manh Phái hảo hôn nhân 1 - Cung phối ngẫu an tĩnh (HN-01)"
+    ly: "Chi ngày không bị hình, xung, hại, phá hay hợp trói giữ nền ổn định cho đời sống chung."
+    viec_nen_lam: "Giữ nếp trò chuyện bình tĩnh hằng ngày để duy trì sự êm ả lâu dài."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Nền tảng đời sống chung của bạn nhìn chung yên ổn, ít bị những biến cố xáo trộn bất ngờ từ phía ngoài xen vào. Bạn đời thường giữ được vai trò người bạn đồng hành đáng tin cậy trong những giai đoạn bình thường lẫn lúc bận rộn."
+      - "Không gian gia đình riêng của bạn có xu hướng giữ được sự thanh bình và ổn định theo thời gian. Tránh mang những bực bội nhỏ bên ngoài về nhà giúp mái ấm luôn là chỗ nghỉ ngơi thật sự."
+
+  - id: "BT.LT.THE.HN-05"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "HN-05"
+    nguon_can_cu:
+      - "Manh Phái kém hôn nhân 1 - Cung phối ngẫu bị hình/xung/hại/phá (HN-05)"
+    ly: "Cung phối ngẫu có xung, hình, hại hoặc phá nên dễ va chạm lúc gặp sức ép."
+    viec_nen_lam: "Đặt nguyên tắc tạm dừng tranh luận lúc đang căng giọng và hẹn giờ trao đổi lại sau."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Đời sống vợ chồng dễ có va chạm quan điểm rõ rệt ở cách chi tiêu, lịch sinh hoạt hay chuyện gia đình hai bên khi áp lực công việc tăng cao. Mức độ căng hay dịu phụ thuộc rất nhiều vào việc đôi bên có chịu nhường lời lúc đang nóng hay không."
+      - "Chuyện tình cảm lâu dài của bạn khó tránh những giai đoạn lệch nhịp cần ngồi lại nói chuyện thẳng thắn. Nếu sớm đặt ra quy tắc không lớn tiếng khi mệt mỏi, hai người vẫn giữ được sự tôn trọng và đi cùng nhau bền vững."
+
+  - id: "BT.LT.THE.HN-07"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "HN-07"
+    nguon_can_cu:
+      - "Manh Phái kém hôn nhân 3 - Tỷ Kiếp tranh sao phối ngẫu (HN-07)"
+    ly: "Trong lá số có thế Tỷ Kiếp đứng kề hoặc hợp với dấu hiệu phối ngẫu, dễ phát sinh cạnh tranh hoặc thiếu ranh giới."
+    viec_nen_lam: "Giữ ranh giới rõ ràng trong quan hệ bạn bè khác giới và minh bạch thời gian cho gia đình."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Mối quan hệ tình cảm của bạn dễ chịu áp lực nếu thiếu ranh giới minh bạch với bạn bè hoặc sự so sánh từ môi trường bên ngoài. Giữ thái độ rõ ràng và ưu tiên sự tin cậy giữa hai người là cách bảo vệ mối quan hệ tốt nhất."
+      - "Đôi khi sự nhiệt tình giao lưu xã hội hoặc lời góp ý từ người ngoài dễ làm nảy sinh ghen tuông, hiểu lầm không đáng có. Chủ động chia sẻ thẳng lịch trình và giữ giới hạn chừng mực giúp bạn đời yên tâm hơn nhiều."
+
+  - id: "BT.LT.THE.HN-08"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "HN-08"
+    nguon_can_cu:
+      - "Manh Phái hảo hôn nhân - Sao hợp vào cung phối ngẫu hoặc Nhật chủ (HN-08)"
+    ly: "Dấu hiệu sao phối ngẫu có mối hợp hướng thẳng về trụ Ngày, tạo sức hút và sự gắn bó tự nhiên."
+    viec_nen_lam: "Trân trọng thiện chí từ người thương và đáp lại bằng sự quan tâm rõ ràng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Trong mối quan hệ gần gũi, người bạn đời thường có xu hướng hướng về bạn và sẵn lòng sắp xếp sinh hoạt chung xoay quanh tổ ấm. Sự ăn ý tự nhiên ấy giúp hai người dễ đồng lòng hơn khi bước qua những giai đoạn khó khăn."
+      - "Bạn có điểm tựa khá rõ về tình cảm nhờ sự quan tâm hướng nội của đối phương dành cho gia đình. Khi bạn cũng cởi mở đáp lại bằng sự lắng nghe chân thành, mối liên kết giữa hai người càng thêm bền chặt."
+
+  - id: "BT.LT.THE.HN-09"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "tot"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "HN-09"
+    nguon_can_cu:
+      - "Manh Phái - Cung phối ngẫu lục hợp Ấn (HN-09)"
+    ly: "Cung phối ngẫu có lục hợp với Ấn gợi ý nhân duyên dễ thuận qua sự kết nối của người lớn hoặc gia đình."
+    viec_nen_lam: "Lắng nghe có chọn lọc gợi ý làm quen từ người thân đáng tin cậy nhưng tự mình quyết định."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn khá có duyên gặp được người phù hợp thông qua lời giới thiệu của người lớn tuổi, người thân trong nhà hoặc đồng nghiệp lâu năm. Những mối quan hệ có sự bảo chứng ban đầu từ người tin cậy thường dễ tạo cảm giác an tâm cho bạn."
+      - "Khi nhận lời làm quen qua sự mai mối tự nhiên của gia đình hay bạn bè thân, bạn đừng quá ngại mà hãy dành một hai buổi trò chuyện thử. Sự nghiêm túc từ đầu giúp câu chuyện đỡ mất thời gian vòng vo."
+
+  - id: "BT.LT.THE.TY-05"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "TY-05"
+    nguon_can_cu:
+      - "Manh Phái - Cung hoặc sao bị hợp trói (TY-05)"
+    ly: "Tương tác hợp giữ ngay tại vị trí phối ngẫu làm nhịp tiến triển tình cảm dễ dùng dằng, chậm dứt khoát."
+    viec_nen_lam: "Trao đổi thẳng về định hướng tương lai sau một thời gian tìm hiểu thay vì để lửng kéo dài."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Chuyện tình cảm của bạn đôi lúc dễ rơi vào trạng thái thân quen kéo dài nhưng lại chậm bước sang giai đoạn cam kết rõ ràng. Một khi cả hai cùng chủ động đặt mục tiêu chung thay vì chờ hoàn cảnh đẩy đi, nút thắt dùng dằng sẽ tự mở."
+      - "Bạn thường cân nhắc khá nhiều yếu tố gia đình hay hoàn cảnh trước khi quyết định gắn bó trọn đời. Nói chuyện thẳng thắn về kỳ vọng thực tế của hai phía sẽ giúp mối quan hệ đỡ tốn thời gian chờ đợi mơ hồ."
+
+  - id: "BT.LT.THE.TY-06"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "TY-06"
+    nguon_can_cu:
+      - "Manh Phái dòng 836 - Sao không nối thẳng vào cung (TY-06)"
+    ly: "Sao phối ngẫu có mặt nhưng chưa liên kết trực diện vào cung ngày, nên quá trình từ quen biết tới gắn bó cần thêm thời gian."
+    viec_nen_lam: "Cho nhau đủ thời gian trải nghiệm sinh hoạt thực tế trước khi quyết định bước ngoặt lớn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn dễ gặp gỡ và có cảm tình với người hợp gu, nhưng chặng chuyển từ yêu đương tìm hiểu sang gắn bó chung nhà thường cần thời gian dài hơn bình thường. Nhờ trải qua thử thách thực tế, bạn sẽ nhận ra ai thật sự hợp gắn bó bền lâu."
+      - "Trong những mối quan hệ đầu, cả hai dễ nhận ra điểm khác biệt về thói quen sinh hoạt sau giai đoạn mới quen. Kiên nhẫn quan sát cách đối phương ứng xử lúc gặp việc khó sẽ giúp bạn chọn đúng bạn đồng hành."
+
+  - id: "BT.LT.THE.TY-08"
+    loai: "cau_bo_sung"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách ứng xử chung"
+    chu_de: "tinh_cam"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "TY-08"
+    nguon_can_cu:
+      - "Manh Phái - Trụ Ngày và Giờ đều mang Ấn hoặc Lộc (TY-08)"
+    ly: "Hai trụ nội tại đều mang tính tự chủ cao gợi lên nhu cầu sống độc lập và tiêu chuẩn chọn bạn đời kỹ lưỡng."
+    viec_nen_lam: "Tôn trọng nhu cầu độc lập của bản thân nhưng vẫn dành thời gian mở lòng với người chân thành."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn quen tự lo liệu chu đáo cho cuộc sống riêng và đặt chuẩn mực khá cao về sự đồng điệu tinh thần, nên hoàn toàn thoải mái dù có quãng thời gian độc thân dài. Bạn chỉ muốn bước vào mối quan hệ khi thấy hai người thật sự tôn trọng tự chủ của nhau."
+      - "Cuộc sống tự lập vững vàng khiến bạn không vội vàng gật đầu chỉ để chiều theo sức ép tuổi tác từ xung quanh. Giữ thói quen mở lòng với những kết nối chất lượng giúp bạn gặp được người đồng hành xứng đáng."
+
+  # ==================== CHƯƠNG 2: GIA ĐÌNH, CHA MẸ & ANH CHỊ EM ====================
+  - id: "BT.LT.GD.AN_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và nếp sống ban đầu"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "trung_tinh"
+    ma_the: "GD-01"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Phụ Mẫu (GD-01, GD-02)"
+    ly: "Trụ Năm và Tháng mang Quan hoặc Ấn tạo nền nếp gia đình quy củ, chú trọng học hành và trách nhiệm."
+    viec_nen_lam: "Giữ liên lạc ấm áp với cha mẹ và trao đổi thẳng khi cần đổi hướng cách sống riêng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Gia đình bên cha mẹ thường coi trọng nếp sống quy củ, việc học hành và giữ lời hứa ngay từ nhỏ. Nhờ nền tảng nghiêm túc ban đầu ấy, bạn sớm hình thành ý thức tự trọng và biết cách hành xử đúng mực."
+      - "Cha mẹ hoặc người lớn trong nhà có sự quan tâm rõ rệt tới định hướng trưởng thành của bạn, sẵn sàng nâng đỡ trong khả năng của gia đình. Tuy vậy, khi trưởng thành bạn vẫn cần trao đổi nhẹ nhàng nếu muốn chọn lối đi mới khác truyền thống cũ."
+
+  - id: "BT.LT.GD.TAI_PHA"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "ban_be"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "trung_tinh"
+    ma_the: "AE-02"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Huynh Đệ & Phụ Mẫu (AE-02, GD-03)"
+    ly: "Tương tác giữa Tài và Tỷ Kiếp trên các trụ sớm nhắc tới sự khác biệt quan điểm tiền bạc với người quen hoặc anh chị em."
+    viec_nen_lam: "Tách rõ ràng khoản chi riêng và việc làm ăn chung để giữ hòa khí trong nhà."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Trong quan hệ với anh chị em hoặc người thân cùng thế hệ, tình cảm bình thường khá thẳng thắn nhưng dễ nảy sinh nhạy cảm hễ đụng tới quyền lợi tiền bạc chung. Để giữ hòa khí lâu dài, mọi khoản đóng góp hay vay mượn trong nhà nên ghi chép minh bạch."
+      - "Cách nghĩ thực tế của bạn và người lớn trong gia đình đôi lúc khác nhau về việc giữ tiền an toàn hay mạnh dạn đầu tư mở rộng. Khi tài chính cá nhân hoàn toàn độc lập, những cuộc trò chuyện trong nhà sẽ nhẹ nhàng hơn nhiều."
+
+  - id: "BT.LT.GD.TU_LAP"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và nếp sống ban đầu"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "trung_tinh"
+    ma_the: "GD-03"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Phụ Mẫu (GD-03, AE-04)"
+    ly: "Bản chất tự lập sớm làm bạn có xu hướng tách khỏi nếp sinh hoạt cũ của gia đình để tự gây dựng đường riêng."
+    viec_nen_lam: "Chủ động hỏi thăm người thân định kỳ dù bận rộn tự lập ở xa."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn sớm hình thành nếp tự lo mọi việc cá nhân và ít dựa dẫm vào chỗ nâng đỡ sẵn của gia đình. Anh chị em hoặc người thân cùng lứa cũng thường mỗi người một hướng riêng, tôn trọng tự do của nhau nhiều hơn là can thiệp sâu."
+      - "Từ lúc bước vào tuổi trưởng thành, bạn dần tự quyết định con đường học hành, nghề nghiệp và tách nếp sinh hoạt độc lập. Giữ thói quen liên lạc đều và minh bạch việc chung giúp gia đình luôn giữ được sự gắn kết ấm áp."
+
+  - id: "BT.LT.GD.AN_TINH"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "trung_tinh"
+    ma_the: "AE-03"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Huynh Đệ (AE-03)"
+    ly: "Nền quan hệ gia đình và anh chị em ở mức chừng mực, hỗ trợ nhau vừa sức khi có việc cần."
+    viec_nen_lam: "Duy trì dịp sum họp gia đình định kỳ và lắng nghe nhau lúc cần giải quyết việc chung."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Quan hệ giữa bạn với cha mẹ và anh chị em giữ được mức êm ả chừng mực, ít phát sinh biến cố gay gắt kéo dài. Khi gia đình có việc chung cần bàn bạc, mọi người thường sẵn sàng đóng góp ý kiến hoặc hỗ trợ vừa sức của mình."
+      - "Không khí giao tiếp giữa các thế hệ trong nhà khá thực tế và bình tĩnh. Chỉ cần giữ sự tôn trọng ranh giới sinh hoạt riêng của từng thành viên, tình cảm gia đình sẽ luôn giữ được sự gắn bó."
+
+  # ==================== CHƯƠNG 6: CON CÁI, THẾ HỆ SAU & TUỔI VỀ SAU ====================
+  - id: "BT.LT.CC.THUC_THUONG"
+    loai: "cau_bo_sung"
+    chuong: 6
+    muc_ten: "Cách đồng hành với con cái và thế hệ sau"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "CC2-03"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Con cái & Thực Thương (CC2-03)"
+    ly: "Trụ Giờ mang dấu hiệu Thực Thương gợi lên cách dạy dỗ bằng làm mẫu thực tế và dìu dắt lớp kế cận."
+    viec_nen_lam: "Khuyến khích trẻ hoặc người trẻ tự trải nghiệm việc vừa sức thay vì làm hộ mọi khâu."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn tương tác với con cái hoặc thế hệ nhỏ tuổi theo cách làm mẫu trực tiếp và khơi gợi khả năng tự xoay xở hơn là chỉ nhắc nhở lý thuyết suông. Ngoài vai trò gia đình, bạn cũng có duyên dìu dắt học trò hay cộng sự trẻ nắm vững tay nghề."
+      - "Ở giai đoạn trung niên trở đi, kinh nghiệm thực hành và sản phẩm bạn tích lũy dễ trở thành bài học thiết thực cho người đi sau. Chú ý kiên nhẫn chờ tốc độ tiếp thu tự nhiên của người trẻ sẽ giúp không khí dạy dỗ vui vẻ hơn."
+
+  - id: "BT.LT.CC.QUAN_SAT"
+    loai: "cau_bo_sung"
+    chuong: 6
+    muc_ten: "Cách đồng hành với con cái và thế hệ sau"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "CC2-02"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Con cái & Quan Sát tại trụ Giờ (CC2-02)"
+    ly: "Trụ Giờ mang Quan Sát gợi ra kỳ vọng nề nếp cao dành cho thế hệ sau, dễ nghiêm khắc khi hướng dẫn."
+    viec_nen_lam: "Ghi nhận nỗ lực nhỏ của trẻ trước khi góp ý chỉnh sửa lỗi sai."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn đặt nhiều tâm huyết vào việc rèn nề nếp, kỷ luật và tinh thần trách nhiệm cho con cái hoặc học trò của mình. Tuy vậy, sự nghiêm khắc quá mức đôi lúc làm người trẻ thấy áp lực và ngại chia sẻ suy nghĩ thật với bạn."
+      - "Việc nuôi dạy và đồng hành cùng thế hệ sau đòi hỏi nhiều sự kiên nhẫn và biết lắng nghe khác biệt tuổi tác. Khi bạn tách rạch ròi chuẩn mực công việc với nhịp trưởng thành tự nhiên của trẻ, quan hệ hai thế hệ sẽ gần gũi hơn hẳn."
+
+  - id: "BT.LT.CC.AN"
+    loai: "cau_bo_sung"
+    chuong: 6
+    muc_ten: "Cách đồng hành với con cái và tuổi về sau"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "CC2-01"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Con cái & Ấn tại trụ Giờ (CC2-01)"
+    ly: "Trụ Giờ mang Ấn biểu hiện sự chăm chút chu đáo, quan tâm việc học hành và đời sống tinh thần cho thế hệ sau."
+    viec_nen_lam: "Tạo không gian ấm áp để trò chuyện nhưng vẫn chừa quyền tự lập cho người trẻ."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn quan tâm sâu sắc tới môi trường học tập và sự an ổn tinh thần của con cái hoặc thế hệ nhỏ hơn trong nhà. Cách chăm lo nhẹ nhàng, giàu sự lắng nghe giúp mối quan hệ giữa bạn và lớp trẻ giữ được sự tin cậy ấm áp."
+      - "Ở giai đoạn trung niên và tuổi cao niên, bạn chuộng nếp sống thanh thản bên sách vở, tri thức hoặc việc truyền đạt kinh nghiệm sống. Chỉ cần tránh bao bọc quá kỹ những việc người trẻ tự làm được, không khí gia đình sẽ rất dễ chịu."
+
+  - id: "BT.LT.CC.TAI"
+    loai: "cau_bo_sung"
+    chuong: 6
+    muc_ten: "Cách đồng hành với con cái và tuổi về sau"
+    chu_de: "con_cai"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "CC2-01"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Tài tại trụ Giờ (CC2-01)"
+    ly: "Trụ Giờ mang Tài gợi ý ý thức chuẩn bị nền tảng vật chất thực tế và sự độc lập tài chính cho chặng sau."
+    viec_nen_lam: "Dạy thế hệ sau thói quen quản lý chi tiêu sớm và giữ quỹ an toàn đứng tên riêng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có ý thức lo trước phần nền tảng kinh tế thực tế cho gia đình và thường hướng dẫn lớp trẻ hiểu giá trị của lao động ngay từ sớm. Về chặng sau của cuộc đời, khả năng thu vén gọn gàng giúp đời sống riêng của bạn khá chủ động."
+      - "Bạn không muốn tạo gánh nặng tài chính cho thế hệ sau nên luôn cố gắng giữ một khoản tích lũy ổn định cho tuổi nghỉ ngơi. Dạy con cái cách tự lập chi tiêu từ những việc nhỏ cũng là điều bạn rất quan tâm."
+
+  - id: "BT.LT.CC.TY_KIEP"
+    loai: "cau_bo_sung"
+    chuong: 6
+    muc_ten: "Cách đồng hành với con cái và tuổi về sau"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Trụ Giờ mang Tỷ Kiếp - Tự chủ và ranh giới thế hệ"
+    ly: "Trụ Giờ mang Tỷ Kiếp mang tinh thần tự chủ cao tới tuổi cao niên và coi trọng sự bình đẳng thế hệ."
+    viec_nen_lam: "Giữ công việc nhẹ nhàng phù hợp sức khỏe và tôn trọng không gian sống riêng giữa hai thế hệ."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn coi trọng tính tự lập ngay cả ở tuổi cao niên, thích tự lo sinh hoạt phí và giữ một công việc nhẹ nhàng hay sở thích cá nhân hơn là nghỉ ngơi thụ động hoàn toàn. Khi trao đổi với con cháu, bạn thích nói chuyện bình đẳng như những người bạn."
+      - "Giữa hai thế hệ trong nhà sẽ hòa thuận nhất khi mỗi người đều có không gian sống và quyết định cá nhân riêng. Không áp đặt suy nghĩ của mình lên lựa chọn nghề nghiệp hay lối sống của lớp trẻ giúp tình cảm gia đình thêm bền chặt."

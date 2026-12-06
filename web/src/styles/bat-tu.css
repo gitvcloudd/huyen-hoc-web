@@ -18,6 +18,7 @@
 .bt-luan{scroll-margin-top:116px;min-width:0}
 
 .bt-head-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
+.bt-head-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .bt-h1{margin:0;font-family:var(--f-disp);font-size:clamp(2rem,3.6vw,2.85rem);font-weight:400;color:var(--ink)}
 .bt-h1 em{font-style:italic;color:var(--son)}
 [data-theme="toi"] .bt-h1 em{color:var(--gold-hi)}
@@ -247,10 +248,11 @@
 .bt-luan-head em{font-style:italic;color:var(--son)}
 .bt-luan-top-r{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 
-.bt-che{display:inline-flex;padding:3px;border-radius:99px;background:var(--c-seg-track);box-shadow:inset 0 0 0 1px var(--c-seg-edge)}
-.bt-che button{min-height:40px;padding:6px 16px;border:0;border-radius:99px;background:transparent;font-size:14px;color:var(--ink2)}
-.bt-che button[aria-pressed="true"]{background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:700;box-shadow:0 2px 6px var(--shadow-2)}
+.bt-nguon,.bt-che{display:inline-flex;padding:3px;border-radius:99px;background:var(--c-seg-track);box-shadow:inset 0 0 0 1px var(--c-seg-edge)}
+.bt-nguon button,.bt-che button{min-width:44px;min-height:44px;padding:6px 16px;border:0;border-radius:99px;background:transparent;font-size:14px;color:var(--ink2)}
+.bt-nguon button[aria-pressed="true"],.bt-che button[aria-pressed="true"]{background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:700;box-shadow:0 2px 6px var(--shadow-2)}
 .bt-luan-than{margin-top:24px}
+.bt-nen-ghi{margin:0 0 18px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;background:var(--soft);font-size:14.5px;line-height:1.6;color:var(--ink2);max-width:72ch}
 
 .bt-noi{container:luan/inline-size;margin-top:12px}
 .bt-vb{max-width:72ch}
@@ -411,8 +413,8 @@
 @media (max-width:767px){
   .bt-page{padding-top:16px;gap:22px}
   .bt-head-row{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;align-items:stretch}
-  .bt-head-act,.bt-head-act #taiM{width:100%}
-  .bt-head-act #taiM{border-radius:10px}
+  .bt-head-act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;width:100%}
+  .bt-head-act .tv-pill-btn{width:100%;border-radius:10px}
   .bt-ban{padding-left:6px;padding-right:6px;border-radius:14px}
   .bt-cot{column-gap:5px}
   .bt-tru{border-radius:10px;padding:10px 4px}
@@ -422,8 +424,8 @@
   .bt-nc-chips{justify-content:center}
   .bt-nh{padding:16px 14px}
   .bt-luan{padding:22px 16px}
-  .bt-che{display:flex;width:100%}
-  .bt-che button{flex:1;min-height:44px}
+  .bt-nguon,.bt-che{display:flex;width:100%}
+  .bt-nguon button,.bt-che button{flex:1;min-height:44px}
   .bt-vb p,.bt-vb li{font-size:16px;line-height:1.75}
   .bt-dau{padding:16px}
   .bt-dau-han{font-size:120px;right:-6px}

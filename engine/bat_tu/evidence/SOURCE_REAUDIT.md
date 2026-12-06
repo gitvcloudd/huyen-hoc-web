@@ -1,6 +1,6 @@
 # Nguồn rà soát bổ sung
 
-PDF page là trang tệp, DOCX paragraph đếm từ 0. Giữ lớp tác giả nguyên văn, cách đọc dự án và giới hạn riêng. Đây là mệnh lệ hồi cứu và nguyên lý có điều kiện, không là proof dự đoán.
+Số trang PDF tính theo tệp gốc, số đoạn DOCX đếm từ 0. Giữ nguyên lớp lời tác giả nguyên văn, cách đọc dự án và giới hạn riêng. Đây là các mệnh lệ hồi cứu và nguyên lý có điều kiện, không phải bằng chứng xác thực khả năng dự đoán.
 
 ## RA01 · Nguyên lưu
 
@@ -50,7 +50,7 @@ rách nát, hình thê khắc tử.
 Lưu Bá Ôn – Nhậm Thiết Tiều                       Tuvilyso.org                         Page 73
 ```
 
-Project reading: Xét nơi phát, nơi đến, chặn và hỉ/kỵ; không chỉ đếm hành.
+Cách đọc dự án: Xét nơi phát, nơi đến, chặn và hỉ/kỵ; không chỉ đếm hành.
 
 Giới hạn: Không biến lưu chuyển ngũ hành thành trình tự biến cố lịch sử tự động.
 
@@ -105,7 +105,7 @@ thành người ngu đần gàn bướng. Nếu lấy cương chém nhu, gọi l
 Lưu Bá Ôn – Nhậm Thiết Tiều                             Tuvilyso.org                             Page 98
 ```
 
-Project reading: Nhâm chú phân cương/nhu trong tương tác, không trùng dương/âm.
+Cách đọc dự án: Nhâm chú phân cương/nhu trong tương tác, không trùng dương/âm.
 
 Giới hạn: Không lấy câu ví von hoặc phán xét xã hội cổ làm định danh người hỏi.
 
@@ -160,7 +160,7 @@ cũng không tách khỏi tình của tứ trụ. Dương khí động ích, ngh
 Lưu Bá Ôn – Nhậm Thiết Tiều                     Tuvilyso.org                      Page 141
 ```
 
-Project reading: Nguồn có tầng bản thể/giá trị; cần toàn cục và lớp tác giả.
+Cách đọc dự án: Nguồn có tầng bản thể/giá trị; cần toàn cục và lớp tác giả.
 
 Giới hạn: Không tự nâng mô tả lịch sử thành cáo buộc đạo đức hoặc thang điểm phẩm chất.
 
@@ -214,9 +214,9 @@ tham siểm nịnh, kiêu căng nịnh hót, chỗ gọi là tượng đa năng 
 Lưu Bá Ôn – Nhậm Thiết Tiều                     Tuvilyso.org                       Page 142
 ```
 
-Project reading: Nguồn thuật người có công nhận khoa cử nhưng chọn dạy học thay quan chức.
+Cách đọc dự án: Nguồn thuật người có công nhận khoa cử nhưng chọn dạy học thay quan chức.
 
-Giới hạn: Lựa chọn của ca không phải rule cứ có cách ấy là tự nguyện từ quan; không đổi học vị cổ sang bằng hiện đại.
+Giới hạn: Lựa chọn của ca nguồn không phải quy tắc hễ có cách ấy là tự nguyện rời chức; không quy đổi học vị cổ sang bằng cấp hiện đại.
 
 ## RA05 · Phấn Ức và Ân Oán
 
@@ -266,7 +266,7 @@ hợp không được, cuối cùng nhiều ai oán. Về phần thần đáng g
 Lưu Bá Ôn – Nhậm Thiết Tiều                     Tuvilyso.org                       Page 144
 ```
 
-Project reading: Tác dụng vận và quan hệ trung gian thay cách phát huy; phân Ân Oán như quan hệ hỉ/kỵ với chuyện người.
+Cách đọc dự án: Tác dụng vận và quan hệ trung gian thay cách phát huy; phân Ân Oán như quan hệ hỉ/kỵ với chuyện người.
 
 Giới hạn: Không gọi mọi hợp là tình yêu hoặc mọi ngăn cách là cha mẹ cản.
 
@@ -318,7 +318,7 @@ vốn không có mà âm thầm tích trữ, thì không bị hỏa khắc, mà 
 Lưu Bá Ôn – Nhậm Thiết Tiều                        Tuvilyso.org                        Page 173
 ```
 
-Project reading: Ca402 cho ví dụ đọc đồng thời mùa, độ khô, đường sinh và ứng xử.
+Cách đọc dự án: Ca402 cho ví dụ đọc đồng thời mùa, độ khô, đường sinh và ứng xử.
 
 Giới hạn: Đọc cả phần tiếp ở trang174; không biến một can hoặc hành thành tính cách.
 
@@ -369,9 +369,9 @@ sau vì đanh nhau với cọp, mà bị cọp cắn.
 Lưu Bá Ôn – Nhậm Thiết Tiều                         Tuvilyso.org                         Page 174
 ```
 
-Project reading: Nguồn dùng thấp thổ thuận tính; Kim/Thủy không luôn là thuốc cho Hỏa mạnh.
+Cách đọc dự án: Nguồn dùng thấp thổ thuận tính; Kim/Thủy không luôn là thuốc cho Hỏa mạnh.
 
-Giới hạn: Ca tháng Ngọ không xác định dụng cho ca kiểm thử nội bộ tháng Tuất; đây là phản ví dụ chống rule giản lược, không phải kết luận thay.
+Giới hạn: Ca tháng Ngọ không xác định dụng cho ca kiểm thử nội bộ tháng Tuất; đây là phản ví dụ nhằm tránh áp dụng quy tắc giản lược, không phải kết luận thay thế.
 
 ## RA08 · Ca408 và phản ví dụ Thủy mạnh
 
@@ -421,7 +421,7 @@ thủy để thông, thì hỏa không mãnh liệt; như không có kim, cần 
 Lưu Bá Ôn – Nhậm Thiết Tiều                        Tuvilyso.org                         Page 175
 ```
 
-Project reading: Cùng Thủy nhiều có kết quả khác do đường tiếp nạp/tiết hóa; đọc đủ vận.
+Cách đọc dự án: Cùng Thủy nhiều có kết quả khác do đường tiếp nạp/tiết hóa; đọc đủ vận.
 
 Giới hạn: Không bê lời phẩm hạnh, tai họa hoặc trí nhớ sang người mới.
 
@@ -477,7 +477,7 @@ tang mà nhận chữ khắc trên gỗ, chưa có bản thảo, quyết là th�
 Lưu Bá Ôn – Nhậm Thiết Tiều                          Tuvilyso.org                          Page 201
 ```
 
-Project reading: Nguồn bàn các giai đoạn và kế thừa nhưng gắn giả định gia đình thời cổ.
+Cách đọc dự án: Nguồn bàn các giai đoạn và kế thừa nhưng gắn giả định gia đình thời cổ.
 
 Giới hạn: Không dùng vận sau tử vong để dự báo hiện đại; không buộc có con mới có hậu vận.
 
@@ -533,7 +533,7 @@ nhắc kỹ, chưa chắc đã là phá cách vậy (xem trụ Hồ Hán Dân ch
                                                                                      69
 ```
 
-Project reading: Nguyên và Từ chú khác mức chi tiết điều kiện, không coi mọi hình/hại là phá cách.
+Cách đọc dự án: Nguyên và Từ chú khác mức chi tiết điều kiện, không coi mọi hình/hại là phá cách.
 
 Giới hạn: Không làm bảng tên cách thành dự đoán nghề hoặc cấp bậc.
 
@@ -589,7 +589,7 @@ Thương quan mới thành cách vậy.
                                                                                         70
 ```
 
-Project reading: Tài/Ấn có quan hệ cách trở hoặc trung gian; Tỷ/Kiếp có thể được chuyển chức năng.
+Cách đọc dự án: Tài/Ấn có quan hệ cách trở hoặc trung gian; Tỷ/Kiếp có thể được chuyển chức năng.
 
 Giới hạn: Không coi có đủ Tài/Quan/Ấn là tự động tạo cùng kết quả.
 
@@ -646,7 +646,7 @@ cát, nhưng Thương Quan gặp nó thì sao có thể tâm đầu ý hợp? Th
                                                                                     125
 ```
 
-Project reading: Từ chú phân lợi ích sống chung với phận ai nấy lo, vợ giàu/chồng nghèo, con quý/cha hèn.
+Cách đọc dự án: Từ chú phân lợi ích sống chung với phận ai nấy lo, vợ giàu/chồng nghèo, con quý/cha hèn.
 
 Giới hạn: Cho phép luận lục thân từ tổng quan, nhưng phải phân quan hệ của đương số với tình trạng toàn bộ đời người thân.
 
@@ -703,7 +703,7 @@ không thể cứng nhắc được.
                                                                                        126
 ```
 
-Project reading: Một cung cùng loại sao có thể trái kết quả tùy cách, chức năng và nhu cầu.
+Cách đọc dự án: Một cung cùng loại sao có thể trái kết quả tùy cách, chức năng và nhu cầu.
 
 Giới hạn: Không đóng chân dung phối ngẫu từ bảng tàng can hoặc chữ Thiện/Ác.
 
@@ -715,7 +715,7 @@ Nguồn 07-L-c-th-n-cao-c-p-di-n-th-.docx; {"direct_body_paragraph_0based": 0, "
 ẫu cung cùng phối ngẫu tinh phát sinh tương hại, tương hình, tương phá cũng chứng tỏ hôn nhân gặp phải vấn đề.● năm, trừ phối ngẫu cung liên quan tính chất ra, nam mệnh Thiên Can hợp tài, nữ mệnh Thiên Can hợp quan, đều là một loại hôn nhân tin tức. Nhưng loại quan hệ này chưa chắc nhất định phải đi hướng hôn nhân.● lục, phối ngẫu tinh thấy mộ khố hỉ hình phạt xung, có hình phạt xung thì không là nhiều kết hôn.Lễ 1: 1, Kết hôn ứng kỳ●1, Định nghĩa kết hôn: Thời nay mà nói, có thể coi 2 người sống chung với nhau hơn nửa năm thì coi là kết hôn. ●2, Kết hôn ứng kỳ thông thường lấy tam hợp, lục hợp, Thiên Can ngũ hợp, đem phu thê tinh cùng phu thê cung tương hợp là ứng kỳ. Như nguyên cục hợp, thì tương xung dẫn động là ứng kỳ. Có khi lấy nguyên
 ```
 
-Project reading: Quan hệ chưa chắc đi tới hôn nhân; nguồn có quy ước sống chung.
+Cách đọc dự án: Quan hệ chưa chắc đi tới hôn nhân; nguồn có quy ước sống chung.
 
 Giới hạn: Không đồng nhất sống chung, đăng ký và đám cưới.
 
@@ -727,9 +727,9 @@ Nguồn 07-L-c-th-n-cao-c-p-di-n-th-.docx; {"direct_body_paragraph_0based": 14, 
 Đào hoa trước hôn nhântân kỷ bính đinh ( thìn tị tý sửu ) dậu hợi thân dậuĐại vận : ngày 18 tháng 6 khởi vận canh tân nhâm quý giáp ất bính đinh tý sửu dần mão thìn tị ngọ mùiSố tuổi 8 19 29 39 49 59 69 79Năm phân 89.1 1999 2009 2019 2029 2039 2049 2059tân dậu là người đàn ông thứ nhất, vào phu cung có tính chất quan hệ.Ta đoán : tân sửu vận, năm tân tị, tìm một đối tượng đã có hôn nhân, ngươi quá dụng tình, nhưng người ta không phải là của ngươi. Cuối cùng phải chia tay.Qua sửu vận liền chia tay, nhưng còn tơ tưởng, không thể thẳng thừng chia tay. Quả nhiên thế. Làm sao nhìn ra ? Bởi vì tân dậu là phu cung, sinh hợi cái tổ hợp này của nàng tương hảo. Dậu này xuất hiện bao cục, trên giờ tái hiện, mà dậu trên đầu mang đinh, liền bày tỏ nàng tìm nam nhân có vợ. Nữ nhân tài trọng dụng tình, mà xuất hiện bao cục, chính là sẽ không hoàn toàn tách ra. Nhâm dần vận, tuyệt kim, sẽ tạm phân. Năm canh dần, nữ nhân này kết hôn.● Khôn tạo : Đào hoacanh đinh bính giáp ( dần mão dần mão ) tuất hợi ngọ ngọĐại vận ngày 1 tháng 9 khởi vận bính ất giáp quý nhâm tân canh kỷ tuất dậu thân mùi ngọ tị thìn mãoSố tuổi 5 16 26 36 46 56 66 76Năm phân 74.8 1985 1995 2005 2015 2025 2035 2045Đoán : Ngươi xuất giá sau vẫn ở nhà mẹ đẻ nhiều hơn, cùng chiêu một con rể không sai biệt lắm. Lại đoán : hôn nhân kh
 ```
 
-Project reading: Ca Tân Dậu/Kỷ Hợi/Bính Thân/Đinh Dậu có quá trình gắn bó, chia tay còn lưu luyến, kết hôn sau.
+Cách đọc dự án: Ca Tân Dậu/Kỷ Hợi/Bính Thân/Đinh Dậu có quá trình gắn bó, chia tay còn lưu luyến, kết hôn sau.
 
-Giới hạn: Không sao chép số người, tuổi hay danh tính người yêu cho chart mới.
+Giới hạn: Không sao chép số người, tuổi hay danh tính người yêu sang lá số mới.
 
 ## RA16 · Độc thân với và không với quan hệ
 
@@ -739,7 +739,7 @@ Nguồn 07-L-c-th-n-cao-c-p-di-n-th-.docx; {"direct_body_paragraph_0based": 25, 
 Tiết thứ bảy : Tổ hợp độc thân Mệnh độc thân bao gồm ba trường hợp ：Thứ nhất là cả đời độc thân, mà không có tính đồng bạn.Thứ hai là có tính đồng bạn nhưng cả đời không kết hôn.Thứ ba là từng có hôn nhân ngắn ngủi, nhưng cuối cùng cả đời độc thân.Mệnh độc thân vợ chồng cung tiên thiên tính có tật xấu, đại khái phân ra bốn loại hình :- Vợ chồng cung cùng con cái cung chiếm tỷ kiếp lộc thần, mà vợ chồng tinh không dễ tiến vào.- Vợ chồng cung rơi chế vợ chồng tinh, vậy mà chế chi không được, vợ chồng tinh phản phá hư vợ chồng cung .- Vợ chồng cung chiếm vợ chồng tinh mộ, không hình xông khắc phá cũng dễ độc thân.- Vợ chồng cung rơi vợ chồng tinh chi chính tinh, nhưng xuất hiện thiên tinh quấy nhiễu, cũng dễ dàng độc thân. Là mò trăng trong nước.Kiêu, thương quan cũng là mẹ chồng, bà nội, bà ngoại .Khôn tạo : Mệnh lý độc thân ( chủ vị chiếm kiếp ấn )giáp nhâm mậu kỷ ( tý sửu dần mão ) thìn thân ngọ mùiĐại vận : Ngay3 tháng 8 khởi vậnTân canh kỷ mậu đinh bính ất giáp Mùi ngọ tị thìn mão dần sửu tý Số tuổi 10 21 31 41 51 61 71 81Năm phân 73.4 1984 1994 2004 2014 2024 2034 2044Tạo này tạo là một diễn viên vũ Ba lê nổi tiếng, năm ngày giờ tỷ kiếp tinh, quan tinh tuy có, nhưng ngồi tỷ kiếp địa lại cùng kiếp tài hợp, nói rõ nàng có bạn trai, nhưng cả đời sẽ không kết hôn. Thực tế đúng như vậy, đến nay vẫn sống độc thân, bạn trai cũng có gia đình. Giáp kỷ hợp đến tỷ kiếp, nam nhân của người khác.Khôn tạo : Mệnh lý độc thân ( chủ vị chiếm ấn lộc )đinh bính quý nhâm ( tuất hợi dần mão ) mùi ngọ dậu týĐại vận : Ngày 27 tháng 7 khởi vận Đinh mậu kỷ canh tân nhâm quý giáp Mùi thân dậu tuất hợi tý sửu dần Số tuổi 1 11 21 31 41 51 61 71Năm phân 1967 1977 1987 1997 2007 2017 2027 2037Tạo này phu cung ngồi chi thiên ấn, trụ giờ chiếm lộc, hai điểm này là tổ hợp độc thân. Nhưng trên năm có tài tinh, là có tượng hôn nhân. Hành kỷ dậu vận, quan tinh rơi vào vị trí vợ chồng cung, có thể kết hôn, dậu vận có hôn nhân. Đến canh tuất chi tuất vận, ngọ tuất kết đảng, hại ngã vợ chồng cung, nháo ly hôn. Phán đoán cô gái này sau ly hôn sống độc thân. Bản thân nàng nói sau ly hôn sau sẽ sống một mình, sẽ không kết hôn nữa
 ```
 
-Project reading: Ba lớp độc thân được phân; ca Giáp Thìn/Nhâm Thân/Mậu Ngọ/Kỷ Mùi có quan hệ nhưng không cưới theo lời nguồn.
+Cách đọc dự án: Ba lớp độc thân được phân; ca Giáp Thìn/Nhâm Thân/Mậu Ngọ/Kỷ Mùi có quan hệ nhưng không cưới theo lời nguồn.
 
 Giới hạn: Đây là lời nguồn thuật, không xác minh toàn đời hoặc định mệnh tất yếu.
 
@@ -751,7 +751,7 @@ Nguồn 07-L-c-th-n-cao-c-p-di-n-th-.docx; {"direct_body_paragraph_0based": 1, "
 Kết hôn ứng kỳ ví dụ 12● Khôn tạo: Tân Quý Kỷ GiápDậu Tỵ Dậu TuấtĐại vận: 02 Giáp 12 Ất 22 Bính 32 Đinh 42 MậuNgọ Mùi Thân Dậu TuấtHành Bính Thân vận, cái này hôn nhân lấy Giáp vi phu, phu thê cung là phu tinh chi tử tuyệt chỗ, cho nên kết hôn yếu phá rớt phu thê cung mới được. Ứng Bính Tuất năm 25 tuổi, hại ngã phu cung, kết hôn. Phu thê cung được Tỵ hỏa cùng Tuất chế, hôn nhân quan hệ còn có thể. Thực thần là mẫu thân, gặp người yêu từng bị phụ mẫu phản đối. Không có con cái, đào hoa nhiều.Kết hôn ứng kỳ ví dụ 13● Càn tạo: Ất Kỷ Ất BínhTỵ Mão Dậu TýĐại vận: 09 Mậu 19 Đinh 29 BínhDần Sửu TýTỵ là thê tinh, củng đến Dậu thê cung, chủ hôn nhân. Sửu vận 24 tuổi Mậu Thìn năm kết hôn, Mậu đại biểu Tỵ, Thìn Dậu hợp động thê cung. Tỵ hỏa thê tinh rơi tỷ kiên, lại bị tỷ kiên sở cách, này kết hôn sau này nhất định ly cách. Hành Bính Tý đại vận ly hôn.
 ```
 
-Project reading: Nguồn ghi một ca có kết hôn nhưng không con; tách các câu hỏi.
+Cách đọc dự án: Nguồn ghi một ca có kết hôn nhưng không con; tách các câu hỏi.
 
 Giới hạn: Không suy khả năng sinh sản hoặc áp thời điểm sinh con từ một ca.
 
@@ -763,7 +763,7 @@ Nguồn 01-B-t-t-tr-n-b-o-gi-ng-ngh-a.docx; {"direct_body_paragraph_0based": 33,
 3. Khôn tạo: Nhâm Ất Canh Nhâm Tý Tỵ Tý Ngọ Tạo này tòng nhi cách dụng thủy, phu cung Tý thủy là hỉ, kỵ gặp quan sát phu tinh; nguyên cục nước lửa lực tương đương, nhưng hành vận nhập phương đông, tiết Tý thủy với lại sinh trợ giúp Tỵ Ngọ hỏa, như vậy phu cung nhân tiện chế không được phu tinh , nên không cách nào tìm được như ý lang quân, mấy lần luyến ái cũng thất bại.4, Khôn tạo: Canh Mậu Giáp Bính Tý Dần Tý Dần Tạo này phu cung Tý thủy là hỉ dụng, phu tinh Canh nhập "Khách ", bất xem phu tinh, lấy phu cung ấn vi phu. Nguyên cục Tý thủy bị tiết nghiêm trọng, hành vận Giáp Tuất , khắc phu cung, vợ chồng cảm tình tốt lắm, nhưng phu thể nhược nhiều bệnh, liên lụy chính mình.5, Khôn tạo: Giáp Mậu Kỷ Canh Thìn Thìn Dậu Ngọ Tạo này Kỷ thổ hư ẩm ướt, dụng thần vốn là Ngọ hỏa, Dậu là kỵ thần. Nguyên cục Thìn Dậu hợp, trói Dậu , chẳng khác kỵ thần bị phá, nên phu là có tiền, nhưng cảm tình bất hảo, phu không thích mình, ngoài có phụ nữ ( Giáp phu tọa Thìn lân cận Mậu vậy chủ phu nhiều nữ nhân ). Hành vận phương bắc, dụng thần Ngọ bị hoàn, chính mình thân thể bất hảo, thần kinh, gan giảm bớt nghiêm trọng, buổi tối cháng váng đầu.6. Càn tạo: Mậu Kỷ Ất Đinh Tuất Mùi Tỵ Hợi Tạo này dụng thần vốn là thủy, hỏa thổ đều là kỵ. Tỵ hỏa trong ngậm Mậu sĩ thê tinh, vì vậy làm thê tinh được chính vị. Vợ được chính vị tác kỵ thần, nói rõ vợ chồng cảm tình bất hảo, vợ không đắc lực. Hành Quý Hợi dụng thần vận Tỵ Hợi xung, Tỵ bị quản chế nghiêm trọng, mặc dù vận này chính mình kiếm nhiều tiền, nhưng vợ bị bệnh đường nước tiểu, cửu tử nhất sinh.8, Khôn tạo: Giáp Tân Ất Kỷ Dần Mùi Hợi Mão Nữ tử này Tân vi phu tinh, nhưng nhập "Khách" vị, không lo xem, tác phụ xem. Nên phụ năng lực mạnh mẽ nhưng
 ```
 
-Project reading: Ca Nhâm Tý/Ất Tỵ/Canh Tý/Nhâm Ngọ được giải bằng dụng/hỉ, phu cung và vận.
+Cách đọc dự án: Ca Nhâm Tý/Ất Tỵ/Canh Tý/Nhâm Ngọ được giải bằng dụng/hỉ, phu cung và vận.
 
 Giới hạn: Không đổi thành quy tắc mọi Tý Ngọ xung đều thất tình.
 
@@ -775,7 +775,7 @@ Nguồn 01-B-t-t-tr-n-b-o-gi-ng-ngh-a.docx; {"direct_body_paragraph_0based": 37,
 Ví dụ 1, Khôn tạo: Kỷ Đinh Nhâm Giáp Dậu Sửu Thìn Thìn Nữ tử này bốn trọng phối ngẫu tinh, mà hoạn phu nghiêm trọng. Khả phán quyết cả đời sẽ có bốn người nam nhân. Tòng nhật chủ và phu cung quan hệ xem, Kỷ thổ xem như người thứ nhất bạn trai, tọa địa chi Dậu hợp phu cung Thìn , có hôn nhân quan hệ, nhưng Kỷ thổ quá yếu không có khí, khả phán quyết ngắn ngủi hôn nhân. Trên thực tế là cùng sống, sau chia tay . Sửu vốn là người thứ hai bạn trai, thiên can Đinh cùng nhật chủ Nhâm hợp, khả phán quyết cùng người thứ hai bạn trai vượt quá quan hệ hoặc có ngắn ngủi kết hôn . Và nàng chính thống chồng vốn là Thìn . Trên thực tế vốn là nàng sau kết hôn ( lấy chồng Thìn lớn tuổi) có cảm tình với bạn học là Sửu thổ, phát sinh vào Đinh Sửu năm. Mệnh này lại thấy Thìn thổ phục ngâm, có hai loại có thể, một loại vốn là ly hôn, một loại khác vốn là hai người phân cư.Ví dụ 2 Khôn tạo: Megawati(Tổng thống Indonesia từ tháng giêng năm 2001 đến 20 tháng 10, 2004): Bính Tân Nhâm Giáp Tuất Sửu Dần Thìn Đại vận: 06 Canh 16 Kỷ 26 Mậu 36 Đinh 46 Bính 56 ấtTý Hợi Tuất Dậu Thân Mùi Lấy quan sát vi phu, cung sát tái hiện nhiều kết hôn chi tượng, Tuất là chồng đầu tiên ( Dần Tuất bán hợp ), Bính là dụng thần, nên chồng đầu đối với nàng hảo, nhưng Bính Tân hợp trói Bính , với lại Sửu hình Tuất , nên không lâu ( tử vong ); thứ hai chồng Sửu thổ ( Dần Sửu hợp ), Tân kim là kỵ thần, nên đối với nàng bất hảo, hành Tuất vận hình chi, cũng không lâu ( ly dị ); thứ ba chồng vốn là Thìn thổ ( phu cung Dần chi nguyên thân Giáp ), Giáp mộc là dụng thần nên hảo.Ví dụ 3, Khôn tạo: Kỷ Giáp Quý Giáp Hợi Tuất Tỵ Dần Nữ tử này đến bây giờ có năm lần hôn nhân. Đệ nhất, nhị chồng yểu tử vong, thứ ba chồng ly dị, thứ tư, năm chồng là cùng sống chung một thời gian sau cũng đi.Trong mệnh thương thực trọng khắc quan tinh, thương quan Dần mộc hại phu cung, Hợi ( trong ngậm thương quan ) xung phu cung, Giáp cùng Dần đồn
 ```
 
-Project reading: Ca Kỷ Dậu/Đinh Sửu/Nhâm Thìn/Giáp Thìn tách bạn trai, sống chung rồi chia tay, chồng về sau.
+Cách đọc dự án: Ca Kỷ Dậu/Đinh Sửu/Nhâm Thìn/Giáp Thìn tách bạn trai, sống chung rồi chia tay, chồng về sau.
 
 Giới hạn: Không dùng cùng một danh từ hôn nhân của bản dịch để nhận mọi sự kiện cưới là đúng.
 
@@ -787,7 +787,7 @@ Nguồn 01-B-t-t-tr-n-b-o-gi-ng-ngh-a.docx; {"direct_body_paragraph_0based": 39,
 Kỳ 46 “Thế, ứng” trong bát tựChúng ta biết lục hào trong có hào thế cùng hào ứng . Hào thế đại biểu chính mình, hào ứng đại biểu người khác. Ta đem lục hào khái niệm dẫn vào trong bát tự .Lấy nhật chủ là thế, can năm là ứng; với lại lấy nhật chi là thế, năm chi là ứng. Can năm có thể đại biểu tổ tiên, họ ngoại, vợ ( vợ chồng người nhà hoặc ngoại nhân. Dẫn vào như vậy khái niệm, tại bát tự bàn về mệnh có trọng yếu phi thường ý nghĩa.Ví dụ 1, Càn tạo: Nhâm Bính Bính Đinh Thìn Ngọ Thân Dậu Tạo này không có con gái mà là xin con gái nuôi, như thế nào nhìn ra? Lấy Dậu tài là nữ, cùng năm chi Thìn hợp, Thìn thực thần là con gái, lâm "Ứng" vị, tức là người khác sinh con, không phải chính mình sinh . Ví dụ 2, Càn tạo: Ất Mậu Quý Bính Dậu Tý Hợi Thìn Tạo này Hắc tiên sinh phán quyết không có con trai , muốn người khác sinh hộ . Lấy Bính tài là con trai , tọa chi Hợi thê cung vốn là Bính Hỏa Tuyệt Địa, nên vợ bất sinh con trai . Nhưng trong mệnh có Bính , nên có con trai . Nguyên cục Ất mộc sinh Bính , nên phán quyết xin con nuôi .Ví dụ 3, Khôn tạo: Bính Giáp Đinh Kỷ Tý Ngọ Tỵ Dậu Tạo này đặc điểm lớn nhất vốn là nguyệt lộc bị năm sát xung, năm là người khác, lộc là tự thân . Loại này tổ hợp khả phán quyết thiếu niên thì bị đoạt gian. Quả vốn là.Càn tạo: Ất Mậu Ất Nhâm Mùi Tý Mão Ngọ Tạo này vốn là ngân hàng hành trưởng. Nhạc phụ vốn là quan cao, nhờ nhạc phụ mà lên chức . Như thế nào nhìn ra? Tạo này lấy ấn tinh Tý thủy là kỵ thần, Mùi tài chế chi, trong mệnh dụng thần vốn là Mùi , tài tinh tác phụ xem, nhưng thuộc "Ứng" vị, nên là nhạc phụ.Bài tập: xin mời mọi người nói một chút vì sao Tạo này Tý thủy này kỵ thần?Đáp: Tạo này Ất mộc đông sinh ứng hỏa là điều hậu, nhưng lại thấy bất sinh Mão phản phá Mão , là kỵ thần. Cũng may Mùi hại , khử ấn được quan , nên làm quan .Càn tạo: Tân Canh Mậu Nhâm Sửu Dần Tý Tý Tạo này có người hội cho rằng đầu mùa xuân trời lạnh dụng hỏa, như vậy đại sai lầm . Bính trong Dần khí nhược, bất sinh Mậu thổ, nên làm kỵ thần xem. Tòng tài, lấy ấn là bệnh, khử ấn được quan , tại Đinh Hợi vận đại cát thăng chức, đến Bính Tuất vận phản hàng chức, mọi việc bất thuận.
 ```
 
-Project reading: Nguồn có con nuôi, nhạc phụ và đối tượng bên ngoài; role phải thuộc đúng phép.
+Cách đọc dự án: Nguồn có con nuôi, nhạc phụ và đối tượng bên ngoài; vai trò phải đọc đúng theo phép đã chọn.
 
 Giới hạn: Không lấy vắng con sinh học để tự đổi sang học trò hoặc nhạc phụ.
 
@@ -799,7 +799,7 @@ Nguồn 01-B-t-t-tr-n-b-o-gi-ng-ngh-a.docx; {"direct_body_paragraph_0based": 39,
 Càn tạo: Tân Canh Mậu Nhâm Sửu Dần Tý Tý Tạo này có người hội cho rằng đầu mùa xuân trời lạnh dụng hỏa, như vậy đại sai lầm . Bính trong Dần khí nhược, bất sinh Mậu thổ, nên làm kỵ thần xem. Tòng tài, lấy ấn là bệnh, khử ấn được quan , tại Đinh Hợi vận đại cát thăng chức, đến Bính Tuất vận phản hàng chức, mọi việc bất thuận.
 ```
 
-Project reading: Nguồn tự phản đối mặc định đầu xuân lạnh phải lấy Hỏa trong một ca đọc theo tòng tài.
+Cách đọc dự án: Nguồn tự phản đối mặc định đầu xuân lạnh phải lấy Hỏa trong một ca đọc theo tòng tài.
 
 Giới hạn: Không bác Điều Hậu toàn bộ; giữ phương pháp và điều kiện của đúng ca.
 
@@ -811,9 +811,9 @@ Nguồn 06-khi-the-luu-thong.docx; {"direct_body_paragraph_0based": 50, "start_c
 Ở rất nhanh đoạn bí quyết trung giảng quá, tử ngọ mão dậu nhiều đích nhân hoa đào hương vị trọng. Sẽ có người theo ta complain nói tử ngọ mão dậu một đống cũng không ra cái gì hoa đào sự kiện quá. Ta nghĩ chân chính phải cùng tình dục nhấc lên quan hệ trung gian có cái mấu chốt điểm hẳn là là ở thực thương, cũng chính là muốn có 〞 dám 〞 này động cơ, nếu không thường xuyên là đem hoa đào chuyển hóa đến cái khác lĩnh vực đích cá nhân mị lực.
 ```
 
-Project reading: Nguồn tự nêu Đào Hoa có thể ở sức hút cá nhân, chưa thành sự kiện tình dục.
+Cách đọc dự án: Nguồn tự nêu Đào Hoa có thể ở sức hút cá nhân, chưa thành sự kiện tình dục.
 
-Giới hạn: Không mặc định đào hoa là ngoại tình hoặc đa tình; chart OCR riêng cần kiểm.
+Giới hạn: Không mặc định đào hoa là ngoại tình hoặc đa tình; lá số nhận diện từ ảnh (OCR) cần kiểm tra riêng.
 
 ## RA23 · Hậu nghiệm và suy xuôi
 
@@ -823,9 +823,9 @@ Nguồn 06-khi-the-luu-thong.docx; {"direct_body_paragraph_0based": 66, "start_c
 Nơi này sở giảng đích đông đông, vẫn là theo phía trước đích nguyên tắc, là bởi vì vi trước có này đó dấu hiệu lại đến tìm bát tự đích nguyên nhân, mà không phải đơn giản là có này đó bát tự đích biểu chinh, chúng ta cứ như vậy đích nhìn đãi một người, sử dụng khi làm ơn tất cẩn thận, bằng không bị quăng cái tát không cần mắng ta.
 ```
 
-Project reading: Nguồn nói rõ trước biết dấu hiệu rồi tìm nguyên nhân, không được đảo thành phán người mới.
+Cách đọc dự án: Nguồn nói rõ trước biết dấu hiệu rồi tìm nguyên nhân, không được đảo thành phán người mới.
 
-Giới hạn: Cảnh báo của tác giả không chứng minh các kết luận còn lại; dùng để phân hậu nghiệm với quyền suy mới.
+Giới hạn: Cảnh báo của tác giả không chứng minh các kết luận còn lại; dùng để phân đối chiếu sau sự việc với quyền suy luận cho ca mới.
 
 ## RA24 · Ân Oán và ca319
 
@@ -877,6 +877,6 @@ nên có thể phát giáp, làm quan Bố Chính, danh lợi song toàn.
 Lưu Bá Ôn – Nhậm Thiết Tiều                     Tuvilyso.org                      Page 145
 ```
 
-Project reading: Theo hỉ/kỵ, trung gian và vận để giải đường tiếp cận nguồn lực/công danh.
+Cách đọc dự án: Theo hỉ/kỵ, trung gian và vận để giải đường tiếp cận nguồn lực/công danh.
 
 Giới hạn: Hình tượng mai mối không tự là quan hệ tình cảm hoặc một người môi giới thực.

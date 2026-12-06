@@ -5,9 +5,9 @@ description: Luận Bát Tự (Tứ Trụ) bằng tiếng Việt từ ngày gi�
 
 # Luận Bát Tự R12
 
-Phiên bản gói: `R12.2`. Các script đi kèm in `R11-calc 1.2`, `R12-may 1.1`, `R12-phieu 2.0`, `R12-kiem 2.0`, `R11-docx 1.0`.
+Phiên bản gói: `R12.4`. Các script đi kèm in `R11-calc 1.4`, `R12-may 1.3`, `R12-phieu 2.2`, `R12-kiem 2.2`, `R11-docx 1.0`; hợp đồng phiếu `1.0` (`HOP_DONG_PHIEU.md`).
 
-R12 thêm Phiếu máy (`phieu_may.py`) và thẻ tri thức (`knowledge/`): máy làm phần đếm được, mô hình chốt một dòng NỀN rồi luận mọi chương từ đó, mỗi kết luận ghi mã thẻ và độ chắc.
+R12.4 giữ trọn phương pháp luận R12.3 (Phiếu máy `phieu_may.py` và thẻ tri thức `knowledge/`), chuẩn hóa toàn bộ ngôn ngữ tiếng Việt và thuật ngữ hiển thị (dùng `Cấu trúc lá số`, `hướng sinh hóa`, `biểu hiện`, `điểm vướng`, `cách làm`, `mốc tháng`), đồng bộ 150 thẻ tri thức cùng 120 bảng Điều Hậu sang văn phong điềm tĩnh, và vẫn giữ tương thích ngược với các phiếu `R12.0`–`R12.3`.
 
 **Trên Windows:** nếu `python3` không chạy (Windows hay trỏ `python3` vào cửa hàng ứng dụng) thì dùng `python`. Không dùng dấu `>` để ghi tệp vì PowerShell ghi sai bảng mã; mọi script đã có tham số ghi tệp riêng (`--luu`, `--ra`). Script tự in tiếng Việt bằng UTF-8.
 
@@ -17,7 +17,7 @@ Làm đúng thứ tự, từng bước một. Mỗi bước tạo ra một tệp
 
 1. **Tính.** Đọc `engine/01_TINH_VA_KHOA_DU_KIEN.md`. Chạy `bazi_calc.py` hai lần: một lần in Phiếu lá số Markdown để đọc, một lần `--json --luu phieu.json`. Rồi chạy Phiếu máy bước 1: `python3 scripts/phieu_may.py --phieu phieu.json --luu phieu_may.json --ra phieu_may.md` và đọc `phieu_may.md`. Tệp tạo ra: `phieu.json`, `phieu_may.json`, `phieu_may.md`. Cổng: hai script chạy không lỗi; đọc mục cảnh báo ranh giờ, sát tiết.
 2. **Đọc trước khi luận.** Đọc `engine/02_LUAN_VA_PHIEU_LUAN.md`, `engine/03_THOI_VAN.md`, `engine/04_RANH_GIOI_NHAN_DINH.md`, `knowledge/XAU_CHUOI_VA_DO_CHAC.md`, rồi lần lượt **cả chín** module trong `domains/` (bảng ở mục 2). Không luận chương nào khi chưa mở module của chương đó và phần chương đó trong `knowledge/THE_R12.md`.
-3. **Luận.** Trước tiên chốt dòng `NEN` (cách, dụng, hỉ, kỵ) và chạy Phiếu máy bước 2: `python3 scripts/phieu_may.py --phieu phieu.json --nen "cach=<mã>;dung=<hành>;hi=<hành,...>;ky=<hành,...>" --luu phieu_may.json --ra phieu_may.md`; chép dòng `KN` nó in vào Phiếu luận. Rồi lập Phiếu luận theo đúng định dạng ở `engine/02` mục 7: nền, cơ chế, chân dung riêng, kết luận đã sàng cho từng chương (ghi mã thẻ vào căn cứ), dòng `T5` khoảng năm tình cảm, sổ ý, thời vận theo năm và cửa sổ tháng. Tệp tạo ra: `phieu_luan.md`. Cổng: `python3 scripts/kiem_phieu.py phieu_luan.md --phieu phieu.json --may phieu_may.json` in "ĐẠT". Chưa đạt thì sửa Phiếu luận và chạy lại; không viết bài.
+3. **Luận.** Trước tiên chốt dòng `NEN` (cách, dụng, hỉ, kỵ) và chạy Phiếu máy bước 2: `python3 scripts/phieu_may.py --phieu phieu.json --nen "cach=<mã>;dung=<hành>;hi=<hành,...>;ky=<hành,...>" --luu phieu_may.json --ra phieu_may.md`; chép dòng `KN` nó in vào Phiếu luận. Rồi lập Phiếu luận theo đúng định dạng ở `engine/02` mục 7: nền, cơ chế, chân dung riêng, kết luận đã sàng cho từng chương (ghi mã thẻ vào căn cứ), dòng `T5` khoảng năm tình cảm, sổ ý, thời vận theo năm và mốc tháng. Tệp tạo ra: `phieu_luan.md`. Cổng: `python3 scripts/kiem_phieu.py phieu_luan.md --phieu phieu.json --may phieu_may.json` in "ĐẠT". Chưa đạt thì sửa Phiếu luận và chạy lại; không viết bài.
 4. **Viết.** Đọc `engine/06_KHUNG_BAI_LUAN.md` và `engine/07_VIET_TIENG_VIET.md`. Viết từng chương vào `bai_luan.md`, mỗi lần một chương; trước mỗi chương mở lại đúng phần của chương đó trong `phieu_luan.md`. Mọi kết luận mức Riêng của chương phải có mặt trong bài. Không thêm ý không có trong Phiếu luận.
 5. **Biên tập và kiểm.** Đọc `engine/08_BIEN_TAP_VA_KIEM_CUOI.md`, làm lượt cắt lặp. Cổng: `python3 scripts/kiem_bai.py bai_luan.md --phieu phieu.json --phieu-luan phieu_luan.md` in "ĐẠT CÁC KIỂM TRA MÁY".
 6. **Giao bài.** In bài cho người xem, xuất DOCX bằng `scripts/xuat_docx.py`. Sau bài, ngoài phần bài và không đưa vào DOCX, thêm đúng một dòng nhật ký: `Đã kiểm: kiem_phieu <số vòng> vòng, lần cuối ĐẠT; kiem_bai <số vòng> vòng, lần cuối ĐẠT.` Số vòng là số lần chạy thật. Dòng tiếp theo mời người xem cho biết nghề và hoàn cảnh hiện tại nếu muốn tái luận các chương nghề nghiệp, tài chính và các năm tới cho sát hơn.
@@ -39,7 +39,7 @@ Hỏi đáp và tái luận sau bài tổng quan theo `engine/05_HOI_DAP_VA_TAI_
 
 1. **Luận tổng quan mới:** làm đủ quy trình bắt buộc ở trên.
 2. **Người xem chỉ có Tứ Trụ, không có ngày sinh:** chạy `bazi_calc.py --tim-ngay "Năm, Tháng, Ngày, Giờ"` để tìm ngày dương lịch, hỏi người xem chọn đúng ngày, rồi làm đủ quy trình bắt buộc.
-3. **Người xem đưa sẵn một Phiếu luận** (ví dụ do một mô hình khác lập): chạy bước 1, chạy `phieu_may.py` bước 2 với dòng NEN của Phiếu luận đó, rồi chạy `kiem_phieu.py ... --may phieu_may.json` trên Phiếu luận đó; nếu chưa đạt, báo người xem những mục thiếu và bổ sung trước khi viết. Bỏ bước Luận, nhưng bước Viết vẫn phải đọc `engine/04` mục 2, `domains/06_SUC_KHOE.md` mục 3 và bảng dữ kiện ở `engine/06` mục 2, vì Phiếu luận không chứa các ranh giới này. Nếu Phiếu luận thiếu cửa sổ tháng, chạy script để lấy bảng Lưu Nguyệt.
+3. **Người xem đưa sẵn một Phiếu luận** (ví dụ do một mô hình khác lập): chạy bước 1, chạy `phieu_may.py` bước 2 với dòng NEN của Phiếu luận đó, rồi chạy `kiem_phieu.py ... --may phieu_may.json` trên Phiếu luận đó; nếu chưa đạt, báo người xem những mục thiếu và bổ sung trước khi viết. Bỏ bước Luận, nhưng bước Viết vẫn phải đọc `engine/04` mục 2, `domains/06_SUC_KHOE.md` mục 3 và bảng dữ kiện ở `engine/06` mục 2, vì Phiếu luận không chứa các ranh giới này. nếu Phiếu luận thiếu mốc tháng, chạy script để lấy bảng Lưu Nguyệt.
 4. **Xuất tệp hoặc định dạng lại bài đã có:** không luận lại; dùng nguyên tệp bài đã viết và `xuat_docx.py`.
 5. **Hỏi căn cứ, hỏi sâu một mặt đời sống hoặc một năm:** đọc lại Hồ sơ lá số đã lưu, mở đúng module liên quan.
 6. **Người xem cung cấp dữ kiện đời thật:** tái luận theo `engine/05` mục 3.
@@ -56,7 +56,7 @@ Hỏi đáp và tái luận sau bài tổng quan theo `engine/05_HOI_DAP_VA_TAI_
 | 6 | Con cái, thế hệ sau, hậu vận | `domains/05_CON_HAU_VAN.md` |
 | 7 | Sức khỏe | `domains/06_SUC_KHOE.md` |
 | 8 | Di chuyển, nơi ở, tài sản cư trú | `domains/07_KHONG_GIAN.md` |
-| 9 | Nguyên tắc làm việc, giấy tờ, trách nhiệm | `domains/09_QUY_CHE_TRANH_CHAP.md` |
+| 9 | Nguyên tắc làm việc, giấy tờ và trách nhiệm | `domains/09_QUY_CHE_TRANH_CHAP.md` |
 
 Thẻ tri thức theo chương ở `knowledge/THE_R12.md`; luật nối các chương và độ chắc ở `knowledge/XAU_CHUOI_VA_DO_CHAC.md`.
 
@@ -67,11 +67,11 @@ Tài liệu phương pháp trong `references/` chỉ mở khi cần kiểm một
 Mọi script chỉ cần Python 3, không cần cài thư viện.
 
 - **Nền tảng có thư mục skill** (Claude, Antigravity, Gemini Web khi skill được cài qua phần cài đặt skill): chạy trực tiếp `python3 <thư mục skill>/scripts/<tên script>.py`. Không cần đoạn mã dưới đây.
-- **Khi skill chỉ có dưới dạng tệp ZIP tải vào cuộc trò chuyện:** lần đầu trong mỗi cuộc trò chuyện, chạy đoạn sau trong công cụ Python. Đoạn này tìm đúng gói `R12.2`, giải nén vào `./r12/` và chạy tự kiểm. Từ đó gọi script bằng `python3 r12/scripts/<tên script>.py`.
+- **Khi skill chỉ có dưới dạng tệp ZIP tải vào cuộc trò chuyện:** lần đầu trong mỗi cuộc trò chuyện, chạy đoạn sau trong công cụ Python. Đoạn này tìm đúng gói `R12.4`, giải nén vào `./r12/` và chạy tự kiểm. Từ đó gọi script bằng `python3 r12/scripts/<tên script>.py`.
 
 ```python
 import glob, os, zipfile, hashlib, subprocess, sys
-CAN = 'R12.2'
+CAN = 'R12.4'
 def dung_goi(z):
     try:
         with zipfile.ZipFile(z) as f:
@@ -101,11 +101,11 @@ Nếu tự kiểm có dòng LỖI, dừng và báo người xem. Nếu nền t�
 
 ## 4. Nguyên tắc chung
 
-- Mọi chương đi ra từ một dòng NỀN; một chữ chạm nhiều chương thì nói nhất quán ở mọi chương. Nói mạnh nhất ở phần tả thế của lá số; thời điểm nói ở mức xu hướng có lý do (`knowledge/XAU_CHUOI_VA_DO_CHAC.md` mục 4).
+- Mọi chương đi ra từ một dòng NỀN; một chữ liên quan tới nhiều chương thì nói nhất quán ở mọi chương. Nói mạnh nhất ở phần tả thế của lá số; thời điểm nói ở mức xu hướng có lý do (`knowledge/XAU_CHUOI_VA_DO_CHAC.md` mục 4).
 - Lý pháp chạy đầy đủ ở hậu trường; bài cho người xem viết hoàn toàn bằng tiếng Việt đời thường, thuật ngữ chỉ ở bảng dữ kiện đầu bài và tên Can Chi ở Chương 10.
 - Bài tổng quan phải đặc sắc trước khi dài: dựng từ chân dung riêng của người này, mỗi kết luận có một cảnh đời sống cụ thể. Câu đúng với mọi người là câu thừa, dù viết hay đến đâu.
 - Mỗi cơ chế lớn của lá số được kể một lần, ở chương nó quan trọng nhất. Bài dài vì có ý mới, không vì nói lại.
-- Phần từng năm có chủ đề riêng cho mỗi năm và các cửa sổ tháng với ngày cụ thể lấy từ bảng Lưu Nguyệt của script.
+- Phần từng năm có chủ đề riêng cho mỗi năm và các mốc tháng với ngày cụ thể lấy từ bảng Lưu Nguyệt của script.
 - Văn phong giản dị, chuẩn mực: không khô cứng như dịch, không hoa mỹ.
 - Không bịa những điều nằm ngoài ranh giới ở `engine/04`.
 - Ngày giờ sinh là dữ liệu cá nhân: chỉ dùng cho việc luận trong cuộc trò chuyện này.

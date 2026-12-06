@@ -40,8 +40,8 @@ Không chép tay bài sang định dạng khác, không tóm tắt lại khi xu�
 ## 4. Bảng kiểm cuối
 
 1. **Dữ kiện:** bảng đầu bài đủ 14 dòng theo `engine/06` mục 2 và khớp Phiếu lá số. Mọi năm, tuổi và Can Chi trong bài khớp script.
-2. **Thời vận:** mỗi năm Lưu Niên chỉ dùng quan hệ script đã in cho năm đó và có cửa sổ tháng với ngày đúng bảng Lưu Nguyệt; năm năm có năm chủ đề khác nhau; không xếp hạng năm; mở khố chỉ khi đủ điều kiện.
+2. **Thời vận:** mỗi năm Lưu Niên chỉ dùng quan hệ script đã in cho năm đó và có mốc tháng với ngày đúng bảng Lưu Nguyệt; năm năm có năm chủ đề khác nhau; không xếp hạng năm; mở khố chỉ khi đủ điều kiện.
 3. **Ranh giới nhận định:** không vi phạm bảy nhóm ở `engine/04` mục 2; Chương 7 không triệu chứng hẹp, không tên bệnh, có câu khuyến cáo cuối chương đúng nguyên văn.
-4. **Khung bài:** đúng 10 chương, đúng tiêu đề ở `engine/06`; Chương 7, 8, 9 không có tiểu mục; Chương 10 đúng 3 tiểu mục; không có đoạn căn cứ mệnh lý trong chương; không có thuật ngữ Thập Thần, tên cung, tên trụ trong thân bài ngoài bảng dữ kiện và tên Can Chi ở Chương 10.
+4. **Khung bài:** đúng 10 chương, đúng tiêu đề ở `engine/06`; Chương 7, 8, 9 không có tiểu mục; Chương 10 đúng 3 tiểu mục; không có đoạn căn cứ mệnh lý trong chương; mọi đoạn viết từ kết luận ở Chương 1–9 có thẻ ẩn `<!-- K... -->` hợp lệ và mọi kết luận mức Riêng đều có mặt; không có thuật ngữ Thập Thần, tên cung, tên trụ trong thân bài ngoài bảng dữ kiện và tên Can Chi ở Chương 10.
 5. **Văn phong:** xưng "bạn"; không gạch ngang dài, không ngoặc đơn giữa câu, không dấu "/"; không câu nào quá 60 từ; không dấu phẩy trước "và" nối hai vế ngắn; không từ phóng đại như "chắc chắn", "thời điểm vàng", "đỉnh cao".
 6. **Xuất tệp:** khi xuất DOCX hoặc PDF, giữ nguyên nội dung, không rút gọn quá 10%, không thêm biểu đồ điểm số hay phần trăm.

@@ -33,13 +33,13 @@ Một Thập Thần mang nhiều nghĩa cùng lúc. Khi nền hỉ kỵ quyết 
 | --- | --- | --- | --- | --- |
 | Ấn | học, bằng cấp, đơn vị, chỗ dựa, giấy tờ, nhà | mẹ, người dạy | mẹ, người dạy | sức khỏe tinh thần, nơi ở |
 | Quan Sát | chức vụ, kỷ luật, áp lực, quyền | con cái | chồng | luật lệ, kiện tụng |
-| Tài | tiền, nguồn lực, tài sản | vợ, cha | cha | thứ mình quản được |
+| Tài | tiền, nguồn lực, tài sản | vợ, cha | cha | tài sản và những việc bạn trực tiếp quản lý |
 | Thực Thương | sản phẩm, tay nghề, lời nói, sáng tạo | học trò, người dưới | con cái | sức khỏe tiêu hao, giải trí |
 | Tỷ Kiếp | bạn bè, cộng sự, đối thủ, sức tự lực | anh chị em | anh chị em | chi phí, chia lợi |
 
 Cung vị nối với người (chương 23): trụ năm là ông bà, gốc gác; trụ tháng là cha mẹ, anh chị em, môi trường lớn lên; trụ ngày là bản thân và bạn đời; trụ giờ là con cái, người dưới, tuổi già.
 
-Ví dụ cách dùng: nếu nền cho Tài là kỵ (Ấn cách mà Ấn khinh), thì cùng lúc tiền đến dễ kéo theo việc phải rời chỗ dựa, với nam thì quan hệ vợ chồng có điểm cọ ở chuyện tiền, và đại vận Tài là giai đoạn phải đổi cách làm. Ba chương nói ba mặt của một cơ chế, không mâu thuẫn nhau và không lặp nhau.
+Ví dụ cách dùng: nếu nền cho Tài là kỵ (Ấn cách mà Ấn khinh), thì cùng lúc tiền đến dễ kéo theo việc phải rời chỗ dựa, với nam thì quan hệ vợ chồng dễ phát sinh va chạm về chuyện tiền bạc, và đại vận Tài là giai đoạn phải đổi cách làm. Ba chương nói ba mặt của một cơ chế, không mâu thuẫn nhau và không lặp nhau.
 
 ### Trục 3: Nối theo thời gian
 
@@ -48,9 +48,9 @@ Thứ tự đọc thời gian, đều qua cùng nền:
 1. **Nguyên cục:** cái giữ suốt đời (tính cách, kiểu việc hợp, mối quan hệ hay cọ).
 2. **Đại vận:** tra bảng vận theo cách (mục 3). Vận thuận với cách là giai đoạn kiểu việc của cách chạy được; vận nghịch là giai đoạn kiểu việc cũ khó giữ, thường phải đổi môi trường hoặc cách làm.
 3. **Lưu niên:** cùng nguyên tắc, mỗi năm một chữ phối với nguyên cục và đại vận đang chạy.
-4. **Lưu Nguyệt:** script đã in (từ R11.2), dùng cho cửa sổ tháng.
+4. **Lưu Nguyệt:** script đã in (từ R11.2), dùng để chọn các mốc tháng đáng chú ý.
 
-Ở mỗi bước chuyển đại vận, bài phải nói: cái gì của nguyên cục được bật lên, cái gì bị tắt đi. Năm năm Lưu Niên có chủ đề khác nhau vì chữ của từng năm khác nhau, chứ không phải vì mô hình cố viết khác nhau.
+Ở mỗi bước chuyển đại vận, bài phải nói rõ yếu tố nào của nguyên cục được thúc đẩy thuận lợi, yếu tố nào bị cản trở. Năm năm Lưu Niên có chủ đề khác nhau vì chữ của từng năm khác nhau, chứ không phải vì mô hình cố viết khác nhau.
 
 ## 3. Bảng vận theo cách (Tử Bình Chân Thuyên)
 
@@ -98,7 +98,7 @@ Hai ca nữ chưa tra, vì phải chọn loại cách trước (đều có hai l
 ```
 NỀN | cách | dụng | hỉ | kỵ | căn cứ                  (máy liệt kê ứng viên, mô hình chọn)
 TÍNH | thẻ TT máy khớp | bảng kiểm TT-02             (máy khớp phần thế cực mạnh, F14)
-NC | dòng khí | đầu ra tĩnh hay động                   (máy tính F03 đến F09)
+NC | hướng sinh hóa | biểu hiện tĩnh hay động                     (máy tính F03 đến F09)
 D3 | thẻ CC, NG | ít nhất hai kiểu môi trường        (máy đưa cách cục, bảng tố công)
 Chương 1 đến 9 | mỗi kết luận trỏ về NỀN và về chữ cụ thể, kèm miền được nối theo bảng Trục 2
 VẬN | từng đại vận: thuận, nghịch, trung tính theo bảng mục 3; cái gì bật, cái gì tắt

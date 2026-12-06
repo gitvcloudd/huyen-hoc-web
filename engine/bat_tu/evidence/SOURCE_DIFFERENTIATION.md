@@ -1,6 +1,6 @@
 # Nguồn phân biệt chức năng, tính cách và trợ lực
 
-Đọc đúng ID cần cho câu hỏi; không cần nạp toàn tệp. Đây là nguồn đối chiếu có phần tái đọc mệnh lệ đã dùng, không phải 14 bằng chứng độc lập hoặc chứng nhận hiệu nghiệm. Mỗi khối giữ nguyên trích xuất trang/đoạn và lớp chú trong nguồn. Phần transfer là nhận xét dự án, chưa là lời tác giả.
+Đọc đúng mã cần cho câu hỏi; không cần nạp toàn tệp. Đây là nguồn đối chiếu có phần đọc lại các mệnh lệ đã dùng, không phải 14 bằng chứng độc lập hay chứng nhận hiệu nghiệm. Mỗi khối giữ nguyên phần trích theo trang/đoạn và lớp chú trong nguồn. Phần giới hạn chuyển giao là nhận xét dự án, chưa phải lời tác giả.
 
 ## DF01 Nguyên lưu: đường trợ lực có tác dụng và hỉ/kỵ
 
@@ -48,7 +48,7 @@ Lưu Bá Ôn – Nhậm Thiết Tiều                       Tuvilyso.org       
 
 ```
 
-Giới hạn chuyển giao và nhận xét dự án: Rule cùng chương RA01, đọc lại các nhánh quan/ấn/tỷ; không cộng là chứng cứ độc lập. Chữ hóa và tương chế cần đọc đúng quan hệ, không biến thành bảng tên người.
+Giới hạn chuyển giao và nhận xét dự án: Quy tắc cùng chương với RA01, đọc lại các nhánh quan/ấn/tỷ; không cộng là chứng cứ độc lập. Chữ hóa và tương chế cần đọc đúng quan hệ, không biến thành bảng tên người.
 
 ## DF02 Gia đình: nguồn che chở và vai tự thân, ca240/241
 

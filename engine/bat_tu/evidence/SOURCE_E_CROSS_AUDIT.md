@@ -1,6 +1,6 @@
 # Thẻ nguồn E_CROSS_AUDIT
 
-Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. CASE có đủ phần chart/điều kiện mới dùng làm analogue; RULE_ONLY là nền nguyên lý. Lời nguồn thuật khác dữ kiện đã xác minh, Project inference khác lời nguồn. Không đổi chart hoặc nhập ca kế tiếp.
+Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. Hồ sơ ca bệnh (`CASE`) có đủ lá số và điều kiện mới dùng làm ca đối chiếu tương đồng; quy tắc đơn lẻ (`RULE_ONLY`) chỉ là nền nguyên lý. Lời sách nguồn thuật lại khác với dữ kiện đã xác minh; nhận xét dự án khác với lời sách nguồn. Không sửa lá số hay gộp ca kế tiếp.
 
 ## E001
 
@@ -8,7 +8,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 28 - Tuế Vận
@@ -85,7 +85,7 @@ hung nguyên do đều là xung phá bất hòa vậy. Theo lý này mà suy ra,
 thể không nghiệm vậy.
 ```
 
-Project inference: Nhâm chú không cho tách vận như hai nửa độc lập.
+Nhận xét dự án: Nhâm chú không cho tách vận như hai nửa độc lập.
 
 Giới hạn: 
 
@@ -95,13 +95,13 @@ MP; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Càn: Nhâm Quý Nhâm Nhâm Giáp Ất Bính Đinh Mậu KỷDần Mão Tý Dần Thìn Tỵ Ngọ Mùi Thân DậuMệnh này là nội thực thần tiết dụng tác công, nội thực thần chủ xí nghiệp, nên là một xí nghiệp gia. Hành Đinh Mùi vận chi Mùi vận, Địa Chi Dần Mão đều nhập Mùi khố, Mùi chứng tỏ quản lý xí nghiệp ngành. Mùi trong chi Đinh thấu can hợp thân, cho thấy "Mùi" bị nhật chủ lãnh đạo, cho nên Mùi vận tiến nhập quản lý xí nghiệp ngành —— quốc tư cục. Tuy nhiên Mùi với lại hại chủ vị Tý thủy, thuyết minh chính mình không muốn ở hoặc không có thực tế quyền lực. Bính Tuất năm, Tuất hình phạt Mùi, phán đoán hội xa rời ngành, đổi lại nghề nghiệp. Tẩu Đinh vận, Đinh là dụng, Mùi là thể. Dần Mão đều nhập Mùi khố, Mùi bị hại, phá hủy, tâm tình quá kém. Thể bị hại, chứng tỏ thân thể, tâm tình bất hảo. Đến Mùi vận, lấy Đinh là thể, Mùi là dụng, tốt lắm. Đinh cho ta sở khống chế có thể sử dụng. Đinh Mùi một nhà, nhất hại là trợ thủ. Bính Tuất năm điều động.Nhàn Chú:Dụng: tác dụng ý, vận động ý, cần . ( theo trước kia thể dụng hàm nghĩa không giống với );Thể: trạng thái tĩnh chi trạng thái, yên , cố định . ( thể có khống chế dụng ý tứ ở bên trong )Nội thực thần cách, hỉ thấy tài, tẩu Bính Ngọ đại vận phi thường tốt! Nhưng đi tới Đinh vận thì, Đinh là dụng, Mùi là thể; Thiên Can Đinh Nhâm hợp rồi, Địa Chi Tý Mùi xác thực hại, bởi vì Đinh cùng Mùi là một nhà, cho nên, vận này tâm tình rất kém cỏi, buồn bực! Nhưng tẩu Mùi vận thì, Mùi là dụng, Đinh là thể; Nhâm Đinh hợp là hợp tài, chứng tỏ là ta khống chế thứ. Mùi là dụng là động rồi, nhận được Mão Dần, có thể thăng quan. Đinh là thể cố định trụ rồi! Bính Tuất năm Tuất hình phạt Mùi khai khố rồi, Mùi là thất sát, là công tác, yếu điều động rồi! Quốc Tư Ủy đi làm, Tý Mùi hại biểu phó chức, mặc dù khó chịu, nhưng tỷ Đinh vận hảo rất nhiều. ( là dụng thì, chủ yếu tố công )
 ```
 
-Project inference: Manh giải can vận và chi vận khác nhau, xung đột phương pháp cần giữ riêng.
+Nhận xét dự án: Manh Phái giải can vận và chi vận khác nhau, xung đột phương pháp cần giữ riêng.
 
 Giới hạn: Mixed narration and explicit Nhàn Chú; fortune rows lack ages/calendar dates.; The text itself leaves not wanting to remain versus lacking actual power as alternatives.
 
@@ -111,13 +111,13 @@ TB; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Bài tập: Càn tạo: Nhâm Thìn, Canh Tuất, Bính Thân, Nhâm Thìn. Mệnh này tử vong ở năm nào? Cũng trả lời vì sao mệnh này chết?Càn tạo: Nhâm Canh Bính NhâmThìn Tuất Thân ThìnĐại vận: Tân Nhâm Quý Giáp ẤtHợi Tý Sửu Dần MãoBát tự tòng tài, lấy thổ tiết hỏa sinh tài tác dụng thần vậy tác thọ chi tinh. Nhìn như sĩ (chỉ Thìn và Tuất) nhiều, thực tế Tuất thổ là kỵ thần không làm thọ chi tinh, chi năm Thìn quá xa với lại gặp xung, nên năm tháng Thìn Tuất trên cũng không xem, như vậy chỉ dùng trên giờ nhất Thìn sĩ, phù hợp ít và tinh, mà chỗ vào "Chủ" vị. Nay Thìn thổ không vong điềm kỳ thọ sẽ không trường. Ất Mão vận Mão Thìn hại, hại ngã thọ nguyên tinh chủ tử vào vận này. Có người sẽ nói Mão Tuất hợp giải Mão Thìn chi hại, thực tế lục hợp cùng lục hại, lục xung địa vị là giống nhau , không thể nói hợp khả lấy hại giải xung, chỉ có thể hợp hại kiêm bàn về. Canh Thìn năm là tử vong ứng kỳ, cùng lúc Thìn thổ xuất không xuất hiện, về phương diện khác Thìn xung khiến Mão Tuất không cách nào hợp, khả toàn tâm toàn ý hại Thìn. Năm này tai nạn xe bỏ mình. Ấn chủ xe, "Hại" người đụng ý.
 ```
 
-Project inference: Không tự lấy hợp giải hại/xung.
+Nhận xét dự án: Không tự lấy hợp giải hại/xung.
 
 Giới hạn: The exercise repeats the chart in tabular form and gives fortune sequence; both are retained.; The later causal account and death outcome are source assertions, not a universal resolver that every hợp/hại/xung combination behaves alike.
 
@@ -127,13 +127,13 @@ TB; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Kỳ 30 Cách xem về tài mệnhMuốn xem tài vận ngoại trừ xem tài tinh, lại còn nhìn lộc tinh và thương thực tinh. Đây là lá số của 1 doanh nhân Đài loan lấy lộc làm tài:Trương Khắc Đông: Nhâm Kỷ Quý Tân Thân Dậu Tỵ Dậu Đại vận: 3 Canh 13 Tân 23 Nhâm 33 Quý 43 Giáp Tuất Hợi Tý Sửu Dần Tiểu sử vốn là: sinh ra nghèo đói, hồi nhỏ khốn đốn, những năm 70 bắt đầu kinh doanh,đầu óc thông minh. Giáp vận năm năm đầu tức Giáp Dần , Ất Mão , Bính Thìn , Đinh Tỵ, Mậu Ngọ , Kỷ Mùi đại phát , tư sản quá một tỷ. Canh Thân năm bắt đầu suy sụp, thất bại nặng nề, công ty phá sản lại còn bỏ tù.Đài Loan mệnh lý học có 2 quan điểm khác nhau, một loại cho rằng vốn là Thân vượng dụng tài, tỷ kiếp là kỵ. Quan điểm có thể giải thích Giáp Dần vận tiền nửa đoạn huy hoàng, nhưng giải thích không được Quý Sửu vận quật khởi và Giáp Dần vận nửa sau thất bại. Cho nên khẳng định là sai lầm. Chúng ta phân tích một chút mệnh lý, tài tinh Tỵ hỏa không có nguyên thần sinh trợ giúp, lại bị lưỡng Dậu kẹp hợp và hóa, nguyên khí mất hết, không thể dụng . Dụng hỏa lý luận hoàn toàn sai lầm.Một phái cho rằng tạo này vốn là chuyên vượng cách. Hỉ kim thủy kỵ hỏa thổ. Nhưng giải thích không được vì sao hồi nhỏ khốn đốn cùng với 5 năm đầu Giáp Dần vận huy hoàng.Kỳ thật bát tự này lấy lộc làm tài, mặc dù bát tự không có lộc, tức lấy nhật chủ làm lộc. Thiên ấn chủ quỷ tài, tức có mưu trí vượt xa người thường. Năm thông kiếp tài phân lộc là kỵ, hồi nhỏ hành Canh Tuất vận tài rất bất hảo; hành Tân Hợi vận kiếp giờ được lộc cũng không hảo; Nhâm Tý vận kiếp thấu can cũng không hảo: tới Quý Sửu vận lộc thần thấu can, Tỵ Dậu Sửu hợp ấn cục trợ giúp lộc cũng khử kỵ thần tài, nên có thể quật khởi vào thương giới; Giáp Dần vận hỉ kỵ đều có, bát tự có Kỷ thổ khắc lộc là kỵ, Giáp hợp khử Kỷ thổ cứu nhật chủ, là dụng thần không thể nghi ngờ; nhưng Dần mộc lại sinh trợ giúp Tỵ hỏa kỵ thần, vận này can hỉ chi kỵ.Nơi này dính dáng đến một vấn đề nhạy cảm, tức Giáp Dần đại vận vốn là thống nhất mười năm xem đây, hay là phân ra xem 5 năm đầu, cuối để xem? Ta trước kia vẫn cho rằng vốn là mười năm thống xem: nhưng Hắc tiên sinh giảng: mười năm thống xem cũng đúng, trên dưới năm năm phân cũng đúng, quan trọng xem vốn là lưu niên tác dụng với đại vận như thế nào, như lưu niên cùng đại vận bất phát sinh hình, xung, hợp, thì trên dưới năm năm vốn là phân ra mà xem, một khi xuất hiện hình, xung, hợp, thì lấy mười năm vận thống xem.Chúng ta phân tích quan hệ lưu niên trong Giáp vận : Giáp Dần , Ất Mão , Bính Thìn , Đinh Tỵ, Mậu Ngọ cùng Địa Chi Dần chỉ có Tỵ năm hại Dần , bốn năm còn lại cùng Dần bất phát sinh hình, xung, hợp, coi như chỉ có Giáp có tác dụng, Dần không tham gia, như vậy mấy năm nay phần lớn cũng vốn là cát xem ( Đinh Tỵ năm hình Dần có thể phán quyết bất hảo ). Đến Kỷ Mùi năm vào Dần vận bắt đầu suy vận,Giáp và Kỷ hợp, chẳng khác Kỷ thổ kỵ thần phản khách vi chủ, bị Giáp mộc chế lại còn không sao ( lưu niên cùng can đại vận ngũ hợp phát sinh, lấy mười năm đại vận thống xem, nên Giáp có tác dụng ); đến Canh Thân năm, Giáp Canh xung, Giáp mộc bị Canh kim đánh sâu vào không cách nào tái hợp trói Kỷ thổ, Kỷ thổ thẳng khắc lộc thần, năm này là ứng kỳ ( hợp trói ứng với xung của lưu niên ), Dần mộc kỵ thần vào vận, bị thái tuế Thân kim xung, lưu niên xung đại vận thông thường vốn là xung khử, nhưng cái này Dần mộc bị Thân xung, còn có bổ mộc trợ giúp hỏa tác dụng, cho nên một năm binh bại như núi đổ; đến Tân Dậu năm, Dậu bổ mộc càng hung, dẫn hỏa càng vượng, tất nhiên làm cho phá sản mà ngồi lao . Có thể thấy được bát tự vốn là đại vận chứng tỏ cát hung, lưu niên chứng tỏ ứng kỳ , lưu niên bản thân không có cát hung, chỉ là cùng đại vận tác dụng hình thành cát hung.
 ```
 
-Project inference: Hệ Trân Bảo coi năm là resolver cùng vận; chưa đồng nhất với mọi trường phái.
+Nhận xét dự án: Hệ Trân Bảo coi năm lưu niên là yếu tố kích hoạt cùng đại vận; chưa đồng nhất với mọi trường phái.
 
 Giới hạn: Full target case and contextual disagreement retained; this method explicitly has conditional 5/5 versus whole-decade handling.; The case is retrospective source narrative; its closing rule is not cross-school consensus.
 
@@ -143,7 +143,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Sao gọi là Hòa?
@@ -157,7 +157,7 @@ nhật chủ của ta, thì không cát vậy. Hỉ Canh cũng vậy, cho nên h
 thủy, hỉ thủy thì không cát vậy.
 ```
 
-Project inference: Hợp không đồng nghĩa hóa, không tự cát.
+Nhận xét dự án: Hợp không đồng nghĩa hóa, không tự cát.
 
 Giới hạn: 
 
@@ -167,7 +167,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 11 - Nhàn Thần
@@ -214,7 +214,7 @@ nhàn thần trợ giúp thì dụng thần có thế, không nhớ kỵ thần 
 lại cũng biết vậy.
 ```
 
-Project inference: Nhàn có thể đổi vai khi vận đến; không giải nghĩa mọi chữ như đang active.
+Nhận xét dự án: Nhàn có thể đổi vai khi vận đến; không giải nghĩa mọi chữ như đang phát huy tác dụng.
 
 Giới hạn: 
 
@@ -224,13 +224,13 @@ MP; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Khôn: Quý Giáp Quý Quý Ất Bính Đinh Mậu Kỷ Canh TânTỵ Tý Mão Hợi Sửu Dần Mão Thìn Tỵ Ngọ MùiMệnh này là dụng thực thần sinh khách vị tài, tài với lại rơi vào chính mình phía dưới, là thay người khác quản lý tài ý tứ, nên là một xí nghiệp gia ( như tài rơi vào phía dưới can là làm công ), Tỵ tài trong ngậm quan, hợp Quý, có chức quyền, là giám đốc xí nghiệp nhà nước . Nguyên nhân thực sinh đến khách vị tài quan, nên là phó chức, không đảm đương nổi chính . Tốt nhất lúc là Mậu vận, Mậu vận là Tỵ chi nguyên thân đến can, hợp thân chủ cầm quyền, cát. Tố thực phẩm ( chú: như thế nào nhìn ra là làm thực phẩm làm ăn? )( Nhàn Chú: là làm khách sạn ), một năm tiêu lượng trên trăm vạn. Đến Thìn vận tiết Tỵ hại Mão, bất hảo, nhàn rỗi; Kỷ Tỵ vận Kỷ vận hợp Giáp, thương quan hợp sát là cầm quyền chi ứng, nhưng Mậu Dần, Kỷ Mão năm nhưng lại vẫn như cũ chưa được quyền, đến Canh Thìn năm cầm quyền, hợp và ứng xung vậy. Nguyên nhân xung có động ý, này xung động và xúc hợp chi ứng. Nguyên nhân phía dưới hại , cho nên quyền lực rất ngắn ngủi, thời gian một năm. Tỵ vận thì tốt rồi, Giáp Thân năm là ứng kỳ, nhưng thiên địa hợp chủ trói rồi, ứng kỳ là Tỵ Thân hợp, là được tài ý, là bên ngoài tài tìm đến nàng, nàng được nhiều, thực tế là có người mời nàng đào tạo và được thu nhập thêm. Nhàn Chú: nội thực thần tố xí nghiệp , Mão tiết dụng sinh Tỵ tài, là chính công thần, không thể phá! Mậu vận, ứng Tỵ là tài và Mậu vừa là quan đến hợp thân, có quan chức! Thìn vận hại Mão, có chức vụ, không có thực quyền nhàn phú, cấp bậc tại, không có quyền, không rồi! Tẩu Kỷ Tỵ vận tốt lắm, nhưng Giáp Thân năm lưu niên đại vận thiên địa hợp trói, vốn có vọng đương tổng giám đốc , nhưng theo nàng tốt lãnh đạo đã xảy ra chuyện, ngồi tù rồi! Không giúp được nàng, không trở thành.
 ```
 
-Project inference: Nữ ca Giáp Thân có tiền đào tạo nhưng không lên chức; legal outcome thuộc lãnh đạo hỗ trợ, không phải đương số.
+Nhận xét dự án: Nữ ca Giáp Thân có thu nhập từ việc đào tạo nhưng không lên chức; kết quả pháp lý thuộc về người lãnh đạo hỗ trợ, không phải đương số.
 
 Giới hạn: Natal and fortune columns are printed in one combined header; retained without inventing ages or dates.; Nhàn Chú/editor boundary retained; industry descriptions differ (food, hotel).; Imprisonment is the leader's reported outcome; not assigned to the subject.
 
@@ -240,13 +240,13 @@ MP; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SOURCE_CASE_PARTIAL_TIME_NO_DAI_VAN.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Càn: Quý Ất Giáp ẤtSửu Sửu Tý HợiMệnh này Tý Sửu hợp, hợp dụng Sửu tài, Quý Mùi năm, tọa ấn hư rồi, lại bị hại phá, thất nghiệp. Nhưng Mùi xung Sửu, Sửu động là vị tài động xúc hợp, có tài chi tượng, kết quả Thân nguyệt Tý thủy được sinh thì, được một vạn tệ thu nhập ngoài ý muốn .Nhàn Chú: hợp thấy xung là ứng kỳ. Lưu niên xung tài, là tài từ bên ngoài đến!
 ```
 
-Project inference: MB03 năm Quý Mùi thất nghiệp cùng có khoản thu khác; không gộp năm cát/hung.
+Nhận xét dự án: MB03 năm Quý Mùi thất nghiệp cùng có khoản thu khác; không gộp năm cát/hung.
 
 Giới hạn: Quý Mùi year and Thân month present; no Đại Vận supplied. Do not invent a fortune sequence.; Nhàn Chú is separately visible; extra income is one vạn tệ according to source, not independently verified.
 
@@ -256,13 +256,13 @@ LT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Kết hôn ứng kỳ ví dụ 4● Khôn tạo: Nhâm Canh Bính TânDần Tuất Ngọ Mão08 Kỷ 18 Mậu 28 Đinh 38 Bính 48 Ất.Dậu Thân Mùi Ngọ TỵMệnh này lấy Nhâm Dần vi phu, củng đến chủ vị. Trên dưới tương sinh mang tượng, bất chủ khắc phu. Bàn về kết hôn lưu niên, Nhâm tại trên năm, được Canh sinh, đương tại Thân vận kết hôn. Bính Dần lưu niên, xung khởi Thân kim, dẫn thông phu cung Ngọ hỏa, Thân đại biểu Nhâm phu, kết hôn.Ví dụ này cần làm sang tỏ mấy vấn đề sau:Nhâm rơi vào Dần trong có tỷ kiên, với lại Ngọ bị Tuất hợp, là hôn nhân có chuyện? Nguyên cục Dần Ngọ Tuất trung thần tại chủ vị, Dần cùng Tuất cũng chẳng khác nào là của mình rồi, Bính nhật chủ đại biểu Dần, chồng không có vấn đề. Mão Ngọ phá khả có chuyện? Nguyên nhân Ngọ hỏa đặc biệt vượng phá bất động, hôn nhân không có vấn đề. Nhưng nếu nguyên cục trong có Mão Ngọ kề sát tương phá nên tai hoạ ngầm tồn tại, tại hôn nhân trên không có vấn đề, tại phương diện khác khẳng định có vấn đề, nguyên nhân Ngọ cường Mão nhược, Mão phá không được Ngọ, Ngọ ngược lại đem Mão phá, như vậy Mão bị phá lại bị Tân khắc, không còn chỗ ẩn thân, Mão trên yếu phát sinh vấn đề, Mão là gan ruột gan, Tân Mão giải phẩu, ứng tại thân thể trên, đã từng mổ chữa sỏi mật.
 ```
 
-Project inference: Nữ Nhâm Dần Canh Tuất Bính Ngọ Tân Mão có timing hôn nhân; role khác card nghề của cùng chart.
+Nhận xét dự án: Nữ Nhâm Dần Canh Tuất Bính Ngọ Tân Mão có mốc thời điểm hôn nhân; vai trò trong mục này khác với thẻ nghề nghiệp của cùng lá số.
 
 Giới hạn: Target is the Nhâm Dần / Canh Tuất / Bính Ngọ / Tân Mão chart; following example 5 is excluded.; Source-reported marriage analysis includes a separate health claim in its explanatory discussion; retained as source wording, not medical evidence.
 
@@ -272,7 +272,7 @@ TLMC; {"offset_convention": "0-based Unicode code points; end exclusive", "start
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Hỏi: Vị trí Đại Vận theo ở đâu mà khởi điểm, xin chỉ rõ?
@@ -323,7 +323,7 @@ tiếp như vậy suy ra, xếp theo ở dưới:
 (vận 6) Canh Thân.
 ```
 
-Project inference: Trang có đủ bốn ví dụ thuận/nghịch theo giới tính và âm dương can năm; nữ năm dương đi nghịch.
+Nhận xét dự án: Trang có đủ bốn ví dụ thuận/nghịch theo giới tính và âm dương can năm; nữ năm dương đi nghịch.
 
 Giới hạn: Rule with year/month-only pedagogical examples; not four-pillar case analogues.
 
@@ -333,7 +333,7 @@ TLMC; {"offset_convention": "0-based Unicode code points; end exclusive", "start
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Hỏi: Số tuổi hành vận, tính toán như thế nào, cũng xin tường thuật?
@@ -346,6 +346,6 @@ nắm vững chỗ tính toán là rõ ràng, lấy đúng năm sinh, tháng sin
 được nhầm lẫn với nhau, xếp theo như ví dụ ở dưới:
 ```
 
-Project inference: Thuận đếm tới Tiết sau, nghịch về Tiết trước; ba ngày một năm, một ngày bốn tháng. Quy đổi ra ngày dương cần nêu quy ước và mức xấp xỉ.
+Nhận xét dự án: Thuận đếm tới Tiết sau, nghịch về Tiết trước; ba ngày một năm, một ngày bốn tháng. Quy đổi ra ngày dương cần nêu quy ước và mức xấp xỉ.
 
 Giới hạn: Traditional conversion Q&A retained, including inconsistent wording canh giờ/giờ; no civil-date conversion convention silently added.

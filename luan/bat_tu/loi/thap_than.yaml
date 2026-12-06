@@ -1,0 +1,1474 @@
+# Kho lời Bát Tự nền v1: 10 Thập thần × 3 vị trí lộ can, Thẻ tính cách TT-01..TT-11, Học tập, Nghề nghiệp, Tài chính & Nguyên tắc
+# Bám sát R12.4; không chốt Dụng/Hỉ/Kỵ; không dùng 5 thẻ TY-01..04, TY-09.
+
+muc_loi:
+  # ==================== 10 THẬP THẦN LỘ CAN TRỤ NĂM (Chương 2) ====================
+  - id: "BT.TT.LO.NAM.TY_KIEN"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Tỷ Kiên lộ can trụ Năm"
+    ly: "Tỷ Kiên đứng ở trụ Năm gắn với môi trường lớn lên ngang hàng, sớm rèn tính tự lập và ít ỷ lại."
+    viec_nen_lam: "Giữ thái độ sòng phẳng khi chia sẻ việc chung với anh chị em hoặc họ hàng cùng lứa."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Từ nhỏ bạn đã sống trong không khí khá bình đẳng với anh chị em hoặc bạn đồng trang lứa, ít khi được nuông chiều hay ưu ái một mình. Chính hoàn cảnh đó rèn cho bạn tính tự lo việc riêng khá sớm."
+      - "Bạn thường đi lên bằng sức tự lập của bản thân nhiều hơn là trông vào tài sản hay sự sắp đặt sẵn từ thế hệ trước. Quan hệ với anh em và bạn cũ sẽ bền nhất khi tách bạch rõ chuyện tình cảm với chuyện tiền nong."
+
+  - id: "BT.TT.LO.NAM.KIEP_TAI"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Kiếp Tài lộ can trụ Năm"
+    ly: "Kiếp Tài lộ ở trụ Năm khiến giai đoạn sớm dễ có biến động gia đình hoặc sớm tự lập bươn chải."
+    viec_nen_lam: "Tự chủ ngân sách cá nhân sớm và tránh đứng chung tài sản phức tạp với nhiều người thân."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Gia đình bên cha mẹ thuở nhỏ có thể từng trải qua giai đoạn xoay xở vất vả hoặc thay đổi chỗ ở, buộc bạn sớm học cách tự đứng trên đôi chân mình. Nhờ va chạm sớm, bạn có bản lĩnh thực tế khá vững."
+      - "Bạn ít khi giữ thói quen dựa dẫm vào chỗ tựa sẵn từ họ hàng hay anh chị em lớn hơn. Tuy vậy, khi đứng ra gánh giúp việc nhà, bạn nên tính rõ giới hạn khả năng của mình để không bị hụt nguồn lực riêng."
+
+  - id: "BT.TT.LO.NAM.THUC_THAN"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Thực Thần lộ can trụ Năm"
+    ly: "Thực Thần lộ ở trụ Năm gợi ý tuổi thơ tương đối êm ấm, nhận được sự chăm sóc nhẹ nhàng từ gia đình."
+    viec_nen_lam: "Giữ nếp quan tâm ấm áp với gia đình và nuôi dưỡng sự điềm tĩnh sẵn có."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Quãng thời gian lớn lên trong gia đình bên cha mẹ nhìn chung nhẹ nhàng, ít phải chịu sự gò ép khắt khe quá mức. Nhờ không khí sinh hoạt ấm áp thuở nhỏ, bạn thường có tâm lý lạc quan và cư xử khá chừng mực."
+      - "Người lớn trong nhà thường tạo điều kiện cho bạn phát triển năng khiếu hoặc lối sống thoải mái theo khả năng của gia đình. Nếp sinh hoạt ôn hòa đó tiếp tục giúp bạn giữ sự điềm đạm khi trưởng thành."
+
+  - id: "BT.TT.LO.NAM.THUONG_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Thương Quan lộ can trụ Năm"
+    ly: "Thương Quan lộ ở trụ Năm khiến cá tính bộc lộ sớm từ nhỏ và đôi lúc hay phản biện với nếp cũ gia đình."
+    viec_nen_lam: "Chọn cách trao đổi nhẹ nhàng, kiên nhẫn giải thích cho người lớn hiểu ý tưởng mới của mình."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Ngay từ thời niên thiếu, bạn đã bộc lộ cá tính riêng khá rõ và ít chịu làm theo thói quen cũ nếu chưa thấy hợp lý. Sự thẳng thắn sớm đó đôi khi làm cha mẹ hoặc người lớn trong nhà thấy bạn hơi bướng."
+      - "Bạn có xu hướng tự tìm hướng đi khác với nghề nghiệp hay nếp sống truyền thống của gia đình. Khi tự chứng minh được bằng kết quả công việc vững vàng, người thân sẽ dần yên tâm và ủng hộ bạn hơn."
+
+  - id: "BT.TT.LO.NAM.THIEN_TAI"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Thiên Tài lộ can trụ Năm"
+    ly: "Sao Tài linh hoạt lộ trụ Năm gắn với không khí gia đình thực tế, sớm tiếp xúc chuyện làm ăn hoặc đi lại bên ngoài."
+    viec_nen_lam: "Học cách quản lý tiền bạc thận trọng dù lớn lên trong môi trường chi tiêu cởi mở."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Gia đình bên cha mẹ có phần cởi mở trong tư duy làm ăn và sớm cho bạn tiếp xúc với cách tính toán thực tế ngoài xã hội. Nhờ vậy, bạn khá lanh lợi trong giao tiếp và không quá bỡ ngỡ trước chuyện tiền nong lúc mới vào nghề."
+      - "Quan hệ với cha hoặc người thân trụ cột trong nhà thiên về trao đổi thực tế và tôn trọng quyền tự do trải nghiệm. Chỉ cần rèn thêm thói quen giữ kỷ luật chi tiêu, bạn sẽ tận dụng rất tốt sự năng động sẵn có."
+
+  - id: "BT.TT.LO.NAM.CHINH_TAI"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Chính Tài lộ can trụ Năm"
+    ly: "Chính Tài lộ trụ Năm gắn với nề nếp gia đình cần cù, coi trọng lao động thật và giữ chi tiêu chừng mực."
+    viec_nen_lam: "Duy trì thói quen trân trọng đồng tiền từ lao động và giữ nếp sống tiết chế."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn lớn lên trong nếp nhà coi trọng sự cần cù, sống thực tế và giữ chừng mực trong chi tiêu hằng ngày. Ảnh hưởng tích cực ấy giúp bạn sớm biết quý trọng sức lao động và ít chạy theo hào nhoáng bề ngoài."
+      - "Người lớn trong gia đình thường dạy bạn bằng những bài học thực tế về trách nhiệm và cách thu vén từng khoản nhỏ. Nhờ nền tảng vững vàng đó, bạn bước vào đời với tâm thế đi từng bước chắc chắn."
+
+  - id: "BT.TT.LO.NAM.THAT_SAT"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Thất Sát lộ can trụ Năm"
+    ly: "Yếu tố áp lực mạnh lộ trụ Năm khiến môi trường gia đình thuở nhỏ khá nghiêm khắc hoặc sớm đối mặt áp lực tự lập."
+    viec_nen_lam: "Giữ đối thoại cởi mở với cha mẹ để bớt cảm giác xa cách từ những năm đầu đời."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Thời thơ ấu và đầu tuổi trẻ của bạn thường gắn với yêu cầu kỷ luật chặt chẽ từ người lớn hoặc áp lực phải nhanh chóng trưởng thành. Hoàn cảnh nghiêm khắc ấy giúp bạn có sức chịu đựng tốt nhưng đôi lúc tạo khoảng cách ngại tâm sự với gia đình."
+      - "Bạn sớm quen tự giải quyết khó khăn của mình thay vì than vãn xin trợ giúp từ người thân. Khi đã vững vàng hơn trong sự nghiệp, chủ động mở lời hỏi thăm cha mẹ sẽ làm không khí gia đình nhẹ nhàng hơn nhiều."
+
+  - id: "BT.TT.LO.NAM.CHINH_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Chính Quan lộ can trụ Năm"
+    ly: "Chính Quan lộ trụ Năm gắn với gia phong coi trọng chữ tín, lễ nghĩa và sự ngay ngắn từ thuở nhỏ."
+    viec_nen_lam: "Giữ vững nếp sống nghiêm túc nhưng giữ lòng khoan dung để không tự gò bó bản thân."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Gia đình bên cha mẹ chú trọng giữ gìn nề nếp, coi trọng danh dự, chữ tín và thái độ cư xử đúng mực với mọi người xung quanh. Thói quen giữ khuôn phép từ nhỏ giúp bạn sớm tạo được sự tin cậy khi bước ra xã hội."
+      - "Bạn thường nhận được sự định hướng nghiêm túc về học tập và cách giữ gìn uy tín cá nhân ngay từ chặng đầu đời. Chính nền tảng quy củ đó trở thành điểm tựa tinh thần vững vàng suốt quá trình trưởng thành."
+
+  - id: "BT.TT.LO.NAM.THIEN_AN"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Thiên Ấn lộ can trụ Năm"
+    ly: "Thiên Ấn lộ trụ Năm gắn với nếp nhà kín đáo hoặc hoàn cảnh sống riêng biệt khiến bạn hay tự suy ngẫm từ nhỏ."
+    viec_nen_lam: "Chủ động kết nối với họ hàng thân thiết thay vì giữ hết tâm tư cho riêng mình."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Từ nhỏ bạn đã có đời sống nội tâm sâu, thích quan sát lặng lẽ và không quen bộc lộ hết cảm xúc với người thân. Cách quan tâm trong gia đình đôi khi hơi kín đáo hoặc lệch pha khi bày tỏ tình cảm so với mong đợi của bạn."
+      - "Bạn sớm hình thành thói quen tự tìm hiểu, tự học những lĩnh vực ít người theo thay vì đi theo khuôn mẫu phổ thông. Mở lòng trò chuyện nhiều hơn với cha mẹ và anh chị em giúp bạn bớt cảm giác lạc lõng trong chính nhà mình."
+
+  - id: "BT.TT.LO.NAM.CHINH_AN"
+    loai: "cau_bo_sung"
+    chuong: 2
+    muc_ten: "Gia đình, cha mẹ và anh chị em"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "trung_tinh"
+    nguon_can_cu:
+      - "Chính Ấn lộ can trụ Năm"
+    ly: "Chính Ấn lộ trụ Năm biểu hiện sự che chở, quan tâm việc học hành và nền nếp tri thức từ gia đình."
+    viec_nen_lam: "Trân trọng chỗ dựa tinh thần của gia đình đồng thời tập tính quyết đoán tự lập khi trưởng thành."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có nền tảng chăm sóc khá chu đáo từ cha mẹ hoặc người lớn tuổi, đặc biệt là sự đầu tư cho việc học hành tử tế ngay từ nhỏ. Không khí ấm áp ấy nuôi dưỡng lòng nhân hậu và thái độ sống biết nghĩ cho người khác."
+      - "Sự hỗ trợ và dìu dắt từ gia đình ở chặng đầu giúp bạn đi học, vào nghề thuận lợi hơn so với nhiều người tự bươn chải một mình. Khi trưởng thành, bạn chỉ cần rèn thêm bản lĩnh quyết đoán lúc bước ra ngoài vòng an toàn."
+
+  # ==================== 10 THẬP THẦN LỘ CAN TRỤ THÁNG (Chương 3) ====================
+  - id: "BT.TT.LO.THANG.TY_KIEN"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tỷ Kiên lộ can trụ Tháng"
+    ly: "Tỷ Kiên lộ ở trụ Tháng cho biết bạn thích hợp tác ngang hàng, giàu tính cạnh tranh và trọng năng lực thực chất."
+    viec_nen_lam: "Xây dựng thế mạnh chuyên môn riêng để đứng vững giữa môi trường nhiều người cùng ngành."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Trong môi trường nghề nghiệp, bạn quen giữ vị thế độc lập, có chính kiến rõ ràng và thường thu hút những đồng nghiệp ngang tầm năng lực. Sức cạnh tranh cùng ngành khá cao nên bạn chỉ bật lên mạnh mẽ khi sở hữu một kỹ năng mũi nhọn khó thay thế."
+      - "Bạn không hợp kiểu làm việc phục tùng thụ động mà làm tốt nhất ở vai trò chuyên viên độc lập hoặc trưởng nhóm dự án ngang hàng. Khi hợp tác với người khác, việc phân công rõ ràng sản phẩm đầu ra giúp tránh va chạm cái tôi."
+
+  - id: "BT.TT.LO.THANG.KIEP_TAI"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Kiếp Tài lộ can trụ Tháng"
+    ly: "Kiếp Tài lộ trụ Tháng mang tới khả năng khuấy động đội nhóm nhưng cũng đi kèm sức ép cạnh tranh quyền lợi."
+    viec_nen_lam: "Tập trung vào các dự án theo cơ chế khoán kết quả rõ ràng và giữ minh bạch phần công lợi."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có sức xông xáo nhanh nhạy khi dẫn dắt nhóm hành động hoặc mở rộng mạng lưới đối tác bên ngoài. Tuy vậy, môi trường làm việc của bạn hay xuất hiện sự cạnh tranh trực diện, đòi hỏi bạn giữ ranh giới phần việc thật minh bạch."
+      - "Bạn hợp với những công việc đòi hỏi tốc độ triển khai, đàm phán thực tế hoặc phối hợp nhiều nhân sự theo từng chiến dịch. Tránh nhận các thỏa thuận chia thưởng chỉ nói miệng để giữ bền mối quan hệ đồng nghiệp."
+
+  - id: "BT.TT.LO.THANG.THUC_THAN"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thực Thần lộ can trụ Tháng"
+    ly: "Thực Thần lộ trụ Tháng tạo năng lực biến kiến thức thành sản phẩm, dịch vụ hoặc nội dung hữu ích bán được."
+    viec_nen_lam: "Tập trung nâng độ tinh xảo của sản phẩm cốt lõi và giữ uy tín giao việc đúng hẹn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Giá trị công việc của bạn đến rõ nhất từ sản phẩm tay nghề, giải pháp chuyên môn hoặc khả năng truyền đạt dễ hiểu do tự mình làm ra. Bạn tạo dựng uy tín bền vững nhờ chất lượng công việc thật hơn là dựa vào chức danh hành chính."
+      - "Môi trường lý tưởng cho bạn là nơi đánh giá công sức bằng sản phẩm bàn giao và cho phép bạn chủ động cách triển khai. Khi chịu giữ kỷ luật tiến độ đều đặn, tay nghề của bạn dễ mang lại nguồn khách hàng quay lại lâu dài."
+
+  - id: "BT.TT.LO.THANG.THUONG_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thương Quan lộ can trụ Tháng"
+    ly: "Thương Quan lộ trụ Tháng tạo sắc bén về ý tưởng đổi mới và kỹ thuật cao, nhưng dễ cọ xát với quy chế cứng."
+    viec_nen_lam: "Chọn vai trò sáng tạo chuyên sâu hoặc tự chủ sản phẩm và chú ý cách góp ý khéo với cấp trên."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có khả năng nhìn ra lỗ hổng rất nhanh và hay nghĩ ra cách làm mới hiệu quả hơn quy trình cũ. Nếu làm ở những nơi trọng kết quả thực chất và cho quyền cải tiến, bạn dễ trở thành người giải quyết bài toán hóc búa cho cả nhóm."
+      - "Ngược lại, bạn rất dễ ngột ngạt trong bộ máy nặng hình thức, nhiều tầng kiểm duyệt mà thiếu lý lẽ thuyết phục. Giữ giọng trao đổi ôn hòa khi phản biện giúp tài năng chuyên môn của bạn được ghi nhận mà không mất lòng xung quanh."
+
+  - id: "BT.TT.LO.THANG.THIEN_TAI"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thiên Tài lộ can trụ Tháng"
+    ly: "Sao Tài linh hoạt lộ trụ Tháng gắn với đầu óc thị trường nhanh nhạy, giỏi kết nối nguồn lực và giao dịch."
+    viec_nen_lam: "Gắn sự linh hoạt thương mại với quy trình quản trị rủi ro rõ ràng trước khi mở rộng quy mô."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có tư duy thực tế nhạy bén với nhu cầu thị trường, biết nhìn ra chỗ nối giữa người cần và người có nguồn lực. Công việc phù hợp với bạn thường cần giao tiếp linh hoạt, đàm phán thương mại hoặc quản lý dòng vốn dự án."
+      - "Bạn dễ xoay chuyển sang nhiều mảng việc khác nhau thay vì bó hẹp vào một bàn giấy đơn điệu suốt ngày. Chỉ cần giữ thói quen kiểm soát hợp đồng và dòng tiền cẩn thận, sự nhạy bén đó giúp bạn mở rộng cơ hội nghề nghiệp rất nhanh."
+
+  - id: "BT.TT.LO.THANG.CHINH_TAI"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Chính Tài lộ can trụ Tháng"
+    ly: "Chính Tài lộ trụ Tháng gắn với phong cách làm việc thực tế, tận tâm từng bước và chuộng tính ổn định."
+    viec_nen_lam: "Theo đuổi các lĩnh vực cần sự chuẩn xác, quản trị ngân sách hoặc vận hành ổn định lâu dài."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Trong công việc, bạn được đồng nghiệp tin tưởng nhờ tác phong làm thật, cẩn thận từng con số và ít khi hứa suông quá khả năng. Bạn hợp phát triển trong những tổ chức minh bạch chế độ đãi ngộ hoặc mảng vận hành đòi hỏi độ tin cậy cao."
+      - "Bạn chuộng lộ trình thăng tiến đi lên vững chắc từng bậc từ thực lực hơn là đánh cược may rủi. Nếu đôi lúc mạnh dạn nhận thêm các dự án mới có tính thử thách vừa sức, thu nhập và vị trí của bạn sẽ mở rộng rõ hơn."
+
+  - id: "BT.TT.LO.THANG.THAT_SAT"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thất Sát lộ can trụ Tháng"
+    ly: "Yếu tố áp lực mạnh lộ trụ Tháng mang tới sức ép lớn nhưng cũng tạo bản lĩnh giải quyết việc khó và gánh trách nhiệm cao."
+    viec_nen_lam: "Chọn vai trò có quyền hạn đi kèm trách nhiệm rõ ràng và chú ý nghỉ ngơi phục hồi sức bền."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Môi trường công việc của bạn thường có áp lực cạnh tranh cao hoặc đòi hỏi giải quyết các tình huống khẩn cấp, ít khi được ngồi nhàn. Chính sức ép đó lại tôi luyện cho bạn sự quyết đoán và uy tín đứng mũi chịu sào trong dự án khó."
+      - "Bạn không ngại việc nặng miễn là được trao quyền tự quyết tương xứng để xử lý cho dứt điểm. Tuy vậy, khi nhận nhiệm vụ có hạn chót sát nút liên tục, bạn cần đặt giới hạn bảo vệ sức khỏe và thời gian riêng."
+
+  - id: "BT.TT.LO.THANG.CHINH_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Chính Quan lộ can trụ Tháng"
+    ly: "Chính Quan lộ trụ Tháng biểu hiện sự thích nghi tốt với quy chuẩn tổ chức, kỷ luật và lộ trình chức danh rõ ràng."
+    viec_nen_lam: "Giữ tác phong chuyên nghiệp, đúng hẹn và phát triển theo hướng quản lý có hệ thống."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn hợp phát triển trong môi trường chuyên nghiệp có hệ thống quy trình minh bạch, phân quyền rõ ràng và ghi nhận công sức đúng hẹn. Tác phong chuẩn mực giúp bạn dễ được cấp trên tin tưởng giao những việc mang tính đại diện hay quản lý."
+      - "Trong tập thể, bạn thường đóng vai trò người giữ kỷ luật chung và giải quyết công việc theo đúng quy định. Duy trì thêm sự linh hoạt trong các tình huống mới mẻ sẽ giúp bạn mở rộng ảnh hưởng hơn nữa."
+
+  - id: "BT.TT.LO.THANG.THIEN_AN"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thiên Ấn lộ can trụ Tháng"
+    ly: "Thiên Ấn lộ trụ Tháng gợi ý thiên hướng chuyên môn sâu, nghiên cứu hoặc nghề đặc thù có góc nhìn riêng."
+    viec_nen_lam: "Rèn thói quen trình bày kết quả nghiên cứu bằng ngôn ngữ đơn giản để dễ phối hợp với đội ngũ chung."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn dễ bộc lộ năng lực ở các lĩnh vực đòi hỏi phân tích chuyên sâu, kỹ thuật đặc thù hoặc giải pháp độc đáo ít người đụng tới. Thay vì chạy theo công việc lặp lại đại trà, bạn làm tốt nhất khi được giao không gian tự nghiên cứu."
+      - "Điểm cần lưu ý trong công việc là tránh ôm đồm suy tính quá nhiều phương án mà chậm đưa sản phẩm ra kiểm chứng thực tế. Tăng cường trao đổi ngắn gọn với đồng nghiệp giúp ý tưởng của bạn sớm được ứng dụng rộng hơn."
+
+  - id: "BT.TT.LO.THANG.CHINH_AN"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và môi trường làm việc"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Chính Ấn lộ can trụ Tháng"
+    ly: "Chính Ấn lộ trụ Tháng làm rõ chỗ dựa tri thức, bằng cấp bài bản và môi trường làm việc ổn định."
+    viec_nen_lam: "Kết hợp nền tảng học thuật vững với thực hành dự án thật để gia tăng giá trị thực tế."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn hợp các công việc gắn với tri thức, đào tạo, tư vấn chuyên môn hoặc bộ phận tham mưu chiến lược trong tổ chức ổn định. Sự điềm đạm và đáng tin cậy giúp bạn hay nhận được sự bảo trợ của cấp trên hoặc người đi trước."
+      - "Bằng cấp bài bản và sự hiểu sâu nền tảng lý thuyết mang lại lợi thế rõ cho uy tín lâu dài của bạn. Khi chủ động bước thêm một nhịp sang triển khai thực tế, năng lực đó sẽ chuyển thành kết quả rất vững vàng."
+
+  # ==================== 10 THẬP THẦN LỘ CAN TRỤ GIỜ (Chương 1 - Động lực & chặng sau) ====================
+  - id: "BT.TT.LO.GIO.TY_KIEN"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tỷ Kiên lộ can trụ Giờ"
+    ly: "Tỷ Kiên lộ trụ Giờ gắn với tinh thần tự chủ bền bỉ theo năm tháng, càng về sau càng giữ vững lập trường."
+    viec_nen_lam: "Xây dựng tài sản và thói quen nghề nghiệp độc lập cho giai đoạn trung niên."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Càng trưởng thành, bạn càng chuộng lối sống tự chủ, không thích dựa dẫm vào ai và luôn giữ cho mình một phần công việc riêng. Sự kiên định giúp bạn không dễ bị lung lay trước những biến động xung quanh."
+      - "Động lực sâu bên trong bạn là tự mình khẳng định giá trị thay vì sống dưới cái bóng của người khác. Giữ thêm sự mềm dẻo khi phối hợp với thế hệ trẻ giúp tinh thần tự chủ ấy trở thành điểm tựa tốt cho gia đình."
+
+  - id: "BT.TT.LO.GIO.KIEP_TAI"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Kiếp Tài lộ can trụ Giờ"
+    ly: "Kiếp Tài lộ trụ Giờ cho biết sức nhiệt tình hành động vẫn mạnh về sau nhưng cần kỷ luật giữ thành quả."
+    viec_nen_lam: "Tách riêng phần tích lũy an toàn đứng tên mình trước khi tham gia hoạt động tập thể."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn giữ được nguồn năng lượng hành động dồi dào và tinh thần xông xáo ngay cả khi bước qua chặng trung niên. Tuy nhiên, tính hào sảng hay lo giúp người khác đôi lúc dễ làm hao hụt phần tích lũy riêng nếu thiếu ranh giới."
+      - "Trong những kế hoạch dài hạn ở chặng sau, bạn cần tránh tâm lý cả nể đứng ra bảo lãnh hoặc bỏ vốn vội cho bạn bè. Khóa chặt khoản dự phòng an toàn giúp bạn thoải mái dồn trọn sự nhiệt tình mà không lo rủi ro."
+
+  - id: "BT.TT.LO.GIO.THUC_THAN"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thực Thần lộ can trụ Giờ"
+    ly: "Thực Thần lộ trụ Giờ mang tới tâm thế thong thả, yêu cái đẹp đời thường và thích chia sẻ tri thức về sau."
+    viec_nen_lam: "Nuôi dưỡng một sở thích sáng tạo hoặc công việc truyền đạt tay nghề bền vững."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Sâu bên trong, bạn hướng tới cuộc sống thong dong, có niềm vui từ công việc sáng tạo vừa sức và chăm chút đời sống tinh thần. Càng có tuổi, bạn càng biết cách tận hưởng những niềm vui giản dị mà không quá sân si."
+      - "Bạn có khả năng chắt lọc kinh nghiệm sống thành lời khuyên nhẹ nhàng, dễ đi vào lòng người khác. Duy trì một sở thích lành mạnh hoặc việc hướng dẫn lớp kế cận sẽ giúp chặng sau của bạn rất an vui."
+
+  - id: "BT.TT.LO.GIO.THUONG_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thương Quan lộ can trụ Giờ"
+    ly: "Thương Quan lộ trụ Giờ duy trì sự sắc sảo, sáng tạo nhưng nhắc cần giữ thái độ ôn hòa với người gần gũi."
+    viec_nen_lam: "Dành năng lượng sáng tạo cho sản phẩm chuyên môn thay vì tranh thắng thua câu chữ trong nhà."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Đầu óc bạn luôn giữ được sự nhanh nhạy, thích tìm tòi cái mới và ít chịu để mình trở nên lạc hậu theo tuổi tác. Chỉ cần chú ý tiết chế lời nói sắc bén khi góp ý cho người thân hay lớp trẻ để tránh tạo áp lực vô tình."
+      - "Nhu cầu tự khẳng định dấu ấn cá nhân thông qua sản phẩm hoặc ý tưởng riêng vẫn rất mạnh ở bạn qua nhiều giai đoạn. Khi tìm được kênh sáng tạo phù hợp, bạn dễ duy trì sự hứng khởi lâu dài."
+
+  - id: "BT.TT.LO.GIO.THIEN_TAI"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thiên Tài lộ can trụ Giờ"
+    ly: "Sao Tài linh hoạt lộ trụ Giờ gắn với óc thực tế, biết xoay xở mở rộng nguồn thu vào chặng giữa và chặng sau."
+    viec_nen_lam: "Giữ sự tỉnh táo quản trị vốn khi tham gia thêm dự án đầu tư ngoài công việc chính."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có đầu óc thực dụng lành mạnh, luôn để ý tới hiệu quả tài chính và cơ hội mở rộng công việc về đường dài. Càng đi qua nhiều trải nghiệm, khả năng nhìn cơ hội đầu tư hay quản lý nguồn lực của bạn càng sắc nét."
+      - "Tính cách thoáng đạt giúp bạn dễ kết giao với nhiều tầng lớp xã hội và duy trì nhiều kênh kết nối hữu ích. Giữ nguyên tắc cân bằng giữa mạo hiểm vừa sức và phần giữ an toàn giúp thành quả chặng sau thêm dày dặn."
+
+  - id: "BT.TT.LO.GIO.CHINH_TAI"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Chính Tài lộ can trụ Giờ"
+    ly: "Chính Tài lộ trụ Giờ biểu hiện thói quen tích lũy thực tế, càng về sau càng coi trọng sự ổn định gia đình."
+    viec_nen_lam: "Kiên trì kế hoạch tích sản đều đặn dài hạn và tận hưởng thành quả lao động chắc chắn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Mục tiêu lâu dài của bạn rất thực tế: xây dựng nền tảng vật chất an toàn và đảm bảo sự ổn định cho tổ ấm nhỏ. Bạn không thích đánh đổi sự yên bình hằng ngày lấy những cuộc phiêu lưu thiếu chắc chắn."
+      - "Nhờ thói quen thu chi chừng mực và kiên trì tích tiểu thành đại, sự vững vàng tài chính của bạn thường hiện rõ hơn ở nửa sau cuộc đời. Đôi lúc bạn cũng nên cho phép bản thân chi tiêu thư giãn hợp lý sau thời gian dài tiết kiệm."
+
+  - id: "BT.TT.LO.GIO.THAT_SAT"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thất Sát lộ can trụ Giờ"
+    ly: "Yếu tố áp lực mạnh lộ trụ Giờ gắn với tinh thần cảnh giác cao và xu hướng luôn chuẩn bị phương án phòng ngừa rủi ro."
+    viec_nen_lam: "Tập buông bớt lo âu thái quá về việc chưa xảy ra và giữ thói quen rèn luyện thể lực."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có ý thức tự vệ và tầm nhìn phòng ngừa rủi ro rất cao, hiếm khi để mình rơi vào thế bị động hoàn toàn. Mặt cần giữ là tránh để nỗi lo lắng về những kịch bản xấu làm đầu óc bạn luôn căng thẳng khó nghỉ ngơi."
+      - "Động lực bên trong thúc đẩy bạn phải mạnh mẽ và không ngừng tiến lên để nắm quyền kiểm soát cuộc sống của mình. Học cách tin tưởng chia sẻ phần việc cho người thân tín giúp bạn nhẹ gánh hơn ở chặng sau."
+
+  - id: "BT.TT.LO.GIO.CHINH_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Chính Quan lộ can trụ Giờ"
+    ly: "Chính Quan lộ trụ Giờ cho biết càng về sau bạn càng coi trọng uy tín, chuẩn mực và vai trò gương mẫu."
+    viec_nen_lam: "Giữ vững chữ tín cá nhân đồng thời giữ thái độ cởi mở nhẹ nhàng với mọi người."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Giá trị bạn giữ vững suốt đường dài là chữ tín, trách nhiệm và sự ngay thẳng trong từng cam kết lớn nhỏ. Nhờ vậy, càng trưởng thành bạn càng được người xung quanh nể trọng và tìm đến xin lời khuyên."
+      - "Bạn có xu hướng đặt ra khuôn khổ rõ ràng cho cả bản thân lẫn những người làm việc chung. Khi kết hợp giữa nguyên tắc vững chắc và lòng bao dung, uy tín của bạn sẽ lan tỏa rất tự nhiên."
+
+  - id: "BT.TT.LO.GIO.THIEN_AN"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Thiên Ấn lộ can trụ Giờ"
+    ly: "Thiên Ấn lộ trụ Giờ gợi ý chiều sâu tư duy, thích tự nghiên cứu và tìm sự bình yên tinh thần về sau."
+    viec_nen_lam: "Gắn việc suy ngẫm hay đọc sách với vận động ngoài trời và giao lưu bạn bè tích cực."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có đời sống nội tâm phong phú, thích tìm hiểu bản chất sự việc hoặc những môn nghiên cứu có chiều sâu triết lý. Càng về sau, bạn càng trân trọng khoảng thời gian yên tĩnh chất lượng hơn là những cuộc vui ồn ào."
+      - "Thói quen suy nghĩ sâu sắc giúp bạn nhìn ra những góc khuất mà người khác dễ bỏ qua, nhưng đôi khi cũng dễ làm bạn tự thu mình quá kỹ. Duy trì vài kết nối bạn bè thân tình giúp tinh thần luôn cởi mở."
+
+  - id: "BT.TT.LO.GIO.CHINH_AN"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Chính Ấn lộ can trụ Giờ"
+    ly: "Chính Ấn lộ trụ Giờ gắn với tâm thế điềm tĩnh, ham học hỏi suốt đời và thích cuộc sống an ổn về sau."
+    viec_nen_lam: "Tiếp tục học hỏi tri thức mới và chia sẻ kinh nghiệm nhẹ nhàng cho thế hệ sau."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn giữ được sự điềm đạm, lòng trắc ẩn và niềm vui học hỏi không ngừng qua từng giai đoạn cuộc đời. Ở chặng nghỉ ngơi về sau, bạn dễ tìm thấy sự thanh thản bên sách vở, gia đình và những công việc mang ý nghĩa hỗ trợ cộng đồng."
+      - "Khả năng suy xét chín chắn giúp bạn tránh được nhiều quyết định hấp tấp gây hối tiếc. Giữ sự kết nối vừa phải với đời sống bên ngoài giúp tinh thần bạn luôn tươi mới."
+
+  # ==================== 12 MÃ THẺ TÍNH CÁCH MÁY (TT-01..TT-11 kể cả TT-04?) ====================
+  - id: "BT.TT.THE.TT-01"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "TT-01"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Ngũ khí trung hòa (TT-01)"
+    ly: "Các hành phân bố cân đối và luân chuyển thuận chiều, tạo nét tính cách chừng mực, ôn hòa."
+    viec_nen_lam: "Chủ động đặt mục tiêu bứt phá rõ nét ở mảng công việc mình muốn theo sâu."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn ứng xử có chừng mực, biết trước biết sau và hiếm khi hành động quá trớn làm người xung quanh khó xử. Dù ít khi tạo ấn tượng quá gai góc lúc mới gặp, sự ổn định và đáng tin của bạn lại giữ chân người khác rất lâu."
+      - "Tính cách hài hòa giúp bạn dễ thích nghi với nhiều kiểu người và giữ được nhịp bình tĩnh trước biến động. Khi muốn tạo bước ngoặt lớn trong sự nghiệp, bạn chỉ cần quyết liệt hơn một chút ở giai đoạn chốt mục tiêu."
+
+  - id: "BT.TT.THE.TT-02"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "TT-02"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Thiên lệch hỗn loạn (TT-02)"
+    ly: "Sự chênh lệch lớn giữa các hành và lực xung kích nội tại dễ làm cảm xúc dao động giữa rộng rãi và khắt khe."
+    viec_nen_lam: "Giữ một quy chuẩn ứng xử nhất quán bất kể tâm trạng lúc vui hay lúc căng thẳng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Khi hợp ý hoặc đang thấy thoải mái, bạn rất hào phóng và sẵn sàng giúp đỡ người khác không tính toán. Nhưng lúc bị chạm vào điểm nhạy cảm hay trái ý, bạn lại dễ so đo từng chi tiết nhỏ khiến người xung quanh khó đoán tâm trạng của bạn."
+      - "Cảm xúc của bạn dễ lên xuống khá rõ giữa lúc phấn chấn hết mình và lúc căng thẳng dồn nén. Lập quy tắc phản hồi chậm vài giờ trong các việc quan trọng giúp bạn giữ được sự ổn định trước tập thể."
+
+  - id: "BT.TT.THE.TT-03"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TT-03"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-03)"
+    ly: "Nhiệt lực mạnh có điểm thu liễm ổn định nên bên ngoài giữ được sự điềm đạm, chín chắn, ít phô trương."
+    viec_nen_lam: "Giải tỏa sớm căng thẳng khi việc dồn dập thay vì nén lâu tới lúc bộc phát."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn giữ được vẻ điềm tĩnh và uy tín tự nhiên, nghiêm túc trong việc nhưng không gay gắt hay khoe khoang năng lực. Chỉ tới khi áp lực bên ngoài dồn dập quá ngưỡng chịu đựng, cơn nóng nảy nén lâu mới dễ bộc phát ra ngoài."
+      - "Người tiếp xúc lâu với bạn thường nể ở sự vững vàng, biết kìm chế và không chấp nhặt chuyện vặt. Hãy chia sẻ bớt áp lực qua vận động hoặc trao đổi thẳng sớm hơn để không phải ôm bực bội một mình."
+
+  - id: "BT.TT.THE.TT-04"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TT-04"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-04)"
+    ly: "Năng lượng dồi dào thiếu điểm thu giữ và gặp tương tác kích động khiến phản ứng dễ bùng nhanh khi bị cản trở."
+    viec_nen_lam: "Giải phóng năng lượng qua thể thao đều đặn và chọn việc đòi hỏi hành động dứt khoát."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Khi bị ngăn trở vô lý hoặc thách thức trực diện, bạn thường phản ứng rất gay gắt và khó ngồi yên chịu đựng. Nguồn năng lượng mạnh mẽ đó cần được giải tỏa đều qua vận động thể lực hoặc các công việc hành động dứt khoát."
+      - "Bạn sống nhiệt huyết, thẳng thắn tới mức bộc trực và sẵn sàng đối đầu khi thấy điều bất công. Nếu giữ một khoảng dừng ngắn để kiểm tra lại lời nói trước khi đáp trả, bạn sẽ giữ được sức mạnh mà bớt va chạm."
+
+  - id: "BT.TT.THE.TT-04Q"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "TT-04"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Thế mạnh dễ nóng thiếu điểm hạ nhiệt (TT-04?)"
+    ly: "Nhiệt lực tập trung dày nhưng chưa gặp kích hoạt trực diện, nên tính nóng chỉ lộ rõ khi gặp hoàn cảnh thúc ép."
+    viec_nen_lam: "Duy trì thói quen hạ nhiệt bằng nghỉ ngơi và tránh tranh luận trong lúc vội vàng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Trong nhịp sống bình thường bạn làm việc hăng hái và cởi mở, nhưng vào những giai đoạn dồn việc gấp, bạn khá dễ nóng ruột và mất kiên nhẫn với người chậm chạp. Chủ động chia nhịp nghỉ giữa chặng giúp tính khí dịu đi đáng kể."
+      - "Bạn giàu quyết tâm hành động và không thích chờ đợi quá lâu, nên dễ nổi cáu khi tiến độ bị kéo lùi. Đặt mục tiêu rõ ràng cho từng ngày và giữ thói quen tập thể dục đều giúp bạn cân bằng tốt nguồn năng lượng dư."
+
+  - id: "BT.TT.THE.TT-05"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TT-05"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-05)"
+    ly: "Thế mạnh tập trung nhưng có đường chuyển hóa thông suốt, tạo sự mềm mỏng bề ngoài và kiên định bên trong."
+    viec_nen_lam: "Tận dụng khả năng xoay xở nhiều đầu việc nhưng vẫn chốt kỹ giới hạn để tránh quá tải."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn suy nghĩ nhanh nhạy, xoay xở linh hoạt nhiều việc cùng lúc và dễ nắm bắt ý chính ngay trong cuộc trao đổi đầu. Bề ngoài bạn cư xử mềm mỏng dễ chịu, nhưng một khi đã chốt hướng đi thì rất kiên định và ít lùi bước."
+      - "Khả năng thích nghi thông minh giúp bạn mở rộng quan hệ thuận lợi ở nhiều môi trường khác nhau. Đôi lúc chính vì xử lý nhanh nên bạn dễ nhận quá nhiều việc, cần chọn lọc lại đâu là việc thật sự trọng tâm."
+
+  - id: "BT.TT.THE.TT-06"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TT-06"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-06)"
+    ly: "Lực tập trung mạnh gặp thế cản chưa đủ chế hóa khiến phản ứng dễ vội vàng và cứng rắn lúc bị chặn đường."
+    viec_nen_lam: "Kiểm soát tốc độ phản hồi khi gặp mâu thuẫn để tránh nói hoặc làm quá mức cần thiết."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Lúc bị cản trở hoặc dồn vào thế bí, bạn hay phản ứng cứng rắn và vội vàng nên dễ nói hoặc làm hơi quá mức cần thiết. Khi cơn căng thẳng đi qua, chính bạn thường nhận ra mình có thể xử lý nhẹ nhàng hơn."
+      - "Bạn có sức bứt phá mạnh lúc gặp thử thách nhưng cần tránh tâm lý háo thắng nhất thời. Rèn thói quen dừng năm phút trước khi đưa ra câu trả lời dứt khoát sẽ giữ lại nhiều thiện cảm quý giá."
+
+  - id: "BT.TT.THE.TT-07"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TT-07"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-07)"
+    ly: "Nhật chủ tiết khí nhiều nhưng có yếu tố điều hòa nâng đỡ, giữ được sự lịch thiệp mà vẫn bền vững lập trường."
+    viec_nen_lam: "Duy trì sự nhã nhặn sẵn có nhưng giữ sức bền cho mục tiêu riêng của bản thân."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn cư xử lịch thiệp, biết nhường nhịn đúng lúc và giữ phép tắc với người xung quanh mà vẫn kiên trì lập trường cốt lõi của mình. Cách giao tiếp ôn tồn giúp bạn dễ nhận được sự tin cậy trong tập thể."
+      - "Dù dồn nhiều tâm sức chăm lo cho công việc hay người khác, bạn vẫn giữ được chỗ tựa ổn định cho bản thân không bị kiệt sức. Hãy giữ đều nhịp nghỉ ngơi để duy trì phong thái điềm đạm lâu dài."
+
+  - id: "BT.TT.THE.TT-08"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TT-08"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-08)"
+    ly: "Nhật chủ tiêu hao lực nhiều mà thiếu điểm bù đắp, dễ sinh tâm lý cân nhắc lâu và ngại chốt quyết định lớn."
+    viec_nen_lam: "Đặt tiêu chí chọn rõ ràng trước khi cân nhắc và tránh nhìn mãi vào được mất nhỏ trước mắt."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn thường cân nhắc khá lâu trước khi đưa ra quyết định lớn, đôi lúc hay đổi ý giữa chừng và dễ để tâm tới những được mất nhỏ trước mắt. Khi mệt mỏi vì suy nghĩ nhiều, bạn càng khó dứt khoát hơn."
+      - "Sự cẩn thận là điểm tốt nhưng nếu đắn đo quá kỹ bạn lại bỏ lỡ thời điểm hành động thuận lợi. Viết ra tối đa ba tiêu chí quan trọng nhất cho mỗi lựa chọn sẽ giúp bạn chốt hướng nhanh và tự tin hơn."
+
+  - id: "BT.TT.THE.TT-09"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TT-09"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-09)"
+    ly: "Năng lượng dứt khoát được dẫn xuất thông suốt tạo tác phong gãy gọn, quyết đoán và làm việc có trình tự."
+    viec_nen_lam: "Giữ tiêu chuẩn rõ ràng khi làm việc nhưng chừa nét mềm mỏng lúc trao đổi riêng với người thân."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn ăn nói thẳng thắn nhưng biết giữ chừng mực, dám quyết những việc khó và sắp xếp mọi thứ theo trình tự rõ ràng. Bên trong bạn giữ nguyên tắc chặt chẽ, còn bên ngoài vẫn chu đáo với người biết điều."
+      - "Khả năng gánh vác công việc lớn một cách có phương pháp giúp bạn sớm tạo uy tín trong tập thể. Chỉ cần chú ý thả lỏng bớt sự khắt khe khi quay về đời sống gia đình để người thân đỡ áp lực."
+
+  - id: "BT.TT.THE.TT-10"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TT-10"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-10)"
+    ly: "Độ linh hoạt rất cao so với nền tự chủ mỏng, dễ khiến bạn đổi hướng theo hoàn cảnh nếu thiếu khung nguyên tắc."
+    viec_nen_lam: "Giữ cam kết bằng văn bản rõ ràng và không nhận lời hứa vượt khả năng thực hiện."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn ứng biến rất nhanh trước hoàn cảnh mới và giỏi nắm bắt tâm lý người xung quanh. Tuy vậy, khi bị cuốn theo môi trường bên ngoài quá nhiều, bạn dễ thay đổi hướng đi hoặc làm chưa khớp hết với lời đã nói."
+      - "Tự đặt ra một vài nguyên tắc bất di bất dịch cho riêng mình là chìa khóa giúp bạn giữ uy tín lâu dài. Trước khi nhận lời hứa với ai, hãy kiểm kỹ xem quỹ thời gian thực tế của mình có đủ đáp ứng không."
+
+  - id: "BT.TT.THE.TT-11"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Tính cách và cách ứng xử"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TT-11"
+    nguon_can_cu:
+      - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-11)"
+    ly: "Chuỗi tương sinh liền mạch từ bản thân sang hành động và kết quả tạo tư duy mạch lạc, tiếp thu nhanh và thẳng tính."
+    viec_nen_lam: "Biến suy nghĩ thành sản phẩm cụ thể ngay theo từng chặng ngắn để giữ vững phong độ."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có tính cách cởi mở, nói năng thẳng thắn và tiếp thu mọi việc khá nhanh nhạy. Tư duy đi liền với hành động giúp bạn chuyển hóa ý tưởng thành kết quả cụ thể nhanh hơn nhiều người xung quanh."
+      - "Nhờ mạch chuyển đổi thông suốt, bạn ít khi bị bế tắc quá lâu ở khâu bắt đầu việc mới. Duy trì đà làm việc đều đặn và tránh chủ quan bỏ qua bước kiểm tra cuối sẽ giúp thành quả của bạn càng chắc chắn."
+
+  # ==================== TỔ HỢP HỌC TẬP (Chương 1: HV-01..HV-10) ====================
+  - id: "BT.TT.HV.QUAN_AN"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Con đường học tập và cách tiếp thu"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "HV-01"
+    nguon_can_cu:
+      - "Manh Phái bằng cấp - Quan hoặc Sát phối Ấn (HV-01)"
+    ly: "Có cả Quan hoặc Sát lẫn Ấn tạo thói quen học hành bài bản, giữ nề nếp tốt khi thi cử chính quy."
+    viec_nen_lam: "Lập thời khóa biểu học tập có hệ thống và theo đuổi chứng nhận chuyên môn chính quy."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn tiếp thu tốt qua hệ thống giáo trình bài bản, có lộ trình từng bước và đánh giá bằng các kỳ thi chính thức. Nhờ thái độ học nghiêm túc và giữ kỷ luật ôn tập, bạn dễ đạt bằng cấp hay chứng chỉ chuyên môn đáng tin cậy."
+      - "Khi cần học kiến thức mới, bạn thích nắm vững khung khái niệm cốt lõi trước rồi mới đi vào bài tập chi tiết. Phương pháp học có hệ thống ấy giúp bạn giữ kiến thức nền khá chắc qua nhiều năm."
+
+  - id: "BT.TT.HV.THUC_THUONG"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Con đường học tập và cách tiếp thu"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "HV-07"
+    nguon_can_cu:
+      - "Manh Phái bằng cấp - Thực Thương thực hành (HV-05, HV-07)"
+    ly: "Thực Thương nổi bật giúp bạn học nhanh nhất qua thực hành tay nghề và tự diễn đạt lại theo cách hiểu riêng."
+    viec_nen_lam: "Gắn mỗi nội dung mới học với một bài tập thực hành có sản phẩm cụ thể."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn tiếp thu nhanh nhất bằng cách làm thử ngay trên bài toán thực tế thay vì ngồi nghe giảng lý thuyết suông kéo dài. Khi tự tay làm qua một quy trình và viết lại hướng dẫn theo ngôn ngữ của mình, bạn nhớ cực kỳ lâu."
+      - "Những môn học bắt buộc phải học thuộc lòng từng câu chữ dễ khiến bạn nhanh chán và mất động lực giữa chừng. Chuyển mục tiêu học thành từng sản phẩm thực hành nhỏ giúp bạn duy trì đà tiến bộ rất ổn định."
+
+  - id: "BT.TT.HV.AN_THUONG"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Con đường học tập và cách tiếp thu"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "HV-06"
+    nguon_can_cu:
+      - "Manh Phái bằng cấp - Thương Thực phối Ấn (HV-03, HV-06)"
+    ly: "Sự kết hợp giữa Ấn và Thực Thương tạo đầu óc phân tích logic, vừa hiểu sâu lý thuyết vừa biết sáng tạo."
+    viec_nen_lam: "Tìm người hướng dẫn giỏi chuyên môn nhưng cởi mở với góc nhìn phản biện của bạn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn vừa có sức đọc hiểu tài liệu chuyên sâu vừa có khả năng biến kiến thức thành phương pháp ứng dụng riêng. Nếu gặp người thầy hiểu tính và cho phép đặt câu hỏi phản biện, tốc độ tiến bộ của bạn vượt rất nhanh."
+      - "Trong môi trường học thuật hoặc nghiên cứu ứng dụng, bạn nổi bật nhờ khả năng hệ thống hóa những vấn đề phức tạp thành mô hình gọn gàng. Đừng ngại chia sẻ ghi chú của mình để vừa kiểm chứng lại vừa giúp người khác cùng hiểu."
+
+  - id: "BT.TT.HV.TAI_PHA_AN"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Con đường học tập và cách tiếp thu"
+    chu_de: "tai_nang"
+    cuc: "hai_mat"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "HV-08"
+    nguon_can_cu:
+      - "Manh Phái bằng cấp - Tài và Ấn cùng lộ (HV-08)"
+    ly: "Tài và Ấn cùng xuất hiện sớm gợi ý việc học dễ bị phân tâm bởi chuyện đi làm thêm hoặc các kế hoạch thực tế."
+    viec_nen_lam: "Ưu tiên hoàn thành từng khóa ngắn hạn gắn trực tiếp với thu nhập nghề nghiệp."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Ngay từ thời đi học bạn đã có đầu óc thực tế, dễ bị cuốn vào chuyện đi làm sớm, tự kiếm tiền hoặc các hoạt động xã hội hơn là chỉ ngồi yên trên giảng đường. Vì vậy, bạn thường học hiệu quả hơn khi biết rõ kiến thức đó dùng được vào việc gì."
+      - "Khi cần học thêm kỹ năng mới ở tuổi trưởng thành, bạn hợp với các khóa thực chiến ngắn ngày gắn liền bài toán nghề nghiệp đang làm. Xếp lịch học gọn cố định vào hai buổi tối mỗi tuần sẽ dễ duy trì tới cuối khóa hơn."
+
+  - id: "BT.TT.HV.TY_KIEP"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Con đường học tập và cách tiếp thu"
+    chu_de: "tai_nang"
+    cuc: "hai_mat"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "HV-09"
+    nguon_can_cu:
+      - "Manh Phái bằng cấp - Tỷ Kiếp vượng học tập theo trải nghiệm nhóm (HV-09)"
+    ly: "Tỷ Kiếp nổi bật khiến bạn thích học thông qua tương tác nhóm, thực hành vận động và thử nghiệm thực tế."
+    viec_nen_lam: "Tham gia nhóm học cùng mục tiêu hoặc các khóa huấn luyện có thực hành đội nhóm."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn dễ tiếp thu khi được trao đổi trực tiếp cùng bạn học hoặc tham gia các hoạt động thực hành có tính cạnh tranh lành mạnh. Ngồi đọc sách một mình quá lâu trong phòng kín dễ khiến bạn buồn ngủ và mất tập trung."
+      - "Những kỹ năng thiên về vận hành, thể thao, quản lý đội nhóm hoặc xử lý tình huống thực tế thường hợp với bạn hơn hẳn lý thuyết hàn lâm khô khan. Tìm một hai người bạn đồng hành cùng học sẽ giúp bạn giữ kỷ luật tốt hơn."
+
+  - id: "BT.TT.HV.LY_KY"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Con đường học tập và cách tiếp thu"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "HV-10"
+    nguon_can_cu:
+      - "Manh Phái bằng cấp - Thiên hướng Kim Thủy lý tính (HV-10)"
+    ly: "Kim Thủy vượng gợi ý thiên hướng học các môn cấu trúc logic, phân tích dữ liệu, kỹ thuật hoặc quy trình."
+    viec_nen_lam: "Ưu tiên các khóa học có cấu trúc rõ ràng, bài tập phân tích tình huống thực tế."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Thiên hướng học tập tự nhiên của bạn nghiêng về các lĩnh vực có logic mạch lạc như kỹ thuật, phân tích số liệu, tài chính hoặc thiết kế quy trình. Bạn dễ nắm bắt cấu trúc tổng thể của vấn đề rồi bóc tách từng khâu xử lý gọn gàng."
+      - "Khi chọn hướng đào tạo nâng cao, bạn hợp với giáo trình giải thích rõ nguyên nhân kết quả thay vì nói chung chung cảm tính. Kết hợp học logic với kỹ năng trình bày ngắn gọn giúp kiến thức của bạn dễ ứng dụng trong nhiều nghề."
+
+  - id: "BT.TT.HV.VAN_NGON"
+    loai: "cau_bo_sung"
+    chuong: 1
+    muc_ten: "Con đường học tập và cách tiếp thu"
+    chu_de: "tai_nang"
+    cuc: "tot"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "HV-10"
+    nguon_can_cu:
+      - "Manh Phái bằng cấp - Thiên hướng Mộc Hỏa văn hóa ngôn ngữ (HV-10)"
+    ly: "Mộc Hỏa vượng gợi ý thiên hướng học tốt các môn giao tiếp, ngôn ngữ, giáo dục hoặc sáng tạo nội dung."
+    viec_nen_lam: "Phát triển kỹ năng viết, diễn đạt ý tưởng và trao đổi trực tiếp qua thảo luận."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có khả năng nắm bắt tốt các môn thiên về ngôn ngữ, truyền thông, văn hóa, sư phạm hoặc thiết kế ý tưởng sáng tạo. Việc trao đổi, thuyết trình và đọc tài liệu mở rộng giúp tư duy của bạn bật ra rất nhiều góc nhìn mới."
+      - "Khi cần học chuyên môn mới, bạn nhớ nhanh nhất nếu được viết lại ý chính thành câu chữ của mình hoặc thảo luận cùng người khác. Kết hợp thế mạnh diễn đạt với bước sắp xếp dữ liệu hệ thống sẽ giúp bạn tiến rất vững."
+
+  # ==================== HƯỚNG CÔNG VIỆC & VỊ THẾ (Chương 3: NG-01..NG-10, VT-02, VT-12) ====================
+  - id: "BT.TT.NG.CHUYEN_MON"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và hướng công việc"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "NG-05"
+    nguon_can_cu:
+      - "Manh Phái nghề nghiệp - Thực Thương thành thế (NG-05)"
+    ly: "Thực Thương có gốc tạo hướng kiếm thu nhập trực tiếp từ sản phẩm chuyên môn, kỹ thuật hoặc sáng tạo."
+    viec_nen_lam: "Xây dựng bộ hồ sơ sản phẩm thực tế đã làm để khẳng định tay nghề với khách hàng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Hướng tạo giá trị rõ nét nhất của bạn là trực tiếp làm ra sản phẩm chất lượng, tư vấn giải pháp kỹ thuật hoặc sáng tạo nội dung chuyên môn. Bạn đi đường dài tốt nhất khi uy tín được đo bằng kết quả cầm nắm thấy được."
+      - "Thay vì lệ thuộc quá nhiều vào chức danh giấy tờ, tay nghề thực chất cho phép bạn chuyển sang nhận dự án độc lập hoặc làm cố vấn chuyên môn rất thuận lợi. Giữ đều thói quen tổng hợp lại các sản phẩm đã bàn giao giúp bạn dễ tăng giá trị công việc."
+
+  - id: "BT.TT.NG.KINH_DOANH"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và hướng công việc"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "NG-02"
+    nguon_can_cu:
+      - "Manh Phái nghề nghiệp - Tài tinh phối hợp giao dịch (NG-01, NG-02)"
+    ly: "Tài tinh có gốc đi cùng Thực Thương hoặc Ấn tạo điều kiện thuận lợi cho thương mại, dịch vụ và điều phối nguồn lực."
+    viec_nen_lam: "Bắt đầu ở quy mô thử nghiệm vừa sức, kiểm soát dòng tiền trước khi mở rộng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có thiên hướng hợp với mảng dịch vụ khách hàng, giao dịch thương mại, vận hành kinh doanh hoặc kết nối nguồn lực giữa các bên. Khi nắm vững thị trường ngách mình am hiểu, bạn dễ biến nhu cầu thực tế thành nguồn doanh thu ổn định."
+      - "Trong quá trình mở rộng việc kinh doanh riêng, bước tính toán chi phí cố định và thử nghiệm quy mô nhỏ rất quan trọng với bạn. Tránh đầu tư dàn trải vào những lĩnh vực mình chưa trực tiếp kiểm tra chất lượng đầu ra."
+
+  - id: "BT.TT.NG.TO_CHUC"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và hướng công việc"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "NG-07"
+    nguon_can_cu:
+      - "Manh Phái nghề nghiệp - Quan Ấn phối hợp trong tổ chức (NG-07, NG-08)"
+    ly: "Quan Sát kết hợp Ấn có gốc cho biết khả năng phát triển vững trong cơ quan, doanh nghiệp hay vai trò quản lý."
+    viec_nen_lam: "Chọn tổ chức minh bạch tiêu chuẩn thăng tiến và chủ động nắm giữ một mảng phụ trách rõ ràng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn dễ gắn bó và thăng tiến từng bước trong cơ quan, doanh nghiệp có cơ cấu rõ ràng, chính sách đãi ngộ minh bạch và lộ trình quản lý cụ thể. Nhờ giữ tác phong chuẩn mực và biết lo liệu cho tập thể, bạn hay được cấp trên giao trọng trách."
+      - "Vai trò điều phối vận hành, quản lý quy trình hay phụ trách mảng chuyên môn trong tổ chức lớn khá hợp với nhịp làm việc của bạn. Giữ thêm kỹ năng giao tiếp mềm với đồng nghiệp giúp bạn tránh áp lực từ sự ghen tị nơi công sở."
+
+  - id: "BT.TT.NG.GIANG_DAY"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và hướng công việc"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "NG-10"
+    nguon_can_cu:
+      - "Manh Phái nghề nghiệp - Thực Thần đi cùng Ấn (NG-10)"
+    ly: "Thực Thần kết hợp Ấn mở hướng thuận cho giáo dục, đào tạo, nghiên cứu và biên soạn tài liệu hướng dẫn."
+    viec_nen_lam: "Đóng gói kiến thức thành tài liệu hoặc chương trình đào tạo dễ tiếp cận."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có duyên truyền đạt kiến thức, viết tài liệu hướng dẫn hoặc đảm nhận vai trò đào tạo, cố vấn chuyên môn cho người khác. Cách giải thích mạch lạc từ kinh nghiệm thật giúp người nghe nhanh nắm được điểm cốt lõi."
+      - "Những công việc kết hợp giữa nghiên cứu tài liệu và chia sẻ cho cộng đồng hay học viên mang lại cho bạn cảm giác có ý nghĩa lâu dài. Nếu biết hệ thống hóa bài giảng rõ ràng, mảng này có thể trở thành nguồn thu ổn định."
+
+  - id: "BT.TT.NG.KY_LUAT"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và hướng công việc"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "NG-09"
+    nguon_can_cu:
+      - "Manh Phái nghề nghiệp - Kỷ luật và kiểm soát quy chuẩn (NG-09, VT-02)"
+    ly: "Có thế Quan Sát đi cùng Thực Thương hoặc Tỷ Kiếp, hợp công việc thanh tra, kiểm duyệt, pháp quy hoặc tự chủ."
+    viec_nen_lam: "Ưu tiên nơi có tiêu chuẩn nghiệm thu công bằng và tách rạch ròi vai trò kiểm soát."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn làm việc sắc nét nhất ở những vị trí đòi hỏi tính kỷ luật cao, kiểm tra chất lượng, pháp quy hoặc gỡ rối sự cố khẩn cấp. Ngược lại, nơi giao việc chung chung và ai làm sai cũng xuê xoa sẽ làm bạn mất hứng rất nhanh."
+      - "Môi trường lý tưởng cho bạn cần một người duyệt việc công tâm hoặc một bộ tiêu chí đo kết quả minh bạch ngay từ đầu. Khi đứng ở vị trí bảo vệ chuẩn mực chung, bản lĩnh quyết đoán của bạn tạo ra giá trị rất lớn."
+
+  - id: "BT.TT.NG.TU_DO"
+    loai: "cau_bo_sung"
+    chuong: 3
+    muc_ten: "Cách tạo giá trị và hướng công việc"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "NG-04"
+    nguon_can_cu:
+      - "Manh Phái nghề nghiệp - Tỷ Kiếp thực hành dự án (NG-04, NG-06)"
+    ly: "Tỷ Kiếp chiếm tỷ trọng cao gợi ý xu hướng làm dự án tự do, buôn bán theo đợt hoặc nghề dùng tay nghề trực tiếp."
+    viec_nen_lam: "Xây quỹ dự phòng chi phí cố định vì thu nhập dễ lên xuống theo từng đợt dự án."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn hợp với công việc tính theo sản phẩm từng đợt, nhận dự án tự do hoặc nghề dựa vào tay nghề thực hành trực tiếp thay vì ngồi bàn giấy gò bó. Làm tới đâu thấy ngay kết quả tới đó là điều giữ lửa tốt nhất cho bạn."
+      - "Do nguồn thu của hướng làm việc linh hoạt thường đến theo từng đợt nên bạn cần quản lý dòng tiền kỹ hơn người làm lương cố định. Tách một phần thu nhập ở đợt việc nhiều để bù cho những tháng yên ắng giúp bạn hoàn toàn chủ động."
+
+  # ==================== TÀI CHÍNH, THU NHẬP & TÍCH LŨY (Chương 4) ====================
+  - id: "BT.TT.TI.THUC_SINH_TAI"
+    loai: "cau_bo_sung"
+    chuong: 4
+    muc_ten: "Nguồn thu nhập và cách tạo tiền"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TI-04"
+    nguon_can_cu:
+      - "Trích Thiên Tủy Hà Tri - Thực Thương sinh Tài (TI-04, TI-07)"
+    ly: "Nguyên cục có cả Thực Thương lẫn Tài giúp kỹ năng và ý tưởng dễ chuyển hóa thành doanh thu thực tế."
+    viec_nen_lam: "Đóng gói dịch vụ hoặc sản phẩm theo giá trị kết quả thay vì chỉ tính công theo giờ."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Nguồn thu chính của bạn đến một cách bền vững nhất từ chính tay nghề chuyên môn, sản phẩm hoàn chỉnh hoặc giải pháp thực tế bán được ra thị trường. Càng rèn sâu giá trị chất xám của mình, khả năng kiếm tiền của bạn càng tăng mà không cần bán sức quá nhiều giờ."
+      - "Bạn dễ kiếm được nguồn thu rõ ràng, bền vững nhờ nâng cấp sản phẩm hoặc làm dịch vụ trọn gói cho khách hàng. Khi giữ vững chất lượng tay nghề, uy tín sẵn có sẽ tự nhiên kéo theo nhiều cơ hội thu nhập mới."
+
+  - id: "BT.TT.TI.TAI_QUAN"
+    loai: "cau_bo_sung"
+    chuong: 4
+    muc_ten: "Nguồn thu nhập và cách giữ tiền"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "TI-01"
+    nguon_can_cu:
+      - "Trích Thiên Tủy Hà Tri - Tài đi cùng Quan bảo toàn (TI-01, TI-03)"
+    ly: "Tài và Quan cùng hiện diện trong nguyên cục tạo liên kết thuận giữa vị trí công việc và mức thu nhập."
+    viec_nen_lam: "Ưu tiên kênh tích lũy hợp pháp, minh bạch và nâng cao thu nhập gắn liền với vị thế nghề."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Thu nhập của bạn thường đi lên song hành cùng uy tín nghề nghiệp, chức danh hoặc quy mô tổ chức bạn đang gắn bó. Tiền kiếm được qua con đường minh bạch, có kỷ luật kiểm soát giúp phần giữ lại ổn định theo năm tháng."
+      - "Bạn hợp cách quản lý tài chính quy củ, tách rõ tiền vận hành công việc với khoản tích sản dài hạn. Tránh nôn nóng chạy theo những khoản lời nhanh thiếu cơ sở pháp lý sẽ giúp tài sản của bạn giữ được rất chắc."
+
+  - id: "BT.TT.TI.TY_KIEP_TRANH"
+    loai: "cau_bo_sung"
+    chuong: 4
+    muc_ten: "Những khoản dễ hao hụt và cách giữ tiền"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "TI-13"
+    nguon_can_cu:
+      - "Trích Thiên Tủy Hà Tri - Tỷ Kiếp vượng gặp Tài (TI-13)"
+    ly: "Tỷ Kiếp nhiều trong cục gặp Tài khiến tiền dễ chảy sang chi phí tập thể, cho vay mượn hoặc chia phần chung."
+    viec_nen_lam: "Tách riêng tài khoản sinh hoạt với quỹ tiết kiệm dài hạn và ghi văn bản rõ mọi khoản hùn hạp."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Chênh lệch giữa số tiền bạn làm ra và số tiền thực sự giữ lại nằm ở khâu cả nể hoặc chia phần chung thiếu rạch ròi. Nếu tiền cứ để sẵn trong tài khoản thanh toán mở, bạn rất dễ rút ra chi tiêu cho người thân hay nhận lời góp vốn đột xuất."
+      - "Hễ nhận làm chung gói việc hay đầu tư với người quen mà chỉ hứa miệng tỷ lệ hưởng, tới ngày tất toán bạn rất dễ bị thiệt phần công sức. Cách giữ tiền tốt nhất là tự động trích thẳng khoản tích lũy dài hạn ngay ngày nhận thu nhập."
+
+  - id: "BT.TT.TI.TAI_AN"
+    loai: "cau_bo_sung"
+    chuong: 4
+    muc_ten: "Khả năng tích lũy qua các giai đoạn"
+    chu_de: "tien_bac"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "TI-06"
+    nguon_can_cu:
+      - "Trích Thiên Tủy Hà Tri - Tài tàng kín trong địa chi (TI-06)"
+    ly: "Tài không lộ rõ trên thiên can mà ẩn sâu trong địa chi gợi ra dòng tích lũy kín đáo, bền hơn về sau."
+    viec_nen_lam: "Ưu tiên tích lũy âm thầm qua các kênh an toàn dài hạn thay vì phô trương quy mô vốn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Tài sản thật sự của bạn thường nằm ở những khoản tích lũy kín đáo hoặc giá trị bền vững theo năm tháng chứ ít khi phô bày ồn ào bên ngoài. Càng giữ kín kế hoạch tài chính và tránh khoe khoang thu nhập, bạn càng giữ được tiền chắc tay."
+      - "Những năm đầu đi làm mức tích góp có thể tăng chậm hơn kỳ vọng nhưng bù lại khá ít bị dòm ngó hay rủ rê chia phần. Kiên trì dồn từng khoản nhỏ vào tài sản đứng tên riêng giúp nền tài chính chặng trung niên rất vững."
+
+  - id: "BT.TT.TI.TAI_PHA_AN_CHI"
+    loai: "cau_bo_sung"
+    chuong: 4
+    muc_ten: "Những khoản dễ hao hụt và cách giữ tiền"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "TI-15"
+    nguon_can_cu:
+      - "Trích Thiên Tủy Hà Tri - Tài và Ấn xung khắc hoặc Tài vượng (TI-05, TI-15)"
+    ly: "Lá số nhắc cân bằng giữa cơ hội kiếm tiền nhanh và thời gian bồi dưỡng nền tảng chuyên môn, sức khỏe."
+    viec_nen_lam: "Từ chối những kèo kiếm nhanh làm gián đoạn việc chuẩn bị kỹ năng hoặc gây quá tải."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Nếu mải chạy theo quá nhiều đầu việc kiếm tiền gấp mà bỏ qua khâu kiểm tra chất lượng hay nghỉ ngơi, lợi nhuận thu về dễ phải bù lại cho chi phí sửa sai. Giữ vững uy tín tay nghề vẫn là cái gốc sinh tiền bền nhất của bạn."
+      - "Bạn có nhiều cơ hội mở rộng doanh thu nhưng cần kiểm soát chặt chi phí vận hành để tránh cảnh doanh số lớn mà lãi ròng mỏng. Thận trọng cân đối sức người và vốn lưu động trước khi ôm thêm việc mới luôn mang lại kết quả an toàn hơn."
+
+  - id: "BT.TT.TI.KHONG_TAI"
+    loai: "cau_bo_sung"
+    chuong: 4
+    muc_ten: "Nguồn thu nhập và cách tích lũy"
+    chu_de: "tien_bac"
+    cuc: "trung"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Nguyên cục không có Tài lộ rõ - Kiếm tiền bằng chuyên môn và kỷ luật"
+    ly: "Tài tinh mỏng hoặc ẩn trong nguyên cục nhắc bạn lấy tay nghề, uy tín hoặc lương ổn định làm nguồn thu gốc."
+    viec_nen_lam: "Thiết lập bảng theo dõi chi tiêu định kỳ và tránh chạy theo các kênh đầu cơ biến động mạnh."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Thay vì trông vào các thương vụ đột biến hay may rủi đầu cơ, nguồn thu ổn định nhất của bạn đến từ lương cố định, uy tín chức vụ hoặc tay nghề chuyên môn đều đặn. Làm chắc chuyên môn trước thì thu nhập sẽ tự động cải thiện theo từng bậc."
+      - "Vì không đặt nặng tâm lý làm giàu chớp nhoáng nên bạn phù hợp hơn với kế hoạch tích lũy kỷ luật hằng tháng và chi tiêu tối giản. Hạn chế lướt sóng ngắn hạn vào lĩnh vực lạ sẽ bảo vệ thành quả lao động của bạn an toàn."
+
+  # ==================== NGUYÊN TẮC, GIẤY TỜ & TRÁCH NHIỆM (Chương 9: PL-01..PL-03) ====================
+  - id: "BT.TT.NT.QUAN_AN_GIAY_TO"
+    loai: "cau_bo_sung"
+    chuong: 9
+    muc_ten: "Giấy tờ, cam kết và tinh thần trách nhiệm"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "PL-03"
+    nguon_can_cu:
+      - "Manh Phái pháp quy - Quan Sát có chế hóa đi cùng Ấn (PL-03)"
+    ly: "Sự phối hợp giữa Quan Sát và Ấn hoặc Thực tạo thói quen làm việc bài bản, nắm chắc thủ tục và điều khoản."
+    viec_nen_lam: "Giữ quy trình kiểm tra văn bản kỹ lưỡng và lưu bản sao mọi hồ sơ quan trọng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có ưu thế rõ ở khả năng đọc hiểu quy định, lập quy trình làm việc bài bản và xử lý hồ sơ giấy tờ theo đúng trình tự. Nhờ tác phong cẩn trọng ngay từ khâu chuẩn bị văn bản, bạn ít khi tự đẩy mình vào các rắc rối thủ tục."
+      - "Trong tập thể, mọi người hay tin tưởng nhờ bạn rà lại điều khoản hợp đồng hoặc đứng ra chốt các đầu mục nghiệm thu cho gọn gàng. Tiếp tục giữ thói quen ghi nhận từng bước bằng văn bản sẽ bảo vệ uy tín của bạn rất chắc."
+
+  - id: "BT.TT.NT.CANH_BAO_QUAN_SAT"
+    loai: "cau_bo_sung"
+    chuong: 9
+    muc_ten: "Giấy tờ, cam kết và tinh thần trách nhiệm"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "PL-01"
+    nguon_can_cu:
+      - "Manh Phái - Quan Sát nặng dễ gặp áp lực quy chế (PL-01)"
+    ly: "Quan Sát nhiều hoặc thiếu lớp đệm trung gian nhắc nhở giữ bình tĩnh khi làm việc với quy định chặt chẽ."
+    viec_nen_lam: "Đọc kỹ các điều khoản phạt chậm tiến độ và giữ thái độ tôn trọng khi trao đổi với người quản lý."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn cần đặc biệt kỹ lưỡng trước những điều khoản phạt tiến độ, trách nhiệm liên đới hoặc cam kết pháp lý mang tính ràng buộc dài ngày. Khi thấy chữ nghĩa trong hợp đồng còn mơ hồ, hãy xin thêm một ngày hỏi kỹ trước khi ký."
+      - "Lúc làm việc với cấp trên hay cơ quan quản lý trong giai đoạn áp lực cao, giữ thái độ điềm tĩnh và đưa bằng chứng hồ sơ đầy đủ luôn có lợi hơn tranh cãi cảm tính. Tuyệt đối tránh ký tên bảo lãnh hộ giấy tờ cho người khác vì nể nang."
+
+  - id: "BT.TT.NT.THOA_THUAN_TIEN"
+    loai: "cau_bo_sung"
+    chuong: 9
+    muc_ten: "Giấy tờ, cam kết và tinh thần trách nhiệm"
+    chu_de: "tien_bac"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "PL-02"
+    nguon_can_cu:
+      - "Manh Phái & Hà Tri - Tỷ Kiếp tranh Tài cần văn bản phân định (PL-02)"
+    ly: "Sự hiện diện của Tỷ Kiếp đối diện Tài đòi hỏi mọi cam kết quyền lợi phải thành văn bản để tránh nhớ khác lời."
+    viec_nen_lam: "Gửi tin nhắn hoặc biên bản xác nhận phạm vi việc, mức phí và tỷ lệ chia sau mỗi buổi trao đổi."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Với phần trách nhiệm cá nhân bạn làm việc rất nghiêm túc, nhưng nguyên tắc sống còn khi hợp tác là mọi thỏa thuận công việc và tiền bạc phải viết thành văn bản. Thói quen tin vào lời hứa miệng với người quen rất dễ dẫn tới cảnh mỗi bên nhớ một kiểu."
+      - "Trước khi bắt tay nhận chung gói việc hay góp vốn làm ăn, bạn nên đề xuất tách rõ phần đầu mục nghiệm thu và trách nhiệm chữ ký riêng của từng người. Sự rành mạch ngay từ ngày đầu giúp bạn giữ được cả quyền lợi lẫn tình bạn lâu dài."
+
+  - id: "BT.TT.NT.THUC_THUONG_TRACH_NHIEM"
+    loai: "cau_bo_sung"
+    chuong: 9
+    muc_ten: "Giấy tờ, cam kết và tinh thần trách nhiệm"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Nguyên tắc nghề nghiệp - Thực Thương và chữ tín cá nhân"
+    ly: "Thực Thương nổi bật đề cao tinh thần trách nhiệm với chất lượng sản phẩm cuối cùng và tự do sáng tạo."
+    viec_nen_lam: "Chủ động thống nhất tiêu chí nghiệm thu sản phẩm trước khi bắt tay thực hiện."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Thước đo danh dự lớn nhất của bạn nằm ở chất lượng sản phẩm thật sự trao tới tay khách hàng hoặc tập thể, hơn là chạy theo hình thức giấy tờ rườm rà. Khi đã nhận lời một đầu việc, bạn thường tự đặt tiêu chuẩn kiểm tra khá kỹ trước khi giao."
+      - "Tuy vậy, đừng vì quá tin vào sự hiểu ngầm giữa những người cùng nghề mà bỏ qua bản mô tả yêu cầu công việc. Chốt rõ số lần chỉnh sửa và thời hạn phản hồi giúp bạn giữ trọn tinh thần sáng tạo mà không bị kéo dài lê thê."

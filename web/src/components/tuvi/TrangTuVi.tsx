@@ -21,7 +21,9 @@ import { taiGoiTuVi, type GoiTuVi } from "@/lib/luan/tu-vi/tai-goi";
 import { CAN, CHI, CUNG, HOA_CLS, giaiThich, lap, mod, namTrongDaiHan, quanHe, thangTrongNam, van as tinhVan, vanMacDinh, type Hoa, type LaSo as TLaSo, type VanChon } from "@/lib/tuvi/core";
 import { TABS, tabOf } from "@/lib/tuvi/luan";
 import { W0, veLai as veLaiHinh } from "@/lib/tuvi/hinh";
+import { chepVanBan, taoVanBanAITuVi } from "@/lib/xuat-ai";
 import LaSo from "./LaSo";
+import PopoverSao, { coNghiaSao, type ThongTinSaoMo } from "./PopoverSao";
 import { BaiLuan, type TrangThaiLuan } from "./phan-tich";
 
 const IN_W = 680;
@@ -64,6 +66,10 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   const [xuat, setXuat] = useState<null | "png" | "in">(null);
   const [anTen, setAnTen] = useState(docAnTen);
   const [hep, setHep] = useState(false);
+  const [saoXem, setSaoXem] = useState<ThongTinSaoMo | null>(null);
+  const [daChepAI, setDaChepAI] = useState(false);
+  const nutSaoRef = useRef<HTMLElement | null>(null);
+  const chepTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
   const [goi, setGoi] = useState<GoiTuVi | null>(null);
   const [trangThaiLuan, setTrangThaiLuan] = useState<TrangThaiLuan>("dang");
@@ -105,6 +111,8 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
     return () => mq.removeEventListener("change", f);
   }, [hs]);
 
+  useEffect(() => () => clearTimeout(chepTimer.current), []);
+
   const cuonSmooth = useCallback((el: HTMLElement | null) => {
     if (!el) return;
     el.scrollIntoView({ behavior: reduce() ? "auto" : "smooth", block: "start" });
@@ -112,6 +120,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
 
   const select = useCallback((i: number | null, tuZoom = false) => {
     setSel(i);
+    if (i == null) setSaoXem(null);
     if (i != null) {
       setTab(tabOf(m.palaces[i].name));
       if (!tuZoom && laMobile() && !document.getElementById("zoom")) {
@@ -119,6 +128,27 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
       }
     }
   }, [m, cuonSmooth]);
+
+  const xuLyChepAI = useCallback(async () => {
+    const text = taoVanBanAITuVi({ m, van, vc, baiNen, anTen, anNgay });
+    await chepVanBan(text);
+    setDaChepAI(true);
+    clearTimeout(chepTimer.current);
+    chepTimer.current = setTimeout(() => setDaChepAI(false), 2200);
+  }, [m, van, vc, baiNen, anTen, anNgay]);
+
+  const moSaoTuNut = useCallback((e: React.MouseEvent<HTMLElement>, info: Omit<ThongTinSaoMo, "rect">) => {
+    e.stopPropagation();
+    const el = e.currentTarget;
+    if (saoXem && saoXem.ten === info.ten && saoXem.cung === info.cung) {
+      setSaoXem(null);
+      nutSaoRef.current = null;
+      return;
+    }
+    nutSaoRef.current = el;
+    const r = el.getBoundingClientRect();
+    setSaoXem({ ...info, rect: { top: r.top, left: r.left, bottom: r.bottom, right: r.right } });
+  }, [saoXem]);
 
   useEffect(() => {
     const w = window as unknown as { __hhTuVi?: unknown };
@@ -148,11 +178,22 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
       if (e.key !== "Escape" || (e.target as Element).closest("input,textarea,select,.thm-m")) return;
       if (taiMo) { e.preventDefault(); setTaiMo(false); taiB.current?.focus(); return; }
       if (zoom) { e.preventDefault(); setZoom(false); return; }
-      if (sel != null) select(null);
+      if (saoXem && (document.activeElement?.closest("#tv-sao-pop") || (nutSaoRef.current && document.activeElement === nutSaoRef.current))) {
+        e.preventDefault();
+        setSaoXem(null);
+        nutSaoRef.current?.focus();
+        nutSaoRef.current = null;
+        return;
+      }
+      if (saoXem || sel != null) {
+        if (saoXem) setSaoXem(null);
+        nutSaoRef.current = null;
+        if (sel != null) select(null);
+      }
     };
     document.addEventListener("keydown", f);
     return () => document.removeEventListener("keydown", f);
-  }, [taiMo, zoom, sel, select]);
+  }, [taiMo, zoom, saoXem, sel, select]);
 
   useEffect(() => {
     if (!taiMo) return;
@@ -231,6 +272,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
       >
         <button type="button" role="menuitem" data-tai="png" onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhLaSo}</button>
         <button type="button" role="menuitem" data-tai="in" onClick={() => { setTaiMo(false); setXuat("in"); }}>{Q.inBai}</button>
+        <button type="button" role="menuitem" data-tai="ai" onClick={() => { setTaiMo(false); void xuLyChepAI(); }}>{daChepAI ? Q.daChepAI : Q.chepAIMenu}</button>
         {tenIn(hs, false) ? (
           <button type="button" role="menuitemcheckbox" aria-checked={anTen} data-tai="an" className="tai-an" onClick={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}>
             <span aria-hidden="true">{anTen ? "✓" : ""}</span>{Q.anTen}
@@ -249,7 +291,18 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
         {/* TẦNG 1: LÁ SỐ 4×4 RỘNG 1240PX */}
         <section className="lcol tv-tang1" id="lcol" ref={lcol} aria-label={Q.laSo}>
           <div className={anNgay ? "an-ngay" : undefined}>
-            <LaSo m={m} van={van} sel={sel} an={[...an].join(" ")} onSelect={(i) => select(i, false)} id="ch" frId="fr" dungId={JSON.stringify(vc)} />
+            <LaSo
+              m={m}
+              van={van}
+              sel={sel}
+              an={[...an].join(" ")}
+              saoDangMo={saoXem?.ten || null}
+              onSelect={(i) => select(i, false)}
+              onChonSao={(info) => { nutSaoRef.current = null; setSaoXem(info); }}
+              id="ch"
+              frId="fr"
+              dungId={JSON.stringify(vc)}
+            />
           </div>
 
           <div className="tv-duoi-ls">
@@ -279,9 +332,13 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
                   {ICO.tai}
                   Tải ảnh lá số
                 </button>
+                <button type="button" id="chepAiB" className="tv-pill-btn" onClick={() => { void xuLyChepAI(); }}>
+                  {daChepAI ? Q.daChepAI : Q.chepAI}
+                </button>
                 <button type="button" className="tv-pill-btn" aria-pressed={anNgay} onClick={() => setAnNgay(!anNgay)}>
                   {anNgay ? C.hienNgay : C.anNgay}
                 </button>
+                <span className="sr" role="status" aria-live="polite">{daChepAI ? Q.chepAIBao : ""}</span>
               </div>
             </div>
             <GhiChuUngDung />
@@ -309,21 +366,86 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
 
           <div className="tv-xem-r">
             <div className="tv-xem-sao-nhom">
-              <b>Chính tinh:</b>{" "}
+              <b>Chính tinh:</b>
               {cungXem.major.length ? (
-                cungXem.major.map((s) => `${s.name}${s.br ? ` (${s.br})` : ""}${s.hoa ? ` · Hóa ${s.hoa}` : ""}`).join(", ")
+                <span className="tv-xem-maj-list">
+                  {cungXem.major.map((s) =>
+                    coNghiaSao(s.name) ? (
+                      <button
+                        key={s.name}
+                        type="button"
+                        className="tv-sao-btn is-maj"
+                        data-sao={s.name}
+                        aria-expanded={saoXem?.ten === s.name && saoXem?.cung === cungXem.name}
+                        onClick={(e) => moSaoTuNut(e, { ten: s.name, br: s.br, hoa: s.hoa, cung: cungXem.name })}
+                      >
+                        {s.name}{s.br ? ` (${s.br})` : ""}{s.hoa ? ` · Hóa ${s.hoa}` : ""}
+                      </button>
+                    ) : (
+                      <span key={s.name} className="tv-xem-chip">{s.name}{s.br ? ` (${s.br})` : ""}{s.hoa ? ` · Hóa ${s.hoa}` : ""}</span>
+                    ),
+                  )}
+                </span>
               ) : (
-                <span>Vô chính diệu (mượn {gtXem.muon.map((s) => s.name).join(", ") || "chưa rõ"})</span>
+                <span className="tv-xem-vcd">
+                  Vô chính diệu (mượn{" "}
+                  {gtXem.muon.length ? (
+                    <span className="tv-xem-maj-list">
+                      {gtXem.muon.map((s) =>
+                        coNghiaSao(s.name) ? (
+                          <button
+                            key={s.name}
+                            type="button"
+                            className="tv-sao-btn is-maj"
+                            data-sao={s.name}
+                            aria-expanded={saoXem?.ten === s.name && saoXem?.cung === m.palaces[(cungXem.i + 6) % 12].name}
+                            onClick={(e) => moSaoTuNut(e, { ten: s.name, br: s.br, hoa: s.hoa, cung: m.palaces[(cungXem.i + 6) % 12].name })}
+                          >
+                            {s.name}
+                          </button>
+                        ) : (
+                          <span key={s.name}>{s.name}</span>
+                        ),
+                      )}
+                    </span>
+                  ) : "chưa rõ"})
+                </span>
               )}
             </div>
 
             <div className="tv-xem-chips">
-              {cungXem.good.map((s) => (
-                <span key={s.name} className="tv-xem-chip is-cat">{s.name}{s.hoa ? ` · ${s.hoa}` : ""}</span>
-              ))}
-              {cungXem.bad.map((s) => (
-                <span key={s.name} className="tv-xem-chip is-sat">{s.name}{s.hoa ? ` · ${s.hoa}` : ""}</span>
-              ))}
+              {cungXem.good.map((s) =>
+                coNghiaSao(s.name) ? (
+                  <button
+                    key={s.name}
+                    type="button"
+                    className="tv-xem-chip tv-sao-btn is-cat"
+                    data-sao={s.name}
+                    aria-expanded={saoXem?.ten === s.name && saoXem?.cung === cungXem.name}
+                    onClick={(e) => moSaoTuNut(e, { ten: s.name, br: s.br, hoa: s.hoa, cung: cungXem.name })}
+                  >
+                    {s.name}{s.hoa ? ` · ${s.hoa}` : ""}
+                  </button>
+                ) : (
+                  <span key={s.name} className="tv-xem-chip is-cat">{s.name}{s.hoa ? ` · ${s.hoa}` : ""}</span>
+                ),
+              )}
+              {cungXem.bad.map((s) =>
+                coNghiaSao(s.name) ? (
+                  <button
+                    key={s.name}
+                    type="button"
+                    className="tv-xem-chip tv-sao-btn is-sat"
+                    data-sao={s.name}
+                    aria-expanded={saoXem?.ten === s.name && saoXem?.cung === cungXem.name}
+                    onClick={(e) => moSaoTuNut(e, { ten: s.name, br: s.br, hoa: s.hoa, cung: cungXem.name })}
+                  >
+                    {s.name}{s.hoa ? ` · ${s.hoa}` : ""}
+                  </button>
+                ) : (
+                  <span key={s.name} className="tv-xem-chip is-sat">{s.name}{s.hoa ? ` · ${s.hoa}` : ""}</span>
+                ),
+              )}
             </div>
 
             <div className="tv-xem-nhay">
@@ -403,11 +525,18 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
             {HOA_LIST.map(({ loai, label }) => {
               const tt = tuHoaGoc[loai];
               return (
-                <div key={loai} className={`tv-th-box is-${HOA_CLS[loai]}`}>
+                <button
+                  key={loai}
+                  type="button"
+                  className={`tv-th-box tv-sao-btn is-${HOA_CLS[loai]}`}
+                  data-sao={tt ? tt.sao : label}
+                  aria-expanded={saoXem?.ten === (tt ? tt.sao : label) && saoXem?.hoa === loai}
+                  onClick={(e) => moSaoTuNut(e, { ten: tt ? tt.sao : label, hoa: loai, cung: tt?.cung })}
+                >
                   <span className={`hoa hoa-${HOA_CLS[loai]}`}>{label}</span>
                   <b>{tt ? tt.sao : "—"}</b>
                   <small>{tt ? `Tại cung ${tt.cung}` : "Chưa an"}</small>
-                </div>
+                </button>
               );
             })}
           </div>
@@ -472,7 +601,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               <span>{aiMo ? "Thu gọn" : "Mở ngăn hỏi đáp"}</span>
             </summary>
             <div className="tv-ai-in">
-              <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} />
+              <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} onChepAI={() => { void xuLyChepAI(); }} daChepAI={daChepAI} />
             </div>
           </details>
 
@@ -481,6 +610,14 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
       </div>
 
       <ChanTrang />
+      <PopoverSao
+        info={saoXem}
+        onDong={() => {
+          setSaoXem(null);
+          nutSaoRef.current?.focus();
+          nutSaoRef.current = null;
+        }}
+      />
 
       {zoom ? (
         <LopPhong

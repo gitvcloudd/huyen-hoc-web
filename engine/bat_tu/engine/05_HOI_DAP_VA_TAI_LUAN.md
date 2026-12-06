@@ -25,7 +25,7 @@ Khi người xem kể nghề nghiệp, tình trạng hôn nhân, biến cố đ�
 1. Hoàn cảnh hiện tại khớp hay cọ xát với cơ chế nào của lá số, và vì sao.
 2. Trong chính hoàn cảnh đó, tiền dễ hao ở khâu nào, quan hệ dễ vướng ở đâu, không gian sống và làm việc nên sắp xếp ra sao.
 3. Suy tiếp cho Đại Vận hiện tại và các năm Lưu Niên tới.
-4. **Mốc tình cảm thật** (năm gặp người yêu, năm chia tay, năm về sống chung): dùng mốc đó để chọn lại đúng chữ đại diện người yêu, theo `knowledge/XAU_CHUOI_VA_DO_CHAC.md` mục 5. Bảng "năm chạm sao hoặc cung" của `phieu_may.md` giúp tìm năm mốc đã chạm chữ nào. Sau đó mới nói về khoảng năm sắp tới, vẫn ở mức xu hướng. Thẻ TY-01, TY-02 chỉ được dùng ở bước này.
+4. **Mốc tình cảm thật** (năm gặp người yêu, năm chia tay, năm về sống chung): dùng mốc đó để chọn lại đúng chữ đại diện người yêu, theo `knowledge/XAU_CHUOI_VA_DO_CHAC.md` mục 5. Bảng "năm tác động vào sao hoặc cung" của `phieu_may.md` giúp tìm năm mốc đã tác động vào chữ nào. Sau đó mới nói về khoảng năm sắp tới, vẫn ở mức xu hướng. Thẻ TY-01, TY-02 chỉ được dùng ở bước này.
 5. **Nơi đang sống** (vùng miền, gần biển hay trong đô thị, khí hậu): xét hành của môi trường đó với hỉ kỵ (thẻ MT-02 đến MT-05) để giải thích vì sao xu hướng của lá số hiện ra theo kiểu này mà không theo kiểu khác. Cùng một cấu trúc, hoàn cảnh khác thì hình thức khác (MT-06); không coi đó là lá số sai.
 6. **Mốc nghề hoặc nơi ở thật** (năm đổi việc, năm chuyển chỗ): đối chiếu với cột vận và năm để biết đại vận nào thực sự mở chức năng nào, rồi dùng đúng cách đọc đó cho các vận sau. Nếu mốc thật ngược với NỀN, cân nhắc chạy lại `phieu_may.py` bước 2 với NỀN khác và nói rõ là đã đổi.
 

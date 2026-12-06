@@ -295,11 +295,33 @@ svg.lines .dot.goc{fill:var(--son)}
 .tv-xem-kv dd{margin:2px 0 0;font-weight:600;color:var(--ink)}
 
 .tv-xem-r{display:flex;flex-direction:column;gap:14px}
-.tv-xem-sao-nhom{font-size:15.5px;color:var(--ink)}
+.tv-xem-sao-nhom{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:15.5px;color:var(--ink)}
+.tv-xem-maj-list{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px}
+.tv-xem-vcd{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px}
 .tv-xem-chips{display:flex;flex-wrap:wrap;gap:6px}
 .tv-xem-chip{padding:4px 11px;border:1px solid var(--rule);border-radius:99px;font-size:13px;font-weight:500;background:var(--bg)}
 .tv-xem-chip.is-cat{color:var(--cat);border-color:color-mix(in srgb,var(--cat) 35%,var(--rule))}
 .tv-xem-chip.is-sat{color:var(--sat);border-color:color-mix(in srgb,var(--sat) 35%,var(--rule))}
+
+.tv-sao-btn{
+  min-width:44px;min-height:44px;cursor:pointer;
+  transition:border-color .18s var(--ease-ui),background-color .18s var(--ease-ui),box-shadow .18s var(--ease-ui);
+}
+.tv-sao-btn.is-maj{
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  padding:6px 14px;border:1px solid var(--line);border-radius:99px;
+  background:var(--paper);font-size:14px;font-weight:700;color:var(--ink);
+}
+.tv-sao-btn.is-maj:hover,.tv-sao-btn.is-maj[aria-expanded="true"]{border-color:var(--gold);background:var(--gold-s)}
+button.tv-xem-chip.tv-sao-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:4px;
+  min-height:44px;min-width:44px;padding:6px 14px;background:var(--paper);
+}
+button.tv-xem-chip.tv-sao-btn:hover,button.tv-xem-chip.tv-sao-btn[aria-expanded="true"]{border-color:var(--gold);background:var(--soft)}
+@media (hover:hover) and (pointer:fine){
+  .cell [data-co-nghia="1"]{cursor:pointer}
+  .cell:hover [data-co-nghia="1"]{text-decoration:underline dotted color-mix(in srgb,var(--gold-ink) 55%,transparent);text-underline-offset:2px}
+}
 
 .tv-xem-nhay{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;color:var(--ink2)}
 .tv-xem-nhay button{
@@ -344,12 +366,52 @@ svg.lines .dot.goc{fill:var(--son)}
 
 .tv-tuhoa-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .tv-th-box{
-  padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--card);
-  display:grid;justify-items:start;gap:4px;
+  width:100%;padding:14px 16px;border:1px solid var(--rule);border-radius:14px;background:var(--card);
+  display:grid;justify-items:start;align-content:start;gap:4px;text-align:left;
+}
+button.tv-th-box.tv-sao-btn:hover,button.tv-th-box.tv-sao-btn[aria-expanded="true"]{
+  border-color:var(--gold);background:var(--soft);
 }
 .tv-th-box .hoa{font-size:11.5px;padding:3px 9px;border-radius:99px}
 .tv-th-box b{font-family:var(--f-disp);font-size:19px;font-weight:400;color:var(--ink)}
 .tv-th-box small{font-size:13px;color:var(--ink2)}
+
+/* ---------- Popover giải nghĩa sao Tử Vi (#tv-sao-pop) ---------- */
+.tv-sao-pop{
+  position:fixed;z-index:95;width:min(344px,calc(100vw - 24px));
+  padding:16px 18px;border:1.5px solid var(--gold);border-radius:16px;
+  background:var(--paper);color:var(--ink);box-shadow:0 16px 40px var(--shadow-2);
+  display:grid;gap:10px;
+}
+.tv-sao-head{display:flex;align-items:center;gap:10px}
+.tv-sao-head>div{flex:1;min-width:0}
+.tv-sao-nhom{display:block;font-size:11.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ink3)}
+.tv-sao-head h3{margin:2px 0 0;font-family:var(--f-disp);font-size:22px;font-weight:400;line-height:1.15;color:var(--ink)}
+.tv-sao-hanh{
+  flex:none;padding:3px 10px;border-radius:99px;font-size:12.5px;font-weight:700;
+  border:1px solid var(--rule);background:var(--bg);color:var(--ink);
+}
+.tv-sao-hanh[data-h="moc"]{background:var(--nh-moc-n);color:var(--nh-moc-d);border-color:var(--nh-moc-v)}
+.tv-sao-hanh[data-h="hoa"]{background:var(--nh-hoa-n);color:var(--nh-hoa-d);border-color:var(--nh-hoa-v)}
+.tv-sao-hanh[data-h="tho"]{background:var(--nh-tho-n);color:var(--nh-tho-d);border-color:var(--nh-tho-v)}
+.tv-sao-hanh[data-h="kim"]{background:var(--nh-kim-n);color:var(--nh-kim-d);border-color:var(--nh-kim-v)}
+.tv-sao-hanh[data-h="thuy"]{background:var(--nh-thuy-n);color:var(--nh-thuy-d);border-color:var(--nh-thuy-v)}
+.tv-sao-x{
+  flex:none;width:44px;height:44px;border:1px solid var(--rule);border-radius:99px;
+  background:var(--bg);color:var(--ink);font-size:22px;line-height:1;display:grid;place-items:center;
+}
+.tv-sao-x:hover{border-color:var(--gold);background:var(--soft)}
+.tv-sao-loc{margin:0;font-size:13.5px;color:var(--ink2)}
+.tv-sao-loc b{color:var(--ink)}
+.tv-sao-loc .is-sang{color:var(--cat);font-weight:600}
+.tv-sao-loc .is-ham{color:var(--sat);font-weight:600}
+.tv-sao-dl{margin:0;display:grid;gap:8px;font-size:13.5px;line-height:1.5}
+.tv-sao-dl>div{padding:7px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--rule)}
+.tv-sao-dl>div.is-now{border-color:var(--gold);background:var(--gold-s)}
+.tv-sao-dl dt{font-size:12px;font-weight:700;color:var(--ink2);margin-bottom:2px}
+.tv-sao-dl dd{margin:0;color:var(--ink)}
+.tv-sao-y{margin:0;font-size:14px;line-height:1.55;color:var(--ink);padding:8px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--rule)}
+.tv-sao-hoa{display:flex;align-items:center;gap:8px;font-size:13.5px;color:var(--ink);padding:7px 10px;border-radius:10px;background:var(--soft);border:1px solid var(--rule)}
 
 /* ---------- Tầng 4: Bài luận thư tịch 13 chương ---------- */
 .tv-tang4{
@@ -476,7 +538,7 @@ details.fold .in p{margin:0 0 10px}
   .lay button{padding:6px 6px;font-size:12.5px;border-radius:10px;width:100%}
   .tv-ls-act{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;width:100%}
   .tv-ls-act .tv-pill-btn{border-radius:10px;width:100%}
-  .tv-ls-act #taiM{grid-column:1 / -1;order:2}
+  .tv-sao-pop{left:12px;right:12px;bottom:12px;top:auto!important;width:auto;max-height:72vh;overflow:auto}
   .tv-tang4{padding:22px 14px}
   .tv-ai-in{padding:0 10px 12px}
 }

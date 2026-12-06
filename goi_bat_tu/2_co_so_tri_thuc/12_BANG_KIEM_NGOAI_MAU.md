@@ -8,7 +8,7 @@ Ngày 24/11/2026. Mọi số chạy với bộ quan hệ của `bazi_calc.py`. "
 | --- | --- | --- | --- | --- |
 | Thẻ tính cách thế cực mạnh (TT-03 đến TT-11) | 16/16 (Trích Thiên Tủy ch.24) | 1/1 (VQT, đương số xác nhận); 2/7 cho nhóm điều hòa | **đứng được cho thế cực mạnh**; nhóm điều hòa phải qua bảng kiểm | `test_ttt24.py` |
 | Máy tự xếp nhóm nghề | — | 8/24, thua đoán theo số đông | **không dùng**; máy chỉ đưa đặc trưng | `test_nghe.py` |
-| Hôn nhân nguyên cục (tín hiệu cọ) | có ở 23/24 ca kém nhưng cũng ở 3/3 ca tốt | — | **không phân biệt** khi chưa có hỉ kỵ | `test_hon_nhan.py` |
+| Hôn nhân nguyên cục (dấu hiệu xung khắc) | có ở 23/24 ca kém nhưng cũng ở 3/3 ca tốt | — | **không phân biệt** khi chưa có hỉ kỵ | `test_hon_nhan.py` |
 | Năm xác lập quan hệ (TY-02) | 9/10, nền 27% | 5/21, nền 24%; phân vị 53% | **không dự báo được** | `test_tinh_cam.py`, `test_tinh_cam_bien_the.py` |
 | Năm gặp người yêu (TY-01) | — | 2/8; phân vị 44% | **không dự báo được** | như trên |
 | Đại vận chứa sự kiện tình cảm | — | 7/21, ngẫu nhiên 8,1/21 | **không dự báo được** | `test_dai_van_tinh_cam.py` |
@@ -21,7 +21,7 @@ Ghi chú cho hai dòng cuối: nhãn tốt xấu của đại vận lấy bằng
 
 ## 2. Điều rút ra
 
-1. **Sách luận từng ca, không luận bằng phép đếm.** Kiểm mù cho thấy chính cách luận từng ca, khi mô hình làm, cũng chưa hơn chọn bừa ở thời điểm tình cảm. Ở mọi miền đã kiểm ngoài mẫu (nghề, tình cảm, vận), lời giải của sách dựa vào việc chọn một chữ cụ thể làm nhân vật hay việc, rồi xét vận mở hay chặn chữ đó. Quy tắc đếm theo loại Thập Thần làm lại được ví dụ minh họa trong sách nhưng không làm lại được ca mới.
+1. **Sách luận từng ca, không luận bằng phép đếm.** Kiểm mù cho thấy chính cách luận từng ca, khi mô hình làm, cũng chưa hơn chọn bừa ở thời điểm tình cảm. Ở mọi miền đã kiểm ngoài mẫu (nghề, tình cảm, vận), lời giải của sách dựa vào việc chọn một chữ cụ thể làm nhân vật hay việc, rồi xét vận mở hay chặn chữ đó. Quy tắc đếm theo loại Thập Thần giải thích lại được ví dụ minh họa trong sách nhưng không áp dụng cho ca mới.
 2. **Phần đứng được là phần tả thế của lá số**: hành nào quá mạnh, có đường thoát không, khối nào chọi khối nào. Đó cũng là phần mà đương số VQT xác nhận đúng.
 3. **Cơ sở tri thức vẫn cần**, nhưng vai trò đổi: nó là **bộ từ vựng và khung lập luận** để mô hình luận từng ca đúng sách, không phải máy dự báo. Mỗi thẻ ghi rõ độ chắc theo bảng trên.
 4. **Thời điểm cụ thể** (năm gặp, năm cưới, vận tốt xấu): cả quy tắc máy lẫn mô hình luận từng ca (kiểm mù) đều chưa hơn chọn bừa. Theo quyết định của người dùng, bài vẫn nói năm tình cảm vì đây là phần người trẻ quan tâm, nhưng bằng lời mềm, có lý do, tối đa hai năm mỗi khung. Khi người xem cho mốc thật, tái luận dùng mốc đó để chọn chữ cụ thể, rồi mới nói tiếp. Đây là cách sách làm, và là cách duy nhất có cơ sở.

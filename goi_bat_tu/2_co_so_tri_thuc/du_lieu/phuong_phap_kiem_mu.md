@@ -1,4 +1,4 @@
-PHƯƠNG PHÁP (Manh phái, sách Lục thân cao cấp) để tìm năm "chủ đề tình cảm được đặt lên bàn":
+PHƯƠNG PHÁP (Manh Phái, sách Lục thân cao cấp) để tìm năm "chuyện tình cảm có bước tiến hoặc thay đổi đáng chú ý":
 1. Sao phối ngẫu: nam lấy Tài (thiếu Tài thì Thực Thương); nữ lấy Quan Sát (thiếu thì Tài). Trong lá số, chọn MỘT chữ cụ thể làm người chính: chữ có liên hệ rõ nhất với cung phối ngẫu.
 2. Cung phối ngẫu: chi trụ ngày. Phó cung: chữ cùng ngũ hành với cung xuất hiện ở chỗ khác.
 3. Sao và cung có liên hệ khi: sao ngồi trên cung hoặc cung mang sao (can chi liền), tương sinh, lục hợp, tam hợp, củng hợp, can ngũ hợp, hoặc xung. Hình, hại, phá là có vấn đề.

@@ -1,6 +1,6 @@
 # Thẻ nguồn D_PHASE6
 
-Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. CASE có đủ phần chart/điều kiện mới dùng làm analogue; RULE_ONLY là nền nguyên lý. Lời nguồn thuật khác dữ kiện đã xác minh, Project inference khác lời nguồn. Không đổi chart hoặc nhập ca kế tiếp.
+Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. Hồ sơ ca bệnh (`CASE`) có đủ lá số và điều kiện mới dùng làm ca đối chiếu tương đồng; quy tắc đơn lẻ (`RULE_ONLY`) chỉ là nền nguyên lý. Lời sách nguồn thuật lại khác với dữ kiện đã xác minh; nhận xét dự án khác với lời sách nguồn. Không sửa lá số hay gộp ca kế tiếp.
 
 ## D601
 
@@ -8,7 +8,7 @@ TLMC; {"offset_convention": "0-based Unicode code points; end exclusive", "start
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 * Ảnh hưởng của sao Dịch Mã
@@ -21,7 +21,7 @@ việc phát đạt bị đình thệ, chậm chạp.
 (5) Nhật can tọa Mã, lật đật mà nhiều động.
 ```
 
-Project inference: Dịch Mã phải đi với hỉ kỵ trong hệ nguồn, không chỉ thấy Mã là tốt/đi xa.
+Nhận xét dự án: Dịch Mã phải đi với hỉ kỵ trong hệ nguồn, không chỉ thấy Mã là tốt/đi xa.
 
 Giới hạn: 
 
@@ -31,13 +31,13 @@ MP; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 3, tứ trụ cung vị hoàn đại biểu một người không gian sống, tỷ như ngươi yếu xa nhà, trong mệnh đối ứng cung vị chính là trụ năm hoặc là trụ giờ, bởi vì trụ năm đại biểu phương xa, và trụ giờ đại biểu môn hộ. Trụ tháng là đại biểu tổ tịch, nhật chi là đại biểu chỗ ở hiện tại.
 ```
 
-Project inference: Tượng không gian school-specific; phải phân chuyến đi, chỗ ở và tài sản.
+Nhận xét dự án: Tượng không gian có tính đặc thù theo trường phái; phải phân biệt chuyến đi, chỗ ở và tài sản.
 
 Giới hạn: 
 
@@ -47,13 +47,13 @@ MP; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Càn: Đinh Tân Ất ĐinhMùi Hợi Tỵ SửuĐây là Đoàn Kiến Nghiệp bát tự. Là thực thần tiết tú cách cục, mệnh hỉ thực thần, tiết tú kiêm chế sát là công. Hỏa chủ văn hóa, Sửu chủ huyền học, Đinh Sửu chủ manh phái ( Đinh là mắt, Sửu tối hỏa ). Hành Thân vận chi Nhâm Ngọ năm, Sửu Ngọ chi hại tất có ứng, Đinh là thực thần có rất nhiều loại tượng, khả coi như đệ tử, vậy khả coi như học thuật thành quả, Đinh thông lộc vào Ngọ hại, nhất định sẽ phát sinh đệ tử hoặc học thuật thành quả bất thuận chuyện, Đinh chủ nam, ứng tại phía nam. Kết quả là tư liệu bị Quảng Đông ác đồ Hứa Bình Thuận bán trộm. Cục trong lưỡng Đinh, cộng hai người đồ đệ cùng việc này có liên quan và bị khai trừ, trong đó một tại năm, năm chủ phương xa, thực tế còn có một hải ngoại Lâm tuấn. Thân vận Ất Dậu năm, Tỵ Dậu Sửu hợp thành sát cục, sát chủ tiểu nhân, ác nhân, năm này nhất định ứng tiểu nhân tác phá. Tỵ hỏa thương quan vậy chủ đệ tử, Tỵ tại đông nam, nguyên cục trong là hỉ, tuy nhiên Thân vận Dậu năm thấy kim vượng thì phản bội, hóa sát lừa dối chủ. Ất tọa sát Địa, Sửu là đông bắc, Tỵ là Giang Tô ( Diêm Thành ), quả nhiên, Ất Dậu nguyệt, Giang Tô Diêm Thành Đỗ mỗ, tự xưng là manh phái mệnh lý tông sư, kinh thành khai lớp, nhất thời trở thành Dịch giới trò hề. Ất Dậu năm mắt vậy bất hảo, dương khí không đủ chi nên. Năm 2007 đổi lại vận, hành Đinh Mùi vận, thì tốt rồi, Mùi vận xung khai Sửu, có thể giải khai huyền học chi mê, hội đem manh phái mệnh lý tất cả đều làm rõ . Quý Mùi năm xung môn hộ, ra xa nhà ( ra nước ngoài đến Singapore, hơn nữa là nam tới , Singapore vừa vặn tại phía nam Mùi Địa ).Đinh, Sửu, Giáp, Tý, Dậu, âm dương tổ hợp, thích hợp huyền học.
 ```
 
-Project inference: Ca nam có chuyến đi theo nguồn, không đủ dự báo mọi lần xung môn hộ.
+Nhận xét dự án: Ca nam có chuyến đi theo nguồn, không đủ dự báo mọi lần xung môn hộ.
 
 Giới hạn: No full natal-to-fortune calendar in this unit; only named fortunes/years in the source narrative.; Contains source accusations about named people and later forecasts; these remain source-reported wording, not established facts.
 
@@ -63,7 +63,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 485 - Mậu Tý - Ất Mão - Bính Dần - Đinh Dậu
@@ -81,7 +81,7 @@ chạy trốn; giao vận Canh Thân, Tân Dậu 20 năm, lại đầu cơ tích
 10 vạn.
 ```
 
-Project inference: Ca485 nối nợ và di chuyển trong lời nguồn; không đồng nghĩa di chuyển là cơ hội thuận.
+Nhận xét dự án: Ca485 nối nợ và di chuyển trong lời nguồn; không đồng nghĩa di chuyển là cơ hội thuận.
 
 Giới hạn: Source-reported case, not independently verified biography or universal prediction rule.; Original spelling and all source chart data retained; no outcome-based repairs.
 
@@ -91,13 +91,13 @@ LT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Khôn tạo : Cha mẹ khí nuôi Kỷ tân bính quý ( thìn tị tuất hợi ) Tị mùi thân tịĐại vận : Ngày 29 tháng 9 khởi vậnNhâm quý giáp ất bính đinh mậu kỷ Thân dậu tuất hợi tý sửu dần mão Số tuổi 1 12 22 32 42 52 62 72Năm phân 1989 2000 2010 2020 2030 2040 2050 2060Thương quan ngồi mẫu quan hệ không tốt, năm ất hợi cha mẹ nháo ly hôn, năm đinh sửu ly dị. Phụ thân tìm người thứ ba, tìm người bạn gái. mình sống ở nhà bà nội. Phân tích : Kỷ tị là mẹ, thân là cha, một thân phối hai tị, trên giờ tị là bạn gái cha. Năm hợi xung phá tị thân hợp, tượng cha mẹ chia lìa. Mẫu mang thương quan, không nuôi mình. Phụ tinh hợp tinh, không nghĩ đến mình. Bính tân hợp đến nguyệt lệnh, mùi là bà nội .
 ```
 
-Project inference: Nữ ca thay môi trường nuôi dưỡng không chứng minh quyền sở hữu bất động sản.
+Nhận xét dự án: Nữ ca thay môi trường nuôi dưỡng không chứng minh quyền sở hữu bất động sản.
 
 Giới hạn: Residence/care by grandmother is reported; ownership of the residence is not supplied.; Printed ages/year rows retained even where chronological spacing or typing appears anomalous; no repairs.
 
@@ -107,7 +107,7 @@ TOHOC; {"offset_convention": "0-based Unicode code points; end exclusive", "star
 
 Case readiness: FORECAST_CASE_FOR_METHOD_COMPARISON_NOT_OUTCOME.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 [[PDF_PAGE_522]]
@@ -243,8 +243,8 @@ Vài câu hỏi phụ của chị :
        - Về chuyện tình duyên, hay kiện tụng : khi có đối tượng, chị có thể xem quẻ bát quái (mỗi khoa có sở trường riêng).
 ```
 
-Project inference: Đoạn dự báo phân công việc và nơi ở; chưa có hậu nghiệm để nhận là dự đoán trúng.
+Nhận xét dự án: Đoạn dự báo phân công việc và nơi ở; chưa có hậu nghiệm để nhận là dự đoán trúng.
 
 Giới hạn: PDF522 chart is an embedded screenshot, absent from extracted text. Visual transcription below is identified as such and points to the exact rendered page.; Source presentation is a prospective multi-year reading with health/legal/family assertions. No retrospective confirmation of forecast outcomes is supplied in this unit.; Includes the complete same-case written overview and forecast through the end of PDF526; the next case/page is excluded.
 
-Đọc chart bằng ảnh, không phải trích text: {"kind": "VISUAL_TRANSCRIPTION_FROM_ORIGINAL_PDF_IMAGE", "pdf_page_1based": 522, "rendered_evidence_file": "/workspace/scratch/f2531df34bee/validation_r5_artifact_audit/tohoc522_detail.png", "transcription_is_not_extraction_cache_text": true, "column_order_visible_in_image": ["aa", "mm", "jj", "hh"], "natal_row_exact_visible_strings": ["mau tuat", "binh thin", "tan dau", "canh dan"], "birth_data_visible": "14/04/1958 03:25", "normalization_or_calculation_performed": false}
+Đọc lá số qua ảnh gốc, không phải trích chữ: {"kind": "VISUAL_TRANSCRIPTION_FROM_ORIGINAL_PDF_IMAGE", "pdf_page_1based": 522, "rendered_evidence_file": "/workspace/scratch/f2531df34bee/validation_r5_artifact_audit/tohoc522_detail.png", "transcription_is_not_extraction_cache_text": true, "column_order_visible_in_image": ["aa", "mm", "jj", "hh"], "natal_row_exact_visible_strings": ["mau tuat", "binh thin", "tan dau", "canh dan"], "birth_data_visible": "14/04/1958 03:25", "normalization_or_calculation_performed": false}

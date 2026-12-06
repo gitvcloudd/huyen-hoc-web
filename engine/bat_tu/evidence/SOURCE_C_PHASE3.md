@@ -1,6 +1,6 @@
 # Thẻ nguồn C_PHASE3
 
-Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. CASE có đủ phần chart/điều kiện mới dùng làm analogue; RULE_ONLY là nền nguyên lý. Lời nguồn thuật khác dữ kiện đã xác minh, Project inference khác lời nguồn. Không đổi chart hoặc nhập ca kế tiếp.
+Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. Hồ sơ ca bệnh (`CASE`) có đủ lá số và điều kiện mới dùng làm ca đối chiếu tương đồng; quy tắc đơn lẻ (`RULE_ONLY`) chỉ là nền nguyên lý. Lời sách nguồn thuật lại khác với dữ kiện đã xác minh; nhận xét dự án khác với lời sách nguồn. Không sửa lá số hay gộp ca kế tiếp.
 
 ## C301
 
@@ -8,7 +8,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Nguyên chú: Nói chung dựa vào Quan mà xem con cái. Như hỉ thần là Quan tinh,
@@ -66,7 +66,7 @@ Quan Sát làm con, cũng là nói chỗ này, cho dù rõ ràng cũng lấy Qua
 nghiệm, cho nên can đảm sửa đổi, cẩn thận suy, không có không ứng vậy.
 ```
 
-Project inference: Nhâm chú bất đồng với nguyên chú lấy Quan làm con.
+Nhận xét dự án: Nhâm chú bất đồng với nguyên chú lấy Quan làm con.
 
 Giới hạn: Includes original and Nhâm commentary plus historical deterministic formulas; extraction is not endorsement or a new-client rule.
 
@@ -76,7 +76,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Nguyên chú: Nói chung dựa vào Quan mà xem con cái. Như hỉ thần là Quan tinh,
@@ -134,7 +134,7 @@ Quan Sát làm con, cũng là nói chỗ này, cho dù rõ ràng cũng lấy Qua
 nghiệm, cho nên can đảm sửa đổi, cẩn thận suy, không có không ứng vậy.
 ```
 
-Project inference: Nguồn tự bác cách chấp một sao cứng.
+Nhận xét dự án: Nguồn tự bác cách chấp một sao cứng.
 
 Giới hạn: Includes original and Nhâm commentary plus historical deterministic formulas; extraction is not endorsement or a new-client rule.
 
@@ -144,7 +144,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 233 - Tân Sửu - Tân Sửu - Mậu Tuất - Quý Sửu
@@ -158,7 +158,7 @@ tổn thương. Chỗ này vì mệnh thật đẹp, Ấn tinh không hiện, T�
 mộc hỏa là đẹp vậy.
 ```
 
-Project inference: Chính ca233 ghi tác giả không dám định số, dù các đoạn khác cho phép số học.
+Nhận xét dự án: Chính ca233 ghi tác giả không dám định số, dù các đoạn khác cho phép số học.
 
 Giới hạn: Source-reported case, not independently verified biography or universal prediction rule.; Original spelling and all source chart data retained; no outcome-based repairs.
 
@@ -168,7 +168,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 239 - Tân Mão - Tân Mão - Giáp Thìn - Đinh Mão
@@ -179,7 +179,7 @@ còn Tài đa phá hư. Vận Đinh Hợi, củng mộc mà thiên can thấu Đ
 cùng có ích; vận Bính Tuất càng đẹp, sinh 5 trai, gia nghiệp tăng mới.
 ```
 
-Project inference: Ca239 có chuyển trạng thái theo vận; không đồng nhất Tử tức với toàn bộ tiền/hậu vận.
+Nhận xét dự án: Ca239 có chuyển trạng thái theo vận; không đồng nhất Tử tức với toàn bộ tiền/hậu vận.
 
 Giới hạn: Source-reported case, not independently verified biography or universal prediction rule.; Original spelling and all source chart data retained; no outcome-based repairs.
 
@@ -189,7 +189,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 6 - Nữ Mệnh Chương
@@ -213,7 +213,7 @@ Hàm Trì Dịch Mã dù có nghiệm, nói chung ở lý lẽ là không bền.
 luận, thì không thể không biết.
 ```
 
-Project inference: Nữ Mệnh cho phép đổi role tinh theo chức năng trong chính phương pháp nguồn.
+Nhận xét dự án: Nữ mệnh cho phép đổi vai trò của sao theo chức năng ngay trong chính phương pháp của sách nguồn.
 
 Giới hạn: Ends exactly before Nhâm commentary; that boundary is excluded, not blended. Original commentary only; sex-specific historical assertions are not endorsed.
 
@@ -223,7 +223,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 301 - Mậu Dần - Giáp Dần - Đinh Mùi - Tân Sửu
@@ -236,7 +236,7 @@ con đều quý, được người cung kính. Chỗ gọi là Khí Ấn tựu T
 Cho nên về sau con cháu phát vinh hiển vậy.
 ```
 
-Project inference: Ca nữ301 phân vận đầu với giai đoạn sau và thế hệ sau.
+Nhận xét dự án: Ca nữ301 phân vận đầu với giai đoạn sau và thế hệ sau.
 
 Giới hạn: Source-reported case, not independently verified biography or universal prediction rule.; Original spelling and all source chart data retained; no outcome-based repairs.
 
@@ -246,7 +246,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 29 - Trinh Nguyên
@@ -311,7 +311,7 @@ vùng thấp Tứ Xuyên, đầu tiên không hề bị đục. Tại sao vậy?
 nhiên, học giả cần suy nghĩ sâu xa vậy.
 ```
 
-Project inference: Trinh Nguyên mở quan hệ kế thừa nhưng có giả định lịch sử cần giới hạn; hậu vận không chỉ giờ.
+Nhận xét dự án: Trinh Nguyên mở quan hệ kế thừa nhưng có giả định lịch sử cần giới hạn; hậu vận không chỉ giờ.
 
 Giới hạn: Mixed verse/original/Nhâm commentary; historical claims about descendants and inherited merit are source assertions.
 
@@ -321,12 +321,12 @@ MP; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Càn: Đinh Tân Ất ĐinhMùi Hợi Tỵ SửuĐây là Đoàn Kiến Nghiệp bát tự. Là thực thần tiết tú cách cục, mệnh hỉ thực thần, tiết tú kiêm chế sát là công. Hỏa chủ văn hóa, Sửu chủ huyền học, Đinh Sửu chủ manh phái ( Đinh là mắt, Sửu tối hỏa ). Hành Thân vận chi Nhâm Ngọ năm, Sửu Ngọ chi hại tất có ứng, Đinh là thực thần có rất nhiều loại tượng, khả coi như đệ tử, vậy khả coi như học thuật thành quả, Đinh thông lộc vào Ngọ hại, nhất định sẽ phát sinh đệ tử hoặc học thuật thành quả bất thuận chuyện, Đinh chủ nam, ứng tại phía nam. Kết quả là tư liệu bị Quảng Đông ác đồ Hứa Bình Thuận bán trộm. Cục trong lưỡng Đinh, cộng hai người đồ đệ cùng việc này có liên quan và bị khai trừ, trong đó một tại năm, năm chủ phương xa, thực tế còn có một hải ngoại Lâm tuấn. Thân vận Ất Dậu năm, Tỵ Dậu Sửu hợp thành sát cục, sát chủ tiểu nhân, ác nhân, năm này nhất định ứng tiểu nhân tác phá. Tỵ hỏa thương quan vậy chủ đệ tử, Tỵ tại đông nam, nguyên cục trong là hỉ, tuy nhiên Thân vận Dậu năm thấy kim vượng thì phản bội, hóa sát lừa dối chủ. Ất tọa sát Địa, Sửu là đông bắc, Tỵ là Giang Tô ( Diêm Thành ), quả nhiên, Ất Dậu nguyệt, Giang Tô Diêm Thành Đỗ mỗ, tự xưng là manh phái mệnh lý tông sư, kinh thành khai lớp, nhất thời trở thành Dịch giới trò hề. Ất Dậu năm mắt vậy bất hảo, dương khí không đủ chi nên. Năm 2007 đổi lại vận, hành Đinh Mùi vận, thì tốt rồi, Mùi vận xung khai Sửu, có thể giải khai huyền học chi mê, hội đem manh phái mệnh lý tất cả đều làm rõ . Quý Mùi năm xung môn hộ, ra xa nhà ( ra nước ngoài đến Singapore, hơn nữa là nam tới , Singapore vừa vặn tại phía nam Mùi Địa ).Đinh, Sửu, Giáp, Tý, Dậu, âm dương tổ hợp, thích hợp huyền học.
 ```
 
-Project inference: Thực/Thương có thể là đệ tử hoặc học thuật, không mặc định con sinh học.
+Nhận xét dự án: Thực/Thương có thể là đệ tử hoặc học thuật, không mặc định con sinh học.
 
 Giới hạn: No full natal-to-fortune calendar in this unit; only named fortunes/years in the source narrative.; Contains source accusations about named people and later forecasts; these remain source-reported wording, not established facts.

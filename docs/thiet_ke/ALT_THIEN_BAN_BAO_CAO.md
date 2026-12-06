@@ -1,9 +1,70 @@
 # Báo cáo triển khai nhánh giao diện `alt-thien-ban` (Mức 3)
 
-> **Cập nhật Vòng 3.3:** 06/12/2026 17:15 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
+> **Cập nhật Vòng 3.4:** 06/12/2026 21:35 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
 > **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
 
 ---
+
+# Phần VII · Vòng 3.4 — Đồng bộ Bài luận nền Bát Tự (`WP8` / `R12.4`), Xuất dữ liệu lá số cho AI & Từ điển 37 Sao Tương tác (06/12/2026)
+
+Thực hiện trọn vẹn cả 3 hạng mục nâng cấp mã web & dữ liệu trên nhánh `alt-thien-ban` (giữ riêng phần biên soạn luật Đại hạn/Lưu niên của Tử Vi `v1.1` và API AI tự động `WP9` sang luồng lý thuyết riêng):
+
+1. Đồng bộ trọn gói bài luận nền **Bát Tự `WP8`** (`luan/goi/bat_tu/v1/`) cùng bộ tính **`R12.4` (`653292e1`)** từ `main`, loại bỏ hẳn trạng thái trống `"Chưa có bài luận"` và bổ sung công tắc chuyển nguồn `[Bài sâu | Bài nền]` trên các lá số đã có bài sâu.
+2. Thêm chức năng **Chép dữ liệu lá số cho AI (`Chép cho AI`)** dưới dạng Markdown có cấu trúc rõ ràng cho cả **Tử Vi** và **Bát Tự**, tôn trọng tùy chọn ẩn tên/ngày sinh riêng tư.
+3. Dựng **Từ điển giải nghĩa tương tác cho 37 sao cốt lõi** (`#tv-sao-pop`) trên trang Tử Vi, bấm xem được trực tiếp từ Hộp xem nhanh `#tv-xem`, 4 ô Tứ Hóa và từ chính chữ sao trên lá số 4×4 (máy tính).
+
+## 1. Kết quả
+
+- **Bát Tự nền `WP8` chạy hoàn toàn tại trình duyệt:** Mọi hồ sơ Bát Tự mới lập nay tự động hiển thị đủ **11 tab luận giải** có dẫn chứng 2 chiều (`Đọc bài` / `Xem căn cứ` bấm chip làm sáng ô Can Chi trên bàn Tứ Trụ) và không còn `.bt-chua`; riêng lá số có bài sâu (như mẫu `12/08/1994`) có cặp nút `[Bài sâu | Bài nền]` ngay cạnh `[Đọc bài | Xem căn cứ]`. Đã thêm quy tắc `luan/goi/** -text` vào `.gitattributes` để giữ nguyên byte LF chuẩn trên Windows cho `chep_goi_luan.mjs`.
+- **Chép dữ liệu lá số cho AI (`xuat-ai.ts`):** Đặt nút nhanh `#chepAiB` ngay dưới lá số Tử Vi (`.tv-ls-act`, xếp lưới `2×2` cân đối trên màn hình `390px` thay vì 1 nút dài lẻ hàng) và cạnh nút tải PNG của Bát Tự (`.bt-head-act`, xếp `2` cột ở `390px`), kèm mục `Chép dữ liệu lá số cho AI` trong menu `#taiB` và nút `.ai-copy-btn` bên trong ngăn `Hỏi AI`. Xuất đúng đủ 12 cung Tử Vi / 4 trụ + 10 đại vận Bát Tự và tự động bỏ tên mẫu, nơi sinh (hoặc bỏ ngày số khi bật `Ẩn ngày sinh`).
+- **Popover giải nghĩa 37 sao Tử Vi (`PopoverSao.tsx`):** Hỗ trợ bấm 14 chính tinh, 19 phụ/cát/sát tinh và 4 Tứ Hóa từ `#tv-xem`, `.tv-tuhoa-4` và trực tiếp trên `<LaSo />` (máy tính, không lồng `<button>` trong `<button.cell>`), giữ nguyên thói quen bấm lại cung hoặc nhấn `Escape` một lần để bỏ chọn cung.
+- Dựng sạch `tsc`, `eslint`, `npm run build` (`22` route) và đạt toàn bộ kiểm thử tự động trên cổng `3101` (`kiem_khop_luan` Tử Vi `50/50` & Bát Tự `50/50`, `kiem_khop` `4/4`, `kiem_tuong_tac_tu_vi` `39/39`, `kiem_tuong_tac_bat_tu` `73/73`, `kiem_cong_cu_muc3` `22/22`, `kiem_tro_nang` `0` lỗi, `kiem_tuong_phan dong` `87/87` × 3 theme + toàn bộ ca động, `kiem_la_so_tu_vi` `0` lỗi, `kiem_duong_noi` `105/105`, `kiem_hau_truong` `109/109`, `kiem_in` `30`/`28`/`18` trang, `chup_alt` `52` ảnh + 2 ảnh trạng thái mới đã kiểm mắt đạt).
+
+## 2. Số đo
+
+| Hạng mục kiểm chứng | Trước Vòng 3.4 | Sau Vòng 3.4 (bản dựng cuối) |
+|---|---|---|
+| Bộ tính & Gói luận Bát Tự | `R12.2` (`d59ea815`), hồ sơ mới hiện `.bt-chua` | **`R12.4` (`653292e1`, 77 tệp) + `WP8` (`4/4` SHA-256, `314` ý), `0 .bt-chua`, đủ 11 tab** |
+| Khớp bộ luận Python ↔ TS | Tử Vi `50/50` | **Tử Vi `50/50` + Bát Tự `50/50` (thêm vào `.github/workflows/kiem-web.yml`)** |
+| Xuất Markdown cho AI (`#chepAiB`) | Chưa có | **Có trên Tử Vi (12 cung), Bát Tự (4 trụ + 10 vận), `#taiB`, `<HoiAI />`, tôn trọng ẩn tên/ngày** |
+| Từ điển giải nghĩa sao Tử Vi | Chưa có tương tác bấm sao | **37 sao (`14` chính + `19` phụ + `4` Tứ Hóa) mở `#tv-sao-pop` qua portal, hỗ trợ `Esc`** |
+| Kiểm kiểu `tsc`, `eslint`, `next build` | 0 lỗi, 22 route | **0 lỗi, 22 route (`prebuild` 15 + 4 tệp SHA-256 & 77 tệp R12.4)** |
+| Tương tác Tử Vi / Bát Tự / Mức 3 (`3101`) | 36/36 · 50/50 · 22/22 | **39/39 đạt · 73/73 đạt · 22/22 đạt** |
+| Hậu trường & In PDF (`3101`) | 109/109 · Bát Tự thiếu bài chỉ 1 trang | **109/109 · Tử Vi `30` tr., Bát Tự sâu `28` tr. × 3 theme, Bát Tự nền `18` tr. (đủ khuyến cáo Chương 7)** |
+| Trợ năng, Tương phản, Hình học, Đường nối | 0 lỗi · 87/87×3 · 0 · 105/105 | **0 lỗi (`390px` & `720px`) · 87/87×3 + mọi ca động · 0 · 105/105** |
+| Ảnh đối chiếu (`chup_alt` + 2 ảnh tính năng) | 52 ảnh | **52 ảnh (`0` tràn ngang, `0` lỗi console) + `tu_vi_popover_sao.png`, `tu_vi_390_actions.png`, `bat_tu_bai_nen.png`** |
+
+## 3. Đã đổi gì
+
+- **Đồng bộ `WP8` / `R12.4` từ `main` và sửa LF trên Windows:** [`.gitattributes`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/.gitattributes) thêm `luan/goi/** -text`; đồng bộ `engine/bat_tu/` (`R12.4`), `goi_bat_tu/`, `luan/bat_tu/`, `luan/goi/bat_tu/v1/`, `web/src/lib/luan/bat-tu/`, `web/src/lib/bat-tu/`, [`KhungLuan.tsx`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/bat-tu/KhungLuan.tsx), [`route.ts`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/app/api/bat-tu/bai/route.ts), [`bat-tu-mau.json`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/du-lieu/bat-tu-mau.json), [`KhoiNguHanh.tsx`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/bat-tu/KhoiNguHanh.tsx) và [`kiem-web.yml`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/.github/workflows/kiem-web.yml).
+- **Tính năng mới:** tạo [`xuat-ai.ts`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/lib/xuat-ai.ts) và [`PopoverSao.tsx`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/tuvi/PopoverSao.tsx).
+- **Nối giao diện & CSS:** [`vi.ts`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/chu/vi.ts), [`TrangBatTu.tsx`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/bat-tu/TrangBatTu.tsx), [`TrangTuVi.tsx`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/tuvi/TrangTuVi.tsx), [`LaSo.tsx`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/tuvi/LaSo.tsx), [`HoiAI.tsx`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/khung/HoiAI.tsx), [`alt-tu-vi.css`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-tu-vi.css), [`bat-tu.css`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/bat-tu.css) và [`alt-base.css`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-base.css).
+- **Bộ kiểm thử tự động:** [`kiem_hau_truong.mjs`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/scripts/kiem/kiem_hau_truong.mjs), [`kiem_in.mjs`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/scripts/kiem/kiem_in.mjs), [`kiem_tuong_tac_bat_tu.mjs`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/scripts/kiem/kiem_tuong_tac_bat_tu.mjs) và [`kiem_tuong_tac_tu_vi.mjs`](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/scripts/kiem/kiem_tuong_tac_tu_vi.mjs).
+- **Mã băm toàn vẹn dữ liệu lõi:**
+  - `luan/goi/tu_vi/v1/mo_ta.json` SHA-256: `D1C1EC716BBA7863B5F36FFE689927B5662458777A2B2E420091F7105962282D` (`15/15` tệp).
+  - `luan/goi/bat_tu/v1/mo_ta.json` SHA-256: `BF9B741B1A70385E0DB50F867D115C98F3927132C0E1CE5FB42242B654209A08` (`4/4` tệp).
+  - `engine/bat_tu/` (`R12.4`): `653292e1` (`77/77` tệp khớp zip gốc, `0` sai khác so với `main`).
+
+## 4. Ví dụ
+
+1. **Bát Tự bài nền cho hồ sơ mới:** Mở bất kỳ ngày sinh mới nào (ví dụ `19/09/1990 20:00, nam`) không còn báo `"Chưa có bài luận"` mà dựng sẵn đủ 11 chương luận giải + chip `Xem căn cứ` sáng chữ trên 4 trụ và xuất đủ `18` trang PDF.
+2. **Chuyển `[Bài sâu | Bài nền]` trên mẫu `12/08/1994`:** Mặc định hiển thị `Bài sâu` (`R12.4`); bấm `Bài nền` sẽ hiện hộp giải thích `.bt-nen-ghi`, chuyển các chương sang nội dung tự tổng hợp tại chỗ và vẫn sáng đúng căn cứ trên bàn Tứ Trụ.
+3. **Nút `Chép cho AI`:** Bấm `#chepAiB` xuất đoạn Markdown hoàn chỉnh có Tứ Trụ / 12 cung kèm Tứ Hóa, Tuần Triệt, Đại hạn và lời nhắc AI không tự an sao lại hay đổi tiết khí.
+4. **Giải nghĩa nhanh sao Tử Vi:** Bấm `Thái Âm` ở `#tv-xem` mở `#tv-sao-pop` hiện nhãn `Thủy`, độ sáng tại cung, `Tính chất`, `Khi sáng`, `Khi hãm` cùng ghi chú `Hóa Kỵ` nếu sao đang mang Hóa.
+5. **Lưới `2×2` trên điện thoại `390px`:** Bốn nút dưới lá số Tử Vi (`Phóng to 2×`, `Tải ảnh lá số`, `Chép cho AI`, `Ẩn ngày sinh`) chia đều 2 hàng 2 cột cân đối, không sót khoảng trống.
+
+## 5. Chưa xong và rủi ro
+
+- Đã tắt hẳn máy chủ cổng `3101` (`port3101_listen=0`), kiểm sạch `core_diff=0` (`engine/` và `goi_bat_tu/` trùng `main`), không rò rỉ dữ liệu người thật hay khóa API trong mã ứng dụng. Thay đổi chỉ mới commit cục bộ trên nhánh `alt-thien-ban`, chưa `push`.
+- Hai hạng mục thuộc luồng lý thuyết và API bên ngoài (tổng hợp luật Đại hạn/Lưu niên Tử Vi từ `tuvi-kb` vào `luan/tu_vi/` `v1.1` và nối AI tự động `WP9` đang chờ quyết định `D5`) được giữ tách riêng đúng theo phạm vi người dùng đã chốt.
+
+## 6. Cần người dùng quyết
+
+1. Thử bấm chuyển `[Bài sâu | Bài nền]` trên Bát Tự, bấm thử sao trên Tử Vi và nút `Chép cho AI` dán sang một cuộc trò chuyện AI để kiểm nghiệm trải nghiệm thực tế; nếu đã đạt kỳ vọng, cho biết khi nào bạn muốn gộp nhánh `alt-thien-ban` hoặc `push` lên kho riêng tư.
+
+---
+
+> **Ghi chú (06/12/2026):** Phần VI dưới đây ghi lại Vòng 3.3 trước đó; toàn bộ nâng cấp Bát Tự nền `WP8`, nút `Chép cho AI` và Popover giải nghĩa 37 sao Tử Vi đã hoàn tất ở **Phần VII** bên trên.
 
 # Phần VI · Vòng 3.3 — Chất liệu Nút Thẻ Bài Cổ Tịch, Tương tác Tam Hợp Thiên Bàn & Chuẩn hóa Căn hàng Toàn trang (06/12/2026)
 

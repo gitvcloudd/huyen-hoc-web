@@ -63,7 +63,7 @@ console.log("== Máy tính 1440");
   const docBai = await p.locator(".bt-vb p").first().innerText();
   await p.locator('[data-che="cancu"]').click(); await cho(p);
   ok(await p.locator(".bt-vb p").first().innerText() === docBai, "Xem căn cứ giữ nguyên văn đoạn đầu chương");
-  ok(await p.locator(".bt-le .bt-k").count() === 3, "Xem căn cứ: ô căn cứ liệt kê ba kết luận K1.x");
+  ok(await p.locator(".bt-le .bt-k").count() === 6, "Xem căn cứ: ô căn cứ liệt kê sáu kết luận K1.x");
 
   const le = await p.evaluate(() => { const v = document.querySelector(".bt-ch .bt-vb").getBoundingClientRect(), l = document.querySelector(".bt-le").getBoundingClientRect(); return { pos: getComputedStyle(document.querySelector(".bt-le")).position, ben: l.left > v.right }; });
   ok(le.pos === "sticky" && le.ben, "1440px: ô căn cứ nằm sticky ở lề phải cạnh thân bài", JSON.stringify(le));
@@ -91,6 +91,11 @@ console.log("== Máy tính 1440");
   ok(!!f && /bat-tu-12-08-1994\.png/.test(f.suggestedFilename()), "Ảnh lá số Bát Tự (PNG) tải về", f?.suggestedFilename() || "");
   await p.waitForSelector(".xuat", { state: "detached", timeout: 15000 }).catch(() => {});
 
+  // Nút Chép cho AI trên Bát Tự
+  await p.locator("#chepAiB").click(); await cho(p, 200);
+  const aiTxtBT = await p.evaluate(() => window.__hhChepAI || "");
+  ok(aiTxtBT.includes("# Dữ liệu lá số Bát Tự Tứ Trụ") && aiTxtBT.includes("Canh") && aiTxtBT.includes("## 4. Đại vận") && !aiTxtBT.includes("Lá số giả"), "Chép cho AI (Bát Tự): xuất đủ Markdown Tứ trụ + Đại vận, giữ riêng tư");
+
   // Bàn phím, mốc tình cảm, nội dung các chương
   await p.locator('.bt-o[data-o="nam-can"]').focus(); await p.keyboard.press("Enter"); await cho(p); s = await tt(p);
   ok(/Chữ Giáp ở trụ Năm/.test(s.chon), "Enter trên ô chữ chọn chữ");
@@ -109,6 +114,42 @@ console.log("== Máy tính 1440");
   await p.locator('[data-chuong="c3"]').click(); await cho(p);
   ok(await p.locator(".bt-d3 h4").allInnerTexts().then((t) => t.join("|") === "Hợp, có điều kiện|Khó"), "Sự nghiệp: hai thẻ D3");
   ok(p._loi.length === 0, "không lỗi console", p._loi.join(" | "));
+  await ctx.close();
+}
+
+console.log("== Chuyển Bài sâu / Bài nền trên mẫu 12/08/1994");
+{
+  const { ctx, p } = await moTrang(b, 1440, "am");
+  await vao(p);
+  await p.waitForSelector('.bt-nguon [data-nguon="nen"]', { timeout: 15000 });
+  await p.locator('.bt-nguon [data-nguon="nen"]').click(); await cho(p, 400);
+  ok(await p.locator(".bt-nen-ghi").count() === 1, "bấm Bài nền: hiện ghi chú bài nền");
+  ok(await p.locator(".bt-luc-n").count() === 1, "bấm Bài nền: ẩn vòng ngoài Dụng/Hỉ/Kỵ");
+  await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c1"]').click(); await cho(p, 300);
+  await p.locator(".bt-le .bt-chip-c").first().click(); await cho(p, 300);
+  ok((await tt(p)).sang.length > 0, "Bài nền tab căn cứ: bấm chip làm sáng chữ trên bàn");
+  await p.locator('.bt-nguon [data-nguon="sau"]').click(); await cho(p, 400);
+  ok(await p.locator(".bt-nen-ghi").count() === 0 && await p.locator(".bt-luc-n").count() === 0, "bấm lại Bài sâu: phục hồi bình thường");
+  ok(p._loi.length === 0, "không lỗi trang khi chuyển nguồn");
+  await ctx.close();
+}
+
+console.log("== Hồ sơ giả mới lập: tự hiện Bài nền (0 .bt-chua)");
+{
+  const { ctx, p } = await moTrang(b, 1440, "sang");
+  await vao(p, "/ho-so/kiemnenbattu/bat-tu#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026");
+  await p.waitForSelector(".bt-luan .tabs", { timeout: 25000 });
+  ok(await p.locator(".bt-chua").count() === 0, "không còn phần tử .bt-chua");
+  ok(await p.locator(".bt-luan .tabs [role='tab']").count() === 11, "đủ 11 tab luận giải");
+  await p.locator('[data-chuong="c7"]').click(); await cho(p, 300);
+  const c7Text = await p.locator("#bt-panel").innerText();
+  ok(c7Text.includes("Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ."), "Chương 7 có nguyên văn khuyến cáo");
+  await p.locator('[data-chuong="van"]').click(); await cho(p, 300);
+  ok(await p.locator(".bt-dv tbody tr").count() === 10 && await p.locator(".bt-nam").count() >= 5, "tab Vận trình có đủ 10 Đại vận và >= 5 Lưu niên");
+  await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c1"]').click(); await cho(p, 300);
+  await p.locator(".bt-le .bt-chip-c").first().click(); await cho(p, 300);
+  ok((await tt(p)).sang.length > 0, "hồ sơ mới: bấm chip ở Xem căn cứ làm sáng ô trên bàn Tứ Trụ");
+  ok(p._loi.length === 0, "hồ sơ mới: không lỗi console", p._loi.join(" | "));
   await ctx.close();
 }
 
@@ -154,6 +195,42 @@ console.log("\n== Điện thoại 390");
   const xepChong = await p.evaluate(() => getComputedStyle(document.querySelector(".bt-dv tr")).display === "block");
   ok(xepChong, "bảng đại vận thu thành dạng xếp chồng");
   ok(p._loi.length === 0, "không lỗi console", p._loi.join(" | "));
+  await ctx.close();
+}
+
+console.log("== Chuyển Bài sâu / Bài nền trên mẫu 12/08/1994");
+{
+  const { ctx, p } = await moTrang(b, 1440, "am");
+  await vao(p);
+  await p.waitForSelector('.bt-nguon [data-nguon="nen"]', { timeout: 15000 });
+  await p.locator('.bt-nguon [data-nguon="nen"]').click(); await cho(p, 400);
+  ok(await p.locator(".bt-nen-ghi").count() === 1, "bấm Bài nền: hiện ghi chú bài nền");
+  ok(await p.locator(".bt-luc-n").count() === 1, "bấm Bài nền: ẩn vòng ngoài Dụng/Hỉ/Kỵ");
+  await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c1"]').click(); await cho(p, 300);
+  await p.locator(".bt-le .bt-chip-c").first().click(); await cho(p, 300);
+  ok((await tt(p)).sang.length > 0, "Bài nền tab căn cứ: bấm chip làm sáng chữ trên bàn");
+  await p.locator('.bt-nguon [data-nguon="sau"]').click(); await cho(p, 400);
+  ok(await p.locator(".bt-nen-ghi").count() === 0 && await p.locator(".bt-luc-n").count() === 0, "bấm lại Bài sâu: phục hồi bình thường");
+  ok(p._loi.length === 0, "không lỗi trang khi chuyển nguồn");
+  await ctx.close();
+}
+
+console.log("== Hồ sơ giả mới lập: tự hiện Bài nền (0 .bt-chua)");
+{
+  const { ctx, p } = await moTrang(b, 1440, "sang");
+  await vao(p, "/ho-so/kiemnenbattu/bat-tu#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026");
+  await p.waitForSelector(".bt-luan .tabs", { timeout: 25000 });
+  ok(await p.locator(".bt-chua").count() === 0, "không còn phần tử .bt-chua");
+  ok(await p.locator(".bt-luan .tabs [role='tab']").count() === 11, "đủ 11 tab luận giải");
+  await p.locator('[data-chuong="c7"]').click(); await cho(p, 300);
+  const c7Text = await p.locator("#bt-panel").innerText();
+  ok(c7Text.includes("Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ."), "Chương 7 có nguyên văn khuyến cáo");
+  await p.locator('[data-chuong="van"]').click(); await cho(p, 300);
+  ok(await p.locator(".bt-dv tbody tr").count() === 10 && await p.locator(".bt-nam").count() >= 5, "tab Vận trình có đủ 10 Đại vận và >= 5 Lưu niên");
+  await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c1"]').click(); await cho(p, 300);
+  await p.locator(".bt-le .bt-chip-c").first().click(); await cho(p, 300);
+  ok((await tt(p)).sang.length > 0, "hồ sơ mới: bấm chip ở Xem căn cứ làm sáng ô trên bàn Tứ Trụ");
+  ok(p._loi.length === 0, "hồ sơ mới: không lỗi console", p._loi.join(" | "));
   await ctx.close();
 }
 

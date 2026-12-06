@@ -8,6 +8,9 @@
 import { Fragment, useEffect, useLayoutEffect, useRef } from "react";
 import { BR, GRID, HOA_CLS, TANG, TANG_NGAN, hanh, mod, type Cung, type Hoa, type HoaVan, type LaSo as TLaSo, type Sao, type Van } from "@/lib/tuvi/core";
 import { chiHan, danhDauO, veDuong, veLai } from "@/lib/tuvi/hinh";
+import { coNghiaSao, type ThongTinSaoMo } from "./PopoverSao";
+
+const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:767px)").matches;
 
 const HANH_SLUG: Record<string, string> = {
   Mộc: "moc",
@@ -38,7 +41,14 @@ function Badges({ s, vh }: { s: Sao; vh: HoaVan[] }) {
 
 function SaoO({ s, cls, vh }: { s: Sao; cls: string; vh: HoaVan[] }) {
   return (
-    <span className={`s ${cls}`} data-sao={s.name} data-h={hs(s.name)}>
+    <span
+      className={`s ${cls}`}
+      data-sao={s.name}
+      data-h={hs(s.name)}
+      data-br={s.br || undefined}
+      data-hoa={s.hoa || undefined}
+      data-co-nghia={coNghiaSao(s.name) ? "1" : undefined}
+    >
       {s.name}{s.br ? <i title={s.br}>{BR[s.br] || ""}</i> : null}<Badges s={s} vh={vh} />
     </span>
   );
@@ -50,14 +60,18 @@ export function Cell({
   van,
   la,
   sel,
+  saoDangMo,
   onSelect,
+  onChonSao,
 }: {
   m: TLaSo;
   p: Cung;
   van: Van | null;
   la?: boolean;
   sel?: number | null;
+  saoDangMo?: string | null;
   onSelect?: (i: number | null) => void;
+  onChonSao?: (info: ThongTinSaoMo | null) => void;
 }) {
   const vh = (van?.hoa || []).filter((h) => h.i === p.i);
   const tags = van && van.tang !== "goc" ? (["dai", "nien", "nguyet"] as const).filter((k) => van.ten[k]) : [];
@@ -95,7 +109,14 @@ export function Cell({
         {p.major.length ? (
           p.major.map((s) => (
             <span className="maj" key={s.name}>
-              <span className="maj-n" data-sao={s.name} data-h={hs(s.name)} data-br={s.br || ""}>{s.name}</span>
+              <span
+                className="maj-n"
+                data-sao={s.name}
+                data-h={hs(s.name)}
+                data-br={s.br || ""}
+                data-hoa={s.hoa || undefined}
+                data-co-nghia={coNghiaSao(s.name) ? "1" : undefined}
+              >{s.name}</span>
               {s.br ? <span className="br" data-br={s.br} title={s.br}>{BR[s.br] || s.br}</span> : null}
               <Badges s={s} vh={vh} />
             </span>
@@ -118,7 +139,16 @@ export function Cell({
 
       {luu.length ? (
         <span className="tvls-luu">
-          {luu.map((s) => <span key={"l" + s.name} className="s luu" data-sao={s.name}>{s.name}</span>)}
+          {luu.map((s) => (
+            <span
+              key={"l" + s.name}
+              className="s luu"
+              data-sao={s.name}
+              data-co-nghia={coNghiaSao(s.name) ? "1" : undefined}
+            >
+              {s.name}
+            </span>
+          ))}
         </span>
       ) : null}
 
@@ -161,7 +191,37 @@ export function Cell({
       aria-pressed={active}
       aria-label={nhan}
       style={{ gridRow: GRID[p.i][0], gridColumn: GRID[p.i][1] }}
-      onClick={() => onSelect?.(active ? null : p.i)}
+      onClick={(e) => {
+        const saoEl = !laMobile() ? (e.target as HTMLElement).closest<HTMLElement>('[data-co-nghia="1"]') : null;
+        const tenSao = saoEl?.dataset.sao || null;
+        if (!active) {
+          onSelect?.(p.i);
+          if (saoEl && tenSao && onChonSao) {
+            const r = saoEl.getBoundingClientRect();
+            onChonSao({
+              ten: tenSao,
+              br: saoEl.dataset.br || undefined,
+              hoa: (saoEl.dataset.hoa as Hoa) || undefined,
+              cung: p.name,
+              rect: { top: r.top, left: r.left, bottom: r.bottom, right: r.right },
+            });
+          } else {
+            onChonSao?.(null);
+          }
+        } else if (saoEl && tenSao && tenSao !== saoDangMo && onChonSao) {
+          const r = saoEl.getBoundingClientRect();
+          onChonSao({
+            ten: tenSao,
+            br: saoEl.dataset.br || undefined,
+            hoa: (saoEl.dataset.hoa as Hoa) || undefined,
+            cung: p.name,
+            rect: { top: r.top, left: r.left, bottom: r.bottom, right: r.right },
+          });
+        } else {
+          onChonSao?.(null);
+          onSelect?.(null);
+        }
+      }}
     >
       {content}
     </button>
@@ -240,9 +300,20 @@ export function Center({ m, onReset }: { m: TLaSo; onReset?: () => void }) {
   );
 }
 
-type Props = { m: TLaSo; van: Van; sel: number | null; an?: string; onSelect?: (i: number | null) => void; id?: string; frId?: string; dungId?: string };
+type Props = {
+  m: TLaSo;
+  van: Van;
+  sel: number | null;
+  an?: string;
+  saoDangMo?: string | null;
+  onSelect?: (i: number | null) => void;
+  onChonSao?: (info: ThongTinSaoMo | null) => void;
+  id?: string;
+  frId?: string;
+  dungId?: string;
+};
 
-export default function LaSo({ m, van, sel, an = "", onSelect, id, frId, dungId = "" }: Props) {
+export default function LaSo({ m, van, sel, an = "", saoDangMo, onSelect, onChonSao, id, frId, dungId = "" }: Props) {
   const fr = useRef<HTMLDivElement>(null), ch = useRef<HTMLDivElement>(null);
   const selRef = useRef(sel);
   useEffect(() => { selRef.current = sel; });
@@ -284,7 +355,7 @@ export default function LaSo({ m, van, sel, an = "", onSelect, id, frId, dungId 
       <div className="frame" id={frId} ref={fr}>
         <div className="chart" id={id} ref={ch} data-mode="du" data-an={an}>
           <div className="grid" key={dungId}>
-            {m.palaces.map((p) => <Cell key={p.i} m={m} p={p} van={van} sel={sel} onSelect={onSelect} />)}
+            {m.palaces.map((p) => <Cell key={p.i} m={m} p={p} van={van} sel={sel} saoDangMo={saoDangMo} onSelect={onSelect} onChonSao={onChonSao} />)}
             <Center m={m} onReset={() => onSelect?.(null)} />
           </div>
         </div>

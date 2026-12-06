@@ -18,7 +18,7 @@
 
 ## 2. Cách đọc lá số
 
-- Gia đình gốc đọc ở vùng trụ năm và trụ tháng, xét cùng trụ ngày, trụ giờ và hỉ dụng; không chỉ nhìn cung hoặc tên sao. Theo Manh Phái, gắn sao với cung và chức năng của đúng lá số.
+- Gia đình bên cha mẹ đọc ở trụ năm và trụ tháng, xét cùng trụ ngày, trụ giờ và hỉ dụng; không chỉ nhìn cung hoặc tên sao. Theo Manh Phái, gắn sao với cung và chức năng của đúng lá số.
 - Tách bốn điều: gia đình có nguồn lực gì; thế hệ cha mẹ giữ được gì; đương số thực nhận được gì; nguồn lực đó đến bằng đường nào. Nguồn lực có sẵn chưa có nghĩa là người con dùng được.
 - Quan Sát mạnh ở vùng năm tháng chưa đủ để nói gia đình đặt khuôn phép; áp lực có thể thuộc trường học hoặc tổ chức. Cần cầu nối riêng mới gán cho gia đình.
 - Chưa đủ căn cứ để phân cha hay mẹ, người sinh hay người nuôi thì dừng ở mức quan hệ với gia đình nói chung. Xa cách không có nghĩa là biến cố.

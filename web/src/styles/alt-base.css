@@ -281,6 +281,13 @@ p.pb{margin:4px 0 0}
 .ai-zero svg{width:46px;height:46px;color:var(--gold-ink)}
 .ai-zero h3{margin:0;font-family:var(--f-disp);font-size:21px;font-weight:400;color:var(--ink)}
 .ai-zero p{margin:0;max-width:44ch;font-size:14px}
+.ai-copy-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:44px;min-width:44px;padding:8px 18px;border:1px solid var(--gold);border-radius:99px;
+  background:var(--soft);color:var(--ink);font-size:13.5px;font-weight:600;
+  transition:border-color .18s var(--ease-ui),background-color .18s var(--ease-ui);
+}
+.ai-copy-btn:hover{border-color:var(--son);background:var(--gold-s)}
 .ai-goi{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:8px}
 .ai-goi button{min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;background:var(--bg);font-size:13.5px;color:var(--ink)}
 .ai-goi button:hover{border-color:var(--gold);background:var(--soft)}

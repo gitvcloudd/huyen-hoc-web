@@ -32,6 +32,7 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
   const nac = nacThan(thanBai || may.cach_may?.than || "");
   const tomTat = C.tomTatLuc(HANH.map((h) => `${h} ${phanTram(luc[h] || 0)}`).join(", "), nhatChu, hNC) + (nen ? C.tomTatNen(nen.dung.join(", "), nen.hi.join(", "), nen.ky.join(", ")) : "");
   const cachMay = may.cach_may?.cach;
+  const cachSach = nen?.cach && !/^[A-ZĐ]{2,4}-\d+[a-z]?$/i.test(nen.cach.trim()) ? nen.cach : undefined;
   return (
     <section className="bt-nh" aria-label={C.nguHanh}>
       <div className="bt-nh-vong">
@@ -61,7 +62,7 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
         <div className="bt-luc" aria-hidden="true">
           {HANH.map((h) => <i key={h} data-h={MA_HANH[h]} style={{ flexGrow: luc[h] || 0 }} title={`${h} ${phanTram(luc[h] || 0)}`} />)}
         </div>
-        <p className="bt-luc-n">{C.mayDo}{nen ? "" : C.chuaDanhDau}</p>
+        {!nen ? <p className="bt-luc-n">{C.chuaDanhDau}</p> : null}
         {nen ? <p className="bt-vo-cg"><span><i className="d" aria-hidden="true" />{C.vongDoi}</span><span><i className="hi" aria-hidden="true" />{C.vongDon}</span><span><i className="k" aria-hidden="true" />{C.vongDut}</span></p> : null}
       </div>
       <div className="bt-nh-ben">
@@ -86,7 +87,7 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
           <p className="bt-vn-n">{thanBai ? C.theoPhieu : C.theoMay}</p>
         </div>
         <div className="bt-nen-c">
-          {nen?.cach || cachMay ? <span className="bt-c"><small>{C.cach}</small><b>{cachMay || nen?.cach}</b>{nen?.cach && nen.cach !== cachMay ? <em>{nen.cach}</em> : null}</span> : null}
+          {cachSach || cachMay ? <span className="bt-c"><small>{C.cach}</small><b>{cachMay || cachSach}</b>{cachSach && cachSach !== cachMay ? <em>{cachSach}</em> : null}</span> : null}
           {nen ? ([[C.dung, nen.dung], [C.hi, nen.hi], [C.ky, nen.ky]] as const).map(([t, ds]) => ds.length ? (
             <span key={t} className="bt-c"><small>{t}</small>{ds.map((h) => <b key={h} data-h={MA_HANH[h]} className="bt-c-h">{h}</b>)}</span>
           ) : null) : null}

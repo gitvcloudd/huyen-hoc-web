@@ -1,0 +1,2413 @@
+# 120 đoạn lõi Nhật chủ × Nguyệt lệnh (WP8.1 — 10 Can × 12 Chi)
+# Dùng riêng cho bài nền Bát Tự v1 (chỉ khắc họa khí chất theo mùa sinh).
+
+muc_loi:
+  # ==================== GIÁP MỘC (DH-001..DH-012) ====================
+  - id: "BT.LOI.GIAP.TY"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Tý (DH-011)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có vẻ ngoài điềm tĩnh, sống sâu sắc và giữ nhiều dự định dài hơi từ sớm. Bạn suy nghĩ chín chắn và ít khi hành động bộc phát theo đám đông. Tuy nhiên, sự thận trọng quá mức đôi lúc khiến bạn chậm bước trước những cơ hội cần quyết nhanh. Khi có người đồng hành cởi mở góp ý, bạn mới mạnh dạn bộc lộ hết năng lực của mình."
+
+  - id: "BT.LOI.GIAP.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Sửu (DH-012)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có sức chịu đựng bền bỉ, sẵn sàng gánh việc khó mà ít khi than phiền với người xung quanh. Làm gì bạn cũng đi từng bước chắc chắn, giữ chữ tín và chuộng việc thật hơn lời hứa suông. Điểm dễ vướng là bạn hay giữ kín chuyện cũ trong lòng, khiến bản thân nặng nề mỗi khi bước sang chặng mới. Chủ động san sẻ bớt nỗi lo với người mình tin giúp lòng bạn nhẹ nhõm hơn."
+
+  - id: "BT.LOI.GIAP.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Dần (DH-001)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sống ngay thẳng, giàu nhiệt huyết khởi xướng việc mới và sẵn sàng đứng mũi chịu sào cho tập thể. Tính bạn trọng lẽ công bằng, có sao nói vậy chứ không quen vòng vo lấy lòng. Dù vậy, cái tôi lớn và sự nóng vội ở chặng đầu dễ khiến bạn va chạm với người làm việc từ tốn. Chịu khó nghe thêm ý kiến trái chiều sẽ giúp bạn phối hợp êm hơn và đỡ va chạm."
+
+  - id: "BT.LOI.GIAP.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Mão (DH-002)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn rất tự chủ trong công việc và không dễ chịu khuất phục trước hoàn cảnh khó khăn. Một khi đã chốt mục tiêu, bạn dồn hết tâm trí làm tới cùng chứ ít khi chấp nhận kết quả nửa vời. Tính cứng cỏi, thẳng thắn ấy đôi lúc thành bảo thủ khi bạn ngại sửa kế hoạch dù người khác góp ý rất hợp lý. Biết lùi lại nhìn tổng thể sẽ giúp công sức bạn bỏ ra mang lại kết quả trọn vẹn hơn."
+
+  - id: "BT.LOI.GIAP.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Thìn (DH-003)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giữ được sự dung hòa giữa lý tưởng lớn và cách tính toán thực tế cho từng bước đi. Làm việc gì bạn cũng muốn tự chủ dẫn dắt, đồng thời biết thu vén từng khoản nhỏ cho kế hoạch dài hạn. Điểm cần để ý là lúc việc dồn nhiều, bạn hay ôm đồm quá sức rồi mệt mỏi kéo dài. Chia rõ giờ làm và giờ nghỉ giúp bạn đi đường dài mà không bị kiệt sức."
+
+  - id: "BT.LOI.GIAP.TI"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Tỵ (DH-004)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn hoạt bát trong giao tiếp, nhiều ý tưởng mới và luôn hăng hái bắt tay ngay khi thấy hướng đi hay. Thích kết nối mọi người, bạn thường tìm ra cách giải quyết vấn đề khá sáng tạo. Cũng vì dồn hết sức quá nhanh ở chặng đầu, bạn dễ hụt hơi khi việc kéo dài về sau. Biết chọn việc trọng tâm và nghỉ ngơi đúng lúc sẽ giữ sức bền cho bạn."
+
+  - id: "BT.LOI.GIAP.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Ngọ (DH-005)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn thẳng tính, nghĩ gì nói nấy và luôn làm việc quyết liệt khi đã nhận lời. Ở trong tập thể, bạn dễ thu hút sự chú ý nhờ phong thái hào sảng và phản ứng nhanh nhạy. Mặt trái là lúc nóng giận, bạn dễ nói năng hơi gắt làm người thân cận tổn thương. Đợi nguôi giận rồi mới bàn chuyện hệ trọng giúp bạn giữ được nhiều mối quan hệ quý."
+
+  - id: "BT.LOI.GIAP.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Mùi (DH-006)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có bản lĩnh tự xoay xở trong hoàn cảnh thiếu người hỗ trợ và ít khi dựa dẫm vào ai. Làm việc gì bạn cũng coi trọng hiệu quả thật, tính kỹ công sức bỏ ra sao cho xứng đáng với kết quả. Đôi lúc sự thực dụng quá mức khiến bạn trở nên khô khan trong những cuộc trò chuyện thân mật. Dành thời gian thư giãn cùng bạn bè giúp bạn thoải mái và dịu tính hơn."
+
+  - id: "BT.LOI.GIAP.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Thân (DH-007)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sớm hình thành nếp sống kỷ luật, biết nhìn nhận công việc tỉnh táo và ít khi mơ mộng viển vông. Gặp việc khó áp lực cao bạn cũng không ngại; càng vào khuôn khổ chặt, kết quả làm ra càng gọn gàng. Tuy vậy, sức ép từ đòi hỏi bên ngoài đôi lúc khiến bạn căng thẳng và hay tự nghi ngờ mình vô cớ. Tự ghi nhận từng bước tiến nhỏ sẽ giữ vững sự tự tin của bạn."
+
+  - id: "BT.LOI.GIAP.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Dậu (DH-008)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sống rất nguyên tắc, làm việc gì cũng có chừng mực và tôn trọng quy chuẩn chung của tập thể. Dù trong lòng cân nhắc rất kỹ chuyện hơn thiệt, vẻ ngoài bạn vẫn giữ được nét lịch thiệp, chín chắn. Nhược điểm dễ gặp là hay tự gò mình quá chặt khiến bạn bỏ qua nhiều cơ hội bứt phá cần sự táo bạo. Cởi mở hơn với cách làm mới giúp công việc của bạn có thêm chuyển biến tốt."
+
+  - id: "BT.LOI.GIAP.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Tuất (DH-009)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn điềm đạm, suy nghĩ chín chắn và đã hứa điều gì là giữ đúng lời. Trước khi góp sức hay bỏ vốn vào việc lớn, bạn luôn cân nhắc rất kỹ mọi rủi ro tiền bạc. Thế nhưng, sự cảnh giác cao quá dễ tạo khoảng cách khiến người mới quen ngại tiếp xúc gần. Chủ động trao đổi thẳng thắn giúp mọi người hiểu đúng thiện chí của bạn."
+
+  - id: "BT.LOI.GIAP.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Giáp"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Giáp Mộc tháng Hợi (DH-010)"
+      - "Trích Thiên Tủy - Thiên Can Giáp Mộc"
+    chip_mau: ["Giáp ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giàu lòng trắc ẩn, ham học hỏi và thường có tầm nhìn rộng khi đánh giá một vấn đề mới. Khi bắt việc, bạn thường nhìn bao quát tổng thể trước rồi mới đi vào từng chi tiết cụ thể. Cẩn thận kẻo thói quen suy nghĩ quá nhiều vào ban đêm làm bạn thiếu ngủ, hôm sau mất tỉnh táo khi làm việc. Biến ý tưởng thành hành động từng bước ngay từ sớm sẽ mang lại hiệu quả rõ rệt."
+
+  # ==================== ẤT MỘC (DH-013..DH-024) ====================
+  - id: "BT.LOI.AT.TY"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Tý (DH-023)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có khả năng quan sát âm thầm rất tinh tế và thường giữ mọi suy tư cho riêng mình. Bề ngoài bạn dịu dàng trong ứng xử, nhưng bên trong lại bền bỉ và khó bị lời bàn tán làm lung lay lập trường. Tuy nhiên, lúc gặp biến cố, bạn dễ ngại va chạm và thu mình lại hơi lâu so với mức cần thiết. Ở cạnh những người sống ấm áp, cởi mở giúp bạn nhanh mở lòng và thoải mái hơn."
+
+  - id: "BT.LOI.AT.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Sửu (DH-024)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn quen tự lực chắt chiu từng chút kinh nghiệm thực tế để gây dựng chỗ đứng vững vàng theo thời gian. Làm việc gì bạn cũng chăm chút chi tiết nhỏ và kiên nhẫn chờ đúng lúc mới chốt quyết định. Khi bế tắc kéo dài, thói quen lo xa lại càng làm bạn mệt mỏi vì nghĩ tới đủ thứ rủi ro chưa tới. Tập gác lại những chuyện chưa xảy ra giúp lòng bạn nhẹ nhõm hơn."
+
+  - id: "BT.LOI.AT.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Dần (DH-013)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn vừa giữ được nét mềm mỏng dễ hòa nhập, vừa có ý chí vươn lên rất rõ ràng trong công việc. Giữa nhiều phía khác nhau, bạn khéo thu xếp quan hệ và hay tìm ra hướng gỡ nhẹ nhàng cho tình huống căng thẳng. Đôi khi quá dựa vào người nâng đỡ quanh mình làm bạn chần chừ lúc cần tự đứng ra quyết định. Rèn thói quen chủ động gánh trách nhiệm cá nhân giúp bạn tiến xa hơn nữa."
+
+  - id: "BT.LOI.AT.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Mão (DH-014)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giàu sức sống, nhanh nhạy trước cái đẹp và có khả năng xoay xở linh hoạt qua nhiều tình huống. Bề ngoài trông bạn nhã nhặn dễ mến, nhưng bên trong lại rất bền gan và khó ai ép được bạn làm điều trái ý. Điểm cần tiết chế là thói quen ôm nhiều sở thích cùng lúc khiến bạn dễ phân tâm. Chọn lọc bớt đầu việc giúp kết quả làm ra rõ nét và chất lượng hơn hẳn."
+
+  - id: "BT.LOI.AT.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Thìn (DH-015)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn dung hòa khéo léo giữa sự mềm mỏng trong giao tiếp với cách tính toán thực tế cho lợi ích lâu dài. Chỉ cần quan sát một chút là bạn nhận ra nhu cầu của người đối diện để đáp ứng vừa vặn mà vẫn chủ động. Khi công việc chồng chéo, bạn đôi lúc chiều ý người quen quá mức khiến lịch trình riêng bị đảo lộn. Tập nói rõ giới hạn của mình đúng lúc sẽ bảo vệ được sức khỏe lẫn thời gian của bạn."
+
+  - id: "BT.LOI.AT.TI"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Tỵ (DH-016)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn ăn nói có duyên, giàu ý tưởng sáng tạo và dễ truyền cảm hứng nhẹ nhàng cho những người làm việc cùng. Môi trường hợp với bạn là nơi cần gu thẩm mỹ, sự tinh tế hoặc khả năng viết lách mạch lạc. Thế nhưng khi làm việc dồn dập mà thiếu nghỉ ngơi, bạn rất mau mệt và hay lo âu. Giữ giờ giấc ngủ nghỉ đều đặn giúp đầu óc bạn luôn minh mẫn."
+
+  - id: "BT.LOI.AT.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Ngọ (DH-017)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn vừa dịu dàng vừa nhanh nhạy, giàu nhiệt tình nhưng dễ sốt ruột khi phải chờ đợi lâu. Trong công việc bạn hay nảy ra nhiều sáng kiến bất ngờ và thích tự mình thử nghiệm cái mới thay vì đi theo lối mòn. Nhịp làm việc gấp gáp quá mức đôi lúc làm bạn đuối sức và dễ cáu gắt vì chuyện nhỏ nhặt. Học cách tạm nghỉ giữa buổi giúp bạn giữ đầu óc tỉnh táo dài lâu."
+
+  - id: "BT.LOI.AT.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Mùi (DH-018)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sống cẩn trọng, thích tích góp kinh nghiệm thực tế và luôn chăm chút giữ gìn những thành quả mình có. Với người thân, bạn rất chu đáo, âm thầm thu vén từng việc nhà gọn gàng để mọi người yên tâm. Dù vậy, lúc gặp thiếu thốn hay thay đổi bất ngờ, nỗi lo âm ỉ trong lòng dễ làm bạn chùng bước. Chia sẻ thẳng những vướng mắc với người đáng tin giúp lòng bạn nhẹ đi nhiều."
+
+  - id: "BT.LOI.AT.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Thân (DH-019)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn vừa giữ được nét mềm mỏng khi ứng xử, vừa có nếp làm việc kỷ luật, gọn gàng và đáng tin cậy. Vào môi trường mới bạn nắm bắt quy tắc rất nhanh, khéo xoay xở mà vẫn giữ đúng mục tiêu ban đầu. Tuy nhiên, gặp người quá cứng nhắc hay đòi hỏi khắt khe, bạn dễ thấy bị chèn ép rồi âm thầm nản chí. Rèn bản lĩnh trao đổi thẳng điều mình cần giúp vị thế của bạn vững hơn."
+
+  - id: "BT.LOI.AT.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Dậu (DH-020)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn làm việc chỉn chu, có mắt thẩm mỹ tinh tường và luôn giữ kẽ trong lời ăn tiếng nói. Chỉ cần thấy thái độ người khác hơi khác đi là bạn nhận ra ngay, nhờ vậy luôn ứng xử vừa phải. Đôi lúc nỗi sợ làm sai hoặc sợ mất lòng khiến bạn tự kìm nén suy nghĩ thật quá lâu. Dám nói rõ quan điểm từ sớm giúp công việc đỡ vòng vo hơn nhiều."
+
+  - id: "BT.LOI.AT.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Tuất (DH-021)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn điềm đạm, sâu sắc và có con mắt nhìn xa về chuyện giữ gìn tiền bạc an toàn. Trong công việc bạn chăm chỉ, giữ chữ tín và không thích kiểu phô trương hình thức bề ngoài. Điều dễ làm bạn mệt là thói quen tính quá nhiều phương án dự phòng, khiến buổi tối vẫn nặng đầu suy nghĩ. Gỡ gọn từng việc trước mắt giúp đầu óc bạn đỡ căng thẳng hơn."
+
+  - id: "BT.LOI.AT.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Ất"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Ất Mộc tháng Hợi (DH-022)"
+      - "Trích Thiên Tủy - Thiên Can Ất Mộc"
+    chip_mau: ["Ất ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giàu lòng cảm thông, có trí tưởng tượng phong phú và sức học hỏi rất bền bỉ. Vào hoàn cảnh nào bạn cũng dễ thích nghi và hay được người lớn tuổi quý mến, giúp đỡ. Cẩn thận kẻo thói quen quyết định thiên về cảm xúc làm bạn chần chừ trước những ngã rẽ quan trọng. Gắn mỗi kế hoạch với hạn chót rõ ràng giúp bạn biến ý hay thành kết quả thật."
+
+  # ==================== BÍNH HỎA (DH-025..DH-036) ====================
+  - id: "BT.LOI.BINH.TY"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Tý (DH-035)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giữ được sự nhiệt tình cởi mở nhưng luôn biết tự kiềm chế, làm việc theo khuôn phép và trọng chuẩn mực chung. Với tập thể, bạn có trách nhiệm cao và sẵn sàng nhận áp lực để giữ nề nếp. Tuy nhiên, tự gò mình vào quá nhiều khuôn phép đôi lúc khiến bạn căng thẳng, mất đi nét hồn nhiên vốn có. Dành thời gian vận động ngoài trời giúp bạn lấy lại hứng khởi."
+
+  - id: "BT.LOI.BINH.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Sửu (DH-036)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn nhiệt thành theo kiểu thực tế: làm việc cần mẫn và đặt nặng hiệu quả bền vững. Ít khi khoe khoang thành tích, bạn lặng lẽ hoàn thành tốt phần việc được giao với tinh thần trách nhiệm cao. Đôi khi sự mệt mỏi kéo dài lúc thiếu người sẻ chia dễ làm bạn thu mình lại và hơi bi quan. Tìm những người bạn lạc quan để trao đổi sẽ giúp tinh thần bạn nhẹ nhõm trở lại."
+
+  - id: "BT.LOI.BINH.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Dần (DH-025)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn hào phóng, chân thành và dễ tạo thiện cảm ấm áp ngay từ lần gặp đầu tiên. Sống có lý tưởng rõ ràng, bạn thích truyền động lực cho mọi người và sẵn lòng chia sẻ kinh nghiệm mình có. Điểm cần giữ chừng mực là lòng nhiệt tình thái quá dễ khiến bạn hứa nhanh rồi phải tự gánh phần việc khó. Cân nhắc kỹ sức mình trước khi nhận thêm việc giúp bạn đỡ quá tải."
+
+  - id: "BT.LOI.BINH.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Mão (DH-026)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sống cởi mở, chan hòa và luôn tinh tế để ý tới cảm nhận của những người xung quanh. Thích học hỏi cái mới, bạn kết nối mọi người bằng sự chân thật chứ không tính toán hơn thua. Đôi lúc sự cả nể và muốn ai cũng vui khiến bạn khó chốt dứt khoát khi hai bên bất đồng lợi ích. Tập nói thẳng vào trọng tâm vấn đề sẽ tăng sức nặng cho lời nói của bạn."
+
+  - id: "BT.LOI.BINH.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Thìn (DH-027)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn không ồn ào bề ngoài mà giữ nét điềm đạm, sâu sắc và rất giỏi lo liệu chuyện hậu cần phía sau. Nhờ biết lắng nghe và ít tranh giành hào quang, bạn vẫn giữ được uy tín tự nhiên trong công việc chung. Nhược điểm nhỏ là tâm trạng đôi lúc chùng xuống hơi nhanh khi mọi việc đi chậm hơn kỳ vọng. Giữ thói quen vận động đều đặn giúp đầu óc bạn luôn thoải mái, nhẹ nhàng."
+
+  - id: "BT.LOI.BINH.TI"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Tỵ (DH-028)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn tràn đầy nhiệt huyết, tự tin xông pha và xử lý công việc với tốc độ rất đáng nể. Tính bạn bộc trực, không để bụng nên làm việc rất sòng phẳng, ghét sự mập mờ hay nói xấu sau lưng. Mặt dễ vướng là khi bị cản trở, cơn nóng nảy bộc phát dễ khiến lời nói mất đi nét khéo léo cần thiết. Dừng lại vài giây trước khi phản bác giữ cho uy tín của bạn bền vững hơn."
+
+  - id: "BT.LOI.BINH.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Ngọ (DH-029)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có khí chất mạnh mẽ, dám nghĩ lớn làm lớn và tinh thần dẫn dắt quyết đoán. Bạn không ngại va chạm trực diện, càng đứng trước thử thách rõ ràng càng bộc lộ bản lĩnh vững vàng. Tuy vậy, sự vội vã và cái tôi cao dễ khiến bạn bỏ sót chi tiết quan trọng hoặc nóng nảy, cáu gắt. Chia đều quãng nghỉ trong ngày giúp sự nhiệt tình của bạn bền lâu."
+
+  - id: "BT.LOI.BINH.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Mùi (DH-030)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn vừa nhiệt tình trong giao tiếp vừa giữ được đầu óc thực tế để tạo ra kết quả cụ thể. Ngoài sự nhiệt tình chăm lo cho mọi người, bạn còn biết biến ý tưởng bay bổng thành việc làm ăn có thu nhập rõ ràng. Khi áp lực kéo dài, sự bực bội nén trong lòng dễ làm bạn bứt rứt, khó ngủ nếu không giải tỏa kịp. Giữ nếp sinh hoạt điều độ giúp bạn duy trì được sức bền lâu dài."
+
+  - id: "BT.LOI.BINH.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Thân (DH-031)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn nhìn nhận công việc thực tế, nhạy bén trước cơ hội tài chính và ít khi sa đà vào chuyện mơ mộng. Làm việc gì bạn cũng nhắm đúng trọng tâm, tính rõ hiệu quả thu về và sẵn sàng đổi cách làm cho hợp tình thế. Dù vậy, lúc chạy theo quá nhiều việc ngắn hạn, bạn dễ mệt đầu vì lo nghĩ chuyện tiền bạc liên miên. Giữ một khoảng nghỉ cuối tuần giúp bạn nhìn lại hướng đi sáng suốt hơn."
+
+  - id: "BT.LOI.BINH.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Dậu (DH-032)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn hòa nhã, biết điều, khéo léo trong giao tiếp và rất trọng chữ tín với đối tác. Nhờ sự mềm dẻo đúng mực nhưng vẫn giữ được nhiệt tình, bạn dễ tìm thấy tiếng nói chung với mọi người. Đôi lúc sự cả nể hoặc quá chú trọng thể diện khiến bạn ngại từ chối những yêu cầu vượt quá quỹ thời gian. Đặt giới hạn công việc rõ ràng giúp bạn giữ vững phong độ lẫn sức khỏe."
+
+  - id: "BT.LOI.BINH.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Tuất (DH-033)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có chiều sâu suy nghĩ, phong thái điềm đạm đáng tin cậy và óc thực tế rất vững chắc. Ít nói lời khoác lác, bạn thường âm thầm chuẩn bị kỹ mọi phương án rồi mới bắt tay vào làm. Tuy nhiên, việc giữ nhiều suy tư trong lòng quá lâu có lúc khiến bạn hơi khép kín và ít kiên nhẫn trước sự hời hợt. Cởi mở chia sẻ định hướng với cộng sự thân cận giúp bạn nhận được nhiều đồng thuận hơn."
+
+  - id: "BT.LOI.BINH.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Bính"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Bính Hỏa tháng Hợi (DH-034)"
+      - "Trích Thiên Tủy - Thiên Can Bính Hỏa"
+    chip_mau: ["Bính ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có tác phong nghiêm túc, tôn trọng kỷ luật chung và biết giữ mình trước những cám dỗ nhất thời. Bên trong bạn vẫn ấm áp, rộng lượng nhưng vẻ ngoài lại điềm tĩnh, kín đáo và chừng mực. Có những giai đoạn áp lực công việc dồn nhiều khiến bạn thấy đơn độc và dễ suy nghĩ nặng nề. Gắn bó với một nhóm bạn cùng chí hướng sẽ tiếp thêm động lực cho bạn."
+
+  # ==================== ĐINH HỎA (DH-037..DH-048) ====================
+  - id: "BT.LOI.DINH.TY"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Tý (DH-047)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sâu sắc, tỉnh táo và có khả năng lặng lẽ tập trung rất cao khi đối mặt với việc khó. Không ưa chốn ồn ào, bạn thích ngồi nơi yên tĩnh để đào sâu tới tận gốc vấn đề. Dù vậy, áp lực bên ngoài lớn kết hợp với tâm lý hay lo âu dễ khiến bạn cảm thấy căng thẳng kéo dài. Giữ nếp sinh hoạt đều đặn và chỗ nghỉ ngơi ấm áp giúp tinh thần bạn luôn vững vàng."
+
+  - id: "BT.LOI.DINH.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Sửu (DH-048)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn rất nhẫn nại, chịu thương chịu khó và có trách nhiệm với từng chi tiết mình đảm nhận. Ít khi phô trương cảm xúc, bạn luôn chọn cách làm an toàn, thực tế để giữ gìn gia đình và thành quả của mình. Thỉnh thoảng nỗi băn khoăn kéo dài khiến bạn tự ôm quá nhiều việc vặt và chậm buông bỏ điều đã qua. San sẻ bớt việc cho người cộng sự đáng tin giúp bạn nhẹ đầu và có thêm hứng khởi."
+
+  - id: "BT.LOI.DINH.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Dần (DH-037)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giữ được sự nhiệt tình đều đặn, giàu chiều sâu suy tưởng và có lòng nhân ái với người xung quanh. Không chỉ học cái mới nhanh, bạn còn biết giải thích những chuyện phức tạp cho người khác dễ hiểu. Điểm cần để ý là đôi khi bạn quá tin vào ý tưởng đẹp trên giấy mà bỏ qua khâu kiểm tra điều kiện thực tế. Gắn thêm việc thử nghiệm ngoài đời giúp ý tưởng của bạn sớm thành kết quả thật."
+
+  - id: "BT.LOI.DINH.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Mão (DH-038)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Sinh vào giữa xuân ấm áp, tâm trí bạn nhạy bén, giàu cảm thụ tinh tế và biết cách lắng nghe tâm tư của người đối diện. Bạn khéo léo trong cách cư xử lễ nghĩa, có năng lực nghiên cứu hoặc làm việc đòi hỏi sự tỉ mỉ cao. Mặt dễ vướng là khi nhận quá nhiều lời khuyên cùng lúc, bạn hay do dự và ngại làm phật ý người khác. Tập giữ vững lựa chọn chính của mình giúp công việc chạy trôi chảy hơn."
+
+  - id: "BT.LOI.DINH.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Thìn (DH-039)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có phong thái điềm đạm, tính toán kỹ lưỡng và quan sát rất sâu sát. Thường ngày bạn giữ mình kín đáo, ít lên tiếng trước đám đông nhưng nắm rất chắc đầu mối công việc. Đôi lúc sự nhạy cảm trước thay đổi nhỏ dễ khiến bạn nghĩ ngợi lòng vòng, mất công suy đoán. Trao đổi thẳng điều còn khúc mắc giúp bạn tiết kiệm thời gian lẫn tâm trí."
+
+  - id: "BT.LOI.DINH.TI"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Tỵ (DH-040)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có tinh thần tự chủ cao, nói làm dứt khoát và tạo được sức thuyết phục lớn với người xung quanh. Thích cạnh tranh sòng phẳng, bạn càng ở trong môi trường năng động càng bộc lộ rõ sự sắc sảo. Điểm dễ vướng là lúc mất bình tĩnh, lời nói sắc bén của bạn có thể làm người nghe tổn thương sâu. Dừng lại một nhịp cho nguôi bớt trước khi trả lời giúp các mối quan hệ luôn êm đẹp."
+
+  - id: "BT.LOI.DINH.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Ngọ (DH-041)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Với cá tính sôi nổi, làm việc gì bạn cũng dồn trọn tâm huyết và không chịu đứng sau ai. Bạn nhanh trí, hào hiệp với bằng hữu và có sức ảnh hưởng rõ rệt khi dẫn dắt công việc chung. Tuy nhiên, làm việc quá căng kéo dài dễ khiến bạn mất ngủ hoặc nóng nảy mất bình tĩnh nếu không biết dừng đúng lúc. Giữ giờ nghỉ ngơi cố định hằng ngày giúp bạn giữ phong độ ổn định."
+
+  - id: "BT.LOI.DINH.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Mùi (DH-042)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn vừa giàu nhiệt huyết sáng tạo, vừa khéo chăm chút những việc thực tế. Với người thân, bạn rất chu đáo, để tâm cảm nhận của họ và kiên trì hoàn thành từng việc nhỏ. Mặt cần để ý là khi gặp biến động bất ngờ, sự bứt rứt trong lòng dễ khiến bạn quyết định nóng vội. Bình tĩnh xem xét đủ đầu đuôi sự việc giúp bạn chọn được hướng đi an toàn."
+
+  - id: "BT.LOI.DINH.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Thân (DH-043)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có óc phân tích rạch ròi, nhạy bén với các con số và thích những công việc kỹ thuật chuyên sâu. Trân trọng công sức bỏ ra, bạn làm việc ngăn nắp và luôn giữ thói quen tự rèn mình. Đôi lúc tự đòi hỏi quá cao ở bản thân khiến bạn thấy áp lực, cuối ngày cũng khó thư giãn. Cân bằng giữa giờ tập trung và giờ thả lỏng giúp bạn giữ sức sáng tạo bền bỉ hơn."
+
+  - id: "BT.LOI.DINH.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Dậu (DH-044)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn rất tinh ý trước từng chi tiết nhỏ, làm việc khéo tay và có gu thẩm mỹ tinh tế. Trong ứng xử bạn giữ nét lịch thiệp, coi trọng chất lượng thật hơn là làm nhiều để phô trương bề ngoài. Thế nhưng sự cầu toàn quá mức đôi lúc khiến bạn mất nhiều thời gian vào những tiểu tiết ít ai để ý. Phân biệt rõ việc cốt lõi và việc phụ giúp bạn hoàn thành kế hoạch nhanh gọn hơn."
+
+  - id: "BT.LOI.DINH.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Tuất (DH-045)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn không phô trương sự nhiệt tình ra ngoài mà giữ tác phong vững chãi, kín đáo và hết lòng lo cho gia đình. Khi xem xét vấn đề, bạn nhìn thấu đáo từ nhiều góc độ và âm thầm giữ vững cam kết dài lâu. Đôi khi nghĩ sâu quá dễ làm bạn trăn trở âm ỉ mà vẫn ngại mở lòng chia sẻ. Mở lời tâm sự với người bạn thân hiểu mình giúp lòng bạn nhẹ nhõm hơn nhiều."
+
+  - id: "BT.LOI.DINH.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Đinh"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Đinh Hỏa tháng Hợi (DH-046)"
+      - "Trích Thiên Tủy - Thiên Can Đinh Hỏa"
+    chip_mau: ["Đinh ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn hiền hòa, sâu lắng, luôn giữ thái độ khiêm nhường và tôn trọng nguyên tắc ứng xử. Nhờ tinh ý, bạn nhìn nhanh ra cách mọi việc diễn biến, dễ thích nghi và quan sát rất sâu. Lúc áp lực bên ngoài dồn nhiều, bạn dễ thấy đơn độc nếu thiếu người chia sẻ. Giữ một sở thích riêng cho mình giúp tinh thần bạn luôn phấn chấn."
+
+  # ==================== MẬU THỔ (DH-049..DH-060) ====================
+  - id: "BT.LOI.MAU.TY"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Tý (DH-059)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có phong thái điềm tĩnh, óc thực tế và khả năng xoay xở bài toán tiền bạc rất nhạy bén. Đã nhận lời là giữ chữ tín, bề ngoài bạn luôn vững chãi dù trong đầu đã tính sẵn nhiều phương án dự phòng. Mặt dễ mệt là thói quen lo xa quá mức đôi lúc làm bạn căng thẳng, thấy lòng chông chênh. Kết giao với những người thẳng thắn, ấm áp giúp bạn tự tin bộc lộ bản thân hơn."
+
+  - id: "BT.LOI.MAU.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Sửu (DH-060)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn rất bền bỉ, chịu đựng giỏi và kiên trì đi từng bước chắc chắn để hoàn thành mục tiêu. Sống có nguyên tắc và coi trọng gia đình, bạn hiếm khi bỏ cuộc giữa chừng trước việc khó. Tuy vậy, tính cẩn trọng quen nếp cũ đôi lúc làm bạn xoay trở chậm khi hoàn cảnh đổi nhanh. Chủ động học thêm cách làm mới giúp công sức bạn bỏ ra đạt hiệu quả cao hơn."
+
+  - id: "BT.LOI.MAU.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Dần (DH-049)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có chí tiến thủ rõ rệt, trọng danh dự và sẵn sàng nhận vai trò điều phối công việc chung. Trong công việc bạn giữ kỷ luật, không chấp nhận kiểu làm qua loa mà luôn đòi hỏi kết quả rõ ràng. Lúc chịu áp lực từ cấp trên hay hoàn cảnh, bạn hay nén căng thẳng trong lòng rồi đâm ra cứng nhắc, khó nhượng bộ. Trao đổi sớm những chỗ quá tải với người phụ trách giúp bạn giữ được thế cân bằng."
+
+  - id: "BT.LOI.MAU.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Mão (DH-050)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giàu tính tự giác, cư xử lịch sự và luôn tôn trọng quy củ chung của tập thể. Khi nhận việc, bạn có trách nhiệm cao, xử lý từng bước gọn gàng và giữ ranh giới rõ ràng. Đôi khi sức ép từ đòi hỏi xung quanh khiến bạn dễ mệt mỏi hoặc ngại đứng ra bảo vệ ý kiến riêng. Rèn sự dứt khoát từ những việc hằng ngày giúp bạn vững vàng hơn nhiều."
+
+  - id: "BT.LOI.MAU.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Thìn (DH-051)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có phong thái đĩnh đạc, bao dung và dễ trở thành chỗ dựa đáng tin cậy cho bạn bè. Bạn biết rõ sức mình, làm việc có tầm nhìn dài hạn và ít bị xao động bởi chuyện vặt. Nhược điểm dễ gặp là thói quen làm theo nhịp riêng đôi lúc khiến bạn xoay trở chậm trước thay đổi bất ngờ. Lắng nghe góp ý từ người trẻ giúp góc nhìn của bạn luôn tươi mới."
+
+  - id: "BT.LOI.MAU.TI"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Tỵ (DH-052)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có sự kiên định cao, lòng tự trọng lớn và tinh thần thẳng thắn bảo vệ điều mình tin là đúng. Ngoài đời bạn học nhanh kinh nghiệm từ người đi trước, làm việc quyết đoán và sẵn sàng gánh việc lớn khi cần. Tuy nhiên, quá tự tin đôi lúc làm bạn cứng nhắc, khó nghe lọt những lời góp ý trái tai. Giữ sự mềm mỏng trong trao đổi giúp công việc hợp tác trôi chảy hơn hẳn."
+
+  - id: "BT.LOI.MAU.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Ngọ (DH-053)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có bản lĩnh vững vàng, tâm tính ngay thẳng và sẵn lòng giúp đỡ những người yếu thế quanh mình. Mang nhiều hoài bão, một khi đã tin vào hướng đi nào là bạn theo đuổi tới kết quả cuối cùng. Cũng chính vì tính cách quyết liệt ấy nên bạn dễ bực bội lúc bị thúc ép hay phải chờ đợi người chậm chạp. Tập giữ sự điềm đạm khi trao đổi giúp bạn đỡ hao tâm tổn sức."
+
+  - id: "BT.LOI.MAU.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Mùi (DH-054)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có tính trầm ổn, kín đáo và thói quen cân nhắc kỹ lợi hại trước khi nhận lời với bất kỳ ai. Vì coi trọng sự ổn định lâu dài, bạn khéo giữ nề nếp gia đình và ít khi làm liều. Điểm dễ vướng là sự khép kín quá mức khiến người ngoài khó đoán được bạn đang nghĩ gì. Cởi mở hơn với cộng sự thân cận tạo ra nhiều cơ hội phối hợp ăn ý."
+
+  - id: "BT.LOI.MAU.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Thân (DH-055)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sáng tạo theo hướng thực tế, biết biến vốn sống phong phú thành công việc hoặc sản phẩm có giá trị rõ ràng. Trong giao tiếp bạn phóng khoáng, hào sảng nhưng khi vào việc lại rất rành mạch và coi trọng hiệu quả thật. Khi việc dồn qua nhiều khâu, bạn đôi lúc tự làm mình đuối sức vì muốn ôm trọn từng chi tiết. Tin tưởng giao bớt phần việc phụ cho người khác giữ cho bạn đủ sức đi đường dài."
+
+  - id: "BT.LOI.MAU.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Dậu (DH-056)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bên cạnh sự điềm đạm thường ngày, bạn còn rất khéo léo, ngăn nắp và có gu thẩm mỹ tinh tế đáng nể. Bạn diễn đạt suy nghĩ gãy gọn, giỏi truyền kinh nghiệm lại cho lớp trẻ mà vẫn giữ nét gần gũi, dễ mến. Cẩn thận kẻo thói quen cầu toàn trong tiểu tiết làm chậm tiến độ ở những giai đoạn đòi hỏi tốc độ cao. Làm gọn phần việc chính trước giúp bạn giữ vững tiến độ và hiệu quả."
+
+  - id: "BT.LOI.MAU.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Tuất (DH-057)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn vững chãi, nguyên tắc và có ý chí độc lập cao trong mọi quyết định quan trọng của đời mình. Ít bị lung lay bởi trào lưu bên ngoài, bạn chỉ tin vào những gì thực tế mình đã tự kiểm chứng. Tuy nhiên, vẻ cứng cỏi và ít bộc lộ cảm xúc đôi khi tạo cảm giác xa cách cho những người muốn làm quen. Chịu khó lắng nghe cởi mở hơn giúp bạn mở rộng thêm nhiều mối hợp tác thuận lợi."
+
+  - id: "BT.LOI.MAU.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Mậu"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Mậu Thổ tháng Hợi (DH-058)"
+      - "Trích Thiên Tủy - Thiên Can Mậu Thổ"
+    chip_mau: ["Mậu ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có đầu óc thực tế, tính toán nguồn lực linh hoạt và nhạy bén nắm bắt các cơ hội làm ăn mới. Bên ngoài giữ tác phong điềm đạm, nhưng trong suy nghĩ bạn lại rất sắc bén và khéo giữ cân đối thu chi. Lúc hoàn cảnh đổi nhanh, bạn hay lo thầm không biết chỗ dựa hiện tại có giữ được lâu dài không. Giữ sẵn một quỹ dự phòng an toàn giúp tâm trí bạn yên ổn hơn để làm việc lớn."
+
+  # ==================== KỶ THỔ (DH-061..DH-072) ====================
+  - id: "BT.LOI.KY.TY"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Tý (DH-071)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn rất thận trọng trong từng bước đi và thường ngại mở lòng khi chưa thật sự tin tưởng người đối diện. Nhìn bề ngoài bạn nhẹ nhàng, nhưng bên trong lại xoay xở rất nhanh quanh bài toán tiền bạc và hiệu quả thực tế. Đôi lúc bạn dễ thu mình và mệt mỏi nếu tự ôm quá nhiều lo toan thầm lặng vào buổi tối. Khi gặp môi trường thân thiện và người đồng hành đáng tin, sự khéo léo của bạn mới bộc lộ hết."
+
+  - id: "BT.LOI.KY.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Sửu (DH-072)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có sức bền âm thầm và thói quen tích lũy từng chút từ những việc nhỏ nhất hằng ngày. Ít khi phô trương năng lực, bạn lẳng lặng hoàn thành phần việc được giao bằng sự chỉn chu đáng nể. Đôi lúc sự cẩn trọng thái quá khiến bạn hơi cố chấp với cách làm quen thuộc và ngại đổi mới. Giao lưu thêm với người giàu nhiệt huyết sẽ giúp bạn bớt khép kín và mở rộng hướng đi hơn."
+
+  - id: "BT.LOI.KY.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Dần (DH-061)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sớm có ý thức rõ về kỷ luật, vai trò cá nhân và tinh thần trách nhiệm với tập thể. Trong công việc bạn khéo điều phối, biết lắng nghe ý kiến trái chiều mà vẫn giữ được lập trường riêng. Khi áp lực dồn lên quá nhanh, bạn hay tự gánh phần khó về mình thay vì san sẻ đúng lúc. Sắp xếp giờ nghỉ ngơi điều độ và học cách giao việc rõ ràng sẽ giúp bạn tiến xa mà không kiệt sức."
+
+  - id: "BT.LOI.KY.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Mão (DH-062)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn xử lý tình huống mềm mỏng, tinh tế và nắm bắt nhanh tâm lý người đối diện nên dễ tạo thiện cảm. Khi đứng giữa nhiều luồng ý kiến trái ngược, bạn thường là người tìm ra điểm chung êm đẹp nhất. Mặt trái là bạn hay bận tâm tới lời nhận xét xung quanh, tự làm mình nặng đầu. Tập nói thẳng giới hạn của mình một cách nhẹ nhàng giúp bạn thấy thoải mái hơn."
+
+  - id: "BT.LOI.KY.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Thìn (DH-063)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Đất ẩm cuối xuân có đủ hơi ấm lẫn mạch nước ngầm giúp bạn vừa thực tế vừa giàu sức nuôi dưỡng ý tưởng dài hơi. Bạn giỏi gắn kết nhiều cá tính khác biệt lại với nhau và biết cách giữ hòa khí trong tập thể. Điểm cần chú ý là đôi khi bạn quá chiều lòng người quen nên khó quyết đoán khi cần cắt bỏ việc dư thừa. Sắp xếp thứ tự ưu tiên rõ ràng sẽ làm nổi bật khả năng tổ chức vững vàng của bạn."
+
+  - id: "BT.LOI.KY.TI"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Tỵ (DH-064)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn lanh lợi, sáng dạ và rất biết cách đưa điều học được vào những việc thiết thực hằng ngày. Thích tìm tòi và nhớ lâu chi tiết, bạn luôn chuẩn bị sẵn đường lui trước mỗi bước ngoặt. Khi việc không chạy đúng kế hoạch, bạn đôi lúc dễ sốt ruột, vội vàng. Dành chút thời gian kiểm tra lại các chi tiết giúp mọi quyết định của bạn thêm chắc chắn."
+
+  - id: "BT.LOI.KY.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Ngọ (DH-065)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giàu nhiệt tâm, sống thẳng thắn và đôi khi dễ sốt ruột trước thái độ làm việc chậm chạp. Nhận việc là làm hết mình, bạn trọng chữ tín và sẵn sàng bênh vực người yếu thế bên cạnh. Những lúc áp lực dồn nén, cơn nóng bốc lên dễ khiến bạn nói năng hơi gắt để rồi sau đó lại tiếc. Chờ vài giây rồi hãy trả lời giúp sự chu đáo của bạn được người khác ghi nhận trọn vẹn."
+
+  - id: "BT.LOI.KY.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Mùi (DH-066)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có tính kiên định vững vàng, trọng nghĩa tình và giữ nề nếp sinh hoạt khá truyền thống. Ưa nề nếp rõ ràng, bạn ít khi bỏ dở trách nhiệm một khi đã nhận lời. Khi phải tự gánh nhiều việc lâu ngày, bạn dễ thấy bí bách vì ngại chia sẻ nỗi niềm riêng với người khác. Chủ động giao lưu với những người bạn cởi mở giúp lòng bạn dịu lại và suy nghĩ thoáng hơn."
+
+  - id: "BT.LOI.KY.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Thân (DH-067)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có óc sáng tạo thực tế và đôi tay khéo léo, tỉ mỉ trong hầu hết mọi việc đụng tới. Gặp việc bạn xử lý gọn gàng, nói ít làm nhiều và luôn coi trọng chất lượng hơn hình thức. Có điều lúc nghĩ quá kỹ, bạn dễ mất thời gian và sức lực vào những tiểu tiết chưa cần thiết. Giữ mục tiêu cốt lõi trước mắt giúp công sức bỏ ra mang lại thành quả rõ rệt."
+
+  - id: "BT.LOI.KY.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Dậu (DH-068)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Ẩn sau vẻ ngoài điềm đạm, bạn làm việc khéo tay, diễn đạt gãy gọn và chăm chút kỹ chất lượng từng đầu việc. Bạn nhìn ra nhanh chỗ chưa hợp lý trong kế hoạch và khéo sửa chữa mà không làm người khác mất mặt. Đôi khi tiêu chuẩn cao khiến bạn khó hài lòng với kết quả trung bình nên tự chuốc thêm áp lực. Biết khen ngợi đúng lúc cả bản thân lẫn đồng đội sẽ giúp bầu không khí nhẹ nhàng hơn."
+
+  - id: "BT.LOI.KY.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Tuất (DH-069)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn chững chạc, trung thành và luôn sẵn sàng đứng ra che chở cho gia đình lẫn đồng đội thân thiết. Trong chuyện gia đình, hậu phương, bạn biết nhìn xa trông rộng và ít bị cuốn theo trào lưu nhất thời. Thỉnh thoảng bạn hơi cứng nhắc, khó xuống nước khi đã giữ định kiến về một ai đó từ trước. Tập lắng nghe thêm góc nhìn mới mẻ giúp các mối quan hệ quanh bạn cởi mở hơn."
+
+  - id: "BT.LOI.KY.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Kỷ"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Kỷ Thổ tháng Hợi (DH-070)"
+      - "Trích Thiên Tủy - Thiên Can Kỷ Thổ"
+    chip_mau: ["Kỷ ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có đầu óc tính toán nhạy bén và xoay xở rất linh hoạt trước những cơ hội làm ăn mới. Ngoài đời bạn dễ hòa đồng, ăn nói có duyên và biết tìm lối đi khéo trong môi trường cạnh tranh. Khi thiếu điểm tựa ổn định, bạn hay lo nghĩ chuyện tương lai đến mức trằn trọc, khó ngủ. Củng cố thói quen sinh hoạt đều đặn giúp tâm trí bạn vững vàng trước mọi biến động."
+
+  # ==================== CANH KIM (DH-073..DH-084) ====================
+  - id: "BT.LOI.CANH.TY"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Tý (DH-083)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có đầu óc minh mẫn, phản xạ sắc sảo và cách nói chuyện thẳng thắn không vòng vo. Khi xử lý việc, bạn làm nhanh gọn và thích mở lối mới hơn là đi theo đường mòn cũ kỹ. Đôi lúc bạn cảm thấy lạc lõng vì ít người xung quanh bắt kịp tốc độ suy nghĩ của mình. Giữ sự ấm áp trong cách đối xử với người thân sẽ làm cuộc sống cân bằng hơn nhiều."
+
+  - id: "BT.LOI.CANH.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Sửu (DH-084)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn gan lì, chịu đựng giỏi và rất giữ chữ tín một khi đã nhận lời với ai. Lúc đang chuẩn bị bạn ít khi khoe khoang, chỉ lặng lẽ rèn tay nghề chờ ngày gặp việc xứng tầm. Đôi khi vẻ ngoài nghiêm nghị và ít lời khiến người mới quen dễ e ngại lúc muốn lại gần. Chủ động chia sẻ suy nghĩ nhiều hơn giúp mọi người hiểu đúng tấm lòng ngay thẳng của bạn."
+
+  - id: "BT.LOI.CANH.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Dần (DH-073)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có tinh thần dấn thân mạnh mẽ, óc thực tế và quyết tâm gầy dựng sự nghiệp tự thân rất rõ. Dám nghĩ dám làm, bạn nhìn nhanh ra giá trị của cơ hội và không ngại đối mặt với thử thách mới. Nếu thiếu kiên nhẫn trong giai đoạn đầu, bạn dễ vội vàng đổi hướng khi kết quả chưa kịp chín muồi. Kiên trì theo đuổi một hướng chính sẽ giúp bạn tạo dựng nền móng vững chắc."
+
+  - id: "BT.LOI.CANH.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Mão (DH-074)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn làm việc dứt khoát, giao tiếp mềm mỏng khéo léo và rất nhạy bén với chuyện tiền bạc. Xử lý việc gì bạn cũng gọn gàng, coi trọng hiệu quả thật hơn là chạy theo tiếng tăm hão. Lúc tình cảm và nguyên tắc va chạm nhau, bạn hay phân vân giữa nể nang người quen hay làm đúng luật. Đặt ranh giới rành mạch ngay từ đầu giúp bạn giữ được cả công việc lẫn tình thân."
+
+  - id: "BT.LOI.CANH.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Thìn (DH-075)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giữ được sự điềm tĩnh, khả năng học hỏi sâu và tinh thần bảo vệ nguyên tắc làm việc rõ ràng. Lúc tập thể rối ren bạn giữ được cái đầu lạnh, cân nhắc thiệt hơn kỹ rồi mới quyết định. Điểm dễ chùng là khi mọi việc quá êm đềm, bạn hay chần chừ, ngại bước ra khỏi thói quen cũ. Tự đặt mục tiêu có hạn chót rõ ràng sẽ giúp bạn tiến nhanh hơn."
+
+  - id: "BT.LOI.CANH.TI"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Tỵ (DH-076)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Lò lửa đầu hè tôi rèn chất thép giúp bạn chín chắn sớm, có khát vọng vươn lên rõ ràng và khả năng chịu áp lực cực tốt. Bạn hợp với môi trường kỷ luật chặt chẽ, thưởng phạt rõ ràng và trọng năng lực làm thật. Khi gặp chuyện bất bình, tính khí bộc trực đôi lúc khiến bạn phản ứng hơi gay gắt với cấp trên hoặc người lớn tuổi. Học cách trình bày thẳng thắn nhưng chọn đúng thời điểm sẽ giúp tiếng nói của bạn thêm trọng lượng."
+
+  - id: "BT.LOI.CANH.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Ngọ (DH-077)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có cá tính mạnh mẽ, chính trực và không chịu khuất phục trước những đòi hỏi vô lý. Trong hành động bạn rất quyết liệt, làm ra làm chơi ra chơi và hay là chỗ dựa lúc khẩn cấp. Khi áp lực dồn nén quá lâu mà thiếu khoảng nghỉ, bạn dễ nóng nảy và kiệt sức giữa chừng. Biết dành thời gian thư giãn và chia sẻ bớt việc với người xung quanh giúp bạn bền sức đi đường dài."
+
+  - id: "BT.LOI.CANH.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Mùi (DH-078)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn vừa cứng rắn, dứt khoát vừa chung thủy và rất thực tế trong sinh hoạt hằng ngày. Sống có trước có sau và trọng tình nghĩa gia đình, bạn vẫn giữ nguyên tắc rành mạch trong chuyện tiền nong. Điểm dễ vướng là bạn hơi bảo thủ, ít muốn thay đổi thói quen đã gắn bó nhiều năm. Chịu khó tiếp xúc với môi trường mới và giữ lòng cởi mở sẽ mang lại cho bạn nhiều ý tưởng hay."
+
+  - id: "BT.LOI.CANH.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Thân (DH-079)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn rất tự tin vào năng lực bản thân, quyết đoán nhanh và sống trọng nghĩa khí với bạn bè thân thiết. Tính bạn ghét sự mập mờ, nói một là một hai là hai và không ngại gánh phần việc khó nhất. Nếu thiếu va chạm rèn luyện thực tế, cái tôi lớn đôi lúc khiến bạn khó tiếp thu góp ý trái chiều. Lắng nghe người có kinh nghiệm đi trước giúp cách làm của bạn gọn gàng và hiệu quả hơn."
+
+  - id: "BT.LOI.CANH.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Dậu (DH-080)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sống rành mạch, chuộng chuẩn mực cao và rất khắt khe với cả mình lẫn đồng sự. Trong công việc, bạn rất ngăn nắp, để ý kỹ từng khâu và khó chấp nhận lối làm qua loa đại khái. Vì quá thẳng thắn và giữ chặt quan điểm, bạn đôi khi vô tình làm tổn thương những người có tâm hồn nhạy cảm. Thêm một chút mềm mỏng khi góp ý giúp tập thể nể phục và gắn bó với bạn lâu dài hơn."
+
+  - id: "BT.LOI.CANH.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Tuất (DH-081)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn vững chãi, đáng tin cậy và luôn có tầm nhìn dài hạn trong việc giữ gìn nền tảng gia đình lẫn công việc. Đã chọn điều gì bạn thường giữ vững niềm tin, khó bị lung lay bởi lời đồn hay cái lợi trước mắt. Lúc mệt mỏi, vẻ ngoài nghiêm nghị lại càng làm bạn thu mình hơn, khiến người khác khó đoán ý. Dành thời gian trò chuyện cởi mở giúp các mối quan hệ thân tình thêm ấm áp."
+
+  - id: "BT.LOI.CANH.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Canh"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Canh Kim tháng Hợi (DH-082)"
+      - "Trích Thiên Tủy - Thiên Can Canh Kim"
+    chip_mau: ["Canh ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có tư duy sắc sảo, tiếp thu nhanh kỹ năng mới và diễn đạt ý tưởng một cách mạch lạc, cuốn hút. Sống giàu lòng trắc ẩn, bạn thích tự do sáng tạo hơn là làm việc lặp lại máy móc. Đôi khi suy nghĩ quá nhiều khiến bạn hơi bi quan lúc gặp trở ngại kéo dài ngoài dự tính. Vận động đều đặn và ở gần những người lạc quan giúp đầu óc bạn luôn sáng suốt, nhẹ nhàng."
+
+  # ==================== TÂN KIM (DH-085..DH-096) ====================
+  - id: "BT.LOI.TAN.TY"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Tý (DH-095)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có phong thái thanh lịch, tinh tế và óc quan sát cực kỳ nhạy bén trước những thay đổi nhỏ. Trong công việc bạn ưa sạch sẽ, chuẩn mực từng câu chữ và hay nhìn ra những sơ hở người khác bỏ sót. Tuy nhiên bạn khá nhạy cảm, ngại chỗ ồn ào và dễ suy nghĩ nhiều khi gặp thái độ lạnh nhạt. Môi trường ấm tình người và sự ghi nhận chân thành giúp bạn tự tin mở lòng hơn."
+
+  - id: "BT.LOI.TAN.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Sửu (DH-096)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn điềm đạm, kiên nhẫn và âm thầm chịu áp lực giỏi đến mức nhiều người phải nể. Làm việc gì bạn cũng theo lớp lang, chuộng chất lượng bền vững chứ không thích khoe khoang thành tích. Đôi khi sự cầu toàn quá mức khiến bạn chần chừ chậm bước chỉ vì sợ mắc lỗi nhỏ. Cho phép bản thân thử nghiệm từng bước gọn nhẹ sẽ mở ra nhiều cơ hội mới mẻ."
+
+  - id: "BT.LOI.TAN.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Dần (DH-085)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn nhạy bén với chuyện lời lãi và biết gắn gu thẩm mỹ vào nhu cầu thực tế. Nhờ biết ghép sự tinh tế với thị hiếu thực tế, bạn dễ tạo được dấu ấn nghề nghiệp riêng. Khi phải gánh những việc nặng nề vượt quá sức bền, bạn hay nản nhanh nếu thiếu người hỗ trợ nhịp nhàng. Tập trung vào thế mạnh trau chuốt chi tiết và sắp xếp công việc giúp bạn đi xa bền vững."
+
+  - id: "BT.LOI.TAN.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Mão (DH-086)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có gu thưởng thức tinh tế, lối giao tiếp khéo léo và khả năng nắm bắt xu hướng rất nhanh nhạy. Trong cư xử bạn nhẹ nhàng, chuộng sự hài hòa và giỏi tìm tiếng nói chung khi thương lượng. Đôi lúc đứng trước nhiều lựa chọn hấp dẫn cùng lúc, bạn dễ phân tâm và khó dứt khoát chọn một hướng chính. Giữ rõ mục tiêu chính giúp bạn khỏi mất thời gian vào chuyện bên lề."
+
+  - id: "BT.LOI.TAN.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Thìn (DH-087)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn vừa giữ nguyên tắc vững vàng, vừa dịu dàng, sâu sắc và chu đáo với người thân. Trước khi làm gì bạn cũng nghĩ kỹ, nhờ vậy luôn tạo cảm giác an tâm cho người làm cùng. Cần lưu ý tránh quá bận tâm vào chuyện nhỏ nhặt khiến tinh thần trở nên nặng nề không đáng. Tập thói quen gác bớt việc phụ giúp đầu óc bạn luôn thông thoáng."
+
+  - id: "BT.LOI.TAN.TI"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Tỵ (DH-088)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn mang khí chất thanh lịch, lòng tự trọng cao và ý thức trách nhiệm rất rõ ràng trong công việc. Đã nhúng tay vào việc gì là bạn muốn làm tới chuẩn mực cao, ghét sự tùy tiện và rất giữ uy tín. Nếu tự ép mình theo đuổi sự hoàn hảo quá mức, bạn dễ căng thẳng và nhạy cảm với lời nhận xét khắt khe. Tập thả lỏng và bỏ qua những thiếu sót nhỏ giúp bạn nhẹ lòng hơn."
+
+  - id: "BT.LOI.TAN.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Ngọ (DH-089)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có lòng tự trọng cao, phản xạ nhanh và thường làm việc rất chỉn chu ngay cả dưới sức ép thời gian gấp gáp. Tính bạn nhanh ý, trọng thể diện và luôn muốn chứng minh năng lực bằng kết quả rõ ràng. Mặt khác, khi phải nhịn lâu những chuyện trái ý, cơn bực dọc dễ bùng lên bất ngờ. Dành chút thời gian nghỉ ngơi ở nơi yên ắng giúp bạn giữ được sự điềm đạm vốn có."
+
+  - id: "BT.LOI.TAN.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Mùi (DH-090)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn trầm lắng, tinh tế và có thói quen cân nhắc thiệt hơn kỹ lưỡng trước mỗi lần chi tiêu hay cam kết. Trong gia đình, bạn quý trọng sự ổn định, giữ gìn nếp nhà cẩn thận và luôn nhớ ơn người từng giúp mình. Lúc suy nghĩ nhiều, bạn hay thu mình lại và giữ nỗi lo cho riêng mình. Chia sẻ bớt gánh nặng với người tin cậy sẽ giúp tâm trí bạn nhẹ nhõm hơn."
+
+  - id: "BT.LOI.TAN.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Thân (DH-091)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có tư duy mạch lạc, tác phong gọn gàng và khả năng tự chủ cao khi giải quyết công việc chuyên môn. Trong ứng xử bạn luôn giữ kẽ, biết bảo vệ quyền lợi chính đáng của mình mà không cần ồn ào. Đôi khi bản tính ưa hoàn hảo khiến bạn hơi kén chọn trong việc tìm người đồng hành ưng ý. Thoáng hơn trước những khác biệt nhỏ giúp bạn có thêm nhiều người cộng tác ăn ý."
+
+  - id: "BT.LOI.TAN.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Dậu (DH-092)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn làm việc tinh xảo, yêu thích sự chuẩn xác và giữ lòng tự trọng rất cao trong mọi việc. Từng chi tiết nhỏ đều được bạn xử lý tỉ mỉ, ít lộ sơ hở và mang dấu ấn riêng khó lẫn với số đông. Nhược điểm dễ gặp là tính tự ái cao và hay so đo từng tiểu tiết khiến lòng khó yên. Chuyển bớt sự chú ý sang bức tranh tổng thể và biết bỏ qua chuyện nhỏ giúp bạn thanh thản hơn."
+
+  - id: "BT.LOI.TAN.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Tuất (DH-093)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn điềm tĩnh, trung hậu, kín đáo và rất đáng tin cậy khi được gửi gắm bí mật. Không thích ồn ào, bạn thường chọn cách làm việc âm thầm nhưng tạo ra giá trị bền lâu. Đôi lúc sự ít lời khiến bạn có vẻ hơi khô khan hoặc khó bày tỏ tình cảm tự nhiên. Những cử chỉ quan tâm giản dị hằng ngày sẽ giúp tình cảm quanh bạn thêm gắn bó."
+
+  - id: "BT.LOI.TAN.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Tân"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Tân Kim tháng Hợi (DH-094)"
+      - "Trích Thiên Tủy - Thiên Can Tân Kim"
+    chip_mau: ["Tân ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có trí tuệ sáng suốt, khiếu thẩm mỹ tốt và lời nói giàu sức thuyết phục với người nghe. Ưa đào sâu tìm hiểu, bạn thường có góc nhìn riêng khác với lối nghĩ thông thường. Đôi lúc tâm trạng bạn dễ dao động khi hoàn cảnh xung quanh đổi thay quá nhanh. Sống điều độ và giữ bên mình những người bạn đáng tin giúp phong độ của bạn bền vững."
+
+  # ==================== NHÂM THỦY (DH-097..DH-108) ====================
+  - id: "BT.LOI.NHAM.TY"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Tý (DH-107)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn thông minh, suy nghĩ phóng khoáng và không chịu bó mình theo lối mòn quen thuộc. Trong đầu lúc nào cũng có ý tưởng mới, bạn ngại quy trình gò bó nhưng rất quyết đoán khi đã nhắm trúng mục tiêu. Đôi lúc quá tự tin khiến bạn dễ bốc đồng hoặc mất kiên nhẫn với người làm chậm hơn mình. Giữ kỷ luật rõ ràng giúp ý chí mạnh mẽ của bạn đi đúng hướng."
+
+  - id: "BT.LOI.NHAM.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Sửu (DH-108)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có vẻ ngoài điềm tĩnh, sâu sắc và thói quen quan sát kỹ trước khi lên tiếng. Trong công việc, bạn có trách nhiệm, biết giữ bí mật và ít khi để sự nóng nảy lộ ra ngoài. Khi áp lực kéo dài, lòng bạn dễ chùng xuống và bạn hay thu mình lại với người xung quanh. Chủ động trò chuyện cởi mở với người thân quen sẽ giúp lòng bạn nhẹ nhõm hơn."
+
+  - id: "BT.LOI.NHAM.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Dần (DH-097)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Nước đầu xuân tưới rừng cây nảy lộc giúp bạn giàu sức sáng tạo, hào phóng và giỏi làm ra sản phẩm thật. Bạn có khiếu truyền đạt lôi cuốn, dễ khơi gợi cảm hứng cho đồng đội và không ngại thử nghiệm con đường mới. Lúc ý tưởng tuôn ra quá nhanh, bạn hay bị dàn trải sang nhiều đầu việc cùng lúc. Chọn một hai việc chính để theo tới cùng sẽ giúp thành quả của bạn rõ rệt hơn nhiều."
+
+  - id: "BT.LOI.NHAM.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Mão (DH-098)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn tinh tế, giàu lòng nhân hậu và ứng xử rất khéo léo trong giao tiếp hằng ngày. Vì nhạy với tâm trạng người đối diện và thích cách xử lý nhẹ nhàng, bạn dễ được quý mến nhờ sự hào sảng tự nhiên. Đôi lúc vì nể tình cảm hoặc quá mềm lòng, bạn hay nhận thêm phần việc ngoài kế hoạch ban đầu. Giữ lịch trình rành mạch giúp bạn hỗ trợ đúng người mà không tự làm mình quá tải."
+
+  - id: "BT.LOI.NHAM.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Thìn (DH-099)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn kết hợp hài hòa giữa đầu óc linh hoạt và tinh thần kỷ luật cao trong công việc. Tầm nghĩ sâu rộng giúp bạn lập kế hoạch chắc tay và luôn tỉnh táo khi xử lý việc phức tạp. Thỉnh thoảng tính lo xa quá mức khiến bạn hay dè chừng trước những thay đổi mới mẻ. Vừa mở lòng tin tưởng đúng mức, vừa kiểm chứng từng bước thực tế giúp bạn tiến lên rất vững vàng."
+
+  - id: "BT.LOI.NHAM.TI"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Tỵ (DH-100)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có đầu óc thương mại nhạy bén, sự tháo vát và tốc độ thích nghi nhanh trước thay đổi của thị trường. Tính năng động, ưa đi đây đi đó giúp bạn nhìn ra cơ hội làm ăn ngay ở chỗ người khác thấy rủi ro. Điều dễ vướng là khi tiền bạc và công việc xoay vòng dồn dập, bạn hay vội vàng bỏ qua khâu kiểm tra chi tiết. Chậm lại rà soát kỹ các cam kết sẽ bảo toàn thành quả tốt hơn."
+
+  - id: "BT.LOI.NHAM.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Ngọ (DH-101)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có chí cầu tiến mạnh, luôn xông xáo tìm hướng đi mới chứ không chịu đứng yên một chỗ. Trong việc làm ăn bạn rất thực tế, bắt cơ hội tiền bạc lẹ làng và dám bước khỏi lối cũ để tự khẳng định mình. Nếu thiếu nghỉ ngơi, bạn dễ đuối sức rồi mất kiên nhẫn, đổi ý giữa chừng. Giữ lịch làm việc điều độ giúp bạn luôn tỉnh táo và giữ được sự sắc sảo lâu dài."
+
+  - id: "BT.LOI.NHAM.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Mùi (DH-102)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn kiên nhẫn, có ý thức trách nhiệm và biết tự xoay xở bền bỉ ngay cả trong hoàn cảnh thiếu thuận lợi. Đã hứa là làm, bạn biết chắt lọc kinh nghiệm quý từ chính những lần va vấp ngoài đời. Lúc hoàn cảnh hoặc công việc quá áp lực kéo dài, bạn dễ mệt mỏi vì cảm giác phải gồng mình quá sức. Kết nối với người cộng tác cùng chí hướng giúp bạn san sẻ áp lực hiệu quả."
+
+  - id: "BT.LOI.NHAM.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Thân (DH-103)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giàu năng lượng, nhanh trí và ham học hỏi ở nhiều lĩnh vực khác nhau. Không chỉ tiếp thu nhanh, bạn còn hay đào sâu tìm hiểu gốc rễ vấn đề và giữ phong thái thoáng đạt, dễ gần. Nếu thiếu mục tiêu rõ ràng, cái đầu nhanh nhạy lại dễ khiến bạn chủ quan hoặc phân vân trước lúc quyết định. Gắn tri thức với dự án rõ ràng sẽ giúp thế mạnh của bạn có đất dụng võ."
+
+  - id: "BT.LOI.NHAM.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Dậu (DH-104)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giữ tác phong lịch thiệp, tư duy mạch lạc và lúc nào cũng ham học hỏi. Khi trao đổi bạn biết lắng nghe, giữ thái độ ôn hòa khi tranh luận và hay tìm ra cách gỡ khéo cho việc khó. Tuy vậy, tính chuộng sự êm đẹp đôi lúc làm bạn ngại va chạm gay gắt hoặc chậm chốt việc lúc gấp gáp. Rèn thói quen quyết định đúng hạn giúp bạn tự tin dẫn dắt tập thể hơn."
+
+  - id: "BT.LOI.NHAM.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Tuất (DH-105)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn suy nghĩ chín chắn, trọng nguyên tắc và biết tự kiểm soát cảm xúc rất tốt trước đám đông. Làm việc gì bạn cũng có trách nhiệm, ghét kiểu phô trương hình thức và rất đáng tin khi nhận việc quan trọng. Khi mọi thứ xung quanh diễn biến chậm, lòng bạn thỉnh thoảng thấy bí bách vì muốn bứt phá mà chưa có lối thoát. Giữ một sở thích vận động đều đặn giúp đầu óc bạn luôn sảng khoái."
+
+  - id: "BT.LOI.NHAM.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Nhâm"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Nhâm Thủy tháng Hợi (DH-106)"
+      - "Trích Thiên Tủy - Thiên Can Nhâm Thủy"
+    chip_mau: ["Nhâm ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn sống phóng khoáng, phong thái tự tin và có tầm nhìn bao quát khi làm việc lớn. Cách nghĩ thoáng và không chấp nhặt chuyện vặt giúp bạn tạo được thiện cảm với nhiều nhóm bạn khác nhau. Quá tự tin đôi khi dễ biến thành chủ quan, xem nhẹ những quy định nhỏ nhưng cần thiết. Giữ thói quen tôn trọng ranh giới chung giúp bạn đi đường dài vững chắc."
+
+  # ==================== QUÝ THỦY (DH-109..DH-120) ====================
+  - id: "BT.LOI.QUY.TY"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Tý"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Tý (DH-119)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Tý tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có đầu óc sắc bén, sự kiên định thầm lặng và trực giác rất nhạy. Tính bạn trầm lắng, thích làm việc độc lập theo nhịp riêng và ít bị cuốn theo ồn ào bên ngoài. Có điều thói quen giữ mọi thứ trong lòng đôi lúc làm bạn hơi bi quan khi chưa tìm thấy người đồng điệu. Trò chuyện chân thành và vận động đều đặn giúp lòng bạn nhẹ nhàng, vui vẻ hơn."
+
+  - id: "BT.LOI.QUY.SUU"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Sửu"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Sửu (DH-120)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Sửu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn bền bỉ, chịu khó và rất biết nhẫn nại chờ đúng thời cơ mới hành động. Tính bạn suy nghĩ sâu xa, làm việc cẩn trọng từng bước và hiếm khi bỏ cuộc giữa khó khăn kéo dài. Mặt dễ vướng là bạn hay giữ nỗi lo trong lòng, ngại nhờ vả ngay cả khi thực sự cần hỗ trợ. Chủ động tìm tới môi trường cởi mở sẽ mang lại cho bạn nhiều cơ hội phát triển hơn."
+
+  - id: "BT.LOI.QUY.DAN"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Dần"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Dần (DH-109)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Dần tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn giàu lòng trắc ẩn, có óc sáng tạo tinh tế và khả năng truyền cảm hứng nhẹ nhàng tới mọi người. Trong giao tiếp, bạn khéo dùng lời lẽ nhẹ nhàng để gỡ những khúc mắc tế nhị cho mọi người. Lúc gặp việc cần xử lý dứt khoát, bạn đôi khi hơi chần chừ vì ngại làm mất lòng người quen. Biết rõ việc nào cần ưu tiên và giữ giới hạn rành mạch giúp bạn vừa dịu dàng vừa giữ được hiệu quả công việc."
+
+  - id: "BT.LOI.QUY.MAO"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Mão"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Mão (DH-110)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Mão tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có gu thẩm mỹ, sự khéo léo và khả năng nắm bắt rất tinh tế tâm lý người khác. Ngoài đời bạn thích sự hài hòa, ăn nói có duyên và hay nghĩ ra cách xử lý mềm dẻo khi làm việc nhóm. Tuy nhiên sức chú ý dễ bị phân tán nếu cùng lúc phải lo nhiều chuyện vặt vãnh xung quanh. Giữ thói quen tổng kết cuối ngày giúp bạn gom lại ý tưởng hay và đào sâu tới nơi tới chốn."
+
+  - id: "BT.LOI.QUY.THIN"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Thìn"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Thìn (DH-111)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Thìn tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn điềm đạm, suy nghĩ có hệ thống, sống kỷ luật và rất đáng tin cậy. Khi trao đổi bạn biết lắng nghe, lọc ý chính nhanh và đã hứa điều gì là giữ đúng lời. Mặt khác, đôi lúc bạn tự đặt ra nhiều quy tắc ngầm khiến bản thân khó thoải mái khi cần ứng biến nhanh. Cho phép mình linh hoạt ở những khâu ít rủi ro giúp công việc trôi chảy hơn."
+
+  - id: "BT.LOI.QUY.TI"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Tỵ"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Tỵ (DH-112)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Tỵ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Đầu óc bạn lanh lợi, nhanh nhạy với chuyện lời lãi và rất có duyên buôn bán, kết nối đối tác. Bạn nắm bắt nhanh nhu cầu của đối tác, xoay xở khéo léo và chịu khó học thêm kỹ năng mới để tăng thu nhập. Khi lịch làm việc gấp gáp kéo dài, bạn dễ mệt mỏi vì lo nghĩ liên miên. Nghỉ ngơi đều đặn và giữ thói quen thư giãn cuối ngày giúp trí óc luôn minh mẫn."
+
+  - id: "BT.LOI.QUY.NGO"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Ngọ"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Ngọ (DH-113)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Ngọ tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn nhạy bén với chuyện thực tế nhưng dễ đuối sức nếu ôm đồm quá nhiều việc. Nhờ nhanh trí, bạn bắt cơ hội ngắn hạn rất lẹ và khéo thương lượng để đôi bên cùng có lợi. Nhược điểm nhỏ là khi mệt mỏi hoặc bị thúc ép liên tục, bạn dễ sinh cáu gắt hoặc muốn buông ngang giữa chừng. Có người tin cậy để sẻ chia và biết nghỉ nhịp chậm lại đúng lúc sẽ giúp bạn bền sức hơn."
+
+  - id: "BT.LOI.QUY.MUI"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Mùi"
+    chu_de: "tinh_cach"
+    cuc: "thu_thach"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Mùi (DH-114)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Mùi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có tính tự lập cao, cẩn trọng với từng bước đi và thói quen dự phòng kỹ trước khi bắt tay vào việc. Nhờ giữ chữ tín, bạn trưởng thành lên rõ rệt qua những giai đoạn tự xoay xở. Khi áp lực dồn dập mà thiếu người chia sẻ, bạn dễ rơi vào cảnh lo âu âm ỉ kéo dài. Giữ kết nối gần gũi với bạn bè tốt và nghỉ ngơi hợp lý sẽ tiếp thêm sức bền cho bạn."
+
+  - id: "BT.LOI.QUY.THAN"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Thân"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Thân (DH-115)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Thân tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Đầu óc bạn sáng láng, hiểu rộng và rất nhạy khi nắm bắt những chuyện phức tạp. Thích tìm tòi đến tận gốc, bạn lọc ý chính nhanh và thường giữ được vẻ điềm tĩnh trước biến cố. Thỉnh thoảng bạn tính hơi nhiều phương án trong đầu mà chậm bắt tay vào làm thật. Làm thử từng bước nhỏ ngay từ sớm sẽ biến ý hay thành kết quả rõ ràng."
+
+  - id: "BT.LOI.QUY.DAU"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Dậu"
+    chu_de: "tinh_cach"
+    cuc: "thuan"
+    muc: 1
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Dậu (DH-116)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Dậu tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn có óc phân tích tinh tế, gu thẩm mỹ cao và lối sống ngăn nắp. Khi tìm hiểu chuyện gì bạn cũng đi tới gốc rễ, làm việc có trật tự và giữ phong thái gọn gàng ngay cả lúc bận rộn. Đôi lúc tính cầu toàn làm bạn để ý quá kỹ vào khuyết điểm nhỏ khiến bản thân mất nhiều thời gian chỉnh sửa. Biết dừng ở mức đủ tốt để kịp tiến độ sẽ giúp bạn làm việc hiệu quả hơn hẳn."
+
+  - id: "BT.LOI.QUY.TUAT"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Tuất"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Tuất (DH-117)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Tuất tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn chín chắn hơn tuổi, sống có nguyên tắc rõ ràng và rất đáng tin cậy với gia đình. Vì coi trọng sự ổn định lâu dài, bạn ít khi đánh đổi giá trị bền vững lấy cái lợi trước mắt. Có điều tính cẩn trọng quá mức đôi khi làm bạn hơi dè dặt trước những thay đổi mới mẻ đáng thử. Chịu khó nghe gợi ý từ người có kinh nghiệm giúp bạn tự tin mở rộng hướng đi hơn."
+
+  - id: "BT.LOI.QUY.HOI"
+    loai: "doan_loi"
+    nhat_chu: "Quý"
+    nguyet_lenh: "Hợi"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Quý Thủy tháng Hợi (DH-118)"
+      - "Trích Thiên Tủy - Thiên Can Quý Thủy"
+    chip_mau: ["Quý ngày", "Hợi tháng"]
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.1"
+      ngay: "2026-12-05"
+    loi:
+      - "Bạn linh hoạt trong suy nghĩ, giàu trí tưởng tượng và có sức bền đáng kể khi giải quyết vấn đề. Cởi mở với nhiều lĩnh vực mới, bạn học rất nhanh qua trải nghiệm thực tế và giàu lòng thương người. Lúc căng thẳng dồn lên, bạn dễ phân vân qua lại giữa nhiều dự định chưa chốt. Giữ giờ giấc sinh hoạt đều đặn và chốt một mục tiêu chính giúp bạn làm việc đi vào nề nếp hơn."

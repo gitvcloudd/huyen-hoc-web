@@ -43,7 +43,7 @@ bản thảo gốc tập 08 có nhiều bảng Thần Sát tra cứu được v�
 - **Điều kiện sử dụng:** cùng một sao khác vị trí, hỷ/kỵ, hợp/xung, nguyên cục/vận sẽ khác hướng luận. Phải ưu tiên khí thế, cách cục, dụng thần hay Tố Công nếu đó là trục đã chọn.
 - **Nguồn:** bảng nào mới chỉ từ bản thảo gốc, phải gắn trạng thái `SOURCE_PENDING_REVIEW` hoặc `RULE_VARIANT`; không giả là đoạn Hán cổ đã tra được.
 
-**Ví dụ Dịch Mã:** nguồn chi thuộc các tam hợp cục định mã, tra theo phép được nêu; khi trong nguyên cục/vận có Mã, chỉ bổ sung khả năng thay đổi, di chuyển. Muốn luận chuyển việc phải xem quan/tài/ấn hoặc phương tiện làm công bị động ra sao. Không suy “xuất ngoại chắc chắn” từ sao ấy.
+**Ví dụ Dịch Mã:** nguồn chi thuộc các tam hợp cục định mã, tra theo phép được nêu; khi trong nguyên cục/vận có Mã, chỉ bổ sung khả năng thay đổi, di chuyển. Muốn luận chuyển việc phải xem quan/tài/ấn hoặc phương tiện tác công bị tác động ra sao. Không suy “xuất ngoại chắc chắn” từ sao ấy.
 
 **Ví dụ Không Vong:** giữ kết quả tính tuần trong Lục Thập Hoa Giáp tách khỏi việc luận tác dụng. *Tam Mệnh Thông Hội* có nhiều cách giải và điều kiện; việc thấy chi rơi Không Vong mới là dữ kiện, chưa phải phán quyết thần bị tiêu trừ.
 
@@ -73,5 +73,5 @@ Bốn nhóm:
 - Thân-Tý-Thìn -> Dần;
 - Tỵ-Dậu-Sửu -> Hợi.
 
-Đây chỉ khóa phép an sao. Ý nghĩa sự kiện vẫn phải đi qua function, domain, owner và timing.
+Đây chỉ khóa phép an sao. Ý nghĩa sự kiện vẫn phải đi qua chức năng, miền đời sống, chủ thể và thời điểm.
 

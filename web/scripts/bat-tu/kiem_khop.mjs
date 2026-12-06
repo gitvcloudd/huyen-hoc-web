@@ -15,19 +15,34 @@ const ENGINE = path.join(KHO, "engine", "bat_tu", "scripts");
 const BASE = process.env.BASE || "http://localhost:3100";
 const PY = process.env.PYTHON || (process.platform === "win32" ? "python" : "python3");
 
-const CA = [{ ten: "lá số giả 12/08/1994 07:20 nữ", hs: { lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 } }];
+const nenTuPhieu = (mdPath) => {
+  const l = fs.readFileSync(mdPath, "utf8").split("\n").find((x) => /^NEN\s*\|/.test(x));
+  if (!l) return undefined;
+  const f = Object.fromEntries(l.split("|").slice(1).map((p) => p.trim().match(/^([^:]{1,20}):\s*(.*)$/)).filter(Boolean).map((m) => [m[1].trim().toLowerCase(), m[2].trim()]));
+  const ds = (s) => s.split(/[,;]/).map((x) => x.trim()).filter(Boolean).join(",");
+  return `cach=${f["cách"]};dung=${ds(f["dụng"])};hi=${ds(f["hỉ"])};ky=${ds(f["kỵ"])}`;
+};
+
+const CA = [
+  { ten: "lá số giả 12/08/1994 07:20 nữ", hs: { lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026, nen: nenTuPhieu(path.join(KHO, "web", "src", "du-lieu", "bat-tu-mau", "phieu_luan.md")) } },
+  { ten: "lá số giả 18/05/1992 09:30 nam (Dương Nam thuận)", hs: { lich: "duong", d: "1992-05-18", gio: "09:30", gt: "nam", nam_xem: 2026 } },
+  { ten: "lá số giả 14/09/1995 14:20 nữ (Âm Nữ thuận)", hs: { lich: "duong", d: "1995-09-14", gio: "14:20", gt: "nu", nam_xem: 2026 } },
+  { ten: "lá số giả 04/02/2001 03:30 nam (sát tiết khí)", hs: { lich: "duong", d: "2001-02-04", gio: "03:30", gt: "nam", nam_xem: 2026 } },
+];
 if (process.env.BAT_TU_CA_MAU && (process.env.CI || process.env.GITHUB_ACTIONS)) { console.error("BAT_TU_CA_MAU đang đặt trên máy kiểm tự động: ba ca người thật chỉ chạy ở máy nhà."); process.exit(1); }
-if (process.env.BAT_TU_CA_MAU === "1") {
-  const nenCua = (ca) => {
-    const l = fs.readFileSync(path.join(KHO, "goi_bat_tu", "3_ca_mau_R12.0", ca, "phieu_luan.md"), "utf8").split("\n").find((x) => /^NEN\s*\|/.test(x));
-    const f = Object.fromEntries(l.split("|").slice(1).map((p) => p.trim().match(/^([^:]{1,20}):\s*(.*)$/)).filter(Boolean).map((m) => [m[1].trim().toLowerCase(), m[2].trim()]));
-    const ds = (s) => s.split(/[,;]/).map((x) => x.trim()).filter(Boolean).join(",");
-    return `cach=${f["cách"]};dung=${ds(f["dụng"])};hi=${ds(f["hỉ"])};ky=${ds(f["kỵ"])}`;
-  };
-  // Ngày giờ lấy từ goi_bat_tu/3_ca_mau_R12.0/BAO_CAO.md (đề bài nguyên văn), năm xem 2026.
-  CA.push({ ten: "ca 1", ca: "ca1", hs: { lich: "duong", d: "1998-05-30", gio: "11:30", gt: "nam", nam_xem: 2026, nen: nenCua("ca1") } });
-  CA.push({ ten: "ca 2", ca: "ca2", hs: { lich: "duong", d: "1996-03-01", gio: "14:45", gt: "nu", nam_xem: 2026, nen: nenCua("ca2") } });
-  CA.push({ ten: "ca 3", ca: "ca3", hs: { lich: "duong", d: "1996-05-16", gio: "11:30", gt: "nu", nam_xem: 2026, nen: nenCua("ca3") } });
+const GOI_CA = path.join(KHO, "goi_bat_tu", "3_ca_mau_R12.0");
+if (process.env.BAT_TU_CA_MAU === "1" && fs.existsSync(GOI_CA)) {
+  for (const ca of ["ca1", "ca2", "ca3"]) {
+    const dir = path.join(GOI_CA, ca);
+    const pf = path.join(dir, "phieu.json");
+    if (!fs.existsSync(pf)) continue;
+    const pj = JSON.parse(fs.readFileSync(pf, "utf8"));
+    const [ngay, gio] = String(pj.dau_vao?.gio_dia_phuong || "").split(/\s+/);
+    const [dd, mm, yyyy] = (ngay || "").split("/");
+    const gt = pj.dau_vao?.gioi_tinh === "nam" ? "nam" : "nu";
+    if (!dd || !mm || !yyyy || !gio) continue;
+    CA.push({ ten: `ca ${ca.slice(2)}`, ca, hs: { lich: "duong", d: `${yyyy}-${mm}-${dd}`, gio, gt, nam_xem: 2026, nen: nenTuPhieu(path.join(dir, "phieu_luan.md")) } });
+  }
 }
 
 let truot = 0;

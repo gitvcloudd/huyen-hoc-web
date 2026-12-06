@@ -1,7 +1,7 @@
 /* GET /api/bat-tu/bai?ma=<mã hồ sơ>: bài luận và phiếu luận đã đổi sang JSON (hợp đồng ghi trong VIEC2_BAO_CAO.md).
    - Lá số giả: bài mẫu viết tay (web/src/du-lieu/bat-tu-mau).
    - Ba ca mẫu (người thật): chỉ ở máy nhà khi bật BAT_TU_CA_MAU=1, đọc qua hàm Python, không có trong bản triển khai.
-   - Hồ sơ khác: {"trang_thai": "chua"} cho tới khi có đường ống luận (Việc 3).
+   - Hồ sơ khác: trả {"trang_thai": "nen"} để trình duyệt dựng bài luận nền (bat_tu/v1).
    - Giả lập để dựng giao diện: &gia=dang trả trạng thái đang luận (lá số giả: bốn chương đầu đã xong), &gia=loi trả lỗi 503. */
 import mau from "@/du-lieu/bat-tu-mau.json";
 import { chayPy } from "@/lib/bat-tu/chay-py";
@@ -24,11 +24,12 @@ export async function GET(req: Request) {
   if (gia === "dang" || gia === "loi") return giaLap(ma, gia);
   if (ma === GIA_BAT_TU.ma) return Response.json({ trang_thai: "xong", ...mau });
   const kq = await chayPy({ bai: ma });
-  if (kq.code !== 0) return Response.json({ trang_thai: "chua" });
+  if (kq.code !== 0) return Response.json({ trang_thai: "nen" }, { headers: { "cache-control": "no-store" } });
   try {
     const j = JSON.parse(kq.out);
-    if (j.chua) return Response.json({ trang_thai: "chua" });
-    return Response.json({ trang_thai: "xong", nguon: j.nguon, phieu_luan: doiPhieuLuan(j.phieu_luan), bai: doiBaiLuan(j.bai_luan) }, { headers: { "cache-control": "no-store" } });
+    if (j.chua) return Response.json({ trang_thai: "nen" }, { headers: { "cache-control": "no-store" } });
+    const bai = doiBaiLuan(j.bai_luan);
+    return Response.json({ trang_thai: "xong", nguon: j.nguon, phieu_luan: doiPhieuLuan(j.phieu_luan, bai), bai }, { headers: { "cache-control": "no-store" } });
   } catch {
     return Response.json({ trang_thai: "loi", loi: "Không đọc được bài luận." }, { status: 500 });
   }

@@ -10,15 +10,15 @@ Tứ Trụ là bốn cặp Can Chi năm, tháng, ngày, giờ; **nhật can** l�
 2. **Có bốn trụ do người xem cung cấp:** kiểm tra hình thức Can Chi, Ngũ Hổ Độn, Ngũ Thử Độn; **chưa coi đó là xác minh lịch sinh**. Khi sách gốc dùng dị bản ranh giới giờ Tý, ghi riêng thay vì sửa bản mệnh của tác giả.
 3. **Thông tin chưa đủ hoặc có tranh chấp:** ghi rõ điểm bất định và, nếu cần, luận song song những phương án trụ có cơ sở; không khẳng định một năm sinh, giờ sinh hoặc ứng kỳ giả định là sự thật.
 
-Đối với người Việt, việc hiểu ngày **dương lịch/âm lịch**, múi giờ lịch sử và địa phương sinh rất quan trọng. Người sinh ở nước ngoài không được mặc định dùng UTC+7. Cũng không được dùng múi giờ hiện hành áp ngược cho mọi năm lịch sử. **Quy ước runtime của dự án:** ca sinh tại Việt Nam từ `1986-01-01` trở đi dùng giờ dân sự hợp pháp `UTC+07:00` làm canonical để lập chi giờ. Giờ mặt trời bình/chân thực là phương án khảo sát riêng, không tự động thay giờ dân sự.
+Đối với người Việt, việc hiểu ngày **dương lịch/âm lịch**, múi giờ lịch sử và địa phương sinh rất quan trọng. Người sinh ở nước ngoài không được mặc định dùng UTC+7. Cũng không được dùng múi giờ hiện hành áp ngược cho mọi năm lịch sử. **Quy ước phiên chạy của dự án:** ca sinh tại Việt Nam từ `1986-01-01` trở đi dùng giờ dân sự hợp pháp `UTC+07:00` làm chuẩn chính thức để lập chi giờ. Giờ mặt trời bình hoặc chân thực là phương án khảo sát riêng, không tự động thay giờ dân sự.
 
 ### Múi giờ lịch sử Việt Nam
 
-Runtime có bảng `calendar/VN_HISTORICAL_TIMEZONE.csv` tóm tắt các mốc civil-time đã kiểm từ IANA tzdb cho Việt Nam/Đông Dương. Không áp UTC+7 ngược cho mọi năm. Giai đoạn trước 1975 phải xét **địa điểm và vùng kiểm soát lịch sử**; đặc biệt miền Nam dùng UTC+8 từ cuối 1959 đến 13/06/1975, trong khi miền Bắc dùng UTC+7 ở giai đoạn hậu chia cắt. Các mốc 1947–1955 có khác biệt vùng và một số thời điểm chiến tranh thiếu dữ liệu hoàn hảo, vì vậy khi nơi sinh/biên giờ làm đổi trụ thì giữ variant hoặc yêu cầu xác nhận thay vì đoán. Các thay đổi này là thay đổi giờ chuẩn lịch sử, không mặc định gọi là DST theo nghĩa mùa hè.
+Phiên chạy hiện tại có bảng `calendar/VN_HISTORICAL_TIMEZONE.csv` tóm tắt các mốc giờ dân sự đã kiểm từ cơ sở dữ liệu múi giờ IANA cho Việt Nam và Đông Dương. Không áp UTC+7 ngược cho mọi năm. Giai đoạn trước 1975 phải xét **địa điểm và vùng kiểm soát lịch sử**; đặc biệt miền Nam dùng UTC+8 từ cuối 1959 đến 13/06/1975, trong khi miền Bắc dùng UTC+7 ở giai đoạn hậu chia cắt. Các mốc 1947–1955 có khác biệt vùng và một số thời điểm chiến tranh thiếu dữ liệu hoàn hảo, vì vậy khi nơi sinh hay biên giờ làm đổi trụ thì giữ phương án đối chiếu hoặc yêu cầu xác nhận thay vì đoán. Các thay đổi này là thay đổi giờ chuẩn lịch sử, không mặc định gọi là giờ mùa hè (DST).
 
 ## 2. Ranh giới năm và tháng theo tiết khí
 
-Theo cách lập Tử Bình theo tiết khí được corpus dự án sử dụng, **trụ năm chuyển ở thời điểm Lập Xuân**, không chuyển tự động lúc 00:00 Tết âm lịch. Trụ tháng dựa trên 12 **tiết khởi tháng** chứ không phải ngày mùng một âm lịch. Cần biết thời điểm giao tiết ở **năm và múi giờ đang xét**.
+Theo cách lập Tử Bình theo tiết khí được kho tư liệu dự án sử dụng, **trụ năm chuyển ở thời điểm Lập Xuân**, không chuyển tự động lúc 00:00 Tết âm lịch. Trụ tháng dựa trên 12 **tiết khởi tháng** chứ không phải ngày mùng một âm lịch. Cần biết thời điểm giao tiết ở **năm và múi giờ đang xét**.
 
 | Tiết khởi tháng | Địa chi tháng | Ghi chú khi lập trụ |
 |---|---|---|
@@ -94,7 +94,7 @@ Khi đã xác nhận can ngày, dùng can **ngày** để khởi can giờ Tý, 
 
 Phạm vi hiện hành (R11): mọi phép lập trụ do `scripts/bazi_calc.py` thực hiện bằng tính toán thiên văn (kinh độ Mặt Trời theo VSOP87D rút gọn, sai số dưới 1 phút so với lịch thiên văn DE421 trong 1900 đến 2050), có múi giờ Việt Nam lịch sử và đổi âm lịch Việt Nam. Hai bảng trong `calendar/` chỉ dùng khi không chạy được Python, theo `engine/01` mục 5. Khi tra tay, vẫn dùng checksum trụ ngày: `1900-01-01 = Giáp Tuất (index 10)` và `index ngày = (số ngày từ mốc + 10) mod 60`, với Giáp Tý = 0; nếu bảng và checksum không khớp thì dừng và báo lỗi dữ kiện.
 
-## 7. Giờ dân sự và giờ mặt trời: không trộn convention
+## 7. Giờ dân sự và giờ mặt trời: không trộn quy ước
 
 ### 7.1. Mặc định vận hành cho Việt Nam hiện đại
 
@@ -104,11 +104,11 @@ Cơ chế **ngưỡng cảnh báo 30 phút** chỉ kích hoạt mở phương á
 
 ### 7.2. Khi nào mới dùng giờ mặt trời
 
-Có hai loại hiệu chỉnh thường được nói đến: độ lệch kinh độ so với kinh tuyến giữa múi giờ, và phương trình thời gian (chênh giờ mặt trời bình – thật). Chỉ dùng khi user chủ động chọn quy ước giờ mặt trời, hoặc một method/source cụ thể đang được khảo sát yêu cầu nó. Khi đã chọn, hai thành phần phải được tính đúng, tách bạch và **mốc phân giờ cũng phải được hiểu trong cùng convention**; không được lấy giờ đã hiệu chỉnh rồi so với ranh của một convention khác.
+Có hai loại hiệu chỉnh thường được nói đến: độ lệch kinh độ so với kinh tuyến giữa múi giờ, và phương trình thời gian (chênh giờ mặt trời bình – thật). Chỉ dùng khi người xem chủ động chọn quy ước giờ mặt trời, hoặc một phương pháp hay tài liệu cụ thể đang được khảo sát yêu cầu nó. Khi đã chọn, hai thành phần phải được tính đúng, tách bạch và **mốc phân giờ cũng phải được hiểu trong cùng quy ước**; không được lấy giờ đã hiệu chỉnh rồi so với ranh của một quy ước khác.
 
-Giờ mặt trời là `method_variant/sensitivity_check`, không âm thầm thay `CIVIL_TIME_CANONICAL`. Nếu variant làm đổi trụ, ghi rõ kết luận nào phụ thuộc variant.
+Giờ mặt trời là phương án phụ để đối chiếu, không âm thầm thay chuẩn giờ dân sự chính thức. Nếu phương án phụ làm đổi trụ, ghi rõ kết luận nào phụ thuộc phương án đó.
 
-Ví dụ về cách ghi hồ sơ: “Giờ sinh theo giấy khai sinh 23:20, địa điểm X, civil time UTC+7. Canonical lập theo civil time. Nếu user yêu cầu khảo sát true-solar, mở phương án riêng và không trộn kết quả với canonical.”
+Ví dụ về cách ghi hồ sơ: “Giờ sinh theo giấy khai sinh 23:20, địa điểm X, giờ dân sự UTC+7. Bản chính thức lập theo giờ dân sự. Nếu người xem yêu cầu khảo sát theo giờ mặt trời thực, mở phương án riêng và không trộn kết quả với bản chính thức.”
 
 ## 8. Đại Vận: khởi vận cần đầu vào đúng
 
@@ -119,10 +119,10 @@ Phép khởi vận trong *Thiên Lý Mệnh Cảo* và tập 01 mô tả quy ư�
 - Không ấn định “hai năm trước và sau chuyển vận đều xấu” thành quy tắc chung.
 - Muốn luận ứng kỳ theo tuổi và năm cụ thể, cần **lịch Đại Vận có cơ sở**, lưu niên, phương pháp tính tuổi/khởi vận và múi giờ đối với mốc sinh.
 
-**Hai ví dụ quy đổi khởi vận để tự kiểm phép tính:**
+**Hai ví dụ quy đổi khởi vận để tự kiểm phép tính (lá số giả):**
 
-1. `30/05/1998 11:30`, năm Mậu Dần, **Dương Nam đi thuận**. Tiết kế tiếp Mang Chủng `06/06/1998 04:13`, chênh `6 ngày 16 giờ 43 phút = 6.6965278 ngày`. Chia 3 được `2.2321759 năm`, quy đổi xấp xỉ `2 năm 2 tháng 24 ngày` nếu lấy 1 tháng quy đổi = 30 ngày. Không được viết thành khoảng 2 năm 2 tháng chỉ vì bỏ phần giờ.
-2. Cùng thời điểm sinh nhưng **Dương Nữ đi nghịch**, đếm về Lập Hạ `06/05/1998 00:03`, chênh `24 ngày 11 giờ 27 phút = 24.4770833 ngày`. Chia 3 được `8.1590278 năm`, xấp xỉ `8 năm 1 tháng 27 ngày`.
+1. `18/05/1992 09:30`, năm Nhâm Thân, **Dương Nam đi thuận**. Tiết kế tiếp Mang Chủng `05/06/1992 17:22`, chênh `18 ngày 7 giờ 52 phút = 18.3278 ngày`. Chia 3 được `6.1093 năm`, quy đổi `6 năm 1 tháng 9 ngày` nếu lấy 1 tháng quy đổi = 30 ngày. Không được viết thành khoảng 6 năm 1 tháng chỉ vì bỏ phần giờ.
+2. Cùng thời điểm sinh nhưng **Dương Nữ đi nghịch**, đếm về Lập Hạ `05/05/1992 13:08`, chênh `12 ngày 20 giờ 22 phút = 12.8486 ngày`. Chia 3 được `4.2829 năm`, quy đổi `4 năm 3 tháng 12 ngày`.
 
 Khi nguồn/hệ khác dùng quy tắc làm tròn khác, ghi rõ quy ước. Không âm thầm đổi 23–24 ngày thành một mốc đẹp hơn để khớp hồ sơ.
 
@@ -152,4 +152,4 @@ Bản kiểm toán 3.1 đã khảo lại trình tự an Mệnh Cung theo *Tam M�
 - Refcheck: `REF-01-003`, `REF-01-004`, `REF-01-016`, `REF-01-018`, `REF-01-019` đã có các lưu ý kiểm toán; dùng trạng thái hiệu đính làm chuẩn, không trích các câu Hán ghép chưa xác nhận.
 - kho kiểm toán dự án: bản gốc đầy đủ được lưu để đối chiếu, không bị xóa.
 
-**Kết luận nghiệp vụ:** tập 01 giúp *lập đúng câu hỏi về dữ kiện*, kiểm tính hợp lệ hình thức và giữ ranh giới của thuật toán. Hai bảng calendar hiện có cho phép tra trong phạm vi đã ghi; điều đó chưa biến tập 01 hoặc checker thành lịch thiên văn tự động đã nghiệm thu mọi mốc.
+**Kết luận nghiệp vụ:** tập 01 giúp *lập đúng câu hỏi về dữ kiện*, kiểm tính hợp lệ hình thức và giữ ranh giới của thuật toán. Hai bảng calendar hiện có cho phép tra trong phạm vi đã ghi; điều đó chưa biến tập 01 hoặc bộ kiểm tra thành lịch thiên văn tự động đã nghiệm thu mọi mốc.

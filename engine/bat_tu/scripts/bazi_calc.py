@@ -8,13 +8,14 @@ quan hệ can chi, Không Vong, Dịch Mã, khởi vận, Đại Vận, Lưu Ni�
 Việt Nam, múi giờ Việt Nam lịch sử.
 
 Cách dùng:
-  python3 bazi_calc.py --ngay 1996-03-01 --gio 14:45 --gioi nu --nam-xem 2026
-  python3 bazi_calc.py --ngay 1996-01-12 --gio 14:45 --gioi nu --am-lich
+  python3 bazi_calc.py --ngay 1994-08-12 --gio 07:20 --gioi nu --nam-xem 2026
+  python3 bazi_calc.py --ngay 1994-07-06 --gio 07:20 --gioi nu --am-lich
   python3 bazi_calc.py --tu-kiem
 
 Dữ liệu VSOP87D: Bretagnon & Francou (1988), rút gọn các số hạng nhỏ.
 """
-VERSION = 'R11-calc 1.2'
+VERSION = 'R11-calc 1.4'
+HOP_DONG = '1.0'
 
 
 # ===========================================================================
@@ -433,7 +434,7 @@ def pair_relations(a, b):
         x = '%s xung %s (lục xung)' % (CHI[ba], CHI[bb])
         kho = [KHO[c] for c in (ba, bb) if c in KHO]
         if kho:
-            x += '; chạm %s, cần xét điều kiện mở khố' % ' và '.join(kho)
+            x += '; tác động vào %s, cần xét điều kiện mở khố' % ' và '.join(kho)
         out.append(x)
         if sa is not None and sb is not None and (frozenset((sa, sb)) in CAN_XUNG or
                                                    (HANH_CAN[sa] + 2) % 5 == HANH_CAN[sb] or (HANH_CAN[sb] + 2) % 5 == HANH_CAN[sa]):
@@ -887,7 +888,7 @@ def render(c, dh):
     if dh:
         a('- Ô %s (%s sinh tháng %s), mức nguồn %s.' % (dh['id'], dh['day_stem'], dh['month_branch'], dh['source_grade']))
         a('- Dụng chính ứng viên: %s' % dh['candidate_main'])
-        a('- Hỷ ứng viên: %s' % dh['candidate_favorable'])
+        a('- Hỉ ứng viên: %s' % dh['candidate_favorable'])
         a('- Kỵ ứng viên: %s' % dh['candidate_unfavorable'])
         a('- Cách dùng: %s' % dh['use_rule'])
     else:
@@ -933,12 +934,12 @@ def render(c, dh):
 # ===========================================================================
 # 9. TỰ KIỂM
 # ===========================================================================
-CASES = [  # (ngày giờ, giới, trụ năm, tháng, ngày, giờ, quy đổi khởi vận)
-    ('1996-03-01 14:45', 'nu', 'Bính Tý', 'Canh Dần', 'Đinh Dậu', 'Đinh Mùi', '8 năm 7 tháng 3 ngày'),
-    ('1998-05-30 11:30', 'nam', 'Mậu Dần', 'Đinh Tỵ', 'Đinh Sửu', 'Bính Ngọ', '2 năm 2 tháng 24 ngày'),
-    ('1996-05-16 11:30', 'nu', 'Bính Tý', 'Quý Tỵ', 'Quý Sửu', 'Mậu Ngọ', '3 năm 7 tháng 25 ngày'),
+CASES = [  # (ngày giờ, giới, trụ năm, tháng, ngày, giờ, quy đổi khởi vận) — toàn bộ là lá số giả kiểm kỹ thuật
+    ('1992-05-18 09:30', 'nam', 'Nhâm Thân', 'Ất Tỵ', 'Giáp Ngọ', 'Kỷ Tỵ', '6 năm 1 tháng 9 ngày'),          # Dương Nam đi thuận
+    ('1995-09-14 14:20', 'nu', 'Ất Hợi', 'Ất Dậu', 'Mậu Thân', 'Kỷ Mùi', '8 năm 1 tháng 26 ngày'),           # Âm Nữ đi thuận
+    ('1994-08-12 07:20', 'nu', 'Giáp Tuất', 'Nhâm Thân', 'Canh Ngọ', 'Canh Thìn', '1 năm 5 tháng 1 ngày'),   # Dương Nữ đi nghịch (mẫu web)
+    ('2001-02-04 03:30', 'nam', 'Tân Tỵ', 'Canh Dần', 'Mậu Tuất', 'Giáp Dần', '0 năm 0 tháng 10 ngày'),      # sát tiết Lập Xuân
     ('1996-04-24 06:45', 'nu', 'Bính Tý', 'Nhâm Thìn', 'Tân Mão', 'Tân Mão', '6 năm 5 tháng 29 ngày'),
-    ('1998-10-26 13:00', 'nam', 'Mậu Dần', 'Nhâm Tuất', 'Bính Ngọ', 'Ất Mùi', None),
 ]
 TET_VN = [(1968, '1968-01-29'), (1985, '1985-01-21'), (2007, '2007-02-17'), (1996, '1996-02-19'),
           (2026, '2026-02-17'), (2000, '2000-02-05'), (1975, '1975-02-11'), (2023, '2023-01-22')]
@@ -966,10 +967,10 @@ def self_test():
         good = got == ds
         ok &= good
         print('%s Tết %d: %s (kỳ vọng %s)' % ('ĐẠT ' if good else 'LỖI ', yy, got, ds))
-    kq = tim_ngay('Bính Tý, Canh Dần, Đinh Dậu, Đinh Mùi')
-    good = any(x.startswith('01/03/1996') for x in kq)
+    kq = tim_ngay('Giáp Tuất, Nhâm Thân, Canh Ngọ, Canh Thìn')
+    good = any(x.startswith('12/08/1994') for x in kq)
     ok &= good
-    print('%s tra ngược Tứ Trụ ca 1: %s' % ('ĐẠT ' if good else 'LỖI ', '; '.join(kq)))
+    print('%s tra ngược Tứ Trụ mẫu: %s' % ('ĐẠT ' if good else 'LỖI ', '; '.join(kq)))
     bad = 0
     d0 = date(1900, 3, 1)
     for i in range(0, 55000, 7):
@@ -1008,12 +1009,12 @@ def main(argv=None):
     ap.add_argument('--mien', choices=['bac', 'nam'], help='Miền (chỉ cần cho người sinh ở Việt Nam 1947-1975)')
     ap.add_argument('--doi-ngay', choices=['00', '23'], default='00', help='Quy ước đổi ngày (mặc định 00)')
     ap.add_argument('--nam-xem', type=int, help='Năm bắt đầu Lưu Niên (mặc định năm hiện tại)')
-    ap.add_argument('--so-nam', type=int, default=5, help='Số năm Lưu Niên (mặc định 5)')
+    ap.add_argument('--so-nam', type=int, default=5, help='Số năm Lưu Niên từ 1 đến 20 (mặc định 5)')
     ap.add_argument('--lich-am-tz', type=float, help='Ép múi giờ tính âm lịch (7 hoặc 8)')
     ap.add_argument('--json', action='store_true', help='Xuất JSON thay vì phiếu Markdown')
     ap.add_argument('--luu', help='Ghi phiếu ra tệp (Markdown hoặc JSON theo --json)')
     ap.add_argument('--tu-kiem', action='store_true', help='Chạy bộ tự kiểm')
-    ap.add_argument('--tim-ngay', help='Tra ngược: liệt kê ngày dương lịch ứng với Tứ Trụ, ví dụ "Bính Tý, Canh Dần, Đinh Dậu, Đinh Mùi"')
+    ap.add_argument('--tim-ngay', help='Tra ngược: liệt kê ngày dương lịch ứng với Tứ Trụ, ví dụ "Giáp Tuất, Nhâm Thân, Canh Ngọ, Canh Thìn"')
     ap.add_argument('--tu-nam', type=int, default=1900, help='Năm đầu khi tra ngược')
     ap.add_argument('--den-nam', type=int, default=2100, help='Năm cuối khi tra ngược')
     a = ap.parse_args(argv)
@@ -1032,6 +1033,9 @@ def main(argv=None):
         for x in kq or ['không có ngày nào; kiểm lại Tứ Trụ (can tháng, can giờ phải khớp can năm, can ngày)']:
             print('- ' + x)
         return 0
+    if not 1 <= a.so_nam <= 20:
+        print('LỖI: --so-nam phải nằm trong khoảng 1 đến 20.', file=sys.stderr)
+        return 2
     if not (a.ngay and a.gio and a.gioi):
         ap.error('cần --ngay, --gio và --gioi')
     if a.gioi == 'nữ':
@@ -1059,7 +1063,7 @@ def main(argv=None):
     dh = find_dieu_hau(c['nhat_chu']['can'], c['nguyet_lenh']['chi'])
     if a.json:
         c['dieu_hau'] = dh
-        c['script'] = {'phien_ban': VERSION, 'sha256': SELF_SHA}
+        c['script'] = {'phien_ban': VERSION, 'hop_dong': HOP_DONG, 'sha256': SELF_SHA}
         out = json.dumps(c, ensure_ascii=False, indent=1)
     else:
         out = render(c, dh)

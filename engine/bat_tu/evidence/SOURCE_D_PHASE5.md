@@ -1,6 +1,6 @@
 # Thẻ nguồn D_PHASE5
 
-Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. CASE có đủ phần chart/điều kiện mới dùng làm analogue; RULE_ONLY là nền nguyên lý. Lời nguồn thuật khác dữ kiện đã xác minh, Project inference khác lời nguồn. Không đổi chart hoặc nhập ca kế tiếp.
+Đơn vị trích dưới đây giữ nguyên văn bản và lớp chú. Hồ sơ ca bệnh (`CASE`) có đủ lá số và điều kiện mới dùng làm ca đối chiếu tương đồng; quy tắc đơn lẻ (`RULE_ONLY`) chỉ là nền nguyên lý. Lời sách nguồn thuật lại khác với dữ kiện đã xác minh; nhận xét dự án khác với lời sách nguồn. Không sửa lá số hay gộp ca kế tiếp.
 
 ## D501
 
@@ -8,7 +8,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Chương 25. Bệnh Tật
@@ -41,7 +41,7 @@ cần một thần có lực, chế hóa phù hợp, thì một đời không ta
 không khuyết là tốt, sinh mà không khắc là hòa vậy.
 ```
 
-Project inference: Ngay trong chương Bệnh Tật, đủ hành/thiếu hành không được dùng như bảng chẩn đoán.
+Nhận xét dự án: Ngay trong chương Bệnh Tật, đủ hành/thiếu hành không được dùng như bảng chẩn đoán.
 
 Giới hạn: Historical medical symbolism and claims, not diagnostic evidence.
 
@@ -51,7 +51,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: RULE_ONLY.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Huyết khí loạn, cả đời nhiều bệnh tật.
@@ -72,7 +72,7 @@ ngấm thủy. Lý này là ngũ hành đảo điên tương khắc, phạm ch�
 tật.
 ```
 
-Project inference: Tượng nghĩa bệnh truyền thống không tương đương chẩn đoán y khoa.
+Nhận xét dự án: Tượng nghĩa bệnh truyền thống không tương đương chẩn đoán y khoa.
 
 Giới hạn: Mixed original/Nhâm commentary, not modern medical evidence.
 
@@ -82,7 +82,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 437 - Quý Mùi - Giáp Dần - Mậu Tuất - Canh Thân
@@ -96,7 +96,7 @@ cùng thể dụng không nghịch, thọ đến 90, thông minh hiểu biết, 
 thịnh cháu nhiều, danh lợi phúc thọ đều đủ, một đời không tai họa không bệnh tật.
 ```
 
-Project inference: Ca437 lời kể thọ/khỏe của nguồn; không thành bảo đảm sức khỏe cho người mới.
+Nhận xét dự án: Ca437 lời kể thọ/khỏe của nguồn; không thành bảo đảm sức khỏe cho người mới.
 
 Giới hạn: Source-reported case, not independently verified biography or universal prediction rule.; Original spelling and all source chart data retained; no outcome-based repairs.
 
@@ -106,7 +106,7 @@ TTT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 291 - Canh Thìn - Mậu Dần - Ất Dậu - Nhâm Ngọ
@@ -117,7 +117,7 @@ thuần túy trung hòa. Chồng làm quan nhị phẩm, 5 con 23 cháu, cả đ
 chồng yêu nhau, thọ hơn 80 tuổi, không bệnh mà chết, hậu duệ đều hiển quý.
 ```
 
-Project inference: Ca nữ291 là đối chiếu lời kể, không dùng làm bảo đảm/ước tính tuổi thọ.
+Nhận xét dự án: Ca nữ291 là đối chiếu lời kể, không dùng làm bảo đảm/ước tính tuổi thọ.
 
 Giới hạn: Source-reported case, not independently verified biography or universal prediction rule.; Original spelling and all source chart data retained; no outcome-based repairs.
 
@@ -127,13 +127,13 @@ MP; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Khôn tạo: Tân Kỷ Kỷ MậuMão Hợi Tỵ ThìnBốn tuổi vận: Canh Tân Nhâm Quý GiápTý Sửu Dần Mão ThìnNữ tử này tẩu Giáp Thìn đại vận lừa gạt 300 vạn, Quý Mùi năm 5 nguyệt tạm giam, Giáp Thân năm hình phạt 20 năm.Nguyên cục có Hợi Thìn tù ngục tinh, Tỵ hỏa dương bị âm tối. Duy Mão có thể sinh Tỵ, sợ Thìn vận, Thìn hại ngã Mão không thể sinh Tỵ, nên tù tai. Ứng Quý Mùi năm, Quý đến Thìn đến.
 ```
 
-Project inference: Ca nữ hậu nghiệm pháp lý theo nguồn; chỉ kiểm mức sự kiện, không gán tội cho lá số mới.
+Nhận xét dự án: Ca nữ hậu nghiệm pháp lý theo nguồn; chỉ kiểm mức sự kiện, không gán tội cho lá số mới.
 
 Giới hạn: Reported legal case only; no identity classifier or generalized prediction rule.
 
@@ -143,13 +143,13 @@ MP; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Càn: Quý Đinh Đinh Bính Bính Ất Giáp Quý NhâmMão Tỵ Tỵ Ngọ Thìn Mão Dần Sửu TýMệnh này là tiết dụng ấn tinh và với lại quy lộc là dụng, hành Sửu vận hại Ngọ, nhất định bất thuận, ra sao bất thuận? Quan tinh đến xung, là cùng thủ trưởng bất hòa ý. Nhưng Ngọ vượng Sửu nhược, quan với lại không thể hại hắn, chỉ làm cho hắn khó chịu. Đến Quý Mùi năm xung Sửu hợp Ngọ, giải Sửu Ngọ chi hại, chiến thắng đối thủ, ứng cát. Dần vận cả đời lộc nhân tiện phát tài. Dần Tỵ hại là lên tòa án vân vân. Quý Sửu vận hại Ngọ vậy bất hảo, Quý biểu bề trên, thực tế là cùng đạo sư bất hòa, Quý Mùi năm tốt nghiệp nguyên nhân Sửu Mùi xung giải Sửu Ngọ hại, năm này hắn đánh bại đạo sư.
 ```
 
-Project inference: Trong ngữ cảnh đây là mở ứng tượng, chưa phải hậu nghiệm kiện tụng của ca tốt nghiệp.
+Nhận xét dự án: Trong ngữ cảnh đây là mở ứng tượng, chưa phải hậu nghiệm kiện tụng của ca tốt nghiệp.
 
 Giới hạn: First four stem/branch columns are natal; subsequent columns are the explicitly printed fortune sequence, with no ages printed.; Court wording is a forecast/open application, not a reported lawsuit outcome; graduation/advisor disagreement is reported.
 
@@ -159,13 +159,13 @@ LT; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 ● Càn tạo : Cha mẹ ly dịtân mậu canh kỷ ( ngọ mùi dần mão ) hợi tuất dần mãoĐại vận : 8 tuổi vận đinh bính ất giápdậu thân mùi ngọTrải qua : Thân dậu vận không học tập, đánh nhau. Năm kỷ tị 19 tuổi có đại sự xảy ra, đánh giáo viên, sau bồi thường tiền rồi bị đuổi học. Cha mẹ năm quý mùi khi hắn mới ba tuổi ly hôn, sống cùng mẹ. Phân tích : Hợi là mẹ, mão là cha. Vì sao mão làm cha, bởi vì mão hợp tuất, hợp đến cung vị phụ thân. Hợi bị tuất khắc mà hợp đến dần, ý xa cách cha, dần là cha dượng.
 ```
 
-Project inference: Tranh chấp, bồi thường và hình sự là các mức khác nhau.
+Nhận xét dự án: Tranh chấp, bồi thường và hình sự là các mức khác nhau.
 
 Giới hạn: Source reports compensation and expulsion, not a criminal conviction.; The shared source case does not establish a causal link from parental divorce to violence.
 
@@ -175,12 +175,12 @@ TB; {"offset_convention": "0-based Unicode code points; end exclusive", "start_c
 
 Case readiness: SELF_CONTAINED_SOURCE_CASE_FOR_METHOD_COMPARISON.
 
-### Coherent source unit
+### Đơn vị trích liền mạch
 
 ```text
 Ví dụ Càn tạo:Giáp Kỷ Mậu CanhThìn Tỵ Dần ThânHành Quý Dậu vận Đinh Sửu năm sẽ có chuyện gì?Một Dịch hữu đáp năm này ấn tinh Tỵ hỏa bị hợp phá, mẫu thân đã chết; khác Dịch hữu nói thân thể hắn có bệnh, hai tròng mắt hoặc trái tim xảy ra vấn đề. Thực tế người thứ nhất sai lầm, người thứ hai cơ bản chính xác, năm này hai tròng mắt mù. Nguyên nhân Tỵ hỏa là nhật chủ chi lộc, nguyên thần Dần mộc bị khắc phá, Dần mộc tại nhật trụ, lộc cùng nhật trụ đều là chủ, nên là chính mình chuyện. Nếu Dần tại chi năm bị phá, khả phán quyết mẫu thân tử vong.
 ```
 
-Project inference: Ca Ấn/lộc nhắc phải xác định event owner; không dùng tượng mẹ/đương số lẫn nhau.
+Nhận xét dự án: Ca Ấn/lộc nhắc phải xác định đúng chủ thể chịu tác động; không dùng lẫn lộn tượng của mẹ và của đương số.
 
 Giới hạn: Quý Dậu fortune and Đinh Sửu year are given; no complete fortune chronology.; Source claims a realized blindness outcome and a rejected mother-death reading; not independent medical evidence.

@@ -28,7 +28,8 @@ from mien_khac import dich_ma, khong_vong
 from kiem_nen import kiem as kiem_nen
 from to_cong import tt_can
 
-VERSION = 'R12-may 1.1'
+VERSION = 'R12-may 1.3'
+HOP_DONG = '1.0'
 HANH = ['Mộc', 'Hỏa', 'Thổ', 'Kim', 'Thủy']
 PREFIX = {'Chính Quan': 'CQ', 'Tài': 'TA', 'Ấn': 'AN', 'Thực Thần': 'TH', 'Thất Sát': 'SA', 'Thương Quan': 'TG', 'Dương Nhận': 'DN', 'Lộc Kiếp': 'LK'}
 MA_VAN = {m: (t, d) for m, t, d, n in V}
@@ -77,7 +78,7 @@ def chay(P, nen=None):
     bk = TEN[tt_can(nc, TANG[tru[1][1]][0])]
     ma_bk = [m for m, t, d, n in V if bk != cu['cach'] and m.startswith(PREFIX.get(bk, '??') + '-')]
     hn = hon_nhan(tru, gioi)
-    R = {'script': VERSION, 'tu_tru': [c + ' ' + z for c, z in tru], 'gioi': gioi,
+    R = {'script': {'phien_ban': VERSION, 'hop_dong': HOP_DONG}, 'tu_tru': [c + ' ' + z for c, z in tru], 'gioi': gioi,
          'luc_ngu_hanh': {h: round(v, 3) for h, v in f['tl'].items()},
          'the_tinh_cach_may': sorted(set(tt + hoa)), 'f14': f14,
          'cach_may': {'cach': cu['cach'], 'chu': cu['chu'], 'cach_lay': cu['cach_lay'], 'than': cu['than'],
@@ -105,7 +106,8 @@ def chay(P, nen=None):
 
 def in_md(R):
     L = []; w = L.append; c = R['cach_may']
-    w('# PHIẾU MÁY R12 (%s)%s\n' % (R['script'], ', bước 2' if R['nen'] else ', bước 1'))
+    pb = R['script']['phien_ban'] if isinstance(R.get('script'), dict) else R.get('script')
+    w('# PHIẾU MÁY R12 (%s)%s\n' % (pb, ', bước 2' if R['nen'] else ', bước 1'))
     w('Tứ trụ: ' + ' | '.join(R['tu_tru']) + '; giới: ' + R['gioi'] + '\n')
     w('## Đo được\n')
     w('- Lực ngũ hành: ' + ', '.join(f'{h} {v:.0%}' for h, v in sorted(R['luc_ngu_hanh'].items(), key=lambda x: -x[1])))
@@ -118,12 +120,12 @@ def in_md(R):
     w('\n## Lục thân\n')
     lt = R['luc_than']
     w(f"- Sao phối ngẫu: {', '.join(lt['sao'])} ({lt['ly_do_sao']}); cung {lt['cung']} ({lt['cung_thap_than']})")
-    w('- Vị trí sao: ' + ('; '.join(f'{v} {l} {x}' for v, l, x in lt['sao_vi_tri']) or 'không có'))
+    w('- Vị trí sao: ' + ('; '.join(f'{l} ({v}, {x})' for v, l, x in lt['sao_vi_tri']) or 'không có'))
     w('- Gợi ý thẻ: ' + ('; '.join(lt['goi_y']) or 'không'))
     w('\n## Dịch mã, không vong\n')
     dm = R['dich_ma_tu_binh'] or {}
     w(f"- Dịch mã (Tử Bình, như Phiếu lá số): theo chi năm là {dm.get('theo_chi_nam', '?')}, theo chi ngày là {dm.get('theo_chi_ngay', '?')}; có trong nguyên cục: {', '.join(dm.get('co_trong_nguyen_cuc') or []) or 'không'}. Đây là dịch mã dùng chính.")
-    w('- Dịch mã mở rộng (Manh phái, thẻ DC-01, phủ cả ba chi của tam hợp đối diện nên rất rộng; chỉ là nguồn thứ hai, không tự thành kết luận): ' + ('; '.join(f"từ chi {d['goc']} thấy {d['chi']} ở trụ {d['vi_tri']}" + (f" (bị hợp với {','.join(d['bi_hop'])})" if d['bi_hop'] else '') for d in R['dich_ma_manh_phai']) or 'không'))
+    w('- Dịch mã mở rộng (Manh phái, thẻ DC-01, phủ cả ba chi của tam hợp đối diện nên rất rộng; chỉ là nguồn thứ hai, không tự thành kết luận): ' + ('; '.join(f"từ chi {d['goc']} thấy {d['chi']} ở {d['vi_tri'] if str(d['vi_tri']).startswith('trụ') else 'trụ ' + str(d['vi_tri'])}" + (f" (bị hợp với {','.join(d['bi_hop'])})" if d['bi_hop'] else '') for d in R['dich_ma_manh_phai']) or 'không'))
     kv = R['khong_vong'] or {}
     for k, ten in (('theo_tru_ngay', 'trụ ngày'), ('theo_tru_nam', 'trụ năm')):
         if kv.get(k): w(f"- Không vong theo {ten} (tuần {kv[k]['tuan']}): {', '.join(kv[k]['chi'])}; chi nguyên cục rơi vào: {', '.join(kv[k]['chi_nguyen_cuc_roi_vao']) or 'không'}")
@@ -142,8 +144,8 @@ def in_md(R):
     for d in R['dai_van']:
         w(f"| {d['can_chi']} | {d['tu']}–{d['den']} | {d['tuoi']} | {d['phu_uc']:+d} | " + ' | '.join(f"{b['diem']:+d} ({b['so_voi_phu_uc']}): {b['chi_tiet']}" for b in d['bang'].values()) + ' |')
     w('\nĐiểm dương là thuận, âm là nghịch. Bảng cách do máy chọn và phù ức đơn giản đều chưa hơn đoán bừa khi dùng một mình (knowledge/XAU_CHUOI_VA_DO_CHAC.md mục 4): đây là tư liệu, vận phải viết bằng lập luận từng ca. Vận "hai mặt" phải viết cả hai mặt.')
-    w('\n## Lưu niên: năm chạm sao hoặc cung phối ngẫu (dữ kiện thô)\n')
-    w('| Năm | Can chi | Chạm sao | Chạm cung | Dịch mã (Tử Bình) | Dịch mã mở rộng (Manh phái) |'); w('| --- | --- | --- | --- | --- | --- |')
+    w('\n## Lưu niên: năm tác động vào sao hoặc cung phối ngẫu (dữ kiện thô)\n')
+    w('| Năm | Can chi | Tác động sao | Tác động cung | Dịch mã (Tử Bình) | Dịch mã mở rộng (Manh phái) |'); w('| --- | --- | --- | --- | --- | --- |')
     for y in R['luu_nien']:
         w(f"| {y['nam']} | {y['can_chi']} | {', '.join(y['cham_sao']) or '-'} | {', '.join(y['cham_cung']) or '-'} | {', '.join(y['dich_ma']) or '-'} | {', '.join(y['dich_ma_manh_phai']) or '-'} |")
     w('\nCột này không phải lựa chọn năm. Khoảng năm tình cảm do mô hình luận từ tổng thể (engine/03 mục 6).')

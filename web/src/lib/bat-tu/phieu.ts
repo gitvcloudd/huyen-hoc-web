@@ -26,23 +26,32 @@ export type TruPhieu = {
   tru: string; can_chi: string; can: string; chi: string; hanh_can: string; hanh_chi: string; thap_than_can: string;
   tang_can: TangCan[]; truong_sinh_nhat_chu: { he_duong_thuan_am_nghich: string; he_ngu_hanh_dong_hanh: string };
 };
-export type ThangLuu = { thang: number; tiet: string; can_chi: string; tu: string; den: string; thap_than_can: string; dai_van: string; quan_he: string[] };
-export type NamLuu = { nam: number; can_chi: string; hieu_luc: string; tuoi_duong_lich: number; tuoi_mu: number; thap_than_can: string; tang_can_chi: string[]; theo_dai_van: { dai_van: string; quan_he: string[] }[]; ghi_chu: string[]; luu_nguyet: ThangLuu[] };
+export type ThangLuu = { thang: number; tiet: string; can_chi: string; tu: string; den: string; thap_than_can: string; dai_van: string; quan_he: string[]; ghi_chu?: string[] };
+export type NamLuu = { nam: number; can_chi: string; hieu_luc: string; tuoi_duong_lich: number; tuoi_mu: number; thap_than_can: string; tang_can_chi: string[]; giao_van_trong_nam?: string[]; theo_dai_van: { dai_van: string; quan_he: string[] }[]; ghi_chu: string[]; luu_nguyet: ThangLuu[] };
 export type DaiVan = { thu_tu: number; can_chi: string; tu: string; den: string; tuoi: string; thap_than_can: string; tang_can_chi: string[]; quan_he_voi_nguyen_cuc: string[] };
 export type Phieu = {
   dau_vao: Record<string, string>; am_lich: { chuoi: string };
-  tu_tru: TruPhieu[]; nhat_chu: { can: string; hanh: string; am_duong: string }; nguyet_lenh: { chi: string; mua: string };
+  tu_tru: TruPhieu[]; nhat_chu: { can: string; hanh: string; am_duong: string }; nguyet_lenh: { chi: string; mua: string; ban_khi?: string; hanh_ban_khi?: string };
+  dieu_hau?: { id?: string };
+  thong_can?: { can: string; goc?: unknown[] }[];
   quan_he_nguyen_cuc: { giua: string; quan_he: string[] }[];
-  khong_vong: { theo_tru_ngay: { chi: string[]; chi_nguyen_cuc_roi_vao: string[] }; theo_tru_nam?: { chi: string[]; chi_nguyen_cuc_roi_vao: string[] } };
+  to_hop_ba_chu?: string[];
+  tiet?: { tiet_truoc?: string; luc_tiet_truoc?: string; tiet_sau?: string; luc_tiet_sau?: string };
+  ranh_gio?: { canh?: string };
+  khong_vong: { theo_tru_ngay: { tuan?: string; chi: string[]; chi_nguyen_cuc_roi_vao: string[] }; theo_tru_nam?: { tuan?: string; chi: string[]; chi_nguyen_cuc_roi_vao: string[] } };
   dich_ma: { co_trong_nguyen_cuc: string[] };
   khoi_van: { chieu: string; quy_doi: string; ngay_khoi_van: string };
   dai_van: DaiVan[]; luu_nien: NamLuu[]; canh_bao: string[];
-  script: { phien_ban: string };
+  script: { phien_ban: string; hop_dong?: string; sha256?: string };
 };
 export type PhieuMay = {
   luc_ngu_hanh: Record<string, number>;
   cach_may: { cach: string; chu: string; cach_lay: string; than: string; ma_van: string[] };
-  nen: unknown; script?: unknown;
+  f14?: number;
+  the_tinh_cach_may?: string[];
+  luc_than?: { sao?: string[]; cung?: string; cung_thap_than?: string; sao_vi_tri?: [string, string, string][]; goi_y?: string[] };
+  dich_ma_manh_phai?: { vi_tri: string }[];
+  nen: unknown; script?: string | { phien_ban: string; hop_dong?: string };
 };
 
 /* ---------------- Quan hệ nguyên cục → đường nối ---------------- */

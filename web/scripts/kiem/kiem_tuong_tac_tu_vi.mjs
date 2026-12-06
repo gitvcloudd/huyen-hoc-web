@@ -55,6 +55,24 @@ console.log("== Máy tính 1536 (Tử Vi cuộn dọc 1240px)");
   }));
   ok(t3.dai === 12 && t3.hoa === 4 && t3.hanh === 5 && t3.radar === 0, "đủ 12 Đại hạn, 4 ô Tứ Hóa, 5 màu Ngũ hành, bỏ hẳn Radar", JSON.stringify(t3));
 
+  // Từ điển sao tương tác (#tv-xem -> #tv-sao-pop) & nút Chép cho AI
+  const saoBtn = p.locator("#tv-xem .tv-sao-btn").first();
+  const tenSaoBtn = (await saoBtn.getAttribute("data-sao")) || "";
+  await saoBtn.click(); await p.waitForTimeout(180);
+  const pop = await p.evaluate(() => ({
+    mo: !!document.querySelector("#tv-sao-pop"),
+    ten: document.querySelector("#tv-sao-pop h3")?.textContent || "",
+    hanh: document.querySelector("#tv-sao-pop .tv-sao-hanh")?.textContent || "",
+  }));
+  ok(pop.mo && pop.ten === tenSaoBtn && Boolean(pop.hanh), "bấm sao ở Hộp xem nhanh mở Popover giải nghĩa + Ngũ hành", JSON.stringify(pop));
+  await p.keyboard.press("Escape"); await p.waitForTimeout(150);
+  ok(await p.evaluate(() => !document.querySelector("#tv-sao-pop") && document.activeElement?.classList.contains("tv-sao-btn")), "Esc đóng Popover giải nghĩa sao và trả tiêu điểm về nút sao");
+
+  await p.locator("#chepAiB").click(); await p.waitForTimeout(200);
+  const aiTxtTV = await p.evaluate(() => window.__hhChepAI || "");
+  const soCungAI = (aiTxtTV.match(/### Cung /g) || []).length;
+  ok(aiTxtTV.includes("# Dữ liệu lá số Tử Vi") && soCungAI === 12 && !aiTxtTV.includes("Lá số mẫu"), "Chép cho AI (Tử Vi): xuất đủ 12 cung Markdown, ẩn tên mẫu", `soCung=${soCungAI}`);
+
   // Tải về PNG & In PDF
   await p.locator("#taiB").click(); await p.waitForTimeout(150);
   let r = await p.evaluate(() => ({ hien: !document.querySelector(".tai-m").hidden, fo: document.activeElement.dataset.tai }));

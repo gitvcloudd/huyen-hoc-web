@@ -21,20 +21,40 @@ try:  # Windows: in tiếng Việt không lỗi
 except Exception:
     pass
 
-VERSION = 'R12-phieu 2.0'
+VERSION = 'R12-phieu 2.2'
 CAN = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý']
 CHI = ['Tý', 'Sửu', 'Dần', 'Mão', 'Thìn', 'Tỵ', 'Ngọ', 'Mùi', 'Thân', 'Dậu', 'Tuất', 'Hợi']
 QH = ['xung', 'hợp', 'hại', 'phá', 'hình']
-DAI_TRA = ['ý chí vững vàng', 'ý chí kiên định', 'tư duy thực tế', 'đầu óc thực tế', 'tinh thần tự chủ',
+DO_CHAC_HOP_LE = ('nói thẳng', 'nói kèm điều kiện', 'xu hướng')
+DAI_TRA = ['ý chí vững vàng', 'tư duy thực tế', 'đầu óc thực tế', 'tinh thần tự chủ',
            'bản lĩnh vững vàng', 'đứng mũi chịu sào', 'chính kiến rõ ràng', 'coi trọng gia đình',
            'có trách nhiệm', 'sống tình cảm', 'cân bằng công việc', 'cân bằng giữa công việc', 'khám sức khỏe định kỳ',
            'khám định kỳ', 'nghỉ ngơi hợp lý', 'chi tiêu hợp lý', 'quản lý tài chính tốt', 'nỗ lực không ngừng',
            'cần cố gắng', 'thành công', 'may mắn', 'quý nhân giúp đỡ', 'cơ hội và thách thức', 'vừa có thuận lợi vừa có khó khăn']
-TRUONG_K = ['lời', 'căn cứ', 'cảnh', 'điều kiện']
+TRUONG_K = ['lời', 'căn cứ', 'cảnh', 'điều kiện', 'độ chắc']
 HANH_HE = {'Mộc': ['gan', 'mật', 'gân'], 'Hỏa': ['tim', 'tuần hoàn', 'mắt', 'giấc ngủ', 'huyết'],
            'Thổ': ['tiêu hóa', 'cơ bắp', 'dạ dày'], 'Kim': ['hô hấp', 'phổi', 'da', 'đại tràng'],
            'Thủy': ['thận', 'tiết niệu', 'xương', 'tai', 'nội tiết']}
 SO_K = {1: 6, 2: 6, 3: 6, 4: 6, 5: 6, 6: 5, 7: 3, 8: 3, 9: 3}
+
+
+def la_chip_a5(nhan, kho_qh):
+    """Kiểm một chip căn cứ có theo chuẩn R12.3 (A5): C/NC, chữ+trụ, quan hệ phiếu, hoặc vận+năm."""
+    s = re.sub(r'\s*\((?:CC2-\d{2}|[A-Z]{1,3}-\d{1,2}|T[1-6]|K1)\)\s*', ' ', nhan).strip()
+    if re.match(r'^(NC|C\d+|NEN|KN|D3|T5|H7)\b', s):
+        return True
+    if re.search(r'(?:đại vận|lưu niên)\s+(?:\d{4}|[^\s)]+\s+[^\s)]+)', s, re.I) or re.search(
+        r'\b(?:' + '|'.join(CAN) + r')\s+(?:' + '|'.join(CHI) + r')\s*\((?:đại vận|lưu niên|đại hạn)[^)]+\)', s, re.I
+    ):
+        return True
+    co_chu = any(re.search(r'(?<![A-Za-zÀ-ỹĐđ])' + c + r'(?![A-Za-zÀ-ỹĐđ])', s) for c in CAN + CHI)
+    if co_chu and re.search(r'\b(năm|tháng|ngày|giờ)\b|cung\s+(?:ngày|phu|thê|phối ngẫu)|trụ\s+(?:năm|tháng|ngày|giờ)', s, re.I):
+        return True
+    for m in re.finditer(r'(%s|%s)\s+(?:%s)\s+(%s|%s)' % ('|'.join(CAN), '|'.join(CHI), '|'.join(QH) + '|bán hợp|tam hợp|củng hợp|tam hội|tự hình', '|'.join(CAN), '|'.join(CHI)), s):
+        return True
+    if co_chu and any(q in s.lower() for q in ('hợp', 'xung', 'hình', 'hại', 'phá', 'củng', 'hội', 'phản ngâm', 'phục ngâm')):
+        return True
+    return False
 
 
 def words(t):
@@ -107,6 +127,22 @@ def main(argv=None):
         if lay(ten) is None:
             loi.append('Thiếu phần "## %s".' % ten)
 
+    # Cấu trúc lá số (A3; tương thích ngược Bộ máy lá số)
+    bm_sec = 'Cấu trúc lá số' if lay('Cấu trúc lá số') is not None else ('Bộ máy lá số' if lay('Bộ máy lá số') is not None else None)
+    if bm_sec is None:
+        loi.append('Thiếu phần "## Cấu trúc lá số".')
+    bm_lines = lay(bm_sec) if bm_sec else []
+    for bm_ma in ('BM_NEN', 'BM_CAN', 'BM_CHI'):
+        bm_d = next((l for l in bm_lines if re.match(r'^%s\s*\|' % bm_ma, l)), None)
+        if not bm_d:
+            loi.append('Phần "## %s" thiếu dòng "%s | lời: ... | căn cứ: ...".' % (bm_sec or 'Cấu trúc lá số', bm_ma))
+        else:
+            fbm = fields([p.strip() for p in bm_d.split('|')[1:]])
+            if len(words(fbm.get('lời', ''))) < 6:
+                loi.append('%s: thiếu hoặc lời giải thích quá ngắn (< 6 từ).' % bm_ma)
+            if not fbm.get('căn cứ'):
+                loi.append('%s: thiếu trường "căn cứ:".' % bm_ma)
+
     # Cơ chế
     ma_c = set()
     for l in lay('Cơ chế') or []:
@@ -121,14 +157,31 @@ def main(argv=None):
     # Dòng NC
     nc = next((l for l in (lay('Nền') or []) if re.match(r'^NC\s*\|', l)), None)
     if not nc:
-        loi.append('Phần Nền thiếu dòng "NC | nhật chủ: ... | thân: ... | dòng khí: ... | đầu ra: ... | vướng: ... | hỉ kỵ: ... | điều hậu: ...".')
+        loi.append('Phần Nền thiếu dòng "NC | nhật chủ: ... | thân: ... | hướng sinh hóa: ... | biểu hiện: ... | điểm vướng: ... | hỉ kỵ: ... | điều hậu: ...".')
     else:
         fn = fields([p.strip() for p in nc.split('|')[1:]])
-        for t in ('nhật chủ', 'thân', 'dòng khí', 'đầu ra', 'vướng', 'hỉ kỵ'):
+        for t in ('nhật chủ', 'thân', 'hỉ kỵ'):
             if not fn.get(t):
                 loi.append('NC: thiếu trường "%s:".' % t)
-        if fn.get('đầu ra') and not re.search(r'(tĩnh|động)', fn['đầu ra']):
-            loi.append('NC: "đầu ra:" phải nói đầu ra tĩnh hay động.')
+        for moi, cu in (('hướng sinh hóa', 'dòng khí'), ('biểu hiện', 'đầu ra'), ('điểm vướng', 'vướng')):
+            if not (fn.get(moi) or fn.get(cu)):
+                loi.append('NC: thiếu trường "%s:".' % moi)
+        bieu_hien = fn.get('biểu hiện') or fn.get('đầu ra')
+        if bieu_hien and not re.search(r'(tĩnh|động)', bieu_hien):
+            loi.append('NC: "biểu hiện:" phải nói biểu hiện tĩnh hay động.')
+
+    # Câu định giọng (A4)
+    dg = next((l for l in (lay('Nền') or []) if re.match(r'^DG\s*\|', l)), None)
+    if not dg:
+        loi.append('Phần Nền thiếu dòng "DG | câu: <một câu định giọng riêng của lá số>".')
+    else:
+        fdg = fields([p.strip() for p in dg.split('|')[1:]])
+        cau_dg = fdg.get('câu', '')
+        if len(words(cau_dg)) < 10:
+            loi.append('DG: câu định giọng quá ngắn (%d từ, cần ít nhất 10 từ).' % len(words(cau_dg)))
+        for g in DAI_TRA:
+            if g in cau_dg.lower():
+                loi.append('DG: câu định giọng chứa cụm đại trà "%s".' % g)
 
     # Chân dung
     cd = [l for l in (lay('Chân dung riêng') or []) if re.match(r'^P\d+\s*\|', l)]
@@ -144,13 +197,15 @@ def main(argv=None):
         if not fields([p.strip() for p in l.split('|')[1:]]).get('không phải'):
             loi.append('Nét chân dung "%s..." thiếu trường "không phải:" (nét trái ngược mà người này không có).' % l[:50])
     if cd and co_nc < 2:
-        loi.append('Cần ít nhất hai nét chân dung trỏ tới NC (đọc từ dòng khí và đầu ra), hiện có %d.' % co_nc)
+        loi.append('Cần ít nhất hai nét chân dung trỏ tới NC (đọc từ hướng sinh hóa và biểu hiện), hiện có %d.' % co_nc)
+    for l in cd:
         for g in DAI_TRA:
             if g in l.lower():
                 loi.append('Nét chân dung có cụm đại trà "%s": "%s...".' % (g, l[:60]))
 
     # Kết luận theo chương
     tat_ca = []
+    tong_chip, chip_chuan, chip_la = 0, 0, []
     for so in range(1, 10):
         dong = []
         for k, v in sec.items():
@@ -175,6 +230,12 @@ def main(argv=None):
             for t in TRUONG_K:
                 if not f.get(t):
                     loi.append('%s: thiếu trường "%s:".' % (ma, t))
+            ly_ = f.get('lý') or f.get('ly') or ''
+            if len(words(ly_)) < 8 or re.fullmatch(r'[\s,;C\d]+', ly_):
+                loi.append('%s: thiếu hoặc lý giải "lý:" quá ngắn (%d từ, cần >= 8 từ giải thích bằng lời).' % (ma, len(words(ly_))))
+            dc_ = (f.get('độ chắc') or '').strip()
+            if dc_ and dc_ not in DO_CHAC_HOP_LE:
+                loi.append('%s: độ chắc "%s" không hợp lệ (chỉ dùng: %s).' % (ma, dc_, ', '.join(DO_CHAC_HOP_LE)))
             loi_ = f.get('lời', '')
             if loi_ and len(words(loi_)) < 10:
                 loi.append('%s: lời kết luận quá ngắn (%d từ), viết đủ ý như sẽ xuất hiện trong bài.' % (ma, len(words(loi_))))
@@ -197,20 +258,34 @@ def main(argv=None):
                     x, q, y = m.groups()
                     if ('%s %s %s' % (x, q, y)) not in kho_qh and ('%s %s %s' % (y, q, x)) not in kho_qh:
                         loi.append('%s: quan hệ "%s %s %s" không có trong Phiếu lá số.' % (ma, x, q, y))
+                for chip in [x.strip() for x in cc.split(';') if x.strip()]:
+                    tong_chip += 1
+                    if la_chip_a5(chip, kho_qh):
+                        chip_chuan += 1
+                    else:
+                        chip_la.append('%s: "%s"' % (ma, chip))
             tat_ca.append((ma, loi_, canh))
         if ks and rieng * 2 < len(ks):
             loi.append('Chương %d: %d trên %d kết luận ở mức Riêng, cần ít nhất một nửa.' % (so, rieng, len(ks)))
+    if tong_chip:
+        ty_le = chip_chuan / tong_chip
+        if ty_le < 0.85:
+            loi.append('Chuẩn chip A5 chỉ đạt %d/%d (%.0f%% < 85%%): %s.' % (chip_chuan, tong_chip, 100 * ty_le, '; '.join(chip_la[:8])))
+        elif chip_la:
+            nhac.append('Có %d/%d chip chưa theo chuẩn A5 (chữ+trụ / quan hệ / vận+năm): %s.' % (len(chip_la), tong_chip, '; '.join(chip_la[:6])))
 
     # Mô tả công việc Chương 3
     c3 = [l for k, v in sec.items() if re.match(r'^Chương 3(\D|$)', k) for l in v]
     d3 = next((l for l in c3 if re.match(r'^D3\s*\|', l)), None)
     if not d3:
-        loi.append('Chương 3 thiếu dòng "D3 | trục: ... | sản phẩm: ... | không gian: ... | nhịp: ... | quan hệ: ... | tự chủ: ... | hình thức: ...".')
+        loi.append('Chương 3 thiếu dòng "D3 | trục: ... | sản phẩm: ... | không gian: ... | cách làm: ... | quan hệ: ... | tự chủ: ... | hình thức: ...".')
     else:
         f3 = fields([p.strip() for p in d3.split('|')[1:]])
-        for t in ('trục', 'môi trường hợp', 'môi trường khó', 'sản phẩm', 'không gian', 'nhịp', 'quan hệ', 'tự chủ', 'hình thức'):
+        for t in ('trục', 'môi trường hợp', 'môi trường khó', 'sản phẩm', 'không gian', 'quan hệ', 'tự chủ', 'hình thức'):
             if not f3.get(t):
                 loi.append('D3: thiếu trường "%s:".' % t)
+        if not (f3.get('cách làm') or f3.get('nhịp')):
+            loi.append('D3: thiếu trường "cách làm:".')
         if f3.get('trục') and not re.search(r'(Thực|Thương|Tài|Quan|Sát|Ấn|Kiêu|Tỷ|Kiếp)', f3['trục']):
             loi.append('D3: "trục:" phải nêu nhóm Thập Thần tạo giá trị chính.')
 
@@ -246,23 +321,23 @@ def main(argv=None):
         nam = y['nam']
         dong = next((l for l in tv if re.match(r'^N%d\s*\|' % nam, l)), None)
         if not dong:
-            loi.append('Thời vận thiếu dòng "N%d | chủ đề: ... | cửa sổ: ... | việc nên làm: ...".' % nam)
+            loi.append('Thời vận thiếu dòng "N%d | chủ đề: ... | mốc tháng: ... | việc nên làm: ...".' % nam)
             continue
         f = fields([p.strip() for p in dong.split('|')[1:]])
         if not f.get('chủ đề'):
             loi.append('N%d: thiếu "chủ đề:".' % nam)
-        cs = f.get('cửa sổ', '')
+        cs = f.get('mốc tháng') or f.get('cửa sổ', '')
         bat_dau = {t['tu'][:5] for t in y.get('luu_nguyet', [])}
         ket_thuc = {t['den'][:5] for t in y.get('luu_nguyet', [])}
         cap = re.findall(r'(\d{1,2})/(\d{1,2})(?:/\d{4})?\s*đến\s*(\d{1,2})/(\d{1,2})', cs)
         if not 2 <= len(cap) <= 4:
-            loi.append('N%d: cần 2 đến 4 cửa sổ tháng dạng "dd/mm đến dd/mm: ...", hiện có %d.' % (nam, len(cap)))
+            loi.append('N%d: cần 2 đến 4 mốc tháng dạng "dd/mm đến dd/mm: ...", hiện có %d.' % (nam, len(cap)))
         for d1, m1, d2, m2 in cap:
             s1, s2 = '%02d/%02d' % (int(d1), int(m1)), '%02d/%02d' % (int(d2), int(m2))
             if bat_dau and s1 not in bat_dau:
-                loi.append('N%d: cửa sổ bắt đầu %s không trùng ngày đầu tháng tiết nào trong bảng Lưu Nguyệt.' % (nam, s1))
+                loi.append('N%d: mốc bắt đầu %s không trùng ngày đầu tháng tiết nào trong bảng Lưu Nguyệt.' % (nam, s1))
             if ket_thuc and s2 not in ket_thuc:
-                loi.append('N%d: cửa sổ kết thúc %s không trùng ngày cuối tháng tiết nào trong bảng Lưu Nguyệt.' % (nam, s2))
+                loi.append('N%d: mốc kết thúc %s không trùng ngày cuối tháng tiết nào trong bảng Lưu Nguyệt.' % (nam, s2))
         if not f.get('việc nên làm'):
             loi.append('N%d: thiếu "việc nên làm:".' % nam)
     chu_de = [(l.split('|')[0].strip(), fields([p for p in l.split('|')[1:]]).get('chủ đề', '')) for l in tv if re.match(r'^N\d{4}', l)]
@@ -350,7 +425,8 @@ def kiem_r12(a, P, txt, sec, lay, loi, nhac):
                 continue
             ff = fields([p.strip() for p in l.split('|')[2:]])
             ma = l.split('|')[0].strip()
-            for c in the_re.findall(ff.get('căn cứ', '')):
+            nguon_the = ff.get('căn cứ', '') + ' ' + ff.get('thẻ', '')
+            for c in the_re.findall(nguon_the):
                 if c not in do_chac and c not in ma_van:
                     loi.append('%s: mã thẻ %s không có trong knowledge/THE_R12.md.' % (ma, c))
                     continue
@@ -393,7 +469,7 @@ def kiem_r12(a, P, txt, sec, lay, loi, nhac):
         elif 'không nổi rõ' not in kn5.lower():
             loi.append('T5: "khoảng năm:" phải là năm–năm trong khung Lưu Niên hoặc "không nổi rõ".')
     if any(re.search(r'năm (\d{4} )?(cưới|kết hôn|chia tay|ly hôn)', l.lower()) for l in txt.split('\n') if not l.lower().lstrip().startswith('không đủ căn cứ')):
-        loi.append('Phiếu luận có cụm "năm cưới/kết hôn/chia tay/ly hôn"; chỉ nói khoảng năm chuyện tình cảm được đặt lên bàn.')
+        loi.append('Phiếu luận có cụm "năm cưới/kết hôn/chia tay/ly hôn"; chỉ nói khoảng năm chuyện tình cảm có bước tiến hoặc thay đổi đáng chú ý.')
     # Đại vận hai mặt
     nam0 = min(nams)
     dv = M.get('dai_van', [])

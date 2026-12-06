@@ -16,7 +16,7 @@ Những đặc trưng dưới đây là thứ mô hình đang phải tự ước
 | F06 | Đường tiết của hành vượng | hành do hành vượng sinh ra có mặt không, ở đâu, có gốc không; tiếp tục chuỗi sinh tới đâu (ví dụ Mộc sinh Hỏa sinh Thổ là chuỗi ba bậc) |
 | F07 | Thấp thổ, táo thổ | Sửu, Thìn là thấp thổ; Mùi, Tuất là táo thổ; vị trí (trụ nào, có kề trụ ngày không), có bị xung không |
 | F08 | Kích thần | hành khắc hành vượng và hành bị hành vượng khắc, có mặt với lực bao nhiêu, có kề khối vượng không |
-| F09 | Đầu ra tĩnh hay động | đầu ra là chữ nhận khí vượng (F06). Tĩnh: chỉ tàng trong chi, hoặc là thấp thổ, khố không bị xung, nằm ở trụ ngày hoặc giờ. Động: thấu trên can, hoặc chi bị xung, hoặc đứng ở trụ năm, tháng |
+| F09 | Biểu hiện tĩnh hay động | chữ nhận khí vượng (F06) ở trạng thái nào. Tĩnh: chỉ tàng trong chi, hoặc là thấp thổ, khố không bị xung, nằm ở trụ ngày hoặc giờ. Động: thấu trên can, hoặc chi bị xung, hoặc đứng ở trụ năm, tháng |
 | F10 | Thập Thần thấu và có gốc | danh sách Thập Thần thấu can, có gốc ở chi nào, lực ước lượng |
 | F11 | Thanh hay trọc của cách | ví dụ Thương Quan có gặp Quan không, Quan Sát có hỗn không, có Tài thông hoặc Ấn phối không |
 | F12 | Hàn, nhiệt, táo, thấp | chỉ số theo mùa sinh và tỷ lệ Thủy, Hỏa, thấp thổ, táo thổ |
@@ -60,25 +60,28 @@ Nguồn: bản dịch trong `evidence/SOURCE_REAUDIT.md` và `SOURCE_DIFFERENTIA
 
 - **Mẫu:** không hành nào thái quá (F04 dưới 40%), có đường sinh liên tục, không có xung chiến lớn ở trụ tháng và trụ ngày.
 - **Kết quả:** TC.CX đều; TC.NN mềm vừa; ít cực đoan ở mọi trục.
-- **Lời đời thường:** ứng xử có chừng mực, không quá tay theo hướng nào; ít khi làm người khác khó chịu dù không nổi bật.
+- **Lời đời thường:** Bạn ứng xử có chừng mực, không quá tay theo hướng nào và ít khi làm người khác khó chịu, dù tính cách không quá nổi bật.
 - **Nguồn:** "Ngũ khí không hung, tính tình trung hòa"; ca 402 (tr.173 đến 174).
 
 ### TT-02. Thiên lệch, hỗn loạn
 
 - **Mẫu:** một hai hành thái quá, hành khác cạn; có xung kích trong khối vượng; thuần âm hoặc thuần dương.
 - **Kết quả:** TC.CX dao động; dễ cực đoan ở trục bị lệch.
-- **Lời đời thường:** khi thuận ý thì rộng rãi, khi trái ý thì tính toán đến từng chút; khó đoán với người ngoài.
+- **Lời đời thường:** Khi thuận ý bạn tỏ ra rất rộng rãi, nhưng lúc trái ý lại hay so đo từng chút một, khiến người ngoài khó đoán được tâm trạng thật của bạn.
 - **Nguồn:** "Trọc loạn thiên khô, tính tình lại nghịch"; ca 403, 404 (tr.174). Ca 404: "tính thuận theo ngàn vàng không tiếc, tính nghịch một hạt cải cũng phải chia".
 
 ### TT-03. Hỏa quá mạnh được thấp thổ thu
 
-(Xem khối mẫu ở mục 2.) Ca 405: "là người có uy mà không mạnh mẽ, nghiêm mà không ác"; ca 416: "người có dung có dưỡng, không kiêu ngạo nịnh bợ".
+- **Mẫu:** Hỏa thái quá; có thấp thổ (Sửu hoặc Thìn) ở trụ ngày hoặc trụ giờ, không bị xung; Kim, Thủy yếu hoặc không kề khối Hỏa. Thấp thổ bị xung mạnh hoặc bị hợp mất thì chuyển sang TT-04.
+- **Kết quả:** TC.NL vào trong; TC.CX đều; TC.NN cứng mà không gắt; TC.XH không phô.
+- **Lời đời thường:** Bạn giữ được sự điềm tĩnh và uy tín tự nhiên, nghiêm nhưng không gay gắt và ít khi khoe khoang năng lực. Chỉ khi gặp giai đoạn áp lực dồn dập từ bên ngoài, cơn nóng nảy nén lâu mới dễ bộc phát.
+- **Nguồn:** "Hỏa liệt mà tính táo, gặp kim thủy là kích động"; Nhâm chú "chỉ có thể dụng thấp thổ để nhuận"; ca 405, 416 (tr.174, 178).
 
 ### TT-04. Hỏa quá mạnh, không thổ thu, gặp Kim Thủy kích
 
 - **Mẫu:** Hỏa thái quá; không có Sửu, Thìn có lực; Kim hoặc Thủy có mặt kề khối Hỏa nhưng không đủ lực chế.
 - **Kết quả:** TC.CX dễ bùng; TC.EP đối đầu; TC.SS công khai tranh; TC.AT mạo hiểm.
-- **Lời đời thường:** phản ứng mạnh khi bị chặn hoặc bị thách, khó ngồi yên; năng lượng dư thừa cần chỗ xả bằng vận động hoặc việc nặng.
+- **Lời đời thường:** Khi bị ngăn trở hoặc thách thức, bạn thường phản ứng gay gắt và khó ngồi yên. Năng lượng dư thừa của bạn cần được giải tỏa qua vận động mạnh hoặc những công việc đòi hỏi nhiều công sức.
 - **Điều kiện tách:** năm, đại vận đưa thêm Kim Thủy vào thì rõ hơn; năm, đại vận đưa thấp thổ vào thì dịu.
 - **Nguồn:** ca 404, 406 (tr.174).
 
@@ -86,56 +89,57 @@ Nguồn: bản dịch trong `evidence/SOURCE_REAUDIT.md` và `SOURCE_DIFFERENTIA
 
 - **Mẫu:** Thủy cực vượng (thành thế); Kim thuận theo; có Mộc có gốc để tiết.
 - **Kết quả:** TC.PV rộng; TC.NQ nhanh; TC.NN cứng bên trong mềm bên ngoài; học nhanh.
-- **Lời đời thường:** đầu óc nhanh, làm được nhiều việc; một khi đã đi thì khó lùi; bề ngoài mềm nhưng ý rất chắc.
+- **Lời đời thường:** Bạn suy nghĩ nhanh nhạy và xoay xở được nhiều việc cùng lúc. Bề ngoài bạn tỏ ra mềm mỏng, dễ chịu, nhưng một khi đã quyết định hướng đi nào thì bạn rất kiên định và ít khi lùi bước.
 - **Nguồn:** "Thủy bôn mà tính nhu, toàn nhờ thần Kim Mộc"; Nhâm chú "dễ tiến khó thoái, tuy là trí xảo đa năng"; ca 407, 408 (tr.175).
 
 ### TT-06. Thủy quá mạnh bị Hỏa Thổ kích
 
 - **Mẫu:** Thủy cực vượng; Thổ hoặc Hỏa có mặt nhưng không đủ chế, nhất là ở trụ giờ hoặc trụ năm.
 - **Kết quả:** TC.CX dễ bùng; TC.KK phá khung; TC.EP đối đầu.
-- **Lời đời thường:** cứng và gấp khi bị cản, dễ nói hoặc làm quá tay; về sau thường tự thấy mình đã đi quá.
+- **Lời đời thường:** Khi bị cản trở, bạn hay phản ứng cứng rắn và vội vàng, nên dễ nói hoặc làm quá mức cần thiết. Lúc bình tĩnh lại, chính bạn thường tự nhận ra mình đã đi hơi xa.
 - **Nguồn:** ca 409, 415 (tr.175, 177).
 
 ### TT-07. Mộc tiết khí quá mức sang Hỏa, có cứu
 
 - **Mẫu:** Mộc làm nhật chủ hoặc khối chính, sinh mùa hạ hoặc Hỏa rất vượng; có Thủy có gốc hoặc Thìn thổ thu Hỏa.
 - **Kết quả:** TC.NN mềm, có chừng mực; TC.CX đều.
-- **Lời đời thường:** lịch sự, biết nhường, giữ được phép tắc mà không mất ý mình.
+- **Lời đời thường:** Bạn cư xử lịch thiệp, biết nhường nhịn và giữ phép tắc với người xung quanh mà vẫn bền vững với lập trường của mình.
 - **Nguồn:** "Mộc chạy phương Nam mà sợ hãi yếu đuối"; ca 410 (tr.175 đến 176).
 
 ### TT-08. Mộc tiết khí quá mức sang Hỏa, không cứu
 
 - **Mẫu:** như TT-07 nhưng không có Thủy có gốc, không có Thìn; Kim bị Hỏa khắc hết.
 - **Kết quả:** TC.NQ chậm, do dự; TC.CC tính toán lợi trước mắt; TC.CX dễ đổi ý.
-- **Lời đời thường:** cân nhắc lâu, dễ đổi ý giữa chừng, hay để ý được mất nhỏ trước mắt.
+- **Lời đời thường:** Bạn thường cân nhắc khá lâu trước khi quyết định, dễ đổi ý giữa chừng và hay để tâm tới những được mất nhỏ trước mắt.
 - **Nguồn:** ca 411 (tr.176): "việc làm hồ nghi, thiếu quyết đoán".
 
 ### TT-09. Kim vượng gặp Thủy lưu thông
 
 - **Mẫu:** Kim vượng (mùa thu hoặc có Thân, Dậu); có Thủy tiết, nhất là tọa chi ngày hoặc thấu can.
 - **Kết quả:** TC.NQ dứt khoát; TC.KK tự đặt khung; TC.TN phân rõ; gánh việc lớn có phương pháp.
-- **Lời đời thường:** thẳng mà không thô, quyết được việc khó, làm việc có trình tự; bên trong chắc, bên ngoài chu đáo.
+- **Lời đời thường:** Bạn ăn nói thẳng thắn nhưng biết giữ chừng mực, dám quyết những việc khó và làm mọi thứ theo trình tự rõ ràng, bên trong giữ nguyên tắc mà bên ngoài vẫn chu đáo.
 - **Nguồn:** "Kim thấy thủy để lưu thông"; ca 412 (tr.176).
 
 ### TT-10. Kim suy, Thủy tràn
 
 - **Mẫu:** nhật chủ Kim suy; Thủy thành cục hoặc thấu nhiều.
 - **Kết quả:** TC.KK linh hoạt quá mức; TC.CC tính toán; lời và việc không luôn khớp.
-- **Lời đời thường:** ứng biến nhanh nhưng dễ chạy theo hoàn cảnh; cần một nguyên tắc riêng để không bị kéo đi.
+- **Lời đời thường:** Bạn ứng biến rất nhanh trước hoàn cảnh mới, nhưng lại dễ bị cuốn theo môi trường xung quanh nên cần đặt cho mình nguyên tắc riêng để giữ hướng đi.
 - **Nguồn:** ca 413 (tr.176 đến 177). Bỏ các nhãn đạo đức trong nguồn.
 
 ### TT-11. Thuận sinh liền mạch
 
 - **Mẫu:** hành vượng có chuỗi tiết thuận ít nhất hai bậc (ví dụ Mộc sang Hỏa sang Thổ), không bị kích.
 - **Kết quả:** TC.CX đều; TC.NN thẳng; học nhanh.
-- **Lời đời thường:** cởi mở, thẳng thắn, sáng ý.
+- **Lời đời thường:** Bạn có tính cách cởi mở, nói năng thẳng thắn và tiếp thu mọi việc khá nhanh nhạy.
 - **Điều kiện tách:** gặp kích thần trong cục hoặc trong vận thì người vượng thành nóng nảy, người suy thành nhút nhát. Đại vận, năm kích cũng làm tính đổi tạm thời.
 - **Nguồn:** "Cơ thuận sinh, gặp kích thần mà kháng"; Nhâm chú "vượng thì hùng dũng nóng tính, suy thì nhu nhược hèn nhát... gặp tuế vận kích thần cũng có thể biến thành mạnh mẽ"; ca 418, 419 (tr.178).
 
 ### TT-12. Cực vượng hoặc cực suy gặp nhàn thần
 
 - **Mẫu:** nhật chủ tòng thế (cực vượng hoặc cực suy); có chữ nghịch thế ở trụ giờ hoặc đến bằng vận.
-- **Kết quả:** giai đoạn căng, khó tự điều tiết khi vận kích.
+- **Kết quả:** giai đoạn căng thẳng, khó tự cân bằng khi hoàn cảnh biến động.
+- **Lời đời thường:** Vào những giai đoạn hoàn cảnh biến động mạnh, bạn dễ rơi vào trạng thái căng thẳng và khó tự cân bằng cảm xúc, cần chủ động giảm tải công việc.
 - **Ranh giới:** không chẩn đoán tâm lý; chỉ nói giai đoạn dễ căng và cách giảm tải.
 - **Nguồn:** "Thứ tự nghịch sinh, thấy nhàn thần mà cuồng"; ca 420 đến 422 (tr.178 đến 179).
 
