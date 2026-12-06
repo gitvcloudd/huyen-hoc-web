@@ -392,7 +392,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
           <div className="rhead">
             <div className="big" role="group" aria-label={Q.khungPhai}>
               <button type="button" aria-pressed={!ai} onClick={() => setAi(false)}>{Q.phanTich}</button>
-              <button type="button" aria-pressed={ai} onClick={() => setAi(true)}>{Q.hoiAI}</button>
+              <button type="button" aria-pressed={ai} onClick={() => { setAi(true); if (!laMobile() && matchMedia("(max-width:1100px)").matches) requestAnimationFrame(() => rc.current?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth" })); }}>{Q.hoiAI}</button>
             </div>
             {!ai && coBaiSau ? (
               <div className="bt-nguon" role="group" aria-label={C.nguonLuan}>

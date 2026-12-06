@@ -172,7 +172,7 @@ def _tao_muc_gioi_thieu(dac_trung: dict[str, Any], so_y: list[str]) -> list[dict
         f"Ngày giờ sinh địa phương: {dk.get('gio_dia_phuong', '')} ({dk.get('mui_gio', 'UTC+7')}); giới tính {gioi}.",
         f"Âm lịch quy đổi: {dk.get('am_lich_chuoi', '')}; tiết khí liền trước: {dk.get('tiet_truoc', '')} ({dk.get('luc_tiet_truoc', '')}).",
         f"Nhật chủ: {nc['can']} ({nc['hanh']} {nc['am_duong']}); Nguyệt lệnh: tháng {nl['chi']} ({nl['mua']}, bản khí {nl['ban_khi']} - {nl['hanh_ban_khi']}).",
-        f"Mã nhóm lõi Nhật chủ - Nguyệt lệnh: {dac_trung.get('ma_nhom_loi', '')}; năm xem hiện tại: {dac_trung.get('nam_xem', 2026)}.",
+        f"Năm xem hiện tại: {dac_trung.get('nam_xem', 2026)} (mốc vận hạn tính từ tiết Lập Xuân).",
     ]
     return [
         {
