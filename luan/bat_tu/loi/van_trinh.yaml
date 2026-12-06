@@ -20,7 +20,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Tự chủ làm việc, cạnh tranh ngang hàng, cần giữ ranh giới chia phần rõ ràng."
+      - "Bạn ưu tiên sự tự chủ khi làm việc và sẵn sàng cạnh tranh ngang hàng, cần giữ ranh giới chia phần rõ ràng."
 
   - id: "BT.VAN.DV.KIEP_TAI"
     loai: "van_trinh"
@@ -39,7 +39,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Xây quan hệ cộng sự mới, chi tiêu xoay vòng mạnh, tránh chung vốn thiếu giấy tờ."
+      - "Bạn có xu hướng mở rộng quan hệ cộng sự mới và xoay vòng tiền bạc khá mạnh, nên tránh góp vốn làm ăn chung nếu thiếu giấy tờ rõ ràng."
 
   - id: "BT.VAN.DV.THUC_THAN"
     loai: "van_trinh"
@@ -58,7 +58,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Chú trọng sản phẩm tay nghề, truyền đạt kinh nghiệm và chăm sóc nhịp sống đều đặn."
+      - "Bạn chú trọng làm ra sản phẩm bằng tay nghề, truyền đạt kinh nghiệm và chăm sóc nhịp sống đều đặn."
 
   - id: "BT.VAN.DV.THUONG_QUAN"
     loai: "van_trinh"
@@ -77,7 +77,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Đổi mới cách làm, thử thách chuyên môn cao, lưu ý lời nói khi làm việc với cấp trên."
+      - "Bạn dễ đổi mới cách làm, thử thách chuyên môn cao và cần lưu ý cách góp ý khi làm việc với cấp trên."
 
   - id: "BT.VAN.DV.THIEN_TAI"
     loai: "van_trinh"
@@ -96,7 +96,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Mở rộng giao dịch bên ngoài, nhiều đầu việc xoay dòng tiền và cơ hội làm thêm."
+      - "Bạn mở rộng giao dịch bên ngoài, có nhiều đầu việc xoay dòng tiền và cơ hội làm thêm."
 
   - id: "BT.VAN.DV.CHINH_TAI"
     loai: "van_trinh"
@@ -115,7 +115,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Ưu tiên thu nhập ổn định, quản trị ngân sách gia đình và tích lũy từng bước."
+      - "Bạn ưu tiên thu nhập ổn định, quản lý ngân sách gia đình chặt chẽ và tích lũy từng bước."
 
   - id: "BT.VAN.DV.THAT_SAT"
     loai: "van_trinh"
@@ -134,7 +134,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Gánh trọng trách lớn, áp lực tiến độ cao, rèn bản lĩnh xử lý việc khó."
+      - "Bạn thường phải gánh trọng trách lớn, chịu áp lực tiến độ cao và rèn khả năng xử lý việc khó."
 
   - id: "BT.VAN.DV.CHINH_QUAN"
     loai: "van_trinh"
@@ -153,7 +153,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Làm việc theo khuôn khổ tổ chức, giữ uy tín chức trách và chuẩn hóa giấy tờ."
+      - "Bạn làm việc theo khuôn khổ tổ chức, giữ uy tín chức trách và chuẩn hóa giấy tờ rõ ràng."
 
   - id: "BT.VAN.DV.THIEN_AN"
     loai: "van_trinh"
@@ -172,7 +172,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Chuyên sâu kỹ thuật riêng, điều chỉnh nếp sinh hoạt và suy ngẫm hướng đi dài hạn."
+      - "Bạn đi sâu vào kỹ thuật riêng, điều chỉnh nếp sinh hoạt và suy ngẫm hướng đi dài hạn."
 
   - id: "BT.VAN.DV.CHINH_AN"
     loai: "van_trinh"
@@ -191,7 +191,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Học tập nâng chứng chỉ, củng cố hậu cần gia đình và nhận hỗ trợ từ bề trên."
+      - "Bạn chú tâm học tập nâng bằng cấp, củng cố hậu cần gia đình và đón nhận hỗ trợ từ người đi trước."
 
   # ==================== 10 MỤC LƯU NIÊN (Chương 10 - Từng năm) ====================
   - id: "BT.VAN.LN.TY_KIEN"
@@ -254,7 +254,7 @@ muc_loi:
       nguoi_soat: "antigravity-wp8.2"
       ngay: "2026-12-06"
     loi:
-      - "Trọng tâm năm này hướng về việc tạo ra sản phẩm cụ thể bằng tay nghề riêng, chia sẻ kinh nghiệm và duy trì nhịp sinh hoạt điều độ."
+      - "Trọng tâm năm này hướng về việc làm ra sản phẩm cụ thể từ tay nghề riêng, chia sẻ kinh nghiệm và giữ sinh hoạt điều độ."
       - "Bạn dễ có nhiều ý tưởng thực tế để cải thiện chất lượng chuyên môn, đồng thời dành thêm sự quan tâm tới đời sống tinh thần và bữa ăn giấc ngủ."
 
   - id: "BT.VAN.LN.THUONG_QUAN"
@@ -318,7 +318,7 @@ muc_loi:
       ngay: "2026-12-06"
     loi:
       - "Nhịp năm này thiên về giải quyết các bài toán thực tế như thu chi gia đình, tiền lương đều đặn và sắp xếp lại tài sản tích lũy."
-      - "Các quyết định lớn trong năm xoay quanh tính thực dụng, đòi hỏi bạn chăm chút từng bước đều đặn cho nguồn thu chính và trách nhiệm gia đình."
+      - "Các quyết định lớn trong năm nghiêng nhiều về tính thực tế, cần bạn chăm chút đều đặn cho nguồn thu chính và trách nhiệm gia đình."
 
   - id: "BT.VAN.LN.THAT_SAT"
     loai: "van_trinh"
