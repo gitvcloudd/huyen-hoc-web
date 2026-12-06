@@ -94,8 +94,7 @@ export const KHUNG = {
 };
 
 export const KHAI_MON_UI = {
-  nhanTren: "KHAI MÔN · VẤN THIÊN",
-  phuDe: "Thư tịch mệnh lý · Lịch pháp Việt Nam",
+  nhan: "VẤN THIÊN",
 } as const;
 
 /** Hỏi AI (chưa nối AI). */

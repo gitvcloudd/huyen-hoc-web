@@ -1076,7 +1076,11 @@
 
 /* ---------- Vòng 3.5: Khai Môn đại môn ---------- */
 html:not([data-khai-mon]) .khai-mon{display:none!important}
-.khai-mon{position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden}
+.khai-mon{
+  --km-nen:#2B1912;--km-pano:#23130D;--km-xa:#3A2218;
+  --km-vien:rgba(218,176,94,.42);--km-chu:#F3E6CE;--km-an-nen:#23130D;
+  position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden;
+}
 .km-cua{position:relative;width:100%;height:100%;perspective:1800px;overflow:hidden}
 .km-canh{
   position:absolute;top:0;bottom:0;width:50%;
@@ -1120,7 +1124,7 @@ html:not([data-khai-mon]) .khai-mon{display:none!important}
   display:grid;place-items:center;overflow:hidden;
 }
 .km-hoa-van{width:100%;height:100%;color:var(--km-vien)}
-.km-goc{position:absolute;width:18px;height:18px;border-color:var(--vien-vang);border-style:solid;opacity:.55}
+.km-goc{position:absolute;width:18px;height:18px;border-color:#C89B3F;border-style:solid;opacity:.55}
 .km-goc.is-tl{top:8px;left:8px;border-width:1.5px 0 0 1.5px}
 .km-goc.is-tr{top:8px;right:8px;border-width:1.5px 1.5px 0 0}
 .km-goc.is-bl{bottom:8px;left:8px;border-width:0 0 1.5px 1.5px}
@@ -1160,19 +1164,20 @@ html:not([data-khai-mon]) .khai-mon{display:none!important}
 }
 .km-khoa-an{
   position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);z-index:5;
-  display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;
-  padding:20px 30px 18px;min-width:min(300px,82vw);border-radius:14px;
+  display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;
+  padding:20px 28px 18px;border-radius:14px;
   background:var(--km-an-nen);border:1.5px solid var(--km-vien);
   box-shadow:0 20px 50px -12px rgba(0,0,0,.78),inset 0 0 0 4px rgba(218,176,94,.08);
   transition:opacity .42s ease .34s,transform .42s cubic-bezier(.22,.82,.36,1) .34s;
 }
-.km-an-wrap{margin-bottom:4px}
+.km-an-wrap{margin-bottom:0}
 .km-an-wrap .an-nen{fill:#8F261A}
-.km-an-wrap .an-vien{stroke:var(--gold-hi)}
+.km-an-wrap .an-vien{stroke:#E9C77B}
 .km-an-wrap .an-chu{fill:#FBF6EC}
-.km-nhan-tren{font-family:var(--f-mono);font-size:11px;letter-spacing:.22em;color:var(--km-phu)}
-.km-ten{font-family:var(--f-disp);font-size:clamp(1.75rem,3.2vw,2.35rem);line-height:1.15;color:var(--km-chu);letter-spacing:.04em}
-.km-phu-de{font-size:13px;color:var(--km-phu);opacity:.92}
+.km-ten{
+  font-family:var(--f-disp);font-size:clamp(1.2rem,2vw,1.45rem);font-weight:600;
+  letter-spacing:.22em;text-indent:.22em;line-height:1.1;color:var(--km-chu);white-space:nowrap;
+}
 
 html[data-khai-mon="mo"] .km-then{transform:translate(-50%,-20px) scaleX(.08);opacity:0}
 html[data-khai-mon="mo"] .km-vong-cua.is-trai .km-vong-ring{transform:rotate(-18deg)}
@@ -1191,7 +1196,6 @@ html[data-khai-mon="mo"] .km-canh.is-phai{transform:translateX(102%) rotateY(22d
   .km-vong-cua.is-phai{left:10px}
   .km-then{width:144px;height:8px;transform:translate(-50%,-16px)}
   html[data-khai-mon="mo"] .km-then{transform:translate(-50%,-16px) scaleX(.08)}
-  .km-khoa-an{top:34%;padding:16px 20px;min-width:min(264px,84vw)}
-  .km-phu-de{font-size:11.5px;white-space:nowrap}
+  .km-khoa-an{top:34%;padding:16px 22px 14px}
 }
 @media print{.khai-mon{display:none!important}}
