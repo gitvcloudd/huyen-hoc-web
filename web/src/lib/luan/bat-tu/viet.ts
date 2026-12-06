@@ -378,6 +378,8 @@ export function vietBaiVaPhieu(
     ],
   });
 
+  const k1Loi = chuongPhieu[0]?.k[0]?.loi || "";
+  const loiMoCh1 = k1Loi.trim().split(/(?<=[.!?])\s+/)[0]?.trim() || "";
   const netChinh = khopRes.chan_dung[0]?.net || "";
   const ttThang = dt.thap_than_lo.thang || cachUv.cach || "cân bằng";
   const ncPhieu: Record<string, string> = {
@@ -388,7 +390,9 @@ export function vietBaiVaPhieu(
     "điểm vướng": nh.hanh_yeu_khuyet.length ? `Thiếu nhẹ ${nh.hanh_yeu_khuyet.join(", ")}` : "Các hành tương đối đều",
     "điều hậu": `Sinh tháng ${nl.chi} (${nl.mua})`,
   };
-  const dinhGiong = netChinh || `Nhật chủ ${nc.can} sinh tháng ${nl.chi} mang bản sắc riêng theo mùa ${nl.mua}.`;
+  const dinhGiong = (loiMoCh1 && loiMoCh1 !== netChinh)
+    ? loiMoCh1
+    : (netChinh || `Nhật chủ ${nc.can} sinh tháng ${nl.chi} mang bản sắc riêng theo mùa ${nl.mua}.`);
 
   const phieuLuan: PhieuLuan = {
     nc: ncPhieu,

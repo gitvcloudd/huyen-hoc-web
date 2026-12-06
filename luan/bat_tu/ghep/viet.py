@@ -488,6 +488,9 @@ def viet_bai_va_phieu(
         ],
     })
 
+    loi_mo_ch1 = ""
+    if chuong_phieu and chuong_phieu[0].get("k"):
+        loi_mo_ch1 = re.split(r"(?<=[.!?])\s+", str(chuong_phieu[0]["k"][0].get("loi") or "").strip())[0].strip()
     net_chinh = khop_res["chan_dung"][0]["net"] if khop_res["chan_dung"] else ""
     tt_thang = (dac_trung.get("thap_than_lo") or {}).get("thang") or str(cach_uv.get("cach") or "cân bằng")
     nc_phieu = {
@@ -499,9 +502,13 @@ def viet_bai_va_phieu(
         "điều hậu": f"Sinh tháng {nl['chi']} ({nl['mua']})",
     }
     dinh_giong = (
-        net_chinh
-        if net_chinh
-        else f"Nhật chủ {nc['can']} sinh tháng {nl['chi']} mang bản sắc riêng theo mùa {nl['mua']}."
+        loi_mo_ch1
+        if (loi_mo_ch1 and loi_mo_ch1 != net_chinh)
+        else (
+            net_chinh
+            if net_chinh
+            else f"Nhật chủ {nc['can']} sinh tháng {nl['chi']} mang bản sắc riêng theo mùa {nl['mua']}."
+        )
     )
 
     phieu_luan = {

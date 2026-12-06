@@ -128,7 +128,79 @@ function CanCuMucView({
   );
 }
 
-/** Thân bài luận của một chủ đề. moHet: mở mọi mục gập (trang in). */
+function DoanDamDau({ text }: { text: string }) {
+  const t = text.trim();
+  if (!t) return null;
+  const m = t.match(/^(.+?[.!?])(?:\s+([\s\S]+))?$/);
+  if (!m) return <p><strong>{term(t)}</strong></p>;
+  return (
+    <p>
+      <strong>{term(m[1])}</strong>
+      {m[2] ? <> {term(m[2])}</> : null}
+    </p>
+  );
+}
+
+const BAT_DAU_LIEN_TU_RX = /^(?:Bên cạnh đó|Ngoài ra|Thêm vào đó|Cùng với đó|Tuy vậy|Tuy nhiên|Có điều|Dù vậy|Mặt khác|Nhờ vậy|Vì thế|Nhờ đó|Song)\b/i;
+
+function noiCauMuot(ds: string[], lienTuMacDinh = ""): string {
+  const sach = ds.map((s) => s.trim()).filter(Boolean);
+  if (sach.length === 0) return "";
+  let kq = sach[0];
+  for (let i = 1; i < sach.length; i++) {
+    const tiep = sach[i];
+    if ( i === 1 && lienTuMacDinh && !BAT_DAU_LIEN_TU_RX.test(tiep) ) {
+      const haChu = tiep.length > 1 && tiep[1] === tiep[1].toLowerCase()
+        ? tiep.charAt(0).toLowerCase() + tiep.slice(1)
+        : tiep;
+      kq += ` ${lienTuMacDinh} ${haChu}`;
+    } else {
+      kq += ` ${tiep}`;
+    }
+  }
+  return kq;
+}
+
+function gomDoanCung(cacMuc: MucLuan[]): string[] {
+  if (!cacMuc.length) return [];
+  const loiChinh = cacMuc[0].text.trim();
+  const phu = cacMuc.slice(1);
+  if (!phu.length) return [loiChinh];
+
+  const thuan = phu.filter((x) => x.cuc === "tot" || x.cuc === "trung").map((x) => x.text.trim());
+  const luuY = phu.filter((x) => x.cuc !== "tot" && x.cuc !== "trung").map((x) => x.text.trim());
+
+  if (!luuY.length) {
+    if (thuan.length >= 3) {
+      const d1 = noiCauMuot([loiChinh, thuan[0]]);
+      const d2 = noiCauMuot(thuan.slice(1));
+      return d2.length >= 165 ? [d1, d2] : [noiCauMuot([d1, d2])];
+    }
+    return [noiCauMuot([loiChinh, ...thuan])];
+  }
+
+  const doan1 = noiCauMuot([loiChinh, ...thuan]);
+  const doan2 = noiCauMuot(luuY);
+  if (doan2.length < 165) {
+    return [noiCauMuot([doan1, doan2], "Tuy vậy,")];
+  }
+  return [doan1, doan2];
+}
+
+function rutCauNgan(ch: ChuongLuan | undefined | null, fallback: string): string {
+  if (!ch) return fallback;
+  const mucPhu = ch.cac_muc.find((x) => x.loai_muc === "cau_bo_sung");
+  const base = ch.cau_mo || ch.cac_muc[0]?.text || fallback;
+  if (!mucPhu) return base;
+  const cauPhu = mucPhu.text.trim().split(/(?<=[.!?])\s+/)[0] || "";
+  return cauPhu && base.length + cauPhu.length < 220 ? `${base} ${cauPhu}` : base;
+}
+
+const ICO_CARD = {
+  menh: <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M10 2.5l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L2.8 7.8l5-.7L10 2.5z" strokeLinejoin="round" /></svg>,
+  nghiep: <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><path d="M3.5 15.5V9.5M8 15.5V5.5M12.5 15.5v-4M17 15.5v-8" strokeLinecap="round" /></svg>,
+  quanhe: <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden="true"><circle cx="7.5" cy="7" r="2.6" /><circle cx="13" cy="7.8" r="2.2" /><path d="M3.2 15.5c.6-2.4 2.3-3.7 4.5-3.7s3.9 1.3 4.5 3.7M11.5 15.5c.4-1.7 1.6-2.7 3.2-2.7 1.3 0 2.3.7 2.8 2.1" strokeLinecap="round" /></svg>,
+};
 export function BaiLuan({
   m,
   tab,
@@ -207,8 +279,36 @@ export function BaiLuan({
   }, []);
 
   const dh = m.decades[Math.max(0, m.curDecade)];
-  const tomTatTongQuan = `Mệnh an ở ${m.palaces[m.life].chi}${p.major.length ? ` có ${va(p.major.map((s) => s.name))}` : ", vô chính diệu"}; Thân cư ${m.palaces[m.body].name}. ${m.amDuong}, ${m.cuc}, ${m.menhCuc ? m.menhCuc.charAt(0).toLowerCase() + m.menhCuc.slice(1) : ""}, ${m.thuanLy.toLowerCase()}. Đang ở đại hạn ${dh.fromAge}–${dh.toAge} tuổi.`;
-  const tomTatCung = chuong?.cau_mo || `Cung ${p.name} nói về ${CUNG[p.name]}.`;
+  const chMenh = baiNen?.chuong.find((c) => c.cung === "Mệnh") || null;
+  const chQuan = baiNen?.chuong.find((c) => c.cung === "Quan Lộc") || null;
+  const chTai = baiNen?.chuong.find((c) => c.cung === "Tài Bạch") || null;
+  const chPhuThe = baiNen?.chuong.find((c) => c.cung === "Phu Thê") || null;
+  const chPhuc = baiNen?.chuong.find((c) => c.cung === "Phúc Đức") || null;
+  const chThienDi = baiNen?.chuong.find((c) => c.cung === "Thiên Di") || null;
+
+  const tomTatTongQuan = `Mệnh an tại cung ${m.palaces[m.life].chi}${p.major.length ? ` có ${va(p.major.map((s) => s.name))}` : ", thuộc thế vô chính diệu"}, Thân cư ${m.palaces[m.body].name} (${m.amDuong}, ${m.cuc}, ${m.menhCuc ? m.menhCuc.charAt(0).toLowerCase() + m.menhCuc.slice(1) : ""}, ${m.thuanLy.toLowerCase()}). Hiện bạn đang ở đại hạn ${dh.fromAge}–${dh.toAge} tuổi tại cung ${dh.palace}.`;
+
+  const doanTong1 = chMenh?.cac_muc[0]?.text
+    ? `${chMenh.cac_muc[0].text.trim()} ${tomTatTongQuan}`
+    : tomTatTongQuan;
+  const dsMucTq = (chuong?.cac_muc || []).filter((x) => x.cung_dich !== "Mệnh").map((x) => x.text.trim());
+  const doanTong2 = dsMucTq.length > 0 ? noiCauMuot(dsMucTq) : (chPhuc?.cac_muc[0]?.text || "");
+  const cauMotCauTong = chMenh?.cau_mo
+    ? `${chMenh.cau_mo} Trọng tâm giai đoạn ${dh.fromAge}–${dh.toAge} tuổi hướng nhiều về chuyện ${CUNG[dh.palace] || dh.palace.toLowerCase()}.`
+    : tomTatTongQuan;
+
+  const doanCung = !tong && chuong ? gomDoanCung(chuong.cac_muc) : [];
+  const tenSaoCung = p.major.length
+    ? va(p.major.map((s) => `${s.name}${s.br ? ` (${s.br.toLowerCase()})` : ""}`))
+    : g.muon.length
+      ? `thế vô chính diệu mượn sức của ${va(g.muon.map((s) => s.name))} từ cung đối diện`
+      : "thế vô chính diệu";
+  const canBangHoi = g.cat.length > g.sat.length
+    ? `hội được nhiều cát tinh nâng đỡ (${g.cat.length} sao thuận / ${g.sat.length} sao thử thách) nên càng chủ động càng dễ mở đường thuận lợi`
+    : g.sat.length > g.cat.length
+      ? `đi kèm ${g.sat.length} sao thử thách đối trọng với ${g.cat.length} sao trợ lực, đòi hỏi sự kiên nhẫn và chuẩn bị kỹ trước mỗi quyết định lớn`
+      : `lực sao thuận và sao thử thách cân bằng nhau (${g.cat.length} cát / ${g.sat.length} sát), kết quả tùy thuộc lớn vào cách bạn làm từng bước vững vàng`;
+  const cauCotLoiCung = `Tại cung ${p.name} (${p.cc}), tổ hợp ${tenSaoCung} ${canBangHoi}.`;
 
   const allCanCuSet = new Set<number>();
   if (chuong) {
@@ -217,8 +317,9 @@ export function BaiLuan({
     }
   }
   const allCanCuCount = allCanCuSet.size;
-
-  const daCoMenhTrongTq = tong && !!chuong?.cac_muc.some((muc) => muc.cung_dich === "Mệnh");
+  const cacCungNhay = tong && chuong
+    ? [...new Set(["Mệnh", ...chuong.cac_muc.map((x) => x.cung_dich || "Mệnh")])]
+    : [];
 
   return (
     <>
@@ -228,61 +329,112 @@ export function BaiLuan({
           {p.major.length ? "" : " (mượn)"}
         </span>
         <span className="c">{C.baiNenNhan}</span>
-        {g.patterns.slice(0, 1).map((x) => <span key={x.name} className="c">{x.name}</span>)}
+        {g.patterns.slice(0, 2).map((x) => <span key={x.name} className="c">{x.name}</span>)}
       </div>
-
-      <h1 className="ttl">{tong ? C.tongQuanTieuDe : `${nhanTab} · Cung ${p.name}`}</h1>
-      {C.phuDeChuong[tab] ? <p className="ch-phu">{C.phuDeChuong[tab]}</p> : null}
-      <p className="sum">{term(tong ? tomTatTongQuan : tomTatCung)}</p>
 
       {tong ? (
         <>
           <div className="radar"><Radar m={m} hep={hep} /></div>
           <p className="radar-n">Độ mạnh tương đối suy từ sao hội về mỗi cung, chỉ để hình dung, không phải điểm số.</p>
-        </>
-      ) : null}
 
-      <section className="blk">
-        <h3>{tong ? C.diemNoiBat : `Luận cung ${p.name}`}</h3>
-        {!chuong ? (
-          trangThaiLuan === "loi" ? (
-            <div className="tv-luan-loi">
-              <p>{C.loiTaiLuan}</p>
-              {onThuLai ? <button type="button" className="tv-tq-go" onClick={onThuLai}>{C.thuLai}</button> : null}
-            </div>
-          ) : (
-            <p>{C.dangTaiLuan}</p>
-          )
-        ) : tong ? (
-          <div className="tv-tq-list">
-            {chuong.cac_muc.map((muc, idx) => {
-              const cungDich = muc.cung_dich || "Mệnh";
-              return (
-                <article key={muc.y_luan_id || idx} className="tv-tq-item">
-                  <div className="tv-tq-head">
-                    <span className="tv-do-chac">{muc.nhan_do_chac}</span>
-                    {!moHet && onChonTab ? (
-                      <button type="button" className="tv-tq-go" onClick={() => onChonTab(tabDichChoCung(cungDich))}>
-                        {C.docCung(cungDich)}
-                      </button>
-                    ) : null}
-                  </div>
-                  <p>{muc.text}</p>
-                </article>
-              );
-            })}
-            {!moHet && onChonTab && !daCoMenhTrongTq ? (
-              <div className="tv-tq-more">
-                <button type="button" className="tv-tq-go" onClick={() => onChonTab("tc")}>{C.docMenh}</button>
+          {baiNen ? (
+            <div className="three">
+              <div>
+                <h4>{ICO_CARD.menh} Nền tảng &amp; Phúc đức</h4>
+                <p>{term(rutCauNgan(chPhuc, `Cung Phúc Đức nói về ${CUNG["Phúc Đức"]}.`))}</p>
+                {!moHet && onChonTab ? (
+                  <span className="tv-card-foot">
+                    <button type="button" className="tv-card-link" onClick={() => onChonTab("phuc")}>{C.docCung("Phúc Đức")}</button>
+                  </span>
+                ) : null}
               </div>
-            ) : null}
-          </div>
-        ) : (
-          chuong.cac_muc.map((muc, k) => (
-            <p key={muc.y_luan_id || k}>{muc.text}</p>
-          ))
-        )}
-      </section>
+              <div>
+                <h4>{ICO_CARD.nghiep} Sự nghiệp &amp; Tài lộc</h4>
+                <p>{term(rutCauNgan(chQuan || chTai, `Cung Quan Lộc nói về ${CUNG["Quan Lộc"]}.`))}</p>
+                {!moHet && onChonTab ? (
+                  <span className="tv-card-foot">
+                    <button type="button" className="tv-card-link" onClick={() => onChonTab("nghiep")}>{C.docCung("Quan Lộc")}</button>
+                  </span>
+                ) : null}
+              </div>
+              <div>
+                <h4>{ICO_CARD.quanhe} Tình duyên &amp; Giao tế</h4>
+                <p>{term(rutCauNgan(chPhuThe || chThienDi, `Cung Phu Thê nói về ${CUNG["Phu Thê"]}.`))}</p>
+                {!moHet && onChonTab ? (
+                  <span className="tv-card-foot">
+                    <button type="button" className="tv-card-link" onClick={() => onChonTab("duyen")}>{C.docCung("Phu Thê")}</button>
+                  </span>
+                ) : null}
+              </div>
+            </div>
+          ) : null}
+
+          <section className="blk">
+            <h3>{C.tongQuanTieuDe}</h3>
+            {!chuong ? (
+              trangThaiLuan === "loi" ? (
+                <div className="tv-luan-loi">
+                  <p>{C.loiTaiLuan}</p>
+                  {onThuLai ? <button type="button" className="tv-tq-go" onClick={onThuLai}>{C.thuLai}</button> : null}
+                </div>
+              ) : (
+                <p>{C.dangTaiLuan}</p>
+              )
+            ) : (
+              <>
+                <DoanDamDau text={doanTong1} />
+                {doanTong2 ? <DoanDamDau text={doanTong2} /> : null}
+                {!moHet && onChonTab && cacCungNhay.length > 0 ? (
+                  <div className="tv-nhay-cung">
+                    <span>Xem chi tiết từng cung:</span>
+                    {cacCungNhay.map((cungDich) => (
+                      <button key={cungDich} type="button" className="tv-tq-go" onClick={() => onChonTab(tabDichChoCung(cungDich))}>
+                        {cungDich === "Mệnh" ? C.docMenh : C.docCung(cungDich)}
+                      </button>
+                    ))}
+                  </div>
+                ) : null}
+              </>
+            )}
+          </section>
+
+          {chuong ? (
+            <section className="blk">
+              <h3>Tóm tắt một câu</h3>
+              <p className="one">{term(cauMotCauTong)}</p>
+            </section>
+          ) : null}
+        </>
+      ) : (
+        <>
+          <h1 className="ttl tv-ttl-cung">
+            {nhanTab} · Cung {p.name}
+            {C.phuDeChuong[tab] ? <span className="tv-phu-inline">{C.phuDeChuong[tab]}</span> : null}
+          </h1>
+
+          <section className="blk tv-blk-dau">
+            {!chuong ? (
+              trangThaiLuan === "loi" ? (
+                <div className="tv-luan-loi">
+                  <p>{C.loiTaiLuan}</p>
+                  {onThuLai ? <button type="button" className="tv-tq-go" onClick={onThuLai}>{C.thuLai}</button> : null}
+                </div>
+              ) : (
+                <p>{C.dangTaiLuan}</p>
+              )
+            ) : (
+              doanCung.map((d, k) => <DoanDamDau key={k} text={d} />)
+            )}
+          </section>
+
+          {chuong ? (
+            <section className="blk">
+              <h3>Điểm cốt lõi</h3>
+              <p className="one">{term(cauCotLoiCung)}</p>
+            </section>
+          ) : null}
+        </>
+      )}
 
       <div style={{ marginTop: 26 }}>
         <details className="fold" open={sel != null || moHet}>
