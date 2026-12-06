@@ -38,7 +38,7 @@
   --ink:var(--p-g900); --ink2:var(--p-g700); --ink3:var(--p-g600);
   --rule:var(--p-g200); --line:var(--p-g400); --edge:var(--p-g500);
   --son:var(--p-son-d); --son-s:var(--p-red-s);
-  --cat:var(--p-blue-d); --sat:var(--p-sat-d); --tap:var(--p-g600); --maj:var(--p-g900);
+  --cat:var(--p-blue-d); --sat:var(--p-sat-d); --tap:var(--p-g700); --maj:var(--p-g900);
   --blue:var(--p-blue-d); --blue-s:var(--p-blue-s); --green:var(--p-green-d); --green-s:var(--p-green-s); --purple:var(--p-purple-d); --purple-s:var(--p-purple-s);
   --hoa-loc:var(--p-green-d); --hoa-quyen:var(--p-purple-d); --hoa-khoa:var(--p-blue-d); --hoa-ky:var(--p-son-d); --on-hoa:var(--p-g0);
   --sel:var(--p-g900); --rel:var(--p-g600);
@@ -54,7 +54,7 @@ html[data-theme="am"]{ /* html[...] để thắng :root của trang (đặt --f-
   --son:var(--p-hoa); --son-s:var(--p-hoa-s);
   --gold:var(--p-dong); --gold-ink:var(--p-dong-ink); --gold-s:var(--p-dong-s);
   --kim:var(--p-kim); --thuy:var(--p-thuy); --moc:var(--p-moc); --hoa:var(--p-hoa); --tho:var(--p-tho);
-  --cat:var(--p-moc); --sat:var(--p-hoa); --tap:var(--p-kem-ink3); --maj:var(--p-kem-ink);
+  --cat:var(--p-moc); --sat:var(--p-hoa); --tap:var(--p-kem-ink2); --maj:var(--p-kem-ink);
   --blue:var(--p-thuy); --blue-s:var(--p-thuy-s); --green:var(--p-moc); --green-s:var(--p-moc-s); --purple:var(--p-tu); --purple-s:var(--p-tu-s);
   --hoa-loc:var(--p-moc); --hoa-quyen:var(--p-tu); --hoa-khoa:var(--p-thuy); --hoa-ky:var(--p-hoa); --on-hoa:var(--p-kem-paper);
   --sel:var(--p-kem-ink); --rel:var(--p-dong-net);
@@ -80,7 +80,7 @@ html[data-theme="am"]{ /* html[...] để thắng :root của trang (đặt --f-
   --ink:var(--p-t100); --ink2:var(--p-t200); --ink3:var(--p-t300);
   --rule:var(--p-t700); --line:var(--p-t500); --edge:var(--p-t450);
   --son:var(--p-son-t); --son-s:var(--p-son-ts);
-  --cat:var(--p-blue-t); --sat:var(--p-sat-t); --tap:var(--p-t300); --maj:var(--p-t100);
+  --cat:var(--p-blue-t); --sat:var(--p-sat-t); --tap:var(--p-t200); --maj:var(--p-t100);
   --blue:var(--p-blue-t); --blue-s:var(--p-blue-ts); --green:var(--p-green-t); --green-s:var(--p-green-ts); --purple:var(--p-purple-t); --purple-s:var(--p-purple-ts);
   /* Tứ Hóa trên nền tối: ô màu dịu, chữ tối để không chói */
   --hoa-loc:var(--p-green-t); --hoa-quyen:var(--p-purple-t); --hoa-khoa:var(--p-blue-t); --hoa-ky:var(--p-son-t); --on-hoa:var(--p-t900);
@@ -99,7 +99,7 @@ html[data-theme="am"]{ /* html[...] để thắng :root của trang (đặt --f-
   --c-radar:var(--blue); --c-radar-fill:var(--c-radar); --c-card-ico:var(--blue); --c-chip-k:var(--blue);
   --c-seg-track:var(--soft); --c-seg-on:var(--paper); --c-seg-on-fg:var(--ink); --c-seg-edge:transparent; --c-seg-mark:transparent;
   --c-tuan-bg:var(--c-tt-bg); --c-tuan-fg:var(--c-tt-fg); --c-triet-bg:var(--c-tt-bg); --c-triet-fg:var(--c-tt-fg); --c-life-fg:var(--c-tag-fg);
-  --c-orn:var(--line); --c-dim:.62;
+  --c-orn:var(--line); --c-dim:.4;
   --c-chart-edge:var(--edge); --c-chart-shadow:0 1px 2px var(--shadow),0 6px 22px var(--shadow);
   --c-cell-bg:var(--paper); --c-cell-line:var(--line); --c-cell-hover:var(--raise);
   --c-tag-bg:var(--soft); --c-tag-fg:var(--son); --c-life-bg:var(--son-s); --c-life-edge:var(--son);

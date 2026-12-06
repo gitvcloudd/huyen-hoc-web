@@ -1,175 +1,256 @@
 "use client";
-/* Trang chủ, chuyển từ PA4 (home và homeMobile trong pa4.html).
-   Máy tính: cuộn từng tranh có dừng, tranh sáng rõ, mô tả chỉ hiện khi di chuột, có tiêu điểm hoặc chạm lần đầu.
-   Điện thoại (≤760px): tranh rộng hết màn xếp dọc, chữ đè chân tranh, menu dạng tấm. Hai bố cục cùng có trong trang, CSS chọn bản hiện. */
-import { KHUNG, TRANG_CHU as C } from "@/chu/vi";
-import { TEN_TRANG } from "@/chu/vi";
+/* Trang chủ alt-thien-ban Vòng 2 (5 khối giàu chiều sâu):
+   1. Hero 2 cột (0.9fr / 1.1fr): quầng sáng + 45 hạt sao, cột trái stagger 5 bước, cột phải Thiên Bàn 4 vòng + 12 huy hiệu đối xoay.
+   2. Danh mục công cụ Mức 3 gọn 3 nhóm lớn bo mềm 16px, 0 liên kết rỗng.
+   3. Lịch hôm nay, Cung Mặt Trời Bézier theo giờ thực UTC+7 & dải 12 canh giờ (1 hàng 12 cột / 6×2 mobile).
+   4. Lưới thẻ lật 3D 12 con giáp (6×2 / 4×3 / 3×4) nối dữ liệu xemTuoiNhanh thật từ xem-tuoi.ts.
+   5. Minh họa lá số Tử Vi 4×4 tự vẽ nét Tam hợp / Xung chiếu trên lá số giả chuẩn. */
+import { useMemo, useState } from "react";
 import Link from "next/link";
-import { useEffect, useRef, useState } from "react";
-import DaLap, { useDanhSach } from "@/components/khung/DaLap";
-import ThemeMenu from "@/components/khung/ThemeMenu";
-import { duongDan, GIA_MAU, ngayHien } from "@/lib/ho-so";
+import { TRANG_CHU as C } from "@/chu/vi";
+import ThanhDau, { ChanTrang } from "@/components/khung/ThanhDau";
+import BangLichNgay from "@/components/lich/BangLichNgay";
+import { useHomNay } from "@/lib/lich/use-hom-nay";
+import { xemTuoiNhanh } from "@/lib/lich/xem-tuoi";
+import { duongDan, GIA_TU_VI } from "@/lib/ho-so";
+import { CUNG, GRID, lap, mod, quanHe } from "@/lib/tuvi/core";
+import { useReveal } from "@/lib/use-reveal";
+import ThienBanSvg from "./ThienBanSvg";
+import { ChuTrienDiaChi, LinhThuCoDai, THAP_NHI_GIAP } from "./linh-thu-trien";
 
-type Muc = { k: string; t: string; sub: string; r: string; moi: string; go?: string };
-const SP: Muc[] = [
-  { ...C.muc[0], go: "/lap-la-so?mon=tu-vi" },
-  { ...C.muc[1], go: "/lap-la-so?mon=bat-tu" },
-  { ...C.muc[2] },
-  { ...C.muc[3] },
-];
-const LK = [{ href: "/phuong-phap", t: KHUNG.phuongPhap }, { href: "/xem-hop", t: KHUNG.xemHopDai }, { href: "/thu-vien", t: KHUNG.thuVienDai }, { href: duongDan(GIA_MAU, "tu-vi"), t: C.xemMau }];
-const boSapCo = (s: string) => s.replace(/^Sắp có\. /, "");
-const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
+const MAU_LA_SO = lap({
+  lich: GIA_TU_VI.lich,
+  d: GIA_TU_VI.d,
+  gio: GIA_TU_VI.gio,
+  gt: GIA_TU_VI.gt,
+  ten: GIA_TU_VI.ten,
+  nam: 2026,
+});
 
-function MayTinh() {
-  const [spi, setSpi] = useState(0);
-  const hsRef = useRef<HTMLDivElement>(null);
-  const toKRef = useRef<(k: number, instant?: boolean) => void>(() => {});
-  useEffect(() => {
-    const hs = hsRef.current; if (!hs) return;
-    const secs = [...hs.querySelectorAll<HTMLElement>(".h-sec")], arts = secs.map((s) => s.querySelector(".h-art") as HTMLElement);
-    let cur = 0;
-    const size = () => {
-      const H = hs.clientHeight, W = hs.clientWidth;
-      if (!H || !W) return;
-      const ah = Math.round(Math.max(240, Math.min(H * 0.56, 560))), aw = Math.round(Math.min(ah * 0.77, W - 24)), sec = Math.round(ah + H * 0.1);
-      hs.style.setProperty("--art-h", ah + "px"); hs.style.setProperty("--art-w", aw + "px"); hs.style.setProperty("--sec", sec + "px"); hs.style.setProperty("--pad", Math.ceil(Math.max(0, (H - sec) / 2)) + "px");
-    };
-    const paint = () => {
-      const c = hs.scrollTop + hs.clientHeight / 2; let best = 0, bd = 1e9;
-      secs.forEach((s, k) => {
-        const sc = s.offsetTop + s.offsetHeight / 2, d = (sc - c) / s.offsetHeight;
-        if (Math.abs(d) < bd) { bd = Math.abs(d); best = k; }
-        const t = Math.max(-1, Math.min(1, d)), below = t > 0;
-        const op = below ? 1 - 0.55 * t : 1 - 0.92 * -t, sc2 = below ? 1 - 0.14 * t : 1 - 0.06 * -t;
-        arts[k].style.opacity = op.toFixed(3); arts[k].style.transform = `scale(${sc2.toFixed(3)})`;
-      });
-      if (best !== cur) { cur = best; setSpi(best); }
-    };
-    let raf = 0;
-    const onScroll = () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(paint); };
-    hs.addEventListener("scroll", onScroll, { passive: true });
-    const toK = (k: number, instant = false) => {
-      const s = secs[k];
-      if (!s) return;
-      const maxTop = Math.max(0, hs.scrollHeight - hs.clientHeight);
-      const target = Math.max(0, Math.min(maxTop, s.offsetTop + s.offsetHeight / 2 - hs.clientHeight / 2));
-      cur = k; setSpi(k);
-      if (instant || reduce()) { hs.scrollTop = target; paint(); return; }
-      const from = hs.scrollTop, t0 = performance.now(), D = 450, ease = (x: number) => 1 - Math.pow(1 - x, 3.2);
-      hs.classList.add("is-auto");
-      const step = (now: number) => { const x = Math.min(1, (now - t0) / D); hs.scrollTop = from + (target - from) * ease(x); if (x < 1) requestAnimationFrame(step); else { hs.classList.remove("is-auto"); cur = k; setSpi(k); paint(); } };
-      requestAnimationFrame(step);
-    };
-    toKRef.current = toK;
-    const reSize = () => { size(); toK(cur, true); };
-    reSize();
-    window.addEventListener("resize", reSize);
-    document.fonts.ready.then(() => { if (hs.isConnected) reSize(); });
-    return () => { hs.removeEventListener("scroll", onScroll); window.removeEventListener("resize", reSize); };
-  }, []);
+const NHOM_CONG_CU = [
+  {
+    han: "命",
+    ten: "Mệnh lý & Lá số",
+    moTa: "Lập lá số theo ngày giờ sinh, lưu trạng thái đọc trên đường dẫn và trích dẫn sách gốc.",
+    links: [
+      { han: "紫", ten: "Lá số Tử Vi Nam phái", href: "/lap-la-so?mon=tu-vi" },
+      { han: "八", ten: "Bát Tự Tứ Trụ điều hậu", href: "/lap-la-so?mon=bat-tu" },
+      { han: "樣", ten: "Xem thử lá số mẫu", href: duongDan(GIA_TU_VI, "tu-vi") },
+    ],
+  },
+  {
+    han: "曆",
+    ten: "Lịch pháp & Chọn ngày",
+    moTa: "Tra lịch âm dương Việt Nam UTC+7, 24 tiết khí, 12 canh giờ hoàng đạo và chọn ngày theo việc.",
+    links: [
+      { han: "日", ten: "Lịch vạn niên & 12 canh giờ", href: "/lich-van-nien" },
+      { han: "換", ten: "Đổi ngày Âm – Dương", href: "/lich-van-nien?che=doi-ngay" },
+      { han: "吉", ten: "Chọn ngày tốt theo tuổi", href: "/chon-ngay-tot" },
+    ],
+  },
+  {
+    han: "冊",
+    ten: "Xem tuổi & Hồ sơ",
+    moTa: "Tra cứu phong tục đầu năm theo năm sinh và quản lý bộ hồ sơ lưu gọn trên trình duyệt.",
+    links: [
+      { han: "歲", ten: "Xem tuổi, Thái Tuế, Tam Tai", href: "/xem-tuoi" },
+      { han: "書", ten: "Hồ sơ lá số đã lập", href: "/ho-so" },
+      { han: "理", ten: "Phương pháp & nguồn sách", href: "/phuong-phap" },
+    ],
+  },
+] as const;
+
+function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
+  const [latIdx, setLatIdx] = useState<number | null>(null);
+  const ds = useMemo(
+    () =>
+      THAP_NHI_GIAP.map((g) => {
+        const kq = xemTuoiNhanh(g.namChinh, "nam", namAm);
+        return { ...g, kq };
+      }),
+    [namAm]
+  );
+
   return (
-    <section className="h">
-      <div className="h-top"><Link className="wm" href="/"><b>{TEN_TRANG}</b><span>{C.phuDe}</span></Link><div className="acct"><DaLap /><ThemeMenu /></div></div>
-      <div className="h-mid">
-        <nav className="h-nav" aria-label={C.cacMuc}>
-          <ul>{SP.map((x, k) => <li key={x.k}><button type="button" className={x.go ? undefined : "is-off"} aria-current={k === spi} onClick={() => toKRef.current(k)}>{x.t}{x.go ? null : <small> · {C.sapCo}</small>}</button></li>)}</ul>
-          <div className="sub">{SP[spi].sub}</div>
-        </nav>
-        <div className="h-scroll" ref={hsRef}>
-          <div className="h-pad" aria-hidden="true" />
-          {SP.map((s) => (
-            <section className="h-sec" key={s.k} aria-label={s.t}>
-              <div className="h-art">
-                {s.go ? (
-                  <Link className="h-card" href={s.go} aria-label={`${s.t}: ${s.moi}`}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`/tranh/${s.k}.webp`} alt="" />
-                    <span className="h-txt"><b>{s.t}</b><i>{s.sub}</i><span>{s.moi}</span></span>
-                  </Link>
-                ) : (
-                  <div className="h-card is-off" aria-disabled="true" tabIndex={0} role="group" aria-label={`${s.t}, sắp có`}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={`/tranh/${s.k}.webp`} alt="" />
-                    <span className="h-txt"><b>{s.t}</b><i>{C.sapCo}</i><span>{boSapCo(s.moi)}</span></span>
-                  </div>
-                )}
-              </div>
-            </section>
-          ))}
-          <div className="h-pad" aria-hidden="true" />
+    <section className="alt-sec alt-sec-alt vtc-reveal" id="con-giap">
+      <div className="alt-in">
+        <div className="alt-sec-head alt-sec-row">
+          <div>
+            <span className="alt-eyebrow">THẬP NHỊ ĐỊA CHI · NĂM {namAm}</span>
+            <h2>
+              Mười hai con giáp <em>trong năm nay</em>
+            </h2>
+            <p>Rê chuột hoặc chạm vào từng thẻ để lật xem Thái Tuế, Tam Tai và mở tra cứu chi tiết.</p>
+          </div>
+          <Link className="alt-btn-sec" href="/xem-tuoi">Tra theo năm sinh →</Link>
         </div>
-        <div className="h-right" aria-live="polite"><span>{SP[spi].r}</span><em>0{spi + 1}</em></div>
+
+        <div className="alt-cg-grid">
+          {ds.map((g, idx) => {
+            const laNamNay = g.chi === chiNam;
+            const dangLat = latIdx === idx;
+            return (
+              <article
+                key={g.chi}
+                className={`cg-card${laNamNay ? " is-namnay" : ""}${dangLat ? " is-lat" : ""}`}
+              >
+                <div className="cg-inner">
+                  {/* Mặt trước sáng */}
+                  <div className="cg-face cg-truoc">
+                    {laNamNay ? <span className="cg-badge-nam">Năm {namAm}</span> : null}
+                    <ChuTrienDiaChi idx={idx} className="cg-trien" aria-hidden="true" />
+                    <div className="cg-hinh" aria-hidden="true">
+                      <LinhThuCoDai idx={idx} className="cg-thu" />
+                    </div>
+                    <h3>Tuổi {g.chi}</h3>
+                    <p className="cg-con">Con {g.ten}</p>
+                    <p className="cg-nam">{g.namMau}</p>
+                    <button
+                      type="button"
+                      className="cg-flip-btn"
+                      aria-expanded={dangLat}
+                      aria-label={`Lật xem vận tuổi ${g.chi} năm ${namAm}`}
+                      onClick={() => setLatIdx(dangLat ? null : idx)}
+                    >
+                      Lật xem <span className="cg-flip-nam">năm </span>{namAm} ↻
+                    </button>
+                  </div>
+
+                  {/* Mặt sau sơn mài tối */}
+                  <div className="cg-face cg-sau">
+                    <div className="cg-sau-head">
+                      <strong>Tuổi {g.chi}</strong>
+                      <span>{g.kq.canChiSinh}</span>
+                    </div>
+                    <p className="cg-sau-menh">{g.kq.napAmSinh.ten}</p>
+                    <ul className="cg-sau-meta">
+                      <li>
+                        <b>Thái Tuế:</b> {g.kq.thaiTue.pham ? g.kq.thaiTue.loai : "Không phạm"}
+                      </li>
+                      <li>
+                        <b>Tam Tai:</b> {g.kq.tamTai.pham ? `Năm thứ ${g.kq.tamTai.namThu}` : "Không phạm"}
+                      </li>
+                    </ul>
+                    <div className="cg-sau-act">
+                      <Link href={`/xem-tuoi?nam=${g.namChinh}`} className="cg-sau-link">
+                        Xem tuổi {g.namChinh} →
+                      </Link>
+                      <button
+                        type="button"
+                        className="cg-unflip-btn"
+                        aria-label={`Đóng mặt sau tuổi ${g.chi}`}
+                        onClick={() => setLatIdx(null)}
+                      >
+                        Lật lại
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
+        </div>
       </div>
-      <footer className="h-foot"><nav aria-label={KHUNG.lienKet}>{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav>
-        <div className="r">{TEN_TRANG} · {C.chanRieng}<br />{C.chanLich}</div></footer>
     </section>
   );
 }
 
-function DienThoai() {
-  const [mo, setMo] = useState(false);
-  const { ds } = useDanhSach();
-  const sh = useRef<HTMLDivElement>(null), mb = useRef<HTMLButtonElement>(null), list = useRef<HTMLElement>(null);
-  useEffect(() => {
-    const cards = [...(list.current?.querySelectorAll<HTMLElement>(".hm-card") || [])];
-    if (reduce() || !("IntersectionObserver" in window)) return;
-    cards.forEach((c) => c.classList.add("se-vao"));
-    const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("da-vao"); io.unobserve(e.target); } }), { threshold: 0.18 });
-    cards.forEach((c) => io.observe(c));
-    return () => io.disconnect();
-  }, []);
-  useEffect(() => {
-    document.documentElement.classList.toggle("zm-on", mo);
-    if (mo) (sh.current?.querySelector("[data-den]") as HTMLElement | null)?.focus();
-    return () => document.documentElement.classList.remove("zm-on");
-  }, [mo]);
-  const dong = () => { setMo(false); mb.current?.focus(); };
-  const giu = (e: React.KeyboardEvent) => {
-    if (e.key === "Escape") { e.preventDefault(); dong(); return; }
-    if (e.key !== "Tab" || !sh.current) return;
-    const f = [...sh.current.querySelectorAll<HTMLElement>("button,a[href]")].filter((x) => x.getClientRects().length);
-    if (!f.length) return;
-    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
-    else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+function MinhHoa4x4() {
+  const [sel, setSel] = useState<number>(MAU_LA_SO.life);
+  const q = useMemo(() => quanHe(sel), [sel]);
+  const pChon = MAU_LA_SO.palaces[sel];
+
+  const tamO = (i: number): [number, number] => {
+    const [row, col] = GRID[i];
+    return [(col - 0.5) * 100, (row - 0.5) * 100];
   };
-  const txt = (s: Muc, k: number) => (
-    <span className="hm-txt"><i>0{k + 1} / {s.sub}</i><b>{s.t}</b><span>{s.go ? s.moi : boSapCo(s.moi)}</span>{s.go ? null : <em>{C.sapCo}</em>}</span>
-  );
+  const [x0, y0] = tamO(sel);
+  const [xx, yx] = tamO(q.xung);
+  const [xa, ya] = tamO(q.tamHop[0]);
+  const [xb, yb] = tamO(q.tamHop[1]);
+
   return (
-    <div className="hm">
-      <header className="hm-top"><Link className="wm" href="/"><b>{TEN_TRANG}</b><span>{C.phuDe}</span></Link>
-        <div className="hm-r"><ThemeMenu gon /><button ref={mb} type="button" className="hm-menu" id="menuB" aria-expanded={mo} aria-controls="menuS" aria-label={C.moDanhSach} onClick={() => setMo(true)}>
-          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg></button></div></header>
-      <main className="hm-list" ref={list}>
-        {SP.map((s, k) => s.go ? (
-          <Link className="hm-card" id={`hm-${k}`} key={s.k} href={s.go} aria-label={`${s.t}: ${s.moi}`}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/tranh/${s.k}.webp`} alt="" />{txt(s, k)}
-          </Link>
-        ) : null)}
-        <p className="hm-sub">{C.sapMoThem}</p>
-        {SP.map((s, k) => !s.go ? (
-          <div className="hm-card is-off" id={`hm-${k}`} key={s.k} aria-disabled="true" role="group" aria-label={`${s.t}, sắp có`}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/tranh/${s.k}.webp`} alt="" />{txt(s, k)}
+    <div className="alt-mh-grid">
+      <div className="alt-mh-info">
+        <span className="alt-eyebrow">{C.minhHoaPhu}</span>
+        <h2>
+          {C.minhHoaTieuDe} <em>tự vẽ tia</em>
+        </h2>
+        <p>{C.minhHoaMoTa}</p>
+
+        <div className="alt-mh-card khung-kep" aria-live="polite">
+          <div className="alt-mh-card-h">
+            <strong>Cung {pChon.name}</strong>
+            <span>{pChon.cc}{pChon.body ? " · Thân cư" : ""}</span>
           </div>
-        ) : null)}
-      </main>
-      <footer className="hm-foot"><nav aria-label={KHUNG.lienKet}>{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav><p>{TEN_TRANG}. {C.chanDienThoai}</p></footer>
-      <div className="hm-sheet" id="menuS" role="dialog" aria-modal="true" aria-label={C.danhSachMuc} hidden={!mo} ref={sh} onKeyDown={giu} onClick={(e) => { if (e.target === sh.current) dong(); }}>
-        <div className="hm-sh-in">
-          <div className="hm-sh-h"><b>{C.cacMuc}</b><button type="button" className="hm-x" aria-label={C.dongDanhSach} onClick={dong}>×</button></div>
-          <ul className="hm-sh-l">{SP.map((s, k) => (
-            <li key={s.k}><button type="button" data-den={k} onClick={() => { setMo(false); document.getElementById(`hm-${k}`)?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth", block: "start" }); }}>
-              <span>0{k + 1}</span><b>{s.t}</b><small>{s.go ? s.sub : C.sapCo}</small></button></li>
-          ))}</ul>
-          {ds.length ? (
-            <div className="hm-sh-ds"><b>{C.daLap}</b><ul>{ds.slice(0, 6).map((h) => (
-              <li key={h.ma}><span>{h.ten || ngayHien(h)}</span><Link href={duongDan(h, "tu-vi")}>{KHUNG.monTuVi}</Link><Link href={duongDan(h, "bat-tu")}>{KHUNG.monBatTu}</Link></li>
-            ))}</ul></div>
-          ) : null}
-          <nav className="hm-sh-f" aria-label={KHUNG.lienKet}>{LK.map((x) => <Link key={x.href} href={x.href}>{x.t}</Link>)}</nav>
+          <p className="alt-mh-y">{CUNG[pChon.name]}.</p>
+          <p className="alt-mh-sao">
+            <b>Chính tinh:</b>{" "}
+            {pChon.major.length
+              ? pChon.major.map((s) => `${s.name}${s.br ? ` (${s.br})` : ""}`).join(", ")
+              : `Vô chính diệu (mượn ${MAU_LA_SO.palaces[mod(pChon.i + 6)].major.map((s) => s.name).join(", ") || "không"})`}
+          </p>
+          <p className="alt-mh-rel">
+            <span className="alt-leg-th">Nét liền: Tam hợp ({MAU_LA_SO.palaces[q.tamHop[0]].name}, {MAU_LA_SO.palaces[q.tamHop[1]].name})</span>
+            <span className="alt-leg-xc">Nét đứt: Xung chiếu ({MAU_LA_SO.palaces[q.xung].name})</span>
+          </p>
+        </div>
+
+        <p className="alt-mh-note">{C.minhHoaGhiChu}</p>
+        <div className="alt-mh-act">
+          <Link className="alt-btn-pri" href={duongDan(GIA_TU_VI, "tu-vi")}>{C.moTronLaSoMau}</Link>
+          <Link className="alt-btn-sec" href="/lap-la-so?mon=tu-vi">Lập lá số của bạn</Link>
+        </div>
+      </div>
+
+      <div className="alt-mini-wrap khung-kep">
+        <div className="alt-mini-grid" role="group" aria-label="Bàn lá số Tử Vi 4×4 tương tác">
+          {MAU_LA_SO.palaces.map((p) => {
+            const [r, col] = GRID[p.i];
+            const rel =
+              p.i === sel
+                ? "goc"
+                : p.i === q.xung
+                  ? "xung"
+                  : q.tamHop.includes(p.i)
+                    ? "tamhop"
+                    : "xa";
+            return (
+              <button
+                key={p.i}
+                type="button"
+                className={`alt-mini-cell${p.life ? " is-life" : ""}`}
+                data-rel={rel}
+                aria-pressed={p.i === sel}
+                style={{ gridRow: r, gridColumn: col }}
+                onClick={() => setSel(p.i)}
+              >
+                <span className="alt-mc-top">
+                  <small>{p.cc}</small>
+                  <b>{p.name}</b>
+                </span>
+                <span className="alt-mc-sao">
+                  {p.major.length ? p.major.map((s) => s.name).join(" · ") : "Vô chính diệu"}
+                </span>
+              </button>
+            );
+          })}
+          <div className="alt-mini-center">
+            <span className="han" lang="zh" aria-hidden="true">紫微斗數</span>
+            <b>LÁ SỐ MẪU</b>
+            <small>19/09/1990 · 20:00 · Nam</small>
+            <small>{MAU_LA_SO.cuc}</small>
+          </div>
+          <svg key={sel} className="alt-mini-svg" viewBox="0 0 400 400" preserveAspectRatio="none" aria-hidden="true">
+            <line x1={x0} y1={y0} x2={xa} y2={ya} className="alt-tia-th" />
+            <line x1={x0} y1={y0} x2={xb} y2={yb} className="alt-tia-th" />
+            <line x1={xa} y1={ya} x2={xb} y2={yb} className="alt-tia-th alt-tia-th-day" />
+            <line x1={x0} y1={y0} x2={xx} y2={yx} className="alt-tia-xc" />
+            <circle cx={x0} cy={y0} r="4.5" fill="var(--son)" />
+            <circle cx={xa} cy={ya} r="3.5" fill="var(--son)" />
+            <circle cx={xb} cy={yb} r="3.5" fill="var(--son)" />
+            <circle cx={xx} cy={yx} r="3.5" fill="var(--gold)" />
+          </svg>
         </div>
       </div>
     </div>
@@ -177,5 +258,108 @@ function DienThoai() {
 }
 
 export default function TrangChu() {
-  return (<><MayTinh /><DienThoai /></>);
+  const { ngay, canhGioHienTai, phutTrongNgay } = useHomNay();
+  const [chonCung, setChonCung] = useState<number | null>(null);
+  useReveal();
+
+  return (
+    <div className="alt-page">
+      <ThanhDau />
+      <main id="noi-dung" className="alt-main">
+        {/* Khối 1: Hero 2 cột (0.9fr / 1.1fr) + Thiên Bàn 4 vòng đồng tâm */}
+        <section className="alt-hero">
+          <div className="alt-in alt-hero-grid">
+            <div className="alt-hero-l">
+              <p className="alt-eyebrow alt-stagger" style={{ animationDelay: "0s" }}>{C.nhanDan}</p>
+              <h1 className="alt-h1 alt-stagger" style={{ animationDelay: "0.12s" }}>
+                {C.tieuDeChinh}
+                <em className="gold-text">{C.tieuDeNghieng}</em>
+              </h1>
+              <p className="alt-hero-p alt-stagger" style={{ animationDelay: "0.24s" }}>{C.moTa}</p>
+              <div className="alt-hero-cta alt-stagger" style={{ animationDelay: "0.36s" }}>
+                <Link className="alt-btn-pri" href="/lap-la-so">{C.ctaChinh} →</Link>
+                <a className="alt-btn-sec" href="#lich-hom-nay">{C.ctaPhu}</a>
+              </div>
+              <dl className="alt-stats alt-stagger" style={{ animationDelay: "0.48s" }}>
+                {C.chiSo.map((x) => (
+                  <div key={x.so}>
+                    <dt>{x.so}</dt>
+                    <dd>{x.nhan}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+            <div className="alt-hero-r">
+              <ThienBanSvg ngay={ngay} chonCung={chonCung} onChonCung={setChonCung} />
+            </div>
+          </div>
+        </section>
+
+        {/* Khối 2: Danh mục công cụ Mức 3 (3 nhóm lớn, 0 liên kết rỗng) */}
+        <section className="alt-sec alt-sec-alt vtc-reveal">
+          <div className="alt-in">
+            <div className="alt-sec-head">
+              <span className="alt-eyebrow">CÔNG CỤ CỐT LÕI</span>
+              <h2>
+                {C.danhMucTieuDe} <em>Mức 3</em>
+              </h2>
+              <p>{C.danhMucMoTa}</p>
+            </div>
+            <div className="alt-tools-grid">
+              {NHOM_CONG_CU.map((m) => (
+                <article key={m.ten} className="alt-tool-card khung-kep">
+                  <div className="alt-tool-head">
+                    <span className="alt-tool-badge han" lang="zh" aria-hidden="true">{m.han}</span>
+                    <div>
+                      <h3>{m.ten}</h3>
+                      <p>{m.moTa}</p>
+                    </div>
+                  </div>
+                  <ul className="alt-tool-links">
+                    {m.links.map((lk) => (
+                      <li key={lk.href}>
+                        <Link href={lk.href}>
+                          <span className="alt-tool-chip han" lang="zh" aria-hidden="true">{lk.han}</span>
+                          <span>{lk.ten}</span>
+                          <i aria-hidden="true">→</i>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* Khối 3: Lịch hôm nay & 12 canh giờ + Cung Mặt Trời Bézier */}
+        <section className="alt-sec vtc-reveal" id="lich-hom-nay">
+          <div className="alt-in">
+            <div className="alt-sec-head alt-sec-row">
+              <div>
+                <span className="alt-eyebrow">HOÀNG ĐẠO · TIẾT KHÍ · 12 CANH GIỜ</span>
+                <h2>
+                  Lịch hôm nay <em>và 12 canh giờ</em>
+                </h2>
+                <p>{C.lichHomNayMoTa}</p>
+              </div>
+              <Link className="alt-btn-sec" href="/lich-van-nien">{C.moLichDayDu}</Link>
+            </div>
+            <BangLichNgay ngay={ngay} canhGioHienTai={canhGioHienTai} phutTrongNgay={phutTrongNgay} />
+          </div>
+        </section>
+
+        {/* Khối 4: Lật thẻ 3D 12 con giáp nối xem-tuoi.ts thật */}
+        <ConGiap3D namAm={ngay.am.year} chiNam={ngay.canChiNam.chi} />
+
+        {/* Khối 5: Minh họa lá số Tử Vi 4×4 tự vẽ tia */}
+        <section className="alt-sec vtc-reveal">
+          <div className="alt-in">
+            <MinhHoa4x4 />
+          </div>
+        </section>
+      </main>
+      <ChanTrang />
+    </div>
+  );
 }

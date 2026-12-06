@@ -53,22 +53,26 @@ export const UNG_DUNG = {
   moTrinhDuyet: "Trong Zalo, Messenger hay Facebook, nút tải ảnh và in có thể không chạy. Bấm dấu ⋯ ở góc rồi chọn Mở bằng trình duyệt (Chrome, Safari).",
 };
 
-/** Khung chung: thanh đầu, chân trang, thanh kết quả, giao diện, Hỏi AI, trang Sắp có. */
+/** Khung chung: thanh đầu, chân trang, thanh kết quả, giao diện, Hỏi AI. */
 export const KHUNG = {
   boQuaNoiDung: "Bỏ qua, tới nội dung",
   boQuaLaSo: "Tới lá số",
   boQuaLuan: "Tới phần luận",
-  menuMon: "Các môn",
+  menuMon: "Các mục chính",
   sapCo: "Sắp có",
   monTuVi: "Tử Vi",
   monBatTu: "Bát Tự",
+  lichVanNien: "Lịch vạn niên",
+  chonNgayTot: "Chọn ngày tốt",
+  xemTuoi: "Xem tuổi",
+  hoSoCuaToi: "Hồ sơ",
   xemHop: "Xem hợp",
   thuVien: "Thư viện",
   lienKet: "Liên kết",
   phuongPhap: "Phương pháp và nguồn sách",
   xemHopDai: "Xem hợp lá số",
   thuVienDai: "Thư viện sách",
-  chanTrang: "Trang cá nhân, dùng cho bạn bè, không thương mại · Lịch Việt Nam UTC+7 · bộ lập số Nhật Nguyệt",
+  chanTrang: "Không thương mại · Lưu hồ sơ trên trình duyệt, không gửi dữ liệu sinh lên máy chủ · Lịch Việt Nam UTC+7",
   lapLaSo: "Lập lá số",
   quayLai: "Quay lại",
   quayLaiNhan: "Quay lại trang nhập",
@@ -82,9 +86,18 @@ export const KHUNG = {
   giaoDien: "Giao diện: ",
   khongMo: "Không mở được lá số",
   khongMoCau: "Đường dẫn thiếu ngày giờ sinh hoặc mã hồ sơ không đúng. Lập lại lá số hoặc chọn trong danh sách đã lập.",
+  doiNgayTat: "Đổi ngày âm–dương",
+  laSoMauTat: "Lá số mẫu",
+  homNayLa: "Hôm nay",
+  hoangDao: "Ngày Hoàng đạo",
+  hacDao: "Ngày Hắc đạo",
 };
 
-/** Hỏi AI theo lá số ẩn danh. */
+export const KHAI_MON_UI = {
+  nhan: "VẤN THIÊN",
+} as const;
+
+/** Hỏi AI theo lá số ẩn danh (kết hợp gọi API thật + nút Chép dữ liệu lá số cho AI). */
 export const HOI_AI = {
   lichSu: "Lịch sử trò chuyện",
   moi: "Cuộc trò chuyện mới",
@@ -94,24 +107,52 @@ export const HOI_AI = {
   nhanO: "Câu hỏi về lá số",
   goiY: "Hỏi về lá số này",
   gui: "Gửi",
+  chepChoAI: "Chép dữ liệu lá số để hỏi ChatGPT / Gemini / Claude",
+  daChepChoAI: "✓ Đã chép dữ liệu lá số vào bộ nhớ tạm",
   ghiChu: "Chỉ gửi tóm tắt lá số đã ẩn danh (không tên, không nơi sinh hay ngày giờ sinh). Lịch sử trò chuyện lưu trong trình duyệt này.",
   dangTraLoi: "Đang trả lời…",
   loiTraLoi: "Chưa nhận được câu trả lời từ máy chủ. Bạn thử gửi lại sau ít giây.",
   traLoiMau: "Phần trò chuyện chưa nối khóa AI trên máy chủ. Khi cấu hình khóa, câu trả lời sẽ dựa trên lá số và bài luận bên cạnh.",
 };
 
-/** Trang chủ. */
+/** Trang chủ Thiên Bàn (alt-thien-ban, Mức 3). */
 export const TRANG_CHU = {
   phuDe: "Tử Vi · Bát Tự",
-  muc: [
-    { k: "tuvi", t: "Lá số Tử Vi", sub: "Đẩu số · Nam phái", r: "Luận theo sách, hỏi thêm bằng AI", moi: "Nhập ngày giờ sinh để lập lá số và đọc luận giải theo sách." },
-    { k: "battu", t: "Bát Tự", sub: "Tử Bình · Điều hậu", r: "Tứ trụ, ngũ hành, đại vận", moi: "Nhập ngày giờ sinh để lập tứ trụ và đọc bài luận Bát Tự." },
-    { k: "hop", t: "Xem hợp lá số", sub: "Hai lá số cạnh nhau", r: "Sắp có", moi: "Sắp có. Đặt hai lá số cạnh nhau để xem điểm hợp và điểm khác biệt." },
-    { k: "thu-vien", t: "Thư viện sách", sub: "Kinh điển đã số hóa", r: "Sắp có", moi: "Sắp có. Đọc các câu sách mà phần luận trích dẫn." },
+  nhanDan: "THƯ TỊCH MỆNH LÝ & LỊCH PHÁP VIỆT NAM",
+  tieuDeChinh: "Vấn Thiên Các",
+  tieuDeNghieng: "Xem số theo sách, giữ sự rõ ràng.",
+  moTa: "Lập lá số Tử Vi Nam phái, bàn Tứ Trụ Bát Tự và tra cứu lịch vạn niên Việt Nam ngay trên trình duyệt của bạn.",
+  ctaChinh: "Lập lá số",
+  ctaPhu: "Xem lịch hôm nay",
+  chiSo: [
+    { so: "12", nhan: "cung Tử Vi Nam phái" },
+    { so: "13", nhan: "chương luận theo sách" },
+    { so: "6", nhan: "giờ hoàng đạo mỗi ngày" },
   ],
+  vongThienBan: "Thiên Bàn thập nhị Địa Chi",
+  goiYThienBan: "Chọn hoặc rê vào một con giáp để xem Tam hợp, canh giờ và vận niên",
+  amLichHomNay: "Âm lịch hôm nay",
+  lapTuViTat: "Lập lá số Tử Vi →",
+  xemLaSoMau: "Xem lá số mẫu",
+  danhMucTieuDe: "Công cụ tra cứu",
+  danhMucMoTa: "Sáu công cụ cốt lõi phục vụ lập lá số, tra lịch pháp và lưu hồ sơ gia đình.",
+  congCu: [
+    { k: "tu-vi", han: "紫微", ten: "Lá số Tử Vi", phu: "Đẩu số Nam phái", moTa: "An đủ 12 cung, Tuần Triệt, Tam phương tứ chính và 13 chương luận nền có căn cứ sách.", href: "/lap-la-so?mon=tu-vi" },
+    { k: "bat-tu", han: "八字", ten: "Bát Tự Tứ Trụ", phu: "Tử Bình · Điều hậu", moTa: "Lập bốn trụ năm tháng ngày giờ, đường nối hợp xung, lực ngũ hành và thước đại vận.", href: "/lap-la-so?mon=bat-tu" },
+    { k: "lich", han: "萬曆", ten: "Lịch vạn niên", phu: "Ngày · Tháng · Đổi ngày", moTa: "Tra ngày âm dương, 12 Trực, tiết khí, 28 sao và 12 canh giờ hoàng đạo từng ngày.", href: "/lich-van-nien" },
+    { k: "chon-ngay", han: "吉日", ten: "Chọn ngày tốt", phu: "Sáu nhóm việc", moTa: "Lọc ngày thuận theo cưới hỏi, khai trương, động thổ, nhập trạch kèm lý do minh bạch.", href: "/chon-ngay-tot" },
+    { k: "xem-tuoi", han: "看歲", ten: "Xem tuổi nhanh", phu: "Nạp âm · Sao hạn · Xông đất", moTa: "Tra mệnh nạp âm, Cửu diệu, Thái Tuế, Kim lâu, Hoang ốc, Tam tai theo phép dân gian.", href: "/xem-tuoi" },
+    { k: "ho-so", han: "書冊", ten: "Hồ sơ đã lập", phu: "Lưu trên trình duyệt", moTa: "Quản lý danh sách lá số của bạn và người thân, mở nhanh cả Tử Vi và Bát Tự.", href: "/ho-so" },
+  ],
+  lichHomNayTieuDe: "Lịch hôm nay và 12 canh giờ",
+  lichHomNayMoTa: "Theo lịch Việt Nam (UTC+7), cập nhật canh giờ hiện tại và các mốc tiết khí.",
+  moLichDayDu: "Mở lịch vạn niên đầy đủ →",
+  minhHoaTieuDe: "Lá số Tử Vi 4×4",
+  minhHoaPhu: "Lá số mẫu · Tam phương tứ chính",
+  minhHoaMoTa: "Bấm vào một cung trên bàn lá số bên cạnh để xem đường Tam hợp (nét liền) và Xung chiếu (nét đứt) cùng tóm tắt ý nghĩa của cung đó.",
+  minhHoaGhiChu: "Đây là lá số giả lập mẫu (19/09/1990 20:00, nam) để minh họa cách đọc cung.",
+  moTronLaSoMau: "Mở trọn bài luận lá số mẫu",
   sapCo: "Sắp có",
-  sapMoThem: "Sắp mở thêm",
-  xemMau: "Xem thử lá số mẫu",
   cacMuc: "Các mục",
   moDanhSach: "Mở danh sách mục",
   dongDanhSach: "Đóng danh sách mục",
@@ -119,20 +160,27 @@ export const TRANG_CHU = {
   daLap: "Lá số đã lập",
   chanRieng: "Trang cá nhân, dùng cho bạn bè, không thương mại",
   chanLich: "Lịch Việt Nam UTC+7 · bộ lập số Nhật Nguyệt",
-  chanDienThoai: "Trang cá nhân, dùng cho bạn bè, không thương mại. Lịch Việt Nam UTC+7, bộ lập số Nhật Nguyệt.",
+  chanDienThoai: "Không thương mại, lưu trên trình duyệt. Lịch Việt Nam UTC+7.",
+  muc: [
+    { k: "tuvi", t: "Lá số Tử Vi", sub: "Đẩu số · Nam phái", r: "Luận theo sách, hỏi thêm bằng AI", moi: "Nhập ngày giờ sinh để lập lá số và đọc luận giải theo sách." },
+    { k: "battu", t: "Bát Tự", sub: "Tử Bình · Điều hậu", r: "Tứ trụ, ngũ hành, đại vận", moi: "Nhập ngày giờ sinh để lập tứ trụ và đọc bài luận Bát Tự." },
+  ],
 };
 
-/** Trang nhập (YEU_CAU_VIEC2.md mục 4; YEU_CAU_HAU_TRUONG.md A6, B9). */
+/** Trang nhập (alt-thien-ban, 3 bước 壹 貳 參; ngày sinh theo thứ tự Ngày → Tháng → Năm). */
 export const NHAP = {
+  nhanTren: "LẬP LÁ SỐ & LUẬN GIẢI",
   tieuDe: "Lập lá số",
-  moTa: "Một hồ sơ dùng cho cả Tử Vi và Bát Tự. Nhập ngày, tháng, năm và giờ sinh.",
+  moTa: "Một hồ sơ dùng chung cho cả Tử Vi và Bát Tự. Nhập ngày, tháng, năm và giờ sinh.",
   daLap: "Lá số đã lập",
   luuO: "Lưu trong trình duyệt này",
-  tieuDeForm: "Nhập ngày giờ sinh",
-  chonMon: "Chọn môn muốn xem",
+  tieuDeForm: "Thông tin lập lá số",
+  buoc1: "Người xem",
+  buoc2: "Ngày giờ sinh",
+  buoc3: "Năm xem & mở lá số",
+  xemTruoc: "Môn lập lá số",
   caHai: "Cả hai",
   dungHoSo: "Dùng hồ sơ đã có",
-  tuyChonThem: "Thêm nơi sinh hoặc múi giờ nước ngoài",
   ten: "Họ tên (không bắt buộc)",
   tenVd: "Ví dụ: Minh",
   ngaySinh: (am: boolean) => `Ngày sinh (${am ? "âm lịch" : "dương lịch"})`,
@@ -146,6 +194,7 @@ export const NHAP = {
   phutSo: (k: number) => `${String(k).padStart(2, "0")} phút`,
   thangNhuan: "Tháng nhuận",
   gioSinh: "Giờ sinh (giờ đồng hồ nơi sinh)",
+  chonCanhGio: "Chọn nhanh theo 12 canh giờ",
   chonGio: "Chọn giờ sinh, hoặc đánh dấu Không biết giờ sinh.",
   lapTheo: "Lập theo",
   thuoc: "thuộc",
@@ -170,6 +219,9 @@ export const NHAP = {
   noiSinhVd: "Ví dụ: Hà Nội",
   gioiTinh: "Giới tính",
   nam_: "Nam", nu: "Nữ",
+  namXemHan: "Năm xem vận hạn",
+  namXemTuDong: "Tự động theo hôm nay (khuyên dùng)",
+  namXemSo: (k: number) => `Năm ${k}`,
   lap: "Lập lá số và xem luận giải",
   lapLai: "Lập lại lá số",
   muonXem: "Chỉ muốn xem thử?",
@@ -181,9 +233,9 @@ export const NHAP = {
   },
 };
 
-/** Trang kết quả, phần chung của hai môn: khung phải, ⤢, ⤓, tầng thời gian. */
+/** Trang kết quả, phần chung của hai môn: khung phải, ⤢, ⤓, chọn vận hạn. */
 export const KET_QUA = {
-  tangThoiGian: "Thời điểm xem",
+  tangThoiGian: "Chọn vận hạn",
   banMenh: "Bản mệnh",
   sapCo: "Sắp có",
   khungPhai: "Khung bên phải",
@@ -196,6 +248,10 @@ export const KET_QUA = {
   taiLaSo: "Tải lá số",
   inBai: "Bài luận (in hoặc lưu PDF)",
   inLaSo: "In lá số (hoặc lưu PDF)",
+  chepAI: "Chép cho AI",
+  chepAIMenu: "Chép dữ liệu lá số cho AI",
+  daChepAI: "✓ Đã chép cho AI",
+  chepAIBao: "Đã chép toàn bộ lá số và tóm tắt luận giải để dán vào AI.",
   anTen: "Ẩn tên khi in và tải",
   suaNgay: "Sửa ngày sinh",
   lapMoi: "Lập lá số mới",
@@ -203,32 +259,19 @@ export const KET_QUA = {
   phongTo: "Phóng to",
 };
 
-/** Trang Tử Vi. Nhãn tab theo 05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 4: lời thường, tên cung Hán Việt hiện khi rê chuột. */
+/** Trang Tử Vi. Xếp cân 2 hàng (6 + 7), nhãn lời thường theo 05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 4. */
 export const TU_VI = {
   tab: [
     ["tong", "Tổng quan", "Mệnh"], ["tc", "Tính cách", "Mệnh"], ["nghiep", "Sự nghiệp", "Quan Lộc"], ["tai", "Tài lộc", "Tài Bạch"], ["tinh", "Tình duyên", "Phu Thê"], ["pd", "Phúc đức", "Phúc Đức"],
     ["td", "Đi xa", "Thiên Di"], ["dt", "Nhà đất", "Điền Trạch"], ["sk", "Sức khỏe", "Tật Ách"], ["tt", "Con cái", "Tử Tức"], ["pm", "Cha mẹ", "Phụ Mẫu"], ["hd", "Anh chị em", "Huynh Đệ"], ["nb", "Bạn bè, cộng sự", "Nô Bộc"],
   ] as [string, string, string][],
-  phuDeChuong: {
-    tong: "Bức tranh chung về con người, thế đứng và những mặt nổi bật trong lá số của bạn.",
-    tc: "Tính nết, cách suy nghĩ và lối ứng xử tự nhiên của bạn.",
-    nghiep: "Công việc, hướng phát triển và cách bạn gây dựng vị thế.",
-    tai: "Cách kiếm tiền, giữ tiền và xoay xở tài chính của bạn.",
-    tinh: "Chuyện tình cảm, hôn nhân và sự gắn bó với người bạn đời.",
-    pd: "Đời sống tinh thần, sự nâng đỡ từ gia tộc và chỗ dựa nội tâm.",
-    td: "Khi ra ngoài xã hội, đi xa và ấn tượng bạn để lại với người khác.",
-    dt: "Nhà cửa, đất đai, tích sản lâu dài và không gian sống.",
-    sk: "Thể trạng, sức bền và những điểm cần lưu ý khi chăm sóc cơ thể.",
-    tt: "Chuyện con cái, duyên nuôi dạy và mối gắn kết giữa hai thế hệ.",
-    pm: "Tình cảm với cha mẹ, bề trên và nền nếp gia đình lúc nhỏ.",
-    hd: "Sự gắn bó, sẻ chia với anh chị em và người ngang hàng.",
-    nb: "Bạn bè, đồng nghiệp và những người hợp tác cùng bạn.",
-  } as Record<string, string>,
   cung: (ten: string) => `Cung ${ten}`,
   chuDe: "Chủ đề",
   daiHan: (a: number, b: number) => `Đại hạn ${a}–${b}`,
   luuNien: (y: number) => `Lưu niên ${y}`,
   luuNguyet: (mo?: number) => `Lưu nguyệt${mo ? " tháng " + mo : ""}`,
+  luuNhat: "Lưu nhật",
+  luuThoi: "Lưu thời",
   chamCung: "Chạm vào một cung để xem kỹ. Chụm hai ngón để phóng to.",
   daiHanTen: "Đại hạn",
   daiHanGhi: "mười năm một cung; bấm để xem đại hạn đó trên lá số",
@@ -238,7 +281,7 @@ export const TU_VI = {
   luuNguyetGhi: (y: number) => `tháng âm lịch năm ${y}`,
   tuoi: (a: string | number) => `${a} tuổi`,
   thangSo: (k: number) => `tháng ${k}`,
-  bamCung: "Bấm vào một cung để xem tam phương tứ chính; bấm lại để bỏ chọn.",
+  bamCung: "Bấm vào một cung để xem tam phương tứ chính. Bấm lại hoặc nhấn Esc để bỏ chọn.",
   lopSao: "Lớp sao",
   chinhTinh: "Chính tinh",
   phuTinh: "Phụ tinh, sát tinh",
@@ -261,7 +304,7 @@ export const TU_VI = {
   phongToThem: "Phóng to thêm",
   dong: "Đóng",
   inTieuDe: "Lá số Tử Vi",
-  baiNenNhan: "Luận giải theo sách · Nam phái",
+  baiNenNhan: "Bài nền · Nam phái",
   dangTaiLuan: "Đang tải bài luận…",
   loiTaiLuan: "Chưa tải được dữ liệu bài luận.",
   thuLai: "Thử lại",
@@ -276,7 +319,7 @@ export const TU_VI = {
   chuaCoCanCu: "Chưa có trích dẫn sách nào cho phần này.",
   nguonSach: (sach: string, trang: string) => (trang ? `${sach}, ${trang}` : sach),
   ghiChuInCanCu: (n: number) => `Mục này đối chiếu theo ${n} câu sách gốc (mở Căn cứ sách trên trang web để đọc nguyên văn).`,
-  luuYBaiNen: "Bài luận dựa theo sách Tử Vi Nam phái, nói về xu hướng chứ không phán số phận. Phần luận chi tiết theo Đại hạn và Lưu niên sẽ bổ sung ở bản sau.",
+  luuYBaiNen: "Bài luận nền theo sách Tử Vi Nam phái (không dùng AI lúc chạy), nói về xu hướng chứ không phán số phận. Phần luận chi tiết theo Đại hạn và Lưu niên sẽ bổ sung ở bản sau.",
 };
 
 /** Trang Bát tự: khay (bàn tứ trụ, đường nối, ngũ hành, thước vận) và khung trang. */
@@ -306,7 +349,7 @@ export const BAT_TU = {
   dangKichHoatAi: "Đang mở bài luận chuyên sâu…",
   loiKichHoatAi: "Chưa mở được bài luận chuyên sâu. Bạn thử lại sau.",
   khongTaiGoi: "Không tải được dữ liệu luận nền.",
-  anhKhay: "Ảnh lá số (PNG)",
+  anhKhay: "Ảnh lá số Bát Tự (PNG)",
   goiY: (nam: number | string) => [`Năm ${nam} công việc của mình thế nào?`, "Dụng thần của mình là gì, nên làm gì để bổ?", "Đại vận hiện tại nên để ý điều gì?"],
   chuong: "Chương",
   dangLap: "Đang lập lá số…",
@@ -327,9 +370,9 @@ export const BAT_TU = {
   truongSinh: "Trường sinh",
   dongHanh: (x: string) => `đồng hành: ${x}`,
   quanHe: "Quan hệ hợp xung trong nguyên cục",
-  chuGiaiLien: "Hợp (theo hành)",
-  chuGiaiDut: "Xung",
-  chuGiaiCham: "Hình, hại, phá",
+  chuGiaiLien: "Nét liền: hợp, màu theo hành hợp thành",
+  chuGiaiDut: "nét đứt: xung",
+  chuGiaiCham: "nét chấm: hình, hại, phá",
   // ngũ hành
   nguHanh: "Ngũ hành",
   tomTatLuc: (ds: string, nc: string, hanh: string) => `Tương quan ngũ hành: ${ds}. Nhật chủ ${nc} ${hanh}.`,
@@ -465,39 +508,97 @@ export const IN = {
   trang: "Trang",
 };
 
-/** Trang Phương pháp và nguồn sách (/phuong-phap). */
-export const PHUONG_PHAP = {
-  nhan: "Cách tính và nguồn sách",
+/** Lịch vạn niên (/lich-van-nien). */
+export const LICH_UI = {
+  nhan: "LỊCH PHÁP VIỆT NAM · UTC+7",
+  tieuDe: "Lịch vạn niên",
+  moTa: "Tra ngày âm dương, 12 Trực, 24 tiết khí, Nhị thập bát tú và 12 canh giờ hoàng đạo.",
+  cheDo: [
+    { k: "ngay", t: "Lịch ngày & 12 canh giờ" },
+    { k: "thang", t: "Lịch tháng" },
+    { k: "doi-ngay", t: "Đổi ngày âm–dương" },
+  ] as const,
+  homTruoc: "← Hôm trước",
+  homNay: "Hôm nay",
+  homSau: "Hôm sau →",
+  thangTruoc: "← Tháng trước",
+  thangSau: "Tháng sau →",
+  cungMatTroi: "Cung Mặt Trời theo giờ trong ngày",
+  thongSo: {
+    canChi: "Can Chi ngày",
+    truc: "Trực",
+    tietKhi: "Tiết khí",
+    sao: "Sao Nhị thập bát tú",
+    napAm: "Ngũ hành nạp âm",
+    tuoiXung: "Tuổi xung ngày",
+  },
+  mucCanhGio: "Mười hai canh giờ trong ngày",
+  hoangDao: "Hoàng đạo",
+  hacDao: "Hắc đạo",
+  gioHienTai: "Giờ hiện tại",
+  ngayKy: "Lưu ý dân gian:",
+  tamNuong: "Ngày Tam nương",
+  nguyetKy: "Ngày Nguyệt kỵ",
+  lapLaSoNgayNay: "Lập lá số cho ngày này →",
+  doiChieu: {
+    duongSangAm: "Dương lịch sang Âm lịch",
+    amSangDuong: "Âm lịch sang Dương lịch",
+    ngay: "Ngày",
+    thang: "Tháng",
+    nam: "Năm",
+    thangNhuan: "Tháng nhuận",
+    doiNgay: "Xem kết quả đổi ngày",
+    ketQua: "Kết quả quy đổi",
+  },
+};
+
+/** Chọn ngày tốt (/chon-ngay-tot). */
+export const CHON_NGAY_UI = {
+  nhan: "TRA CỨU NGÀY THEO VIỆC",
+  tieuDe: "Chọn ngày tốt",
+  moTa: "Lọc ngày theo sáu nhóm việc thường gặp và năm sinh gia chủ. Mọi đánh giá đều nêu rõ căn cứ Trực, Hoàng đạo và tuổi xung.",
+  chonViec: "Nhóm việc cần xem",
+  thang: "Tháng dương",
+  nam: "Năm dương",
+  namSinhChu: "Năm sinh gia chủ (tùy chọn)",
+  boQuaTuoi: "Không lọc theo tuổi",
+  chiRatThuan: "Chỉ hiện ngày Rất thuận",
+  gioTot: "Giờ hoàng đạo trong ngày:",
+  khongCoKetQua: "Không có ngày nào thuộc nhóm Rất thuận trong tháng này khi lọc theo tuổi đã chọn. Hãy bỏ lọc để xem thêm các ngày Cân nhắc.",
+  ghiChu: "Phép xem ngày dựa theo bảng Kiến Trừ thập nhị khách và Thần trực ngày cổ truyền, mang tính tham khảo sắp xếp kế hoạch.",
+};
+
+/** Xem tuổi nhanh (/xem-tuoi). */
+export const XEM_TUOI_UI = {
+  nhan: "TRA CỨU DÂN GIAN THEO NĂM SINH",
+  tieuDe: "Xem tuổi nhanh",
+  moTa: "Tra mệnh nạp âm, Cửu diệu chiếu mệnh, tám niên hạn, Thái Tuế, tuổi làm nhà và tuổi hợp xông đất.",
+  namSinh: "Năm sinh (âm lịch)",
+  gioiTinh: "Giới tính",
+  namXem: "Năm cần xem",
+  luuYHocThuat: "Đây là phép tra dân gian rút gọn chỉ dùng năm sinh, mang tính tham khảo phong tục đầu năm. Để xem chi tiết tính cách, sự nghiệp và vận hạn cá nhân, nên lập đủ lá số Tử Vi hoặc Bát Tự có cả tháng, ngày và giờ sinh.",
+  moTuVi: "Lập lá số Tử Vi đầy đủ",
+  moBatTu: "Lập lá số Bát Tự đầy đủ",
+  khoiMenh: "Bản mệnh Lục thập hoa giáp",
+  khoiSaoHan: "Sao chiếu mệnh, Niên hạn và Thái Tuế",
+  khoiLamNha: "Tuổi làm nhà (Tam tai · Kim lâu · Hoang ốc)",
+  khoiXongDat: "Gợi ý tuổi xông đất đầu năm",
+};
+
+/** Hồ sơ đã lập (/ho-so). */
+export const HO_SO_UI = {
+  nhan: "QUẢN LÝ HỒ SƠ CÁ NHÂN",
+  tieuDe: "Hồ sơ đã lập",
+  moTa: "Danh sách lưu riêng trên trình duyệt này (tối đa 500 hồ sơ). Bạn có thể mở cả Tử Vi và Bát Tự cho cùng một người, sửa giờ sinh hoặc xuất tệp sao lưu.",
+  timKiem: "Tìm theo tên hoặc ngày sinh",
+  timPlaceholder: "Ví dụ: Minh hoặc 1990",
+  khongTimThay: "Không có hồ sơ nào khớp từ khóa tìm kiếm.",
+  sua: "Sửa",
+};
+
+/** Phương pháp và nguồn sách (/phuong-phap). */
+export const PHUONG_PHAP_UI = {
+  nhan: "CƠ SỞ HỌC THUẬT & NGUỒN SÁCH",
   tieuDe: "Phương pháp và nguồn sách",
-  muc: [
-    {
-      tieuDe: "Lịch pháp và múi giờ",
-      doan: [
-        "Lá số dùng lịch Việt Nam theo múi giờ chuẩn tại thời điểm sinh. Với người sinh trong nước giai đoạn 1947 đến tháng 6/1975, trang hỏi rõ miền Bắc hay miền Nam để quy chiếu đúng.",
-        "Người sinh ở nước ngoài có thể chọn trực tiếp múi giờ nơi sinh. Khoảng từ 23:00 đến 23:59 tính là giờ Tý và giữ nguyên ngày sinh, chỉ đổi ngày lúc 0:00.",
-      ],
-    },
-    {
-      tieuDe: "Tử Vi Nam phái",
-      doan: [
-        "Bàn lá số được an sao theo bộ lập số Nhật Nguyệt đã kiểm đối chiếu với lịch Việt. Phần bài đọc nền tổng hợp từ 14 đầu sách Tử Vi Nam phái trụ cột và cổ thư đã số hóa.",
-        "Mỗi ý luận đều gắn trích dẫn nguyên văn trong mục Căn cứ sách để bạn tự kiểm lại nguồn gốc khi cần.",
-      ],
-    },
-    {
-      tieuDe: "Bát Tự và Tứ Trụ",
-      doan: [
-        "Bốn trụ, tàng can, quan hệ can chi, ngũ hành và đại vận được tính theo đúng tiết khí, đối khớp từ bộ tính của dự án.",
-        "Cả Tử Vi và Bát Tự đều có bài luận nền tổng hợp trực tiếp trên trình duyệt kèm căn cứ từng đoạn.",
-      ],
-    },
-    {
-      tieuDe: "Cách đọc và giới hạn",
-      doan: [
-        "Luận giải nói về xu hướng tính cách và bối cảnh thuận nghịch, không phán cứng số phận. Bạn không nên dựa vào bài đọc để tự quyết định các việc lớn về sức khỏe, tiền bạc hay pháp lý.",
-      ],
-    },
-  ],
-  kyThuatTieuDe: "Thông tin kỹ thuật bản dựng",
-  kyThuatMoTa: "Thông số dưới đây giúp đối chiếu bộ tính và gói dữ liệu sách đang dùng trên trang.",
+  moTa: "Tóm lược hệ thống tính toán, tài liệu nguồn và nguyên tắc bảo vệ thông tin cá nhân của Vấn Thiên Các.",
 };

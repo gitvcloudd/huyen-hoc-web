@@ -1,14 +1,12 @@
 "use client";
-/* Lỗi ở layout gốc (YEU_CAU_HAU_TRUONG.md A4). Trang này thay cả layout nên tự nạp kiểu và đặt theme. */
-// Nạp đúng các tệp kiểu và đúng thứ tự như layout.tsx: thiếu hoặc đảo một tệp thì Next xếp lại thứ tự CSS chung,
-// làm luật điện thoại trong trang.css bị luật gốc trong o.css đè (đã gặp ở WebKit).
+/* Lỗi ở layout gốc (YEU_CAU_HAU_TRUONG.md A4). Trang này thay cả layout nên tự nạp kiểu và đặt theme.
+   Nạp đúng các tệp kiểu và đúng thứ tự như layout.tsx để WebKit/Chrome giữ nguyên ưu tiên xếp tầng CSS. */
 import "@/styles/fonts.css";
-import "@/styles/pa4/base.css";
-import "@/styles/pa4/theme.css";
-import "@/styles/pa4/o.css";
-import "@/styles/pa4/trang.css";
 import "@/styles/ngu-hanh.css";
-import "@/styles/site.css";
+import "@/styles/alt-theme.css";
+import "@/styles/alt-base.css";
+import "@/styles/alt.css";
+import "@/styles/alt-tu-vi.css";
 import "@/styles/bat-tu.css";
 import "@/styles/in.css";
 import { LOI_TRANG, TEN_TRANG } from "@/chu/vi";

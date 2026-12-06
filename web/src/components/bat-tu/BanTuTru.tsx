@@ -82,7 +82,8 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
           const chip = [...kv(TEN_TRU[t]), ...((p.dich_ma.co_trong_nguyen_cuc || []).includes(TEN_TRU[t]) ? [C.dichMa] : [])];
           return (
             <section key={t} className={`bt-tru${ngay ? " is-ngay" : ""}`} data-tru={t} data-h={mh(x.can)} aria-label={C.tru(TEN_TRU[t], x.can_chi)}
-              style={{ gridRow: `span ${hienTang ? 7 : 5}` }}>
+              style={{ gridRow: `span ${hienTang ? 7 : 5}`, ["--stagger" as string]: `${i * 130}ms` }}>
+              <span className="bt-tru-chi-bg han" lang="zh" aria-hidden="true">{hanChu(x.chi)}</span>
               <header className="bt-th"><b>{TEN_TRU[t]}</b><small>{CUNG_VI[t]}</small></header>
               <div className="bt-tt">{ngay ? C.nhatChu : x.thap_than_can}</div>
               <div className="bt-oc">
@@ -143,9 +144,9 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
 export function XuongBan() {
   return (
     <div className="bt-ban bt-xuong" role="status" aria-label={C.dangLapNhan}>
-      <div className="bt-cot" style={{ gridTemplateRows: "repeat(7,auto)" }}>
+      <div className="bt-cot" style={{ gridTemplateRows: "repeat(8,auto)" }}>
         {[0, 1, 2, 3].map((k) => (
-          <div key={k} className="bt-tru" style={{ gridRow: "span 7" }} aria-hidden="true">
+          <div key={k} className="bt-tru" style={{ gridRow: "span 8" }} aria-hidden="true">
             <i className="x-dong" /><i className="x-dong ngan" /><i className="x-dong ngan" />
             <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>
             <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>

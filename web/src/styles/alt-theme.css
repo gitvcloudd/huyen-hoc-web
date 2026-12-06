@@ -1,0 +1,209 @@
+/* Hệ biến thiết kế 3 tầng độc lập cho Vòng 2 alt-thien-ban (thoát hoàn toàn khỏi pa4/theme.css).
+   Mọi cặp màu đo tương phản tĩnh đều dùng mã #RRGGBB thuần để kiem_tuong_phan.mjs phân giải trực tiếp. */
+
+:root{
+  --f-disp:"Tinos","Fraunces",Georgia,serif;
+  --f-maj:"Tinos","Fraunces",Georgia,serif;
+  --f-ui:"Be Vietnam Pro",system-ui,sans-serif;
+  --f-head:var(--f-disp);
+  --f-read:"Be Vietnam Pro",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,monospace;
+  --f-pn:var(--f-disp);
+  --f-star:"IBM Plex Sans Condensed","Be Vietnam Pro",system-ui,sans-serif;
+  --f-han:"VTC Han","Noto Serif CJK SC","Songti SC",serif;
+
+  --ease:cubic-bezier(.2,.8,.2,1);
+  --ease-ui:cubic-bezier(.2,.7,.2,1);
+  --top:76px;
+  --r:12px;
+  --dp:1px;
+}
+@media (min-resolution:1.5dppx){:root{--dp:.67px}}
+@media (min-resolution:2dppx){:root{--dp:.5px}}
+@media (min-resolution:3dppx){:root{--dp:.34px}}
+
+/* ---------- Sáng (Mặc định: Giấy dó ấm · Mực than · Đỏ son · Vàng đồng) ---------- */
+[data-theme="sang"]{
+  --bg:#F3EDE2; --bg-2:#EBE3D4; --soft:#EBE3D4; --card:#FBF8F2; --paper:#FBF8F2; --raise:#FFFFFF; --tray:#E6DCCA;
+  --bg-rgb:243,237,226;
+  --ink:#231E1A; --ink2:#463D35; --ink3:#5A5047;
+  --rule:#D9CEBC; --line:#8C7E6A; --edge:#7A6C58;
+  --son:#9A2A1E; --son-rgb:154,42,30; --son-s:#F7E2DB;
+  --gold:#A47B2A; --gold-rgb:164,123,42; --gold-ink:#705014; --gold-s:#F4E8CE; --gold-hi:#705014;
+  --accent-rgb:154,42,30;
+  --ngoc:#1C5E40; --ngoc-s:#E2EFE5;
+  --cat:#1C5E40; --sat:#9A2A1E; --tap:#463D35; --maj:#231E1A;
+  --blue:#234B82; --blue-s:#E3ECF7; --green:#1C5E40; --green-s:#E2EFE5; --purple:#64327A; --purple-s:#EFE4F4;
+  --hoa-loc:#1C5E40; --hoa-quyen:#64327A; --hoa-khoa:#234B82; --hoa-ky:#9A2A1E; --on-hoa:#FBF8F2;
+  --sel:#9A2A1E; --rel:#9E7528;
+  --shadow:rgba(52,38,22,.08); --shadow-2:rgba(52,38,22,.16);
+  --dark-btn:#9A2A1E; --on-dark:#FBF8F2;
+  --flash:rgba(164,123,42,.22); --focus:#9A2A1E;
+  --line-vach:rgba(120,90,40,.35);
+  --vien-doi:rgba(164,123,42,.32);
+  --gold-grad:linear-gradient(115deg,#7A1D14 0%,#9A2A1E 45%,#8F2217 72%,#7A1D14 100%);
+
+  --c-rel-edge:#9E7528; --c-rel-line:#9E7528; --c-rel-dot:#9A2A1E;
+  --c-radar:#9A2A1E; --c-radar-fill:#9E7528; --c-card-ico:#705014; --c-chip-k:#705014;
+  --c-seg-track:#EBE3D4; --c-seg-on:#FBF8F2; --c-seg-on-fg:#231E1A; --c-seg-edge:#D9CEBC; --c-seg-mark:#9A2A1E;
+  --c-btn-dark:#9A2A1E; --c-btn-dark-fg:#FBF8F2;
+  --c-btn-grad:linear-gradient(180deg,#A12D20 0%,#862016 100%);
+  --c-btn-ring:rgba(241,217,149,.45);
+  --c-tassel-cord:#C99A4B; --c-tassel-cap-hi:#E4BD72; --c-tassel-cap-lo:#8A6326; --c-tassel-a:#9A2A1E; --c-tassel-b:#C94534;
+  --c-pick-bg:#F4E8CE; --c-pick-edge:#9E7528; --c-pick-fg:#705014;
+  --c-accent-ink:#9A2A1E;
+  --c-tt-bg:#231E1A; --c-tt-fg:#FBF8F2;
+  --c-tag-bg:#EBE3D4; --c-tag-fg:#231E1A;
+  --c-life-bg:#9A2A1E; --c-life-fg:#FBF8F2; --c-life-edge:#9A2A1E;
+  --c-tuan-bg:#F4E8CE; --c-tuan-fg:#705014; --c-triet-bg:#9A2A1E; --c-triet-fg:#FBF8F2;
+  --c-orn:#9E7528; --c-card-bg:#FBF8F2; --c-card-edge:#D9CEBC;
+  --c-van-dai:#1C5E40; --c-van-nien:#234B82; --c-van-nguyet:#64327A;
+  --c-art-veil:rgba(251,248,242,.88);
+  --bt-nen:#EBE3D4; --bt-nhan:#9A2A1E;
+  --p-g0:#F3EDE2; --p-kem-tray:#E5DAC4; --p-t800:#16130E; --p-dong-net:#705014;
+}
+
+/* ---------- Ấm (Giấy cổ trầm & đồng) ---------- */
+[data-theme="am"]{
+  --bg:#EEE4D2; --bg-2:#E5D8C2; --soft:#E5D8C2; --card:#FAF4E8; --paper:#FAF4E8; --raise:#FFFDF7; --tray:#DFD2B9;
+  --bg-rgb:238,228,210;
+  --ink:#211C18; --ink2:#433A31; --ink3:#574D43;
+  --rule:#D3C5AE; --line:#877862; --edge:#756651;
+  --son:#96281C; --son-rgb:150,40,28; --son-s:#F7E2DB;
+  --gold:#9A7125; --gold-rgb:154,113,37; --gold-ink:#6B4C12; --gold-s:#F2E4C4; --gold-hi:#6B4C12;
+  --accent-rgb:150,40,28;
+  --ngoc:#1B5A3D; --ngoc-s:#E2EFE5;
+  --cat:#1B5A3D; --sat:#96281C; --tap:#433A31; --maj:#211C18;
+  --blue:#21477B; --blue-s:#E1EAF4; --green:#1B5A3D; --green-s:#E2EFE5; --purple:#602F75; --purple-s:#EFE3EC;
+  --hoa-loc:#1B5A3D; --hoa-quyen:#602F75; --hoa-khoa:#21477B; --hoa-ky:#96281C; --on-hoa:#FAF4E8;
+  --sel:#96281C; --rel:#9A7125;
+  --shadow:rgba(70,50,24,.09); --shadow-2:rgba(70,50,24,.18);
+  --dark-btn:#7A5818; --on-dark:#FFF9EE;
+  --flash:rgba(154,113,37,.22); --focus:#6B4C12;
+  --line-vach:rgba(115,84,34,.36);
+  --vien-doi:rgba(154,113,37,.32);
+  --gold-grad:linear-gradient(115deg,#741B12 0%,#96281C 45%,#882016 72%,#741B12 100%);
+
+  --c-rel-edge:#9A7125; --c-rel-line:#9A7125; --c-rel-dot:#6B4C12;
+  --c-radar:#6B4C12; --c-radar-fill:#9A7125; --c-card-ico:#6B4C12; --c-chip-k:#6B4C12;
+  --c-seg-track:#E5D8C2; --c-seg-on:#FAF4E8; --c-seg-on-fg:#211C18; --c-seg-edge:#D3C5AE; --c-seg-mark:#9A7125;
+  --c-btn-dark:#7A5818; --c-btn-dark-fg:#FFF9EE;
+  --c-btn-grad:linear-gradient(180deg,#7E5B19 0%,#634611 100%);
+  --c-btn-ring:rgba(241,217,149,.42);
+  --c-tassel-cord:#C99A4B; --c-tassel-cap-hi:#E4BD72; --c-tassel-cap-lo:#7E5B19; --c-tassel-a:#8A261B; --c-tassel-b:#B83E30;
+  --c-pick-bg:#F2E4C4; --c-pick-edge:#9A7125; --c-pick-fg:#6B4C12;
+  --c-accent-ink:#6B4C12;
+  --c-tt-bg:#211C18; --c-tt-fg:#FAF4E8;
+  --c-tag-bg:#E5D8C2; --c-tag-fg:#211C18;
+  --c-life-bg:#96281C; --c-life-fg:#FFF9EE; --c-life-edge:#96281C;
+  --c-tuan-bg:#F2E4C4; --c-tuan-fg:#6B4C12; --c-triet-bg:#96281C; --c-triet-fg:#FFF9EE;
+  --c-orn:#9A7125; --c-card-bg:#FAF4E8; --c-card-edge:#D3C5AE;
+  --c-van-dai:#1B5A3D; --c-van-nien:#21477B; --c-van-nguyet:#602F75;
+  --c-art-veil:rgba(250,244,232,.88);
+  --bt-nen:#DFD2B9; --bt-nhan:#9A7125;
+  --p-g0:#F3EDE2; --p-kem-tray:#E5DAC4; --p-t800:#16130E; --p-dong-net:#6B4C12;
+}
+
+/* ---------- Tối (Mực huyền · Vàng kim · Son dịu) ---------- */
+[data-theme="toi"]{
+  --bg:#0E0C0A; --bg-2:#14110D; --soft:#15120E; --card:#16130E; --paper:#1B1712; --raise:#241F18; --tray:#15120E;
+  --bg-rgb:14,12,10;
+  --ink:#F2E8D4; --ink2:#D8CCB6; --ink3:#B8A98E;
+  --rule:#382E1E; --line:#7A6B52; --edge:#8E7D60;
+  --son:#E57A6B; --son-rgb:229,122,107; --son-s:#361F1C;
+  --gold:#C9A45C; --gold-rgb:201,164,92; --gold-ink:#E0BD72; --gold-s:#2D2414; --gold-hi:#E0BD72;
+  --accent-rgb:224,189,114;
+  --ngoc:#7CC49B; --ngoc-s:#1A2B21;
+  --cat:#7CC49B; --sat:#E57A6B; --tap:#D8CCB6; --maj:#F2E8D4;
+  --blue:#93B4E8; --blue-s:#1B2535; --green:#7CC49B; --green-s:#1A2B21; --purple:#C7A4E6; --purple-s:#2E2238;
+  --hoa-loc:#7CC49B; --hoa-quyen:#C7A4E6; --hoa-khoa:#93B4E8; --hoa-ky:#E57A6B; --on-hoa:#120F0C;
+  --sel:#E0BD72; --rel:#D9B366;
+  --shadow:rgba(0,0,0,.48); --shadow-2:rgba(0,0,0,.68);
+  --dark-btn:#D9B366; --on-dark:#14100C;
+  --flash:rgba(224,189,114,.25); --focus:#E0BD72;
+  --line-vach:rgba(201,164,92,.30);
+  --vien-doi:rgba(201,164,92,.26);
+  --gold-grad:linear-gradient(115deg,#C99A4B 0%,#E0BD72 28%,#F6E3A6 52%,#D7AD5D 75%,#C99A4B 100%);
+
+  --c-rel-edge:#D9B366; --c-rel-line:#D9B366; --c-rel-dot:#F2E8D4;
+  --c-radar:#D9B366; --c-radar-fill:#D9B366; --c-card-ico:#E0BD72; --c-chip-k:#E0BD72;
+  --c-seg-track:#15120E; --c-seg-on:#241F18; --c-seg-on-fg:#F2E8D4; --c-seg-edge:#382E1E; --c-seg-mark:#E0BD72;
+  --c-btn-dark:#D9B366; --c-btn-dark-fg:#14100C;
+  --c-btn-grad:linear-gradient(115deg,#C99E4C 0%,#E5C37A 50%,#C49845 100%);
+  --c-btn-ring:rgba(20,16,12,.28);
+  --c-tassel-cord:#C99A4B; --c-tassel-cap-hi:#F1D995; --c-tassel-cap-lo:#8A6326; --c-tassel-a:#8A6326; --c-tassel-b:#C99A4B;
+  --c-pick-bg:#2D2414; --c-pick-edge:#D9B366; --c-pick-fg:#E0BD72;
+  --c-accent-ink:#E0BD72;
+  --c-tt-bg:#D9B366; --c-tt-fg:#14100C;
+  --c-tag-bg:#15120E; --c-tag-fg:#F2E8D4;
+  --c-life-bg:#E57A6B; --c-life-fg:#120F0C; --c-life-edge:#E57A6B;
+  --c-tuan-bg:#2D2414; --c-tuan-fg:#E0BD72; --c-triet-bg:#E57A6B; --c-triet-fg:#120F0C;
+  --c-orn:#D9B366; --c-card-bg:#16130E; --c-card-edge:#382E1E;
+  --c-van-dai:#7CC49B; --c-van-nien:#93B4E8; --c-van-nguyet:#C7A4E6;
+  --c-art-veil:rgba(22,19,14,.88);
+  --bt-nen:#15120E; --bt-nhan:#E0BD72;
+  --p-g0:#F3EDE2; --p-kem-tray:#E5DAC4; --p-t800:#16130E; --p-dong-net:#E0BD72;
+}
+
+/* ---------- Ấn triện hình thoi 問 ---------- */
+.an-nen{fill:var(--son)}
+.an-vien{fill:none;stroke:#F3E2C0;stroke-width:1.8;opacity:.88}
+.an-chu{fill:#FBF8F2}
+[data-theme="toi"] .an-nen{fill:#2A2117;stroke:#C99A4B;stroke-width:2}
+[data-theme="toi"] .an-vien{stroke:#E4C27D;stroke-width:1.4;opacity:.78}
+[data-theme="toi"] .an-chu{fill:#F1E7D0}
+
+/* ---------- Vân giấy dó mịn bằng SVG feTurbulence ---------- */
+body{background-color:var(--bg)}
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:999;
+  pointer-events:none;
+  opacity:.055;
+  mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");
+  background-size:160px 160px;
+}
+[data-theme="toi"] body::after{opacity:.045}
+
+/* ---------- Chữ kim loại / son (sửa lỗi demo thiếu fallback background) ---------- */
+.gold-text{
+  color:var(--son);
+  background:var(--gold-grad);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+/* ---------- Scroll-reveal an toàn (không bao giờ kẹt opacity: 0) ---------- */
+.vtc-reveal{opacity:1;transform:none}
+.vtc-reveal[data-reveal="wait"]{opacity:0;transform:translateY(18px)}
+.vtc-reveal[data-reveal="in"]{
+  opacity:1;
+  transform:translateY(0);
+  transition:opacity .75s var(--ease),transform .75s var(--ease);
+}
+
+@media (prefers-reduced-motion:reduce){
+  .vtc-reveal,.vtc-reveal[data-reveal="wait"]{
+    opacity:1!important;
+    transform:none!important;
+    transition:none!important;
+  }
+}
+
+@media print{
+  body::after{display:none!important}
+  .gold-text{
+    background:none!important;
+    -webkit-background-clip:border-box!important;
+    background-clip:border-box!important;
+    -webkit-text-fill-color:currentColor!important;
+    color:var(--son)!important;
+  }
+}
+
+/* Chữ Hán dùng tập con tự chứa */
+.han,.bt-dau-han{font-family:var(--f-han)!important}

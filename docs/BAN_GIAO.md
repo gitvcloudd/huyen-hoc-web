@@ -139,11 +139,13 @@ Người dùng đã xem đối chiếu với `ouranic.cn` và chọn **Hướng 
 - **Windows PowerShell 5.1:** luôn dùng `npm.cmd`, `npx.cmd`; không dùng `&&` (dùng `; if ($LASTEXITCODE -eq 0)`); mở rộng wildcard bằng `(Get-Item ...).FullName` khi gọi Python; đọc JSON người dùng lưu bằng `utf-8-sig`.
 - **Chạy lại máy chủ kiểm cổng `3100`:** dừng hẳn tiến trình `node.exe` đang giữ cổng `3100` (`Get-NetTCPConnection -LocalPort 3100`) trước khi `npm.cmd run build` và `npx.cmd next start -p 3100`.
 - **In PDF Tử Vi (`web/src/components/tuvi/phan-tich.tsx`):** giữ `<details className="fold">Tam phương tứ chính</details>` ở vị trí đầu tiên và không tự gọi `napCanCu` trong `onToggle` khi `moHet === true` (giữ bản in PDF gọn ~28 trang, dưới ngưỡng 40 trang của `kiem_in.mjs`).
-- **Trạng thái Git:** `main` (đã đồng bộ `origin/main`) giữ hướng PA4 / Ouranic hiện đại; nhánh thay thế **`alt-thien-ban`** (đã tạo trên `origin/alt-thien-ban`) dùng để dựng giao diện Á Đông cổ điển song song. `Van thien cac demo2.html` đã chặn trong `.gitignore` (chỉ tham khảo cục bộ, không commit).
+- **Trạng thái Git *(đã thay 07/12/2026)*:** Bản PA4 / Ouranic 2 cột cũ đã được đóng băng nguyên vẹn sang nhánh lưu trữ **`origin-archived`** (`9f33e9b`). Nhánh **`alt-thien-ban`** (Mức 3 đầy đủ 6 mảng công cụ + cấu trúc phân tầng dọc) chính thức trở thành nhánh **`main`** duy nhất (triển khai trực tiếp trên `https://vanthiencac.vercel.app`), gỡ bỏ worktree phụ `VanThienCac-alt` để gom về một thư mục làm việc duy nhất. `Van thien cac demo2.html` đã chặn trong `.gitignore` (chỉ tham khảo cục bộ, không commit).
 
-### 9.4 Nhánh giao diện thay thế `alt-thien-ban` (Mức 3 — chốt 04/12/2026)
+### 9.4 Nhánh giao diện thay thế `alt-thien-ban` → Chính thức lên `main` *(đã thay 07/12/2026)*
 
-Song song với `main`, người dùng chọn lập nhánh riêng **`alt-thien-ban`** trên cùng kho `huyen-hoc-web` (dùng chung `luan/goi/tu_vi/v1/` và `engine/bat_tu/`, không tách repo rời để tránh lệch dữ liệu; khi cần mở song song 2 cổng so sánh mới dùng `git worktree` tạm thời).
+> **Đã thay 07/12/2026:** Người dùng chốt đóng băng `main` cũ thành **`origin-archived`** (`9f33e9b`) và đưa **`alt-thien-ban`** lên làm **`main`** chính thức của **Vấn Thiên Các**, chuẩn bị cho đợt Re-design thoát khỏi bóng dáng của `tuvivansu` (chờ người dùng chốt phong cách thẩm mỹ mới).
+
+*(Ghi chú lịch sử 04/12/2026:)* Song song với `main`, người dùng chọn lập nhánh riêng **`alt-thien-ban`** trên cùng kho `huyen-hoc-web` (dùng chung `luan/goi/tu_vi/v1/` và `engine/bat_tu/`, không tách repo rời để tránh lệch dữ liệu; khi cần mở song song 2 cổng so sánh mới dùng `git worktree` tạm thời).
 
 - **Đặc tả đầy đủ:** [docs/thiet_ke/YEU_CAU_ALT_THIEN_BAN.md](thiet_ke/YEU_CAU_ALT_THIEN_BAN.md).
 - **Nguyên tắc:** viết mới 100% mã Next.js/React/CSS/SVG, không chép mã/ảnh/câu chữ từ `tuvivansu.com` hay `Van thien cac demo2.html`; phông tự chứa (`@fontsource/tinos`, `VTC Han` mở rộng từ `phong_han.mjs`), không gọi Google Fonts lúc chạy.
@@ -161,3 +163,4 @@ Song song với `main`, người dùng chọn lập nhánh riêng **`alt-thien-b
 | 29/11–03/12 | Antigravity hoàn tất trọn **WP11, WP10, WP2, WP0, WP1, WP4, WP5/WP5b, WP3, WP6** (12 cung Nam phái + Tổng quan: `1.728` lõi + `1.495` bổ sung) và **WP7** (gói `v1` + bộ luận TS khớp `50/50` vector, nối vào `web/`). Đã push mốc lên `origin/main` (`c12c1c7`). |
 | 04/12 | Tinh gọn bộ bàn giao về chế độ một tác tử duy nhất (Antigravity), cập nhật `AGENTS.md`, `CLAUDE.md`, `BAN_GIAO.md`, `00`, `02`, `PLAN.md`. |
 | 04/12 | Chốt phương án giao diện thay thế `alt-thien-ban` (Mức 3, viết mã gốc 100%, đặc tả `YEU_CAU_ALT_THIEN_BAN.md`), chặn `Van thien cac demo2.html` trong `.gitignore`, đẩy `main` và mở nhánh `origin/alt-thien-ban`. |
+| 07/12 | Đóng băng bản PA4 / Ouranic cũ sang nhánh lưu trữ **`origin-archived`** (`9f33e9b`); đưa **`alt-thien-ban`** lên làm nhánh **`main`** chính thức của Vấn Thiên Các trên Vercel (`https://vanthiencac.vercel.app`) và gỡ worktree phụ, sẵn sàng cho đợt Re-design mới. |

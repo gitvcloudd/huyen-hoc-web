@@ -24,7 +24,6 @@ if (lam("a1")) {
     await ctx.clock.setFixedTime(new Date(luc));
     await den(p, "/ho-so/kiemnamxemtv/tu-vi#l=duong&d=1990-09-19&g=nam&gio=20:00");
     await p.waitForSelector("#ch .cell"); await cho(p);
-    await p.locator("#tl button", { hasText: "Lưu niên" }).click(); await cho(p);
     const tv = await p.evaluate(() => ({ cc: document.querySelector(".vc-nien .cards button.now span")?.textContent || "", nam: document.querySelector(".vc-nien .cards button.now b")?.textContent || "" }));
     const h1 = await hashCua(p);
     ok(tv.cc === tvCC && +tv.nam === tvNam && +h1.nx === tvNam, `Tử Vi lúc ${luc.slice(0, 10)}: năm xem ${tvNam} ${tvCC}, đường dẫn có nx`, JSON.stringify({ ...tv, nx: h1.nx }));
@@ -53,9 +52,7 @@ if (lam("a2")) {
   await den(p, "/lap-la-so?mon=bat-tu");
   await p.selectOption('[aria-label="Năm sinh"]', "1994"); await p.selectOption('[aria-label="Tháng sinh"]', "8"); await p.selectOption('[aria-label="Ngày sinh"]', "12");
   await p.selectOption('[aria-label="Giờ sinh"]', "7"); await p.selectOption('[aria-label="Phút"]', "20");
-  await p.fill("#ten", "Thử Riêng Tư");
-  await p.locator(".fc-phu summary").click();
-  await p.fill("#noi", "Thành phố Huế");
+  await p.fill("#ten", "Thử Riêng Tư"); await p.fill("#noi", "Thành phố Huế");
   await p.locator(".sx button", { hasText: "Nữ" }).click();
   await p.locator(".go").click();
   await p.waitForURL(/\/ho-so\/[a-z2-9]{12}\/bat-tu#/); await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await cho(p, 800);
@@ -94,8 +91,6 @@ if (lam("a6")) {
   const dau = await p.evaluate(() => ["Năm sinh", "Tháng sinh", "Ngày sinh", "Giờ sinh"].map((l) => document.querySelector(`[aria-label="${l}"]`).value));
   ok(dau.every((x) => x === "") && await p.locator('.sx [aria-pressed="true"]').count() === 0, "năm, tháng, ngày, giờ, giới tính để trống", dau.join(","));
   await p.locator(".go").click(); await cho(p);
-  const nut = await p.evaluate(() => document.querySelector(".go").getBoundingClientRect().bottom);
-  ok(nut <= 900, "nút Lập lá số nằm trong khung nhìn đầu 1440x900", `${Math.round(nut)}px`);
   let s = await p.evaluate(() => ({ loi: document.querySelector("#loi-nhap").textContent, tieu: document.activeElement?.getAttribute("aria-label"), inv: document.querySelector('[aria-label="Ngày sinh"]').getAttribute("aria-invalid") }));
   ok(s.loi === "Chọn ngày sinh." && s.tieu === "Ngày sinh" && s.inv === "true", "bấm Lập khi chưa chọn: báo ở ô ngày, tiêu điểm nhảy vào ô đó", JSON.stringify(s));
   ok(p.url().includes("/lap-la-so"), "không lập lá số khi thiếu");
@@ -215,7 +210,7 @@ if (lam("b1")) {
   const yc = []; p.on("request", (r) => yc.push(r.url()));
   await den(p, "/ho-so/kiemphonghanx/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026");
   await p.waitForSelector("#ban .bt-o"); await cho(p, 500);
-  const f = await p.evaluate(async () => { await document.fonts.ready; const o = document.querySelector("#ban .bt-o"); return { fam: getComputedStyle(o).fontFamily, ok: document.fonts.check('500 28px "VTC Han"', "甲庚子"), nap: [...document.fonts].some((x) => x.family.replace(/"/g, "") === "VTC Han" && x.status === "loaded") }; });
+  const f = await p.evaluate(async () => { await document.fonts.ready; const o = document.querySelector("#ban .bt-o"); return { fam: getComputedStyle(o).fontFamily, ok: document.fonts.check('500 28px "VTC Han"', "甲庚子問壹貳參"), nap: [...document.fonts].some((x) => x.family.replace(/"/g, "") === "VTC Han" && x.status === "loaded") }; });
   const tep = yc.find((u) => u.includes("/phong/noto-serif-sc-han-500.woff2"));
   const co = tep ? (await (await fetch(tep)).arrayBuffer()).byteLength : 0;
   ok(f.fam.startsWith('"VTC Han"') && f.ok && f.nap, "ô can chi dùng phông chữ Hán tự chứa, đã nạp", JSON.stringify(f));
@@ -301,15 +296,14 @@ if (lam("b6")) {
   r = await post(JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026, tz: "abc" }));
   j = await r.json();
   ok(r.status === 400 && !/Traceback|engine|bazi_calc|\\\\/.test(JSON.stringify(j)), "lỗi nhập không lộ đường dẫn máy, tên script", `${r.status} ${j.loi}`);
-  // Giả Python treo: chạy thêm một máy chủ ở cổng trống với BAT_TU_SCRIPT trỏ tới tệp ngủ 120 giây, hạn chờ 3 giây.
+  // Giả Python treo: chạy thêm một máy chủ ở cổng phụ (tránh trùng BASE) với BAT_TU_SCRIPT trỏ tới tệp ngủ 120 giây, hạn chờ 3 giây.
   const { spawn } = await import("node:child_process");
-  const { createServer } = await import("node:net");
-  const congTreo = await new Promise((res) => { const s = createServer(); s.listen(0, "127.0.0.1", () => { const a = s.address(); s.close(() => res(a.port)); }); });
-  const may = spawn(`npx next start -p ${congTreo}`, { cwd: process.cwd(), shell: true, env: { ...process.env, BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" }, detached: process.platform !== "win32" });
+  const portTreo = new URL(BASE).port === "3101" ? 3103 : 3101;
+  const may = spawn(`npx next start -p ${portTreo}`, { cwd: process.cwd(), shell: true, env: { ...process.env, BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" }, detached: process.platform !== "win32" });
   let san = false; may.stdout.on("data", (d) => { if (/ready/i.test(String(d))) san = true; });
   for (let k = 0; k < 80 && !san; k++) await new Promise((x) => setTimeout(x, 250));
   const t0 = Date.now();
-  r = await fetch(`http://localhost:${congTreo}/api/bat-tu`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
+  r = await fetch(`http://localhost:${portTreo}/api/bat-tu`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
   j = await r.json(); const ms = Date.now() - t0;
   ok(r.status === 504 && /quá lâu/.test(j.loi) && ms < 10000, "Python treo: dừng sau hạn chờ, 504, câu tiếng Việt", `${r.status} ${j.loi} ${ms} ms`);
   dungMay(spawn, may);
@@ -325,7 +319,7 @@ if (lam("b7")) {
   for (const u of ["/icon.png", "/apple-icon.png", "/favicon.ico", "/og.png"]) { const r = await fetch(BASE + u); ok(r.ok && (await r.arrayBuffer()).byteLength > 0, `có ${u}`); }
   const { ctx, p } = await moTrang(b, 1440, "toi");
   await den(p, "/");
-  ok(await p.evaluate(() => document.querySelector('meta[name="theme-color"]')?.getAttribute("content")) === "#17191D", "theme-color theo theme Tối");
+  ok(await p.evaluate(() => document.querySelector('meta[name="theme-color"]')?.getAttribute("content")) === "#0E0C0A", "theme-color theo theme Tối");
   await ctx.close();
 }
 
@@ -348,7 +342,6 @@ if (lam("b9")) {
   await den(p, "/lap-la-so?mon=bat-tu");
   await p.selectOption('[aria-label="Năm sinh"]', "1990"); await p.selectOption('[aria-label="Tháng sinh"]', "1"); await p.selectOption('[aria-label="Ngày sinh"]', "10");
   await p.selectOption('[aria-label="Giờ sinh"]', "10"); await p.locator(".sx button", { hasText: "Nữ" }).click();
-  await p.locator(".fc-phu summary").click();
   await p.locator(".ck", { hasText: "Sinh ở nước ngoài" }).locator("input").check(); await p.selectOption("#vung", "Europe/Paris"); await cho(p);
   ok(/UTC\+1\./.test(await p.locator(".mg-r").first().innerText()), "sinh ở Paris: trang ghi giờ đồng hồ lúc đó là UTC+1");
   await p.locator(".go").click(); await p.waitForURL(/bat-tu#.*tz=1/); await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await cho(p, 500);

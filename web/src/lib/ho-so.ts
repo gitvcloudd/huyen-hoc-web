@@ -180,5 +180,4 @@ export function nhapDanhSach(t: unknown): { them: number; capNhat: number } | nu
 
 /** Lá số giả dùng cho ảnh báo cáo và thử (không phải người thật). */
 export const GIA_TU_VI: HoSo = { ma: "mauphuongan4x", lich: "duong", d: "1990-09-19", gio: "20:00", chi: null, gt: "nam", ten: "Lá số mẫu" };
-export const GIA_BAT_TU: HoSo = { ma: "maubattugia94", lich: "duong", d: "1994-08-12", gio: "07:20", chi: null, gt: "nu", ten: "Lá số mẫu" };
-export const GIA_MAU: HoSo = GIA_BAT_TU;
+export const GIA_BAT_TU: HoSo = { ma: "maubattugia94", lich: "duong", d: "1994-08-12", gio: "07:20", chi: null, gt: "nu", ten: "Lá số giả" };

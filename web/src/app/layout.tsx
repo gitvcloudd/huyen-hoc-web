@@ -1,14 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import "@/styles/fonts.css";
-import "@/styles/pa4/base.css";
-import "@/styles/pa4/theme.css";
-import "@/styles/pa4/o.css";
-import "@/styles/pa4/trang.css";
 import "@/styles/ngu-hanh.css";
-import "@/styles/site.css";
+import "@/styles/alt-theme.css";
+import "@/styles/alt-base.css";
+import "@/styles/alt.css";
+import "@/styles/alt-tu-vi.css";
 import "@/styles/bat-tu.css";
 import "@/styles/in.css";
-import { THEME_SCRIPT } from "@/lib/theme";
+import KhaiMon from "@/components/khung/KhaiMon";
+import { KHAI_MON_SCRIPT, THEME_SCRIPT } from "@/lib/theme";
 import { MO_TA_TRANG, TEN_TRANG } from "@/chu/vi";
 
 export const metadata: Metadata = {
@@ -28,10 +28,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         {/* đặt theme trước lần vẽ đầu (không nháy màu) */}
         {/* màu thanh trình duyệt trên điện thoại theo theme (B7); THEME_SCRIPT và datTheme sửa giá trị */}
-        <meta name="theme-color" content="#FFFFFF" />
-        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        <meta name="theme-color" content="#F3EDE2" />
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT + KHAI_MON_SCRIPT }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <KhaiMon />
+        {children}
+      </body>
     </html>
   );
 }

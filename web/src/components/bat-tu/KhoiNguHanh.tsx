@@ -31,6 +31,8 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
   const sao = pos.map((a, i) => { const b = pos[(i + 2) % 5]; return `M${a.x.toFixed(1)} ${a.y.toFixed(1)}L${b.x.toFixed(1)} ${b.y.toFixed(1)}`; }).join("");
   const nac = nacThan(thanBai || may.cach_may?.than || "");
   const tomTat = C.tomTatLuc(HANH.map((h) => `${h} ${phanTram(luc[h] || 0)}`).join(", "), nhatChu, hNC) + (nen ? C.tomTatNen(nen.dung.join(", "), nen.hi.join(", "), nen.ky.join(", ")) : "");
+  const cachMay = may.cach_may?.cach;
+  const cachSach = nen?.cach && !/^[A-ZĐ]{2,4}-\d+[a-z]?$/i.test(nen.cach.trim()) ? nen.cach : undefined;
   return (
     <section className="bt-nh" aria-label={C.nguHanh}>
       <div className="bt-nh-vong">
@@ -57,9 +59,6 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
             );
           })}
         </svg>
-        <div className="bt-luc-nh" aria-hidden="true">
-          {HANH.map((h) => <span key={h} data-h={MA_HANH[h]}><b>{h}</b> {phanTram(luc[h] || 0)}</span>)}
-        </div>
         <div className="bt-luc" aria-hidden="true">
           {HANH.map((h) => <i key={h} data-h={MA_HANH[h]} style={{ flexGrow: luc[h] || 0 }} title={`${h} ${phanTram(luc[h] || 0)}`} />)}
         </div>
@@ -67,12 +66,31 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
         {nen ? <p className="bt-vo-cg"><span><i className="d" aria-hidden="true" />{C.vongDoi}</span><span><i className="hi" aria-hidden="true" />{C.vongDon}</span><span><i className="k" aria-hidden="true" />{C.vongDut}</span></p> : null}
       </div>
       <div className="bt-nh-ben">
+        <div className="bt-luc-bars" aria-label={C.mayDo}>
+          {HANH.map((h) => {
+            const v = luc[h] || 0;
+            const tl = Math.max(4, Math.min(100, Math.round((v / max) * 100)));
+            return (
+              <div key={h} className="bt-luc-row" data-h={MA_HANH[h]}>
+                <span className="bt-luc-ten">{h}</span>
+                <span className="bt-luc-track" aria-hidden="true"><i style={{ ["--w" as string]: `${tl}%` }} /></span>
+                <span className="bt-luc-val">{phanTram(v)}</span>
+              </div>
+            );
+          })}
+        </div>
         <div className="bt-vn" data-h={MA_HANH[hNC]}>
           <p className="bt-nh-h">{C.thanVuong}</p>
           <ol aria-label={C.nhatChuNac(NAC[nac])}>
             {NAC.map((t, i) => <li key={t} className={i === nac ? "on" : undefined} aria-current={i === nac ? "true" : undefined}><i aria-hidden="true" /><span>{t}</span></li>)}
           </ol>
           <p className="bt-vn-n">{thanBai ? C.theoPhieu : C.theoMay}</p>
+        </div>
+        <div className="bt-nen-c">
+          {cachSach || cachMay ? <span className="bt-c"><small>{C.cach}</small><b>{cachMay || cachSach}</b>{cachSach && cachSach !== cachMay ? <em>{cachSach}</em> : null}</span> : null}
+          {nen ? ([[C.dung, nen.dung], [C.hi, nen.hi], [C.ky, nen.ky]] as const).map(([t, ds]) => ds.length ? (
+            <span key={t} className="bt-c"><small>{t}</small>{ds.map((h) => <b key={h} data-h={MA_HANH[h]} className="bt-c-h">{h}</b>)}</span>
+          ) : null) : null}
         </div>
       </div>
     </section>
