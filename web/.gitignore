@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# ai deep run cache
+/.luu-ai/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

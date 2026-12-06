@@ -250,7 +250,7 @@ Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài
 
 ## Phần 9. Riêng tư và an toàn trong mã
 
-- **Chạm tới hồ sơ:** `lib/ho-so.ts`, `KetQua.tsx`, `LapLaSo.tsx`, `DaLap.tsx`, `ChiaSe.tsx`, `TrangBatTu.tsx` (gửi ngày giờ tới `POST /api/bat-tu`, lưu kết quả trong sessionStorage), `KhungLuan.tsx` (mốc tình cảm).
+- **Chạm tới hồ sơ:** `lib/ho-so.ts`, `KetQua.tsx`, `LapLaSo.tsx`, `DaLap.tsx`, `ChiaSe.tsx`, `TrangBatTu.tsx` (gửi ngày giờ tới `POST /api/bat-tu`, lưu kết quả trong sessionStorage; kích hoạt bài AI sâu ẩn danh tới `POST /api/bat-tu/bai`), `KhungLuan.tsx` (mốc tình cảm), `HoiAI.tsx` & `app/api/hoi-ai/route.ts` (chỉ gửi tóm tắt ẩn danh + lọc regex B4 lần 2 ở máy chủ).
 - **Thông tin sinh không lên máy chủ qua đường dẫn:** kiểm `kiem_hau_truong.mjs a2`. Nhật ký máy chủ không ghi thân yêu cầu; nhật ký của Python thay ngày giờ bằng `<…>`.
 - **Ba ca người thật:** chỉ đọc trong `api/bat_tu.py` (`doc_bai`) từ `goi_bat_tu/3_ca_mau_R12.0/` khi `BAT_TU_CA_MAU=1`. `chep_bo_tinh.mjs` chỉ chép `engine/bat_tu`. Kiểm sau `npm run build` (28/11): tìm tên thư mục `3_ca_mau`, một đoạn bài luận của mỗi ca và ngày sinh của ba ca (hai cách viết) trong `web/.next` và `web/bo-tinh`.
   - `.next`: không thấy gì (0 tệp với mọi mẫu).
@@ -260,25 +260,25 @@ Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài
 - **Mã vào trang:** chỉ trong biến môi trường; cookie chứa băm; bộ kiểm sinh mã ngẫu nhiên mỗi lần chạy.
 - **Dịch vụ ngoài lúc chạy:** không. Phông tự chứa; `phong_han.mjs` gọi Google Fonts chỉ lúc làm, gửi danh sách chữ Hán.
 - **Đầu HTTP:** `Referrer-Policy: no-referrer`, `X-Robots-Tag: noindex, nofollow`, `X-Content-Type-Options: nosniff`, `Content-Security-Policy: frame-ancestors 'none'`, `Permissions-Policy`; `robots.txt` chặn tất cả.
-- **`.gitignore`:** `web/.gitignore` chặn `node_modules`, `.next`, `out`, `build`, `.env*`, `.vercel`, `*.pem`, `*.tsbuildinfo`, `/bo-tinh/`.
+- **`.gitignore`:** `web/.gitignore` chặn `node_modules`, `.next`, `out`, `build`, `.env*`, `.vercel`, `*.pem`, `*.tsbuildinfo`, `/bo-tinh/`, `/.luu-ai/`.
 
 ## Phần 10. Việc kế tiếp cho bên nhận
 
-**Các bước triển khai dự kiến (D8 hoãn; chưa chạy `vercel`, chưa tạo dự án):**
+**Các bước triển khai dự kiến (D8 chờ đồng bộ `alt-thien-ban`; chưa chạy `vercel`, chưa tạo dự án):**
 1. Người dùng duyệt triển khai bản xem trước. Kho GitHub riêng tư nối với một dự án Vercel; thư mục gốc dự án là `web/`.
-2. Lệnh dựng: `npm run build` (chạy `chep_bo_tinh.mjs` trước). Vercel dựng từ kho nên có `engine/` và zip gốc ở thư mục cha: cần đặt "Root Directory" là `web` và bật lấy tệp ngoài thư mục gốc, hoặc chạy bước chép trước khi đẩy lên. Kiểm dòng "76 tệp, bộ tính R12.2" trong nhật ký dựng.
-3. **Hàm Python, cách chính:** theo cách Next.js đang dùng: `web/api/bat_tu.py` là một hàm Python của Vercel (lớp `handler`), route Next.js `POST /api/bat-tu` hiện gọi Python bằng tiến trình con nên **không chạy được trên Vercel**; trên Vercel cần cho `POST /api/bat-tu` trỏ tới hàm Python (rewrite trong `vercel.json`) hoặc gọi hàm Python qua HTTP từ route. Hàm Python đọc `bo-tinh/bat_tu` (đưa vào hàm bằng `includeFiles` của hàm Python, hoặc `outputFileTracingIncludes` nếu vẫn gọi từ Next).
+2. Lệnh dựng: `npm run build` (chạy `chep_bo_tinh.mjs` và `chep_goi_luan.mjs` trước). Vercel dựng từ kho nên có `engine/` và zip gốc ở thư mục cha: cần đặt "Root Directory" là `web` và bật lấy tệp ngoài thư mục gốc, hoặc chạy bước chép trước khi đẩy lên. Kiểm dòng "87 tệp, bộ tính R12.5" trong nhật ký dựng.
+3. **Hàm Python & đường AI tách bước trên Vercel:**
+   - `web/api/bat_tu.py` phục vụ lập lá số (`handler`) và đọc/chạy bài AI cục bộ (`.luu-ai/`). Route Next.js `/api/hoi-ai` gọi thẳng REST `v1beta/interactions` (`1–3s`), chạy trực tiếp trên Serverless Hobby.
+   - Riêng bài luận Bát Tự sâu (`~147s`/bài qua `14–15` bước, mỗi bước `2–26s`), khi chuyển từ máy nhà lên Vercel Hobby cần tách lưu trạng thái `buoc/*.md` + `tien_do.json` sang kho tạm (Vercel Blob / Upstash Redis) theo mô hình **Step-Tick Serverless** ghi ở `BAO_CAO_WP9.md` mục 4.2 để mỗi request nằm gọn dưới hạn mức `60s`.
 4. **Cách dự phòng:** Vercel Services (đang beta): một service Next.js, một service Python, `rewrites` chuyển `/api/bat-tu` sang service Python.
-5. Biến môi trường trên Vercel: `MA_VAO_TRANG` (người dùng đặt, gửi cho bạn bè qua kênh riêng). **Không đặt** `BAT_TU_CA_MAU`. Không cần khóa bí mật nào khác.
+5. Biến môi trường trên Vercel: `MA_VAO_TRANG` (người dùng đặt, gửi cho bạn bè qua kênh riêng) và `GEMINI_API_KEYS` (hoặc `GEMINI_API_KEY`, theo `D5` bản miễn phí). **Không đặt** `BAT_TU_CA_MAU`.
 6. Phép kiểm chạy lại trên bản triển khai: `kiem_khop.mjs` (lá số giả) với `BASE` trỏ tới bản triển khai; ba ca không có trong bản dựng (lệnh ở Phần 9, chạy trên thư mục kết quả dựng); `kiem_hau_truong.mjs a2,a3,ma` (đầu HTTP, không lộ thông tin sinh, mã vào trang); đo thời gian chờ bộ tính lần đầu (B4).
 7. Sau đó gắn tên miền (chưa làm, ngoài phạm vi).
 
 **Việc khác:**
-1. Bộ khớp, chọn, ghép bằng TypeScript khi có bản Python của Antigravity (`04` mục 8).
-2. Tab căn cứ và khung luận đọc dữ liệu bài nền, giữ cả nguồn R12; bỏ trạng thái `chua`.
-3. Lớp riêng tư đầy đủ (F8): thay mã vào trang chung bằng quyền theo hồ sơ.
-4. Nối Hỏi AI (sau v1): `components/khung/HoiAI.tsx`; lưu ý riêng tư của ngày giờ sinh.
-5. Phần mở rộng của Việc 2b: kiểm tự động trên GitHub (Giai đoạn 7), in PDF (Giai đoạn 8) và khung bài nền Tử Vi (WP7), trang `/phuong-phap` kèm nâng cấp 4 phần giao diện (Việc 1) đã hoàn tất; hiệu năng hoãn theo điều chỉnh 28/11 (xem `VIEC2B_BAO_CAO.md` và `VIEC1_GIAO_DIEN_BAO_CAO.md`).
+1. Bộ khớp, chọn, ghép bằng TypeScript cho cả Tử Vi (`WP7`) và Bát Tự (`WP8`) đã hoàn tất; nút chuyển `Bài sâu / Bài nền`, luồng bài AI sâu `R12.5` và `Hỏi AI` thật (`WP9`) đã nối hoàn chỉnh (`BAO_CAO_WP8.md`, `BAO_CAO_WP9.md`).
+2. Lớp riêng tư đầy đủ (F8): thay mã vào trang chung bằng quyền theo hồ sơ (nếu mở cho nhóm rộng hơn).
+3. Xem hợp và Thư viện để sau v1 (`D3`).
 
 ## Phần 11. Còn mở
 

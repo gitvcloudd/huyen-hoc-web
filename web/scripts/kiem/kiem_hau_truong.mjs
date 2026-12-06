@@ -301,13 +301,15 @@ if (lam("b6")) {
   r = await post(JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026, tz: "abc" }));
   j = await r.json();
   ok(r.status === 400 && !/Traceback|engine|bazi_calc|\\\\/.test(JSON.stringify(j)), "lỗi nhập không lộ đường dẫn máy, tên script", `${r.status} ${j.loi}`);
-  // Giả Python treo: chạy thêm một máy chủ ở cổng 3101 với BAT_TU_SCRIPT trỏ tới tệp ngủ 120 giây, hạn chờ 3 giây.
+  // Giả Python treo: chạy thêm một máy chủ ở cổng trống với BAT_TU_SCRIPT trỏ tới tệp ngủ 120 giây, hạn chờ 3 giây.
   const { spawn } = await import("node:child_process");
-  const may = spawn("npx next start -p 3101", { cwd: process.cwd(), shell: true, env: { ...process.env, BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" }, detached: process.platform !== "win32" });
+  const { createServer } = await import("node:net");
+  const congTreo = await new Promise((res) => { const s = createServer(); s.listen(0, "127.0.0.1", () => { const a = s.address(); s.close(() => res(a.port)); }); });
+  const may = spawn(`npx next start -p ${congTreo}`, { cwd: process.cwd(), shell: true, env: { ...process.env, BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" }, detached: process.platform !== "win32" });
   let san = false; may.stdout.on("data", (d) => { if (/ready/i.test(String(d))) san = true; });
   for (let k = 0; k < 80 && !san; k++) await new Promise((x) => setTimeout(x, 250));
   const t0 = Date.now();
-  r = await fetch("http://localhost:3101/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
+  r = await fetch(`http://localhost:${congTreo}/api/bat-tu`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
   j = await r.json(); const ms = Date.now() - t0;
   ok(r.status === 504 && /quá lâu/.test(j.loi) && ms < 10000, "Python treo: dừng sau hạn chờ, 504, câu tiếng Việt", `${r.status} ${j.loi} ${ms} ms`);
   dungMay(spawn, may);
@@ -441,10 +443,15 @@ if (lam("ma")) {
 }
 
 if (lam("chep")) {
-  console.log("== Bản chép bộ tính trong web/bo-tinh");
+  console.log("== Bản chép bộ tính trong web/bo-tinh & API Hỏi AI");
   const r = await fetch(BASE + "/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
   const j = await r.json();
-  ok(r.ok && j.phien_ban?.nguon === "ban-chep" && j.phien_ban?.goi === "R12.4" && j.phien_ban?.sha256 === "653292e1", "bản dựng gọi bộ tính trong bản chép web/bo-tinh/bat_tu", JSON.stringify(j.phien_ban));
+  ok(r.ok && j.phien_ban?.nguon === "ban-chep" && j.phien_ban?.goi === "R12.5" && j.phien_ban?.sha256 === "d1f91353", "bản dựng gọi bộ tính trong bản chép web/bo-tinh/bat_tu", JSON.stringify(j.phien_ban));
+  const rBad = await fetch(BASE + "/api/hoi-ai", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ cau: "   " }) });
+  ok(rBad.status === 400, "POST /api/hoi-ai rỗng trả 400", String(rBad.status));
+  const rAi = await fetch(BASE + "/api/hoi-ai", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ cau: "Tổng quan lá số này nổi bật điểm gì?", mon: "bat-tu", ngu_canh: "Nhật chủ Canh Kim sinh tháng Thân." }) });
+  const jAi = await rAi.json();
+  ok(rAi.ok && (jAi.chua_bat === true || (typeof jAi.tra_loi === "string" && jAi.tra_loi.length > 20)), "POST /api/hoi-ai trả lời hợp lệ (hoặc chua_bat khi thiếu khóa)", JSON.stringify(Object.keys(jAi)));
 }
 
 await b.close();

@@ -177,19 +177,171 @@ CAU_LOI = "Bộ tính Bát tự gặp lỗi khi lập lá số này. Thử lại
 # Ba ca mẫu trong goi_bat_tu/3_ca_mau_R12.0 là người thật: chỉ đọc khi chạy máy nhà và bật BAT_TU_CA_MAU=1.
 # Không có trong bản triển khai (thư mục goi_bat_tu nằm ngoài dự án web). Mã hồ sơ cố định cho ba ca.
 CA_MAU = {"camaumotxx": "ca1", "camauhaixx": "ca2", "camaubaxxx": "ca3"}
+LUU_AI = os.environ.get("BAT_TU_LUU_AI") or os.path.normpath(os.path.join(HERE, "..", ".luu-ai"))
+CHUONG_TEN_AI = [
+    (1, "Bản thể, tính cách và con đường học tập"),
+    (2, "Gia đình, cha mẹ và các mối quan hệ xã hội"),
+    (3, "Sự nghiệp, vị thế và cách tạo ra giá trị"),
+    (4, "Tài chính, thu nhập và tích lũy"),
+    (5, "Tình cảm, bạn đời và gia đình riêng"),
+    (6, "Con cái, thế hệ sau và hậu vận"),
+    (7, "Sức khỏe"),
+    (8, "Di chuyển, nơi ở và tài sản cư trú"),
+    (9, "Nguyên tắc làm việc, giấy tờ và trách nhiệm"),
+    (10, "Đại vận, lưu niên và tổng kết"),
+]
+
+
+def co_khoa_ai():
+    return bool((os.environ.get("GEMINI_API_KEYS") or os.environ.get("GEMINI_API_KEY") or "").strip())
+
+
+def _doc_tep(p):
+    with open(p, encoding="utf-8") as f:
+        return f.read()
+
+
+def _ghep_bai_tam(thu_muc):
+    dau = os.path.join(thu_muc, "dau_bai.md")
+    if not os.path.isfile(dau):
+        return None
+    parts = [_doc_tep(dau).strip()]
+    buoc = os.path.join(thu_muc, "buoc")
+    b3_ok, b3_md = os.path.join(buoc, "b3.ok"), os.path.join(buoc, "b3_tom_tat.md")
+    if os.path.isfile(b3_ok) and os.path.isfile(b3_md):
+        parts.append(_doc_tep(b3_md).strip())
+    for s, _ in CHUONG_TEN_AI:
+        c_ok = os.path.join(buoc, f"c{s:02d}.ok")
+        c_md = os.path.join(buoc, f"c{s:02d}.md")
+        if os.path.isfile(c_ok) and os.path.isfile(c_md):
+            parts.append(_doc_tep(c_md).strip())
+    return "\n\n".join(parts) + "\n" if len(parts) > 1 else None
 
 
 def doc_bai(ma):
-    """Bài luận và phiếu luận của hồ sơ, nếu có ở máy nhà; không có thì {"chua": true}."""
+    """Bài luận và phiếu luận của hồ sơ (ca mẫu máy nhà hoặc kết quả AI trong .luu-ai)."""
     ca = CA_MAU.get(ma)
-    if os.environ.get("BAT_TU_CA_MAU") != "1" or not ca:
-        return {"chua": True}
-    goc = os.path.normpath(os.path.join(HERE, "..", "..", "goi_bat_tu", "3_ca_mau_R12.0", ca))
-    with open(os.path.join(goc, "phieu_luan.md"), encoding="utf-8") as f:
-        pl = f.read()
-    with open(os.path.join(goc, "bai_luan.md"), encoding="utf-8") as f:
-        bl = f.read()
-    return {"phieu_luan": pl, "bai_luan": bl, "nguon": "ca"}
+    if os.environ.get("BAT_TU_CA_MAU") == "1" and ca:
+        goc = os.path.normpath(os.path.join(HERE, "..", "..", "goi_bat_tu", "3_ca_mau_R12.0", ca))
+        return {
+            "phieu_luan": _doc_tep(os.path.join(goc, "phieu_luan.md")),
+            "bai_luan": _doc_tep(os.path.join(goc, "bai_luan.md")),
+            "nguon": "ca",
+        }
+    if not re.fullmatch(r"[a-z2-9]{8,24}", str(ma or "")):
+        return {"chua": True, "co_ai": co_khoa_ai()}
+    thu_muc = os.path.join(LUU_AI, ma)
+    td_path = os.path.join(thu_muc, "tien_do.json")
+    if os.path.isfile(td_path):
+        try:
+            td = json.loads(_doc_tep(td_path))
+        except Exception:
+            td = {}
+        tt = td.get("trang_thai")
+        pl_p = os.path.join(thu_muc, "phieu_luan.md")
+        bl_p = os.path.join(thu_muc, "bai_luan.md")
+        if tt == "xong" and os.path.isfile(pl_p) and os.path.isfile(bl_p):
+            return {"phieu_luan": _doc_tep(pl_p), "bai_luan": _doc_tep(bl_p), "nguon": "ai"}
+        if tt == "dang":
+            out = {"dang": True, "tien_do": td.get("tien_do")}
+            if os.path.isfile(pl_p):
+                out["phieu_luan"] = _doc_tep(pl_p)
+            bai_tam = _ghep_bai_tam(thu_muc)
+            if bai_tam:
+                out["bai_luan"] = bai_tam
+            return out
+        if tt == "loi":
+            return {"loi_ai": td.get("loi") or "Không tạo được bài luận chuyên sâu."}
+    return {"chua": True, "co_ai": co_khoa_ai()}
+
+
+def _viet_json_tam(path, data):
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    os.replace(tmp, path)
+
+
+def bat_dau_ai(vao):
+    """Khởi chạy đường luận chuyên sâu tách bước R12.5 ở tiến trình nền (B4: không nhận/lưu tên hay nơi sinh)."""
+    ma = str(vao.get("chay_ai") or "")
+    if not re.fullmatch(r"[a-z2-9]{8,24}", ma):
+        raise LoiNhap("Mã hồ sơ không đúng.")
+    if not co_khoa_ai():
+        raise LoiNhap("Máy chủ chưa cấu hình khóa AI.")
+    hs = {
+        "lich": "am" if vao.get("lich") == "am" else "duong",
+        "d": vao.get("d"),
+        "gio": vao.get("gio"),
+        "gt": "nu" if vao.get("gt") == "nu" else "nam",
+        "nhuan": bool(vao.get("nhuan")),
+    }
+    if vao.get("mien") in ("bac", "nam"):
+        hs["mien"] = vao["mien"]
+    if vao.get("tz") is not None:
+        hs["tz"] = vao["tz"]
+    if vao.get("nam_xem"):
+        hs["nam_xem"] = vao["nam_xem"]
+    if vao.get("hom_nay"):
+        hs["hom_nay"] = vao["hom_nay"]
+
+    thu_muc = os.path.join(LUU_AI, ma)
+    os.makedirs(thu_muc, exist_ok=True)
+    td_path = os.path.join(thu_muc, "tien_do.json")
+    if os.path.isfile(td_path):
+        try:
+            cu = json.loads(_doc_tep(td_path))
+            if cu.get("trang_thai") == "xong" and os.path.isfile(os.path.join(thu_muc, "bai_luan.md")):
+                return doc_bai(ma)
+            if cu.get("trang_thai") == "dang":
+                cap = cu.get("tien_do", {}).get("cap_nhat", "")
+                try:
+                    age_s = (datetime.now(timezone.utc) - datetime.fromisoformat(cap.replace("Z", "+00:00"))).total_seconds()
+                except Exception:
+                    age_s = 9999
+                if age_s < 300:
+                    return {"dang": True, "tien_do": cu.get("tien_do")}
+        except Exception:
+            pass
+
+    _, p_str, _ = chon_nam_xem(hs)
+    phieu_path = os.path.join(thu_muc, "phieu.json")
+    with open(phieu_path, "w", encoding="utf-8") as f:
+        f.write(p_str)
+
+    td_init = {
+        "trang_thai": "dang",
+        "tien_do": {
+            "xong": 0,
+            "tong": 10,
+            "buoc": "khoi_tao",
+            "cap_nhat": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+            "chuong": [{"so": s, "ten": ten, "trang_thai": "cho"} for s, ten in CHUONG_TEN_AI],
+        },
+    }
+    _viet_json_tam(td_path, td_init)
+
+    script = os.path.join(ENGINE, "scripts", "chay_tach_buoc.py")
+    cmd = [sys.executable, "-X", "utf8", script, "--phieu", phieu_path, "--out", thu_muc, "--tiep"]
+    log_path = os.path.join(thu_muc, "chay.log")
+    env = dict(os.environ, PYTHONIOENCODING="utf-8")
+    kw = {
+        "cwd": ENGINE,
+        "env": env,
+        "stdin": subprocess.DEVNULL,
+        "stderr": subprocess.STDOUT,
+        "close_fds": True,
+    }
+    if os.name == "nt":
+        kw["creationflags"] = 0x00000200 | 0x00000008 | 0x08000000
+    else:
+        kw["start_new_session"] = True
+    log_f = open(log_path, "ab")
+    try:
+        subprocess.Popen(cmd, stdout=log_f, **kw)
+    finally:
+        log_f.close()
+    return {"dang": True, "tien_do": td_init["tien_do"]}
 
 
 class handler(BaseHTTPRequestHandler):
@@ -199,7 +351,8 @@ class handler(BaseHTTPRequestHandler):
             if n > 2048:
                 raise LoiNhap("Yêu cầu quá lớn.")
             hs = json.loads(self.rfile.read(n).decode("utf-8") or "{}")
-            body, code = json.dumps(lap_phieu(hs), ensure_ascii=False), 200
+            kq = bat_dau_ai(hs) if isinstance(hs, dict) and "chay_ai" in hs else lap_phieu(hs)
+            body, code = json.dumps(kq, ensure_ascii=False), 200
         except LoiNhap as e:
             body, code = json.dumps({"loi": str(e)}, ensure_ascii=False), 413 if "quá lớn" in str(e) else 400
         except json.JSONDecodeError:
@@ -219,7 +372,13 @@ class handler(BaseHTTPRequestHandler):
 if __name__ == "__main__":
     try:
         vao = json.loads(sys.stdin.read() or "{}")
-        print(json.dumps(doc_bai(vao["bai"]) if isinstance(vao, dict) and "bai" in vao else lap_phieu(vao), ensure_ascii=False))
+        if isinstance(vao, dict) and "chay_ai" in vao:
+            kq = bat_dau_ai(vao)
+        elif isinstance(vao, dict) and "bai" in vao:
+            kq = doc_bai(vao["bai"])
+        else:
+            kq = lap_phieu(vao)
+        print(json.dumps(kq, ensure_ascii=False))
     except LoiNhap as e:  # mã 2: lỗi nhập, câu báo đưa thẳng cho người đọc
         print(json.dumps({"loi": str(e)}, ensure_ascii=False))
         sys.exit(2)

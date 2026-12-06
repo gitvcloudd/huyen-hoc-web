@@ -185,6 +185,7 @@ console.log("== Hồ sơ giả mới lập: tự hiện Bài nền (0 .bt-chua)"
   await p.waitForSelector(".bt-luan .tabs", { timeout: 25000 });
   ok(await p.locator(".bt-chua").count() === 0, "không còn phần tử .bt-chua");
   ok(await p.locator(".bt-luan .tabs [role='tab']").count() === 11, "đủ 11 tab luận giải");
+  ok(await p.locator(".bt-chay-ai").evaluateAll((els) => els.length === 0 || els.every((e) => e.getBoundingClientRect().height >= 44)), "nút Luận chuyên sâu bằng AI (nếu bật khóa) đạt vùng chạm >= 44 px");
   await p.locator('[data-chuong="c7"]').click(); await cho(p, 300);
   const c7Text = await p.locator("#bt-panel").innerText();
   ok(c7Text.includes("Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ."), "Chương 7 có nguyên văn khuyến cáo");

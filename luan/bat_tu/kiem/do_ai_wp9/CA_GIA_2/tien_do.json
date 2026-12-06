@@ -1,0 +1,61 @@
+{
+ "trang_thai": "xong",
+ "tien_do": {
+  "xong": 10,
+  "tong": 10,
+  "buoc": "xong",
+  "cap_nhat": "2026-12-06T14:42:21Z",
+  "chuong": [
+   {
+    "so": 1,
+    "ten": "Bản thể, tính cách và con đường học tập",
+    "trang_thai": "xong"
+   },
+   {
+    "so": 2,
+    "ten": "Gia đình, cha mẹ và các mối quan hệ xã hội",
+    "trang_thai": "xong"
+   },
+   {
+    "so": 3,
+    "ten": "Sự nghiệp, vị thế và cách tạo ra giá trị",
+    "trang_thai": "xong"
+   },
+   {
+    "so": 4,
+    "ten": "Tài chính, thu nhập và tích lũy",
+    "trang_thai": "xong"
+   },
+   {
+    "so": 5,
+    "ten": "Tình cảm, bạn đời và gia đình riêng",
+    "trang_thai": "xong"
+   },
+   {
+    "so": 6,
+    "ten": "Con cái, thế hệ sau và hậu vận",
+    "trang_thai": "xong"
+   },
+   {
+    "so": 7,
+    "ten": "Sức khỏe",
+    "trang_thai": "xong"
+   },
+   {
+    "so": 8,
+    "ten": "Di chuyển, nơi ở và tài sản cư trú",
+    "trang_thai": "xong"
+   },
+   {
+    "so": 9,
+    "ten": "Nguyên tắc làm việc, giấy tờ và trách nhiệm",
+    "trang_thai": "xong"
+   },
+   {
+    "so": 10,
+    "ten": "Đại vận, lưu niên và tổng kết",
+    "trang_thai": "xong"
+   }
+  ]
+ }
+}

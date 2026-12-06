@@ -326,3 +326,7 @@ html[data-theme="am"] .bt-ban{border-color:var(--edge);box-shadow:0 1px 0 var(--
 .bt-xuong .x-khoi{width:70%;height:64px;margin:6px auto}
 @media (prefers-reduced-motion:no-preference){ .bt-xuong i{animation:bt-nhip 1.6s ease-in-out infinite} }
 .pb-khay{margin:10px 0 0;text-align:center}
+.bt-nen-hang{max-width:760px;margin:0 0 14px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.bt-nen-hang .bt-nen-ghi{margin:0;width:100%}
+.bt-chay-ai{min-height:44px;min-width:44px;padding:8px 18px;border:0;border-radius:999px;background:var(--c-btn-dark);color:var(--c-btn-dark-fg);font-size:14px;font-weight:700;cursor:pointer}
+.bt-chay-ai:disabled{opacity:.6;cursor:wait}

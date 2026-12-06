@@ -81,6 +81,21 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   }, [m, goi]);
 
   const van = useMemo(() => tinhVan(m, vc), [m, vc]);
+  const nguCanhAi = useMemo(() => {
+    const dvNow = m.curDecade >= 0 ? m.decades[m.curDecade] : null;
+    const cungStr = m.palaces.map((p) => {
+      const saoChinh = p.major.map((s) => `${s.name}${s.hoa ? `(${s.hoa})` : ""}`).join(", ") || "Vô chính diệu";
+      const saoPhu = [...p.good, ...p.bad].slice(0, 6).map((s) => s.name).join(", ");
+      return `- ${p.name} [${p.cc}]${p.body ? " (Thân)" : ""}: ${saoChinh}${saoPhu ? ` | ${saoPhu}` : ""}`;
+    }).join("\n");
+    return [
+      `Giới tính: ${m.gt} | Năm xem: ${m.viewYear} (${m.age} tuổi)`,
+      `${m.amDuong} | ${m.cuc} | ${m.napAm} | ${m.menhCuc} | ${m.thuanLy}`,
+      dvNow ? `Đại hạn hiện tại: ${dvNow.fromAge}–${dvNow.toAge} tuổi tại cung ${dvNow.palace} (${m.palaces[dvNow.palaceIndex]?.cc || ""})` : "",
+      `Cách cục nổi bật: ${m.patterns?.slice(0, 5).map((x) => x.name).join(", ") || "chưa ghi"}`,
+      `12 cung:\n${cungStr}`,
+    ].filter(Boolean).join("\n");
+  }, [m]);
   const rc = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null), moB = useRef<HTMLButtonElement>(null);
   useEffect(() => { DS.them(hs); }, [hs]);
   useEffect(() => {
@@ -219,7 +234,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               ))}
             </div>
           )}
-          {ai ? <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} />
+          {ai ? <HoiAI khoa={`${hs.ma}:tu-vi`} goiY={C.goiY(m.viewYear)} mon="tu-vi" nguCanh={nguCanhAi} />
             : <BaiLuan m={m} tab={tab} sel={sel} hep={hep} baiNen={baiNen} trangThaiLuan={trangThaiLuan} onThuLai={thuLaiLuan} onChonTab={chonTab} />}
         </main>
       </div>
