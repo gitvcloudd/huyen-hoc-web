@@ -31,7 +31,7 @@ Thập Thần là **mười quan hệ của các thiên can với nhật can**, 
 
 Thập Thần và Lục Thân không phải hai bảng đồng nghĩa một–một cho mọi lá số. Tài liệu về Lục Thân và Manh Phái dùng **cung vị** (năm, tháng, ngày, giờ), **phối tinh** và **quan hệ tác động** để đọc về người thân. Bản luận phải chỉ rõ dùng quy ước nào và đang nói đến vai trò nào. Chẳng hạn, xem hôn nhân cần xét **cung phối ngẫu là chi ngày**, phối tinh theo trường phái được chọn và ảnh hưởng của nguyên cục, vận; một lần xung cung ngày chưa đủ nói chắc ly hôn. Nếu quy tắc giới tính nam/nữ khác nhau thì nêu rõ ở nơi áp dụng; không biến một vai trò cổ điển thành chuẩn bắt buộc cho mọi tình trạng gia đình hiện đại.
 
-Đối với người Việt, nên diễn đạt: “Quan hệ hôn nhân dễ chịu tác động khi vận chạm cung phối ngẫu” rồi giải thích “cung phối ngẫu là chi ngày trong Tứ Trụ”. Không mở bài bằng cả đoạn Thập Thần khó hiểu khi người xem hỏi chuyện công việc.
+Đối với người Việt, nên diễn đạt: “Quan hệ hôn nhân dễ chịu tác động khi vận chạm tới cung phối ngẫu” rồi giải thích “cung phối ngẫu là chi ngày trong Tứ Trụ”. Không mở bài bằng cả đoạn Thập Thần khó hiểu khi người xem hỏi chuyện công việc.
 
 ## 4. Bốn lỗi thường làm sai bài luận
 

@@ -1,0 +1,322 @@
+# Kho lời Bát Tự nền v1: Dịch Mã, Không Vong & Môi trường sống (Chương 8, Chương 9)
+# Diễn giải thực tế về di chuyển, chỗ ở, sự độc lập; tuyệt đối không mê tín hù dọa.
+
+muc_loi:
+  # ==================== DỊCH MÃ TỬ BÌNH THEO TRỤ (Chương 8) ====================
+  - id: "BT.TS.DM.NAM"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Di chuyển và thay đổi môi trường sống"
+    chu_de: "di_xa"
+    cuc: "trung"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "DC-01"
+    nguon_can_cu:
+      - "Thần sát Tử Bình - Dịch Mã tại trụ Năm (DC-01)"
+    ly: "Dịch Mã nằm ở trụ Năm gợi ý khuynh hướng rời quê quán hoặc đi học, lập nghiệp xa gia đình từ khá sớm."
+    viec_nen_lam: "Chuẩn bị tâm thế tự lập và chủ động xây mạng lưới người quen tại nơi ở mới."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn có xu hướng sớm bước ra khỏi phạm vi sinh hoạt gần gia đình để đi học, thực tập hoặc gây dựng công việc ở một nơi khác. Việc thay đổi môi trường ngay từ chặng đầu giúp bạn dạn dĩ và tự xoay xở tốt hơn."
+      - "Cuộc sống của bạn thường gắn với một lần chuyển địa bàn sinh sống đáng kể so với quê quán ban đầu. Dù đôi khi nhớ nhà, bạn vẫn tìm thấy nhiều cơ hội mở mang kiến thức và công việc ở nơi đất mới."
+
+  - id: "BT.TS.DM.THANG"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Di chuyển và thay đổi môi trường sống"
+    chu_de: "di_xa"
+    cuc: "trung"
+    muc: 2
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    ma_the: "DC-01"
+    nguon_can_cu:
+      - "Thần sát Tử Bình - Dịch Mã tại trụ Tháng (DC-01)"
+    ly: "Dịch Mã nằm ở trụ Tháng gắn trực tiếp với nghề nghiệp, tạo nhịp công tác và đổi chỗ làm việc năng động."
+    viec_nen_lam: "Giữ điều khoản thuê nhà linh hoạt và sắp xếp đồ đạc gọn nhẹ để tiện di chuyển theo công việc."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Công việc của bạn dễ kéo theo nhiều chuyến đi công tác, gặp gỡ đối tác bên ngoài hoặc những đợt chuyển khu vực làm việc theo từng dự án. Khi được di chuyển và tiếp xúc môi trường mới, đầu óc bạn thường linh hoạt hơn ngồi cố định một chỗ."
+      - "Chỗ ở và lịch sinh hoạt của bạn hay thay đổi theo chính bước chuyển nghề nghiệp ở giai đoạn trưởng thành. Giữ sẵn phương án đi lại thuận tiện và không chất quá nhiều đồ đạc cồng kềnh giúp bạn chuyển chỗ nhẹ nhàng."
+
+  - id: "BT.TS.DM.NGAY"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Di chuyển và thay đổi môi trường sống"
+    chu_de: "di_xa"
+    cuc: "trung"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "DC-01"
+    nguon_can_cu:
+      - "Thần sát Tử Bình - Dịch Mã tại trụ Ngày (DC-01)"
+    ly: "Dịch Mã đóng ngay trụ Ngày gợi lên tâm thế ưa dịch chuyển trong đời sống riêng và thích trải nghiệm vùng đất mới."
+    viec_nen_lam: "Thống nhất sớm với gia đình về kế hoạch đi xa hoặc sắp xếp chỗ ở ổn định từng chặng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn không hợp cảm giác bị trói chân quá lâu trong một nếp sống lặp đi lặp lại mà hay tự tìm cớ đi đây đi đó cho thoáng đầu. Ngay cả trong đời sống gia đình, những chuyến đi chung hoặc đổi gió cuối tuần giúp không khí dễ chịu hơn."
+      - "Bạn có khả năng thích nghi nhanh khi chuyển sang một khu phố hay thành phố khác sinh sống cùng người thân. Tuy nhiên, nếu dời chỗ ở quá liên tục mà thiếu kế hoạch dài hạn, bạn sẽ dễ tốn kém chi phí sắp đặt lại từ đầu."
+
+  - id: "BT.TS.DM.GIO"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Di chuyển và thay đổi môi trường sống"
+    chu_de: "di_xa"
+    cuc: "trung"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    ma_the: "DC-01"
+    nguon_can_cu:
+      - "Thần sát Tử Bình - Dịch Mã tại trụ Giờ (DC-01)"
+    ly: "Dịch Mã tại trụ Giờ gợi lên sự dịch chuyển vẫn duy trì ở chặng trung niên hoặc gắn với việc đi lại bên ngoài."
+    viec_nen_lam: "Ưu tiên nhà ở gần trục giao thông thuận tiện và giữ thể lực tốt cho những chuyến đi xa."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Ngay cả khi công việc đã vào guồng ổn định, bạn vẫn có duyên đi lại nhiều ở giai đoạn trung niên hoặc làm việc với các đối tác ở xa. Nhờ duy trì hoạt động bên ngoài vừa phải, tinh thần của bạn về sau vẫn giữ được sự nhanh nhẹn."
+      - "Kế hoạch chỗ ở của bạn ở chặng sau có thể gắn với nhu cầu chuyển tới nơi thoáng hơn, thuận tiện đi lại hoặc có thêm một chốn đi về thứ hai. Việc tính sớm yếu tố giao thông và tiện ích y tế giúp bạn chọn nơi cư trú bền vững."
+
+  - id: "BT.TS.DM.MANH_PHAI"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Di chuyển và thay đổi môi trường sống"
+    chu_de: "di_xa"
+    cuc: "trung"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "DC-01"
+    nguon_can_cu:
+      - "Manh Phái thần sát - Dịch Mã mở rộng (DC-01)"
+    ly: "Liên kết đối diện tạo dấu hiệu dịch chuyển ở mức nhẹ, chủ yếu là đi công tác ngắn ngày hoặc đổi phòng ban."
+    viec_nen_lam: "Sắp xếp lịch công tác gọn theo từng đợt để cân bằng thời gian nghỉ ngơi ở nhà."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn không phải người thay đổi địa chỉ liên tục, nhưng vẫn hay có những đợt đi lại ngắn ngày vì công việc hoặc việc riêng gia đình. Sau mỗi chuyến đi như vậy, bạn thường thích quay về đúng góc sinh hoạt quen thuộc của mình để hồi sức."
+      - "Mức độ xê dịch của bạn nằm ở quãng vừa phải, đủ để mở rộng góc nhìn mà vẫn giữ được nền sinh hoạt ổn định. Khi có cơ hội đào tạo hay làm dự án ngắn hạn ở xa, bạn nên cân nhắc tham gia để đổi mới nhịp làm việc."
+
+  - id: "BT.TS.DM.AN_TINH"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Di chuyển và thay đổi môi trường sống"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Nguyên cục không có Dịch Mã - Khuynh hướng an cư"
+    ly: "Nguyên cục vắng Dịch Mã nên nhịp sống của bạn thiên về bám rễ, ổn định một địa bàn lâu dài."
+    viec_nen_lam: "Đầu tư chăm chút nơi ở cố định thay vì chuyển đổi chỗ ở quá thường xuyên."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn chuộng sự quen thuộc và an ổn, thường mất thời gian làm quen khi chuyển tới một khu vực hoàn toàn xa lạ. Một khi đã tìm được chỗ ở hợp nếp sinh hoạt, bạn có xu hướng gắn bó lâu dài và chăm chút góc sống rất kỹ."
+      - "Thay vì thay đổi chỗ ở liên tục để tìm vận may, bạn lại rèn được tay nghề vững hơn khi ổn định chỗ ngồi và mở rộng mạng lưới ngay tại địa bàn đang sống. Sự bền rễ ấy cũng giúp tích sản nhà cửa theo năm tháng dễ tụ hơn."
+
+  # ==================== KHÔNG GIAN SỐNG (MT-02, MT-03) ====================
+  - id: "BT.TS.MT.NONG"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Không gian sống và làm việc phù hợp"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "MT-03"
+    nguon_can_cu:
+      - "Môi trường sống theo điều hòa mùa sinh (MT-02, MT-03 - mùa nóng)"
+    ly: "Sinh vào giai đoạn nắng nóng, bạn dễ thấy thư thái trong không gian thông gió tốt và nhiều cây xanh."
+    viec_nen_lam: "Ưu tiên nơi ở thoáng khí, có bóng mát hoặc gần mặt nước và tách khu bếp khỏi bàn làm việc."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Về không gian sinh hoạt, bạn dễ giữ đầu óc tỉnh táo ở những căn phòng thoáng gió, có ánh sáng dịu và tầm nhìn hướng ra cây xanh hay mặt nước. Nếu ở nơi quá bí bách hoặc nóng nực về chiều, tâm trạng bạn rất nhanh căng và dễ cáu."
+      - "Khi chọn thuê hoặc mua nhà ở, tiêu chí thông gió tự nhiên và độ yên tĩnh đáng được ưu tiên hơn diện tích hào nhoáng. Bày thêm vài chậu cây nhỏ ở góc bàn làm việc cũng mang lại cảm giác dễ chịu trong những ngày làm việc căng."
+
+  - id: "BT.TS.MT.LANH"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Không gian sống và làm việc phù hợp"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "MT-03"
+    nguon_can_cu:
+      - "Môi trường sống theo điều hòa mùa sinh (MT-02, MT-03 - mùa lạnh)"
+    ly: "Sinh vào giai đoạn thời tiết lạnh ẩm, bạn hợp căn nhà đón nắng sáng tự nhiên, khô ráo và ấm áp."
+    viec_nen_lam: "Chọn phòng có cửa sổ đón nắng, tránh khu vực ẩm thấp thiếu ánh sáng mặt trời."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn thấy dễ chịu và làm việc có tinh thần hơn hẳn trong những căn phòng khô ráo, đón được nắng tự nhiên và có ánh đèn ấm vào buổi tối. Ngược lại, nhà ở ẩm thấp hoặc thiếu cửa sổ rất dễ khiến bạn thấy uể oải kéo dài."
+      - "Lúc cân nhắc chỗ ở mới, bạn nên kiểm tra kỹ hướng nắng, độ thoáng của tầng phòng và khả năng chống nồm ẩm theo mùa. Một góc làm việc gọn gàng cạnh cửa sổ sáng sẽ giúp bạn giữ sự tập trung tốt hơn nhiều."
+
+  - id: "BT.TS.MT.CAN"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Không gian sống và làm việc phù hợp"
+    chu_de: "nha_cua"
+    cuc: "tot"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    ma_the: "MT-02"
+    nguon_can_cu:
+      - "Môi trường sống cân bằng (MT-02, MT-06)"
+    ly: "Nhịp sinh hoạt tương đối hài hòa, hợp không gian sống gọn gàng có ranh giới rõ giữa nghỉ ngơi và làm việc."
+    viec_nen_lam: "Tách bạch góc đặt bàn làm việc khỏi giường ngủ để giữ chất lượng nghỉ ngơi."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Môi trường sống phù hợp với bạn là nơi sạch sẽ, ánh sáng tự nhiên vừa đủ và có góc làm việc tách riêng khỏi chỗ nghỉ ngơi. Bạn dễ giữ nếp sinh hoạt ổn định hơn khi đồ đạc trong nhà được sắp xếp theo trật tự rõ ràng."
+      - "Bạn ít bị phụ thuộc thái quá vào vị trí địa lý cụ thể, miễn là chỗ ở thuận tiện đi lại và không quá ồn ào vào ban đêm. Luôn dành một khoảng nhỏ yên tĩnh để đọc sách hay rà việc cuối ngày sẽ giúp tinh thần nhẹ nhõm hơn."
+
+  # ==================== KHÔNG VONG (Chương 8 & Chương 9) ====================
+  - id: "BT.TS.KV.NAM"
+    loai: "cau_bo_sung"
+    chuong: 8
+    muc_ten: "Di chuyển và thay đổi môi trường sống"
+    chu_de: "di_xa"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Không Vong tại trụ Năm - Tài liệu 10_HOC_TAP_DI_CHUYEN_GIAY_TO.md"
+    ly: "Không Vong nằm ở trụ Năm gợi lên xu hướng tự lập sớm, ít dựa dẫm vào chỗ nâng đỡ sẵn của gia tộc."
+    viec_nen_lam: "Chủ động tự tạo nền tảng nghề nghiệp và tích lũy riêng thay vì chờ chia phần chung."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn ít có thói quen ỷ lại vào nền tảng sẵn có của họ hàng bên cha mẹ mà thường tự tìm đường lập thân khá sớm. Khoảng cách địa lý hoặc nếp sống riêng khiến bạn quen tự xoay xở những cột mốc lớn của bản thân."
+      - "Chuyện tài sản hay chỗ dựa truyền từ thế hệ trước ít khi rơi sẵn vào tay bạn một cách dễ dàng. Bù lại, chính sự tự lập ngay từ sớm lại rèn cho bạn tính chủ động và không phụ thuộc vào ai."
+
+  - id: "BT.TS.KV.THANG"
+    loai: "cau_bo_sung"
+    chuong: 9
+    muc_ten: "Giấy tờ, cam kết và phong cách cộng tác"
+    chu_de: "cong_viec"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Không Vong tại trụ Tháng - Tài liệu 10_HOC_TAP_DI_CHUYEN_GIAY_TO.md"
+    ly: "Không Vong tại trụ Tháng gợi ý lối làm việc độc lập, chọn lọc môi trường thay vì chạy theo số đông."
+    viec_nen_lam: "Kiểm tra kỹ vai trò và quyền lợi thực tế trước khi ký hợp đồng gắn bó dài hạn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Bạn hay nhìn thấy khoảng trống hoặc điều bất hợp lý trong cách tổ chức cũ, nên khó hòa nhập hoàn toàn vào những môi trường rập khuôn cứng nhắc. Khi đi theo chuyên môn độc lập hoặc nhóm dự án linh hoạt, bạn thường thấy nhẹ đầu hơn."
+      - "Trong quan hệ đồng nghiệp hay anh chị em cùng trang lứa, bạn chọn lọc rất kỹ người để trao đổi sâu chứ không giao du ào ạt. Lúc nhận việc mới, bạn nên hỏi rõ quyền tự quyết của mình thay vì chỉ nghe lời giới thiệu chung chung."
+
+  - id: "BT.TS.KV.NGAY"
+    loai: "cau_bo_sung"
+    chuong: 9
+    muc_ten: "Giấy tờ, cam kết và phong cách cộng tác"
+    chu_de: "tinh_cam"
+    cuc: "hai_mat"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Không Vong theo trụ Năm rơi vào trụ Ngày - Tài liệu 10"
+    ly: "Chi ngày gặp Không Vong nhắc tới nhu cầu có khoảng riêng tư tinh thần dù sống chung thân thiết."
+    viec_nen_lam: "Trao đổi rõ với bạn đời về nhu cầu thời gian riêng để tránh hiểu nhầm là lạnh nhạt."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Dù rất quan tâm tới người thân, bạn vẫn luôn cần một khoảng không gian riêng để tự sắp xếp suy nghĩ mỗi ngày. Nếu bạn giữ im lặng quá lâu mà không giải thích, người gần gũi nhất có thể hiểu nhầm rằng bạn đang giữ khoảng cách."
+      - "Trong những quyết định chung của gia đình riêng, bạn ít khi bị cuốn theo cảm tính nhất thời mà thường lùi lại một bước để cân nhắc kỹ. Nói rõ nhu cầu riêng của bản thân ngay từ đầu giúp đôi bên dễ thông cảm hơn."
+
+  - id: "BT.TS.KV.GIO"
+    loai: "cau_bo_sung"
+    chuong: 9
+    muc_ten: "Giấy tờ, cam kết và phong cách cộng tác"
+    chu_de: "con_cai"
+    cuc: "hai_mat"
+    muc: 1
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Không Vong tại trụ Giờ - Tài liệu 10"
+    ly: "Không Vong tại trụ Giờ gợi ý nếp sống tuổi lớn độc lập, giữ ranh giới tài chính và sinh hoạt gọn gàng."
+    viec_nen_lam: "Chuẩn bị kế hoạch tài chính tự chủ và không ràng buộc quá chặt vào kỳ vọng lên con cái."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Ở chặng sau, bạn có xu hướng thích giữ đời sống gọn nhẹ, ít vướng bận chuyện chung đụng và tôn trọng lối sống riêng của thế hệ sau. Nhờ tâm thế tự chủ ấy, bạn không đặt nặng việc phải dựa dẫm tài chính vào con cháu."
+      - "Trong những kế hoạch dài hạn cuối chặng công việc, bạn nên rà kỹ các điều khoản giấy tờ để tránh còn phần việc bỏ ngỏ kéo dài sang giai đoạn nghỉ ngơi. Càng tinh giản thủ tục sớm, tuổi trung niên trở đi của bạn càng thảnh thơi."
+
+  - id: "BT.TS.KV.KHONG"
+    loai: "cau_bo_sung"
+    chuong: 9
+    muc_ten: "Giấy tờ, cam kết và phong cách cộng tác"
+    chu_de: "cong_viec"
+    cuc: "tot"
+    muc: 1
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Nguyên cục không có trụ rơi vào Không Vong"
+    ly: "Các trụ nguyên cục đều đứng chắc vị trí, ít mang dấu hiệu trống trải hay hụt chỗ tựa đột ngột."
+    viec_nen_lam: "Duy trì thói quen lưu trữ hồ sơ và kiểm tra chéo các điều khoản cam kết dài hạn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Mối liên kết giữa công việc, gia đình và kết quả thực tế của bạn giữ được tính liền mạch tương đối rõ, ít bị cảm giác hẫng hụt khi chuyển giai đoạn. Khi bạn đầu tư công sức vào một nền tảng cụ thể, kết quả thu về thường bám sát kỳ vọng."
+      - "Bạn dễ cảm thấy yên tâm khi mọi cam kết với người xung quanh đều có bằng chứng giấy tờ và người chịu trách nhiệm rành mạch. Tiếp tục giữ nguyên tắc ký xác nhận sau mỗi thỏa thuận quan trọng giúp mọi việc vận hành êm xuôi."

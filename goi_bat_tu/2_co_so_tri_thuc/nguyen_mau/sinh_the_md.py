@@ -13,18 +13,14 @@ CHUONG = [(1, 'Tính cách, học tập', ['tinh_cach', 'do_dieu_hoa', 'hoc_tap'
           (8, 'Di chuyển, nơi ở, môi trường sống', ['di_chuyen', 'moi_truong']),
           (9, 'Giấy tờ, tranh chấp', ['giay_to_tranh_chap'])]
 ngan = lambda s: ' '.join(str(s).replace('|', '/').split()).replace('xem mục 7', 'xem knowledge/XAU_CHUOI_VA_DO_CHAC.md mục 5')
-BO_SUNG = {'TT-03': ('Hỏa quá mạnh được thấp thổ thu: Hỏa thái quá; có thấp thổ (Sửu hoặc Thìn) ở trụ ngày hoặc trụ giờ, không bị xung; Kim, Thủy yếu hoặc không kề khối Hỏa. Thấp thổ bị xung mạnh hoặc bị hợp mất thì chuyển sang TT-04.',
-                     'có uy mà không lấn người, nghiêm mà không gay gắt, ít khoe dù năng lực lớn; dễ bùng khi vận hoặc năm đưa Kim, Thủy xung vào khối Hỏa hoặc xung thấp thổ')}
 L = ['# THẺ TRI THỨC R12', '',
-     'Sinh từ `knowledge/co_so_the.json` (%s, %s). Mỗi thẻ là một mẫu cấu trúc của sách, kèm lời đời thường trung tính và độ chắc. Thẻ là tư liệu để lập luận từng ca, không phải câu viết sẵn: chỉ dùng một thẻ khi lá số có đúng mẫu đó và NỀN cho phép hiểu theo nghĩa đó.' % (D['phien_ban'], D['ngay']), '',
-     'Độ chắc: **đã kiểm ngoài mẫu** thì được nói thẳng khi đủ căn cứ; **theo sách, chưa kiểm** thì nói kèm điều kiện; **kiểm không ủng hộ** thì chỉ nói ở mức xu hướng hoặc dùng khi tái luận có mốc thật. Ghi mã thẻ vào trường "căn cứ:" của kết luận trong Phiếu luận.', '']
+     'Sinh từ `knowledge/co_so_the.json` (%s, %s). Mỗi thẻ là một mẫu cấu trúc của sách, kèm lời diễn giải đời thường trung tính và độ chắc. Thẻ là tư liệu để lập luận từng ca, không phải câu viết sẵn để chép máy móc: chỉ áp dụng khi lá số có đúng cấu trúc đó và NỀN cho phép.' % (D['phien_ban'], D['ngay']), '',
+     'Độ chắc: **đã kiểm ngoài mẫu** thì được nói thẳng khi đủ căn cứ; **theo sách, chưa kiểm** thì nói kèm điều kiện; **kiểm không ủng hộ** thì chỉ nói ở mức xu hướng hoặc dùng khi đối chiếu với mốc thực tế. Ghi mã thẻ vào trường "căn cứ:" của kết luận trong Phiếu luận.', '']
 for so, ten, miens in CHUONG:
     L += ['## Chương %d. %s' % (so, ten), '', '| Mã | Mẫu cấu trúc | Lời đời thường | Độ chắc | Nguồn |', '| --- | --- | --- | --- | --- |']
     for c in sorted([c for c in D['the'] if c['mien'] in miens], key=lambda c: (miens.index(c['mien']), c['ma'])):
         loi = c.get('loi') or c.get('ket_qua') or c.get('dac_trung_may') or ''
         mau = (c.get('ten', '') + ': ' if c.get('ten') else '') + c['mau']
-        if c['ma'] in BO_SUNG: mau, loi = BO_SUNG[c['ma']]
-        if not loi and c['ma'].startswith('TT-'): loi = 'chuyển lời bình trong cột mẫu sang hành vi trung tính (engine/04)'
         L.append('| %s | %s | %s | %s | %s |' % (c['ma'], ngan(mau), ngan(loi), c['do_chac'], ngan(c['nguon'])))
     L.append('')
 L += ['## Vận theo loại cách (Tử Bình Chân Thuyên ch.32–46)', '',

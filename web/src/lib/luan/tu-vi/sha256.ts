@@ -22,7 +22,7 @@ function rotr(x: number, n: number): number {
   return (x >>> n) | (x << (32 - n));
 }
 
-export function sha256Uint32BE(input: string): number {
+function sha256Words(input: string): [number, number] {
   const bytes = encoder.encode(input);
   const bitLen = bytes.length * 8;
   const paddedLen = Math.ceil((bytes.length + 9) / 64) * 64;
@@ -90,7 +90,16 @@ export function sha256Uint32BE(input: string): number {
     h7 = (h7 + h) >>> 0;
   }
 
-  return h0 >>> 0;
+  return [h0 >>> 0, h1 >>> 0];
+}
+
+export function sha256Uint32BE(input: string): number {
+  return sha256Words(input)[0];
+}
+
+export function sha256Hex16(input: string): string {
+  const [h0, h1] = sha256Words(input);
+  return h0.toString(16).padStart(8, "0") + h1.toString(16).padStart(8, "0");
 }
 
 export function stableIndex(seedKey: string, n: number): number {

@@ -20,11 +20,18 @@ function boTinh() {
   return `${pb} (${sha})`;
 }
 function boLuat() {
-  const ds = [
+  const coTuVi = [
     path.join(process.cwd(), "..", "luan", "goi", "tu_vi", "v1", "mo_ta.json"),
     path.join(process.cwd(), "public", "goi-luan", "tu_vi", "v1", "mo_ta.json"),
-  ];
-  return ds.some((f) => fs.existsSync(f)) ? "Tử Vi v1" : "v1";
+  ].some((f) => fs.existsSync(f));
+  const coBatTu = [
+    path.join(process.cwd(), "..", "luan", "goi", "bat_tu", "v1", "mo_ta.json"),
+    path.join(process.cwd(), "public", "goi-luan", "bat_tu", "v1", "mo_ta.json"),
+  ].some((f) => fs.existsSync(f));
+  if (coTuVi && coBatTu) return "Tử Vi v1 · Bát Tự v1";
+  if (coTuVi) return "Tử Vi v1";
+  if (coBatTu) return "Bát Tự v1";
+  return "v1";
 }
 function banDung() {
   if (process.env.VERCEL_GIT_COMMIT_SHA) return process.env.VERCEL_GIT_COMMIT_SHA.slice(0, 7);

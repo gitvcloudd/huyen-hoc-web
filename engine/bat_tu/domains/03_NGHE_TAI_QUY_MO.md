@@ -22,8 +22,8 @@
 
 ## 2. Cách đọc lá số: sự nghiệp
 
-- Xác định người này tạo giá trị bằng hoạt động gì, đầu ra đến với ai, trách nhiệm và quyền thuộc bản thân hay tổ chức. Tách chuyên môn, quản lý, dự án độc lập, làm thuê, làm chủ.
-- Ấn chưa phải học thuật, Thực chưa phải kỹ thuật, Quan chưa phải công chức. Theo Manh Phái, đọc cả cách làm công và đối tượng được chế, hợp, mộ; tên cách làm công không phải tên nghề.
+- Xác định người này tạo giá trị bằng hoạt động gì, kết quả công việc hướng tới ai, trách nhiệm và quyền thuộc bản thân hay tổ chức. Tách chuyên môn, quản lý, dự án độc lập, làm thuê, làm chủ.
+- Ấn chưa phải học thuật, Thực chưa phải kỹ thuật, Quan chưa phải công chức. Theo Manh Phái, đọc cả cách tác công (tố công) và đối tượng được chế, hợp, mộ; tên cách tác công không phải tên nghề.
 - Chọn kiểu môi trường hợp và khó từ danh sách ở `engine/02` mục 8; không mặc định văn phòng.
 - Ghi kết quả đọc sự nghiệp vào dòng `D3` của Phiếu luận (xem `engine/02` mục 7) trước khi lập kết luận Chương 3. Mọi cảnh về công việc ở các chương phải khớp hình thức làm việc trong `D3`.
 - Dùng sáu chiều để mô tả công việc thay cho tên nghề: hình thái sản phẩm đầu ra; không gian làm việc; cách xử lý và tốc độ; quan hệ với tổ chức và khách hàng; mức tự chủ và thước đo thành quả; cân bằng giữa quy trình tổ chức với tay nghề độc lập.

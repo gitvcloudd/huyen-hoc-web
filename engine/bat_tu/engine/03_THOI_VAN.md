@@ -12,7 +12,7 @@
 
 - Bài tổng quan diễn giải 5 năm kể từ năm xem (script mặc định `--so-nam 5`). Mỗi năm ghi đúng tuổi dương lịch và tuổi mụ script đã tính.
 - Năm Bát Tự tính từ Lập Xuân. Script đã in khoảng hiệu lực của từng năm; khi người xem hỏi về tháng 1 hay đầu tháng 2, nói rõ thời điểm đó còn thuộc năm cũ.
-- Script in sẵn bảng Lưu Nguyệt cho từng năm: 12 tháng theo tiết, ngày giờ bắt đầu và kết thúc, Can Chi tháng, và những quan hệ do chữ tháng tạo ra với nguyên cục, Đại Vận và năm. Bài tổng quan dùng bảng này để chọn 2 đến 4 cửa sổ tháng cho mỗi năm (xem `engine/02` mục 6). Khi người xem hỏi riêng một năm, dùng cả bảng.
+- Script in sẵn bảng Lưu Nguyệt cho từng năm: 12 tháng theo tiết, ngày giờ bắt đầu và kết thúc, Can Chi tháng, và những quan hệ do chữ tháng tạo ra với nguyên cục, Đại Vận và năm. Bài tổng quan dùng bảng này để chọn 2 đến 4 mốc tháng cho mỗi năm (xem `engine/02` mục 6). Khi người xem hỏi riêng một năm, dùng cả bảng.
 - Chữ tháng chỉ có hiệu lực trong đúng khoảng tháng đó. Quan hệ của tháng là điểm kích hoạt, không thay cho chủ đề năm: tháng chỉ làm rõ lên điều năm và Đại Vận đã mở.
 - Ngày tháng trong bài ghi theo dương lịch, đúng ngày script in, ví dụ "từ ngày 5 tháng 5 đến ngày 5 tháng 6".
 
@@ -24,7 +24,7 @@ Một năm thường có cả mặt thuận và mặt khó. Không ép một nh�
 
 ## 4. Mộ khố, Không Vong, Dịch Mã
 
-1. **Mộ khố:** khi script ghi một xung chạm khố, xét đủ điều kiện mở khố theo `references/09_DAI_VAN_LUU_NIEN_UNG_KY.md`: vật trong khố có lực không, xung ra hỉ hay kỵ, Đại Vận trợ hay cản, khách hay chủ được lợi. Đủ điều kiện thì nói rõ hai mặt của năm mở khố (có cơ hội lớn về nguồn lực, đồng thời có khoản chi lớn hoặc xáo trộn để sắp xếp lại). Chưa đủ điều kiện thì chỉ nói ở mức biến động và sắp xếp lại, không dùng cách nói gián tiếp như "bung kho".
+1. **Mộ khố:** khi script ghi một xung tác động vào mộ khố, xét đủ điều kiện mở khố theo `references/09_DAI_VAN_LUU_NIEN_UNG_KY.md`: vật trong khố có lực không, xung ra hỉ hay kỵ, Đại Vận trợ hay cản, khách hay chủ được lợi. Đủ điều kiện thì nói rõ hai mặt của năm mở khố (có cơ hội lớn về nguồn lực, đồng thời có khoản chi lớn hoặc xáo trộn để sắp xếp lại). Chưa đủ điều kiện thì chỉ nói ở mức biến động và sắp xếp lại, không dùng cách nói gián tiếp như "bung kho".
 2. **Không Vong:** chỉ luận khi một chi quan trọng của nguyên cục rơi vào Không Vong (script ghi ở mục Không Vong), hoặc khi vận và năm điền thực hay xung đúng chi đó. Không rải Không Vong lên từng năm.
 3. **Dịch Mã:** chỉ gọi là Dịch Mã khi đúng chữ Dịch Mã script đã xác định xuất hiện. Xung hay hợp khác cũng có thể tạo dịch chuyển, nhưng gọi đúng tên quan hệ đó.
 
@@ -35,4 +35,4 @@ Một năm thường có cả mặt thuận và mặt khó. Không ép một nh�
 
 ## 6. Khoảng năm tình cảm
 
-Chương 5 trả lời "bao giờ có chuyện tình cảm" bằng một khoảng năm trong khung Lưu Niên, luận từ tổng thể (dòng `T5` của Phiếu luận), theo `knowledge/XAU_CHUOI_VA_DO_CHAC.md` mục 5. Bảng "năm chạm sao hoặc cung" của `phieu_may.md` chỉ là dữ kiện thô, không phải lựa chọn. Ở Chương 10, năm thuộc khoảng đó có thể nhắc chuyện tình cảm như một mặt của năm, bằng lời mềm; các năm khác không gán chuyện tình cảm. Không viết năm cưới, năm chia tay.
+Chương 5 trả lời "bao giờ có chuyện tình cảm" bằng một khoảng năm trong khung Lưu Niên, luận từ tổng thể (dòng `T5` của Phiếu luận), theo `knowledge/XAU_CHUOI_VA_DO_CHAC.md` mục 5. Bảng "năm tác động vào sao hoặc cung" của `phieu_may.md` chỉ là dữ kiện thô, không phải lựa chọn. Ở Chương 10, năm thuộc khoảng đó có thể nhắc chuyện tình cảm như một mặt của năm, bằng lời mềm; các năm khác không gán chuyện tình cảm. Không viết năm cưới, năm chia tay.

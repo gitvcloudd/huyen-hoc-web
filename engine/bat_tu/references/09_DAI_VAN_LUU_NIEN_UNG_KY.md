@@ -10,7 +10,7 @@ Chính *Bát Tự Trân Bảo Giảng Nghĩa.docx*, Kỳ 21, `paragraphs[15]`, g
 
 ## II. Trình tự ứng kỳ bảy câu hỏi
 
-1. **Cấu trúc nguyên cục đã nhận diện cái gì?** Một hỷ/kỵ/cách cục theo Tử Bình, một công thần và đối tượng theo Manh Phái, hoặc phối tinh/cung vị theo hôn nhân. Không tìm năm trước khi hiểu nguyên cục.
+1. **Cấu trúc nguyên cục đã nhận diện cái gì?** Một hỉ/kỵ/cách cục theo Tử Bình, một công thần và đối tượng theo Manh Phái, hoặc phối tinh/cung vị theo hôn nhân. Không tìm năm trước khi hiểu nguyên cục.
 2. **Vận mang yếu tố gì đến?** Cụ thể can, chi, can tàng, Thập Thần và các quan hệ với nguyên cục. Xét **cả can lẫn chi trong vận 10 năm** theo nguồn được chọn; không áp luật “can trước năm năm, chi sau năm năm” thành mặc định. *Tử Bình Chân Thuyên Bình Chú*, thiên luận hành vận, thiên về hợp luận can chi theo trạng thái toàn cục; nếu một phái khác phân 5/5 phải dẫn riêng.
 3. **Thần hoặc cung nào đang chịu tác động?** Phải ghi vị trí, đối tượng, hợp/xung/hại/hình và loại tác động, không chỉ gọi “vận xấu”.
 4. **Tác dụng là làm mạnh, làm yếu, hợp lưu, hợp trói, hợp khử, mở khố, phá căn hay đổi đường công?** Mỗi phép phải có nguồn, điều kiện và phạm vi. Ví dụ xung khố có thể là xung động, xung khai hoặc xung phá tùy nguồn luận và khí lực; không nói cứ xung là phát tài.
@@ -59,7 +59,7 @@ C. KẾT LUẬN
 
 Trong hệ thống: `V` không có thì có thể luận xu hướng nguyên cục, **không được tự đặt tuổi hay năm**. Không suy thời điểm ứng sự chỉ từ một khoảng giao vận cố định; phải xét nguyên cục, vận và năm.
 
-## VI. Nối dự báo với ledger và các chế độ đầu ra
+## VI. Nối dự báo với hồ sơ nhận định và các chế độ đầu ra
 
 Một câu trả lời chat về “năm nào nên đổi công việc” và chương vận hạn của DOCX phải dẫn đến cùng mã nhận định. Nếu bổ sung Đại Vận mới, mở **phiên bản nhận định** mới và giải thích đầu vào mới thay đổi điều gì. Tuyệt đối không dùng thông tin nghề nghiệp người xem kể để làm cho một lần dự báo trước đó có vẻ “đoán đúng”.
 

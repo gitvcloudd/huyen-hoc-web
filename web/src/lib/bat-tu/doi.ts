@@ -55,14 +55,23 @@ export function doiPhieuLuan(txt: string, bai?: BaiLuan): PhieuLuan {
   const dongMa = (ds: string[] | undefined, ma: string) => (ds || []).find((l) => new RegExp(`^${ma}\\s*\\|`).test(l));
   const nen = lay("Nền") || [];
   const tr = (l?: string) => (l ? truong(tach(l).slice(1)) : undefined);
-  const bmLines = lay("Bộ máy lá số") || lay("Bộ máy");
+  const bmLines = lay("Cấu trúc lá số") || lay("Bộ máy lá số") || lay("Bộ máy");
   const bmMuc = (ma: string): MucBoMay | undefined => {
     const f = tr(dongMa(bmLines, ma));
     return f ? { loi: f["lời"] || "", canCu: f["căn cứ"] || "" } : undefined;
   };
   const boMay: BoMayLaSo | undefined = bmLines ? { nen: bmMuc("BM_NEN"), can: bmMuc("BM_CAN"), chi: bmMuc("BM_CHI") } : undefined;
+  const ncRaw = tr(dongMa(nen, "NC"));
+  if (ncRaw) {
+    if (ncRaw["hướng sinh hóa"] && !ncRaw["dòng khí"]) ncRaw["dòng khí"] = ncRaw["hướng sinh hóa"];
+    if (ncRaw["dòng khí"] && !ncRaw["hướng sinh hóa"]) ncRaw["hướng sinh hóa"] = ncRaw["dòng khí"];
+    if (ncRaw["biểu hiện"] && !ncRaw["đầu ra"]) ncRaw["đầu ra"] = ncRaw["biểu hiện"];
+    if (ncRaw["đầu ra"] && !ncRaw["biểu hiện"]) ncRaw["biểu hiện"] = ncRaw["đầu ra"];
+    if (ncRaw["điểm vướng"] && !ncRaw["vướng"]) ncRaw["vướng"] = ncRaw["điểm vướng"];
+    if (ncRaw["vướng"] && !ncRaw["điểm vướng"]) ncRaw["điểm vướng"] = ncRaw["vướng"];
+  }
   const out: PhieuLuan = {
-    nc: tr(dongMa(nen, "NC")), nen: tr(dongMa(nen, "NEN")), kn: tr(dongMa(nen, "KN")),
+    nc: ncRaw, nen: tr(dongMa(nen, "NEN")), kn: tr(dongMa(nen, "KN")),
     dinhGiong: tr(dongMa(nen, "DG"))?.["câu"], boMay,
     coChe: [], chanDung: [], soY: lay("Sổ ý") || [], chuong: [], nam: [], thieu: [],
   };
@@ -87,7 +96,12 @@ export function doiPhieuLuan(txt: string, bai?: BaiLuan): PhieuLuan {
         continue;
       }
       if (/^không đủ căn cứ/i.test(l)) { c.khongDu.push(l.replace(/^không đủ căn cứ\s*:?\s*/i, "")); continue; }
-      if (/^D3\s*\|/.test(l)) c.d3 = truong(tach(l).slice(1));
+      if (/^D3\s*\|/.test(l)) {
+        const fd3 = truong(tach(l).slice(1));
+        if (fd3["nhịp"] && !fd3["cách làm"]) fd3["cách làm"] = fd3["nhịp"];
+        if (fd3["cách làm"] && !fd3["nhịp"]) fd3["nhịp"] = fd3["cách làm"];
+        c.d3 = fd3;
+      }
       if (/^T5\s*\|/.test(l)) c.t5 = truong(tach(l).slice(1));
       if (/^H7\s*\|/.test(l)) c.h7 = truong(tach(l).slice(1));
     }
@@ -99,7 +113,7 @@ export function doiPhieuLuan(txt: string, bai?: BaiLuan): PhieuLuan {
     const m = l.match(/^N(\d{4})\s*\|/); if (!m) continue;
     const f = truong(tach(l).slice(1));
     const cuaSo: CuaSo[] = [];
-    for (const x of (f["cửa sổ"] || "").split(/;\s*(?=\d{1,2}\/\d{1,2})/)) {
+    for (const x of (f["mốc tháng"] || f["cửa sổ"] || "").split(/;\s*(?=\d{1,2}\/\d{1,2})/)) {
       const c = x.match(/^\s*(\d{1,2}\/\d{1,2}(?:\/\d{4})?)\s*đến\s*(\d{1,2}\/\d{1,2}(?:\/\d{4})?)\s*:?\s*(.*)$/);
       if (c) cuaSo.push({ tu: c[1], den: c[2], y: c[3].trim() });
     }
@@ -112,7 +126,7 @@ export function doiPhieuLuan(txt: string, bai?: BaiLuan): PhieuLuan {
     ? bai.chuong.some((c) => c.khoi.some((k) => k.kieu === "doan" && !!k.maK?.length) || c.muc.some((m) => m.khoi.some((k) => k.kieu === "doan" && !!k.maK?.length)))
     : !!out.boMay;
   if (!coMaK) out.thieu.push("Phiếu chưa ghi đoạn nào của bài viết từ kết luận nào (giao diện để ô căn cứ ở cuối mỗi chương).");
-  if (!out.boMay) out.thieu.push('Chưa có khối "Bộ máy lá số" (Nền, Nút thắt thiên can, Trục địa chi); giao diện dùng dòng NỀN và các dòng C.');
+  if (!out.boMay) out.thieu.push('Chưa có khối "Cấu trúc lá số" (Nền, Quan hệ thiên can, Quan hệ địa chi); giao diện dùng dòng NỀN và các dòng C.');
   if (!out.nen) out.thieu.push("Thiếu dòng NEN (Dụng, Hỉ, Kỵ): không vẽ vòng ngoài của vòng ngũ hành.");
   return out;
 }

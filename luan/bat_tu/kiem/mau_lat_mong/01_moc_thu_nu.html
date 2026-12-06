@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mẫu 1 · Mộc sinh giữa thu (Nữ) · Lát mỏng WP8.1</title>
+<style>
+:root {
+  --bg: #f8f5ee;
+  --card: #fffdf8;
+  --ink: #241f1c;
+  --muted: #6e6259;
+  --line: #e4dccf;
+  --accent: #a8322a;
+  --accent-soft: #f9ebe8;
+  --ok-bg: #e7f3ec;
+  --ok-ink: #1e6b43;
+  --cond-bg: #fcf2dc;
+  --cond-ink: #8a5a14;
+  --trend-bg: #eef0f6;
+  --trend-ink: #3c4b75;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.68;
+}
+header {
+  background: var(--card);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+header h1 {
+  margin: 0;
+  font-size: 18px;
+  color: var(--accent);
+}
+header nav a {
+  text-decoration: none;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 6px 11px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-left: 6px;
+  display: inline-block;
+}
+header nav a.active, header nav a:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+.container {
+  max-width: 1280px;
+  margin: 22px auto;
+  padding: 0 20px 36px;
+}
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 20px;
+  align-items: start;
+}
+@media (max-width: 960px) {
+  .layout { grid-template-columns: 1fr; }
+}
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 20px 22px;
+}
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 17px;
+  color: var(--accent);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+}
+.panel h3 {
+  margin: 16px 0 8px;
+  font-size: 15px;
+  color: var(--ink);
+}
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+.pillar {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 10px;
+  text-align: center;
+}
+.pillar .pos { font-size: 12px; color: var(--muted); }
+.pillar .cc { font-size: 16px; font-weight: 700; margin: 2px 0; }
+.pillar .tt { font-size: 12px; color: var(--accent); }
+.meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.chip {
+  display: inline-block;
+  font-size: 12.5px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.prose-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.item-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: 1px solid transparent;
+  border-left: 3px solid transparent;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.item-btn:hover { background: #fbf7f0; }
+.item-btn.active {
+  background: var(--accent-soft);
+  border-color: #ebc9c4;
+  border-left-color: var(--accent);
+}
+.item-idx {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-right: 6px;
+}
+.cite-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 10px;
+}
+.cite-card.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-soft);
+}
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.conf-thang { background: var(--ok-bg); color: var(--ok-ink); }
+.conf-dk { background: var(--cond-bg); color: var(--cond-ink); }
+.conf-xu { background: var(--trend-bg); color: var(--trend-ink); }
+.kv { font-size: 13px; color: var(--muted); margin: 4px 0; }
+.kv strong { color: var(--ink); }
+table { width: 100%; border-collapse: collapse; font-size: 13.5px; background: #fff; }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; }
+th { background: #f3ede2; }
+.quote-item {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+}
+.quote-meta { font-size: 12.5px; color: var(--muted); margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mẫu 1 · Mộc sinh giữa thu (Nữ)</h1>
+  <nav><a href="index.html" class="">Tổng quan WP8.1</a><a href="01_moc_thu_nu.html" class="active">Mẫu 1</a><a href="02_hoa_xuan_nam.html" class="">Mẫu 2</a><a href="03_tho_xuan_nu.html" class="">Mẫu 3</a><a href="04_kim_ha_nam.html" class="">Mẫu 4</a><a href="05_thuy_dong_nu.html" class="">Mẫu 5</a></nav>
+</header>
+<div class="container">
+  <div class="layout">
+    <section class="panel">
+      <h2>Cột trái · Phần người đọc thấy</h2>
+      <div class="meta-row">
+        <span class="chip">Nhật chủ: Ất (Mộc, âm)</span>
+        <span class="chip">Tháng Dậu · giữa thu</span>
+        <span class="chip">Giới tính: Nữ</span>
+        <span class="chip">Nhịp thân: trung hòa</span>
+      </div>
+      <div class="pillars"><div class="pillar"><div class="pos">Trụ Năm</div><div class="cc">Nhâm Tý</div><div class="tt">Chính Ấn</div><div class="kv">Quý (Thiên Ấn)</div></div><div class="pillar"><div class="pos">Trụ Tháng</div><div class="cc">Kỷ Dậu</div><div class="tt">Thiên Tài</div><div class="kv">Tân (Thất Sát)</div></div><div class="pillar"><div class="pos">Trụ Ngày</div><div class="cc">Ất Sửu</div><div class="tt">Nhật chủ</div><div class="kv">Kỷ (Thiên Tài), Quý (Thiên Ấn), Tân (Thất Sát)</div></div><div class="pillar"><div class="pos">Trụ Giờ</div><div class="cc">Giáp Thân</div><div class="tt">Kiếp Tài</div><div class="kv">Canh (Chính Quan), Nhâm (Chính Ấn), Mậu (Chính Tài)</div></div></div>
+      <h3>Khí chất cốt lõi theo mùa sinh</h3>
+      <div class="prose-box"><button type="button" class="item-btn" data-idx="0"><span class="item-idx">Câu 1.</span>Bạn làm việc chỉn chu, có mắt thẩm mỹ tinh tường và luôn giữ kẽ trong lời ăn tiếng nói.</button><button type="button" class="item-btn" data-idx="1"><span class="item-idx">Câu 2.</span>Chỉ cần thấy thái độ người khác hơi khác đi là bạn nhận ra ngay, nhờ vậy luôn ứng xử vừa phải.</button><button type="button" class="item-btn" data-idx="2"><span class="item-idx">Câu 3.</span>Đôi lúc nỗi sợ làm sai hoặc sợ mất lòng khiến bạn tự kìm nén suy nghĩ thật quá lâu.</button><button type="button" class="item-btn" data-idx="3"><span class="item-idx">Câu 4.</span>Dám nói rõ quan điểm từ sớm giúp công việc đỡ vòng vo hơn nhiều.</button></div>
+      <div class="kv" style="margin-top:10px;">Ghi chú phạm vi WP8.1: đoạn nền chỉ khắc họa bản chất Nhật chủ đặt vào tiết khí Nguyệt lệnh, chưa ghép Thập thần, quan hệ nguyên cục hay chốt Dụng/Hỉ/Kỵ.</div>
+    </section>
+    <aside class="panel">
+      <h2>Cột phải · Đặc trưng &amp; Căn cứ đối chiếu</h2>
+      <div class="kv"><strong>Mã lá số giả:</strong> BT_GIA_42 · <strong>Băm:</strong> 758495623523f1fe · <strong>Hợp đồng:</strong> 1.0</div>
+      <div class="kv"><strong>Phân bố ngũ hành:</strong> Mộc: 14.3% · Hỏa: 0.0% · Thổ: 20.6% · Kim: 35.5% · Thủy: 29.6%</div>
+      <div class="kv"><strong>Hành trội:</strong> Kim · <strong>Hành yếu/khuyết:</strong> Hỏa</div>
+      <div class="kv"><strong>Nấc thân máy:</strong> thân vừa (nấc 2, f14=0)</div>
+      <div class="kv"><strong>Thập thần lộ (Năm / Tháng / Giờ):</strong> Chính Ấn / Thiên Tài / Kiếp Tài</div>
+      <div class="kv"><strong>Thẻ tính cách máy (R12.3):</strong> Không kích thẻ máy</div>
+      <div class="kv"><strong>Đại vận 2026:</strong> Giáp Thìn (Kiếp Tài) · <strong>Lưu niên:</strong> Bính Ngọ (Thương Quan)</div>
+      <h3>Căn cứ từng câu (bấm câu bên trái để soi)</h3>
+      <div class="cite-card" data-idx="0"><div><span class="badge conf-dk">Tùy điều kiện</span> <span class="chip">BT.LOI.AT.DAU · Câu 1</span></div><div class="kv"><strong>Ô điều hầu:</strong> DH-020 · <strong>Mùa sinh:</strong> giữa thu (Dậu)</div><div class="kv"><strong>Chip A5:</strong> <span class="chip">Ất ngày</span> · <span class="chip">Dậu tháng</span></div><div class="kv"><strong>Nguồn căn cứ:</strong> Cùng Thông Bảo Giám - Ất Mộc tháng Dậu (DH-020); Trích Thiên Tủy - Thiên Can Ất Mộc</div><div class="kv"><strong>Tự soát:</strong> trung_thanh=dat · tự nhiên=5/5</div></div><div class="cite-card" data-idx="1"><div><span class="badge conf-dk">Tùy điều kiện</span> <span class="chip">BT.LOI.AT.DAU · Câu 2</span></div><div class="kv"><strong>Ô điều hầu:</strong> DH-020 · <strong>Mùa sinh:</strong> giữa thu (Dậu)</div><div class="kv"><strong>Chip A5:</strong> <span class="chip">Ất ngày</span> · <span class="chip">Dậu tháng</span></div><div class="kv"><strong>Nguồn căn cứ:</strong> Cùng Thông Bảo Giám - Ất Mộc tháng Dậu (DH-020); Trích Thiên Tủy - Thiên Can Ất Mộc</div><div class="kv"><strong>Tự soát:</strong> trung_thanh=dat · tự nhiên=5/5</div></div><div class="cite-card" data-idx="2"><div><span class="badge conf-dk">Tùy điều kiện</span> <span class="chip">BT.LOI.AT.DAU · Câu 3</span></div><div class="kv"><strong>Ô điều hầu:</strong> DH-020 · <strong>Mùa sinh:</strong> giữa thu (Dậu)</div><div class="kv"><strong>Chip A5:</strong> <span class="chip">Ất ngày</span> · <span class="chip">Dậu tháng</span></div><div class="kv"><strong>Nguồn căn cứ:</strong> Cùng Thông Bảo Giám - Ất Mộc tháng Dậu (DH-020); Trích Thiên Tủy - Thiên Can Ất Mộc</div><div class="kv"><strong>Tự soát:</strong> trung_thanh=dat · tự nhiên=5/5</div></div><div class="cite-card" data-idx="3"><div><span class="badge conf-dk">Tùy điều kiện</span> <span class="chip">BT.LOI.AT.DAU · Câu 4</span></div><div class="kv"><strong>Ô điều hầu:</strong> DH-020 · <strong>Mùa sinh:</strong> giữa thu (Dậu)</div><div class="kv"><strong>Chip A5:</strong> <span class="chip">Ất ngày</span> · <span class="chip">Dậu tháng</span></div><div class="kv"><strong>Nguồn căn cứ:</strong> Cùng Thông Bảo Giám - Ất Mộc tháng Dậu (DH-020); Trích Thiên Tủy - Thiên Can Ất Mộc</div><div class="kv"><strong>Tự soát:</strong> trung_thanh=dat · tự nhiên=5/5</div></div>
+      <h3>Quan hệ nguyên cục (chuẩn bị cho WP8.2)</h3>
+      <ul style="margin:6px 0 0 18px; padding:0; font-size:13.5px;"><li><strong>Năm - Tháng:</strong> Tý phá Dậu</li><li><strong>Năm - Ngày:</strong> Tý hợp Sửu (lục hợp, hướng Thổ)</li><li><strong>Năm - Giờ:</strong> Tý Thân bán tam hợp (cục Thủy)</li><li><strong>Tháng - Ngày:</strong> Dậu Sửu bán tam hợp (cục Kim)</li><li><strong>Tháng - Giờ:</strong> Kỷ hợp Giáp (ngũ hợp, hướng Thổ; hóa hay không phải xét điều kiện)</li></ul>
+    </aside>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const btns = document.querySelectorAll('.item-btn');
+  const cards = document.querySelectorAll('.cite-card');
+  function selectIdx(idx) {
+    btns.forEach(b => b.classList.toggle('active', b.dataset.idx === idx));
+    cards.forEach(c => c.classList.toggle('active', c.dataset.idx === idx));
+  }
+  btns.forEach(b => b.addEventListener('click', () => selectIdx(b.dataset.idx)));
+  if (btns.length) selectIdx(btns[0].dataset.idx);
+});
+</script>
+
+</body>
+</html>

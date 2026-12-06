@@ -759,6 +759,58 @@ muc_thay:
     dung: "(để ở căn cứ, không đưa vào bài)"
     nguon: "muc9_2_nhay_cam"
     muc: chan
+  - tranh: "sức bật thẳng thắn"
+    dung: "(nói thẳng từng ý: xông xáo, nói thẳng)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "trong lạnh"
+    dung: "se lạnh, trong lành"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "khí sắc bén"
+    dung: "(nói thẳng năng lực, bỏ ẩn dụ khí)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "nâng đỡ nét sáng sủa"
+    dung: "(bỏ, nói thẳng tư duy mạch lạc)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "dòng nước đầu đông"
+    dung: "(không dịch đen tháng Hợi thành sông nước)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "nước lớn đầu đông"
+    dung: "(không dịch đen tháng Hợi/Tý trái khí hậu)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "dòng nước đổ về"
+    dung: "(bỏ, nói thẳng hành vi)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "nguồn nước đầu đông"
+    dung: "(bỏ, tránh trái khí hậu)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "nước đầu đông"
+    dung: "(bỏ, tránh trái khí hậu)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "tính khát nước"
+    dung: "(bỏ dịch đen Điều Hầu)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "nguồn tự chủ"
+    dung: "sự tự chủ"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "đầy ắp nhiên liệu"
+    dung: "(nói thẳng hậu thuẫn, điều kiện thuận)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
+  - tranh: "khí kim"
+    dung: "(bỏ thuật ngữ ngũ hành thô)"
+    nguon: "wp8_1_nguoi_dung"
+    muc: chan
 
 # Danh sách từ nhạy cảm theo 05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 6 (D1).
 # Không đưa vào bài nền (chặn tuyệt đối), chỉ giữ ở tab căn cứ.

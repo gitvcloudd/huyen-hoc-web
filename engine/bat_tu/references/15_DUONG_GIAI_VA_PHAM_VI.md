@@ -1,6 +1,6 @@
 # Đường giải tích cực và những phân biệt cần giữ
 
-Các ví dụ dưới là đọc hồi cứu nguồn, không là mẫu tiên đoán để ráp cho chart mới. Mã RA dẫn tới đơn vị trích và định vị trong [nguồn rà soát](../evidence/SOURCE_REAUDIT.md). Thẻ nguồn cũ có coherent unit thì dùng unit ấy; phần chỉ còn một mẩu quy tắc không đủ làm analogue. Tách lời tác giả, suy luận dự án và kết quả chưa xác minh.
+Các ví dụ dưới là đọc hồi cứu nguồn, không là mẫu tiên đoán để ráp cho lá số mới. Mã RA dẫn tới đơn vị trích và định vị trong [nguồn rà soát](../evidence/SOURCE_REAUDIT.md). Thẻ nguồn cũ có đơn vị trích liền mạch thì dùng đơn vị ấy; phần chỉ còn một mẩu quy tắc không đủ làm ca đối chiếu tương đồng. Tách lời tác giả, suy luận dự án và kết quả chưa xác minh.
 
 ## Bản thể khác hình tượng một hành
 
@@ -8,7 +8,7 @@ RA02, RA06–RA08 đọc cương/nhu, tính tình qua toàn cục, mùa, đườ
 
 ## Học, hướng dẫn, thực hành và công nhận
 
-Theo nguồn học, tìm đường tri thức được tiếp nhận, đầu ra được làm và cửa công nhận tương ứng. TTT448 có nguyên cục–vận–năm khoa cử; MP53 có mâu thuẫn người hướng dẫn và cửa tốt nghiệp; nữ285 có tài nghệ không tự xác nhận học vị. Đây là những kết quả khác nhau. Một hướng Ấn/Thực có thể dùng trong lớp, trong thực tập theo học phần hoặc trong việc riêng; không chọn môi trường chỉ vì tên sao. Nếu chart đủ phân, ưu tiên hướng có căn cứ; nếu chưa, vẫn giải năng lực, điều kiện học và điểm công nhận, không chỉ chờ context. Context về ngành hoặc trải nghiệm xác định cách hiện thực hóa, không là bằng chứng rằng đã đoán trước.
+Theo nguồn học, tìm đường tri thức được tiếp nhận, kết quả thực hành được tạo ra và cửa công nhận tương ứng. TTT448 có nguyên cục–vận–năm khoa cử; MP53 có mâu thuẫn người hướng dẫn và cửa tốt nghiệp; ca nữ 285 có tài nghệ không tự xác nhận học vị. Đây là những kết quả khác nhau. Một hướng Ấn/Thực có thể dùng trong lớp, trong thực tập theo học phần hoặc trong việc riêng; không chọn môi trường chỉ vì tên sao. Nếu lá số đủ phân biệt, ưu tiên hướng có căn cứ; nếu chưa, vẫn giải năng lực, điều kiện học và điểm công nhận, không chỉ chờ bối cảnh thực tế. Bối cảnh về ngành hoặc trải nghiệm xác định cách hiện thực hóa, không là bằng chứng rằng đã đoán trước.
 
 ## Hỗ trợ, quan hệ người thân và lợi ích thực nhận
 
@@ -20,12 +20,12 @@ RA04 có Quý Dậu/Mậu Ngọ/Canh Dần/Đinh Sửu, nguồn thuật khoa c�
 
 ## Tình yêu, hôn nhân và không con là các tiến trình riêng
 
-RA15 có nữ Tân Dậu/Kỷ Hợi/Bính Thân/Đinh Dậu được giảng dưới nhãn yêu trước cưới; RA18 có nữ Nhâm Tý/Ất Tỵ/Canh Tý/Nhâm Ngọ, nguồn xét cung hỉ và vận để giải yêu không thành. RA19 nữ Kỷ Dậu/Đinh Sửu/Nhâm Thìn/Giáp Thìn có quan hệ thực là sống chung rồi chia tay, khác người chồng về sau. RA16 nữ Giáp Thìn/Nhâm Thân/Mậu Ngọ/Kỷ Mùi được đặt trong nhóm có quan hệ nhưng không cưới; RA17 nữ Tân Dậu/Quý Tỵ/Kỷ Dậu/Giáp Tuất có ứng hôn nhưng nguồn ghi không con. Khi chuyển giao, giải lại tinh/cung, điều kiện và vận của ca mới, không lấy outcome làm điều kiện. Không dự đoán số người, sức khỏe sinh sản hoặc cả đời bắt buộc như ca sách.
+RA15 có nữ Tân Dậu/Kỷ Hợi/Bính Thân/Đinh Dậu được giảng dưới nhãn yêu trước cưới; RA18 có nữ Nhâm Tý/Ất Tỵ/Canh Tý/Nhâm Ngọ, nguồn xét cung hỉ và vận để giải yêu không thành. RA19 nữ Kỷ Dậu/Đinh Sửu/Nhâm Thìn/Giáp Thìn có quan hệ thực là sống chung rồi chia tay, khác người chồng về sau. RA16 nữ Giáp Thìn/Nhâm Thân/Mậu Ngọ/Kỷ Mùi được đặt trong nhóm có quan hệ nhưng không cưới; RA17 nữ Tân Dậu/Quý Tỵ/Kỷ Dậu/Giáp Tuất có ứng hôn nhưng nguồn ghi không con. Khi chuyển giao, giải lại tinh/cung, điều kiện và vận của ca mới, không lấy kết quả cuối cùng làm điều kiện. Không dự đoán số người, sức khỏe sinh sản hoặc cả đời bắt buộc như ca sách.
 
 ## Hậu vận không cần được kể qua con
 
-RA09 là tầng Trinh Nguyên và giả định kế thừa của nguồn cổ, không phải bản đồ toàn bộ tuổi già. Kết hợp vận thật với nguồn sống, khả năng sử dụng/giữ tài nguyên, trách nhiệm và vai trò còn hiện hữu. RA12 giới hạn việc đồng nhất thành tựu người thân với phần hưởng của mình; RA20 cho trường hợp người nuôi/ngoại nhân trong đúng phép, chưa cho phép đổi role để cứu lời cũ. Người không cưới/không con vẫn có thể có công việc, quyền sử dụng tài sản, quan hệ và trách nhiệm riêng. Chỉ mở học trò/tác phẩm/người kế nghiệp nếu có method/function và context phù hợp, không cần bù một vai con cho mọi đời sống.
+RA09 là tầng Trinh Nguyên và giả định kế thừa của nguồn cổ, không phải bản đồ toàn bộ tuổi già. Kết hợp vận thật với nguồn sống, khả năng sử dụng/giữ tài nguyên, trách nhiệm và vai trò còn hiện hữu. RA12 giới hạn việc đồng nhất thành tựu người thân với phần hưởng của mình; RA20 cho trường hợp người nuôi/ngoại nhân trong đúng phép, chưa cho phép đổi role để cứu lời cũ. Người không cưới/không con vẫn có thể có công việc, quyền sử dụng tài sản, quan hệ và trách nhiệm riêng. Chỉ mở học trò/tác phẩm/người kế nghiệp nếu có phương pháp, chức năng và bối cảnh phù hợp, không cần bù một vai con cho mọi đời sống.
 
 ## Chống suy ngược từ mệnh lệ
 
-RA23 là lời tài liệu Khí thế lưu thông tự cảnh báo rằng đã biết dấu hiệu rồi tìm nguyên nhân không cho phép nhìn biểu trưng rồi phán người mới. Ba chart dạng chép/chuẩn hóa từ ví dụ đầu tài liệu này không khớp can tháng/giờ; không dùng chúng làm analogue nếu chưa khảo dị. Chỉ dùng nguyên lý văn bản có điều kiện còn xác nhận được. RA21 của Trân Bảo cũng phản đối mặc định lạnh đầu xuân phải dụng Hỏa trong ca theo tòng tài; nó không phủ định mọi Điều Hậu. Chọn hệ, kiểm điều kiện và so phản ví dụ trước khi viết hướng chính; không dùng số trường phái được nhắc như một bộ phiếu đồng thuận.
+RA23 là lời tài liệu Khí thế lưu thông tự cảnh báo rằng đã biết dấu hiệu rồi tìm nguyên nhân không cho phép nhìn biểu trưng rồi phán người mới. Ba lá số dạng chép/chuẩn hóa từ ví dụ đầu tài liệu này không khớp can tháng/giờ; không dùng chúng làm ca đối chiếu tương đồng nếu chưa khảo dị. Chỉ dùng nguyên lý văn bản có điều kiện còn xác nhận được. RA21 của Trân Bảo cũng phản đối mặc định lạnh đầu xuân phải dụng Hỏa trong ca theo tòng tài; nó không phủ định mọi Điều Hậu. Chọn hệ, kiểm điều kiện và so phản ví dụ trước khi viết hướng chính; không dùng số trường phái được nhắc như một bộ phiếu đồng thuận.

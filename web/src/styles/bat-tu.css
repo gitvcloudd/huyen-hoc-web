@@ -149,9 +149,10 @@ html[data-theme="am"] .bt-ban{border-color:var(--edge);box-shadow:0 1px 0 var(--
 
 /* ---------- khung luận ---------- */
 .bt-luan .rhead{flex-wrap:wrap}
-.bt-che{display:inline-flex;padding:3px;border-radius:10px;background:var(--c-seg-track);box-shadow:inset 0 0 0 1px var(--c-seg-edge)}
-.bt-che button{min-height:38px;padding:6px 14px;border:0;border-radius:8px;background:transparent;font-size:14px;color:var(--ink2)}
-.bt-che button[aria-pressed="true"]{background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:700;box-shadow:0 1px 3px var(--shadow-2)}
+.bt-che,.bt-nguon{display:inline-flex;padding:3px;border-radius:10px;background:var(--c-seg-track);box-shadow:inset 0 0 0 1px var(--c-seg-edge)}
+.bt-che button,.bt-nguon button{min-height:44px;padding:6px 14px;border:0;border-radius:8px;background:transparent;font-size:14px;color:var(--ink2)}
+.bt-che button[aria-pressed="true"],.bt-nguon button[aria-pressed="true"]{background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:700;box-shadow:0 1px 3px var(--shadow-2)}
+.bt-nen-ghi{max-width:760px;margin:0 0 14px;padding:10px 14px;border-left:3px solid var(--bt-nhan);border-radius:8px;background:var(--soft);font-size:14px;line-height:1.55;color:var(--ink2)}
 .bt-noi{container:luan/inline-size;margin-top:18px}
 .bt-vb{max-width:760px}
 .bt-vb p,.bt-vb li{font-family:var(--f-read);font-size:17px;line-height:1.85;color:var(--ink)}
@@ -264,9 +265,9 @@ html[data-theme="am"] .bt-ban{border-color:var(--edge);box-shadow:0 1px 0 var(--
 .bt-chon-q{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0}
 .bt-chon-q button{min-height:36px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:13px;color:var(--ink);cursor:pointer}
 /* trạng thái */
-.bt-dang,.bt-loi,.bt-chua{max-width:760px;margin-top:18px;padding:20px 22px;border:1px solid var(--rule);border-radius:16px;background:var(--paper)}
-.bt-dang h2,.bt-loi h2,.bt-chua h2{margin:0 0 8px;font-family:var(--f-disp);font-size:22px;font-weight:700}
-.bt-dang p,.bt-loi p,.bt-chua p{margin:0 0 10px;font-size:15.5px;line-height:1.6;color:var(--ink2)}
+.bt-dang,.bt-loi{max-width:760px;margin-top:18px;padding:20px 22px;border:1px solid var(--rule);border-radius:16px;background:var(--paper)}
+.bt-dang h2,.bt-loi h2{margin:0 0 8px;font-family:var(--f-disp);font-size:22px;font-weight:700}
+.bt-dang p,.bt-loi p{margin:0 0 10px;font-size:15.5px;line-height:1.6;color:var(--ink2)}
 .bt-dang-t{height:8px;border-radius:4px;background:var(--soft);overflow:hidden;box-shadow:inset 0 0 0 1px var(--rule)}
 .bt-dang-t i{display:block;height:100%;background:var(--bt-nhan)}
 .bt-dang-n{margin:6px 0 12px!important;font-family:var(--f-mono);font-size:13px!important}
@@ -297,8 +298,8 @@ html[data-theme="am"] .bt-ban{border-color:var(--edge);box-shadow:0 1px 0 var(--
   .bt-ban{padding-left:5px;padding-right:5px;border-radius:14px}
   .bt-tru{border-radius:10px}
   .bt-luan .rhead{gap:8px}
-  .bt-che{display:flex;width:100%}
-  .bt-che button{flex:1;min-height:44px}
+  .bt-che,.bt-nguon{display:flex;width:100%}
+  .bt-che button,.bt-nguon button{flex:1;min-height:44px}
   .bt-noi{margin-top:14px}
   .bt-vb p,.bt-vb li{font-size:16px;line-height:1.75}
   .bt-vb .sum{font-size:16.5px}

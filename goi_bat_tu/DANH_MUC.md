@@ -1,8 +1,14 @@
 # GÓI BÁT TỰ MANG SANG WEBSITE
 
-Chép ngày 24/11/2026 từ `BAT_TU_WORKSPACE\08_R11_CLAUDE\` (bản gốc vẫn ở đó; sửa skill và tri thức thì sửa ở bản gốc rồi chép lại sang đây). Đọc kèm `..\docs\BAN_GIAO.md`.
+Chép từ `BAT_TU_WORKSPACE\08_R11_CLAUDE\` (bản gốc vẫn ở đó; sửa skill và tri thức thì sửa ở bản gốc rồi chép lại sang đây). Đọc kèm `..\docs\BAN_GIAO.md`.
 
-## 1_skill_R12.3/ — skill luận bản hiện hành (từ 05/12/2026)
+## 1_skill_R12.4/ — skill luận bản hiện hành (từ 05/12/2026)
+
+| Tệp | Dùng làm gì |
+| --- | --- |
+| `LUAN_BAT_TU_R12.4_2026-12-05.zip` (SHA-256 bắt đầu `653292e1e9d96c92`) | gói hiện hành cho Antigravity và Claude (`R12.4`, hợp đồng `1.0`). Giải nén ra `luan-bat-tu-r12/`: `SKILL.md`, `HOP_DONG_PHIEU.md`, `scripts/` (`bazi_calc.py` `R11-calc 1.4`, `phieu_may.py` `R12-may 1.3`, `r12/`, `kiem_phieu.py` `2.2`, `kiem_bai.py` `2.2`, `xuat_docx.py`), `knowledge/`, `engine/`, `domains/`, `references/`, `rules/`, `calendar/`, `evidence/`. Dọn sạch toàn bộ ngôn ngữ, ngữ pháp và thuật ngữ tiếng Việt (150 thẻ, 120 dòng Điều Hậu, tài liệu và script), giữ nguyên 100% logic tính toán và tương thích ngược `R12.0`–`R12.3`. |
+
+## 1_skill_R12.3/ — bản tiền nhiệm (05/12/2026)
 
 | Tệp | Dùng làm gì |
 | --- | --- |

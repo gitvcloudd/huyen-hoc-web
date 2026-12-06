@@ -12,7 +12,7 @@ Trong cách luận này, **Thủy/Hỏa không phải nhiệt kế vật lý**, 
 
 1. **Xác nhận tháng tiết khí:** dùng tập 01; nếu chưa xác định thời điểm giao tiết, không cấp ô 120 như chắc chắn.
 2. **Tra đúng tổ hợp nhật can + chi tháng:** không kéo quy tắc Giáp/Ngọ sang Ất/Ngọ hoặc Giáp/Mùi. Can khác, tiết khác, ưu tiên có thể khác.
-3. **Đọc đúng ngữ cảnh nguồn:** lời nói “tiên”, “thứ”, “hỷ”, “kỵ” là gợi ý theo đoạn văn và trường hợp; không biến thành một bảng thứ tự bất biến ngoài các điều kiện văn bản.
+3. **Đọc đúng ngữ cảnh nguồn:** lời nói “tiên”, “thứ”, “hỉ”, “kỵ” là gợi ý theo đoạn văn và trường hợp; không biến thành một bảng thứ tự bất biến ngoài các điều kiện văn bản.
 4. **Đối chiếu toàn cục:** can mục tiêu có thấu không; có tàng trong chi không; đường sinh khắc có liên quan; trường hợp can nhiều quá/thái quá và có thế khác chi phối không.
 5. **Đặt mối quan hệ với dụng thần khác:** phép Nguyệt Lệnh có cách cục cần cứu ứng không; Điều Hậu có bổ sung hay làm phát sinh xung đột cần lựa chọn; ghi rõ trục luận chính/phụ.
 6. **Viết dự báo:** nếu điều kiện phù hợp và có vận, chỉ ra vận/năm kích hoạt hoặc tổn thương cơ chế; nếu không có vận, luận khí thế gốc và khuynh hướng ứng tượng, không tự đặt thời điểm.
@@ -56,14 +56,14 @@ Giữ hệ 120 tổ hợp, những dị bản, đối chiếu cổ thư và mệ
 
 - *Cùng Thông Bảo Giám*, Hán văn bản Wikisource, mục *Luận Giáp Mộc*, *Tam Xuân* và *Tam Hạ Giáp Mộc*: https://zh.wikisource.org/zh-hant/窮通寶鑑.
 - *Tử Bình Chân Thuyên Bình Chú.pdf*, PDF tr.100–110, ví dụ dụng thần liên hệ khí mùa; không đánh đồng chức năng Điều Hậu với mọi cách cục.
-- Tập 06 gốc, chương II–VI (120 mục tháng–nhật can), lưu riêng để khảo dị để khảo dị, cùng `REF-06-001` … `REF-06-030` trong sổ tham chiếu.
-## 8. Source-grade gate
+- Tập 06 gốc, chương II–VI (120 mục tháng–nhật can), lưu riêng để khảo dị, cùng `REF-06-001` … `REF-06-030` trong sổ tham chiếu.
+## 8. Cổng phân mức nguồn
 
-Mọi ô tra phải truyền `source_grade` sang claim card.
+Mọi ô tra phải truyền `source_grade` sang phiếu nhận định.
 
 - `SOURCE_PENDING`: chỉ là ứng viên kiểm khí thế/điều hậu, không được viết `Cùng Thông Bảo Giám nói...` như đã xác nhận.
-- `PARTIAL_TEXT_COMPARED`: chỉ những mệnh đề đã đối chiếu mới được dẫn như source-supported.
-- Scope của một ca theo tháng/can cụ thể không được chuyển sang tháng/can khác để quyết định dụng/hỉ.
+- `PARTIAL_TEXT_COMPARED`: chỉ những mệnh đề đã đối chiếu mới được dẫn như nhận định có nguồn hậu thuẫn.
+- Phạm vi của một ca theo tháng/can cụ thể không được chuyển sang tháng/can khác để quyết định dụng hay hỉ.
 
-Nếu muốn nâng source grade, phải có đối chiếu nguồn thật, không nâng bằng sự quen thuộc của model.
+Nếu muốn nâng mức nguồn, phải có đối chiếu nguồn thật, không nâng chỉ vì sự quen thuộc của mô hình.
 

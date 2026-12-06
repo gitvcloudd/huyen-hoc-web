@@ -129,9 +129,9 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 - [x] Viết yêu cầu (Antigravity tự làm, Claude chat soát): `docs/thiet_ke/YEU_CAU_VIEC_BO_LUAN.md` (bản TypeScript của khớp, chọn, viết; kiểm khớp với vector; đưa vào khung luận và tab căn cứ). *(Đã viết `YEU_CAU_VIEC_BO_LUAN.md`, bộ TS tại `web/src/lib/luan/tu-vi/` khớp **50/50 vector từng byte**, TB 17,9 ms/lá số, `0` lỗi thiếu căn cứ, nối vào `TrangTuVi.tsx` & `phan-tich.tsx`, đạt đủ kiểm `tsc`, `eslint`, `build`, 45/45 `kiem_tuong_tac_tu_vi`, 109/109 `kiem_hau_truong`, 0 lỗi `kiem_tro_nang`, 87/87 `kiem_tuong_phan`, `kiem_in` 28 trang Tử Vi)*
 
 ### WP8. Bát tự nền v1
-- [ ] Đặc trưng đọc từ `phieu.json`, `phieu_may.json` (`04` mục 5).
-- [ ] Lát mỏng: 120 đoạn nhật chủ × nguyệt lệnh, 5 bài mẫu cho người dùng đọc.
-- [ ] Sau khi duyệt: các phần còn lại ở bảng `04` mục 5.
+- [x] Đặc trưng đọc từ `phieu.json`, `phieu_may.json` (`04` mục 5). *(Đã mở rộng `luan/bat_tu/dac_trung/chuyen_doi.py` & `DINH_DANG.md` `50/50` và chuyển thuần TS tại `web/src/lib/luan/bat-tu/dac-trung.ts`, loại trừ `TY-01..04, TY-09`)*
+- [x] Lát mỏng: 120 đoạn nhật chủ × nguyệt lệnh, 5 bài mẫu cho người dùng đọc. *(Đã hoàn tất `nhat_chu_nguyet_lenh.yaml` `120/120` đoạn lõi và xuất 5 bài mẫu HTML tại `luan/bat_tu/kiem/mau_lat_mong/`)*
+- [x] Sau khi duyệt: các phần còn lại ở bảng `04` mục 5. *(Hoàn tất `06/12/2026`: 6 kho YAML mới `194` mục + bộ ghép Python `cham.py` `50/50` 10 cổng, soát độc lập 50 câu đạt `100%` trung thành & TB `4,44/5`, gói `luan/goi/bat_tu/v1/` + bộ chạy TS khớp `50/50` từng byte TB `6,86 ms`, nối vào `web/` và nghiệm thu đầy đủ → `BAO_CAO_WP8.md`)*
 
 ### WP9. Đường AI Bát tự (Việc 3)
 - [ ] Chờ D5. Đo thời gian thật của R12.2 tách bước qua Gemini trên 3 lá số giả.
@@ -151,7 +151,7 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 - [x] (đã làm ở Việc 2b) `src/lib/bat-tu/chay-py.ts`: gọi `api/bat_tu.py` theo đường dẫn tuyệt đối tính từ gốc `web/`, không theo thư mục đang chạy. Cho chọn lệnh Python qua biến môi trường (mặc định `python` trên Windows, `python3` nơi khác).
 - [x] (đã làm ở Việc 2b) Thêm lối "bỏ qua tới nội dung" ở `ThanhDau` và `ThanhKetQua`; thêm vùng `aria-live` đọc tên các chữ căn cứ khi bấm chip (bảng "Còn lại" ở phần rà trợ năng của `VIEC2_BAO_CAO.md`, mục 2 và 5).
 - [x] (đã làm ở Việc 2b) Sửa Phần 1 của `07`: so điểm ảnh Tử Vi là "15/18 ca dưới 0,5%, 3 ca lệch do làm tròn ở theme Tối", không phải "dưới 0,05%".
-- [ ] **Trạng thái "chưa có bài"** (`ChuaCo` trong `KhungLuan.tsx`): giữ tạm, vì hiện chưa có đường luận nào cho hồ sơ mới. Khi bài nền Bát tự (WP8) chạy được thì **bỏ hẳn trạng thái này**: hồ sơ nào cũng có bài nền ngay. API `GET /api/bat-tu/bai` khi đó không bao giờ trả `chua` cho hồ sơ lập từ trang nhập. Đây là quyết định của người dùng (không có ai "chưa có bài").
+- [x] **Trạng thái "chưa có bài"** (`ChuaCo` trong `KhungLuan.tsx`): giữ tạm, vì hiện chưa có đường luận nào cho hồ sơ mới. Khi bài nền Bát tự (WP8) chạy được thì **bỏ hẳn trạng thái này**: hồ sơ nào cũng có bài nền ngay. API `GET /api/bat-tu/bai` khi đó không bao giờ trả `chua` cho hồ sơ lập từ trang nhập. Đây là quyết định của người dùng (không có ai "chưa có bài"). *(Hoàn tất `06/12/2026` ở `WP8.3b`: đã xóa `ChuaCo` và nhánh `trang_thai === "chua"`, `/api/bat-tu/bai` trả `trang_thai: "nen"`, hồ sơ mới tự dựng bài nền 11 tab tại trình duyệt và hồ sơ có bài R12 có nút chuyển `"Bài sâu" / "Bài nền"`, `kiem_tuong_tac_bat_tu` `66/66` Chromium + WebKit → `BAO_CAO_WP8.md`)*
 - [x] (đã làm ở Việc 2b; D8 hoãn) Các mục "Cần người dùng quyết" của `VIEC2_BAO_CAO.md` làm theo câu trả lời ghi ở `00` (bảng quyết định, D8 đến D11).
 
 ---

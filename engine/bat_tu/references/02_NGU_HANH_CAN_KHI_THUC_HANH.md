@@ -31,7 +31,7 @@ Một điều phải tách bạch: **nhận ra có Mộc** khác với **biết 
 - **Khắc:** Mộc khắc Thổ; Thổ khắc Thủy; Thủy khắc Hỏa; Hỏa khắc Kim; Kim khắc Mộc.
 - **Tiết:** hành được sinh làm hao khí hành sinh theo ngữ cảnh sinh xuất.
 - **Hao:** hành bị nhật chủ khắc có thể thành Tài và tiêu hao lực nhật chủ khi điều kiện cho phép.
-- **Trợ:** đồng hành Tỷ/Kiếp hoặc Ấn sinh thân; chưa tự suy trợ là hỷ.
+- **Trợ:** đồng hành Tỷ/Kiếp hoặc Ấn sinh thân; chưa tự suy trợ là hỉ.
 
 ## 3. Bảng tàng can và cách sử dụng
 

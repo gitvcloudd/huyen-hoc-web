@@ -18,7 +18,7 @@ export type TrangThaiBai =
   | { trang_thai: "tai" }
   | { trang_thai: "xong"; phieu_luan: PhieuLuan; bai: BaiLuan; nguon?: string }
   | { trang_thai: "dang"; tien_do: TienDo; phieu_luan?: PhieuLuan; bai?: BaiLuan }
-  | { trang_thai: "chua" }
+  | { trang_thai: "nen" }
   | { trang_thai: "loi"; loi: string };
 export type TienDo = { xong: number; tong: number; chuong: { so: number; ten: string; trang_thai: "xong" | "dang" | "cho" }[]; cap_nhat?: string };
 export type Che = "doc" | "cancu";
@@ -157,7 +157,7 @@ function OCanCu({ k }: { k: KetLuan }) {
 }
 
 /* ---------- Tổng quan ---------- */
-function TongQuan({ bai }: { bai: BaiLuan }) {
+function TongQuan({ bai, nguon }: { bai: BaiLuan; nguon?: string }) {
   const { p, may, qh, pl, che, onChuong } = useNC();
   const tom = bai.mo.find((m) => /^Tóm tắt/i.test(m.ten));
   const doan = (tom?.khoi || []).filter((k): k is Extract<Khoi, { kieu: "doan" }> => k.kieu === "doan").map((k) => k.text);
@@ -184,6 +184,7 @@ function TongQuan({ bai }: { bai: BaiLuan }) {
         </p>
         <h2 className="ttl">{cau}</h2>
       </header>
+      {nguon === "nen" ? <p className="bt-nen-ghi">{L.ghiChuNen}</p> : null}
       <div className="bt-vb">{conLai.map((s, i) => <p key={i} className="sum"><Inl s={s} /></p>)}</div>
       {khac.map((m, i) => <div key={i} className="bt-vb"><Muc m={m} /></div>)}
 
@@ -232,7 +233,7 @@ function TongQuan({ bai }: { bai: BaiLuan }) {
   );
 }
 
-/** "Bộ máy lá số" (chỉ ở tab căn cứ). R12.3 đọc trực tiếp khối ## Bộ máy lá số (BM_NEN, BM_CAN, BM_CHI); R12.0 dựng dự phòng từ NỀN, NC và các dòng C. */
+/** "Cấu trúc lá số" (chỉ ở tab căn cứ). R12.4 đọc trực tiếp khối ## Cấu trúc lá số (tương thích ngược ## Bộ máy lá số, BM_NEN, BM_CAN, BM_CHI); R12.0 dựng dự phòng từ NỀN, NC và các dòng C. */
 function BoMay() {
   const { p, may, qh, pl } = useNC();
   const nc = pl?.nc || {}, nen = pl?.nen || {}, bm = pl?.boMay;
@@ -251,7 +252,7 @@ function BoMay() {
         <Vung as="article" className="bt-the" o={hop(nenChips)}>
           <h4>{L.nen}</h4>
           {bm?.nen?.loi ? <p>{bm.nen.loi}</p> : null}
-          {dong([[L.nenDong.nhatChu, nc["nhật chủ"]], [L.nenDong.than, nc["thân"]], [L.nenDong.dongKhi, nc["dòng khí"]], [L.nenDong.dauRa, nc["đầu ra"]], [L.nenDong.vuong, nc["vướng"]], [L.nenDong.dieuHau, nc["điều hậu"]], [L.nenDong.cach, cachHien ? L.layTheo(cachHien, nen["lấy theo"] || "?") : undefined], [L.nenDong.soMay, soMayHien]])}
+          {dong([[L.nenDong.nhatChu, nc["nhật chủ"]], [L.nenDong.than, nc["thân"]], [L.nenDong.dongKhi, nc["hướng sinh hóa"] || nc["dòng khí"]], [L.nenDong.dauRa, nc["biểu hiện"] || nc["đầu ra"]], [L.nenDong.vuong, nc["điểm vướng"] || nc["vướng"]], [L.nenDong.dieuHau, nc["điều hậu"]], [L.nenDong.cach, cachHien ? L.layTheo(cachHien, nen["lấy theo"] || "?") : undefined], [L.nenDong.soMay, soMayHien]])}
           <Chips nho ds={nenChips} />
         </Vung>
         {(["can", "chi"] as const).map((t) => {
@@ -464,26 +465,18 @@ export function LoiLuan({ loi, onThuLai }: { loi: string; onThuLai: () => void }
     </section>
   );
 }
-export function ChuaCo() {
-  return (
-    <section className="bt-chua">
-      <h2>{L.chua.tieuDe}</h2>
-      <p>{L.chua.moTa}</p>
-    </section>
-  );
-}
 
 /* ---------- khung ---------- */
-export type KhungProps = NC & { chuong: string; bai: BaiLuan; van: ChonVan; chon: Chon | null; onBoChon: () => void };
+export type KhungProps = NC & { chuong: string; bai: BaiLuan; van: ChonVan; chon: Chon | null; nguon?: string; onBoChon: () => void };
 export default function KhungLuan(props: KhungProps) {
-  const { chuong, bai, van, chon, onBoChon } = props;
+  const { chuong, bai, van, chon, nguon, onBoChon } = props;
   const c = CHUONG_TAB.find((x) => x[0] === chuong);
   const cb = c && c[2] && c[2] <= 9 ? bai.chuong.find((x) => x.so === c[2]) : null;
   return (
     <Ctx.Provider value={props}>
       <div className="bt-noi" data-mode={props.che}>
         {chon ? <TheChon chon={chon} onDong={onBoChon} /> : null}
-        {chuong === "tong" ? <TongQuan bai={bai} /> : chuong === "van" ? <VanTrinh bai={bai} van={van} /> : cb ? <Chuong c={cb} /> : <p className="bt-kd">{L.chuaCoChuong}</p>}
+        {chuong === "tong" ? <TongQuan bai={bai} nguon={nguon} /> : chuong === "van" ? <VanTrinh bai={bai} van={van} /> : cb ? <Chuong c={cb} /> : <p className="bt-kd">{L.chuaCoChuong}</p>}
       </div>
     </Ctx.Provider>
   );

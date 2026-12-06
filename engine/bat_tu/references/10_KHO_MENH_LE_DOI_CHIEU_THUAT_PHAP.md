@@ -1,6 +1,6 @@
 # TẬP 10 · KHO MỆNH LỆ VÀ PHÉP KIỂM TRA LUẬN MỆNH
 
-**Bản thực hành phiên 7/8.** Thay vai trò của tập 10 bản thảo gốc từ “benchmark sự kiện lịch sử trúng 100%” thành **hệ thống bài tập kiểm tra thuật pháp và lập luận Bát Tự**. Bản gốc bảo lưu ở kho kiểm toán dự án. Không lấy số năm sự kiện, học vị tác giả, lời thuật “đoán trúng” hay nhãn `VERIFIED_MATCH` của bản thảo gốc làm tiêu chuẩn phán quyết thuật pháp.
+**Bản thực hành phiên 7/8.** Thay vai trò của tập 10 bản thảo gốc từ chuẩn đối chiếu sự kiện lịch sử trúng 100% thành **hệ thống bài tập kiểm tra thuật pháp và lập luận Bát Tự**. Bản gốc bảo lưu ở kho kiểm toán dự án. Không lấy số năm sự kiện, học vị tác giả, lời thuật “đoán trúng” hay nhãn `VERIFIED_MATCH` của bản thảo gốc làm tiêu chuẩn phán quyết thuật pháp.
 
 ## 1. Bốn nhóm hồ sơ cần giữ tách biệt
 
@@ -48,7 +48,7 @@ Phép đối chiếu chỉ nhằm phát hiện lệch khỏi trường phái ho�
 
 ## 4. Vận hành bộ đề có kỷ luật
 
-- Đề bài chứa **natal + dữ kiện vận thật sự có trong nguồn + câu hỏi**, KHÔNG chứa nhãn “Khúc Trực”, “tối nhược”, “đại phú”, “đã trúng”.
+- Đề bài chứa **dữ kiện bốn trụ gốc + dữ kiện vận thật sự có trong nguồn + câu hỏi**, KHÔNG chứa nhãn “Khúc Trực”, “tối nhược”, “đại phú”, “đã trúng”.
 - Khóa bản luận thử trước khi mở lời bình; ghi dấu thời điểm và mã phiên bản khung.
 - So theo từng mắt xích F → R → C → CL. Lý do khác biệt phải có văn bản đối chiếu, không suy diễn mình đã “dự đoán đúng”.
 - Ca nguồn có trụ giờ bất nhất `MB04` giữ nguyên nguồn, nhưng không đưa vào bài thi luận sự khi chưa khảo dị.

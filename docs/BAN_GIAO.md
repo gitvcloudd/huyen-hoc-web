@@ -19,15 +19,14 @@ Website v1 (`docs/chuyen_giao/01_TAM_NHIN_V1_VA_LO_TRINH.md`): nhập ngày gi�
 
 ## 3. Hiện trạng theo mảng (04/12/2026)
 
-### 3.1 Website (`web/`): đã có bài nền Tử Vi thật, chạy ở máy nhà
+### 3.1 Website (`web/`): đã có bài nền thật cho cả Tử Vi lẫn Bát Tự, chạy ở máy nhà
 
-- **Đã có:** ứng dụng Next.js 16 với khung chung nhiều môn; trang chủ, trang nhập, "Lá số đã lập" (lưu tối đa 500, xóa, hoàn tác, xuất/nhập tệp); trang Tử Vi (khung lá số PA4 từ `@nhatnguyet/ziwei` + **bài luận nền 13 chương Nam phái WP7** chạy tại chỗ bằng TypeScript trong `< 20 ms`/lá số, kèm mục "Căn cứ sách" tải lười nguyên văn sách cổ); trang Bát Tự (bàn tứ trụ từ bộ tính Python R12.2 kiểm SHA-256, đường nối hợp xung, ngũ hành, thước vận ba tầng, khung luận hai chế độ); ba theme Sáng, Ấm, Tối; in A4 / lưu PDF (Tử Vi 28 trang, Bát Tự 15 trang); ảnh PNG.
+- **Đã có:** ứng dụng Next.js 16 với khung chung nhiều môn; trang chủ, trang nhập, "Lá số đã lập" (lưu tối đa 500, xóa, hoàn tác, xuất/nhập tệp); trang Tử Vi (khung lá số PA4 từ `@nhatnguyet/ziwei` + **bài luận nền 13 chương Nam phái WP7** chạy tại chỗ bằng TypeScript trong `< 20 ms`/lá số, kèm mục "Căn cứ sách" tải lười nguyên văn sách cổ); trang Bát Tự (bàn tứ trụ từ bộ tính Python R12.4 kiểm SHA-256, đường nối hợp xung, ngũ hành, thước vận ba tầng, **bài luận nền 10 chương WP8** chạy tại chỗ trong `< 25 ms`/lá số + nút chuyển **Bài sâu / Bài nền** cho các ca R12, bỏ hẳn trạng thái "chưa có bài"); ba theme Sáng, Ấm, Tối; in A4 / lưu PDF (Tử Vi 29 trang, Bát Tự sâu 26 trang, Bát Tự nền 17 trang); ảnh PNG.
 - **Hậu trường:** thông tin sinh nằm ở phần `#` của đường dẫn (không lên máy chủ); năm xem theo ngày hiện tại; múi giờ lịch sử Việt Nam 1947–1975 và sinh ở nước ngoài; đầu HTTP bảo vệ, `robots.txt` chặn; trang 404 và trang lỗi tiếng Việt; lớp mã vào trang (`MA_VAO_TRANG`); dòng phiên bản ở chân trang, bản in, ảnh.
-- **Kiểm:** đủ bộ kiểm tự động Playwright (tương tác Tử Vi 45/45, Bát Tự 55/55, hậu trường 109/109, trợ năng 0 lỗi, tương phản 3 theme, in PDF, so điểm ảnh) cộng kiểm khớp bộ tính Bát Tự và `kiem_khop_luan.mjs` (50/50 vector Tử Vi). GitHub Actions (`.github/workflows/kiem-web.yml`) tự chạy khi đẩy.
+- **Kiểm:** đủ bộ kiểm tự động Playwright (tương tác Tử Vi 45/45, Bát Tự 66/66, hậu trường 110/110, trợ năng 0 lỗi, tương phản 3 theme, in PDF, so điểm ảnh) cộng kiểm khớp bộ tính Bát Tự, `tu-vi/kiem_khop_luan.mjs` (50/50 vector Tử Vi) và `bat-tu/kiem_khop_luan.mjs` (50/50 vector Bát Tự). GitHub Actions (`.github/workflows/kiem-web.yml`) tự chạy khi đẩy.
 - **Cần làm tiếp trên `web/`:**
-  1. Gói nâng cấp giao diện 4 phần + dọn chữ `web/src/chu/vi.ts` (thanh tab 2 hàng Hướng 2 không viền xám, cân lại lá số Tử Vi ~38/62, gọn Bát Tự và form `/lap-la-so`).
-  2. Nối bài luận nền Bát Tự (`WP8`) và bỏ hẳn trạng thái "chưa có bài" cho hồ sơ mới.
-  3. Hỏi AI, Xem hợp, Thư viện, Phương pháp và triển khai xem trước Vercel (`D8`) khi người dùng chọn.
+  1. Triển khai xem trước Vercel (`D8`) khi người dùng chọn.
+  2. Hỏi AI (`WP9`), Xem hợp, Thư viện và Phương pháp (`D5` / `D6`).
 
 ### 3.2 Tri thức và bộ luận nền Tử Vi (`tuvi-kb` và `luan/`): hoàn tất trọn luồng v1
 
@@ -40,7 +39,7 @@ Website v1 (`docs/chuyen_giao/01_TAM_NHIN_V1_VA_LO_TRINH.md`): nhập ngày gi�
 
 - Bản gốc skill và tri thức ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE`. Kho này chỉ giữ bản chép: `goi_bat_tu/` (`goi_bat_tu/DANH_MUC.md`) và `engine/bat_tu/` (`NGUON.md` ghi phiên bản và SHA-256). **Không sửa hai thư mục này trực tiếp từ đây.**
 - Máy tính được tứ trụ, đại vận, lưu niên, lưu nguyệt, lực ngũ hành, thập thần, quan hệ, lục thân. Phần luận (chốt cách, dụng, hỉ, kỵ; khớp thẻ; viết bài) còn cần AI (~13–14 phút/ca).
-- Việc kế tiếp cho Bát Tự: `WP12` (làm R12.3 tại `BAT_TU_WORKSPACE` theo `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, gồm C1 và A11 thay ngày sinh 3 ca người thật trong ca tự kiểm bằng ca giả), rồi `WP8` (120 đoạn Nhật chủ × Nguyệt lệnh + các phần máy tính chắc trong `04` mục 5).
+- Bát Tự nền v1 đã hoàn tất trọn vẹn (`WP12` / `R12.3` → `R12.4` dọn sạch tiếng Việt → `WP8` gồm `120` đoạn Nhật chủ × Nguyệt lệnh + `194` mục bổ trợ trong `6` kho YAML + bộ ghép Python/TypeScript khớp `50/50` vector từng byte + bỏ hẳn trạng thái "chưa có bài"); báo cáo tại `docs/chuyen_giao/BAO_CAO_WP8.md`.
 - Các quy tắc nội dung viết trong skill R12 **chỉ là giới hạn của skill**, không tự động áp cho Tử Vi hay bài nền website.
 
 ## 4. Ai cầm gì
@@ -103,7 +102,7 @@ Bảng đầy đủ kèm đề xuất ở `00`:
 | Thứ tự | Việc | Tài liệu đọc |
 |---|---|---|
 | **1** *(Xong 04/12)* | **Nâng cấp giao diện 4 phần + dọn chữ `web/` (Hướng 2):** thanh tab 2 hàng không viền xám, cân lại lá số Tử Vi ~38/62, tinh gọn Bát Tự & `/lap-la-so` & Trang chủ, `/phuong-phap` đủ chữ, rà `web/src/chu/vi.ts` → [VIEC1_GIAO_DIEN_BAO_CAO.md](thiet_ke/VIEC1_GIAO_DIEN_BAO_CAO.md) | `03`, `05`, `07` |
-| **2** | **Hoàn tất Bát Tự nền v1 (`WP12` → `WP8`):** phát hành R12.3 ở `BAT_TU_WORKSPACE` (nhóm A + C1 + A11), đưa sang `engine/bat_tu/`, rồi viết 120 đoạn lõi Nhật chủ × Nguyệt lệnh & bỏ trạng thái `chua` trên `web/` | `docs/de_xuat/DE_XUAT_CHO_DU_AN_BAT_TU_2026-11-27.md`, `04` mục 5, `06` WP12 & WP8 |
+| **2** *(Xong 06/12)* | **Hoàn tất Bát Tự nền v1 (`WP12` → `R12.4` → `WP8` & `WP11`):** nối bài nền 10 chương lên `web/` và bỏ hẳn `ChuaCo` (`docs/chuyen_giao/BAO_CAO_WP8.md`) | `docs/chuyen_giao/BAO_CAO_WP8.md`, `04` mục 5–9, `06` WP8 |
 | **3** | **Hoàn thiện phát hành v1:** *(Mục 9.2 rà gọt câu chữ Tử Vi đã xong 04/12)*; quyết `D5` để mở đường AI (`WP9`); triển khai Vercel kèm `MA_VAO_TRANG` (`07` Phần 10) | `05`, `06` WP9, `07` Phần 10 |
 
 ### 9.1 Chi tiết Việc 1: Nâng cấp Giao diện 4 phần & Dọn chữ trên `web/` (người dùng đã duyệt Hướng 2)

@@ -11,7 +11,7 @@ const KHO = path.join(HERE, "..", "..", "..");
 const MAU = path.join(KHO, "web", "src", "du-lieu", "bat-tu-mau");
 const GOI = path.join(KHO, "goi_bat_tu", "3_ca_mau_R12.0");
 
-// 1. Kiểm bài mẫu R12.3 (lá số giả 12/08/1994 07:20 nữ): không được thiếu trường nào của R12.3
+// 1. Kiểm bài mẫu R12.4 (lá số giả 12/08/1994 07:20 nữ): không được thiếu trường nào của R12.4
 let truot = 0;
 {
   const bl = doiBaiLuan(fs.readFileSync(path.join(MAU, "bai_luan.md"), "utf8"));
@@ -19,14 +19,14 @@ let truot = 0;
   const k = pl.chuong.flatMap((c) => c.k);
   const loi = [];
   if (!pl.dinhGiong) loi.push("thiếu DG (câu định giọng)");
-  if (!pl.boMay?.nen || !pl.boMay?.can || !pl.boMay?.chi) loi.push("thiếu khối Bộ máy lá số (BM_NEN/BM_CAN/BM_CHI)");
+  if (!pl.boMay?.nen || !pl.boMay?.can || !pl.boMay?.chi) loi.push("thiếu khối Cấu trúc lá số (BM_NEN/BM_CAN/BM_CHI)");
   if (k.some((x) => !x.ly)) loi.push("có K thiếu trường lý giải lý:");
   const coMaK = bl.chuong.some((c) => c.khoi.some((x) => x.kieu === "doan" && x.maK?.length) || c.muc.some((m) => m.khoi.some((x) => x.kieu === "doan" && x.maK?.length)));
   if (!coMaK) loi.push("bài chưa gắn <!-- K... -->");
   if (pl.thieu.length) loi.push(`còn thieu: ${pl.thieu.join("; ")}`);
   if (bl.chuong.length !== 10) loi.push(`bài có ${bl.chuong.length} chương`);
   if (loi.length) truot++;
-  console.log(`${loi.length ? "✗" : " "} mẫu R12.3 (giả 12/08/1994): ${pl.coChe.length} cơ chế, ${pl.chanDung.length} chân dung, ${k.length} kết luận, ${pl.nam.length} năm, ${pl.thieu.length} trường thiếu${loi.length ? " → " + loi.join("; ") : ""}`);
+  console.log(`${loi.length ? "✗" : " "} mẫu R12.4 (giả 12/08/1994): ${pl.coChe.length} cơ chế, ${pl.chanDung.length} chân dung, ${k.length} kết luận, ${pl.nam.length} năm, ${pl.thieu.length} trường thiếu${loi.length ? " → " + loi.join("; ") : ""}`);
 }
 
 // 2. Kiểm tương thích ngược với 3 ca R12.0 (nếu thư mục cục bộ tồn tại)
@@ -59,6 +59,6 @@ for (const [ca, [nc, np, nk]] of Object.entries(MONG)) {
   if (loi.length) truot++;
   console.log(`${loi.length ? "✗" : " "} ${ca}: ${pl.coChe.length} cơ chế, ${pl.chanDung.length} chân dung, ${k.length} kết luận, ${kd} dòng không đủ căn cứ, ${pl.nam.length} năm (${pl.nam.reduce((a, n) => a + n.cuaSo.length, 0)} cửa sổ tháng); bài ${bl.chuong.length} chương, ${soDoan} khối, bảng đại vận ${bangDv ? bangDv.hang.length + " hàng" : "không"}${loi.length ? " → " + loi.join("; ") : ""}`);
 }
-console.log("\nTrường giao diện R12.3 cần mà ca cũ R12.0 chưa có:\n- " + ([...thieu].join("\n- ") || "(không)"));
-console.log(truot ? `\n${truot} ca trượt` : "\nmẫu R12.3 + các ca R12.0 đổi đúng");
+console.log("\nTrường giao diện R12.4 cần mà ca cũ R12.0 chưa có:\n- " + ([...thieu].join("\n- ") || "(không)"));
+console.log(truot ? `\n${truot} ca trượt` : "\nmẫu R12.4 + các ca R12.0 đổi đúng");
 process.exit(truot ? 1 : 0);

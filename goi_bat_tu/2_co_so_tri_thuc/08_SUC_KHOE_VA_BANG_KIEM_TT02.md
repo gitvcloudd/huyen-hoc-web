@@ -6,47 +6,47 @@ Ngày 24/11/2026. Nguồn: Trích Thiên Tủy chương 24 Trọc Khí (tr.94), 
 
 Kiểm độc lập ở tài liệu 04 cho thấy "trọc" không đo được bằng một tỷ lệ. Nhâm Thiết Tiều chương Trọc Khí tự liệt kê các kiểu trọc, mỗi kiểu một nguyên nhân. Bảng kiểm dưới đây gộp các kiểu đó với hai kiểu đã gặp trong kiểm độc lập (ca 403 thuần âm, ca 275 hàn thấp cực).
 
-| Mục | Kiểu trọc | Đặc trưng máy hỗ trợ | Nguồn |
-| --- | --- | --- | --- |
-| T1 | Chính thần thất thế, tà khí cầm quyền: dụng thần yếu, kỵ thần nắm lệnh hoặc kề nhật chủ | lực dụng thần so với kỵ thần (F01, F02); vị trí kỵ thần so với trụ ngày | Trọc Khí, Nhâm chú |
-| T2 | Đề cương bị tổn, dụng thần ở xa (cách trọc) | nguyệt chi bị xung, hình, hợp mất; khoảng cách trụ của dụng thần | Trọc Khí, Nhâm chú |
-| T3 | Chữ xen vào phá đường dụng: Quan suy hỉ Ấn mà Tài khắc Ấn; Quan suy hỉ Tài mà Tỷ Kiếp tranh Tài; Tài vượng hỉ Kiếp mà Quan chế Kiếp; thân cường Sát nhẹ mà Thực Thương chế Sát | đường tiết F04 có bị chữ kỵ chặn ở giữa không | Trọc Khí, Nhâm chú (bốn câu) |
-| T4 | Sát không được chế cũng không được hóa | F16–F18: có Thực Thương chế hoặc Ấn hóa không | tài liệu 04, ca 270 |
-| T5 | Thuần một khí âm hoặc dương, không có hành đối trọng | đếm âm dương 8 chữ | tài liệu 04, ca 403 |
-| T6 | Hàn thấp hoặc táo nhiệt cực, không có hành điều hậu | F12 chỉ số hàn nhiệt, thấp táo | tài liệu 04, ca 275 |
+| Mục | Kiểu trọc | Đặc trưng máy hỗ trợ | Lời đời thường | Nguồn |
+| --- | --- | --- | --- | --- |
+| T1 | Chính thần thất thế, tà khí cầm quyền: dụng thần yếu, kỵ thần nắm lệnh hoặc kề nhật chủ | lực dụng thần so với kỵ thần (F03); vị trí kỵ thần so với trụ ngày | Cuộc sống dễ có nhiều trở ngại từ hoàn cảnh xung quanh, khiến bạn tốn nhiều công sức tự xoay xở hơn bình thường. | Trọc Khí, Nhâm chú |
+| T2 | Đề cương bị tổn, dụng thần ở xa (cách trọc) | nguyệt chi bị xung, hình, hợp mất; khoảng cách trụ của dụng thần | Nền tảng ban đầu thiếu ổn định và bạn ít nhận được sự hỗ trợ trực tiếp từ gia đình hay môi trường lớn lên. | Trọc Khí, Nhâm chú |
+| T3 | Chữ xen vào phá đường dụng: Quan suy hỉ Ấn mà Tài khắc Ấn; Quan suy hỉ Tài mà Tỷ Kiếp tranh Tài; Tài vượng hỉ Kiếp mà Quan chế Kiếp; thân cường Sát nhẹ mà Thực Thương chế Sát | đường tiết F06 có bị chữ kỵ chặn ở giữa không | Khi cơ hội thuận lợi vừa mở ra, bạn dễ gặp việc chen ngang hoặc cạnh tranh làm giảm bớt thành quả đáng có. | Trọc Khí, Nhâm chú (bốn câu) |
+| T4 | Sát không được chế cũng không được hóa | F16–F18: có Thực Thương chế hoặc Ấn hóa không | Bạn dễ chịu áp lực lớn từ công việc hoặc kỷ luật bên ngoài mà chưa tìm được cách giải tỏa khéo léo. | tài liệu 04, ca 270 |
+| T5 | Thuần một khí âm hoặc dương, không có hành đối trọng | đếm âm dương 8 chữ | Tính cách và cách nhìn nhận của bạn có xu hướng thiên hẳn về một cực, dễ cứng rắn hoặc khép kín quá mức nếu thiếu cân bằng. | tài liệu 04, ca 403 |
+| T6 | Hàn thấp hoặc táo nhiệt cực, không có hành điều hậu | F12 chỉ số hàn nhiệt, thấp táo | Tâm tính và nhịp sinh hoạt của bạn dễ nghiêng về trạng thái quá nóng vội hoặc quá dè dặt, cần tự điều tiết cho hài hòa. | tài liệu 04, ca 275 |
 
 **Thanh khô** là trạng thái khác, không phải trọc: nhật chủ vô căn, hoặc dụng thần vô khí dù cục nhìn sạch. Nhâm Thiết Tiều nói thà trong thanh có trọc còn hơn thanh mà khô. Thêm mục:
 
-| K1 | Dụng thần vô căn, không được sinh | lực dụng thần ≤ ngưỡng thấp, không có chữ sinh kề | Trọc Khí, Nhâm chú |
+| K1 | Dụng thần vô căn, không được sinh | lực dụng thần ≤ ngưỡng thấp, không có chữ sinh kề | Mọi việc bề ngoài có vẻ gọn gàng nhưng sức bền giữ thành quả lâu dài chưa thật vững, bạn cần xây dựng nền tảng từng bước chắc chắn. | Trọc Khí, Nhâm chú |
 
-**Cách dùng:** mô hình ghi mục nào trúng. Một mục: nói "có một điểm nghẽn", không nói cả cục trọc. Từ hai mục trở lên: TT-02 có hiệu lực, lời đời thường là "đời có nhiều đợt lên xuống, phải tự gỡ từng nút". Câu then chốt cần mang sang phần thời gian: trọc thì vận khử được chữ trọc là giai đoạn gỡ được (Nhâm: "gặp vận khử trọc khí cũng có cơ khởi phát"), nên mỗi mục trúng phải ghi chữ trọc là chữ nào để bảng vận (van_tra.py) đánh dấu vận nào khử được nó.
+**Cách dùng:** mô hình ghi mục nào trúng. Một mục: nói "có một điểm cần tháo gỡ", không nói cả cục trọc. Từ hai mục trở lên: TT-02 có hiệu lực, lời đời thường là "cuộc sống có nhiều giai đoạn lên xuống đòi hỏi bạn kiên trì tháo gỡ từng bước". Câu then chốt cần mang sang phần thời gian: vận khử được chữ gây trở ngại là giai đoạn thuận lợi hơn (Nhâm: "gặp vận khử trọc khí cũng có cơ khởi phát"), nên mỗi mục trúng phải ghi chữ gây trở ngại là chữ nào để bảng vận (`van_tra.py`) đánh dấu vận tương ứng.
 
 ## 2. Thẻ sức khỏe
 
-Ranh giới (giữ nguyên `engine/04` và quy tắc dự án): không chẩn đoán, không nêu bệnh cụ thể, không nói tuổi thọ. Chỉ nói **vùng cơ thể và nếp sinh hoạt nên chăm sóc**, theo nhóm hệ cơ quan, kèm lời khuyên khám định kỳ khi cần. Bảng ngũ hành ↔ tạng phủ dùng như ngôn ngữ của sách, khi viết ra đời thường thì dùng tên hệ cơ quan rộng.
+Ranh giới (giữ nguyên `engine/04` và quy tắc dự án): không chẩn đoán, không nêu bệnh cụ thể, không nói tuổi thọ. Chỉ nói **vùng cơ thể và nếp sinh hoạt nên chăm sóc**, theo nhóm hệ cơ quan, tránh lặp cụm chữ máy móc. Bảng ngũ hành ↔ tạng phủ dùng như ngôn ngữ của sách, khi viết ra đời thường thì tách rõ nhóm cơ quan và thói quen sinh hoạt.
 
-| Hành | Tạng/phủ theo sách | Lời đời thường được phép |
+| Hành | Tạng/phủ theo sách | Nhóm hệ cơ quan và nếp sinh hoạt tương ứng |
 | --- | --- | --- |
-| Mộc | gan, mật, gân | gan mật, gân cơ, sự căng thẳng thần kinh |
-| Hỏa | tim, ruột non | tim mạch, giấc ngủ, nóng trong |
-| Thổ | tỳ, vị | tiêu hóa, ăn uống thất thường |
-| Kim | phổi, ruột già | hô hấp, da, đường ruột |
-| Thủy | thận, bàng quang | thận tiết niệu, nội tiết, sức bền |
+| Mộc | gan, mật, gân | hệ gan mật, gân cơ; lưu ý khi căng thẳng thần kinh |
+| Hỏa | tim, ruột non | hệ tim mạch, tuần hoàn; lưu ý giấc ngủ và trạng thái dễ nóng nảy |
+| Thổ | tỳ, vị | hệ tiêu hóa, dạ dày; lưu ý giờ giấc ăn uống điều độ |
+| Kim | phổi, ruột già | hệ hô hấp, da và đường ruột |
+| Thủy | thận, bàng quang | hệ thận tiết niệu, nội tiết và sức bền thể lực |
 
 | Mã | Mẫu cấu trúc | Lời đời thường | Nguồn |
 | --- | --- | --- | --- |
-| SK-01 | Ngũ hành hòa: vượng thần có đường tiết, nhược thần có căn được phù, chỉ cần một thần có lực chế hóa đúng | nền sức khỏe tốt, ít khi gục vì bệnh | Bệnh Tật, nguyên chú và Nhâm chú |
-| SK-02 | Khí huyết loạn: hai hành tương chiến trên dưới (can khắc chi trong cùng trụ, trụ kề khắc nhau), hỉ nghịch gặp thuận | sức khỏe hay chập chờn, dễ mệt theo đợt | Bệnh Tật, "Huyết khí loạn" |
-| SK-03 | Hành thái quá khắc ngược (hỏa vượng thủy khô, thủy vượng thổ trôi, thổ vượng mộc gãy, kim vượng hỏa hư, mộc vượng kim mẻ) | vùng của hành bị khắc ngược là vùng yếu, cần chăm sóc | Bệnh Tật, Nhâm chú |
-| SK-04 | Kỵ thần tàng ở địa chi, không bị chế, hóa, xung, tán, khắc hành của một tạng (kỵ Mộc nhập Thổ, kỵ Hỏa nhập Kim, kỵ Thổ nhập Thủy, kỵ Kim nhập Mộc, kỵ Thủy nhập Hỏa) | vùng của hành bị kỵ thần khắc là điểm yếu kéo dài; nên khám định kỳ vùng đó | Bệnh Tật, "Kỵ thần nhập ngũ tạng" |
-| SK-05 | Khách thần (kỵ nhẹ) lộ ở thiên can, không có gốc | mệt vặt, đến rồi đi, ít để lại hậu quả | Bệnh Tật, "Khách thần du lục kinh" |
-| SK-06 | Thấp thổ quá nặng hoặc táo thổ quá nặng (F05) | nhạy với thời tiết ẩm hoặc khô nóng, tiêu hóa là chỗ đầu tiên phản ứng | Bệnh Tật ví dụ Đinh sinh cuối hạ, táo thổ; tài liệu 03 F05 |
+| SK-01 | Ngũ hành hòa: vượng thần có đường tiết, nhược thần có căn được phù, chỉ cần một thần có lực chế hóa đúng | Nền tảng thể trạng của bạn nhìn chung ổn định và ít khi suy sụp kéo dài vì bệnh vặt. | Bệnh Tật, nguyên chú và Nhâm chú |
+| SK-02 | Khí huyết loạn: hai hành tương chiến trên dưới (can khắc chi trong cùng trụ, trụ kề khắc nhau), hỉ nghịch gặp thuận | Thể trạng của bạn đôi lúc hơi thất thường, dễ cảm thấy mệt mỏi theo từng đợt làm việc căng. | Bệnh Tật, "Huyết khí loạn" |
+| SK-03 | Hành thái quá khắc ngược (hỏa vượng thủy khô, thủy vượng thổ trôi, thổ vượng mộc gãy, kim vượng hỏa hư, mộc vượng kim mẻ) | Nhóm cơ quan nhạy cảm nhất là vùng bạn cần chủ động chăm sóc và giữ nếp nghỉ ngơi đều đặn. | Bệnh Tật, Nhâm chú |
+| SK-04 | Kỵ thần tàng ở địa chi, không bị chế, hóa, xung, tán, khắc hành của một tạng (kỵ Mộc nhập Thổ, kỵ Hỏa nhập Kim, kỵ Thổ nhập Thủy, kỵ Kim nhập Mộc, kỵ Thủy nhập Hỏa) | Nhóm cơ quan chịu áp lực kéo dài là điểm cần theo dõi thường xuyên và giữ nếp sinh hoạt lành mạnh. | Bệnh Tật, "Kỵ thần nhập ngũ tạng" |
+| SK-05 | Khách thần (kỵ nhẹ) lộ ở thiên can, không có gốc | Bạn thỉnh thoảng hay bị mệt vặt thoáng qua rồi tự hồi phục, ít khi kéo dài hay để lại hậu quả nặng. | Bệnh Tật, "Khách thần du lục kinh" |
+| SK-06 | Thấp thổ quá nặng hoặc táo thổ quá nặng (F05) | Cơ thể bạn khá nhạy với thay đổi thời tiết ẩm hoặc khô nóng, trong đó hệ tiêu hóa thường phản ứng sớm nhất. | Bệnh Tật ví dụ Đinh sinh cuối hạ, táo thổ; tài liệu 03 F05 |
 
-**Nối với thời gian:** sách chỉ rõ bệnh phát khi vận làm mạnh thêm chính hành đang khắc ngược (ví dụ "vận Tuất hội hỏa cục" làm Thủy khô thêm). Vì vậy thẻ SK chỉ nói ở nguyên cục; sang Đại Vận và Lưu Niên, máy đánh dấu năm làm mạnh kỵ thần của thẻ SK-03, SK-04 và lời viết là "năm nên giữ nếp nghỉ ngơi, khám định kỳ vùng X", không hơn.
+**Nối với thời gian:** sách chỉ rõ vấn đề sức khỏe dễ lộ rõ khi vận làm mạnh thêm chính hành đang khắc ngược (ví dụ "vận Tuất hội hỏa cục" làm Thủy khô thêm). Vì vậy thẻ SK chỉ nói ở nguyên cục; sang Đại Vận và Lưu Niên, máy đánh dấu năm làm mạnh kỵ thần của thẻ SK-03, SK-04 và lời viết là "trong năm này bạn nên giữ nếp nghỉ ngơi điều độ, chú ý chăm sóc vùng X", không hơn.
 
 ## 3. Vị trí trong phiếu R12
 
-Dòng TÍNH dùng bảng kiểm T1–T6, K1. Dòng SỨC KHỎE dùng SK-01 đến SK-06, luôn kèm chữ gây ra (hành nào, ở trụ nào) để biên tập kiểm được. Hai dòng chia chung một số đặc trưng (F05, F12, F16–F18), nên đây là chỗ xâu chuỗi: một cục táo nhiệt cực (T6) vừa là nguồn tính nóng vội (TT), vừa là vùng tim mạch, giấc ngủ cần giữ (SK-03), vừa làm vận Thủy thành vận gỡ (bảng vận). Một chữ, ba miền, một câu giải thích chung.
+Dòng TÍNH dùng bảng kiểm T1–T6, K1. Dòng SỨC KHỎE dùng SK-01 đến SK-06, luôn kèm chữ gây ra (hành nào, ở trụ nào) để biên tập kiểm được. Hai dòng chia chung một số đặc trưng (F05, F12, F16–F18), nên đây là chỗ xâu chuỗi: một cục táo nhiệt cực (T6) vừa là nguồn tính nóng vội (TT), vừa là vùng tim mạch, giấc ngủ cần giữ (SK-03), vừa làm vận Thủy thành giai đoạn điều hòa tốt (bảng vận). Một chữ, ba miền, một câu giải thích chung.
 
 ## 4. Máy tính bảng kiểm sau khi có NỀN (`nguyen_mau/kiem_nen.py`)
 

@@ -1,8 +1,8 @@
 # HỢP ĐỒNG PHIẾU DỮ LIỆU BÁT TỰ (C1)
 
 - **Phiên bản hợp đồng:** `1.0`
-- **Phiên bản gói skill áp dụng:** `R12.3` (`bazi_calc.py`: `R11-calc 1.3`; `phieu_may.py`: `R12-may 1.2`)
-- **Mục đích:** Khóa ổn định lược đồ JSON đầu ra của `phieu.json`, `phieu_may.json` và bộ mã tri thức trong `knowledge/co_so_the.json` cho tầng luận nền (`WP8`) và giao diện website. Mọi thay đổi phá vỡ cấu trúc khóa, kiểu dữ liệu hoặc đổi/xóa mã thẻ đều phải ghi `CHANGELOG` và tăng số phiên bản hợp đồng (`hop_dong`).
+- **Phiên bản gói skill áp dụng:** `R12.4` (`bazi_calc.py`: `R11-calc 1.4`; `phieu_may.py`: `R12-may 1.3`)
+- **Mục đích:** Khóa ổn định lược đồ JSON đầu ra của `phieu.json`, `phieu_may.json` và bộ mã tri thức trong `knowledge/co_so_the.json` cho tầng luận nền (`WP8`) và giao diện website. Mọi thay đổi phá vỡ cấu trúc khóa, kiểu dữ liệu hoặc đổi/xóa mã thẻ đều phải ghi `CHANGELOG` và tăng số phiên bản hợp đồng (`hop_dong`). *(Ghi chú R12.4: trong `phieu_luan.md` hỗ trợ song song tên trường chuẩn hóa mới `Cấu trúc lá số` / `hướng sinh hóa` / `biểu hiện` / `điểm vướng` / `cách làm` / `mốc tháng` cùng các tên trường cũ của `R12.0`–`R12.3`.)*
 - **Ví dụ minh họa trong tài liệu này:** dùng lá số giả `12/08/1994 07:20`, nữ, giờ Việt Nam (`Giáp Tuất · Nhâm Thân · Canh Ngọ · Canh Thìn`).
 
 ---
@@ -30,7 +30,7 @@ Sinh bằng `python3 scripts/bazi_calc.py --ngay YYYY-MM-DD --gio HH:MM --gioi n
 | 15 | `luu_nien` | `array[N]` | Độ dài mặc định `N = 5` (tùy chọn `--so-nam 1..20`). Mỗi năm: `{ nam, can_chi, hieu_luc, tuoi_duong_lich, tuoi_mu, thap_than_can, tang_can_chi, giao_van_trong_nam, theo_dai_van, ghi_chu, luu_nguyet: array[12] }` (`luu_nguyet`: `{ thang, tiet, can_chi, tu, den, thap_than_can, dai_van, quan_he, ghi_chu }`) | `"nam": 2026, "can_chi": "Bính Ngọ"` |
 | 16 | `canh_bao` | `array[string]` | Cảnh báo sát canh giờ, sát tiết, múi giờ chưa chắc | `["Giờ sinh cách mốc đổi canh 20 phút..."]` |
 | 17 | `dieu_hau` | `object \| null` | Dòng tra từ `BANG_TRA_120_DIEU_HAU.csv` (`id`, `day_stem`, `month_branch`, `source_grade`, `candidate_*`, `use_rule`) | `"id": "DH-079", "day_stem": "Canh", "month_branch": "Thân"` |
-| 18 | `script` | `object` | `{ phien_ban: string, hop_dong: string, sha256: string }` | `{ "phien_ban": "R11-calc 1.3", "hop_dong": "1.0", ... }` |
+| 18 | `script` | `object` | `{ phien_ban: string, hop_dong: string, sha256: string }` | `{ "phien_ban": "R11-calc 1.4", "hop_dong": "1.0", ... }` |
 
 ---
 
@@ -40,7 +40,7 @@ Sinh bằng `python3 scripts/phieu_may.py --phieu phieu.json [--nen "..."] --luu
 
 | # | Khóa | Kiểu | Mô tả & cấu trúc con | Ví dụ |
 |---|---|---|---|---|
-| 1 | `script` | `object` | `{ phien_ban: string, hop_dong: string }` | `{ "phien_ban": "R12-may 1.2", "hop_dong": "1.0" }` |
+| 1 | `script` | `object` | `{ phien_ban: string, hop_dong: string }` | `{ "phien_ban": "R12-may 1.3", "hop_dong": "1.0" }` |
 | 2 | `tu_tru` | `array[4]` | 4 chuỗi `"<Can> <Chi>"` theo thứ tự Năm, Tháng, Ngày, Giờ | `["Giáp Tuất", "Nhâm Thân", "Canh Ngọ", "Canh Thìn"]` |
 | 3 | `gioi` | `string` | `"nam"` hoặc `"nữ"` | `"nữ"` |
 | 4 | `luc_ngu_hanh` | `object` | Tỉ lệ 5 hành cộng bằng ~1.0 (`Mộc`, `Hỏa`, `Thổ`, `Kim`, `Thủy`) | `{ "Mộc": 0.09, "Hỏa": 0.087, "Thổ": 0.231, "Kim": 0.403, "Thủy": 0.189 }` |
@@ -103,7 +103,7 @@ Theo `co_so_the.json`, có đúng **5 thẻ** mang nhãn `do_chac = "kiểm khô
 4. **`TY-04`** — Duyên tình cảm đến muộn (cùng kết quả kiểm sớm/muộn ngoài mẫu: không thấy khác).
 5. **`TY-09`** — Nhóm dấu hiệu dự báo thời điểm/tín hiệu tình cảm phụ chưa đứng vững khi kiểm ngoài mẫu.
 
-**Quy tắc bắt buộc cho bài nền `WP8` và skill `R12.3`:**
+**Quy tắc bắt buộc cho bài nền `WP8` và skill `R12.4`:**
 - Trong bài nền (`WP8`): **loại trừ hoàn toàn 5 thẻ `TY-01`, `TY-02`, `TY-03`, `TY-04`, `TY-09`** khỏi phần luận chính.
-- Trong skill `R12.3` (chạy có AI): nếu nhắc tới khoảng năm tình cảm thì chỉ viết ở mức `"xu hướng"` bằng lời mềm; `kiem_phieu.py` chặn cứng nếu dùng bất kỳ thẻ nào trong 5 thẻ trên với độ chắc `"nói thẳng"`.
+- Trong skill `R12.4` (chạy có AI): nếu nhắc tới khoảng năm tình cảm thì chỉ viết ở mức `"xu hướng"` bằng lời mềm; `kiem_phieu.py` chặn cứng nếu dùng bất kỳ thẻ nào trong 5 thẻ trên với độ chắc `"nói thẳng"`.
 - Ngoài ra, `TT-03..TT-11` (`9` thẻ) là nhóm đã kiểm ngoài mẫu cho thế cực mạnh (`"đã kiểm ngoài mẫu"`); `136` thẻ còn lại mang nhãn `"theo sách, chưa kiểm ngoài mẫu"`.

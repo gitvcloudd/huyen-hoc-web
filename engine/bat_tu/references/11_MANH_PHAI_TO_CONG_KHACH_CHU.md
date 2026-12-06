@@ -6,7 +6,7 @@
 
 *Manh Phái Sơ, Trung, Cao Cấp Mệnh Lý Học.docx*, `paragraphs[1]`, phân biệt **lý pháp**, **tượng pháp**, **kỹ pháp**. Đường luận thực hành phải giữ sự phân biệt này:
 
-- **Lý pháp:** ai là Chủ/Khách, cái gì là Thể/Dụng, chữ nào đang muốn làm công và công vào đối tượng nào. Nếu chưa rõ quan hệ, không thể phán sự việc.
+- **Lý pháp:** ai là Chủ/Khách, cái gì là Thể/Dụng, chữ nào đang tác công (tố công) và công vào đối tượng nào. Nếu chưa rõ quan hệ, không thể phán sự việc.
 - **Tượng pháp:** ý tượng của Thập Thần, Can Chi, cung vị và mối quan hệ có thể ứng ra gia đình, nghề nghiệp, tài sản, danh vị, di chuyển... Nhiều tượng nghĩa có thể phù hợp với cùng một cấu trúc.
 - **Kỹ pháp:** chọn quan hệ can–chi và thời điểm dẫn động theo khẩu quyết/phép đã học. Phải chỉ rõ điều kiện, không lấy từ khóa hợp/xung làm công thức bất biến.
 
@@ -19,7 +19,7 @@ Trong lời giảng, **Chủ** thường lấy trụ ngày và trụ giờ làm 
 1. Đối tượng đang xét nằm trụ nào? Can hay chi, thấu hay tàng?
 2. Chủ vị có quan hệ rõ ràng nào tác động lên đối tượng không? Hợp, khắc, sinh, chế, xung, nhập mộ... và hành động theo chiều nào?
 3. Đối tượng có ý nghĩa gì theo nhật chủ? Tài, Quan, Ấn, Thực, Thương hoặc Lộc; không thể gọi tất cả đối tượng là Tài.
-4. Quan hệ làm công có thực hiện được không, hay bị hợp trói, phá căn, xung mất đối tượng, công thần bị khắc?
+4. Quan hệ tác công có thực hiện được không, hay bị hợp trói, phá căn, xung mất đối tượng, công thần bị khắc?
 5. Nếu luận thời gian, vận/năm đưa gì đến để phát động công? Không tự đặt ứng kỳ khi thiếu vận.
 
 Cần **phân biệt phương pháp xác định dữ kiện (máy)** với **quyết định một cơ chế có thành công hay không (thuật pháp)**. Máy chỉ phát hiện hợp/xung/căn/can tàng là các tiền đề, không thể từ đó xuất ra “thăng chức”, “phá sản” nếu chưa có đường chứng minh.
@@ -28,7 +28,7 @@ Cần **phân biệt phương pháp xác định dữ kiện (máy)** với **qu
 
 Trong Manh Phái, Thể thường là phía chủ thể cần xem, Dụng có thể là đối tượng hoặc phương tiện tác động trong một quan hệ làm công. **Đó không tự động là Dụng Thần chọn theo Phù Ức hay Nguyệt Lệnh** ở tập 05. Khi báo cáo dùng từ “Dụng”, phải ghi rõ “Manh Phái, Thể–Dụng” hay “Tử Bình, Dụng Thần theo…” để tránh mâu thuẫn giả.
 
-## 4. Các phương thức làm công: cần thấy hành động, đối tượng, kết quả
+## 4. Các phương thức tác công (tố công): cần thấy hành động, đối tượng, kết quả
 
 | Phương thức | Quan hệ để tìm | Cần kiểm tra trước lời luận |
 |---|---|---|
@@ -66,6 +66,6 @@ Trước khi tạo nhận định, cần có:
 
 `CHỦ/VỊ` → `THỂ` → `CÔNG THẦN` → `ĐỐI TƯỢNG/TẶC` → `HÀNH ĐỘNG` → `ĐIỀU KIỆN CÔNG THÀNH/HỎNG` → `Ý TƯỢNG` → `VẬN ỨNG`.
 
-Nếu không tìm được công thần hoặc không chứng minh quan hệ có tác dụng, ghi *ứng viên Tố Công chưa hoàn thành* và chuyển sang phương pháp khác nếu thích hợp. **Không bịa ra công thần khi chưa đủ quan hệ làm công.** Khi đủ cơ chế, phải đưa ra lời luận thực chất, chẳng hạn khuynh hướng hoạt động nghề nghiệp dựa hợp tác/chế hóa, hoặc tài đến qua một quan hệ liên kết có điều kiện, thay vì chỉ kết luận “có Tố Công”.
+Nếu không tìm được công thần hoặc không chứng minh quan hệ có tác dụng, ghi *ứng viên Tố Công chưa hoàn thành* và chuyển sang phương pháp khác nếu thích hợp. **Không bịa ra công thần khi chưa đủ quan hệ tác công.** Khi đủ cơ chế, phải đưa ra lời luận thực chất, chẳng hạn khuynh hướng hoạt động nghề nghiệp dựa hợp tác/chế hóa, hoặc tài đến qua một quan hệ liên kết có điều kiện, thay vì chỉ kết luận “có Tố Công”.
 
 **Nguồn chính:** *Manh Phái Sơ, Trung, Cao Cấp Mệnh Lý Học.docx* `paragraphs[1]`–`[6]`, `[17]`–`[25]`, `[52]`; *Bát Tự Trân Bảo Giảng Nghĩa.docx* Kỳ 3, 21, 23, 26, 27, 29; *Lục Thân Cao Cấp Diện Thụ.docx* `paragraphs[1]`–`[4]`. Nội dung dạng “16 ma trận Khách Chủ là chắc chắn tranh chấp quốc tế” trong bản thảo gốc là ví dụ diễn giải không phải luật chung.
