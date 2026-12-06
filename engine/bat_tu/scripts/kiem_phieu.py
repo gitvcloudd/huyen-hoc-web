@@ -21,7 +21,7 @@ try:  # Windows: in tiếng Việt không lỗi
 except Exception:
     pass
 
-VERSION = 'R12-phieu 2.2'
+VERSION = 'R12-phieu 2.3'
 CAN = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý']
 CHI = ['Tý', 'Sửu', 'Dần', 'Mão', 'Thìn', 'Tỵ', 'Ngọ', 'Mùi', 'Thân', 'Dậu', 'Tuất', 'Hợi']
 QH = ['xung', 'hợp', 'hại', 'phá', 'hình']
@@ -82,11 +82,142 @@ def fields(parts):
     return out
 
 
+def kiem_buoc_nen(a, P, txt, sec, lay, chu, kho_qh, loi, nhac):
+    """Kiểm riêng đầu ra bước nền b1a (A3, A4, NEN, NC, Cơ chế, Chân dung riêng)."""
+    import os
+    H = os.path.dirname(os.path.abspath(__file__))
+    for ten in ('Nền', 'Cơ chế', 'Chân dung riêng'):
+        if lay(ten) is None:
+            loi.append('Thiếu phần "## %s".' % ten)
+
+    bm_sec = 'Cấu trúc lá số' if lay('Cấu trúc lá số') is not None else ('Bộ máy lá số' if lay('Bộ máy lá số') is not None else None)
+    if bm_sec is None:
+        loi.append('Thiếu phần "## Cấu trúc lá số".')
+    bm_lines = lay(bm_sec) if bm_sec else []
+    for bm_ma in ('BM_NEN', 'BM_CAN', 'BM_CHI'):
+        bm_d = next((l for l in bm_lines if re.match(r'^%s\s*\|' % bm_ma, l)), None)
+        if not bm_d:
+            loi.append('Phần "## %s" thiếu dòng "%s | lời: ... | căn cứ: ...".' % (bm_sec or 'Cấu trúc lá số', bm_ma))
+        else:
+            fbm = fields([p.strip() for p in bm_d.split('|')[1:]])
+            if len(words(fbm.get('lời', ''))) < 6:
+                loi.append('%s: thiếu hoặc lời giải thích quá ngắn (< 6 từ).' % bm_ma)
+            cc_bm = fbm.get('căn cứ', '')
+            if not cc_bm:
+                loi.append('%s: thiếu trường "căn cứ:".' % bm_ma)
+            else:
+                for chip in [x.strip() for x in cc_bm.split(';') if x.strip()]:
+                    if not la_chip_a5(chip, kho_qh):
+                        nhac.append('%s: chip "%s" nên theo chuẩn A5.' % (bm_ma, chip))
+                for c in CAN + CHI:
+                    if re.search(r'(?<![A-Za-zÀ-ỹ])' + c + r'(?![A-Za-zÀ-ỹ])', cc_bm) and c not in chu:
+                        loi.append('%s: căn cứ nhắc chữ %s không có trong lá số.' % (bm_ma, c))
+
+    ma_c = set()
+    for l in lay('Cơ chế') or []:
+        m = re.match(r'^(C\d+)\s*\|(.*)$', l)
+        if m:
+            ma_c.add(m.group(1))
+            if not re.search(r'chương chủ:\s*[1-9]', l):
+                loi.append('Cơ chế %s thiếu "chương chủ: <số chương>".' % m.group(1))
+    if not 3 <= len(ma_c) <= 6:
+        loi.append('Có %d cơ chế, cần 3 đến 6.' % len(ma_c))
+
+    nc = next((l for l in (lay('Nền') or []) if re.match(r'^NC\s*\|', l)), None)
+    if not nc:
+        loi.append('Phần Nền thiếu dòng "NC | nhật chủ: ... | thân: ... | hướng sinh hóa: ... | biểu hiện: ... | điểm vướng: ... | hỉ kỵ: ... | điều hậu: ...".')
+    else:
+        fn = fields([p.strip() for p in nc.split('|')[1:]])
+        for t in ('nhật chủ', 'thân', 'hỉ kỵ'):
+            if not fn.get(t):
+                loi.append('NC: thiếu trường "%s:".' % t)
+        for moi, cu in (('hướng sinh hóa', 'dòng khí'), ('biểu hiện', 'đầu ra'), ('điểm vướng', 'vướng')):
+            if not (fn.get(moi) or fn.get(cu)):
+                loi.append('NC: thiếu trường "%s:".' % moi)
+        bieu_hien = fn.get('biểu hiện') or fn.get('đầu ra')
+        if bieu_hien and not re.search(r'(tĩnh|động)', bieu_hien):
+            loi.append('NC: "biểu hiện:" phải nói biểu hiện tĩnh hay động.')
+
+    dg = next((l for l in (lay('Nền') or []) if re.match(r'^DG\s*\|', l)), None)
+    if not dg:
+        loi.append('Phần Nền thiếu dòng "DG | câu: <một câu định giọng riêng của lá số>".')
+    else:
+        fdg = fields([p.strip() for p in dg.split('|')[1:]])
+        cau_dg = fdg.get('câu', '')
+        if len(words(cau_dg)) < 10:
+            loi.append('DG: câu định giọng quá ngắn (%d từ, cần ít nhất 10 từ).' % len(words(cau_dg)))
+        for g in DAI_TRA:
+            if g in cau_dg.lower():
+                loi.append('DG: câu định giọng chứa cụm đại trà "%s".' % g)
+
+    cd = [l for l in (lay('Chân dung riêng') or []) if re.match(r'^P\d+\s*\|', l)]
+    if not 5 <= len(cd) <= 7:
+        loi.append('Có %d nét chân dung riêng, cần 5 đến 7.' % len(cd))
+    co_nc = 0
+    for l in cd:
+        tu = l.split('từ:')[-1] if 'từ:' in l else ''
+        so = len(set(re.findall(r'C\d+', tu)) & ma_c) + (1 if re.search(r'\bNC\b', tu) else 0)
+        co_nc += 1 if re.search(r'\bNC\b', tu) else 0
+        if so < 2:
+            loi.append('Nét chân dung "%s..." cần ghi "từ:" ít nhất hai căn cứ (cơ chế có thật hoặc NC).' % l[:50])
+        if not fields([p.strip() for p in l.split('|')[1:]]).get('không phải'):
+            loi.append('Nét chân dung "%s..." thiếu trường "không phải:" (nét trái ngược mà người này không có).' % l[:50])
+    if cd and co_nc < 2:
+        loi.append('Cần ít nhất hai nét chân dung trỏ tới NC (đọc từ hướng sinh hóa và biểu hiện), hiện có %d.' % co_nc)
+    for l in cd:
+        for g in DAI_TRA:
+            if g in l.lower():
+                loi.append('Nét chân dung có cụm đại trà "%s": "%s...".' % (g, l[:60]))
+
+    DB = json.load(open(os.path.join(H, '..', 'knowledge', 'co_so_the.json'), encoding='utf-8'))
+    ma_van = {v['ma'] for v in DB['van']}
+    HANH = ['Mộc', 'Hỏa', 'Thổ', 'Kim', 'Thủy']
+    dn = next((l for l in (lay('Nền') or []) if re.match(r'^NEN\s*\|', l)), None)
+    if not dn:
+        loi.append('Phần Nền thiếu dòng "NEN | cách: <mã bảng vận> | lấy theo: ... | dụng: <hành> | hỉ: ... | kỵ: ... | so máy: ...".')
+    else:
+        f = fields([p.strip() for p in dn.split('|')[1:]])
+        for t in ('cách', 'lấy theo', 'dụng', 'hỉ', 'kỵ', 'so máy'):
+            if not f.get(t):
+                loi.append('NEN: thiếu trường "%s:".' % t)
+        cach = (re.findall(r'[A-Z]{2}-\d+', f.get('cách', '')) or [''])[0]
+        if cach not in ma_van:
+            loi.append('NEN: "cách:" phải là một mã loại cách trong bảng vận (knowledge/THE_R12.md, mục Vận), ví dụ LK-6.')
+        tach = lambda v: [x for x in HANH if x in v]
+        dung, hi, ky = tach(f.get('dụng', '')), tach(f.get('hỉ', '')), tach(f.get('kỵ', ''))
+        if len(dung) != 1:
+            loi.append('NEN: "dụng:" phải là đúng một hành (Mộc, Hỏa, Thổ, Kim, Thủy).')
+        if not ky:
+            loi.append('NEN: "kỵ:" phải nêu ít nhất một hành.')
+        if set(hi + dung) & set(ky):
+            loi.append('NEN: một hành vừa nằm ở hỉ/dụng vừa nằm ở kỵ.')
+        if a.may and os.path.exists(a.may):
+            M = json.load(open(a.may, encoding='utf-8'))
+            cm = M.get('cach_may', {})
+            if cm.get('ban_khi') and len(words(f.get('lấy theo', ''))) < 8:
+                loi.append('NEN: Phiếu máy có hai cách lấy cách khác nhau (theo thấu: %s; theo bản khí: %s); "lấy theo:" phải nói vì sao chọn (ít nhất 8 từ).' % (cm.get('cach'), cm.get('ban_khi')))
+
+    print('KIỂM PHIẾU LUẬN (%s) [bước nền]: %s' % (VERSION, a.phieu_luan))
+    print('Cơ chế: %d. Chân dung: %d.' % (len(ma_c), len(cd)))
+    print('')
+    print('PHẢI SỬA (%d):' % len(loi))
+    for x in loi[:80]:
+        print('- ' + x)
+    print('')
+    print('NÊN XEM LẠI (%d):' % len(nhac))
+    for x in nhac[:30]:
+        print('- ' + x)
+    print('')
+    print('KẾT QUẢ BƯỚC NỀN: ' + ('ĐẠT, được chạy phieu_may bước 2' if not loi else 'CHƯA ĐẠT, sửa phần đầu Phiếu luận'))
+    return 0 if not loi else 1
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument('phieu_luan')
     ap.add_argument('--phieu', required=True, help='Phiếu lá số JSON của bazi_calc.py')
-    ap.add_argument('--may', help='Phiếu máy JSON của phieu_may.py (bắt buộc từ R12)')
+    ap.add_argument('--may', help='Phiếu máy JSON của phieu_may.py (bắt buộc từ R12 khi --buoc all)')
+    ap.add_argument('--buoc', choices=['all', 'nen'], default='all', help='all: kiểm đủ phiếu; nen: chỉ kiểm phần đầu b1a')
     a = ap.parse_args(argv)
     txt = open(a.phieu_luan, encoding='utf-8').read()
     P = json.load(open(a.phieu, encoding='utf-8'))
@@ -122,6 +253,9 @@ def main(argv=None):
 
     def lay(ten):
         return next((v for k, v in sec.items() if k.lower().startswith(ten.lower())), None)
+
+    if a.buoc == 'nen':
+        return kiem_buoc_nen(a, P, txt, sec, lay, chu, kho_qh, loi, nhac)
 
     for ten in ('Nền', 'Cơ chế', 'Chân dung riêng', 'Sổ ý', 'Thời vận'):
         if lay(ten) is None:

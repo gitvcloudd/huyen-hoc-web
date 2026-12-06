@@ -1,0 +1,364 @@
+{
+ "script": {
+  "phien_ban": "R12-may 1.3",
+  "hop_dong": "1.0"
+ },
+ "tu_tru": [
+  "Giáp Tuất",
+  "Nhâm Thân",
+  "Canh Ngọ",
+  "Canh Thìn"
+ ],
+ "gioi": "nữ",
+ "luc_ngu_hanh": {
+  "Mộc": 0.09,
+  "Hỏa": 0.087,
+  "Thổ": 0.231,
+  "Kim": 0.403,
+  "Thủy": 0.189
+ },
+ "the_tinh_cach_may": [
+  "TT-01",
+  "TT-09",
+  "TT-11"
+ ],
+ "f14": 3,
+ "cach_may": {
+  "cach": "Lộc Kiếp",
+  "chu": "Canh",
+  "cach_lay": "thấu",
+  "than": "thân cường",
+  "ung_vien": [
+   "Lộc Kiếp dụng Tài mang Thực Thương, Tài Thực nhẹ"
+  ],
+  "ma_van": [
+   "LK-3"
+  ],
+  "ban_khi": null,
+  "ma_van_ban_khi": []
+ },
+ "luc_than": {
+  "sao": [
+   "Quan",
+   "Sát"
+  ],
+  "ly_do_sao": "Quan vừa phải: phu tinh là Quan Sát",
+  "cung": "Ngọ",
+  "cung_thap_than": "Quan",
+  "sao_vi_tri": [
+   [
+    "năm",
+    "tàng",
+    "Tuất/Đinh"
+   ],
+   [
+    "ngày",
+    "chi",
+    "Ngọ/Đinh"
+   ]
+  ],
+  "goi_y": [
+   "TY-05 ứng viên (cung hoặc sao bị hợp trói: quan hệ dễ kéo dài chưa chốt, chờ năm xung mở)"
+  ]
+ },
+ "dich_ma_tu_binh": {
+  "theo_chi_nam": "Thân",
+  "theo_chi_ngay": "Thân",
+  "co_trong_nguyen_cuc": [
+   "Tháng"
+  ]
+ },
+ "dich_ma_manh_phai": [
+  {
+   "goc": "năm",
+   "vi_tri": "tháng",
+   "chi": "Thân",
+   "bi_hop": []
+  },
+  {
+   "goc": "năm",
+   "vi_tri": "giờ",
+   "chi": "Thìn",
+   "bi_hop": []
+  },
+  {
+   "goc": "ngày",
+   "vi_tri": "tháng",
+   "chi": "Thân",
+   "bi_hop": []
+  },
+  {
+   "goc": "ngày",
+   "vi_tri": "giờ",
+   "chi": "Thìn",
+   "bi_hop": []
+  }
+ ],
+ "khong_vong": {
+  "theo_tru_ngay": {
+   "tuan": "Giáp Tý",
+   "chi": [
+    "Tuất",
+    "Hợi"
+   ],
+   "chi_nguyen_cuc_roi_vao": [
+    "Năm"
+   ]
+  },
+  "theo_tru_nam": {
+   "tuan": "Giáp Tuất",
+   "chi": [
+    "Thân",
+    "Dậu"
+   ],
+   "chi_nguyen_cuc_roi_vao": [
+    "Tháng"
+   ]
+  }
+ },
+ "dai_van": [
+  {
+   "can_chi": "Tân Mùi",
+   "tu": "01/1996",
+   "den": "01/2006",
+   "tuoi": "1-11",
+   "phu_uc": -2,
+   "bang": {
+    "LK-3": {
+     "diem": -2,
+     "chi_tiet": "TK nghịch / AN nghịch",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Canh Ngọ",
+   "tu": "01/2006",
+   "den": "01/2016",
+   "tuoi": "11-21",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": -2,
+     "chi_tiet": "TK nghịch / QU nghịch",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Kỷ Tỵ",
+   "tu": "01/2016",
+   "den": "01/2026",
+   "tuoi": "21-31",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": -1,
+     "chi_tiet": "AN nghịch / SA không kỵ",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Mậu Thìn",
+   "tu": "01/2026",
+   "den": "01/2036",
+   "tuoi": "31-41",
+   "phu_uc": -2,
+   "bang": {
+    "LK-3": {
+     "diem": -2,
+     "chi_tiet": "AN nghịch / AN nghịch",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Đinh Mão",
+   "tu": "01/2036",
+   "den": "01/2046",
+   "tuoi": "41-51",
+   "phu_uc": 2,
+   "bang": {
+    "LK-3": {
+     "diem": 0,
+     "chi_tiet": "QU nghịch / TA thuận",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Bính Dần",
+   "tu": "01/2046",
+   "den": "01/2056",
+   "tuoi": "51-61",
+   "phu_uc": 2,
+   "bang": {
+    "LK-3": {
+     "diem": 1,
+     "chi_tiet": "SA không kỵ / TA thuận",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Ất Sửu",
+   "tu": "01/2056",
+   "den": "01/2066",
+   "tuoi": "61-71",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": 0,
+     "chi_tiet": "TA thuận / AN nghịch",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Giáp Tý",
+   "tu": "01/2066",
+   "den": "01/2076",
+   "tuoi": "71-81",
+   "phu_uc": 2,
+   "bang": {
+    "LK-3": {
+     "diem": 2,
+     "chi_tiet": "TA thuận / TG thuận",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Quý Hợi",
+   "tu": "01/2076",
+   "den": "01/2086",
+   "tuoi": "81-91",
+   "phu_uc": 2,
+   "bang": {
+    "LK-3": {
+     "diem": 2,
+     "chi_tiet": "TG thuận / TH thuận",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Nhâm Tuất",
+   "tu": "01/2086",
+   "den": "01/2096",
+   "tuoi": "91-101",
+   "phu_uc": 0,
+   "bang": {
+    "LK-3": {
+     "diem": 0,
+     "chi_tiet": "TH thuận / AN nghịch",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  }
+ ],
+ "luu_nien": [
+  {
+   "nam": 2026,
+   "can_chi": "Bính Ngọ",
+   "cham_sao": [
+    "can năm là sao",
+    "chi năm là sao",
+    "năm bán hợp Tuất (năm) nơi chứa sao"
+   ],
+   "cham_cung": [
+    "năm tự hình cung"
+   ],
+   "dich_ma": [],
+   "dich_ma_manh_phai": []
+  },
+  {
+   "nam": 2027,
+   "can_chi": "Đinh Mùi",
+   "cham_sao": [
+    "can năm là sao",
+    "năm hình,phá Tuất (năm) nơi chứa sao"
+   ],
+   "cham_cung": [
+    "năm lục hợp cung"
+   ],
+   "dich_ma": [],
+   "dich_ma_manh_phai": []
+  },
+  {
+   "nam": 2028,
+   "can_chi": "Mậu Thân",
+   "cham_sao": [],
+   "cham_cung": [],
+   "dich_ma": [
+    "chi năm",
+    "chi ngày"
+   ],
+   "dich_ma_manh_phai": [
+    "năm",
+    "ngày"
+   ]
+  },
+  {
+   "nam": 2029,
+   "can_chi": "Kỷ Dậu",
+   "cham_sao": [
+    "năm hại Tuất (năm) nơi chứa sao"
+   ],
+   "cham_cung": [],
+   "dich_ma": [],
+   "dich_ma_manh_phai": []
+  },
+  {
+   "nam": 2030,
+   "can_chi": "Canh Tuất",
+   "cham_sao": [],
+   "cham_cung": [
+    "năm bán hợp cung"
+   ],
+   "dich_ma": [],
+   "dich_ma_manh_phai": []
+  }
+ ],
+ "nen": {
+  "cach": "LK-3",
+  "dung": "Mộc",
+  "hi": [
+   "Hỏa",
+   "Thổ"
+  ],
+  "ky": [
+   "Kim",
+   "Thủy"
+  ]
+ },
+ "kiem_nen": {
+  "T": [
+   "T1",
+   "T2",
+   "T5"
+  ],
+  "K": [],
+  "CH": [
+   "CH-03"
+  ],
+  "SK": [
+   "SK-03: Kim vượng, Hỏa yếu (vùng của Hỏa)",
+   "SK-04: kỵ Kim ở Thân (tháng) khắc Mộc yếu (vùng của Mộc)"
+  ],
+  "F13": null,
+  "chu_gay_ra": {
+   "T1": [
+    "Nhâm (tháng)",
+    "Canh (giờ)",
+    "nguyệt lệnh Thân"
+   ],
+   "T2": [
+    "dụng thần chỉ ở trụ năm"
+   ]
+  },
+  "ty_le_hi_ky": 0.69,
+  "TT02": "TT-02 có hiệu lực (từ hai mục)"
+ }
+}

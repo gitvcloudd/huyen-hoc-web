@@ -33,7 +33,7 @@ Mỗi mục chưa có người dùng trả lời thì làm theo đề xuất ghi
 | D2 | Ai cầm mảng nào? | **Đã cập nhật 04/12:** Antigravity phụ trách toàn bộ kỹ thuật, dữ liệu, giao diện và tài liệu (`web/`, `luan/`, `docs/`, `tuvi-kb`, `BAT_TU_WORKSPACE`), làm việc trực tiếp với người dùng (`02` mục 1). |
 | D3 | Phạm vi v1 như `01` mục 3? | Đang theo đề xuất: Tử Vi và Bát Tự có bài nền không cần AI; AI là bài sâu và Hỏi AI. Xem hợp, Thư viện để sau v1. |
 | D4 | Riêng tư khi đưa lên mạng: một mã chung hay đường dẫn khó đoán từng hồ sơ? | Đang theo đề xuất: cả hai (mã vào trang `MA_VAO_TRANG` + mã hồ sơ khó đoán). |
-| D5 | Gemini bản miễn phí hay trả phí cho phần AI? | Bản miễn phí chỉ dùng cho lá số giả. Trước khi chạy AI cho người thật thì người dùng quyết. |
+| D5 | Gemini bản miễn phí hay trả phí cho phần AI? | **Đã chốt 06/12/2026:** dùng **Gemini API miễn phí (`$0`)**; vẫn giữ nghiêm ẩn danh kỹ thuật **B4** (không gửi tên, nơi sinh, ngày giờ sinh dương/âm) khi gọi API (`BAO_CAO_WP9.md`). |
 | D6 | Có chạy Pha 3B (kho web 8.557 đoạn) không? | **Tạm gác sang v1.1:** 14 sách Đợt A đã phủ đủ bộ nền Tử Vi v1 (`WP6–WP7`). |
 | D7 | Đợt C (Trung Châu, Phi Tinh)? | **Đã chốt 29/11:** v1 chỉ làm Nam phái (Tam hợp), gắn `phai: nam_phai` để mở lớp Phi Tinh ở v1.1. |
 | D8 | Chạy bộ tính Bát Tự (Python) trên Vercel thế nào? | **Đã chốt 27/11 (đang hoãn triển khai):** `prebuild` chép `engine/bat_tu` có kiểm SHA-256; triển khai thử bản xem trước khi xong phần nền v1 (`07` Phần 10). |

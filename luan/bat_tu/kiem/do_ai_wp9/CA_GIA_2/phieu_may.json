@@ -1,0 +1,371 @@
+{
+ "script": {
+  "phien_ban": "R12-may 1.3",
+  "hop_dong": "1.0"
+ },
+ "tu_tru": [
+  "Kỷ Hợi",
+  "Tân Mùi",
+  "Ất Tỵ",
+  "Tân Tỵ"
+ ],
+ "gioi": "nam",
+ "luc_ngu_hanh": {
+  "Mộc": 0.142,
+  "Hỏa": 0.225,
+  "Thổ": 0.36,
+  "Kim": 0.214,
+  "Thủy": 0.06
+ },
+ "the_tinh_cach_may": [
+  "TT-08"
+ ],
+ "f14": -1,
+ "cach_may": {
+  "cach": "Tài",
+  "chu": "Kỷ",
+  "cach_lay": "thấu",
+  "than": "thân nhược",
+  "ung_vien": [
+   "Tài vượng thân nhược (cần Tỷ Kiếp, Ấn)"
+  ],
+  "ma_van": [
+   "TA-11"
+  ],
+  "ban_khi": null,
+  "ma_van_ban_khi": []
+ },
+ "luc_than": {
+  "sao": [
+   "Tài"
+  ],
+  "ly_do_sao": "nam: Tài là sao vợ",
+  "cung": "Tỵ",
+  "cung_thap_than": "Thương",
+  "sao_vi_tri": [
+   [
+    "năm",
+    "can",
+    "Kỷ"
+   ],
+   [
+    "tháng",
+    "chi",
+    "Mùi/Kỷ"
+   ],
+   [
+    "ngày",
+    "tàng",
+    "Tỵ/Mậu"
+   ],
+   [
+    "giờ",
+    "tàng",
+    "Tỵ/Mậu"
+   ]
+  ],
+  "goi_y": [
+   "HN-02/04/06 cần xét hỉ kỵ (cung xung trụ năm nơi có sao: cung hỉ sao kỵ thì tốt, cung kỵ hoặc sao hỉ thì xấu)"
+  ]
+ },
+ "dich_ma_tu_binh": {
+  "theo_chi_nam": "Tỵ",
+  "theo_chi_ngay": "Hợi",
+  "co_trong_nguyen_cuc": [
+   "Năm",
+   "Ngày",
+   "Giờ"
+  ]
+ },
+ "dich_ma_manh_phai": [
+  {
+   "goc": "năm",
+   "vi_tri": "ngày",
+   "chi": "Tỵ",
+   "bi_hop": []
+  },
+  {
+   "goc": "năm",
+   "vi_tri": "giờ",
+   "chi": "Tỵ",
+   "bi_hop": []
+  },
+  {
+   "goc": "ngày",
+   "vi_tri": "năm",
+   "chi": "Hợi",
+   "bi_hop": []
+  },
+  {
+   "goc": "ngày",
+   "vi_tri": "tháng",
+   "chi": "Mùi",
+   "bi_hop": []
+  }
+ ],
+ "khong_vong": {
+  "theo_tru_ngay": {
+   "tuan": "Giáp Thìn",
+   "chi": [
+    "Dần",
+    "Mão"
+   ],
+   "chi_nguyen_cuc_roi_vao": []
+  },
+  "theo_tru_nam": {
+   "tuan": "Giáp Ngọ",
+   "chi": [
+    "Thìn",
+    "Tỵ"
+   ],
+   "chi_nguyen_cuc_roi_vao": [
+    "Ngày",
+    "Giờ"
+   ]
+  }
+ },
+ "dai_van": [
+  {
+   "can_chi": "Canh Ngọ",
+   "tu": "04/1964",
+   "den": "04/1974",
+   "tuoi": "4-14",
+   "phu_uc": -2,
+   "bang": {
+    "TA-11": {
+     "diem": -1,
+     "chi_tiet": "QU trung tính / TH nghịch",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Kỷ Tỵ",
+   "tu": "04/1974",
+   "den": "04/1984",
+   "tuoi": "14-24",
+   "phu_uc": -2,
+   "bang": {
+    "TA-11": {
+     "diem": -2,
+     "chi_tiet": "TA nghịch / TG nghịch",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Mậu Thìn",
+   "tu": "04/1984",
+   "den": "04/1994",
+   "tuoi": "24-34",
+   "phu_uc": -2,
+   "bang": {
+    "TA-11": {
+     "diem": -2,
+     "chi_tiet": "TA nghịch / TA nghịch",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Đinh Mão",
+   "tu": "04/1994",
+   "den": "04/2004",
+   "tuoi": "34-44",
+   "phu_uc": 0,
+   "bang": {
+    "TA-11": {
+     "diem": 0,
+     "chi_tiet": "TH nghịch / TK thuận",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Bính Dần",
+   "tu": "04/2004",
+   "den": "04/2014",
+   "tuoi": "44-54",
+   "phu_uc": 0,
+   "bang": {
+    "TA-11": {
+     "diem": 0,
+     "chi_tiet": "TG nghịch / TK thuận",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Ất Sửu",
+   "tu": "04/2014",
+   "den": "04/2024",
+   "tuoi": "54-64",
+   "phu_uc": 0,
+   "bang": {
+    "TA-11": {
+     "diem": 0,
+     "chi_tiet": "TK thuận / TA nghịch",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Giáp Tý",
+   "tu": "04/2024",
+   "den": "04/2034",
+   "tuoi": "64-74",
+   "phu_uc": 2,
+   "bang": {
+    "TA-11": {
+     "diem": 2,
+     "chi_tiet": "TK thuận / AN thuận",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Quý Hợi",
+   "tu": "04/2034",
+   "den": "04/2044",
+   "tuoi": "74-84",
+   "phu_uc": 2,
+   "bang": {
+    "TA-11": {
+     "diem": 2,
+     "chi_tiet": "AN thuận / AN thuận",
+     "so_voi_phu_uc": "đồng hướng"
+    }
+   }
+  },
+  {
+   "can_chi": "Nhâm Tuất",
+   "tu": "04/2044",
+   "den": "04/2054",
+   "tuoi": "84-94",
+   "phu_uc": 0,
+   "bang": {
+    "TA-11": {
+     "diem": 0,
+     "chi_tiet": "AN thuận / TA nghịch",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  },
+  {
+   "can_chi": "Tân Dậu",
+   "tu": "04/2054",
+   "den": "04/2064",
+   "tuoi": "94-104",
+   "phu_uc": -2,
+   "bang": {
+    "TA-11": {
+     "diem": 0,
+     "chi_tiet": "SA trung tính / SA trung tính",
+     "so_voi_phu_uc": "một nguồn"
+    }
+   }
+  }
+ ],
+ "luu_nien": [
+  {
+   "nam": 2026,
+   "can_chi": "Bính Ngọ",
+   "cham_sao": [
+    "năm lục hợp Mùi (tháng) nơi chứa sao"
+   ],
+   "cham_cung": [],
+   "dich_ma": [],
+   "dich_ma_manh_phai": []
+  },
+  {
+   "nam": 2027,
+   "can_chi": "Đinh Mùi",
+   "cham_sao": [
+    "chi năm là sao"
+   ],
+   "cham_cung": [],
+   "dich_ma": [],
+   "dich_ma_manh_phai": [
+    "ngày"
+   ]
+  },
+  {
+   "nam": 2028,
+   "can_chi": "Mậu Thân",
+   "cham_sao": [
+    "can năm là sao",
+    "năm hình,phá,lục hợp Tỵ (giờ) nơi chứa sao"
+   ],
+   "cham_cung": [
+    "năm hình,phá,lục hợp cung"
+   ],
+   "dich_ma": [],
+   "dich_ma_manh_phai": []
+  },
+  {
+   "nam": 2029,
+   "can_chi": "Kỷ Dậu",
+   "cham_sao": [
+    "can năm là sao",
+    "năm bán hợp Tỵ (giờ) nơi chứa sao"
+   ],
+   "cham_cung": [
+    "năm bán hợp cung"
+   ],
+   "dich_ma": [],
+   "dich_ma_manh_phai": [
+    "năm"
+   ]
+  },
+  {
+   "nam": 2030,
+   "can_chi": "Canh Tuất",
+   "cham_sao": [
+    "chi năm là sao",
+    "năm hình,phá Mùi (tháng) nơi chứa sao"
+   ],
+   "cham_cung": [
+    "can năm hợp nhật chủ"
+   ],
+   "dich_ma": [],
+   "dich_ma_manh_phai": []
+  }
+ ],
+ "nen": {
+  "cach": "TA-11",
+  "dung": "Mộc",
+  "hi": [
+   "Mộc",
+   "Thủy"
+  ],
+  "ky": [
+   "Hỏa",
+   "Thổ",
+   "Kim"
+  ]
+ },
+ "kiem_nen": {
+  "T": [
+   "T1",
+   "T5"
+  ],
+  "K": [],
+  "CH": [
+   "CH-02"
+  ],
+  "SK": [
+   "SK-04: kỵ Thổ ở Mùi (tháng) khắc Thủy yếu (vùng của Thủy)"
+  ],
+  "F13": null,
+  "chu_gay_ra": {
+   "T1": [
+    "Tân (tháng)",
+    "Tỵ (ngày)",
+    "Tân (giờ)",
+    "nguyệt lệnh Mùi"
+   ]
+  },
+  "ty_le_hi_ky": 0.25,
+  "TT02": "TT-02 có hiệu lực (từ hai mục)"
+ }
+}

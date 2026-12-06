@@ -1,0 +1,678 @@
+{
+  "ngay_do": "2026-12-06 21:44 +07:00",
+  "goi": "R12.5",
+  "tong_hop": {
+    "so_ca": 3,
+    "api_tb_s": 146.98,
+    "tokens_tb": 405069,
+    "pass_lan_dau_tb_pct": 69.7,
+    "chip_can_cu_min_pct": 98.9,
+    "b4_khong_pii": true
+  },
+  "doi_chieu_CA_GIA_1": {
+    "chay_lien_R12_4": {
+      "nen": {
+        "cách": "LK-3",
+        "lấy theo": "thấu",
+        "dụng": "Hỏa",
+        "hỉ": "Mộc, Thủy",
+        "kỵ": "Kim, Thổ",
+        "so máy": "đồng ý ứng viên của phieu_may (Lộc Kiếp dụng Tài mang Thực Thương, LK-3)"
+      },
+      "soCoChe": 4,
+      "soChanDung": 6,
+      "soKetLuan": 43,
+      "soChuong": 10,
+      "tuBai": 6541
+    },
+    "tach_buoc_R12_5": {
+      "soCoChe": 4,
+      "soChanDung": 5,
+      "soKetLuan": 51,
+      "soChuong": 10,
+      "coD3": true,
+      "coT5": true,
+      "coH7": true,
+      "coBoMay": true,
+      "coDinhGiong": true,
+      "thieu": [],
+      "tongChip": 51,
+      "sangChip": 51,
+      "tiLeChip": 100,
+      "kTrongBai": 41,
+      "tuBai": 7075
+    },
+    "nen_ai": "NEN | cách: LK-3 | lấy theo: thấu Canh ở tháng giờ | dụng: Mộc | hỉ: Hỏa, Thổ | kỵ: Kim, Thủy | so máy: đồng ý với ứng viên phieu_may"
+  },
+  "cac_ca": [
+    {
+      "ma": "CA_GIA_1",
+      "mo_ta": "Canh Ngọ đầu thu, Dương Nữ nghịch",
+      "wall_s": 0.6,
+      "api_tong_s": 97.16,
+      "so_luot_goi": 18,
+      "so_buoc": 14,
+      "pass_lan_dau": 11,
+      "ti_le_pass_lan_dau": 78.6,
+      "models_da_dung": [
+        "gemini-3.5-flash-lite"
+      ],
+      "tokens": {
+        "input": 277758,
+        "output": 20833,
+        "thought": 7445,
+        "total": 306036
+      },
+      "kiem_b4_tat_ca_dat": true,
+      "chi_tiet_buoc": [
+        {
+          "buoc": "b1a",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 10584,
+          "pass": false,
+          "total_tokens": 32294
+        },
+        {
+          "buoc": "b1a",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 8023,
+          "pass": true,
+          "total_tokens": 33329
+        },
+        {
+          "buoc": "b1b",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 26438,
+          "pass": true,
+          "total_tokens": 41810
+        },
+        {
+          "buoc": "b1c",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 12683,
+          "pass": true,
+          "total_tokens": 33517
+        },
+        {
+          "buoc": "c01",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2586,
+          "pass": true,
+          "total_tokens": 11056
+        },
+        {
+          "buoc": "c02",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 3329,
+          "pass": true,
+          "total_tokens": 11337
+        },
+        {
+          "buoc": "c03",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2817,
+          "pass": true,
+          "total_tokens": 11734
+        },
+        {
+          "buoc": "c04",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2487,
+          "pass": true,
+          "total_tokens": 11524
+        },
+        {
+          "buoc": "c05",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2756,
+          "pass": false,
+          "total_tokens": 12156
+        },
+        {
+          "buoc": "c05",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2507,
+          "pass": true,
+          "total_tokens": 13252
+        },
+        {
+          "buoc": "c06",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2467,
+          "pass": true,
+          "total_tokens": 10480
+        },
+        {
+          "buoc": "c07",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1895,
+          "pass": false,
+          "total_tokens": 10315
+        },
+        {
+          "buoc": "c07",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1590,
+          "pass": false,
+          "total_tokens": 10890
+        },
+        {
+          "buoc": "c07",
+          "attempt": 3,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1567,
+          "pass": true,
+          "total_tokens": 10894
+        },
+        {
+          "buoc": "c08",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2042,
+          "pass": true,
+          "total_tokens": 10454
+        },
+        {
+          "buoc": "c09",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2021,
+          "pass": true,
+          "total_tokens": 9898
+        },
+        {
+          "buoc": "c10",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 10126,
+          "pass": true,
+          "total_tokens": 23800
+        },
+        {
+          "buoc": "b3",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1244,
+          "pass": true,
+          "total_tokens": 7296
+        }
+      ],
+      "ts_doi_va_can_cu": {
+        "soCoChe": 4,
+        "soChanDung": 5,
+        "soKetLuan": 51,
+        "soChuong": 10,
+        "coD3": true,
+        "coT5": true,
+        "coH7": true,
+        "coBoMay": true,
+        "coDinhGiong": true,
+        "thieu": [],
+        "tongChip": 51,
+        "sangChip": 51,
+        "tiLeChip": 100,
+        "kTrongBai": 41,
+        "tuBai": 7075
+      }
+    },
+    {
+      "ma": "CA_GIA_2",
+      "mo_ta": "Ất Tỵ cuối hạ, Âm Nam nghịch",
+      "wall_s": 0.53,
+      "api_tong_s": 181.32,
+      "so_luot_goi": 21,
+      "so_buoc": 15,
+      "pass_lan_dau": 11,
+      "ti_le_pass_lan_dau": 73.3,
+      "models_da_dung": [
+        "gemini-3.5-flash-lite"
+      ],
+      "tokens": {
+        "input": 368354,
+        "output": 32850,
+        "thought": 15208,
+        "total": 416412
+      },
+      "kiem_b4_tat_ca_dat": true,
+      "chi_tiet_buoc": [
+        {
+          "buoc": "b1a",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 12562,
+          "pass": true,
+          "total_tokens": 32728
+        },
+        {
+          "buoc": "b1b",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 19059,
+          "pass": false,
+          "total_tokens": 38742
+        },
+        {
+          "buoc": "b1b",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 21926,
+          "pass": false,
+          "total_tokens": 49200
+        },
+        {
+          "buoc": "b1b",
+          "attempt": 3,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 14924,
+          "pass": true,
+          "total_tokens": 45436
+        },
+        {
+          "buoc": "b1c",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 17983,
+          "pass": false,
+          "total_tokens": 35798
+        },
+        {
+          "buoc": "b1c",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 13542,
+          "pass": true,
+          "total_tokens": 39058
+        },
+        {
+          "buoc": "c01",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2086,
+          "pass": true,
+          "total_tokens": 10905
+        },
+        {
+          "buoc": "c02",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2079,
+          "pass": true,
+          "total_tokens": 10782
+        },
+        {
+          "buoc": "c03",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2009,
+          "pass": true,
+          "total_tokens": 11210
+        },
+        {
+          "buoc": "c04",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 23518,
+          "pass": false,
+          "total_tokens": 11182
+        },
+        {
+          "buoc": "c04",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2112,
+          "pass": true,
+          "total_tokens": 11873
+        },
+        {
+          "buoc": "c05",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2801,
+          "pass": false,
+          "total_tokens": 11939
+        },
+        {
+          "buoc": "c05",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2368,
+          "pass": true,
+          "total_tokens": 12849
+        },
+        {
+          "buoc": "c06",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1872,
+          "pass": true,
+          "total_tokens": 10389
+        },
+        {
+          "buoc": "c07",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 22718,
+          "pass": true,
+          "total_tokens": 10270
+        },
+        {
+          "buoc": "c08",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1879,
+          "pass": true,
+          "total_tokens": 10394
+        },
+        {
+          "buoc": "c09",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1529,
+          "pass": true,
+          "total_tokens": 9556
+        },
+        {
+          "buoc": "c10",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 11327,
+          "pass": true,
+          "total_tokens": 23786
+        },
+        {
+          "buoc": "b3",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1439,
+          "pass": true,
+          "total_tokens": 7175
+        },
+        {
+          "buoc": "c01_globalfix",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1883,
+          "pass": true,
+          "total_tokens": 11591
+        },
+        {
+          "buoc": "c01_globalfix",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1701,
+          "pass": true,
+          "total_tokens": 11549
+        }
+      ],
+      "ts_doi_va_can_cu": {
+        "soCoChe": 4,
+        "soChanDung": 5,
+        "soKetLuan": 45,
+        "soChuong": 10,
+        "coD3": true,
+        "coT5": true,
+        "coH7": true,
+        "coBoMay": true,
+        "coDinhGiong": true,
+        "thieu": [],
+        "tongChip": 45,
+        "sangChip": 45,
+        "tiLeChip": 100,
+        "kTrongBai": 42,
+        "tuBai": 6268
+      }
+    },
+    {
+      "ma": "CA_GIA_3",
+      "mo_ta": "Mậu Ngọ đầu đông, Dương Nam thuận",
+      "wall_s": 108.58,
+      "api_tong_s": 162.46,
+      "so_luot_goi": 25,
+      "so_buoc": 14,
+      "pass_lan_dau": 8,
+      "ti_le_pass_lan_dau": 57.1,
+      "models_da_dung": [
+        "gemini-3.5-flash-lite"
+      ],
+      "tokens": {
+        "input": 438367,
+        "output": 40532,
+        "thought": 13861,
+        "total": 492760
+      },
+      "kiem_b4_tat_ca_dat": true,
+      "chi_tiet_buoc": [
+        {
+          "buoc": "b1a",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 11749,
+          "pass": true,
+          "total_tokens": 33115
+        },
+        {
+          "buoc": "b1b",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 20291,
+          "pass": false,
+          "total_tokens": 40050
+        },
+        {
+          "buoc": "b1b",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 16516,
+          "pass": true,
+          "total_tokens": 45887
+        },
+        {
+          "buoc": "b1c",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 22930,
+          "pass": false,
+          "total_tokens": 37263
+        },
+        {
+          "buoc": "b1b_fix",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 17389,
+          "pass": true,
+          "total_tokens": 48270
+        },
+        {
+          "buoc": "b1c",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 12432,
+          "pass": true,
+          "total_tokens": 40241
+        },
+        {
+          "buoc": "c01",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2819,
+          "pass": true,
+          "total_tokens": 11045
+        },
+        {
+          "buoc": "c02",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 3018,
+          "pass": false,
+          "total_tokens": 11254
+        },
+        {
+          "buoc": "c02",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2773,
+          "pass": true,
+          "total_tokens": 12386
+        },
+        {
+          "buoc": "c03",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 3369,
+          "pass": true,
+          "total_tokens": 11631
+        },
+        {
+          "buoc": "c04",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2180,
+          "pass": true,
+          "total_tokens": 11363
+        },
+        {
+          "buoc": "c05",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2839,
+          "pass": false,
+          "total_tokens": 12127
+        },
+        {
+          "buoc": "c05",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2780,
+          "pass": false,
+          "total_tokens": 13211
+        },
+        {
+          "buoc": "c05",
+          "attempt": 3,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2664,
+          "pass": false,
+          "total_tokens": 13196
+        },
+        {
+          "buoc": "c05",
+          "attempt": 4,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2569,
+          "pass": false,
+          "total_tokens": 13243
+        },
+        {
+          "buoc": "c05",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 3970,
+          "pass": false,
+          "total_tokens": 12400
+        },
+        {
+          "buoc": "c05",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 3355,
+          "pass": true,
+          "total_tokens": 13622
+        },
+        {
+          "buoc": "c06",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2420,
+          "pass": false,
+          "total_tokens": 10712
+        },
+        {
+          "buoc": "c06",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2349,
+          "pass": true,
+          "total_tokens": 11588
+        },
+        {
+          "buoc": "c07",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 2050,
+          "pass": true,
+          "total_tokens": 10358
+        },
+        {
+          "buoc": "c08",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1756,
+          "pass": true,
+          "total_tokens": 10282
+        },
+        {
+          "buoc": "c09",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1684,
+          "pass": true,
+          "total_tokens": 9744
+        },
+        {
+          "buoc": "c10",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 10540,
+          "pass": false,
+          "total_tokens": 24664
+        },
+        {
+          "buoc": "c10",
+          "attempt": 2,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 6544,
+          "pass": true,
+          "total_tokens": 27797
+        },
+        {
+          "buoc": "b3",
+          "attempt": 1,
+          "model": "gemini-3.5-flash-lite",
+          "ms": 1469,
+          "pass": true,
+          "total_tokens": 7311
+        }
+      ],
+      "ts_doi_va_can_cu": {
+        "soCoChe": 4,
+        "soChanDung": 5,
+        "soKetLuan": 44,
+        "soChuong": 10,
+        "coD3": true,
+        "coT5": true,
+        "coH7": true,
+        "coBoMay": true,
+        "coDinhGiong": true,
+        "thieu": [],
+        "tongChip": 88,
+        "sangChip": 87,
+        "tiLeChip": 98.9,
+        "kTrongBai": 43,
+        "tuBai": 7382
+      }
+    }
+  ]
+}

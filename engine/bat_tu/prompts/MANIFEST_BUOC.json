@@ -1,0 +1,229 @@
+{
+  "phien_ban": "1.0",
+  "goi": "R12.5",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
+  "models_mac_dinh": [
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite"
+  ],
+  "thu_tu": [
+    "b1a",
+    "may_b2",
+    "b1b",
+    "b1c",
+    "c01",
+    "c02",
+    "c03",
+    "c04",
+    "c05",
+    "c06",
+    "c07",
+    "c08",
+    "c09",
+    "c10",
+    "b3"
+  ],
+  "buoc": {
+    "b1a": {
+      "ten": "Định cục, Cơ chế và Chân dung riêng",
+      "prompt": "b1a_nen_chan_dung.md",
+      "thinking_level": "medium",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/02_LUAN_VA_PHIEU_LUAN.md",
+        "knowledge/XAU_CHUOI_VA_DO_CHAC.md"
+      ],
+      "the_muc": ["Chương 1", "Vận theo loại cách"],
+      "cong_kiem": "kiem_phieu.py --buoc nen"
+    },
+    "b1b": {
+      "ten": "Kết luận Chương 1 đến 5",
+      "prompt": "b1b_ket_luan_ch1_5.md",
+      "thinking_level": "medium",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/01_BAN_THE_HOC.md",
+        "domains/02_GIA_DINH_XA_HOI.md",
+        "domains/03_NGHE_TAI_QUY_MO.md",
+        "domains/08_TINH_CAM_VA_DOC_THAN.md",
+        "domains/04_HON_NHAN.md"
+      ],
+      "the_muc": ["Chương 1", "Chương 2", "Chương 3", "Chương 4", "Chương 5"],
+      "cong_kiem": "cau_truc_ch1_5"
+    },
+    "b1c": {
+      "ten": "Kết luận Chương 6 đến 9, Sổ ý và Thời vận",
+      "prompt": "b1c_ket_luan_ch6_van.md",
+      "thinking_level": "medium",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/03_THOI_VAN.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/05_CON_HAU_VAN.md",
+        "domains/06_SUC_KHOE.md",
+        "domains/07_KHONG_GIAN.md",
+        "domains/09_QUY_CHE_TRANH_CHAP.md"
+      ],
+      "the_muc": ["Chương 6", "Chương 7", "Chương 8", "Chương 9"],
+      "cong_kiem": "kiem_phieu.py --buoc all"
+    },
+    "c01": {
+      "chuong": 1,
+      "ten": "Bản thể, tính cách và con đường học tập",
+      "prompt": "b2_viet_chuong.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/01_BAN_THE_HOC.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 1"
+    },
+    "c02": {
+      "chuong": 2,
+      "ten": "Gia đình, cha mẹ và các mối quan hệ xã hội",
+      "prompt": "b2_viet_chuong.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/02_GIA_DINH_XA_HOI.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 2"
+    },
+    "c03": {
+      "chuong": 3,
+      "ten": "Sự nghiệp, vị thế và cách tạo ra giá trị",
+      "prompt": "b2_viet_chuong.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/03_NGHE_TAI_QUY_MO.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 3"
+    },
+    "c04": {
+      "chuong": 4,
+      "ten": "Tài chính, thu nhập và tích lũy",
+      "prompt": "b2_viet_chuong.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/03_NGHE_TAI_QUY_MO.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 4"
+    },
+    "c05": {
+      "chuong": 5,
+      "ten": "Tình cảm, bạn đời và gia đình riêng",
+      "prompt": "b2_viet_chuong.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/08_TINH_CAM_VA_DOC_THAN.md",
+        "domains/04_HON_NHAN.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 5"
+    },
+    "c06": {
+      "chuong": 6,
+      "ten": "Con cái, thế hệ sau và hậu vận",
+      "prompt": "b2_viet_chuong.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/05_CON_HAU_VAN.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 6"
+    },
+    "c07": {
+      "chuong": 7,
+      "ten": "Sức khỏe",
+      "prompt": "b2_viet_chuong.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/06_SUC_KHOE.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 7"
+    },
+    "c08": {
+      "chuong": 8,
+      "ten": "Di chuyển, nơi ở và tài sản cư trú",
+      "prompt": "b2_viet_chuong.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/07_KHONG_GIAN.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 8"
+    },
+    "c09": {
+      "chuong": 9,
+      "ten": "Nguyên tắc làm việc, giấy tờ và trách nhiệm",
+      "prompt": "b2_viet_chuong.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md",
+        "engine/04_RANH_GIOI_NHAN_DINH.md",
+        "domains/09_QUY_CHE_TRANH_CHAP.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 9"
+    },
+    "c10": {
+      "chuong": 10,
+      "ten": "Đại vận, lưu niên và tổng kết",
+      "prompt": "b2_chuong_10.md",
+      "thinking_level": "low",
+      "max_output_tokens": 32768,
+      "tri_thuc": [
+        "engine/03_THOI_VAN.md",
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong 10"
+    },
+    "b3": {
+      "ten": "Tóm tắt tổng quan",
+      "prompt": "b3_tom_tat.md",
+      "thinking_level": "low",
+      "max_output_tokens": 16384,
+      "tri_thuc": [
+        "engine/06_KHUNG_BAI_LUAN.md",
+        "engine/07_VIET_TIENG_VIET.md"
+      ],
+      "cong_kiem": "kiem_bai.py --chuong tom-tat"
+    }
+  },
+  "hoi_dap": {
+    "prompt": "hoi_dap.md",
+    "thinking_level": "low",
+    "max_output_tokens": 4096
+  }
+}

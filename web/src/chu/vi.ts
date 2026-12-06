@@ -84,7 +84,7 @@ export const KHUNG = {
   khongMoCau: "Đường dẫn thiếu ngày giờ sinh hoặc mã hồ sơ không đúng. Lập lại lá số hoặc chọn trong danh sách đã lập.",
 };
 
-/** Hỏi AI (chưa nối AI). */
+/** Hỏi AI theo lá số ẩn danh. */
 export const HOI_AI = {
   lichSu: "Lịch sử trò chuyện",
   moi: "Cuộc trò chuyện mới",
@@ -94,8 +94,10 @@ export const HOI_AI = {
   nhanO: "Câu hỏi về lá số",
   goiY: "Hỏi về lá số này",
   gui: "Gửi",
-  ghiChu: "Phần trả lời chưa nối với AI, hiện chỉ có câu trả lời mẫu. Câu hỏi được lưu trong trình duyệt này.",
-  traLoiMau: "Phần trò chuyện chưa nối. Khi nối xong, câu trả lời sẽ dựa trên lá số và bài luận bên cạnh.",
+  ghiChu: "Chỉ gửi tóm tắt lá số đã ẩn danh (không tên, không nơi sinh hay ngày giờ sinh). Lịch sử trò chuyện lưu trong trình duyệt này.",
+  dangTraLoi: "Đang trả lời…",
+  loiTraLoi: "Chưa nhận được câu trả lời từ máy chủ. Bạn thử gửi lại sau ít giây.",
+  traLoiMau: "Phần trò chuyện chưa nối khóa AI trên máy chủ. Khi cấu hình khóa, câu trả lời sẽ dựa trên lá số và bài luận bên cạnh.",
 };
 
 /** Trang chủ. */
@@ -297,6 +299,9 @@ export const BAT_TU = {
   nguonLuan: "Bản luận",
   baiSau: "Bài sâu",
   baiNen: "Bài nền",
+  chayAi: "Luận chuyên sâu bằng AI",
+  dangKichHoatAi: "Đang mở bài luận chuyên sâu…",
+  loiKichHoatAi: "Chưa mở được bài luận chuyên sâu. Bạn thử lại sau.",
   khongTaiGoi: "Không tải được dữ liệu luận nền.",
   anhKhay: "Ảnh lá số (PNG)",
   goiY: (nam: number | string) => [`Năm ${nam} công việc của mình thế nào?`, "Dụng thần của mình là gì, nên làm gì để bổ?", "Đại vận hiện tại nên để ý điều gì?"],

@@ -134,9 +134,9 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 - [x] Sau khi duyệt: các phần còn lại ở bảng `04` mục 5. *(Hoàn tất `06/12/2026`: 6 kho YAML mới `194` mục + bộ ghép Python `cham.py` `50/50` 10 cổng, soát độc lập 50 câu đạt `100%` trung thành & TB `4,44/5`, gói `luan/goi/bat_tu/v1/` + bộ chạy TS khớp `50/50` từng byte TB `6,86 ms`, nối vào `web/` và nghiệm thu đầy đủ → `BAO_CAO_WP8.md`)*
 
 ### WP9. Đường AI Bát tự (Việc 3)
-- [ ] Chờ D5. Đo thời gian thật của R12.2 tách bước qua Gemini trên 3 lá số giả.
-- [ ] Bảo đảm không gửi tên, nơi sinh, ngày dương lịch (`02` mục 7).
-- [ ] Đề xuất cách chạy (hàm máy chủ hay GitHub Actions) kèm số đo, hạn mức và chi phí.
+- [x] Chốt `D5` (`06/12/2026`, dùng Gemini API miễn phí `$0`), đo thời gian thật của `R12.5` tách bước qua Gemini trên 3 lá số giả. *(Hoàn tất trên `CA_GIA_1..3`: API TB `146,98s`, TB `405.069` token, qua cổng lần 1 `69,7%`, chip sáng min `98,9%`, `3/3` đạt `kiem_phieu` & `kiem_bai` `0` lỗi; nối bài sâu AI & `Hỏi AI` thật cho Bát Tự và Tử Vi vào `web/`.)*
+- [x] Bảo đảm không gửi tên, nơi sinh, ngày dương lịch (`02` mục 7). *(Khóa 2 tầng: `_tach_chuoi_cam` + `kiem_khong_pii` chặn `5/5` probe, `0` vết trong `phieu_ai` và prompt; `locAnDanh` ở `/api/hoi-ai`; quét 0 vết PII & 0 khóa API trên `web/`, `engine/`, `.next/`.)*
+- [x] Đề xuất cách chạy (hàm máy chủ hay GitHub Actions) kèm số đo, hạn mức và chi phí. *(Đề xuất mô hình Step-Tick Serverless trên Vercel Hobby 60s vs máy nhà vs GitHub Actions, chi phí `$0`, ghi đầy đủ tại `docs/chuyen_giao/BAO_CAO_WP9.md`.)*
 
 ---
 
@@ -162,7 +162,7 @@ Thêm so với file 06: sau mỗi đợt, chạy `tvdsl.py` đo **tỉ lệ biê
 
 - [x] Nhóm A (A1–A10) và C1 theo đề xuất, phát hành R12.3. *(Hoàn tất 05/12/2026 tại `BAT_TU_WORKSPACE\08_R11_CLAUDE\3_PHAT_TRIEN\build_R12.3\`, đóng gói `LUAN_BAT_TU_R12.3_CLAUDE_2026-12-05.zip` SHA-256 `EEBCC9E39BE8BE8D549ED0F474A5694C015A3EB70108618213283CB5E4B318A6`, thêm `HOP_DONG_PHIEU.md` hợp đồng `1.0`, chạy `A8` cho 3 ca cục bộ và `A9` cho lá số giả `12/08/1994 07:20` nữ đạt `kiem_phieu 2.1` & `kiem_bai 2.1`, gỡ sạch dữ kiện người thật `A11`.)*
 - [x] Đưa R12.3 sang website theo mục 5 của đề xuất, ghi số đo trước và sau của bốn bộ kiểm. *(Phát hành tách riêng ở commit `32f5824`, cập nhật `doi.ts`/`can-cu.ts`/`phieu.ts`/`KhungLuan.tsx`/`kiem_khop.mjs`, `kiem_can_cu` mẫu giả `100%`, `kiem_khop` `4/4` & `7/7`, `kiem_tuong_tac_bat_tu` `55/55`, `kiem_hau_truong` `110/110`, `kiem_in` đạt 100%, `0` rò rỉ. Báo cáo ở `docs/chuyen_giao/BAO_CAO_WP12.md`.)*
-- [ ] Nhóm B khi người dùng đã quyết D5.
+- [x] Nhóm B khi người dùng đã quyết D5. *(Hoàn tất `06/12/2026` trong `build_R12.5/`, đóng gói `LUAN_BAT_TU_R12.5_2026-12-06.zip` SHA-256 `D1F913534DC02D148A04B7872C0248A6B5AEF32E0594E44C3FAB65A679E4ADB3`, bổ sung `prompts/`, `chay_tach_buoc.py` `R12-api 1.0`, `kiem_phieu.py` `2.3`, `kiem_bai.py` `2.3`, phát hành tách riêng sang `engine/bat_tu/` + `goi_bat_tu/` ở commit `ff7431a`.)*
 
 WP8 (bài nền Bát tự v1) dựa trên hợp đồng dữ liệu C1, nên làm C1 trước WP8.
 
