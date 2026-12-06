@@ -5,11 +5,12 @@
      lý giải dùng trường "căn cứ" và lời kỹ thuật của cơ chế được trỏ tới.
    - Bài → lá số chỉ ở tab căn cứ: rê hoặc chạm chip, ô căn cứ, sợi chỉ thì chữ căn cứ sáng lên. */
 import { BAT_TU as BT_C, LUAN as L } from "@/chu/vi";
-import { createContext, useContext, useState } from "react";
+import { createContext, useContext, useState, type ReactNode } from "react";
 import type { BaiLuan, ChuongBai, Khoi, KetLuan, MucBai, PhieuLuan } from "@/lib/bat-tu/doi";
 import { CHUONG_TAB, doChacHienThi } from "@/lib/bat-tu/doi";
 import { chipCanCu, chuTrong, khopQH, qhTrong, type Chip } from "@/lib/bat-tu/can-cu";
 import { MA_HANH, TEN_TRU, TRU, hanhCua, hanChu, maO, type Phieu, type PhieuMay, type QuanHe } from "@/lib/bat-tu/phieu";
+import { MO_TA_CHI, MO_TA_NHAT_CHU, MO_TA_QUAN_HE, MO_TA_THAP_THAN, MO_TA_TRUONG_SINH, giaiNghiaCungVi } from "@/lib/bat-tu/tu-dien";
 import { dvHienTai, namDV, ngayGon, thangCuaCuaSo } from "@/lib/bat-tu/van";
 import type { Chon } from "./BanTuTru";
 import type { ChonVan } from "./ThuocVan";
@@ -25,7 +26,7 @@ export type Che = "doc" | "cancu";
 /** Câu miễn trừ cuối chương Sức khỏe, đúng nguyên văn skill (engine/bat_tu/domains/06_SUC_KHOE.md, scripts/kiem_bai.py). */
 export const KHUYEN_CAO_7 = "Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ.";
 
-type NC = {
+export type NC = {
   p: Phieu; may: PhieuMay; qh: QuanHe[]; pl: PhieuLuan | null; che: Che; ma: string; hep: boolean;
   /** rê (ghim = false) hoặc chạm, bấm (ghim = true) vào căn cứ: làm sáng chữ trên bàn */
   onSang: (o: string[] | null, qh: string | null, ghim: boolean) => void;
@@ -34,6 +35,9 @@ type NC = {
 };
 const Ctx = createContext<NC | null>(null);
 const useNC = () => useContext(Ctx)!;
+export function NCProvider({ value, children }: { value: NC; children: ReactNode }) {
+  return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
+}
 
 /* ---------- chữ ---------- */
 const laMaBang = (s?: string) => /^[A-ZĐ]{2,4}-\d+[a-z]?$/i.test((s || "").trim());
@@ -143,12 +147,24 @@ export function TheChon({ chon, onDong }: { chon: Chon; onDong: () => void }) {
     const cc = coChe.filter((c) => chuTrong(p, c.kyThuat).includes(chon.o));
     const ds = qh.filter((q) => q.chan.some((c) => maO(c.tru, c.vi) === chon.o));
     const doc = tenCh(cc[0]?.chuongChu ?? null);
+    const ncInfo = vi === "can" && tru === "ngay" ? MO_TA_NHAT_CHU[chu] : null;
+    const thapThanDesc = tt && MO_TA_THAP_THAN[tt] ? MO_TA_THAP_THAN[tt] : null;
+    const chiInfo = vi === "chi" ? MO_TA_CHI[chu] : null;
+    const tsTen = vi === "chi" ? x.truong_sinh_nhat_chu.he_duong_thuan_am_nghich : "";
+    const tsDesc = tsTen && MO_TA_TRUONG_SINH[tsTen] ? MO_TA_TRUONG_SINH[tsTen] : null;
     return (
       <aside className="bt-chon" aria-live="polite" tabIndex={-1} data-h={MA_HANH[hanhCua(chu)]}>
         <div className="bt-chon-h">
           <span className="bt-chon-o" lang="zh" aria-hidden="true">{hanChu(chu)}</span>
           <p><b>{L.chuChon(!!tang, chu, TEN_TRU[tru])}</b> · {hanhCua(chu)}{tt ? ` · ${tt}` : ""}{tang ? L.viTriTrong(tang.vi_tri, x.chi) : ""}</p>
           <button type="button" className="bt-x" aria-label={L.boChon} onClick={onDong}>×</button>
+        </div>
+        <div className="bt-chon-td">
+          {ncInfo ? <p><b>Nhật chủ {chu}:</b> {ncInfo.hinhAnh}. {ncInfo.netChinh} {ncInfo.diemCanLuuY}</p> : null}
+          {!ncInfo && thapThanDesc ? <p><b>{tt}:</b> {thapThanDesc}</p> : null}
+          {chiInfo ? <p><b>Địa chi {chu}:</b> {chiInfo.mua}. {chiInfo.netKhi}</p> : null}
+          {tsDesc ? <p><b>Vòng khí {tsTen}:</b> {tsDesc}</p> : null}
+          <p className="bt-chon-cv"><b>Cung vị trụ {TEN_TRU[tru]}:</b> {giaiNghiaCungVi(tru)}</p>
         </div>
         {cc.length ? <><p className="bt-chon-l">{L.coCheCoChu}</p><ul className="bt-chon-ds">{cc.map((c) => <li key={c.ma}><b>{c.ma}</b> {c.doiThuong}</li>)}</ul></> : pl ? <p className="bt-chon-l">{L.chuaCoChe}</p> : null}
         {ds.length ? <p className="bt-chon-q">{ds.map((q) => <button key={q.id} type="button" onClick={() => onChon({ kieu: "qh", id: q.id })}>{q.nhan}</button>)}</p> : null}
@@ -167,6 +183,7 @@ export function TheChon({ chon, onDong }: { chon: Chon; onDong: () => void }) {
         <button type="button" className="bt-x" aria-label={L.boChon} onClick={onDong}>×</button>
       </div>
       <p className="bt-chon-g">{q.goc.join(" · ")}</p>
+      <p className="bt-chon-td-qh">{MO_TA_QUAN_HE[q.loai]}</p>
       {cc.length ? <><p className="bt-chon-l">{L.coCheQuanHe}</p><ul className="bt-chon-ds">{cc.map((c) => <li key={c.ma}><b>{c.ma}</b> {c.doiThuong}</li>)}</ul></> : null}
       {ks.length ? <><p className="bt-chon-l">{L.ketLuanQuanHe}</p><ul className="bt-chon-ds">{ks.slice(0, 6).map((k) => <li key={k.ma}><b>{k.ma}</b> {k.loi}</li>)}</ul></> : null}
       {!cc.length && !ks.length && pl ? <p className="bt-chon-l">{L.chuaDungQuanHe}</p> : null}
@@ -192,7 +209,7 @@ function OCanCu({ k }: { k: KetLuan }) {
 }
 
 /* ---------- Tổng quan ---------- */
-function TongQuan({ bai, nguon, onChayAi, nhanNutAi, dangBatAi, loiBatAi }: { bai: BaiLuan; nguon?: string; onChayAi?: () => void; nhanNutAi?: string; dangBatAi?: boolean; loiBatAi?: string | null }) {
+function TongQuan({ bai, nguon, onChayAi, nhanNutAi, dangBatAi, loiBatAi, anNetRieng }: { bai: BaiLuan; nguon?: string; onChayAi?: () => void; nhanNutAi?: string; dangBatAi?: boolean; loiBatAi?: string | null; anNetRieng?: boolean }) {
   const { p, may, qh, pl, che, onChuong } = useNC();
   const tom = bai.mo.find((m) => /^Tóm tắt/i.test(m.ten));
   const doan = (tom?.khoi || []).filter((k): k is Extract<Khoi, { kieu: "doan" }> => k.kieu === "doan").map((k) => k.text);
@@ -229,7 +246,7 @@ function TongQuan({ bai, nguon, onChayAi, nhanNutAi, dangBatAi, loiBatAi }: { ba
       <div className="bt-vb">{conLai.map((s, i) => <p key={i} className="sum"><Inl s={bocDamCauDau(s)} /></p>)}</div>
       {khac.map((m, i) => <div key={i} className="bt-vb"><Muc m={m} /></div>)}
 
-      {pl?.chanDung.length ? (
+      {!anNetRieng && pl?.chanDung.length ? (
         <section className="bt-blk">
           <h3>{L.netRieng}</h3>
           <div className="bt-net-r">
@@ -403,7 +420,7 @@ function TheT5({ t5, ma, chips }: { t5: Record<string, string>; ma: string; chip
 }
 
 /* ---------- Vận trình ---------- */
-function VanTrinh({ bai, van }: { bai: BaiLuan; van: ChonVan }) {
+function VanTrinh({ bai, van, thuocVan }: { bai: BaiLuan; van: ChonVan; thuocVan?: ReactNode }) {
   const { p, pl, che } = useNC();
   const c10 = bai.chuong.find((c) => c.so === 10);
   const bang = c10?.muc.find((m) => /Bảng/i.test(m.ten))?.khoi.find((k): k is Extract<Khoi, { kieu: "bang" }> => k.kieu === "bang");
@@ -424,7 +441,7 @@ function VanTrinh({ bai, van }: { bai: BaiLuan; van: ChonVan }) {
   const dsNam = [...new Set([...p.luu_nien.map((x) => x.nam), ...(pl?.nam.map((x) => x.nam) || [])])].sort();
   return (
     <div className="bt-van">
-      <div className="bt-vb"><h2 className="bt-ch-t">{c10?.ten || L.van.tieuDe}</h2>{c10 ? <Khois ds={c10.khoi} /> : null}</div>
+      <div className="bt-vb"><h2 className="bt-ch-t">{c10?.ten || L.van.tieuDe}</h2>{thuocVan}{c10 ? <Khois ds={c10.khoi} /> : null}</div>
       <section className="bt-blk">
         <h3>{L.van.cacDaiVan}</h3>
         {che === "cancu" && pl?.dv ? <p className="bt-ghi">{pl.dv}</p> : null}
@@ -514,16 +531,15 @@ export function LoiLuan({ loi, onThuLai }: { loi: string; onThuLai: () => void }
 }
 
 /* ---------- khung ---------- */
-export type KhungProps = NC & { chuong: string; bai: BaiLuan; van: ChonVan; chon: Chon | null; nguon?: string; onChayAi?: () => void; nhanNutAi?: string; dangBatAi?: boolean; loiBatAi?: string | null; onBoChon: () => void };
+export type KhungProps = NC & { chuong: string; bai: BaiLuan; van: ChonVan; chon: Chon | null; nguon?: string; onChayAi?: () => void; nhanNutAi?: string; dangBatAi?: boolean; loiBatAi?: string | null; onBoChon: () => void; thuocVan?: ReactNode; anNetRieng?: boolean };
 export default function KhungLuan(props: KhungProps) {
-  const { chuong, bai, van, chon, nguon, onChayAi, nhanNutAi, dangBatAi, loiBatAi, onBoChon } = props;
+  const { chuong, bai, van, nguon, onChayAi, nhanNutAi, dangBatAi, loiBatAi, thuocVan, anNetRieng } = props;
   const c = CHUONG_TAB.find((x) => x[0] === chuong);
   const cb = c && c[2] && c[2] <= 9 ? bai.chuong.find((x) => x.so === c[2]) : null;
   return (
     <Ctx.Provider value={props}>
       <div className="bt-noi" data-mode={props.che}>
-        {chon ? <TheChon chon={chon} onDong={onBoChon} /> : null}
-        {chuong === "tong" ? <TongQuan bai={bai} nguon={nguon} onChayAi={onChayAi} nhanNutAi={nhanNutAi} dangBatAi={dangBatAi} loiBatAi={loiBatAi} /> : chuong === "van" ? <VanTrinh bai={bai} van={van} /> : cb ? <Chuong c={cb} /> : <p className="bt-kd">{L.chuaCoChuong}</p>}
+        {chuong === "tong" ? <TongQuan bai={bai} nguon={nguon} onChayAi={onChayAi} nhanNutAi={nhanNutAi} dangBatAi={dangBatAi} loiBatAi={loiBatAi} anNetRieng={anNetRieng} /> : chuong === "van" ? <VanTrinh bai={bai} van={van} thuocVan={thuocVan} /> : cb ? <Chuong c={cb} /> : <p className="bt-kd">{L.chuaCoChuong}</p>}
       </div>
     </Ctx.Provider>
   );

@@ -92,6 +92,9 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
             <span key={t} className="bt-c"><small>{t}</small>{ds.map((h) => <b key={h} data-h={MA_HANH[h]} className="bt-c-h">{h}</b>)}</span>
           ) : null) : null}
         </div>
+        <p className="bt-nh-luuy">
+          Phần trăm chỉ đo độ có mặt của tám chữ trên bàn. Không tự suy thiếu hành nào là phải đi bù màu sắc hay đồ vật hành đó; hành hợp hay kỵ xét theo mùa sinh và toàn bài.
+        </p>
       </div>
     </section>
   );

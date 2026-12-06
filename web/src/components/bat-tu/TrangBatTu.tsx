@@ -19,11 +19,13 @@ import { BO_TINH, DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import { chuanBiIn, docAnTen, ghiAnTen, giuIn, sinhIn, tenIn } from "@/lib/in";
 import { CHUONG_TAB, type BaiLuan, type PhieuLuan } from "@/lib/bat-tu/doi";
 import { MA_HANH, TEN_TRU, TRU, amDuong, hanChu, hanhCua, quanHeNguyenCuc, type Phieu, type PhieuMay, type QuanHe, type Tru } from "@/lib/bat-tu/phieu";
+import { MO_TA_NHAT_CHU } from "@/lib/bat-tu/tu-dien";
 import { dvHienTai, namDV } from "@/lib/bat-tu/van";
 import BanTuTru, { ChuGiai, XuongBan, type Chon } from "./BanTuTru";
 import KhoiNguHanh, { docNen } from "./KhoiNguHanh";
+import { KhoiDucKet, PhuLucLapTru } from "./KhoiKet";
 import ThuocVan, { type ChonVan } from "./ThuocVan";
-import KhungLuan, { DangLuan, LoiLuan, type Che, type TienDo, type TrangThaiBai } from "./KhungLuan";
+import KhungLuan, { DangLuan, LoiLuan, NCProvider, TheChon, type Che, type TienDo, type TrangThaiBai } from "./KhungLuan";
 import { luanBatTuNen, taiGoiBatTu, type GoiBatTu } from "@/lib/luan/bat-tu";
 import { chepVanBan, taoVanBanAIBatTu } from "@/lib/xuat-ai";
 
@@ -55,6 +57,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const [mtab, setMtab] = useState<MTab>(() => (typeof location !== "undefined" && docHash().get("c") ? "luan" : "laso"));
   const [aiMo, setAiMo] = useState(false);
   const [che, setChe] = useState<Che>(() => (docHash().get("t") === "can-cu" ? "cancu" : "doc"));
+  const [kieuDoc, setKieuDoc] = useState<"lien" | "mot">("lien");
   const [chuong, setChuong] = useState(() => { const c = docHash().get("c"); return Object.entries(SLUG).find(([, v]) => v === c)?.[0] || "tong"; });
   const [chon, setChon] = useState<Chon | null>(null);
   const [ro, setRo] = useState<{ o: string[]; qh: string | null } | null>(null);
@@ -348,12 +351,12 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   }, [cuonId]);
 
   const veLuan = useCallback(() => {
-    setMtab("luan");
-    cuonId("rc");
-    if (laMobile()) {
-      requestAnimationFrame(() => requestAnimationFrame(() => (document.querySelector(".bt-chon") as HTMLElement | null)?.focus({ preventScroll: true })));
-    }
-  }, [cuonId]);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      const el = document.querySelector(".bt-chon") as HTMLElement | null;
+      if (laMobile()) el?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth", block: "nearest" });
+      el?.focus({ preventScroll: true });
+    }));
+  }, []);
 
   const onChon = useCallback((c: Chon | null) => {
     setChon(c);
@@ -388,7 +391,12 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
     cuonToi(id);
   }, []);
 
-  const onChuong = useCallback((k: string) => { setChuong(k); cuonToi("rc"); }, []);
+  const onChuong = useCallback((k: string) => {
+    setChuong(k);
+    setMtab("luan");
+    if (kieuDoc === "lien") cuonToi(`bt-sec-${k}`);
+    else cuonToi("rc");
+  }, [kieuDoc]);
 
   useEffect(() => {
     const f = (e: KeyboardEvent) => {
@@ -458,13 +466,16 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
 
   const tabPhim = (e: React.KeyboardEvent<HTMLDivElement>) => {
     const it = [...e.currentTarget.querySelectorAll<HTMLButtonElement>("[data-chuong]")], k = it.indexOf(document.activeElement as HTMLButtonElement);
-    if (k < 0 || (e.key !== "ArrowRight" && e.key !== "ArrowLeft")) return;
+    const tien = e.key === "ArrowRight" || e.key === "ArrowDown";
+    const lui = e.key === "ArrowLeft" || e.key === "ArrowUp";
+    if (k < 0 || (!tien && !lui)) return;
     e.preventDefault();
-    const n = it[(k + (e.key === "ArrowRight" ? 1 : it.length - 1)) % it.length];
+    const n = it[(k + (tien ? 1 : it.length - 1)) % it.length];
     n.focus();
     onChuong(n.dataset.chuong!);
   };
   const nc = la ? { p: la.p, may: la.may, qh: la.qh, pl, che, ma: hs.ma, hep, onSang, onChuong, onChon } : null;
+  const coNetRiengT1 = Boolean(pl?.chanDung.length);
 
   const hanhDongTai = (
     <div className="tai">
@@ -509,6 +520,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const canNC = la?.p.nhat_chu.can || "";
   const hanhNC = canNC ? hanhCua(canNC) : "";
   const slugNC = hanhNC ? MA_HANH[hanhNC] : "moc";
+  const ncInfoT1 = MO_TA_NHAT_CHU[canNC];
 
   return (
     <div className="alt-page">
@@ -544,14 +556,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
             </div>
           ) : (
             <>
-              <BanTuTru id="ban" p={ls.p} qh={ls.qh} hienTang={hienTang} chon={chon} sang={sangHien?.o || null} sangQh={sangHien?.qh || null} onChon={onChon} />
-              <div className="bt-ban-tools">
-                <ChuGiai />
-                <label className="bt-sw"><input type="checkbox" checked={hienTang} onChange={(e) => setHienTang(e.target.checked)} /><span>{C.hienTang}</span></label>
-              </div>
-              <p className="sr" role="status" aria-live="polite">{docSang}</p>
-
-              {/* TẦNG 2: KHỐI ẤN TRÒN NHẬT CHỦ */}
+              {/* TẦNG 1: CHÂN DUNG CỐT LÕI MỞ ĐẦU (NHẬT CHỦ + ĐỊNH GIỌNG + NÉT RIÊNG) */}
               <section className="bt-nc-card khung-kep" data-h={slugNC} aria-label="Ấn Nhật chủ">
                 <div className="bt-nc-an">
                   <span className="bt-nc-ring" aria-hidden="true" />
@@ -561,6 +566,12 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
                 <div className="bt-nc-info">
                   <span className="alt-eyebrow">NHẬT CHỦ · TRỤ NGÀY</span>
                   <h2>{canNC} ({amDuong(canNC)} {hanhNC})</h2>
+                  {ncInfoT1 ? (
+                    <p className="bt-nc-mota">
+                      <b>{ncInfoT1.hinhAnh}.</b> {ncInfoT1.netChinh}
+                    </p>
+                  ) : null}
+                  {pl?.dinhGiong ? <p className="bt-nc-dinhgiong">“{pl.dinhGiong}”</p> : null}
                   <p>
                     Sinh trụ Ngày <b>{ls.p.tu_tru[2].can_chi}</b> · Lệnh tháng <b>{ls.p.tu_tru[1].chi}</b> ({ls.p.tu_tru[1].thap_than_can}).{" "}
                     {ls.may.cach_may?.cach ? `Cách cục sơ bộ: ${ls.may.cach_may.cach}.` : ""}
@@ -572,28 +583,40 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
                       {nen.ky.length ? <span><b>Kỵ:</b> {nen.ky.join(", ")}</span> : null}
                     </div>
                   ) : null}
+                  {pl?.chanDung.length ? (
+                    <div className="bt-nc-net" aria-label="Nét riêng của lá số">
+                      {pl.chanDung.map((c) => (
+                        <article key={c.ma} className="bt-nc-net-item">
+                          <p>{c.net}</p>
+                          {c.khongPhai ? <small><b>Không phải:</b> {c.khongPhai}</small> : null}
+                        </article>
+                      ))}
+                    </div>
+                  ) : null}
                 </div>
               </section>
 
-              {/* TẦNG 3: KHỐI NGŨ HÀNH (VÒNG TƯƠNG SINH CHẠY + 5 THANH LỰC) */}
-              <KhoiNguHanh may={ls.may} nhatChu={ls.p.nhat_chu.can} nen={nen} thanBai={pl?.nc?.["thân"]} />
+              {/* TẦNG 2: BÀN 4 TRỤ + TỪ ĐIỂN CHẠM + KHỐI NGŨ HÀNH */}
+              <BanTuTru id="ban" p={ls.p} qh={ls.qh} hienTang={hienTang} chon={chon} sang={sangHien?.o || null} sangQh={sangHien?.qh || null} onChon={onChon} />
+              <div className="bt-ban-tools">
+                <ChuGiai />
+                <label className="bt-sw"><input type="checkbox" checked={hienTang} onChange={(e) => setHienTang(e.target.checked)} /><span>{C.hienTang}</span></label>
+              </div>
+              {chon && nc ? (
+                <NCProvider value={nc}>
+                  <TheChon chon={chon} onDong={() => setChon(null)} />
+                </NCProvider>
+              ) : null}
+              <p className="sr" role="status" aria-live="polite">{docSang}</p>
 
-              {/* TẦNG 4: TRỤC ĐẠI VẬN HÌNH THOI 45° + 10 LƯU NIÊN + LƯU NGUYỆT */}
-              <ThuocVan
-                p={ls.p}
-                pl={pl}
-                chon={van}
-                onDV={(i) => moVan({ dv: i, nam: null, thang: null }, "dai", `dv-${i}`)}
-                onNam={(y) => moVan({ dv: dvCuaNam(ls.p, y), nam: y, thang: null }, "nien", `nam-${y}`)}
-                onThang={(y, t) => moVan({ dv: dvCuaNam(ls.p, y), nam: y, thang: t }, "nguyet", `cs-${y}-${t}`)}
-              />
+              <KhoiNguHanh may={ls.may} nhatChu={ls.p.nhat_chu.can} nen={nen} thanBai={pl?.nc?.["thân"]} />
 
               {ls.p.canh_bao.length ? <p className="bt-cb">{ls.p.canh_bao.join(" ")}</p> : null}
             </>
           )}
         </section>
 
-        {/* TẦNG 5: KHUNG LUẬN THƯ TỊCH 6+5 CHƯƠNG */}
+        {/* TẦNG 3 & 4: SÁCH LUẬN LIỀN MẠCH 10 CHƯƠNG + THƯỚC VẬN Ở CHƯƠNG 10 + 2 KHỐI KẾT */}
         <main className="rcol bt-luan" id="rc">
           <div className="bt-luan-top">
             <div>
@@ -611,58 +634,116 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
                 <button type="button" data-che="doc" aria-pressed={che === "doc"} onClick={() => datChe("doc")}>{C.docBai}</button>
                 <button type="button" data-che="cancu" aria-pressed={che === "cancu"} onClick={() => datChe("cancu")}>{C.xemCanCu}</button>
               </div>
+              {coTab ? (
+                <div className="bt-kieu" role="group" aria-label="Kiểu hiển thị bài luận">
+                  <button type="button" data-kieu="lien" aria-pressed={kieuDoc === "lien"} onClick={() => setKieuDoc("lien")}>Đọc liền mạch</button>
+                  <button type="button" data-kieu="mot" aria-pressed={kieuDoc === "mot"} onClick={() => setKieuDoc("mot")}>Từng chương</button>
+                </div>
+              ) : null}
               <button type="button" className="tv-ve-laso" onClick={() => cuonId("lcol")}>
                 ↑ Về lá số
               </button>
             </div>
           </div>
 
-          {coTab ? (
-            <div className="tabs tabs-2h tabs-bt" role="tablist" aria-label={C.chuong} onKeyDown={tabPhim}>
-              {CHUONG_TAB.map(([k, t]) => (
-                <button key={k} type="button" role="tab" id={`tab-${k}`} aria-controls="bt-panel" data-chuong={k} aria-selected={chuong === k} tabIndex={chuong === k ? 0 : -1} onClick={() => onChuong(k)}>
-                  {t}
-                </button>
-              ))}
-            </div>
-          ) : null}
+          <div className={`bt-sach-grid${coTab && kieuDoc === "lien" ? " co-lien" : ""}`}>
+            {coTab ? (
+              <div className="tabs tabs-2h tabs-bt" role="tablist" aria-label={C.chuong} onKeyDown={tabPhim}>
+                {CHUONG_TAB.map(([k, t]) => (
+                  <button key={k} type="button" role="tab" id={`tab-${k}`} aria-controls="bt-panel" data-chuong={k} aria-selected={chuong === k} tabIndex={chuong === k ? 0 : -1} onClick={() => onChuong(k)}>
+                    {t}
+                  </button>
+                ))}
+              </div>
+            ) : null}
 
-          <div className="bt-luan-than">
-            {!nc ? <p className="dang-tai">{C.dangLap}</p>
-              : bai.trang_thai === "tai" ? <p className="dang-tai">{C.dangTaiBai}</p>
-              : bai.trang_thai === "loi" ? <LoiLuan loi={bai.loi} onThuLai={() => { setGia(null); setBai({ trang_thai: "tai" }); setLanTai((n) => n + 1); }} />
-              : bai.trang_thai === "nen" && !baiL ? (
-                ttGoi === "loi"
-                  ? <LoiLuan loi={C.khongTaiGoi} onThuLai={thuLaiGoi} />
-                  : <p className="dang-tai">{C.dangTaiBai}</p>
-              )
-              : !dangXemNen && bai.trang_thai === "dang" ? (
-                dangMo != null && baiL ? (
-                  <>
-                    <button type="button" className="bt-lui" onClick={() => setDangMo(null)}>{C.tienDo}</button>
-                    <KhungLuan {...nc} chuong={CHUONG_TAB.find((x) => x[2] === dangMo)?.[0] || "tong"} bai={baiL} van={van} chon={chon} nguon={nguonHien} onBoChon={() => setChon(null)} />
-                  </>
-                ) : <DangLuan td={bai.tien_do} mo={dangMo} onMo={setDangMo} onDocNen={dangLuanThat ? () => setNguonDoc("nen") : undefined} onDung={dangLuanThat ? dungAiSau : undefined} />
-              )
-              : baiL ? (
-                <div role="tabpanel" id="bt-panel" aria-labelledby={`tab-${chuong}`}>
-                  <KhungLuan
-                    {...nc}
-                    chuong={chuong}
-                    bai={baiL}
-                    van={van}
-                    chon={chon}
-                    nguon={nguonHien}
-                    onChayAi={dangLuanThat ? () => setNguonDoc("sau") : (!coBaiSau && bai.trang_thai === "nen" && bai.co_ai ? chayAiSau : undefined)}
-                    nhanNutAi={dangLuanThat && bai.trang_thai === "dang" ? C.dangChayAiNen(bai.tien_do.xong, bai.tien_do.tong) : (tienDoTam ? C.tiepTucAi(tienDoTam.xong, tienDoTam.tong) : undefined)}
-                    dangBatAi={dangBatAi}
-                    loiBatAi={loiBatAi}
-                    onBoChon={() => setChon(null)}
-                  />
-                </div>
-              )
-              : ttGoi === "loi" ? <LoiLuan loi={C.khongTaiGoi} onThuLai={thuLaiGoi} />
-              : <p className="dang-tai">{C.dangTaiBai}</p>}
+            <div className="bt-luan-than">
+              {!nc ? <p className="dang-tai">{C.dangLap}</p>
+                : bai.trang_thai === "tai" ? <p className="dang-tai">{C.dangTaiBai}</p>
+                : bai.trang_thai === "loi" ? <LoiLuan loi={bai.loi} onThuLai={() => { setGia(null); setBai({ trang_thai: "tai" }); setLanTai((n) => n + 1); }} />
+                : bai.trang_thai === "nen" && !baiL ? (
+                  ttGoi === "loi"
+                    ? <LoiLuan loi={C.khongTaiGoi} onThuLai={thuLaiGoi} />
+                    : <p className="dang-tai">{C.dangTaiBai}</p>
+                )
+                : !dangXemNen && bai.trang_thai === "dang" ? (
+                  dangMo != null && baiL ? (
+                    <>
+                      <button type="button" className="bt-lui" onClick={() => setDangMo(null)}>{C.tienDo}</button>
+                      <KhungLuan {...nc} chuong={CHUONG_TAB.find((x) => x[2] === dangMo)?.[0] || "tong"} bai={baiL} van={van} chon={null} nguon={nguonHien} onBoChon={() => setChon(null)} />
+                    </>
+                  ) : <DangLuan td={bai.tien_do} mo={dangMo} onMo={setDangMo} onDocNen={dangLuanThat ? () => setNguonDoc("nen") : undefined} onDung={dangLuanThat ? dungAiSau : undefined} />
+                )
+                : baiL && la ? (() => {
+                  const thuocVanEl = (
+                    <ThuocVan
+                      p={la.p}
+                      pl={pl}
+                      chon={van}
+                      onDV={(i) => moVan({ dv: i, nam: null, thang: null }, "dai", `dv-${i}`)}
+                      onNam={(y) => moVan({ dv: dvCuaNam(la.p, y), nam: y, thang: null }, "nien", `nam-${y}`)}
+                      onThang={(y, t) => moVan({ dv: dvCuaNam(la.p, y), nam: y, thang: t }, "nguyet", `cs-${y}-${t}`)}
+                    />
+                  );
+                  const chayAiFn = dangLuanThat ? () => setNguonDoc("sau") : (!coBaiSau && bai.trang_thai === "nen" && bai.co_ai ? chayAiSau : undefined);
+                  const nhanAiStr = dangLuanThat && bai.trang_thai === "dang" ? C.dangChayAiNen(bai.tien_do.xong, bai.tien_do.tong) : (tienDoTam ? C.tiepTucAi(tienDoTam.xong, tienDoTam.tong) : undefined);
+                  return (
+                    <div role="tabpanel" id="bt-panel" aria-labelledby={`tab-${chuong}`}>
+                      {kieuDoc === "lien" ? (
+                        <>
+                          {CHUONG_TAB.map(([k]) => (
+                            <section key={k} id={`bt-sec-${k}`} className="bt-sec-ch" data-sec={k}>
+                              <KhungLuan
+                                {...nc}
+                                chuong={k}
+                                bai={baiL}
+                                van={van}
+                                chon={null}
+                                nguon={nguonHien}
+                                anNetRieng={coNetRiengT1}
+                                thuocVan={k === "van" ? thuocVanEl : undefined}
+                                onChayAi={k === "tong" ? chayAiFn : undefined}
+                                nhanNutAi={k === "tong" ? nhanAiStr : undefined}
+                                dangBatAi={k === "tong" ? dangBatAi : false}
+                                loiBatAi={k === "tong" ? loiBatAi : null}
+                                onBoChon={() => setChon(null)}
+                              />
+                            </section>
+                          ))}
+                          <KhoiDucKet bai={baiL} pl={pl} nen={nen} namXem={namXem} />
+                          <PhuLucLapTru p={la.p} hs={hs} />
+                        </>
+                      ) : (
+                        <>
+                          <KhungLuan
+                            {...nc}
+                            chuong={chuong}
+                            bai={baiL}
+                            van={van}
+                            chon={null}
+                            nguon={nguonHien}
+                            anNetRieng={coNetRiengT1}
+                            thuocVan={chuong === "van" ? thuocVanEl : undefined}
+                            onChayAi={chayAiFn}
+                            nhanNutAi={nhanAiStr}
+                            dangBatAi={dangBatAi}
+                            loiBatAi={loiBatAi}
+                            onBoChon={() => setChon(null)}
+                          />
+                          {chuong === "van" ? (
+                            <>
+                              <KhoiDucKet bai={baiL} pl={pl} nen={nen} namXem={namXem} />
+                              <PhuLucLapTru p={la.p} hs={hs} />
+                            </>
+                          ) : null}
+                        </>
+                      )}
+                    </div>
+                  );
+                })()
+                : ttGoi === "loi" ? <LoiLuan loi={C.khongTaiGoi} onThuLai={thuLaiGoi} />
+                : <p className="dang-tai">{C.dangTaiBai}</p>}
+            </div>
           </div>
 
           <details className="tv-ai-drawer" id="hoi-ai" open={aiMo} onToggle={(e) => setAiMo(e.currentTarget.open)}>
@@ -690,8 +771,8 @@ function cuonToi(id: string) {
   requestAnimationFrame(() => requestAnimationFrame(() => {
     const el = document.getElementById(id);
     if (!el) return;
-    if (id === "rc") {
-      if (el.getBoundingClientRect().top < 0) el.scrollIntoView({ block: "start" });
+    if (id === "rc" || id.startsWith("bt-sec-")) {
+      el.scrollIntoView({ block: "start", behavior: reduce() ? "auto" : "smooth" });
     } else el.scrollIntoView({ block: "center", behavior: reduce() ? "auto" : "smooth" });
   }));
 }
