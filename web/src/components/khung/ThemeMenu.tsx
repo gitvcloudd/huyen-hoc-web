@@ -9,7 +9,8 @@ function IconTheme({ theme }: { theme: Theme }) {
     return (
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path
-          d="M20.2 14.5A8.5 8.5 0 0 1 9.5 3.8a8.5 8.5 0 1 0 10.7 10.7Z"
+          d="M19.8 14.3a8.2 8.2 0 0 1-10.1-10.1 8.2 8.2 0 1 0 10.1 10.1Z"
+          transform="translate(0.75 -0.75)"
           fill="none"
           stroke="currentColor"
           strokeWidth="1.7"

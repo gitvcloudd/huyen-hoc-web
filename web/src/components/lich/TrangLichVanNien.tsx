@@ -146,7 +146,7 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
             <div className="alt-cal-bar">
               <button type="button" className="alt-btn-sec" onClick={() => doiThang(-1)}>{C.thangTruoc}</button>
               <div className="alt-cal-title">
-                <h2>Tháng {mThang} / {yThang}</h2>
+                <h2 className="sr">Tháng {mThang} / {yThang}</h2>
                 <div className="alt-cal-selects">
                   <select aria-label="Tháng dương" value={mThang} onChange={(e) => setThangChon({ m: +e.target.value, y: yThang })}>
                     {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}

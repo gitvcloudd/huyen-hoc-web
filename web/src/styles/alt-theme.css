@@ -47,6 +47,9 @@
   --c-radar:#9A2A1E; --c-radar-fill:#9E7528; --c-card-ico:#705014; --c-chip-k:#705014;
   --c-seg-track:#EBE3D4; --c-seg-on:#FBF8F2; --c-seg-on-fg:#231E1A; --c-seg-edge:#D9CEBC; --c-seg-mark:#9A2A1E;
   --c-btn-dark:#9A2A1E; --c-btn-dark-fg:#FBF8F2;
+  --c-btn-grad:linear-gradient(180deg,#A12D20 0%,#862016 100%);
+  --c-btn-ring:rgba(241,217,149,.45);
+  --c-tassel-cord:#C99A4B; --c-tassel-cap-hi:#E4BD72; --c-tassel-cap-lo:#8A6326; --c-tassel-a:#9A2A1E; --c-tassel-b:#C94534;
   --c-pick-bg:#F4E8CE; --c-pick-edge:#9E7528; --c-pick-fg:#705014;
   --c-accent-ink:#9A2A1E;
   --c-tt-bg:#231E1A; --c-tt-fg:#FBF8F2;
@@ -85,6 +88,9 @@
   --c-radar:#6B4C12; --c-radar-fill:#9A7125; --c-card-ico:#6B4C12; --c-chip-k:#6B4C12;
   --c-seg-track:#E5D8C2; --c-seg-on:#FAF4E8; --c-seg-on-fg:#211C18; --c-seg-edge:#D3C5AE; --c-seg-mark:#9A7125;
   --c-btn-dark:#7A5818; --c-btn-dark-fg:#FFF9EE;
+  --c-btn-grad:linear-gradient(180deg,#7E5B19 0%,#634611 100%);
+  --c-btn-ring:rgba(241,217,149,.42);
+  --c-tassel-cord:#C99A4B; --c-tassel-cap-hi:#E4BD72; --c-tassel-cap-lo:#7E5B19; --c-tassel-a:#8A261B; --c-tassel-b:#B83E30;
   --c-pick-bg:#F2E4C4; --c-pick-edge:#9A7125; --c-pick-fg:#6B4C12;
   --c-accent-ink:#6B4C12;
   --c-tt-bg:#211C18; --c-tt-fg:#FAF4E8;
@@ -123,6 +129,9 @@
   --c-radar:#D9B366; --c-radar-fill:#D9B366; --c-card-ico:#E0BD72; --c-chip-k:#E0BD72;
   --c-seg-track:#15120E; --c-seg-on:#241F18; --c-seg-on-fg:#F2E8D4; --c-seg-edge:#382E1E; --c-seg-mark:#E0BD72;
   --c-btn-dark:#D9B366; --c-btn-dark-fg:#14100C;
+  --c-btn-grad:linear-gradient(115deg,#C99E4C 0%,#E5C37A 50%,#C49845 100%);
+  --c-btn-ring:rgba(20,16,12,.28);
+  --c-tassel-cord:#C99A4B; --c-tassel-cap-hi:#F1D995; --c-tassel-cap-lo:#8A6326; --c-tassel-a:#8A6326; --c-tassel-b:#C99A4B;
   --c-pick-bg:#2D2414; --c-pick-edge:#D9B366; --c-pick-fg:#E0BD72;
   --c-accent-ink:#E0BD72;
   --c-tt-bg:#D9B366; --c-tt-fg:#14100C;

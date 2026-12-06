@@ -27,15 +27,6 @@ const MAU_LA_SO = lap({
   nam: 2026,
 });
 
-// 45 hạt sao nền Hero tính tất định để khớp SSR/CSR 100%
-const HAT_SAO = Array.from({ length: 45 }, (_, i) => {
-  const x = ((i * 73 + 17) % 94) + 3;
-  const y = ((i * 41 + 11) % 88) + 6;
-  const s = i % 3 === 0 ? 3 : 2;
-  const d = ((i * 0.37) % 4).toFixed(2);
-  return { x: `${x}%`, y: `${y}%`, s, d: `${d}s` };
-});
-
 const NHOM_CONG_CU = [
   {
     han: "命",
@@ -107,9 +98,9 @@ function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
                   {/* Mặt trước sáng */}
                   <div className="cg-face cg-truoc">
                     {laNamNay ? <span className="cg-badge-nam">Năm {namAm}</span> : null}
+                    <ChuTrienDiaChi idx={idx} className="cg-trien" aria-hidden="true" />
                     <div className="cg-hinh" aria-hidden="true">
                       <LinhThuCoDai idx={idx} className="cg-thu" />
-                      <ChuTrienDiaChi idx={idx} className="cg-trien" />
                     </div>
                     <h3>Tuổi {g.chi}</h3>
                     <p className="cg-con">Con {g.ten}</p>
@@ -121,7 +112,7 @@ function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
                       aria-label={`Lật xem vận tuổi ${g.chi} năm ${namAm}`}
                       onClick={() => setLatIdx(dangLat ? null : idx)}
                     >
-                      Lật xem năm {namAm} ↻
+                      Lật xem <span className="cg-flip-nam">năm </span>{namAm} ↻
                     </button>
                   </div>
 
@@ -207,7 +198,7 @@ function MinhHoa4x4() {
 
         <p className="alt-mh-note">{C.minhHoaGhiChu}</p>
         <div className="alt-mh-act">
-          <Link className="alt-btn-pri alt-cta-shimmer" href={duongDan(GIA_TU_VI, "tu-vi")}>{C.moTronLaSoMau}</Link>
+          <Link className="alt-btn-pri" href={duongDan(GIA_TU_VI, "tu-vi")}>{C.moTronLaSoMau}</Link>
           <Link className="alt-btn-sec" href="/lap-la-so?mon=tu-vi">Lập lá số của bạn</Link>
         </div>
       </div>
@@ -277,16 +268,6 @@ export default function TrangChu() {
       <main id="noi-dung" className="alt-main">
         {/* Khối 1: Hero 2 cột (0.9fr / 1.1fr) + Thiên Bàn 4 vòng đồng tâm */}
         <section className="alt-hero">
-          <div className="alt-hero-sky" aria-hidden="true">
-            {HAT_SAO.map((st, idx) => (
-              <i
-                key={idx}
-                className="alt-star"
-                style={{ left: st.x, top: st.y, width: st.s, height: st.s, animationDelay: st.d }}
-              />
-            ))}
-          </div>
-
           <div className="alt-in alt-hero-grid">
             <div className="alt-hero-l">
               <p className="alt-eyebrow alt-stagger" style={{ animationDelay: "0s" }}>{C.nhanDan}</p>
@@ -296,7 +277,7 @@ export default function TrangChu() {
               </h1>
               <p className="alt-hero-p alt-stagger" style={{ animationDelay: "0.24s" }}>{C.moTa}</p>
               <div className="alt-hero-cta alt-stagger" style={{ animationDelay: "0.36s" }}>
-                <Link className="alt-btn-pri alt-cta-shimmer alt-cta-auto" href="/lap-la-so">{C.ctaChinh} →</Link>
+                <Link className="alt-btn-pri" href="/lap-la-so">{C.ctaChinh} →</Link>
                 <a className="alt-btn-sec" href="#lich-hom-nay">{C.ctaPhu}</a>
               </div>
               <dl className="alt-stats alt-stagger" style={{ animationDelay: "0.48s" }}>

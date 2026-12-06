@@ -17,7 +17,7 @@
 .bt-khay{container:khay/inline-size;display:grid;grid-template-columns:minmax(0,1fr);gap:22px;scroll-margin-top:116px;min-width:0}
 .bt-luan{scroll-margin-top:116px;min-width:0}
 
-.bt-head-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px}
+.bt-head-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px}
 .bt-h1{margin:0;font-family:var(--f-disp);font-size:clamp(2rem,3.6vw,2.85rem);font-weight:400;color:var(--ink)}
 .bt-h1 em{font-style:italic;color:var(--son)}
 [data-theme="toi"] .bt-h1 em{color:var(--gold-hi)}
@@ -60,7 +60,7 @@
 .bt-th{display:grid;gap:2px;align-content:start}
 .bt-th b{display:block;font-family:var(--f-disp);font-size:clamp(14px,2.1cqi,18px);font-weight:400;color:var(--ink)}
 .bt-th small{display:block;margin-top:0;font-size:clamp(10px,1.5cqi,12.5px);line-height:1.28;color:var(--ink2)}
-.bt-tt{display:inline-flex;align-items:center;justify-content:center;min-height:24px;align-self:center;font-size:clamp(11px,1.65cqi,13.5px);font-weight:600;color:var(--ink2);line-height:1.2}
+.bt-tt{display:inline-flex;align-items:center;justify-content:center;min-height:28px;margin-bottom:2px;align-self:center;font-size:clamp(11px,1.65cqi,13.5px);font-weight:600;color:var(--ink2);line-height:1.2}
 
 .bt-oc{display:grid;justify-items:center;gap:2px;min-width:0}
 .bt-o{
@@ -416,7 +416,7 @@
   .bt-ban{padding-left:6px;padding-right:6px;border-radius:14px}
   .bt-cot{column-gap:5px}
   .bt-tru{border-radius:10px;padding:10px 4px}
-  .bt-th small{font-size:9.6px;line-height:1.22}
+  .bt-th small{font-size:9.8px;line-height:1.24;min-height:2.5em;display:flex;align-items:center;justify-content:center;text-wrap:balance}
   .bt-tru-chi-bg{font-size:2.4rem}
   .bt-nc-card{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding:22px 18px;gap:18px}
   .bt-nc-chips{justify-content:center}

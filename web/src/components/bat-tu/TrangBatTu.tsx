@@ -41,7 +41,7 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const [ls, setLs] = useState<LaSoBT | { loi: string } | null>(null);
   const [bai, setBai] = useState<TrangThaiBai>({ trang_thai: "tai" });
   const [lanTai, setLanTai] = useState(0);
-  const [mtab, setMtab] = useState<MTab>("luan");
+  const [mtab, setMtab] = useState<MTab>(() => (typeof location !== "undefined" && docHash().get("c") ? "luan" : "laso"));
   const [aiMo, setAiMo] = useState(false);
   const [che, setChe] = useState<Che>(() => (docHash().get("t") === "can-cu" ? "cancu" : "doc"));
   const [chuong, setChuong] = useState(() => { const c = docHash().get("c"); return Object.entries(SLUG).find(([, v]) => v === c)?.[0] || "tong"; });

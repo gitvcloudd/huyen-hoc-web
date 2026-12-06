@@ -60,7 +60,7 @@
   display:flex;align-items:center;gap:calc(5 * var(--u));width:100%;
   padding-bottom:calc(3 * var(--u));border-bottom:1px solid color-mix(in srgb,var(--rule) 70%,transparent);
 }
-.c-head .mcc{font-family:var(--f-mono);font-size:calc(10.5 * var(--u));color:var(--ink3);white-space:nowrap}
+.c-head .mcc{font-family:var(--f-ui);font-variant-numeric:tabular-nums;font-size:calc(10.5 * var(--u));color:var(--ink3);white-space:nowrap}
 .c-head .tag{
   display:inline-flex;align-items:center;gap:calc(4 * var(--u));
   font-family:var(--f-disp);font-size:calc(13 * var(--u));font-weight:700;color:var(--ink);white-space:nowrap;
@@ -194,9 +194,10 @@ svg.lines .dot.goc{fill:var(--son)}
   background:var(--paper);overflow:hidden;
 }
 .tvls-giua-vong{
-  position:absolute;width:82%;height:82%;opacity:.22;pointer-events:none;z-index:1;
-  animation:vtc-quay 180s linear infinite;
+  position:absolute;left:50%;top:50%;width:82%;height:82%;opacity:.22;pointer-events:none;z-index:1;
+  animation:vtc-quay-tam 180s linear infinite;
 }
+@keyframes vtc-quay-tam{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
 .tvls-giua-in{
   position:relative;z-index:3;width:100%;
   display:flex;flex-direction:column;align-items:center;text-align:center;gap:calc(6 * var(--u));
@@ -307,6 +308,7 @@ svg.lines .dot.goc{fill:var(--son)}
 }
 .tv-xem-nhay button:hover{border-color:var(--gold);background:var(--gold-s)}
 .tv-xem-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:auto}
+.tv-xem-foot .tv-ve-laso{min-height:52px}
 
 /* ---------- Tầng 3: 12 Đại hạn ngang, 3 thẻ vận, 4 ô Tứ Hóa ---------- */
 .tv-tang3{display:grid;gap:18px}
@@ -436,8 +438,8 @@ details.fold .in p{margin:0 0 10px}
   .c-head .ma{grid-row:1;grid-column:2;font-size:7.8px;margin-left:0}
   .c-head .mcc{grid-row:2;grid-column:1 / -1;font-size:7.8px}
   .an-menh,.an-than{width:12px;height:12px;font-size:8px}
-  .o-sao{grid-template-columns:minmax(0,1fr);gap:0}
-  .o-sao .s{white-space:normal;overflow:visible;line-height:1.22}
+  .o-sao{grid-template-columns:minmax(0,1fr)!important;row-gap:1px;gap:1px 0}
+  .o-sao .s{grid-column:1 / -1!important;grid-row:auto!important;white-space:normal;overflow:visible;line-height:1.24}
   .o-sao .s.phai{text-align:left}
   .tvls-luu .s.luu{font-size:8.2px}
   .pf{flex-direction:column;align-items:flex-start;gap:1px}
@@ -464,8 +466,11 @@ details.fold .in p{margin:0 0 10px}
   /* Mobile 4×4 sát 2 mép màn, dùng đơn vị --u nhỏ vừa vặn nhưng vẫn giữ 4×4 HTML sắc nét & nút >= 44×44px */
   .tv-tang1{margin-inline:-8px}
   .tv-tang1 .fr-c{width:100%;max-width:100%}
+  .tv-hanh-cg{gap:6px 11px;font-size:12.5px}
+  .tv-xem-foot .tv-ve-laso{min-height:48px}
   .tv-van-3{grid-template-columns:minmax(0,1fr)}
   .tv-tuhoa-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .vc .tv-nien-10 button span{font-size:10.5px;white-space:normal;line-height:1.18}
   .vc .tv-ng-12{grid-template-columns:repeat(4,minmax(0,1fr))}
   .lay{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
   .lay button{padding:6px 6px;font-size:12.5px;border-radius:10px;width:100%}
@@ -482,6 +487,7 @@ details.fold .in p{margin:0 0 10px}
 
 @media (prefers-reduced-motion:reduce){
   .tvls-giua-vong,svg.lines .ln.tamhop{animation:none!important;stroke-dashoffset:0!important}
+  .tvls-giua-vong{transform:translate(-50%,-50%)!important}
 }
 
 /* Đảm bảo trang in A4 dùng kích thước --u ổn định */

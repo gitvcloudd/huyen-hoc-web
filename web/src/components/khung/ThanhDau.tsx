@@ -3,9 +3,9 @@
    - Tầng trên (min-height: 40px): ngày dương, ngày âm, Can Chi ngày, chấm sáng Hoàng đạo/Hắc đạo + 2 lối tắt.
    - Thanh chính dính (sticky 76px, backdrop-filter blur): ấn triện 問 hình thoi 45° + Vấn Thiên Các | 6 mục Mức 3 | Hồ sơ · Theme icon · CTA pill ánh lướt.
    - Hỗ trợ lối bỏ qua bàn phím cho cả trang thường (#noi-dung) lẫn trang kết quả (#lcol, #rc). */
-import { useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useSearchParams } from "next/navigation";
 import { KHUNG, TEN_TRANG, TRANG_CHU } from "@/chu/vi";
 import { duongDan, GIA_TU_VI, ngayHien } from "@/lib/ho-so";
 import { useHomNay } from "@/lib/lich/use-hom-nay";
@@ -23,8 +23,42 @@ export const MUC_CHINH = [
   { href: "/ho-so", t: KHUNG.hoSoCuaToi, match: "/ho-so" },
 ] as const;
 
-export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolean }) {
+function NavChinh({ monMacDinh = null }: { monMacDinh?: string | null }) {
   const pathname = usePathname();
+  const sp = useSearchParams();
+  const monSearch = sp.get("mon") ?? monMacDinh;
+  return (
+    <nav className="alt-mn" aria-label={KHUNG.menuMon}>
+      {MUC_CHINH.map((x) => {
+        const active =
+          x.href === "/lap-la-so?mon=tu-vi"
+            ? Boolean((pathname === "/lap-la-so" && monSearch === "tu-vi") || pathname?.endsWith("/tu-vi"))
+            : x.href === "/lap-la-so?mon=bat-tu"
+              ? Boolean((pathname === "/lap-la-so" && monSearch === "bat-tu") || pathname?.endsWith("/bat-tu"))
+              : Boolean(x.match && (x.match === "/ho-so" ? pathname === "/ho-so" : pathname === x.match));
+        return (
+          <Link key={x.href} href={x.href} aria-current={active ? "page" : undefined}>
+            {x.t}
+          </Link>
+        );
+      })}
+    </nav>
+  );
+}
+
+function NavChinhFallback() {
+  return (
+    <nav className="alt-mn" aria-label={KHUNG.menuMon}>
+      {MUC_CHINH.map((x) => (
+        <Link key={x.href} href={x.href}>
+          {x.t}
+        </Link>
+      ))}
+    </nav>
+  );
+}
+
+export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolean }) {
   const { ngay } = useHomNay();
   const { ds } = useDanhSach();
   const [mo, setMo] = useState(false);
@@ -60,8 +94,8 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
     }
   };
 
-  const ngayDuongText = `${ngay.thuTen}, ${String(ngay.duong.day).padStart(2, "0")}/${String(ngay.duong.month).padStart(2, "0")}/${ngay.duong.year}`;
-  const ngayAmText = `${ngay.am.day}/${ngay.am.month}${ngay.am.leap ? " nhuận" : ""} âm · Ngày ${ngay.canChiNgay.label}`;
+  const ngayDuongNgan = `${String(ngay.duong.day).padStart(2, "0")}/${String(ngay.duong.month).padStart(2, "0")}`;
+  const ngayAmLabel = `${ngay.am.day}/${ngay.am.month}${ngay.am.leap ? " nhuận" : ""} âm`;
 
   return (
     <header className="alt-hdr">
@@ -77,9 +111,14 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
       <div className="alt-util">
         <div className="alt-in alt-util-in">
           <div className="alt-util-l">
-            <span>{ngayDuongText}</span>
-            <span className="alt-sep" aria-hidden="true">·</span>
-            <span>{ngayAmText}</span>
+            <span className="alt-util-txt">
+              <span className="alt-util-thu">{ngay.thuTen}, </span>
+              {ngayDuongNgan}
+              <span className="alt-util-nam">/{ngay.duong.year}</span>
+              {" · "}
+              {ngayAmLabel} · <span className="alt-util-ngay">Ngày </span>
+              {ngay.canChiNgay.label}
+            </span>
             <span className={`alt-hd-tag ${ngay.hoangDao ? "is-tot" : "is-thuong"}`}>
               <i className="alt-hd-dot" aria-hidden="true" />
               {ngay.hoangDao ? KHUNG.hoangDao : KHUNG.hacDao}
@@ -101,16 +140,9 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
             </span>
           </Link>
 
-          <nav className="alt-mn" aria-label={KHUNG.menuMon}>
-            {MUC_CHINH.map((x) => {
-              const active = Boolean(x.match && (x.match === "/ho-so" ? pathname?.startsWith("/ho-so") : pathname === x.match));
-              return (
-                <Link key={x.href} href={x.href} aria-current={active ? "page" : undefined}>
-                  {x.t}
-                </Link>
-              );
-            })}
-          </nav>
+          <Suspense fallback={<NavChinhFallback />}>
+            <NavChinh />
+          </Suspense>
 
           <div className="alt-nav-act">
             <DaLap />

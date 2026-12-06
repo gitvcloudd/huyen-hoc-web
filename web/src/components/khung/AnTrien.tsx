@@ -9,7 +9,7 @@ export default function AnTrien({ size = 48 }: { size?: number }) {
         </g>
         <text
           x="50"
-          y="61.5"
+          y="59.5"
           textAnchor="middle"
           className="an-chu"
           fontFamily='"VTC Han", serif'

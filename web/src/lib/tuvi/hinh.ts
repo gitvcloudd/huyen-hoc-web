@@ -151,10 +151,10 @@ export function ttTrong(wrap: HTMLElement, m: LaSo) {
       y = (A.y + A.h + B.y) / 2;
       posCls = "tt-edge-h";
     } else if (a !== b && r1 === r2) {
-      // 2 cặp cạnh dọc (Ngọ–Mùi hàng 1 hoặc Tý–Sửu hàng 4): vắt ngang đường kẻ dọc sát mép Thiên Bàn
+      // 2 cặp cạnh dọc (Ngọ–Mùi hàng 1 hoặc Tý–Sửu hàng 4): vắt cân trên đường ranh giữa 2 ô và Thiên Bàn
       const A = ra(a), B = ra(b);
       x = (Math.min(A.x + A.w, B.x + B.w) + Math.max(A.x, B.x)) / 2;
-      const inset = Math.max(9, 10 * u);
+      const inset = Math.max(1, Math.round(1.5 * u));
       if (r1 === 1) {
         // Sát mép trên Thiên Bàn (đáy hàng 1)
         ca.classList.add("tt-db");

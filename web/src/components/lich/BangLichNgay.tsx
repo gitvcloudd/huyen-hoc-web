@@ -122,8 +122,8 @@ export default function BangLichNgay({
         <div className="alt-gio-head">
           <h3>{LICH_UI.mucCanhGio}</h3>
           <div className="alt-gio-cg">
-            <span className="alt-dot-hd" aria-hidden="true" /> {LICH_UI.hoangDao} (6 giờ tốt)
-            {canhGioHienTai != null ? <><span className="alt-dot-now" aria-hidden="true" /> {LICH_UI.gioHienTai}</> : null}
+            <span className="alt-gio-leg"><span className="alt-dot-hd" aria-hidden="true" /> {LICH_UI.hoangDao} (6 giờ tốt)</span>
+            {canhGioHienTai != null ? <span className="alt-gio-leg"><span className="alt-dot-now" aria-hidden="true" /> {LICH_UI.gioHienTai}</span> : null}
           </div>
         </div>
         <div className="alt-gio-grid">
@@ -135,10 +135,7 @@ export default function BangLichNgay({
                 className={`alt-gio-o${g.hoangDao ? " is-hd" : ""}${isNow ? " is-now" : ""}`}
               >
                 {g.hoangDao ? (
-                  <>
-                    <span className="alt-gio-hd-pill">Hoàng đạo</span>
-                    <i className="alt-gio-hd-dot" aria-hidden="true" title={LICH_UI.hoangDao} />
-                  </>
+                  <i className="alt-gio-hd-dot" aria-hidden="true" title={LICH_UI.hoangDao} />
                 ) : null}
                 <div className="alt-gio-top">
                   <b>{g.branch}</b>
@@ -146,7 +143,7 @@ export default function BangLichNgay({
                 </div>
                 <span className="alt-gio-cc">{g.canChi.label}</span>
                 <span className="alt-gio-range">{g.range.replace("-", "–")}</span>
-                <span className="alt-gio-than">{g.hoangDao ? LICH_UI.hoangDao : g.spirit}</span>
+                <span className="alt-gio-than">{g.spirit}</span>
               </div>
             );
           })}

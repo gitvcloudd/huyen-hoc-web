@@ -11,7 +11,7 @@ export default function Page() {
     <div className="alt-page">
       <ThanhDau />
       <main id="noi-dung" className="alt-page-in">
-        <div className="alt-in alt-pp-wrap">
+        <div className="alt-in">
           <header className="alt-pg-head">
             <p className="alt-eyebrow">{C.nhan}</p>
             <h1>{C.tieuDe}</h1>

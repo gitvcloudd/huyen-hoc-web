@@ -162,14 +162,14 @@ elevation:
 
 Phân biệt rạch ròi **ba hình thái bo góc** để chấm dứt tình trạng mọi phần tử đều vo tròn `999px` như nhau:
 
-- **Ô nhập liệu (`input`, `select`) & ô canh giờ (`.alt-canh-grid button`):** bo góc **`10px`**, viền hộp **4 cạnh đồng nhất** (`1px solid var(--line)` hoặc `var(--rule)`), cao `50px` trên desktop (`46px`–`48px` mobile). Mọi thẻ `<select>` bắt buộc tắt mũi tên mặc định của hệ điều hành (`appearance: none`) và gắn mũi tên SVG căn giữa lề phải chuẩn xác theo theme (`right 11px center` trên desktop, `right 8px center` trên lưới hẹp mobile); cấm dùng bo `999px` cho `<select>`.
-- **Khay lựa chọn loại trừ (Segmented Control — `.mon-chon`, `.sx`, `.tg`, `.tl`):** vỏ khay bo **`12px`** (`padding: 3px; gap: 4px; background: var(--c-seg-track); border: 1px solid var(--rule)`), nút chọn bên trong bo **`9px`**, `min-height: 44px`. Tổng chiều cao khay `50px` thẳng hàng tuyệt đối với ô nhập `input`/`select`.
-- **Nút hành động chính (CTA), nút tiện ích đơn lẻ & huy hiệu trạng thái:** giữ dáng viên thuốc **`999px`** (`min-height: 44px` hoặc `54px` cho CTA chính).
+- **Ô nhập liệu (`input`, `select`) & ô canh giờ (`.alt-canh-grid button`):** bo góc **`10px`**, viền hộp **4 cạnh đồng nhất** (`1px solid var(--line)` hoặc `var(--rule)`), cao `52px` trên desktop (`46px`–`48px` mobile). Mọi thẻ `<select>` bắt buộc tắt mũi tên mặc định của hệ điều hành (`appearance: none`) và gắn mũi tên SVG căn giữa lề phải chuẩn xác theo theme (`right 11px center` trên desktop, `right 8px center` trên lưới hẹp mobile); cấm dùng bo `999px` cho `<select>`. Các nút điều khiển cùng hàng với `<select>` hoặc `<input>` (`.alt-day-nav`, `.alt-cal-bar`, `.alt-hs-tools`) bắt buộc đồng bộ cùng chiều cao (`46px`) và bo `10px`.
+- **Khay lựa chọn loại trừ (Segmented Control — `.mon-chon`, `.sx`, `.tg`, `.tl`):** vỏ khay bo **`12px`** (`padding: 3px; gap: 4px; background: var(--c-seg-track); border: 1px solid var(--line)`), nút chọn bên trong bo **`9px`**, `min-height: 44px`. Tổng chiều cao khay `52px` thẳng hàng tuyệt đối với ô nhập `input`/`select`.
+- **Nút hành động chính (CTA — "Thẻ bài cổ tịch"):** trên desktop dùng dáng thẻ bài vát vuông đuôi phải (`border-radius: 999px 8px 8px 999px`), phông `Tinos`, viền chỉ kim nhũ nội biên, lỗ khuy ngà và dây tua rua lụa chuyển động nhẹ `-9deg` khi di chuột (`min-height: 52px`), nút phụ đi cặp giữ vát đồng điệu và khuyên tròn rỗng; trên mobile giữ viên thuốc gọn để không gây tràn ngang.
 
 ## Motion
 
 - **Đường cong chuẩn:** `--ease: cubic-bezier(.2,.8,.2,1)` cho chuyển động không gian; `--ease-ui: cubic-bezier(.2,.7,.2,1)` cho phản hồi di chuột/bấm.
-- **Thiên Bàn đồng tâm:** vòng ngoài vạch đo xoay `100s`, vòng Địa Chi chữ Triện xoay ngược `150s`, vòng Thiên Can + 12 huy hiệu con giáp xoay `240s` kèm hiệu ứng đối xoay ngược `240s` giữ linh thú và chữ luôn đứng thẳng; hover hoặc focus bên trong tự động tạm dừng (`animation-play-state: paused`).
+- **Thiên Bàn đồng tâm:** vòng ngoài vạch đo xoay `100s`, vòng Địa Chi chữ Triện xoay ngược `150s`, vòng Thiên Can + 12 huy hiệu con giáp + lớp tia Tam hợp SVG (`.tb-tia`) đồng tốc xoay `240s` kèm hiệu ứng đối xoay ngược `240s` giữ linh thú và chữ luôn đứng thẳng; hover, focus bên trong hoặc click ghim (`.is-pinned`) tự động tạm dừng (`animation-play-state: paused`), vẽ Tam giác Tam Hợp, tia Xung Chiếu nét đứt, Kim chỉ đỏ son và tô sáng 2 tuổi Tam Hợp trên vành ngoài.
 - **Tôn trọng giảm chuyển động:** mọi animation tắt sạch dưới `@media (prefers-reduced-motion: reduce)`, và `.vtc-reveal` có cơ chế fallback bảo đảm hiển thị đủ `opacity: 1`.
 
 ## Components

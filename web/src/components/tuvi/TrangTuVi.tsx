@@ -56,7 +56,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   });
   const [tab, setTab] = useState(() => { const c = docHash().get("c"); return c && TABS.some((x) => x[0] === c) ? c : "tong"; });
   const [an, setAn] = useState<Set<string>>(new Set());
-  const [mtab, setMtab] = useState<MTab>("luan");
+  const [mtab, setMtab] = useState<MTab>(() => (typeof location !== "undefined" && docHash().get("c") ? "luan" : "laso"));
   const [zoom, setZoom] = useState(false);
   const [taiMo, setTaiMo] = useState(false);
   const [anNgay, setAnNgay] = useState(false);
@@ -342,7 +342,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
             <div className="tv-xem-foot">
               <button
                 type="button"
-                className="alt-btn-pri alt-cta-shimmer"
+                className="alt-btn-pri"
                 onClick={() => {
                   setTab(tabOf(cungXem.name));
                   cuonSmooth(rc.current);

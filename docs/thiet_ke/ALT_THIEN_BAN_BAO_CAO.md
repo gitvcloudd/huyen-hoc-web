@@ -1,9 +1,66 @@
 # Báo cáo triển khai nhánh giao diện `alt-thien-ban` (Mức 3)
 
-> **Cập nhật Vòng 3.2:** 05/12/2026 21:01 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
+> **Cập nhật Vòng 3.3:** 06/12/2026 16:47 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
 > **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
 
 ---
+
+# Phần VI · Vòng 3.3 — Chất liệu Nút Thẻ Bài Cổ Tịch, Tương tác Tam Hợp Thiên Bàn & Chuẩn hóa Căn hàng Toàn trang (06/12/2026)
+
+Thực hiện theo phản hồi trực tiếp của người dùng sau Vòng 3.2: giữ nguyên **100% bảng màu hiện tại** và bố cục **Header 2 tầng**, bảo lưu khung `1240px` kèm siết chặt mọi điểm lệch nhẹ (`2px–56px`) so với trục lề chung, **bỏ hoàn toàn đốm sao lấm tấm nền Hero**, bổ sung **chất liệu nút thẻ bài cổ tịch** có khuy tròn và tua rua lụa, đồng thời nâng cấp **hiệu ứng tương tác Thiên Bàn xoay** và chuẩn hóa căn hàng trên toàn bộ các tuyến trang Máy tính (`1440px`) & Điện thoại (`390px`).
+
+## 1. Kết quả
+
+- **Đạt trọn vẹn cả 5 yêu cầu thẩm mỹ và toàn bộ bộ kiểm kỹ thuật trên bản dựng cuối:** bỏ hẳn `HAT_SAO` / `.alt-hero-sky` cho nền giấy Hero phẳng sạch; dựng nút CTA chính theo dáng thẻ bài cổ tịch (`border-radius: 999px 8px 8px 999px`, dải gradient `--c-btn-grad` đạt chuẩn tương phản WCAG AA, viền trong vàng đồng `--c-btn-ring`, khuy ngà bên trái và tua rua lụa đung đưa nhẹ khi rê chuột) cùng cặp viền đồng bộ cho `.alt-btn-sec`; bổ sung lớp tia `<g className="tb-tia">` xoay đồng tốc `240s` với 12 huy hiệu con giáp (kim chỉ son, tam giác Tam Hợp, đường xung chiếu gạch đứt, tô nổi 2 cung Tam Hợp `.is-tamhop` và ghim/gỡ ghim bằng phím `Esc`).
+- **Xử lý dứt điểm mọi điểm lệch vi mô trên `1440px` và `390px`:** tách số thuần `12 | 13 | 6` nằm gọn **1 hàng ngang** trên màn lớn (`statTops: [654, 654, 654]`) với vạch ngăn đều; Thiên Bàn `600px` bám sát mép phải `1312px` khớp tuyệt đối với `.alt-nav-in`; thanh tiện ích `.alt-util` trên `390px` khóa **1 dòng** (`19px`, ẩn phần phụ thứ/năm/chữ `Ngày`); nút `Lật xem 2026 ↻` trên lưới `3×4` không chạm mép (`clipCount = 0`); căn giữa dấu `問`, mặt trăng khuyết tối và trục dọc toàn bộ biểu mẫu/thẻ công cụ.
+- Dựng sạch `tsc`, `eslint`, `npm run build` (`22` route), đạt trọn bộ kiểm trên cổng `3101` (`kiem_tuong_tac_tu_vi` `36/36`, `kiem_tuong_tac_bat_tu` `50/50`, `kiem_cong_cu_muc3` `22/22`, `kiem_tro_nang` `0` lỗi, `kiem_tuong_phan dong` `87/87` × 3 theme + toàn bộ ca động, `kiem_la_so_tu_vi` `0` lỗi trên 7 lá số × 5 khổ × 3 theme, `kiem_hau_truong` `109/109`, `kiem_lich` `5/5`, `kiem_khop_luan` `50/50`) và chụp lại đủ `52` ảnh đối chiếu (`0` tràn ngang, `0` lỗi console).
+
+## 2. Số đo
+
+| Hạng mục kiểm chứng | Trước Vòng 3.3 | Sau Vòng 3.3 (bản dựng cuối) |
+|---|---|---|
+| Căn hàng chỉ số Hero `12 \| 13 \| 6` (`1440px`) | Nhãn đơn vị gãy dòng, cột `6` rớt hàng 2 | **1 hàng ngang duy nhất (`statTops: [654, 654, 654]`), vạch chia `18px` đều** |
+| Khung Thiên Bàn (`1440px`) | `580px`, tia tương tác chỉ hiện ở tâm | **`600px` bám trục phải `1312px`, có `.tb-tia` Tam Hợp + Xung Chiếu xoay đồng bộ & `Esc` gỡ ghim** |
+| Thanh tiện ích `.alt-util` (`390px`) | Xuống 2 dòng, rớt dấu `·` đơn độc | **1 dòng gọn (`cao 19px`), `[• Ngày ...]` sát mép phải** |
+| Nút lật 12 thẻ con giáp `3×4` (`390px`) | `Lật xem năm 2026 ↻` chạm sát viền thẻ | **`Lật xem 2026 ↻`, `0/12` nút cắt chữ (`scrollWidth = clientWidth = 99px`)** |
+| Kiểm kiểu `tsc --noEmit` & `eslint` | 0 lỗi | **0 lỗi** |
+| Dựng `npm run build` (`next build`) | 22 route, 0 lỗi | **22 route, 0 lỗi** |
+| Tương tác Tử Vi / Bát Tự / Mức 3 (`3101`) | 36/36 · 50/50 · 22/22 | **36/36 đạt · 50/50 đạt · 22/22 đạt** |
+| Hình học lá số (`kiem_la_so_tu_vi.mjs`) | 0 lỗi | **0 lỗi (`7` lá số × `5` khổ × `3` theme + `6` cặp Tuần/Triệt & đồng vị)** |
+| Tương phản động (`kiem_tuong_phan.mjs dong`) | 87/87 × 3 + ca động đạt | **87/87 × 3 theme + toàn bộ ca động đạt (gồm `--c-btn-grad`)** |
+| Trợ năng (`kiem_tro_nang.mjs`) | 0 lỗi | **Tất cả đạt (`0` lỗi trên `390px` và `720px`)** |
+| Hậu trường / Lịch / Khớp luận | 109/109 · 5/5 · 50/50 | **109/109 · 5/5 · 50/50 (TB `15,6 ms`, max `33,3 ms`)** |
+| Đường nối Bát Tự & In PDF (lô trước 4 tinh chỉnh cuối) | 105/105 · 30/16 tr. | **`105/105` · `30` tr. Tử Vi & `16` tr. Bát Tự × 3 theme (không tác động vùng in ở 4 vá cuối)** |
+| Bộ ảnh đối chiếu (`chup_alt.mjs`) | 52 ảnh | **52 ảnh, 0 tràn ngang, 0 lỗi console, đã kiểm mắt trực tiếp** |
+
+## 3. Đã đổi gì
+
+- [vi.ts](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/chu/vi.ts): tách `TRANG_CHU.chiSo` thành số thuần (`"12"`, `"13"`, `"6"`) và nhãn thường ngắn; rút `minhHoaTieuDe` còn `"Lá số Tử Vi 4×4"` để tránh rớt dòng chữ đơn lẻ.
+- [TrangChu.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/trang-chu/TrangChu.tsx): xóa bỏ `HAT_SAO` và `.alt-hero-sky`; đẩy ấn chữ Điền Thể lên góc phải trên mỗi thẻ con giáp 3D để linh thú nằm chính tâm; rút gọn chữ hiển thị nút lật trên `390px` qua `<span className="cg-flip-nam">năm </span>`; bỏ lớp `.alt-cta-shimmer` trên `.alt-btn-pri` để nhường `::after` cho tua rua lụa.
+- [ThienBanSvg.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/trang-chu/ThienBanSvg.tsx): bổ sung nhóm `<g className="tb-tia">` đồng bộ chu kỳ quay `240s` với `.tb-cc` để vẽ tam giác Tam Hợp, đường Xung Chiếu và kim chỉ son khi rê/chọn cung; gắn lớp `.is-tamhop`, `.is-xung` trên `.tb-nut` và `.is-pinned` khi ghim cung kèm phím `Escape` để bỏ ghim.
+- [ThanhDau.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/khung/ThanhDau.tsx), [AnTrien.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/khung/AnTrien.tsx), [ThemeMenu.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/khung/ThemeMenu.tsx): tách `<NavChinh />` đọc `useSearchParams()` trong `<Suspense>` để tô đúng mục `Tử Vi` / `Bát Tự`; ẩn bớt thứ/năm/chữ `Ngày` trên `<= 767px` để `.alt-util-l` gọn 1 dòng; căn giữa `問` (`y="59.5"`) và icon trăng khuyết (`translate(0.75 -0.75)`).
+- [BangLichNgay.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/lich/BangLichNgay.tsx), [TrangLichVanNien.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/lich/TrangLichVanNien.tsx), [TrangTuVi.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/tuvi/TrangTuVi.tsx), [TrangBatTu.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/components/bat-tu/TrangBatTu.tsx), [hinh.ts](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/lib/tuvi/hinh.ts), [page.tsx](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/app/phuong-phap/page.tsx): thay pill Hoàng Đạo răng cưa ở 12 canh giờ bằng chấm tròn góc gọn + tên thần sát; ẩn `<h2>` lặp trong `.alt-cal-title`; khởi tạo tab di động mặc định về `"laso"` (nếu chưa có `#c=`); giảm `inset` biên dọc của thẻ `[Tuần]`/`[Triệt]` `Ngọ–Mùi`, `Tý–Sửu` còn `Math.max(1, Math.round(1.5 * u))` để vắt gọn mép Thiên Bàn không đè `Tiểu hạn`; gỡ giới hạn hẹp `860px` ở `/phuong-phap` cho thẳng trục lề `1240px`.
+- [alt-theme.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-theme.css), [alt-base.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-base.css), [alt.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt.css), [alt-tu-vi.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/alt-tu-vi.css), [bat-tu.css](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/web/src/styles/bat-tu.css), [DESIGN.md](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/DESIGN.md): bổ sung biến `--c-btn-grad`, `--c-btn-ring`, `--c-tassel-*` cho cả 3 theme giữ nguyên bảng màu hiện hữu; tạo dáng nút thẻ bài cổ tịch và sửa lệch vi mô toàn trang (hàng nút công cụ `.kq-subbar`, lưới tab `6+7` / `6+5` full width, thẻ công cụ, cung Mặt Trời `Ngọ · 12:00`, `box-shadow` thay `border-left` trên khung bo góc, `.alt-doi-card`, `/xem-tuoi`, `/ho-so`, `/lap-la-so`, `.c-head .mcc` và lưới sao 1 cột ở `@container laso (max-width: 640px)`).
+- **Mã băm toàn vẹn dữ liệu lõi (không đổi):** gói luận Tử Vi `v1/mo_ta.json` SHA-256 `D1C1EC716BBA7863B5F36FFE689927B5662458777A2B2E420091F7105962282D` (`15/15` tệp); bộ tính Bát Tự `R12.2` SHA-256 prefix `d59ea815` (`76` tệp).
+
+## 4. Ví dụ
+
+1. **Nút thẻ bài cổ tịch (`Lập lá số →` và `Xem lịch hôm nay`):** Giữ nguyên dải màu son ấm / vàng đồng / ánh kim của từng theme (`Sáng`, `Ấm`, `Tối`), bo đầu tròn vát đuôi vuông `999px 8px 8px 999px`, viền chỉ vàng chạy trong, lỗ khuy ngà bên trái cùng dây tua lụa nghiêng nhẹ `-9deg` khi rê chuột trên máy tính.
+2. **Tia Tam Hợp trên Thiên Bàn xoay:** Khi rê hoặc bấm chọn một con giáp (ví dụ `Ngọ`), kim chỉ son nối từ tâm về `Ngọ`, tam giác Tam Hợp nối đồng bộ tới `Tuất` và `Dần` (hai huy hiệu bạn nổi sáng viền son + hào quang vàng), đồng thời toàn bộ vòng xoay tự dừng lại để đọc khung tâm và nhả ra khi bấm lại hoặc nhấn `Esc`.
+3. **Thẻ `[Triệt]` giữa `Ngọ–Mùi` trên `390px`:** Nhờ rút `inset` biên dọc sát đường giáp ranh Thiên Bàn trong `hinh.ts`, thẻ `[Triệt]` vắt ngang mép giữa 2 cung phía trên khung thông tin trung tâm mà không che chữ `Tiểu hạn Thân` và `Tiểu hạn Dậu`.
+
+## 5. Chưa xong và rủi ro
+
+- Đã đóng máy chủ cổng `3101` và kiểm sạch mọi bất biến (`port3101_listen=0`, không có chuỗi rò rỉ hay khóa bí mật trong mã nguồn/tài sản công khai, `core_diff_len=0`, `0` import từ `pa4/` hay `site.css`). Nhánh `alt-thien-ban` chỉ mới commit cục bộ, chưa `push`.
+- Hai ảnh chụp toàn trang di động `alt_390_sang_trang_chu_full.png` và `alt_390_toi_trang_chu_full.png` (`3×` DPR) vẫn mang giới hạn cắt bộ đệm kết xuất đơn lẻ `16.384 px` của Chromium; trên trình duyệt thực và trong bộ kiểm DOM/trợ năng mọi khối đều hiển thị đầy đủ.
+
+## 6. Cần người dùng quyết
+
+1. Mở đối chiếu bản Vòng 3.3 ở [alt_1440_sang_trang_chu.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_1440_sang_trang_chu.png), [alt_1440_toi_trang_chu.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_1440_toi_trang_chu.png), [alt_390_sang_trang_chu.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_390_sang_trang_chu.png) và [alt_390_sang_tu_vi.png](file:///D:/AI%20AGENTS/Antigravity/VanThienCac-alt/docs/thiet_ke/alt_thien_ban_anh/alt_390_sang_tu_vi.png) xem chất liệu nút thẻ bài, hiệu ứng tia Tam Hợp trên Thiên Bàn và độ thẳng hàng toàn trang đã đạt kỳ vọng chưa; nếu đã ưng ý, xác nhận để chuyển sang bước gộp nhánh hoặc `push`.
+
+---
+
+> **Ghi chú (06/12/2026):** Phần V dưới đây là bản Vòng 3.2; phần giữ nguyên màu sắc, bỏ sao nền, thêm chất liệu nút, hiệu ứng Thiên Bàn và sửa toàn bộ các điểm lệch nhẹ đã được hoàn thiện tiếp ở **Phần VI** bên trên.
 
 # Phần V · Vòng 3.2 — Hoàn thiện 22 Ấn Chữ Điền Thể Đặc Khối `48×48` & Chuẩn hóa Dấu Thanh Quốc Ngữ (05/12/2026)
 
