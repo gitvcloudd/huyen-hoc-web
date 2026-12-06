@@ -1,0 +1,405 @@
+# Kho lời Bát Tự nền v1: Đại vận & Lưu niên (Chương 10 - tab Vận trình)
+# Tuyệt đối không phán tốt/xấu, cát/hung, hên/xui; chỉ nêu chủ đề công việc, đời sống và việc nên làm thực tế.
+
+muc_loi:
+  # ==================== 10 MỤC ĐẠI VẬN (cột Ý chính bảng 10 Đại vận) ====================
+  - id: "BT.VAN.DV.TY_KIEN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Tỷ Kiên"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Tự chủ làm việc, cạnh tranh ngang hàng, cần giữ ranh giới chia phần rõ ràng."
+
+  - id: "BT.VAN.DV.KIEP_TAI"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Kiếp Tài"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Xây quan hệ cộng sự mới, chi tiêu xoay vòng mạnh, tránh chung vốn thiếu giấy tờ."
+
+  - id: "BT.VAN.DV.THUC_THAN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thực Thần"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Chú trọng sản phẩm tay nghề, truyền đạt kinh nghiệm và chăm sóc nhịp sống đều đặn."
+
+  - id: "BT.VAN.DV.THUONG_QUAN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thương Quan"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Đổi mới cách làm, thử thách chuyên môn cao, lưu ý lời nói khi làm việc với cấp trên."
+
+  - id: "BT.VAN.DV.THIEN_TAI"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thiên Tài"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Mở rộng giao dịch bên ngoài, nhiều đầu việc xoay dòng tiền và cơ hội làm thêm."
+
+  - id: "BT.VAN.DV.CHINH_TAI"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Chính Tài"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Ưu tiên thu nhập ổn định, quản trị ngân sách gia đình và tích lũy từng bước."
+
+  - id: "BT.VAN.DV.THAT_SAT"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thất Sát"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Gánh trọng trách lớn, áp lực tiến độ cao, rèn bản lĩnh xử lý việc khó."
+
+  - id: "BT.VAN.DV.CHINH_QUAN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Chính Quan"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Làm việc theo khuôn khổ tổ chức, giữ uy tín chức trách và chuẩn hóa giấy tờ."
+
+  - id: "BT.VAN.DV.THIEN_AN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thiên Ấn"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Chuyên sâu kỹ thuật riêng, điều chỉnh nếp sinh hoạt và suy ngẫm hướng đi dài hạn."
+
+  - id: "BT.VAN.DV.CHINH_AN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Chính Ấn"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Học tập nâng chứng chỉ, củng cố hậu cần gia đình và nhận hỗ trợ từ bề trên."
+
+  # ==================== 10 MỤC LƯU NIÊN (Chương 10 - Từng năm) ====================
+  - id: "BT.VAN.LN.TY_KIEN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Tỷ Kiên"
+    viec_nen_lam: "Làm rõ phần việc và tỷ lệ chia quyền lợi ngay trước khi nhận dự án chung."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Chủ đề nổi bật trong năm xoay quanh tính tự chủ công việc, sự cạnh tranh ngang hàng và nhu cầu kết nối lại với bạn bè hoặc đồng nghiệp cùng trang lứa."
+      - "Nhịp việc năm này đòi hỏi bạn tự đứng ra gánh vác nhiều khâu cốt lõi hơn trước, đồng thời giữ ranh giới sòng phẳng mỗi khi bàn chuyện hợp tác."
+
+  - id: "BT.VAN.LN.KIEP_TAI"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Kiếp Tài"
+    viec_nen_lam: "Khóa riêng quỹ dự phòng cá nhân và không đứng tên vay mượn hộ người khác."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Năm này xuất hiện nhiều giao dịch tập thể, lời mời hùn hạp hoặc các khoản chi đột xuất cho người thân, bạn bè cần kiểm soát kỹ."
+      - "Nhịp tương tác xã hội tăng lên kèm theo việc xoay vòng tiền bạc nhiều hơn, nhắc bạn phải tách rạch ròi tài khoản chung và riêng."
+
+  - id: "BT.VAN.LN.THUC_THAN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Thực Thần"
+    viec_nen_lam: "Đóng gói kết quả tay nghề thành sản phẩm hoặc tài liệu hoàn chỉnh và giữ giờ nghỉ đều."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Trọng tâm năm này hướng về việc tạo ra sản phẩm cụ thể bằng tay nghề riêng, chia sẻ kinh nghiệm và duy trì nhịp sinh hoạt điều độ."
+      - "Bạn dễ có nhiều ý tưởng thực tế để cải thiện chất lượng chuyên môn, đồng thời dành thêm sự quan tâm tới đời sống tinh thần và bữa ăn giấc ngủ."
+
+  - id: "BT.VAN.LN.THUONG_QUAN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Thương Quan"
+    viec_nen_lam: "Trình bày đề xuất đổi mới kèm số liệu cụ thể và giữ giọng trao đổi mềm mỏng với người duyệt."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Năm này thúc đẩy nhu cầu đổi mới quy trình cũ, khẳng định dấu ấn chuyên môn cá nhân và nói thẳng điều bạn thấy chưa hợp lý."
+      - "Nhịp làm việc dễ nảy sinh nhiều tranh luận chuyên môn hoặc ý định thay đổi cách làm hiện tại, đòi hỏi bạn giữ bình tĩnh khi phản biện."
+
+  - id: "BT.VAN.LN.THIEN_TAI"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Thiên Tài"
+    viec_nen_lam: "Rà lại các đầu việc phụ để tránh dàn trải và giữ một phần tiền mặt thanh khoản."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Chủ đề chính của năm gắn với mở rộng quan hệ đối ngoại, giao dịch thương mại bên ngoài và nhiều lời mời hợp tác ngắn hạn."
+      - "Dòng tiền và cơ hội việc làm thêm trong năm luân chuyển khá nhanh, đòi hỏi bạn cân đối kỹ tính thanh khoản trước khi dồn vốn."
+
+  - id: "BT.VAN.LN.CHINH_TAI"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Chính Tài"
+    viec_nen_lam: "Lập bảng theo dõi thu chi hằng tháng và củng cố nguồn thu chính từ công việc ổn định."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Nhịp năm này thiên về giải quyết các bài toán thực tế như thu chi gia đình, tiền lương đều đặn và sắp xếp lại tài sản tích lũy."
+      - "Các quyết định lớn trong năm xoay quanh tính thực dụng, đòi hỏi bạn chăm chút từng bước đều đặn cho nguồn thu chính và trách nhiệm gia đình."
+
+  - id: "BT.VAN.LN.THAT_SAT"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Thất Sát"
+    viec_nen_lam: "Sắp xếp thứ tự ưu tiên việc gấp, bảo vệ giấc ngủ và chia sẻ bớt phần việc phụ."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Áp lực tiến độ và những nhiệm vụ đòi hỏi quyết đoán cao nổi lên rõ hơn trong năm này, buộc bạn phải sắp xếp lại thứ tự ưu tiên."
+      - "Năm này mang tới những bài kiểm tra về sức chịu đựng và khả năng xử lý sự cố dứt điểm, nhắc bạn chú ý chăm sóc giấc ngủ và thời gian nghỉ sau giờ làm."
+
+  - id: "BT.VAN.LN.CHINH_QUAN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Chính Quan"
+    viec_nen_lam: "Đọc kỹ quy định, hoàn thiện hồ sơ giấy tờ và giữ đúng cam kết tiến độ với cấp trên."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Trọng tâm năm nay liên quan nhiều tới quy trình tổ chức, đánh giá của cấp trên, thủ tục giấy tờ và trách nhiệm chức danh."
+      - "Nhịp công việc yêu cầu sự chuẩn mực, làm đúng quy định và hoàn thiện hồ sơ pháp lý hoặc chứng nhận nghề nghiệp minh bạch."
+
+  - id: "BT.VAN.LN.THIEN_AN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Thiên Ấn"
+    viec_nen_lam: "Dành thời gian nghiên cứu kỹ năng chuyên sâu, điều chỉnh thói quen ăn ngủ và sắp xếp lại không gian sống."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Năm này nghiêng về tự nghiên cứu chuyên môn đặc thù, điều chỉnh thói quen sinh hoạt cá nhân và rà soát lại hướng đi lâu dài."
+      - "Bạn có xu hướng lắng lại để học thêm kỹ năng mới hoặc sắp xếp lại nơi ở, chú ý tránh suy nghĩ quá nhiều gây mỏi tinh thần."
+
+  - id: "BT.VAN.LN.CHINH_AN"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Điểm nhấn từng năm"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Lưu niên theo Thập Thần - Chính Ấn"
+    viec_nen_lam: "Đăng ký khóa bồi dưỡng bài bản, chuẩn hóa tài liệu và quan tâm sức khỏe người lớn trong nhà."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-wp8.2"
+      ngay: "2026-12-06"
+    loi:
+      - "Chủ đề năm nay gắn với việc học tập lấy chứng chỉ, củng cố tài liệu chuyên môn và quan tâm tới giấy tờ nhà cửa hay người thân lớn tuổi."
+      - "Nhịp năm thuận cho việc bồi dưỡng kiến thức bài bản, chuẩn hóa quy trình làm việc và giữ nền sinh hoạt gia đình êm ả."
