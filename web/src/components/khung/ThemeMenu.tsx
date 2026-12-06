@@ -1,7 +1,7 @@
 "use client";
-/* Nút icon Mặt Trời / Mặt Trăng gọn 44×44 px mở menu 3 chế độ Sáng / Ấm / Tối. */
+/* Nút 1 chạm Mặt Trời / Mặt Trăng chuyển trực tiếp giữa 2 chế độ Sáng ↔ Tối. */
 import { KHUNG } from "@/chu/vi";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { THEMES, datTheme, layTheme, type Theme } from "@/lib/theme";
 
 function IconTheme({ theme }: { theme: Theme }) {
@@ -16,20 +16,6 @@ function IconTheme({ theme }: { theme: Theme }) {
           strokeWidth="1.7"
           strokeLinecap="round"
           strokeLinejoin="round"
-        />
-      </svg>
-    );
-  }
-  if (theme === "am") {
-    return (
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="12" cy="12" r="5.2" fill="none" stroke="currentColor" strokeWidth="1.7" />
-        <path d="M12 6.8a5.2 5.2 0 0 0 0 10.4Z" fill="currentColor" opacity="0.28" />
-        <path
-          d="M12 2.5v2M12 19.5v2M4.5 12h-2M21.5 12h-2M6.2 6.2 4.8 4.8M19.2 19.2l-1.4-1.4M17.8 6.2l1.4-1.4M4.8 19.2l1.4-1.4"
-          stroke="currentColor"
-          strokeWidth="1.5"
-          strokeLinecap="round"
         />
       </svg>
     );
@@ -49,8 +35,6 @@ function IconTheme({ theme }: { theme: Theme }) {
 
 export default function ThemeMenu() {
   const [t, setT] = useState<Theme>("sang");
-  const [mo, setMo] = useState(false);
-  const goc = useRef<HTMLDivElement>(null), nut = useRef<HTMLButtonElement>(null), menu = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const dong = () => setT(layTheme());
@@ -59,46 +43,25 @@ export default function ThemeMenu() {
     return () => window.removeEventListener("hh-theme", dong);
   }, []);
 
-  useEffect(() => {
-    if (!mo) return;
-    (menu.current?.querySelector('[aria-checked="true"]') as HTMLElement | null)?.focus();
-    const ngoai = (e: MouseEvent) => { if (!goc.current?.contains(e.target as Node)) setMo(false); };
-    document.addEventListener("click", ngoai);
-    return () => document.removeEventListener("click", ngoai);
-  }, [mo]);
-
-  const chon = (k: Theme) => { datTheme(k); setT(k); setMo(false); };
-  const phim = (e: React.KeyboardEvent) => {
-    const items = [...(menu.current?.querySelectorAll<HTMLButtonElement>("[data-thm]") || [])];
-    const k = items.indexOf(document.activeElement as HTMLButtonElement);
-    if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); setMo(false); nut.current?.focus(); }
-    if (e.key === "ArrowDown") { e.preventDefault(); items[(k + 1) % items.length].focus(); }
-    if (e.key === "ArrowUp") { e.preventDefault(); items[(k + items.length - 1) % items.length].focus(); }
+  const keTiep: Theme = t === "sang" ? "toi" : "sang";
+  const doi = () => {
+    datTheme(keTiep);
+    setT(keTiep);
   };
+  const nhan = `${KHUNG.giaoDien}${THEMES[t]} · Chuyển sang ${THEMES[keTiep]}`;
 
-  const nhan = `${KHUNG.giaoDien}${THEMES[t]}`;
   return (
-    <div className="thm" ref={goc}>
+    <div className="thm">
       <button
-        ref={nut}
         type="button"
         className="thm-b"
-        aria-haspopup="menu"
-        aria-expanded={mo}
+        aria-pressed={t === "toi"}
         aria-label={nhan}
         title={nhan}
-        onClick={(e) => { e.stopPropagation(); setMo(!mo); }}
+        onClick={doi}
       >
         <IconTheme theme={t} />
       </button>
-      <div className="thm-m" role="menu" aria-label={KHUNG.giaoDien} hidden={!mo} ref={menu} onKeyDown={phim}>
-        {(Object.keys(THEMES) as Theme[]).map((k) => (
-          <button key={k} type="button" role="menuitemradio" aria-checked={k === t} data-thm={k} onClick={() => chon(k)}>
-            <i className={`thm-sw thm-${k}`} aria-hidden="true" />
-            {THEMES[k]}
-          </button>
-        ))}
-      </div>
     </div>
   );
 }

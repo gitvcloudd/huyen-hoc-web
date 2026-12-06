@@ -944,15 +944,12 @@ const clientJs = `
       return;
     }
 
-    // Đổi theme trên ThanhDau thật của trang
-    var thmBtn = t.closest(".thm button");
+    // Đổi theme 1 chạm trên ThanhDau thật của trang
+    var thmBtn = t.closest(".thm-b");
     if (thmBtn) {
-      var txt = (thmBtn.textContent || "").trim();
-      if (txt === "Sáng") { datTheme("sang"); return; }
-      if (txt === "Ấm") { datTheme("am"); return; }
-      if (txt === "Tối") { datTheme("toi"); return; }
-      var menu = thmBtn.parentElement && thmBtn.parentElement.querySelector(".thm-m");
-      if (menu) { menu.hidden = !menu.hidden; return; }
+      var cur = document.documentElement.dataset.theme === "toi" ? "sang" : "toi";
+      datTheme(cur);
+      return;
     }
 
     // Chặn điều hướng thẻ <a> để chuyển màn mượt trong cùng tệp HTML
@@ -1226,7 +1223,6 @@ const htmlOut = `<!DOCTYPE html>
     </div>
     <div class="vtc-demo-right">
       <button type="button" class="vtc-demo-thm" data-t="sang" aria-pressed="true">Sáng</button>
-      <button type="button" class="vtc-demo-thm" data-t="am" aria-pressed="false">Ấm</button>
       <button type="button" class="vtc-demo-thm" data-t="toi" aria-pressed="false">Tối</button>
       <button type="button" class="vtc-demo-act" id="vtc-replay-km">Mở lại Khai Môn</button>
       <button type="button" class="vtc-demo-act" id="vtc-toggle-bar">Thu gọn</button>

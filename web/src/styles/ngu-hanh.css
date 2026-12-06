@@ -2,13 +2,7 @@
    đậm: chữ, đạt 4,5:1 trên nền giấy và trên bậc nhạt; vừa: nền đặc của thanh, chấm, nút vòng, nét đạt 3:1; nhạt: nền ô.
    Đo bằng web/scripts/kiem/kiem_tuong_phan.mjs. Tầng 1 là màu gốc, tầng 2 là vai trò theo theme. */
 :root{
-  /* Ấm (giấy cổ trầm) */
-  --p-nh-am-moc-d:#1B5A3D; --p-nh-am-moc-v:#357D52; --p-nh-am-moc-n:#E2EFE5;
-  --p-nh-am-hoa-d:#96281C; --p-nh-am-hoa-v:#BE402E; --p-nh-am-hoa-n:#F7E2DB;
-  --p-nh-am-tho-d:#734B00; --p-nh-am-tho-v:#946510; --p-nh-am-tho-n:#F4E7CC;
-  --p-nh-am-kim-d:#4A505C; --p-nh-am-kim-v:#707680; --p-nh-am-kim-n:#EAECEF;
-  --p-nh-am-thuy-d:#1F3B60; --p-nh-am-thuy-v:#2F5B8A; --p-nh-am-thuy-n:#E1EAF4;
-  /* Sáng (giấy dó ấm mặc định alt-thien-ban) */
+  /* Sáng (giấy ngà trong mặc định) */
   --p-nh-sa-moc-d:#1C5E40; --p-nh-sa-moc-v:#2F7D56; --p-nh-sa-moc-n:#E3EFE6;
   --p-nh-sa-hoa-d:#9A2A1E; --p-nh-sa-hoa-v:#C24130; --p-nh-sa-hoa-n:#F8E3DC;
   --p-nh-sa-tho-d:#734C00; --p-nh-sa-tho-v:#A06E12; --p-nh-sa-tho-n:#F6EAD0;
@@ -27,13 +21,6 @@
   --nh-tho-d:var(--p-nh-sa-tho-d); --nh-tho-v:var(--p-nh-sa-tho-v); --nh-tho-n:var(--p-nh-sa-tho-n);
   --nh-kim-d:var(--p-nh-sa-kim-d); --nh-kim-v:var(--p-nh-sa-kim-v); --nh-kim-n:var(--p-nh-sa-kim-n);
   --nh-thuy-d:var(--p-nh-sa-thuy-d); --nh-thuy-v:var(--p-nh-sa-thuy-v); --nh-thuy-n:var(--p-nh-sa-thuy-n);
-}
-html[data-theme="am"]{
-  --nh-moc-d:var(--p-nh-am-moc-d); --nh-moc-v:var(--p-nh-am-moc-v); --nh-moc-n:var(--p-nh-am-moc-n);
-  --nh-hoa-d:var(--p-nh-am-hoa-d); --nh-hoa-v:var(--p-nh-am-hoa-v); --nh-hoa-n:var(--p-nh-am-hoa-n);
-  --nh-tho-d:var(--p-nh-am-tho-d); --nh-tho-v:var(--p-nh-am-tho-v); --nh-tho-n:var(--p-nh-am-tho-n);
-  --nh-kim-d:var(--p-nh-am-kim-d); --nh-kim-v:var(--p-nh-am-kim-v); --nh-kim-n:var(--p-nh-am-kim-n);
-  --nh-thuy-d:var(--p-nh-am-thuy-d); --nh-thuy-v:var(--p-nh-am-thuy-v); --nh-thuy-n:var(--p-nh-am-thuy-n);
 }
 [data-theme="toi"]{
   --nh-moc-d:var(--p-nh-to-moc-d); --nh-moc-v:var(--p-nh-to-moc-v); --nh-moc-n:var(--p-nh-to-moc-n);

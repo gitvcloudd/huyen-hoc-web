@@ -49,8 +49,7 @@
 /* chọn môn ở trang nhập */
 .mon-chon{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .mon-chon button{min-height:44px;padding:8px 6px;border:1px solid var(--line);border-radius:var(--r);background:var(--soft);font-size:14px;color:var(--ink2)}
-.mon-chon button[aria-pressed="true"]{background:var(--blue-s);border-color:var(--blue);color:var(--blue);font-weight:600}
-html[data-theme="am"] .mon-chon button[aria-pressed="true"]{background:var(--c-pick-bg);border-color:var(--c-pick-edge);color:var(--c-pick-fg)}
+.mon-chon button[aria-pressed="true"]{background:var(--c-pick-bg);border-color:var(--c-pick-edge);color:var(--c-pick-fg);font-weight:600}
 .fc-co{display:flex;justify-content:flex-end;margin:4px 0 -4px}
 .fc-co button{min-height:40px;border:0;background:transparent;font-size:13.5px;color:var(--ink2);text-decoration:underline;text-underline-offset:3px}
 .fc-ds{margin:8px 0 4px;padding:8px;border:1px solid var(--rule);border-radius:var(--r);background:var(--soft)}

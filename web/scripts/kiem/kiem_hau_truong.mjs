@@ -86,7 +86,7 @@ if (lam("a2")) {
 
 if (lam("a6")) {
   console.log("== A6. Trang nhập để trống, bắt buộc chọn");
-  const { ctx, p } = await moTrang(b, 1440, "am");
+  const { ctx, p } = await moTrang(b, 1440, "sang");
   await den(p, "/lap-la-so");
   const dau = await p.evaluate(() => ["Năm sinh", "Tháng sinh", "Ngày sinh", "Giờ sinh"].map((l) => document.querySelector(`[aria-label="${l}"]`).value));
   ok(dau.every((x) => x === "") && await p.locator('.sx [aria-pressed="true"]').count() === 0, "năm, tháng, ngày, giờ, giới tính để trống", dau.join(","));
@@ -154,7 +154,7 @@ if (lam("a3")) {
 
 if (lam("a4")) {
   console.log("== A4. Trang không tìm thấy, trang lỗi tiếng Việt");
-  for (const t of ["sang", "am", "toi"]) {
+  for (const t of ["sang", "toi"]) {
     const { ctx, p } = await moTrang(b, 1440, t);
     const r = await p.goto(BASE + "/khong-co", { waitUntil: "networkidle" });
     const a = await p.evaluate(() => ({ h1: document.querySelector("h1")?.textContent, lang: document.documentElement.lang, theme: document.documentElement.dataset.theme, lo: [...document.querySelectorAll(".loi-lo a")].map((x) => x.textContent) }));
@@ -206,7 +206,7 @@ if (lam("a5")) {
 
 if (lam("b1")) {
   console.log("== B1. Phông chữ Hán tự chứa");
-  const { ctx, p } = await moTrang(b, 1440, "am");
+  const { ctx, p } = await moTrang(b, 1440, "sang");
   const yc = []; p.on("request", (r) => yc.push(r.url()));
   await den(p, "/ho-so/kiemphonghanx/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026");
   await p.waitForSelector("#ban .bt-o"); await cho(p, 500);

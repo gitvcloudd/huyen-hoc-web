@@ -24,8 +24,10 @@
 
 /* ---------- Sáng (Mặc định: Giấy dó ấm · Mực than · Đỏ son · Vàng đồng) ---------- */
 [data-theme="sang"]{
-  --bg:#F3EDE2; --bg-2:#EBE3D4; --soft:#EBE3D4; --card:#FBF8F2; --paper:#FBF8F2; --raise:#FFFFFF; --tray:#E6DCCA;
-  --bg-rgb:243,237,226;
+  --bg:#F3F0EA; --bg-2:#EAE4D8; --soft:#EAE4D8; --card:#FCFBF8; --paper:#FCFBF8; --raise:#FFFFFF; --tray:#E4DDD0;
+  --bg-rgb:243,240,234; --hdr-rgb:252,251,248; --util-bg:#F8F6F1; --hero-bg:#F5EFE3;
+  --grid-line:rgba(42,36,32,.055);
+  --card-sheen:linear-gradient(180deg,rgba(200,155,63,.075) 0%,rgba(252,251,248,0) 46%);
   --ink:#231E1A; --ink2:#463D35; --ink3:#5A5047;
   --rule:#D9CEBC; --line:#8C7E6A; --edge:#7A6C58;
   --son:#9A2A1E; --son-rgb:154,42,30; --son-s:#F7E2DB;
@@ -63,51 +65,12 @@
   --p-g0:#F3EDE2; --p-kem-tray:#E5DAC4; --p-t800:#16130E; --p-dong-net:#705014;
 }
 
-/* ---------- Ấm (Giấy cổ trầm & đồng) ---------- */
-[data-theme="am"]{
-  --bg:#EEE4D2; --bg-2:#E5D8C2; --soft:#E5D8C2; --card:#FAF4E8; --paper:#FAF4E8; --raise:#FFFDF7; --tray:#DFD2B9;
-  --bg-rgb:238,228,210;
-  --ink:#211C18; --ink2:#433A31; --ink3:#574D43;
-  --rule:#D3C5AE; --line:#877862; --edge:#756651;
-  --son:#96281C; --son-rgb:150,40,28; --son-s:#F7E2DB;
-  --gold:#9A7125; --gold-rgb:154,113,37; --gold-ink:#6B4C12; --gold-s:#F2E4C4; --gold-hi:#6B4C12;
-  --accent-rgb:150,40,28;
-  --ngoc:#1B5A3D; --ngoc-s:#E2EFE5;
-  --cat:#1B5A3D; --sat:#96281C; --tap:#433A31; --maj:#211C18;
-  --blue:#21477B; --blue-s:#E1EAF4; --green:#1B5A3D; --green-s:#E2EFE5; --purple:#602F75; --purple-s:#EFE3EC;
-  --hoa-loc:#1B5A3D; --hoa-quyen:#602F75; --hoa-khoa:#21477B; --hoa-ky:#96281C; --on-hoa:#FAF4E8;
-  --sel:#96281C; --rel:#9A7125;
-  --shadow:rgba(70,50,24,.09); --shadow-2:rgba(70,50,24,.18);
-  --dark-btn:#7A5818; --on-dark:#FFF9EE;
-  --flash:rgba(154,113,37,.22); --focus:#6B4C12;
-  --line-vach:rgba(115,84,34,.36);
-  --vien-doi:rgba(154,113,37,.32);
-  --gold-grad:linear-gradient(115deg,#741B12 0%,#96281C 45%,#882016 72%,#741B12 100%);
-
-  --c-rel-edge:#9A7125; --c-rel-line:#9A7125; --c-rel-dot:#6B4C12;
-  --c-radar:#6B4C12; --c-radar-fill:#9A7125; --c-card-ico:#6B4C12; --c-chip-k:#6B4C12;
-  --c-seg-track:#E5D8C2; --c-seg-on:#FAF4E8; --c-seg-on-fg:#211C18; --c-seg-edge:#D3C5AE; --c-seg-mark:#9A7125;
-  --c-btn-dark:#7A5818; --c-btn-dark-fg:#FFF9EE;
-  --c-btn-grad:linear-gradient(180deg,#7E5B19 0%,#634611 100%);
-  --c-btn-ring:rgba(241,217,149,.42);
-  --c-tassel-cord:#C99A4B; --c-tassel-cap-hi:#E4BD72; --c-tassel-cap-lo:#7E5B19; --c-tassel-a:#8A261B; --c-tassel-b:#B83E30;
-  --c-pick-bg:#F2E4C4; --c-pick-edge:#9A7125; --c-pick-fg:#6B4C12;
-  --c-accent-ink:#6B4C12;
-  --c-tt-bg:#211C18; --c-tt-fg:#FAF4E8;
-  --c-tag-bg:#E5D8C2; --c-tag-fg:#211C18;
-  --c-life-bg:#96281C; --c-life-fg:#FFF9EE; --c-life-edge:#96281C;
-  --c-tuan-bg:#F2E4C4; --c-tuan-fg:#6B4C12; --c-triet-bg:#96281C; --c-triet-fg:#FFF9EE;
-  --c-orn:#9A7125; --c-card-bg:#FAF4E8; --c-card-edge:#D3C5AE;
-  --c-van-dai:#1B5A3D; --c-van-nien:#21477B; --c-van-nguyet:#602F75;
-  --c-art-veil:rgba(250,244,232,.88);
-  --bt-nen:#DFD2B9; --bt-nhan:#9A7125;
-  --p-g0:#F3EDE2; --p-kem-tray:#E5DAC4; --p-t800:#16130E; --p-dong-net:#6B4C12;
-}
-
 /* ---------- Tối (Mực huyền · Vàng kim · Son dịu) ---------- */
 [data-theme="toi"]{
   --bg:#0E0C0A; --bg-2:#14110D; --soft:#15120E; --card:#16130E; --paper:#1B1712; --raise:#241F18; --tray:#15120E;
-  --bg-rgb:14,12,10;
+  --bg-rgb:14,12,10; --hdr-rgb:14,12,10; --util-bg:#14110E; --hero-bg:#0E0C0A;
+  --grid-line:rgba(224,189,114,.065);
+  --card-sheen:linear-gradient(180deg,rgba(201,164,92,.08) 0%,rgba(22,19,14,0) 48%);
   --ink:#F2E8D4; --ink2:#D8CCB6; --ink3:#B8A98E;
   --rule:#382E1E; --line:#7A6B52; --edge:#8E7D60;
   --son:#E57A6B; --son-rgb:229,122,107; --son-s:#361F1C;

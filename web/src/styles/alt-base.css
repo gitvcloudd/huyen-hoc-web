@@ -53,28 +53,10 @@ p.pb{margin:4px 0 0}
   width:44px;height:44px;padding:0;
   border:1px solid var(--rule);border-radius:999px;
   background:var(--paper);color:var(--ink);
-  transition:border-color .2s var(--ease-ui),background-color .2s var(--ease-ui),color .2s var(--ease-ui);
+  transition:border-color .2s var(--ease-ui),background-color .2s var(--ease-ui),color .2s var(--ease-ui),transform .18s var(--ease-ui);
 }
-.thm-b:hover{border-color:var(--gold);background:var(--soft)}
+.thm-b:hover{border-color:var(--gold);background:var(--soft);transform:translateY(-1px)}
 .thm-b svg{width:20px;height:20px;display:block}
-.thm-m{
-  position:absolute;right:0;top:calc(100% + 8px);z-index:80;
-  min-width:162px;padding:6px;
-  border:1px solid var(--rule);border-radius:14px;
-  background:var(--paper);box-shadow:0 12px 32px var(--shadow-2);
-}
-.thm-m button{
-  display:flex;align-items:center;gap:10px;width:100%;min-height:44px;
-  padding:8px 12px;border:0;border-radius:9px;background:transparent;
-  font-size:14px;color:var(--ink);text-align:left;
-}
-.thm-m button:hover,.thm-m button:focus-visible{background:var(--soft)}
-.thm-m button[aria-checked="true"]{font-weight:700;color:var(--son)}
-.thm-m button[aria-checked="true"]::after{content:"✓";margin-left:auto;color:var(--son)}
-.thm-sw{width:16px;height:16px;border-radius:50%;border:1px solid var(--line);flex:none}
-.thm-sang{background:var(--p-g0)}
-.thm-am{background:var(--p-kem-tray)}
-.thm-toi{background:var(--p-t800)}
 
 /* ---------- Lá số đã lập (.dl) ---------- */
 .dl{position:relative;flex:none}

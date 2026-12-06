@@ -15,7 +15,7 @@ export const BAT_TU = "/ho-so/maubattugia94/bat-tu#l=duong&d=1994-08-12&g=nu&gio
 /** Trang Bát tự với trạng thái giả lập của bài luận (dang, loi): tham số ?gia= nằm trước phần #. */
 export const BAT_TU_GIA = (g) => BAT_TU.replace("/bat-tu#", `/bat-tu?gia=${g}#`);
 export const VP = { 390: [390, 844], 768: [768, 1024], 1024: [1024, 768], 1280: [1280, 800], 1440: [1440, 900], 1536: [1536, 864], 2048: [2048, 1100] };
-export const THEMES = ["sang", "am", "toi"];
+export const THEMES = ["sang", "toi"];
 
 /** Mở một trang mới ở khổ w, theme t; điện thoại dpr 3. */
 export async function moTrang(b, w, t, extra = {}) {

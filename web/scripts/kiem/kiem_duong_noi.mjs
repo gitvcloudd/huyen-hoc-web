@@ -11,7 +11,7 @@ const LA_SO = [ // lá số giả, chọn vì có nhiều quan hệ
   ["giaduongnoiba", "1994-04-03", "18:40", "nam"],
   ["giaduongnoibon", "1987-08-12", "09:10", "nu"],
 ];
-const [, , ws = "2048,1536,1440,1280,1024,768,390", ts = "sang,am,toi"] = process.argv;
+const [, , ws = "2048,1536,1440,1280,1024,768,390", ts = "sang,toi"] = process.argv;
 const b = await chromium.launch();
 let loi = 0, ca = 0;
 for (const [ma, d, gio, g] of LA_SO) for (const w of ws.split(",").map(Number)) for (const t of ts.split(",")) {

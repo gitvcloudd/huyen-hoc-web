@@ -3,7 +3,6 @@
 
 :root{--f-han:"VTC Han","Noto Serif CJK SC","Songti SC",serif}
 [data-theme="sang"]{--bt-nen:var(--soft);--bt-nhan:var(--son)}
-[data-theme="am"]{--bt-nen:var(--tray);--bt-nhan:var(--gold-ink)}
 [data-theme="toi"]{--bt-nen:var(--soft);--bt-nhan:var(--gold-hi)}
 
 [data-h="moc"]{--hd:var(--nh-moc-d);--hv:var(--nh-moc-v);--hn:var(--nh-moc-n)}

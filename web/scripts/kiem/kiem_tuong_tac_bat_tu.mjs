@@ -15,7 +15,7 @@ const tt = (p) => p.evaluate(() => ({
 
 console.log("== Máy tính 1440");
 {
-  const { ctx, p } = await moTrang(b, 1440, "am", { acceptDownloads: true });
+  const { ctx, p } = await moTrang(b, 1440, "sang", { acceptDownloads: true });
   await vao(p);
 
   const v2 = await p.evaluate(() => ({
@@ -119,7 +119,7 @@ console.log("== Máy tính 1440");
 
 console.log("== Chuyển Bài sâu / Bài nền trên mẫu 12/08/1994");
 {
-  const { ctx, p } = await moTrang(b, 1440, "am");
+  const { ctx, p } = await moTrang(b, 1440, "sang");
   await vao(p);
   await p.waitForSelector('.bt-nguon [data-nguon="nen"]', { timeout: 15000 });
   await p.locator('.bt-nguon [data-nguon="nen"]').click(); await cho(p, 400);
@@ -203,7 +203,7 @@ console.log("\n== Điện thoại 390");
 
 console.log("== Chuyển Bài sâu / Bài nền trên mẫu 12/08/1994");
 {
-  const { ctx, p } = await moTrang(b, 1440, "am");
+  const { ctx, p } = await moTrang(b, 1440, "sang");
   await vao(p);
   await p.waitForSelector('.bt-nguon [data-nguon="nen"]', { timeout: 15000 });
   await p.locator('.bt-nguon [data-nguon="nen"]').click(); await cho(p, 400);

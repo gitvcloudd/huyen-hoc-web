@@ -10,7 +10,7 @@ const css = ["ngu-hanh.css", "alt-theme.css"]
   .map((f) => fs.readFileSync(path.join(HERE, "..", "..", "src", "styles", f), "utf8"))
   .join("\n")
   .replace(/\/\*[\s\S]*?\*\//g, "");
-const THEMES = ["sang", "am", "toi"], TEN = { sang: "Sáng", am: "Ấm", toi: "Tối" };
+const THEMES = ["sang", "toi"], TEN = { sang: "Sáng", toi: "Tối" };
 function block(sel) {
   const out = {};
   const re = new RegExp(sel.replace(/[[\]"().]/g, "\\$&") + "\\s*\\{([^}]*)\\}", "g");
@@ -46,18 +46,17 @@ const PAIRS = [
   ["--rel", "--paper", 3, "đường nối"], ["--sel", "--paper", 3, "viền cung đang chọn"], ["--c-rel-line", "--paper", 3, "đường tam phương"],
 ];
 const HANH = ["moc", "hoa", "tho", "kim", "thuy"];
-const NEN_KHAY = { sang: "--soft", am: "--tray", toi: "--soft" };
+const NEN_KHAY = { sang: "--soft", toi: "--soft" };
 const pairsNH = (t) => HANH.flatMap((h) => [
   [`--nh-${h}-d`, "--paper", 4.5, `chữ hành ${h} trên giấy`], [`--nh-${h}-d`, `--nh-${h}-n`, 4.5, `chữ hành ${h} trên ô nhạt`],
   [`--nh-${h}-v`, "--paper", 3, `nét hành ${h} trên giấy`], [`--nh-${h}-v`, NEN_KHAY[t], 3, `nét hành ${h} trên bàn`],
 ]).concat([["--ink2", NEN_KHAY[t], 3, "nét xung, hình, hại, phá trên bàn"], ["--ink2", "--paper", 4.5, "chữ phụ trên thẻ trụ"]]);
-const NET_AM = new Set(["--line", "--edge"]);
 let truot = 0;
 for (const t of THEMES) {
   const v = vars(t), ds = [...PAIRS, ...pairsNH(t)], rows = [];
   for (const [a, b, min, dung] of ds) {
     const r = ratio(resolve(v, a), resolve(v, b)), ok = r >= min;
-    if (!ok && !(t === "am" && NET_AM.has(a))) truot++;
+    if (!ok) truot++;
     rows.push(`${ok ? "  " : "✗ "}${a} ${resolve(v, a)} trên ${b} ${resolve(v, b)}: ${r.toFixed(2)} (cần ${min}, ${dung})`);
   }
   const bad = rows.filter((x) => x.startsWith("✗"));

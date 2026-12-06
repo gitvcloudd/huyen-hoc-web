@@ -97,12 +97,13 @@ console.log("== Máy tính 1536 (Tử Vi cuộn dọc 1240px)");
   await p.reload({ waitUntil: "networkidle" }); await p.locator("#hoiAiB").click(); await p.waitForTimeout(200);
   ok((await p.locator(".ai-h li").count()) === 1, "tải lại trang, lịch sử AI giữ nguyên");
 
-  // Theme icon
-  await p.locator(".thm-b").click(); await p.locator('[data-thm="am"]').click(); await p.waitForTimeout(150);
+  // Theme icon 1 chạm (Sáng <-> Tối)
+  await p.locator(".thm-b").click(); await p.waitForTimeout(150);
   r = await p.evaluate(() => ({ html: document.documentElement.dataset.theme, k: localStorage.getItem("hh-theme") }));
-  ok(r.html === "am" && r.k === "am", "nút icon theme đổi sang Ấm và lưu");
-  await p.locator(".thm-b").click(); await p.keyboard.press("Escape"); await p.waitForTimeout(100);
-  ok(await p.evaluate(() => document.querySelector(".thm-m").hidden), "Esc đóng menu theme");
+  ok(r.html === "toi" && r.k === "toi", "nút icon theme 1 chạm đổi sang Tối và lưu");
+  await p.locator(".thm-b").click(); await p.waitForTimeout(150);
+  r = await p.evaluate(() => ({ html: document.documentElement.dataset.theme, k: localStorage.getItem("hh-theme") }));
+  ok(r.html === "sang" && r.k === "sang", "bấm lại nút icon theme trở về Sáng");
 
   ok((await p.locator('.mon-sw a[aria-current="page"]').textContent()) === "Tử Vi", "công tắc môn đang ở Tử Vi");
   await p.locator(".dl-b").click(); await p.waitForTimeout(150);
