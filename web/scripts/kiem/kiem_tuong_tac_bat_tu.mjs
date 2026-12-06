@@ -141,6 +141,9 @@ console.log("== Hồ sơ giả mới lập: tự hiện Bài nền (0 .bt-chua)"
   await p.waitForSelector(".bt-luan .tabs", { timeout: 25000 });
   ok(await p.locator(".bt-chua").count() === 0, "không còn phần tử .bt-chua");
   ok(await p.locator(".bt-luan .tabs [role='tab']").count() === 11, "đủ 11 tab luận giải");
+  const nutAiCnt = await p.locator(".bt-chay-ai").count();
+  const nutAiOk = nutAiCnt === 0 || await p.locator(".bt-chay-ai").evaluate((e) => { const r = e.getBoundingClientRect(); return r.height >= 44 && r.width >= 44; });
+  ok(nutAiOk, "nút Luận chuyên sâu bằng AI (nếu bật khóa) đạt vùng chạm >= 44 px", `count=${nutAiCnt}`);
   await p.locator('[data-chuong="c7"]').click(); await cho(p, 300);
   const c7Text = await p.locator("#bt-panel").innerText();
   ok(c7Text.includes("Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ."), "Chương 7 có nguyên văn khuyến cáo");
@@ -222,6 +225,9 @@ console.log("== Hồ sơ giả mới lập: tự hiện Bài nền (0 .bt-chua)"
   await p.waitForSelector(".bt-luan .tabs", { timeout: 25000 });
   ok(await p.locator(".bt-chua").count() === 0, "không còn phần tử .bt-chua");
   ok(await p.locator(".bt-luan .tabs [role='tab']").count() === 11, "đủ 11 tab luận giải");
+  const nutAiCnt = await p.locator(".bt-chay-ai").count();
+  const nutAiOk = nutAiCnt === 0 || await p.locator(".bt-chay-ai").evaluate((e) => { const r = e.getBoundingClientRect(); return r.height >= 44 && r.width >= 44; });
+  ok(nutAiOk, "nút Luận chuyên sâu bằng AI (nếu bật khóa) đạt vùng chạm >= 44 px", `count=${nutAiCnt}`);
   await p.locator('[data-chuong="c7"]').click(); await cho(p, 300);
   const c7Text = await p.locator("#bt-panel").innerText();
   ok(c7Text.includes("Phần này nói về xu hướng thể trạng theo lá số, không thay cho việc khám và tư vấn của bác sĩ."), "Chương 7 có nguyên văn khuyến cáo");

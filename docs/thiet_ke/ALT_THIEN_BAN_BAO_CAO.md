@@ -1,7 +1,20 @@
 # Báo cáo triển khai nhánh giao diện `alt-thien-ban` (Mức 3)
 
-> **Cập nhật Vòng 3.5 (hoàn thiện Vòng 3.5c):** 06/12/2026 22:17 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
+> **Cập nhật Vòng 3.6 (đồng bộ WP9/R12.5, Step-Tick Vercel D8 & xuất HTML standalone):** 06/12/2026 22:50 (`+07:00`) · **Nhánh Git:** `alt-thien-ban` · **Kho nguồn:** `D:\AI AGENTS\Antigravity\VanThienCac-alt`
 > **Môi trường kiểm thử:** máy nhà Windows 11, Next.js `16.4.6` (Turbopack), cổng kiểm riêng `3101` (không chạm cổng `3100` của thư mục chính).
+
+---
+
+# Phần IX · Vòng 3.6 — Đồng bộ Đường AI `WP9` / `R12.5`, Step-Tick Serverless Vercel (`D8`) & Bản HTML Độc lập Thử nghiệm (06/12/2026)
+
+Hoàn tất đồng bộ trọn bộ tính năng hậu trường AI & triển khai đám mây từ `main` sang `alt-thien-ban` trước khi đẩy GitHub, đồng thời xuất bản tệp HTML đơn tự chứa để người dùng mở trực tiếp bằng `file:///` thử nghiệm toàn bộ giao diện Á Đông cổ điển:
+
+## 1. Kết quả
+
+- **Đồng bộ `R12.5` (`d1f91353`, `87` tệp) & Đường AI `WP9`:** Nâng cấp `engine/bat_tu/` và `goi_bat_tu/` lên gói `R12.5` tách bước; nối thật route `/api/hoi-ai` (ngữ cảnh ẩn danh 2 tầng `B4`, kết hợp cùng nút `Chép cho AI` sẵn có trong `<HoiAI />`) cho cả Tử Vi lẫn Bát Tự, và nối luồng **«Luận chuyên sâu bằng AI»** (`/api/bat-tu/bai` `GET`/`POST`) trên trang Bát Tự mà vẫn bảo toàn 100% bố cục cuộn dọc `1240px`, Popover 37 sao và hoạt cảnh Khai Môn Vòng 3.5c.
+- **Sẵn sàng Vercel Hobby `D8` (`$0`, không cần cơ sở dữ liệu ngoài):** Tích hợp `web/vercel.json` (`maxDuration: 60`, `includeFiles: "bo-tinh/bat_tu/**"`), cầu nối HTTP nội bộ trong `chay-py.ts` khi `VERCEL === "1"`, và route tách bước `POST /api/bat-tu/buoc` kèm lưu trữ theo khóa băm ẩn danh `localStorage["hh-ai-bt:<mã>"]` để mỗi bước luận AI nằm gọn dưới ngưỡng `60` giây của gói Hobby.
+- **Bản HTML độc lập tự chứa (`docs/thiet_ke/phuong_an/alt_thien_ban_standalone.html`, `~1,56 MB`):** Viết script `web/scripts/xuat_standalone_alt.mjs` tự nhúng toàn bộ CSS biên dịch, bộ phông tiếng Việt + `"VTC Han"` dạng `data:font/woff2;base64` và dữ liệu tương tác của **9 màn hình** (`Trang chủ` kèm Khai Môn & 12 cung Thiên Bàn, `Lập lá số`, `Tử Vi` đủ 13 chương + Căn cứ sách + 66 khóa sao Popover + Phóng to 2×, `Bát Tự` đủ 11 chương × 2 chế độ + tô sáng Tứ Trụ, `Lịch vạn niên` 3 chế độ, `Chọn ngày tốt` 6 nhóm việc, `Xem tuổi`, `Hồ sơ`, `Phương pháp`) cùng thanh đổi nhanh 3 theme `Sáng / Ấm / Tối` và nút `Mở lại Khai Môn`, chạy ngoại tuyến `100%` (`0` yêu cầu mạng ngoài).
+- **Kiểm thử tự động trên cổng `3101` & ngoại tuyến:** Đạt sạch `chep_bo_tinh` (`87` tệp `R12.5`), `kiem_khop_luan` Tử Vi `50/50` & Bát Tự `50/50`, `kiem_lich` `5/5`, `tsc` (`0` lỗi), `eslint` (`0` lỗi), `next build`, `kiem_khop` (`4/4` ca giả từng byte), `kiem_hau_truong b6,chep` (`10/10` gồm `/api/hoi-ai` và `/api/bat-tu/buoc`), `kiem_tuong_tac_tu_vi` (`42/42`), `kiem_tuong_tac_bat_tu` (`75/75`), `kiem_cong_cu_muc3` (`22/22`), và kiểm ngoại tuyến `alt_thien_ban_standalone.html` trên cả khổ `1440px` & `390px` (`0` tràn ngang, `0` lỗi console, `0` kết nối mạng).
 
 ---
 

@@ -436,10 +436,23 @@ if (lam("ma")) {
 }
 
 if (lam("chep")) {
-  console.log("== Bản chép bộ tính trong web/bo-tinh");
+  console.log("== Bản chép bộ tính trong web/bo-tinh & API Hỏi AI");
   const r = await fetch(BASE + "/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
   const j = await r.json();
-  ok(r.ok && j.phien_ban?.nguon === "ban-chep" && j.phien_ban?.goi === "R12.4" && j.phien_ban?.sha256 === "653292e1", "bản dựng gọi bộ tính trong bản chép web/bo-tinh/bat_tu", JSON.stringify(j.phien_ban));
+  ok(r.ok && j.phien_ban?.nguon === "ban-chep" && j.phien_ban?.goi === "R12.5" && j.phien_ban?.sha256 === "d1f91353", "bản dựng gọi bộ tính trong bản chép web/bo-tinh/bat_tu", JSON.stringify(j.phien_ban));
+  const rBad = await fetch(BASE + "/api/hoi-ai", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ cau: "   " }) });
+  ok(rBad.status === 400, "POST /api/hoi-ai rỗng trả 400", String(rBad.status));
+  const rAi = await fetch(BASE + "/api/hoi-ai", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ cau: "Tổng quan lá số này nổi bật điểm gì?", mon: "bat-tu", ngu_canh: "Nhật chủ Canh Kim sinh tháng Thân." }) });
+  const jAi = await rAi.json();
+  ok(rAi.ok && (jAi.chua_bat === true || (typeof jAi.tra_loi === "string" && jAi.tra_loi.length > 20)), "POST /api/hoi-ai trả lời hợp lệ (hoặc chua_bat khi thiếu khóa)", JSON.stringify(Object.keys(jAi)));
+  const rBuocSai = await fetch(BASE + "/api/bat-tu/buoc", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ ma: "../sai" }) });
+  ok(rBuocSai.status === 400, "POST /api/bat-tu/buoc mã sai trả 400", String(rBuocSai.status));
+  const rBuocTepLa = await fetch(BASE + "/api/bat-tu/buoc", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ ma: "kiembuocvercel", hs: { lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }, tep_da_co: { "../etc/passwd": "x" } }),
+  });
+  ok(rBuocTepLa.status === 400, "POST /api/bat-tu/buoc chặn khóa tệp ngoài danh sách trắng", String(rBuocTepLa.status));
 }
 
 await b.close();

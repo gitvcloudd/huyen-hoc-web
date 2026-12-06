@@ -253,6 +253,10 @@
 .bt-nguon button[aria-pressed="true"],.bt-che button[aria-pressed="true"]{background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:700;box-shadow:0 2px 6px var(--shadow-2)}
 .bt-luan-than{margin-top:24px}
 .bt-nen-ghi{margin:0 0 18px;padding:10px 14px;border:1px solid var(--rule);border-radius:12px;background:var(--soft);font-size:14.5px;line-height:1.6;color:var(--ink2);max-width:72ch}
+.bt-nen-hang{max-width:72ch;margin:0 0 18px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.bt-nen-hang .bt-nen-ghi{margin:0;width:100%}
+.bt-chay-ai{min-height:44px;min-width:44px;padding:9px 20px;border:0;border-radius:999px;background:var(--c-btn-dark);color:var(--c-btn-dark-fg);font-size:14px;font-weight:700;cursor:pointer}
+.bt-chay-ai:disabled{opacity:.6;cursor:wait}
 
 .bt-noi{container:luan/inline-size;margin-top:12px}
 .bt-vb{max-width:72ch}

@@ -4,7 +4,7 @@
    - Phiếu R12.2 chưa nối đoạn → kết luận (K) và chưa có trường "ly:", nên ô căn cứ nằm cuối chương (hoặc ở lề phải khi khung đủ rộng),
      lý giải dùng trường "căn cứ" và lời kỹ thuật của cơ chế được trỏ tới.
    - Bài → lá số chỉ ở tab căn cứ: rê hoặc chạm chip, ô căn cứ, sợi chỉ thì chữ căn cứ sáng lên. */
-import { LUAN as L } from "@/chu/vi";
+import { BAT_TU as BT_C, LUAN as L } from "@/chu/vi";
 import { createContext, useContext, useState } from "react";
 import type { BaiLuan, ChuongBai, Khoi, KetLuan, MucBai, PhieuLuan } from "@/lib/bat-tu/doi";
 import { CHUONG_TAB, doChacHienThi } from "@/lib/bat-tu/doi";
@@ -17,8 +17,8 @@ import type { ChonVan } from "./ThuocVan";
 export type TrangThaiBai =
   | { trang_thai: "tai" }
   | { trang_thai: "xong"; phieu_luan: PhieuLuan; bai: BaiLuan; nguon?: string }
-  | { trang_thai: "dang"; tien_do: TienDo; phieu_luan?: PhieuLuan; bai?: BaiLuan }
-  | { trang_thai: "nen" }
+  | { trang_thai: "dang"; tien_do: TienDo; phieu_luan?: PhieuLuan; bai?: BaiLuan; che_do?: "buoc" }
+  | { trang_thai: "nen"; co_ai?: boolean }
   | { trang_thai: "loi"; loi: string };
 export type TienDo = { xong: number; tong: number; chuong: { so: number; ten: string; trang_thai: "xong" | "dang" | "cho" }[]; cap_nhat?: string };
 export type Che = "doc" | "cancu";
@@ -157,7 +157,7 @@ function OCanCu({ k }: { k: KetLuan }) {
 }
 
 /* ---------- Tổng quan ---------- */
-function TongQuan({ bai, nguon }: { bai: BaiLuan; nguon?: string }) {
+function TongQuan({ bai, nguon, onChayAi, dangBatAi, loiBatAi }: { bai: BaiLuan; nguon?: string; onChayAi?: () => void; dangBatAi?: boolean; loiBatAi?: string | null }) {
   const { p, may, qh, pl, che, onChuong } = useNC();
   const tom = bai.mo.find((m) => /^Tóm tắt/i.test(m.ten));
   const doan = (tom?.khoi || []).filter((k): k is Extract<Khoi, { kieu: "doan" }> => k.kieu === "doan").map((k) => k.text);
@@ -184,7 +184,13 @@ function TongQuan({ bai, nguon }: { bai: BaiLuan; nguon?: string }) {
         </p>
         <h2 className="ttl">{cau}</h2>
       </header>
-      {nguon === "nen" ? <p className="bt-nen-ghi">{L.ghiChuNen}</p> : null}
+      {nguon === "nen" ? (
+        <div className="bt-nen-hang">
+          <p className="bt-nen-ghi">{L.ghiChuNen}</p>
+          {onChayAi ? <button type="button" className="bt-chay-ai" disabled={dangBatAi} onClick={onChayAi}>{dangBatAi ? BT_C.dangKichHoatAi : BT_C.chayAi}</button> : null}
+          {loiBatAi ? <p className="bt-loi-c" role="alert">{loiBatAi}</p> : null}
+        </div>
+      ) : null}
       <div className="bt-vb">{conLai.map((s, i) => <p key={i} className="sum"><Inl s={s} /></p>)}</div>
       {khac.map((m, i) => <div key={i} className="bt-vb"><Muc m={m} /></div>)}
 
@@ -467,16 +473,16 @@ export function LoiLuan({ loi, onThuLai }: { loi: string; onThuLai: () => void }
 }
 
 /* ---------- khung ---------- */
-export type KhungProps = NC & { chuong: string; bai: BaiLuan; van: ChonVan; chon: Chon | null; nguon?: string; onBoChon: () => void };
+export type KhungProps = NC & { chuong: string; bai: BaiLuan; van: ChonVan; chon: Chon | null; nguon?: string; onChayAi?: () => void; dangBatAi?: boolean; loiBatAi?: string | null; onBoChon: () => void };
 export default function KhungLuan(props: KhungProps) {
-  const { chuong, bai, van, chon, nguon, onBoChon } = props;
+  const { chuong, bai, van, chon, nguon, onChayAi, dangBatAi, loiBatAi, onBoChon } = props;
   const c = CHUONG_TAB.find((x) => x[0] === chuong);
   const cb = c && c[2] && c[2] <= 9 ? bai.chuong.find((x) => x.so === c[2]) : null;
   return (
     <Ctx.Provider value={props}>
       <div className="bt-noi" data-mode={props.che}>
         {chon ? <TheChon chon={chon} onDong={onBoChon} /> : null}
-        {chuong === "tong" ? <TongQuan bai={bai} nguon={nguon} /> : chuong === "van" ? <VanTrinh bai={bai} van={van} /> : cb ? <Chuong c={cb} /> : <p className="bt-kd">{L.chuaCoChuong}</p>}
+        {chuong === "tong" ? <TongQuan bai={bai} nguon={nguon} onChayAi={onChayAi} dangBatAi={dangBatAi} loiBatAi={loiBatAi} /> : chuong === "van" ? <VanTrinh bai={bai} van={van} /> : cb ? <Chuong c={cb} /> : <p className="bt-kd">{L.chuaCoChuong}</p>}
       </div>
     </Ctx.Provider>
   );
