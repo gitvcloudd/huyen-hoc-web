@@ -93,6 +93,11 @@ export const KHUNG = {
   hacDao: "Ngày Hắc đạo",
 };
 
+export const KHAI_MON_UI = {
+  nhanTren: "KHAI MÔN · VẤN THIÊN",
+  phuDe: "Thư tịch mệnh lý · Lịch pháp Việt Nam",
+} as const;
+
 /** Hỏi AI (chưa nối AI). */
 export const HOI_AI = {
   lichSu: "Lịch sử trò chuyện",

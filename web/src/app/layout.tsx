@@ -7,7 +7,8 @@ import "@/styles/alt.css";
 import "@/styles/alt-tu-vi.css";
 import "@/styles/bat-tu.css";
 import "@/styles/in.css";
-import { THEME_SCRIPT } from "@/lib/theme";
+import KhaiMon from "@/components/khung/KhaiMon";
+import { KHAI_MON_SCRIPT, THEME_SCRIPT } from "@/lib/theme";
 import { MO_TA_TRANG, TEN_TRANG } from "@/chu/vi";
 
 export const metadata: Metadata = {
@@ -28,9 +29,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* đặt theme trước lần vẽ đầu (không nháy màu) */}
         {/* màu thanh trình duyệt trên điện thoại theo theme (B7); THEME_SCRIPT và datTheme sửa giá trị */}
         <meta name="theme-color" content="#F3EDE2" />
-        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT + KHAI_MON_SCRIPT }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <KhaiMon />
+        {children}
+      </body>
     </html>
   );
 }

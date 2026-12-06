@@ -115,6 +115,25 @@ console.log("\n== Trang chủ 5 khối Vòng 2 và Trang nhập 3 bước (1440)
 {
   const { ctx, p } = await moTrang(b, 1440, "sang");
   await den(p, "/");
+  const kmInfo = await p.evaluate(() => ({
+    ss: sessionStorage.getItem("hh-khai-mon"),
+    canh: document.querySelectorAll("#khai-mon .km-canh").length,
+    dinh: document.querySelectorAll("#khai-mon .km-dinh").length,
+    vong: document.querySelectorAll("#khai-mon .km-vong-cua").length,
+  }));
+  ok(kmInfo.ss === "1" && kmInfo.canh === 2 && kmInfo.dinh === 20 && kmInfo.vong === 2,
+    "Khai Môn Vòng 3.5: đặt cờ session và đủ 2 cánh · 20 đinh đồng · 2 vòng cửa", JSON.stringify(kmInfo));
+  await p.waitForFunction(() => !document.documentElement.dataset.khaiMon, null, { timeout: 3000 });
+  const kmXong = await p.evaluate(() => ({
+    disp: getComputedStyle(document.getElementById("khai-mon")).display,
+    sw: document.documentElement.scrollWidth,
+    cw: document.documentElement.clientWidth,
+  }));
+  ok(kmXong.disp === "none" && kmXong.sw <= kmXong.cw,
+    "Khai Môn mở xong tự ẩn (display:none) và không tràn ngang", JSON.stringify(kmXong));
+  await p.reload({ waitUntil: "networkidle" });
+  ok(await p.evaluate(() => !document.documentElement.dataset.khaiMon),
+    "Khai Môn không lặp lại khi tải lại trong cùng phiên");
   const hc = await p.evaluate(() => ({
     badges: document.querySelectorAll(".tb-nut").length,
     linhThu: document.querySelectorAll(".tb-nut .tb-nut-thu").length,

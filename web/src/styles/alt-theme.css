@@ -61,6 +61,7 @@
   --c-art-veil:rgba(251,248,242,.88);
   --bt-nen:#EBE3D4; --bt-nhan:#9A2A1E;
   --p-g0:#F3EDE2; --p-kem-tray:#E5DAC4; --p-t800:#16130E; --p-dong-net:#705014;
+  --km-nen:#2B1912; --km-pano:#23130D; --km-xa:#3A2218; --km-vien:rgba(218,176,94,.42); --km-chu:#F3E6CE; --km-phu:#CBB38A; --km-an-nen:#23130D;
 }
 
 /* ---------- Ấm (Giấy cổ trầm & đồng) ---------- */
@@ -102,6 +103,7 @@
   --c-art-veil:rgba(250,244,232,.88);
   --bt-nen:#DFD2B9; --bt-nhan:#9A7125;
   --p-g0:#F3EDE2; --p-kem-tray:#E5DAC4; --p-t800:#16130E; --p-dong-net:#6B4C12;
+  --km-nen:#382016; --km-pano:#2E1911; --km-xa:#46291D; --km-vien:rgba(218,176,94,.46); --km-chu:#F5E8D0; --km-phu:#D4BC92; --km-an-nen:#2E1911;
 }
 
 /* ---------- Tối (Mực huyền · Vàng kim · Son dịu) ---------- */
@@ -143,6 +145,7 @@
   --c-art-veil:rgba(22,19,14,.88);
   --bt-nen:#15120E; --bt-nhan:#E0BD72;
   --p-g0:#F3EDE2; --p-kem-tray:#E5DAC4; --p-t800:#16130E; --p-dong-net:#E0BD72;
+  --km-nen:#14100D; --km-pano:#0E0B09; --km-xa:#1E1813; --km-vien:rgba(224,189,114,.48); --km-chu:#EFE2C8; --km-phu:#B8A179; --km-an-nen:#0E0B09;
 }
 
 /* ---------- Ấn triện hình thoi 問 ---------- */
