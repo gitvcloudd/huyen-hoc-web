@@ -234,7 +234,7 @@ Bộ kiểm tìm theo chữ đã sửa theo nhãn tab mới, bố cục sau Vi�
 | Nhãn độ chắc | nhãn R12, không phải ba nhãn của yêu cầu | để sau | chờ dự án Bát Tự | `KhungLuan.tsx` |
 | Vùng chạm nhãn đường nối | 28–32 px (người dùng chốt giữ, D10) | đã chốt | giữ | `bat-tu.css` |
 | Dữ liệu giả lập | `?gia=dang`, `?gia=loi`, `?gia=nem` (ném lỗi để kiểm trang lỗi); bài mẫu viết tay | nên sửa ở Việc 3 | thay bằng đường ống thật | `api/bat-tu/bai/route.ts`, `KetQua.tsx`, `du-lieu/bat-tu-mau/` |
-| Hàm Python trên Vercel | chưa chạy thử | chặn khi triển khai | Phần 10 | `api/bat_tu.py` |
+| Hàm Python trên Vercel | đã dựng cầu nối + Step-Tick Serverless | sẵn sàng nối Vercel | Phần 10 & `HUONG_DAN_VERCEL_D8.md` | `vercel.json`, `chay-py.ts`, `api/bat_tu.py`, `api/bat-tu/buoc/route.ts` |
 | Can trụ giờ 23:00–23:59 | Bát tự lấy can theo ngày hôm sau (Nhâm Tý), ô giữa lá số Tử Vi ghi Canh Tý; ngày giống nhau | chờ người dùng (D12) | thống nhất một cách nếu người dùng chọn | `lib/tuvi/core.ts`, bộ tính |
 | Chữ chưa gom | chữ bản vẽ PA4 (`LaSo.tsx`); `phan-tich.tsx` đã bỏ chữ luận mẫu ở WP7 | đã chốt có lý do | giữ chữ PA4 theo `so_tu_vi.mjs` | Phần 3 |
 | `KhayLaSo`, `TabChuong` chưa tách | viết thẳng trong trang môn | để sau | tách khi làm môn thứ ba | `TrangTuVi.tsx`, `TrangBatTu.tsx` |
@@ -264,16 +264,17 @@ Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài
 
 ## Phần 10. Việc kế tiếp cho bên nhận
 
-**Các bước triển khai dự kiến (D8 chờ đồng bộ `alt-thien-ban`; chưa chạy `vercel`, chưa tạo dự án):**
-1. Người dùng duyệt triển khai bản xem trước. Kho GitHub riêng tư nối với một dự án Vercel; thư mục gốc dự án là `web/`.
-2. Lệnh dựng: `npm run build` (chạy `chep_bo_tinh.mjs` và `chep_goi_luan.mjs` trước). Vercel dựng từ kho nên có `engine/` và zip gốc ở thư mục cha: cần đặt "Root Directory" là `web` và bật lấy tệp ngoài thư mục gốc, hoặc chạy bước chép trước khi đẩy lên. Kiểm dòng "87 tệp, bộ tính R12.5" trong nhật ký dựng.
-3. **Hàm Python & đường AI tách bước trên Vercel:**
-   - `web/api/bat_tu.py` phục vụ lập lá số (`handler`) và đọc/chạy bài AI cục bộ (`.luu-ai/`). Route Next.js `/api/hoi-ai` gọi thẳng REST `v1beta/interactions` (`1–3s`), chạy trực tiếp trên Serverless Hobby.
-   - Riêng bài luận Bát Tự sâu (`~147s`/bài qua `14–15` bước, mỗi bước `2–26s`), khi chuyển từ máy nhà lên Vercel Hobby cần tách lưu trạng thái `buoc/*.md` + `tien_do.json` sang kho tạm (Vercel Blob / Upstash Redis) theo mô hình **Step-Tick Serverless** ghi ở `BAO_CAO_WP9.md` mục 4.2 để mỗi request nằm gọn dưới hạn mức `60s`.
-4. **Cách dự phòng:** Vercel Services (đang beta): một service Next.js, một service Python, `rewrites` chuyển `/api/bat-tu` sang service Python.
-5. Biến môi trường trên Vercel: `MA_VAO_TRANG` (người dùng đặt, gửi cho bạn bè qua kênh riêng) và `GEMINI_API_KEYS` (hoặc `GEMINI_API_KEY`, theo `D5` bản miễn phí). **Không đặt** `BAT_TU_CA_MAU`.
-6. Phép kiểm chạy lại trên bản triển khai: `kiem_khop.mjs` (lá số giả) với `BASE` trỏ tới bản triển khai; ba ca không có trong bản dựng (lệnh ở Phần 9, chạy trên thư mục kết quả dựng); `kiem_hau_truong.mjs a2,a3,ma` (đầu HTTP, không lộ thông tin sinh, mã vào trang); đo thời gian chờ bộ tính lần đầu (B4).
-7. Sau đó gắn tên miền (chưa làm, ngoài phạm vi).
+**Các bước triển khai bản xem trước (D8 — mã nguồn đã dựng sẵn Step-Tick Serverless `$0` trên cả `main` và `alt-thien-ban`; hướng dẫn từng bước tại `docs/chuyen_giao/HUONG_DAN_VERCEL_D8.md`):**
+1. Kho GitHub riêng tư `gitvcloudd/huyen-hoc-web` nối với dự án Vercel; thư mục gốc dự án đặt là `web/` và bật **Include source files outside of the Root Directory**.
+2. Lệnh dựng: `npm run build` (chạy `chep_bo_tinh.mjs` và `chep_goi_luan.mjs` trước). Kiểm dòng `87 tệp, bộ tính R12.5` trong nhật ký dựng.
+3. **Hàm Python & đường AI tách bước trên Vercel Hobby (`$0`, không cần cơ sở dữ liệu ngoài):**
+   - `web/vercel.json` khai báo hàm `api/bat_tu.py` (`maxDuration: 60`, `includeFiles: "bo-tinh/bat_tu/**"`).
+   - `web/src/lib/bat-tu/chay-py.ts` tự động dùng cầu nối nội bộ tới `/api/bat_tu` khi `VERCEL === "1"` (kèm cookie mã vào trang và `x-vercel-protection-bypass`), còn ở máy nhà vẫn chạy `spawn` Python trực tiếp.
+   - Route `/api/hoi-ai` gọi thẳng REST Gemini `1–3s`. Riêng bài luận Bát Tự chuyên sâu (`14` bước, mỗi bước `2–26s`), khi `VERCEL === "1"` trình duyệt tự điều phối từng bước qua `POST /api/bat-tu/buoc` và lưu kết quả theo khóa băm ẩn danh trong `localStorage` (`hh-ai-bt:<mã>`), mỗi lượt gọi nằm gọn dưới hạn mức `60s` của gói Hobby mà không tốn phí Redis/Blob.
+4. **Cách dự phòng:** Vercel Services (một service Next.js, một service Python).
+5. Biến môi trường trên Vercel: `MA_VAO_TRANG` (người dùng tự đặt) và `GEMINI_API_KEYS` (hoặc `GEMINI_API_KEY`, theo `D5` bản miễn phí). **Không đặt** `BAT_TU_CA_MAU`.
+6. Phép kiểm chạy lại trên bản triển khai: `kiem_khop.mjs` (lá số giả) với `BASE` trỏ tới bản triển khai; `kiem_hau_truong.mjs a2,a3,ma` (đầu HTTP, không lộ thông tin sinh, mã vào trang).
+7. Sau đó gắn tên miền riêng nếu cần (ngoài phạm vi v1).
 
 **Việc khác:**
 1. Bộ khớp, chọn, ghép bằng TypeScript cho cả Tử Vi (`WP7`) và Bát Tự (`WP8`) đã hoàn tất; nút chuyển `Bài sâu / Bài nền`, luồng bài AI sâu `R12.5` và `Hỏi AI` thật (`WP9`) đã nối hoàn chỉnh (`BAO_CAO_WP8.md`, `BAO_CAO_WP9.md`).

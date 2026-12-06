@@ -25,7 +25,7 @@ Website v1 (`docs/chuyen_giao/01_TAM_NHIN_V1_VA_LO_TRINH.md`): nhập ngày gi�
 - **Hậu trường:** thông tin sinh nằm ở phần `#` của đường dẫn (không lên máy chủ); năm xem theo ngày hiện tại; múi giờ lịch sử Việt Nam 1947–1975 và sinh ở nước ngoài; đầu HTTP bảo vệ, `robots.txt` chặn; trang 404 và trang lỗi tiếng Việt; lớp mã vào trang (`MA_VAO_TRANG`); dòng phiên bản ở chân trang, bản in, ảnh.
 - **Kiểm:** đủ bộ kiểm tự động Playwright (tương tác Tử Vi 45/45, Bát Tự 67/67 Chromium & WebKit, hậu trường 112/112, trợ năng 0 lỗi, tương phản 87/87 × 3 theme, in PDF) cộng kiểm khớp bộ tính Bát Tự (`4/4` giả, `7/7` cờ nhà), `tu-vi/kiem_khop_luan.mjs` (50/50 vector Tử Vi) và `bat-tu/kiem_khop_luan.mjs` (50/50 vector Bát Tự). GitHub Actions (`.github/workflows/kiem-web.yml`) tự chạy khi đẩy.
 - **Cần làm tiếp trên `web/`:**
-  1. Đồng bộ nhánh `alt-thien-ban` và triển khai xem trước Vercel (`D8` + mô hình Step-Tick Serverless ở `BAO_CAO_WP9.md`) khi người dùng chọn.
+  1. Người dùng xem thử giao diện `alt-thien-ban` qua tệp HTML độc lập (`alt_thien_ban_standalone.html`) hoặc nối kho lên Vercel Hobby theo `docs/chuyen_giao/HUONG_DAN_VERCEL_D8.md` để chọn hướng giao diện chính.
   2. Xem hợp, Thư viện và mở rộng Đợt B/C cho v1.1 (`D3` / `D6` / `D7`).
 
 ### 3.2 Tri thức và bộ luận nền Tử Vi (`tuvi-kb` và `luan/`): hoàn tất trọn luồng v1
@@ -92,7 +92,7 @@ Ngoài kho: `D:\AI AGENTS\Daily chat\tuvi-kb` (CSDL tri thức Tử Vi), `D:\AI 
 Bảng đầy đủ kèm đề xuất ở `00`:
 1. Giọng luận (`D1`), phạm vi v1 (`D3`), riêng tư khi lên mạng (`D4`): đang theo đề xuất.
 2. **`D5` đã chốt (06/12/2026):** Dùng **Gemini API miễn phí (`$0`)**, giữ ẩn danh kỹ thuật B4 (`BAO_CAO_WP9.md`).
-3. Triển khai bản xem trước Vercel (`D8`): chờ đồng bộ với nhánh `alt-thien-ban`; khi làm, người dùng tự đặt `MA_VAO_TRANG` và `GEMINI_API_KEYS`.
+3. Triển khai bản xem trước Vercel (`D8`): đã dựng xong cầu nối Python + Step-Tick Serverless `$0` và đẩy cả hai nhánh `main` / `alt-thien-ban` lên GitHub; người dùng tự đặt `MA_VAO_TRANG` và `GEMINI_API_KEYS` theo `docs/chuyen_giao/HUONG_DAN_VERCEL_D8.md`.
 4. Múi giờ và giờ Tý (`D12`, `D12b`): đang theo đề xuất.
 5. Ngày sinh ba ca trong bộ tính: làm ở `WP12` (A11) trước khi triển khai cho người ngoài.
 6. Kiểm tay trên điện thoại thật (Zalo, Messenger, Safari): `docs/thiet_ke/KIEM_TAY_TRINH_DUYET.md`.
@@ -103,7 +103,7 @@ Bảng đầy đủ kèm đề xuất ở `00`:
 |---|---|---|
 | **1** *(Xong 04/12)* | **Nâng cấp giao diện 4 phần + dọn chữ `web/` (Hướng 2):** thanh tab 2 hàng không viền xám, cân lại lá số Tử Vi ~38/62, tinh gọn Bát Tự & `/lap-la-so` & Trang chủ, `/phuong-phap` đủ chữ, rà `web/src/chu/vi.ts` → [VIEC1_GIAO_DIEN_BAO_CAO.md](thiet_ke/VIEC1_GIAO_DIEN_BAO_CAO.md) | `03`, `05`, `07` |
 | **2** *(Xong 06/12)* | **Hoàn tất Bát Tự nền v1 (`WP12` → `R12.4` → `WP8` & `WP11`):** nối bài nền 10 chương lên `web/` và bỏ hẳn `ChuaCo` (`docs/chuyen_giao/BAO_CAO_WP8.md`) | `docs/chuyen_giao/BAO_CAO_WP8.md`, `04` mục 5–9, `06` WP8 |
-| **3** *(Đã xong `WP9` 06/12)* | **Hoàn thiện đường AI (`WP12 Nhóm B` + `WP9`):** Đã chốt `D5`, phát hành `R12.5` (`d1f91353`), đo 3 lá số giả và nối bài sâu AI + `Hỏi AI` thật lên `web/` (`docs/chuyen_giao/BAO_CAO_WP9.md`). *Còn chờ đồng bộ `alt-thien-ban` trước khi `git push` và triển khai Vercel (`D8`).* | `BAO_CAO_WP9.md`, `07` Phần 10 |
+| **3** *(Xong 06/12)* | **Hoàn thiện đường AI (`WP12 Nhóm B` + `WP9`) & sẵn sàng Vercel (`D8`):** Đã chốt `D5`, phát hành `R12.5` (`d1f91353`), nối bài sâu AI + `Hỏi AI` thật + Step-Tick Serverless `$0` lên cả `main` và `alt-thien-ban`, xuất HTML độc lập thử nghiệm giao diện và đẩy cả hai nhánh lên GitHub. | `BAO_CAO_WP9.md`, `HUONG_DAN_VERCEL_D8.md`, `07` Phần 10 |
 
 ### 9.1 Chi tiết Việc 1: Nâng cấp Giao diện 4 phần & Dọn chữ trên `web/` (người dùng đã duyệt Hướng 2)
 
