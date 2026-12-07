@@ -4,6 +4,7 @@ import "@/styles/ngu-hanh.css";
 import "@/styles/alt-theme.css";
 import "@/styles/alt-base.css";
 import "@/styles/alt.css";
+import "@/styles/alt-trang-chu.css";
 import "@/styles/alt-tu-vi.css";
 import "@/styles/bat-tu.css";
 import "@/styles/in.css";
