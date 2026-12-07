@@ -153,7 +153,15 @@ web/
 
 ## Phần 5. Kiểm tra
 
-Cần bản dựng chạy ở cổng 3100 (`npm run build`, rồi `npx next start -p 3100`). Mọi bộ kiểm giao diện chạy được bằng WebKit với `TRINH_DUYET=webkit`. Chạy lần lượt, không chạy song song với bộ ảnh: máy bận làm các phép so điểm ảnh và chờ dễ sai.
+### Kiểm nhánh Lam Ngọc
+
+Chạy `npx.cmd playwright install chromium webkit` một lần rồi dựng web cục bộ. Các lệnh kiểm dùng `BASE` nếu chạy ngoài cổng 3100. Đặt `TRINH_DUYET=webkit` để chạy hai bộ tương tác bằng WebKit. Xóa biến này trước khi kiểm PDF bằng Chromium.
+
+Bộ kiểm tương phản gồm 89 cặp tĩnh cho mỗi chế độ và các ca đo trên DOM thật. `node scripts/kiem/chup_alt.mjs <thư-mục-ảnh>` chụp ở bảy khổ. Có thể truyền danh sách khổ cách nhau bằng dấu phẩy ở đối số tiếp theo để chụp từng nhóm.
+
+Sử dụng `node scripts/xuat_standalone_alt.mjs` khi bản dựng đang chạy. Dùng `node scripts/kiem/kiem_standalone_alt.mjs [thư-mục-ảnh]` để kiểm khi ngắt mạng qua `file:///`. Bản HTML giữ các hồ sơ giả và trạng thái xem thử đã nhúng. [Kế hoạch và kết quả R8](../thiet_ke/KE_HOACH_REDESIGN_LAM_NGOC.md).
+
+Cần bản dựng chạy ở cổng 3100 (`npm run build`, rồi `npx next start -p 3100`). Hai bộ kiểm tương tác hỗ trợ WebKit. Bộ kiểm in PDF và kiểm tệp ngoại tuyến trên Windows dùng Chromium. Chạy lần lượt, không chạy song song với bộ ảnh: máy bận làm các phép so điểm ảnh và chờ dễ sai.
 
 Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng của nhánh `viec2b`. Cột "Việc 2" là số lần chạy cuối Việc 2 để so.
 

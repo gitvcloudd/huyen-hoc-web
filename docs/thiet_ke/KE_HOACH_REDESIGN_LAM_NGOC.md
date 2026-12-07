@@ -87,11 +87,11 @@ flowchart LR
 | **R1** | Hệ biến Thiết kế Lam Ngọc / Huyền Dạ & Chuẩn nút/form gốc | `R0` | `alt-theme.css`, `ngu-hanh.css`, `alt-base.css`, `alt.css` (L1–101) | `XONG` | Codex · 18:12 07/12 (+07:00) *(Antigravity đã duyệt)* | `b4d28f8` |
 | **R2** | Ấn đứng `問天`, Thanh đầu 1 tầng, Khai Môn, `/vao`, Font & Icon | `R1` | `AnTrien.tsx`, `ThanhDau.tsx`, `ThemeMenu.tsx`, `KhaiMon.tsx`, `NhapMa.tsx`, `vao/page.tsx`, `theme.ts`, `layout.tsx`, `manifest.ts`, `phong_han.mjs`, `bieu_tuong.mjs`, `alt.css` (L102–227, L1933–2057) | `XONG` | Codex · 19:06 07/12 (+07:00) *(Antigravity đã duyệt)* | `2b65552` |
 | **R3** | Dựng Preview kiểm mắt 2 màn chuyên môn (`/tu-vi` & `/bat-tu`) | `R1` | Thư mục `scratch/` hoặc `docs/thiet_ke/anh_mau_lam_ngoc/preview_{tuvi,battu}_{sang,toi}.png` | `XONG` | Codex · 19:58 07/12 (+07:00) *(Antigravity đã duyệt)* | `2b43a29` |
-| **R4** | Trang chủ Lam Ngọc, Thiên Viên Địa Phương, 24 Tiết khí & Song Quyển | `R2` | `TrangChu.tsx`, `ThienVienDiaPhuongSvg.tsx`, `alt-trang-chu.css` (tạo mới, gỡ CSS cũ L228–613 khỏi `alt.css`) | `CHỜ RÀ SOÁT` | Codex · 21:31 07/12 (+07:00) | `b34b174` |
-| **R5** | Đồng bộ trọn luồng Trang Tử Vi `/tu-vi` & mọi lớp nổi | `R2`, `R3` | `src/components/tuvi/*`, `alt-tu-vi.css` | `CHỜ RÀ SOÁT` | Codex · 22:39 07/12 (+07:00) | `e7ef4e9` |
-| **R6** | Đồng bộ trọn luồng Trang Bát Tự `/bat-tu` & 4 trạng thái dữ liệu | `R2`, `R3` | `src/components/bat-tu/*`, `bat-tu.css` | `CHỜ RÀ SOÁT` | Codex · 22:39 07/12 (+07:00) | `5669c11` |
-| **R7** | 5 Trang tiện ích, Trang lỗi/404/Sắp có, Ngăn công cụ nổi, WebView, In A4 & PNG | `R2` | `src/components/lich/*`, `TrangHoSo.tsx`, `phuong-phap/page.tsx`, `SapCo.tsx`, `DauTrang.tsx`, `FormMonRieng.tsx`, `DaiTuDienHoSo.tsx`, `ThanhCongCuNoi.tsx`, `ChiaSe.tsx`, `DaLap.tsx`, `HoiAI.tsx`, `GhiChuUngDung.tsx`, `KetQua.tsx`, `lap-la-so/page.tsx`, `error.tsx`, `global-error.tsx`, `not-found.tsx`, `in.css`, `in.ts`, `alt.css` (L614–1932) | `CHỜ RÀ SOÁT` | Codex · 22:55 07/12 (+07:00) | `ac53042` |
-| **R8** | Đồng bộ bộ kiểm Playwright, chạy 12 cổng, xuất HTML độc lập & tài liệu | `R4–R7` | `web/scripts/kiem/*`, `web/scripts/xuat_standalone_alt.mjs`, `alt_thien_ban_standalone.html`, `PLAN.md`, `BAN_GIAO.md`, `03`, `07` | `CHỜ LÀM` | — | — |
+| **R4** | Trang chủ Lam Ngọc, Thiên Viên Địa Phương, 24 Tiết khí & Song Quyển | `R2` | `TrangChu.tsx`, `ThienVienDiaPhuongSvg.tsx`, `alt-trang-chu.css` (tạo mới, gỡ CSS cũ L228–613 khỏi `alt.css`) | `XONG` | Codex · 21:31 07/12 (+07:00) *(Antigravity đã duyệt)* | `b34b174` |
+| **R5** | Đồng bộ trọn luồng Trang Tử Vi `/tu-vi` & mọi lớp nổi | `R2`, `R3` | `src/components/tuvi/*`, `alt-tu-vi.css` | `XONG` | Codex · 22:39 07/12 (+07:00) *(Antigravity đã duyệt)* | `e7ef4e9` |
+| **R6** | Đồng bộ trọn luồng Trang Bát Tự `/bat-tu` & 4 trạng thái dữ liệu | `R2`, `R3` | `src/components/bat-tu/*`, `bat-tu.css` | `XONG` | Codex · 22:39 07/12 (+07:00) *(Antigravity đã duyệt)* | `5669c11` |
+| **R7** | 5 Trang tiện ích, Trang lỗi/404/Sắp có, Ngăn công cụ nổi, WebView, In A4 & PNG | `R2` | `src/components/lich/*`, `TrangHoSo.tsx`, `phuong-phap/page.tsx`, `SapCo.tsx`, `DauTrang.tsx`, `FormMonRieng.tsx`, `DaiTuDienHoSo.tsx`, `ThanhCongCuNoi.tsx`, `ChiaSe.tsx`, `DaLap.tsx`, `HoiAI.tsx`, `GhiChuUngDung.tsx`, `KetQua.tsx`, `lap-la-so/page.tsx`, `error.tsx`, `global-error.tsx`, `not-found.tsx`, `in.css`, `in.ts`, `alt.css` (L614–1932) | `XONG` | Codex · 22:55 07/12 (+07:00) *(Antigravity đã duyệt)* | `ac53042` |
+| **R8** | Đồng bộ bộ kiểm Playwright, chạy 12 cổng, xuất HTML độc lập & tài liệu | `R4–R7` | `web/scripts/kiem/*`, `web/scripts/xuat_standalone_alt.mjs`, `alt_thien_ban_standalone.html`, `PLAN.md`, `BAN_GIAO.md`, `03`, `07` | `CHỜ RÀ SOÁT` | Codex · 23:29 07/12 (+07:00) | `5be756a` |
 
 *(Các giá trị cột Trạng thái hợp lệ: `CHỜ LÀM` → `ĐANG LÀM` → `CHỜ RÀ SOÁT` → `XONG` / `CẦN CHỈNH`.)*
 
@@ -424,33 +424,33 @@ flowchart LR
 
 ## 5. Danh Mục 25 Tiểu Tiết & Ngóc Ngách Bắt Buộc Soát Trước Khi Báo Cáo Xong
 
-AI thực thi và AI Điều phối dùng danh sách 25 điểm này làm bảng gạt kiểm cuối cùng:
+Danh sách kiểm cuối đợt. Mục 01 còn một mã màu trong chú thích ngoài ranh giới R8. Mục 20 đã kiểm 404, lỗi kết quả, các tuyến Sắp có và trung chuyển trên bản dựng. Lỗi bố cục gốc đã rà mã, chưa kích hoạt trên trình duyệt.
 
 - [ ] **01.** Không còn bất kỳ mã màu giấy ngà/nâu cũ nào (`#F1EFEB`, `#F3EDE2`, `#EAE4DA`, `#EBE3D4`, `#FBFAF8`, `#F6ECD6`, `#EADBBB`, `#F5EFE2`, `#F6F4EF`, `#2B1912`, `#16100B`, `#0E0C0A`) trong `web/src/`.
-- [ ] **02.** Không còn nút tua rua đỏ giả cổ (`.alt-btn-pri::before/::after`) ở bất kỳ độ rộng màn hình nào.
-- [ ] **03.** Toàn bộ `h1 em`, `h2 em` dùng sắc `var(--jade)` thanh nhã, không còn chữ nghiêng đỏ cuối câu.
-- [ ] **04.** Mũi tên SVG của thẻ `<select>` đã chuyển sang sắc Lam Khổng Tước (Sáng) / Ngân Trăng (Tối), không còn màu nâu `#463D35`.
-- [ ] **05.** Cỡ chữ của mọi `<input>` gõ chữ tự do (`#ten`, `#noi`, `#ma-vao`, `#hs-tim`, `#aiI`) đạt `>= 16px` trên điện thoại để iOS Safari không tự giật phóng to trang.
-- [ ] **06.** Ô nhập ngày sinh lúc mới mở trang để trống không bị viền đỏ; chỉ hiện viền đỏ khi bấm Lập mà thiếu hoặc dùng `:user-invalid` / `[aria-invalid="true"]`.
-- [ ] **07.** Hộp cảnh báo đổi múi giờ lịch sử Việt Nam `1947–1975` (`.mg-canh`) hiển thị đẹp ở cả Sáng & Tối.
-- [ ] **08.** Dòng nhắc *"Lập theo giờ Tý vì chưa rõ giờ sinh"* (`#gio-ty`) hiển thị rõ và bấm *"Nhập giờ sinh"* cuộn mượt đúng vị trí (`scroll-margin-top: 90px`).
-- [ ] **09.** Cổng mật khẩu `/vao` (màn đón khách đầu tiên trên Vercel) có khung thẻ Ấn Môn trang trọng, nút Hiện/Ẩn mã `>= 44×44px` và giữ nguyên phần `#hash` sau khi đăng nhập.
-- [ ] **10.** Hoạt cảnh Đại môn `KhaiMon` khoác gỗ sơn Lam Huyền + Ấn đứng `問天`, mở mượt lần đầu phiên, tự tắt hẳn khi bật `prefers-reduced-motion: reduce`.
-- [ ] **11.** Tranh nền Hero chế độ Tối giữ đúng bóng tùng màu mực trầm trên nền sương trăng (không đảo âm bản X-quang).
-- [ ] **12.** Mặt sau của 12 thẻ lật con giáp (`.cg-sau`) đã chuyển từ nâu đen sang Lam Khổng Tước và đạt tương phản chữ `>= 4,5:1`.
-- [ ] **13.** Hộp thoại `Chia sẻ` (`.cs-m`) khi bấm từ bên trong ngăn kéo phải `ThanhCongCuNoi` mở bật lên trên, không bị cắt khuất ở đáy màn hình thấp.
-- [ ] **14.** Hộp giải nghĩa sao `#tv-sao-pop` không tràn mép phải trên màn `1024px–1440px` và chuyển thành bottom-sheet gọn trên màn `<= 767px`.
-- [ ] **15.** Hộp phóng đại lá số 2× (`#zoom`) kéo/chụm mượt, bẫy phím `Tab` đúng chuẩn và đóng bằng `Escape` trả lại tiêu điểm.
-- [ ] **16.** Bốn thẻ sớ Bát Tự `.bt-tru` đã bỏ hẳn gradient kem vàng `#F5EFE2` / nâu `#1E1914`; sắc Hải Lam của hành Thủy tách biệt rõ khỏi màu khung trang.
-- [ ] **17.** Đã sửa lỗi biến `--nh-m-v` → `--nh-moc-v` ở cột *"Nên phát huy"* của khối Đúc kết Bát Tự (`bat-tu.css` L537).
-- [ ] **18.** Khung tiến độ AI tách bước Bát Tự (`.bt-dang`) hiển thị mượt cả khi đang chạy, tạm dừng lẫn khi gặp lỗi mạng (`.bt-loi`).
-- [ ] **19.** Thông báo mở trong trình duyệt nhúng Zalo / Messenger (`.ud-note`) hiển thị sạch sẽ trong menu Tải về.
+- [x] **02.** Không còn nút tua rua đỏ giả cổ (`.alt-btn-pri::before/::after`) ở bất kỳ độ rộng màn hình nào.
+- [x] **03.** Toàn bộ `h1 em`, `h2 em` dùng sắc `var(--jade)` thanh nhã, không còn chữ nghiêng đỏ cuối câu.
+- [x] **04.** Mũi tên SVG của thẻ `<select>` đã chuyển sang sắc Lam Khổng Tước (Sáng) / Ngân Trăng (Tối), không còn màu nâu `#463D35`.
+- [x] **05.** Cỡ chữ của mọi `<input>` gõ chữ tự do (`#ten`, `#noi`, `#ma-vao`, `#hs-tim`, `#aiI`) đạt `>= 16px` trên điện thoại để iOS Safari không tự giật phóng to trang.
+- [x] **06.** Ô nhập ngày sinh lúc mới mở trang để trống không bị viền đỏ; chỉ hiện viền đỏ khi bấm Lập mà thiếu hoặc dùng `:user-invalid` / `[aria-invalid="true"]`.
+- [x] **07.** Hộp cảnh báo đổi múi giờ lịch sử Việt Nam `1947–1975` (`.mg-canh`) hiển thị đẹp ở cả Sáng & Tối.
+- [x] **08.** Dòng nhắc *"Lập theo giờ Tý vì chưa rõ giờ sinh"* (`#gio-ty`) hiển thị rõ và bấm *"Nhập giờ sinh"* cuộn mượt đúng vị trí (`scroll-margin-top: 90px`).
+- [x] **09.** Cổng mật khẩu `/vao` (màn đón khách đầu tiên trên Vercel) có khung thẻ Ấn Môn trang trọng, nút Hiện/Ẩn mã `>= 44×44px` và giữ nguyên phần `#hash` sau khi đăng nhập.
+- [x] **10.** Hoạt cảnh Đại môn `KhaiMon` khoác gỗ sơn Lam Huyền + Ấn đứng `問天`, mở mượt lần đầu phiên, tự tắt hẳn khi bật `prefers-reduced-motion: reduce`.
+- [x] **11.** Tranh nền Hero chế độ Tối giữ đúng bóng tùng màu mực trầm trên nền sương trăng (không đảo âm bản X-quang).
+- [x] **12.** Mặt sau của 12 thẻ lật con giáp (`.cg-sau`) đã chuyển từ nâu đen sang Lam Khổng Tước và đạt tương phản chữ `>= 4,5:1`.
+- [x] **13.** Hộp thoại `Chia sẻ` (`.cs-m`) khi bấm từ bên trong ngăn kéo phải `ThanhCongCuNoi` mở bật lên trên, không bị cắt khuất ở đáy màn hình thấp.
+- [x] **14.** Hộp giải nghĩa sao `#tv-sao-pop` không tràn mép phải trên màn `1024px–1440px` và chuyển thành bottom-sheet gọn trên màn `<= 767px`.
+- [x] **15.** Hộp phóng đại lá số 2× (`#zoom`) kéo/chụm mượt, bẫy phím `Tab` đúng chuẩn và đóng bằng `Escape` trả lại tiêu điểm.
+- [x] **16.** Bốn thẻ sớ Bát Tự `.bt-tru` đã bỏ hẳn gradient kem vàng `#F5EFE2` / nâu `#1E1914`; sắc Hải Lam của hành Thủy tách biệt rõ khỏi màu khung trang.
+- [x] **17.** Đã sửa lỗi biến `--nh-m-v` → `--nh-moc-v` ở cột *"Nên phát huy"* của khối Đúc kết Bát Tự (`bat-tu.css` L537).
+- [x] **18.** Khung tiến độ AI tách bước Bát Tự (`.bt-dang`) hiển thị mượt cả khi đang chạy, tạm dừng lẫn khi gặp lỗi mạng (`.bt-loi`).
+- [x] **19.** Thông báo mở trong trình duyệt nhúng Zalo / Messenger (`.ud-note`) hiển thị sạch sẽ trong menu Tải về.
 - [ ] **20.** Các trang `404` (`not-found.tsx`), `error.tsx`, `global-error.tsx`, `/xem-hop`, `/thu-vien` và màn chuyển hướng `/ho-so/[ma]/[mon]` đều bọc `.alt-page` chuẩn, không vỡ chân trang.
-- [ ] **21.** `manifest.webmanifest`, `<meta name="theme-color">`, `<meta name="color-scheme">`, `favicon.ico`, `apple-icon.png` và ảnh chia sẻ link `og.png` đồng bộ 100% sang Lam Ngọc & Ấn đứng `問天`.
-- [ ] **22.** Tập con phông chữ Hán `noto-serif-sc-han-500.woff2` chứa đủ 100% chữ Hán xuất hiện trên giao diện mới và có dung lượng `< 30 KB` (0 gọi Google Fonts).
-- [ ] **23.** Ảnh tải về PNG của cả Tử Vi (`1662px`) và Bát Tự (`1440px`) sắc nét ở cả chế độ Sáng và Tối, tuân thủ tùy chọn *"Ẩn tên khi in và tải"*.
-- [ ] **24.** Bản in PDF A4 (`@media print`) nền trắng tinh, không dính lớp vân `body::after`, không cắt đôi thẻ trụ hay đoạn văn, tổng số trang Tử Vi `< 40` trang.
-- [ ] **25.** Toàn bộ 8 khổ màn hình (`320px`, `390px`, `540px`, `768px`, `1024px`, `1280px`, `1440px`, `2048px`) và mức phóng chữ `200%` không có bất kỳ thanh cuộn ngang nào (`scrollWidth <= clientWidth`).
+- [x] **21.** `manifest.webmanifest`, `<meta name="theme-color">`, `<meta name="color-scheme">`, `favicon.ico`, `apple-icon.png` và ảnh chia sẻ link `og.png` đồng bộ 100% sang Lam Ngọc & Ấn đứng `問天`.
+- [x] **22.** Tập con phông chữ Hán `noto-serif-sc-han-500.woff2` chứa đủ 100% chữ Hán xuất hiện trên giao diện mới và có dung lượng `< 30 KB` (0 gọi Google Fonts).
+- [x] **23.** Ảnh tải về PNG của cả Tử Vi (`1662px`) và Bát Tự (`1440px`) sắc nét ở cả chế độ Sáng và Tối, tuân thủ tùy chọn *"Ẩn tên khi in và tải"*.
+- [x] **24.** Bản in PDF A4 (`@media print`) nền trắng tinh, không dính lớp vân `body::after`, không cắt đôi thẻ trụ hay đoạn văn, tổng số trang Tử Vi `< 40` trang.
+- [x] **25.** Toàn bộ 8 khổ màn hình (`320px`, `390px`, `540px`, `768px`, `1024px`, `1280px`, `1440px`, `2048px`) và mức phóng chữ `200%` không có bất kỳ thanh cuộn ngang nào (`scrollWidth <= clientWidth`).
 
 ---
 
@@ -482,7 +482,7 @@ node scripts\tu-vi\kiem_khop_luan.mjs
 node scripts\bat-tu\kiem_khop_luan.mjs
 node scripts\bat-tu\kiem_khop.mjs
 
-# Cổng 4: Kiểm tương phản tĩnh (174/174 cặp) & động trên DOM thật (Sáng & Tối, 1440px & 390px)
+# Cổng 4: Kiểm tương phản tĩnh (178/178 cặp) & động trên DOM thật (Sáng & Tối, 1440px & 390px)
 # (Bật máy chủ nền: npx.cmd next start -p 3100)
 node scripts\kiem\kiem_tuong_phan.mjs dong
 
@@ -509,6 +509,7 @@ node scripts\kiem\kiem_in.mjs
 # Cổng 12: Chụp bộ ảnh nghiệm thu đa thiết bị & Xuất + tự kiểm tệp HTML độc lập ngoại tuyến
 node scripts\kiem\chup_alt.mjs
 $env:BASE="http://localhost:3100"; node scripts\xuat_standalone_alt.mjs; Remove-Item Env:BASE
+node scripts\kiem\kiem_standalone_alt.mjs
 ```
 
 ---
@@ -616,3 +617,23 @@ $env:BASE="http://localhost:3100"; node scripts\xuat_standalone_alt.mjs; Remove-
 - **Ảnh chụp bằng chứng:** [Chọn ngày tốt Sáng](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/chon-ngay-tot-sang-1440.png>), [cảnh báo múi giờ Sáng](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/mui-gio-sang.png>), [hoàn tác Tối](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/hoan-tac-toi.png>), [trang 404 Sáng](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/kiem-r7-khong-co-sang-390.png>), [trang lỗi Tối](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/loi-trang-toi-390.png>), [Chia sẻ Tối ở 390 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/chia-se-ngan-keo-toi-390.png>) và [cảnh báo Zalo Tối](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/webview-zalo-toi.png>). PNG xuất trực tiếp [Tử Vi Sáng](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/tu-vi-sang.png>), [Tử Vi Tối](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/tu-vi-toi.png>), [Bát Tự Sáng](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/bat-tu-sang.png>) và [Bát Tự Tối](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r7/bat-tu-toi.png>).
 - **Điểm lưu ý / Đề xuất điều chỉnh gửi Điều phối viên:** Đã dành thêm chỗ cho nhãn sao, dòng Tiểu hạn, đầu ảnh Bát Tự, Trường sinh và các nhãn Ngũ hành trong bản sao dùng để xuất PNG. Đã kích hoạt lỗi trang kết quả qua ca thử có sẵn. Trang lỗi gốc được kiểm qua bản dựng và mã giao diện, chưa mô phỏng lỗi layout gốc. Các kiểm tra WebView dùng chuỗi nhận diện trong Chromium. Kiểm WebKit và 5 lỗi chặn cùng 6 cảnh báo tiếng Việt tồn từ Vòng 7 thuộc R8.
 - **Commit Git:** `ac53042` trên `redesign-lam-ngoc`.
+
+### [Rà soát Điều phối] — Nghiệm thu Gói R4, R5, R6 & R7 · `XONG`
+- **AI thực hiện & Thời gian:** `Antigravity Coordinator (d6299ace-7dd8-47ef-b296-187e5fe61092)` · `2026-12-07 23:22 +07:00`.
+- **Kết quả kiểm độc lập:** Kho làm việc sạch trên `redesign-lam-ngoc` (`HEAD = d640c53`, 18 tệp thay đổi gọn trong ranh giới R4–R7). Chạy độc lập: `kiem_tuong_phan.mjs` đạt `174/174` (`87/87` Sáng + `87/87` Tối), `tsc --noEmit` `0` lỗi, `eslint .` `0` lỗi. Đã rà mã nguồn (`ThienVienDiaPhuongSvg.tsx`, `ThanhCongCuNoi.tsx`, `in.css`, `error.tsx`, `not-found.tsx`) và kiểm mắt 10 ảnh bằng chứng đại diện cả 4 gói R4–R7:
+  - **R4 (`b34b174`):** Đủ 4 khối Trang chủ Lam Ngọc (Hero Thiên Viên Địa Phương + 24 Tiết khí, Song Quyển + Tam Điệp, Nhật lịch 12 canh giờ, 12 thẻ linh thú), đã gỡ sạch bàn 4×4 trùng ở cuối trang; bản `390px` gọn, không tràn ngang.
+  - **R5 (`e7ef4e9`):** Bàn Tử Vi 12 cung Tối rõ nét (mốc tuổi đại hạn đọc tốt), ngăn sao `390px` chuyển thành bottom sheet sắc nét, không cắt mép.
+  - **R6 (`5669c11`):** 4 thẻ sớ Tứ Trụ băng ngọc sạch hoàn toàn gradient be/nâu cũ, trụ Ngày nhấn Chu Sa rõ, hộp tạm dừng/tiếp tục AI ở `390px` gọn đẹp.
+  - **R7 (`ac53042`):** Tiện ích Chọn ngày tốt sạch, hộp Chia sẻ trong ngăn kéo `390px` mở lên trên không bị cắt mép, PNG xuất trực tiếp sắc nét `0` chồng chữ, `in.css` đổi `--soft: #EDF4F7`, `error.tsx` & `not-found.tsx` đã bọc `.alt-page`.
+- **2 vết màu cũ rất nhỏ còn sót trong `web/src/styles/alt.css` (không chặn R4–R7, giao dọn dứt điểm trong R8):**
+  1. `web/src/styles/alt.css` L275–293 (`.alt-gio-o.is-now` dùng chung cho `/lich-van-nien`): Trang chủ đã ghi đè bằng `.alt-home .alt-gio-o.is-now`, nhưng `/lich-van-nien` vẫn đang kế thừa nền đỏ `var(--son)` / `#FBF8F2` ở Sáng và nền nâu `#2D2213` / `#F3E2C0` ở Tối → đồng bộ sang Lam Khổng Tước (`var(--c-btn-dark)` / `var(--c-btn-dark-fg)`) như Trang chủ.
+  2. `web/src/styles/alt.css` L491–492 & L553–562 (`.alt-hb-tv .c.is-menh`, `.alt-hb-tru.is-chu`): đổi mã cứng `#9A2A1E` và `rgba(154,42,30,.32)` sang `var(--son)` và `rgba(var(--son-rgb),.32)`.
+- **Quyết định mở khóa:** Chuyển toàn bộ **R4, R5, R6, R7** sang `XONG`. Chính thức mở khóa **Gói R8 (Gói cuối cùng)** — đồng bộ bộ kiểm Playwright (gồm `B7`, `kiem_tuong_tac_tu_vi.mjs`, `kiem_bat_tu.mjs`), dọn 5 lỗi `lint_chu.py` ở `vi.ts` + 2 vết màu nhỏ `alt.css` ở trên, chạy đủ 12 cổng kiểm (Chromium + WebKit), xuất lại `alt_thien_ban_standalone.html` và cập nhật tài liệu trước khi duyệt hợp nhất về `main`.
+
+### [Gói R8] — Nghiệm thu Lam Ngọc và bản HTML ngoại tuyến · `CHỜ RÀ SOÁT`
+- **AI thực hiện & Thời gian:** Codex · `2026-12-07 23:29–23:41 +07:00`.
+- **Tệp đã tạo / sửa:** Bộ kiểm trong `web/scripts/kiem/`, `web/scripts/xuat_standalone_alt.mjs`, `docs/thiet_ke/phuong_an/alt_thien_ban_standalone.html`, hai tệp được Điều phối giao bổ sung `web/src/chu/vi.ts` và `web/src/styles/alt.css`, cùng `PLAN.md`, `BAN_GIAO.md`, tài liệu chuyển giao 03, 07 và tệp kế hoạch.
+- **Kết quả chạy kiểm & Số đo:** Đã chạy đủ 12 cổng theo Mục 6.2. Soát chữ còn 0 lỗi chặn, 4 cảnh báo. TypeScript, ESLint và bản dựng đạt. Hai bộ luận đạt 50/50 vector mỗi môn và bộ tính Bát Tự đạt 4/4 ca giả, khớp từng byte. Tương phản đạt 178/178 cặp tĩnh và 60/60 ca động. Tương tác Chromium và WebKit đều đạt Tử Vi 46/46, Bát Tự 79/79. Tiện ích 22/22, hình học Tử Vi 70 ca ô cung và 10 ca đường nối, hình học Bát Tự 70/70, trợ năng 0 lỗi trong bộ kiểm. Hậu trường 111/111, phông Hán 21.236 byte và danh sách 107 chữ khớp dải Unicode công bố. PDF Tử Vi 29 trang, Bát Tự 26 trang và Bài nền 17 trang. Chụp 240 ảnh ở tám khổ 320–2.048 px, hai chế độ, 0 lỗi và 0 tràn ngang. Bản HTML 4.041.438 byte, SHA-256 `d61a7966fcb881c20794e791defe7de2611dbc77296331b3eb37c0df002ccb55`. Chromium kiểm `file:///` khi ngắt mạng đạt 4/4 tổ hợp, cả hai ảnh WebP khớp tệp đã duyệt, đổi chế độ được và không phát sinh yêu cầu mạng.
+- **Ảnh chụp bằng chứng:** [Trang chủ Sáng 390 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/anh/alt_390_sang_trang_chu.png>), [Trang chủ Tối 1.440 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/anh/alt_1440_toi_trang_chu.png>), [Tử Vi Tối 1.440 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/anh/alt_1440_toi_tu_vi_full.png>), [Bát Tự Sáng 1.440 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/anh/alt_1440_sang_bat_tu_full.png>), [HTML ngoại tuyến Tối 390 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/offline/ngoai-tuyen-390-toi.png>) và [HTML ngoại tuyến Sáng 1.440 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/offline/ngoai-tuyen-1440-sang.png>). Xem [bản HTML](phuong_an/alt_thien_ban_standalone.html).
+- **Điểm lưu ý / Đề xuất điều chỉnh gửi Điều phối viên:** Dải đủ 24 tiết theo lịch và hiển thị 7 tiết lân cận theo thiết kế R4 đã duyệt. WebKit trên Windows báo lỗi nội bộ khi thử mở `file:///`. Hai bộ kiểm tương tác trên bản dựng HTTP vẫn đạt bằng WebKit. WebView được mô phỏng qua chuỗi nhận diện. Hộp lỗi của trang kết quả và 404 đã được kích hoạt thật, lỗi ở bố cục gốc được rà mã và dựng. Mã màu cũ chỉ còn trong chú thích tại `TrangBatTu.tsx` ngoài ranh giới R8. Bản HTML chứa dữ liệu giả và các trạng thái xem thử đã nhúng. Nhánh đang chờ Điều phối duyệt hợp nhất.
+- **Commit Git:** `5be756a` trên `redesign-lam-ngoc`.

@@ -19,6 +19,12 @@ Website v1 (`docs/chuyen_giao/01_TAM_NHIN_V1_VA_LO_TRINH.md`): nhập ngày gi�
 
 ## 3. Hiện trạng theo mảng (04/12/2026)
 
+### Bản Lam Ngọc trên nhánh thiết kế (07/12/2026)
+
+Nhánh `redesign-lam-ngoc` có hai chế độ Sáng và Tối. Bản dựng vẫn dùng chung hai bộ luận nền với nhánh chính. Kế hoạch và biên bản R8 ghi các cổng kiểm cùng các điểm còn mở. [Kế hoạch Lam Ngọc](thiet_ke/KE_HOACH_REDESIGN_LAM_NGOC.md#7-sổ-nhật-ký-thực-thi-đa-ai-live-execution-log).
+
+[Bản xem thử HTML](thiet_ke/phuong_an/alt_thien_ban_standalone.html) mở qua `file:///` và nhúng hai tranh nền, phông cùng hai hồ sơ giả. Dùng bản chạy Next.js khi cần tính hồ sơ mới hoặc dùng AI.
+
 ### 3.1 Website (`web/`): đã có bài nền thật cho cả Tử Vi lẫn Bát Tự, chạy ở máy nhà
 
 - **Đã có:** ứng dụng Next.js 16 với khung chung nhiều môn; trang chủ, trang nhập, "Lá số đã lập" (lưu tối đa 500, xóa, hoàn tác, xuất/nhập tệp); trang Tử Vi (khung lá số PA4 từ `@nhatnguyet/ziwei` + **bài luận nền 13 chương Nam phái WP7** chạy tại chỗ bằng TypeScript trong `< 20 ms`/lá số, kèm mục "Căn cứ sách" tải lười nguyên văn sách cổ); trang Bát Tự (bàn tứ trụ từ bộ tính Python **R12.5** kiểm SHA-256, đường nối hợp xung, ngũ hành, thước vận ba tầng, **bài luận nền 10 chương WP8** chạy tại chỗ trong `< 25 ms`/lá số + nút kích hoạt **Luận chuyên sâu bằng AI** chạy tách bước qua Gemini API và nút chuyển **Bài sâu / Bài nền**); **Hỏi AI thật** (`/api/hoi-ai`) cho cả hai môn dùng ngữ cảnh ẩn danh B4; ba theme Sáng, Ấm, Tối; in A4 / lưu PDF; ảnh PNG.

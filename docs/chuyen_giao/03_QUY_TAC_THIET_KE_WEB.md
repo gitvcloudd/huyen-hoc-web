@@ -14,11 +14,11 @@ Tài liệu này gom các nguyên tắc đã chốt qua PA4 (Tử Vi) và Việc
 
 | Mảng | Chốt | Nguồn |
 |---|---|---|
-| Theme | Sáng, Ấm "Kem và đồng", Tối; nét đồng `#9C7A3A` ở Ấm | `pa4_theme.css` |
-| Phông | Be Vietnam Pro (chữ), Fraunces (chính tinh, can chi, tiêu đề ở Ấm), IBM Plex Mono (số, ngày theo tiết). Tự chứa, không gọi Google Fonts lúc chạy | PA4 |
+| Giao diện | Sáng Lam Ngọc Yên Vũ, Tối Huyền Dạ Tinh Hà | `alt-theme.css` |
+| Phông | Be Vietnam Pro (chữ), Tinos (tiêu đề, chính tinh), IBM Plex Mono (số và mốc thời gian), Noto Serif SC (chữ Hán). Các phông tự chứa. | Lam Ngọc |
 | Khung trang kết quả | Thanh đầu 1 hàng 54 px có thời điểm xem; khay lá số trái (Tử Vi ~38/62 ở 1440 px), khung phân tích phải; ⤢ mở rộng, ⤓ tải và in | PA4, Việc 1 |
 | Điện thoại | Ba tab Lá số / Luận giải / Hỏi AI, mặc định Luận giải | PA4 |
-| Trang chủ | Tranh xếp dọc, mỗi môn một tranh | PA4 |
+| Trang chủ | Thiên Viên Địa Phương, dải tiết khí, Song Quyển, nhật lịch và thẻ con giáp | Kế hoạch Lam Ngọc R4 |
 | Lá số Tử Vi | Một bản vẽ gốc, thu phóng đều | PA4 |
 | Bát tự | Bàn tứ trụ, ô can chi kiểu tuvicac, đường nối dây ngoặc màu theo hành hợp thành, vòng ngũ hành, thước vận ba tầng | `YEU_CAU_VIEC2.md` mục 5–8 |
 | Căn cứ | Hai tab Đọc bài / Xem căn cứ; tương tác hai chiều | `YEU_CAU_VIEC2.md` mục 9–10 |
@@ -73,10 +73,10 @@ Không có trạng thái "chưa có bài": người dùng luôn vào từ trang 
 
 ## 7. Trợ năng và khổ màn
 
-- Tương phản chữ 4,5:1, nét và đồ họa 3:1, ở cả ba theme. Kiểm bằng `kiem_tuong_phan`.
+- Tương phản chữ 4,5:1, nét và đồ họa 3:1, ở cả hai chế độ. Kiểm bằng `kiem_tuong_phan`.
 - Dùng được hoàn toàn bằng bàn phím; Esc gỡ từng lớp; vùng chạm từ 44 px.
 - Không dùng màu làm tín hiệu duy nhất: đường xung nét đứt, hình hại phá nét chấm, Dụng vòng đôi.
-- Khổ kiểm bắt buộc: 2048, 1536, 1440, 1280, 1024, 768, 390.
+- Khổ kiểm bắt buộc: 2048, 1440, 1280, 1024, 768, 540, 390, 320.
 - Chạy `design:accessibility-review` cho mỗi trang mới.
 
 ## 8. Hiệu năng
@@ -97,5 +97,5 @@ Không có trạng thái "chưa có bài": người dùng luôn vào từ trang 
 1. Viết yêu cầu theo mẫu `YEU_CAU_VIEC2.md`: mục tiêu, giữ nguyên gì, bố cục, tương tác, kiểm tra, danh sách ô.
 2. Dùng lại thành phần chung trước khi viết mới.
 3. Nguyên mẫu (nếu có) chỉ để tham khảo cách tương tác, không chép mã.
-4. Bộ ảnh bằng chứng ở ba khổ 2048, 1440, 390 và ba theme, dùng lá số giả.
+4. Bộ ảnh bằng chứng ở các khổ nghiệm thu và hai chế độ, dùng lá số giả.
 5. Người dùng duyệt ảnh trước khi đưa vào `main`.
