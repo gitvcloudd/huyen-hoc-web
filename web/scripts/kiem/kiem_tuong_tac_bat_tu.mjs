@@ -82,7 +82,9 @@ console.log("== Máy tính 1440");
 
   await p.locator('[data-chuong="tong"]').click(); await cho(p);
   ok(await p.locator("#bt-sec-tong .bt-bomay").count() === 1 && await p.locator("#bt-sec-tong .bt-soi-k").count() === 4, "Tổng quan căn cứ: có Bộ máy lá số và 4 sợi chỉ");
-  await p.locator("#bt-sec-tong .bt-soi-i").nth(3).hover(); await cho(p); s = await tt(p);
+  const soiC4 = p.locator("#bt-sec-tong .bt-soi-i").nth(3);
+  await soiC4.scrollIntoViewIfNeeded(); await cho(p, 650);
+  await soiC4.hover(); await cho(p); s = await tt(p);
   ok(s.sang.includes("nam-chi") && s.sang.includes("gio-chi"), "rê sợi chỉ C4 sáng Tuất năm, Thìn giờ", s.sang);
   await p.mouse.move(5, 300);
 
@@ -185,7 +187,7 @@ console.log("\n== Trạng thái đang luận và lỗi");
 console.log("\n== Điện thoại 390");
 {
   const { ctx, p } = await moTrang(b, 390, "toi");
-  await den(p, BAT_TU); await p.waitForSelector(".bt-luan .tabs", { timeout: 30000 }); await cho(p, 400);
+  await den(p, BAT_TU); await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await p.waitForSelector(".bt-luan .tabs", { timeout: 30000 }); await cho(p, 400);
   const vua = await p.evaluate(() => { const r = document.getElementById("ban").getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && document.documentElement.scrollWidth <= innerWidth; });
   ok(vua, "bàn tứ trụ vừa 390px, không tràn ngang");
   const cuon = await p.evaluate(() => { const r = document.querySelector(".bt-tv-dai .bt-tv-r"); return r.scrollWidth > r.clientWidth && getComputedStyle(r).overflowX === "auto"; });
@@ -198,7 +200,7 @@ console.log("\n== Điện thoại 390");
   await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c4"]').click(); await cho(p, 800);
   const chipC4 = p.locator("#bt-sec-c4 .bt-le .bt-chip-c", { hasText: "Giáp xung Canh" }).first();
   await chipC4.scrollIntoViewIfNeeded(); await cho(p, 150);
-  await chipC4.click(); await cho(p, 400); s = await tt(p);
+  await chipC4.tap(); await cho(p, 400); s = await tt(p);
   ok(s.sang.includes("nam-can"), "chạm chip căn cứ sáng chữ trên bàn", s.sang);
   await p.locator('.bt-tv-nien [data-nam="2027"]').click(); await cho(p, 500); s = await tt(p);
   ok(s.tab === "van", "chạm lưu niên mở chương Vận trình");

@@ -71,7 +71,7 @@ function gopCssTuChua() {
   });
 
   // Nhúng toàn bộ phông và ảnh cục bộ (cả ../media/ của Turbopack lẫn /phong/, /_next/static/) thành data URI
-  css = css.replace(/url\((['"]?)((?:\/_next\/static\/|\.\.\/media\/|\/phong\/|\/bieu-tuong\/)[^'")]+)\1\)/g, (_m, _q, u) => {
+  css = css.replace(/url\((['"]?)((?:\/_next\/static\/|\.\.\/media\/|\/phong\/|\/bieu-tuong\/|\/tranh\/)[^'")]+)\1\)/g, (_m, _q, u) => {
     return `url("${docDataUri(u)}")`;
   });
 
@@ -134,7 +134,7 @@ await ctx.addInitScript(() => {
 });
 const p = await ctx.newPage();
 
-// 1. Trang chủ + Khai Môn + Thiên Bàn 12 cung + Minh họa 4x4
+// 1. Trang chủ + Khai Môn + Thiên Viên Địa Phương
 await p.goto(BASE + "/", { waitUntil: "networkidle" });
 await p.evaluate(() => document.fonts.ready);
 const khaiMonHtml = lamSachHtml(
@@ -145,7 +145,6 @@ await p.evaluate(() => { delete document.documentElement.dataset.khaiMon; });
 await p.waitForTimeout(150);
 
 const tbDefault = await p.evaluate(() => ({
-  tia: document.querySelector(".tb-tia")?.innerHTML || "",
   tam: document.querySelector(".tb-tam")?.innerHTML || "",
 }));
 
@@ -155,34 +154,13 @@ for (let i = 0; i < 12; i++) {
   await p.waitForTimeout(45);
   tbStates.push(
     await p.evaluate(() => ({
-      tia: document.querySelector(".tb-tia")?.innerHTML || "",
-      tam: document.querySelector(".tb-tam")?.innerHTML || "",
+          tam: document.querySelector(".tb-tam")?.innerHTML || "",
     }))
   );
 }
 await p.mouse.move(5, 5);
 await p.waitForTimeout(60);
 
-const mhDefaultIdx = await p.evaluate(() => {
-  const all = [...document.querySelectorAll(".alt-mini-cell")];
-  return all.findIndex((el) => el.getAttribute("aria-pressed") === "true");
-});
-const mhStates = [];
-for (let i = 0; i < 12; i++) {
-  await p.locator(".alt-mini-cell").nth(i).click();
-  await p.waitForTimeout(35);
-  mhStates.push(
-    await p.evaluate(() => ({
-      card: document.querySelector(".alt-mh-card")?.innerHTML || "",
-      svg: document.querySelector(".alt-mini-svg")?.innerHTML || "",
-      rels: [...document.querySelectorAll(".alt-mini-cell")].map((el) => el.getAttribute("data-rel") || "xa"),
-    }))
-  );
-}
-if (mhDefaultIdx >= 0) {
-  await p.locator(".alt-mini-cell").nth(mhDefaultIdx).click();
-  await p.waitForTimeout(40);
-}
 const htmlTrangChu = await layHtmlManHinh(p);
 console.log("  ✓ Đã chụp Trang chủ + Khai Môn + 12 cung Thiên Bàn");
 
@@ -405,7 +383,6 @@ const SCREENS = [
 const payloadJson = JSON.stringify({
   tbDefault,
   tbStates,
-  mhStates,
   tvDefault,
   tvCung,
   tvTabs,
@@ -543,7 +520,7 @@ const extraCss = `
 const clientJs = `
 (function () {
   var DATA = JSON.parse(document.getElementById("vtc-data").textContent);
-  var MAU_THANH = { sang: "#F1EFEB", toi: "#0E0C0A" };
+  var MAU_THANH = { sang: "#E4EFF4", toi: "#0D141C" };
   var revealObs = null;
 
   function khoiTaoReveal() {
@@ -787,14 +764,11 @@ const clientJs = `
     var scr = document.getElementById("scr-trang-chu");
     if (!scr) return;
     var ban = scr.querySelector(".tb-ban");
-    var tia = scr.querySelector(".tb-tia");
     var tam = scr.querySelector(".tb-tam");
-    if (!ban || !tia || !tam) return;
+    if (!ban || !tam) return;
     ban.classList.toggle("is-pinned", tbPin !== null);
     var h = idx !== null && idx !== undefined ? idx : tbPin;
     var st = h !== null && DATA.tbStates[h] ? DATA.tbStates[h] : DATA.tbDefault;
-    tia.innerHTML = st.tia || "";
-    tia.classList.toggle("is-on", h !== null);
     tam.innerHTML = st.tam || "";
     var th1 = h !== null ? (h + 4) % 12 : -1;
     var th2 = h !== null ? (h + 8) % 12 : -1;
@@ -1131,23 +1105,6 @@ const clientJs = `
         if (card2) card2.classList.remove("is-lat");
         return;
       }
-      var miniCell = t.closest(".alt-mini-cell");
-      if (miniCell) {
-        var dsMini = Array.prototype.slice.call(document.querySelectorAll("#scr-trang-chu .alt-mini-cell"));
-        var mIdx = dsMini.indexOf(miniCell);
-        var mst = DATA.mhStates[mIdx];
-        if (mst) {
-          var mCard = document.querySelector("#scr-trang-chu .alt-mh-card");
-          var mSvg = document.querySelector("#scr-trang-chu .alt-mini-svg");
-          if (mCard) mCard.innerHTML = mst.card;
-          if (mSvg) mSvg.innerHTML = mst.svg;
-          dsMini.forEach(function (el, k) {
-            el.setAttribute("data-rel", mst.rels[k] || "xa");
-            el.setAttribute("aria-pressed", k === mIdx ? "true" : "false");
-          });
-        }
-        return;
-      }
     }
 
     if (curScreen === "tu-vi") {
@@ -1357,7 +1314,7 @@ const htmlOut = `<!DOCTYPE html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#F3EDE2" />
+  <meta name="theme-color" content="#E4EFF4" />
   <meta name="robots" content="noindex, nofollow" />
   <title>Vấn Thiên Các · Bản thử nghiệm giao diện độc lập (alt-thien-ban Vòng 3.5c)</title>
   <style>${cssInline}\n${extraCss}</style>

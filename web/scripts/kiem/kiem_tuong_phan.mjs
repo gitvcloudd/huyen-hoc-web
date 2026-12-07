@@ -1,4 +1,4 @@
-// Kiểm tương phản cho web (alt-thien-ban Vòng 2), cả ba theme Sáng, Ấm, Tối.
+// Kiểm tương phản cho web (Lam Ngọc), hai chế độ Sáng và Tối.
 //   node scripts/kiem/kiem_tuong_phan.mjs            → phần tĩnh: cặp màu trong styles/ngu-hanh.css và styles/alt-theme.css
 //   node scripts/kiem/kiem_tuong_phan.mjs dong       → thêm phần động: mở các trang, đo mọi chữ thật trên nền thật (kể cả background-clip: text)
 import fs from "node:fs";
@@ -35,6 +35,7 @@ const ratio = (a, b) => Math.min(...hexes(a).flatMap((x) => hexes(b).map((y) => 
 
 const CHU = ["--ink", "--ink2", "--ink3", "--son", "--cat", "--sat", "--tap", "--maj", "--blue", "--green", "--purple"];
 const PAIRS = [
+  ["--jade", "--bg", 4.5, "chữ Lam Ngọc"], ["--indigo", "--bg", 4.5, "chữ Lam Khổng Tước"],
   ...CHU.flatMap((c) => ["--bg", "--paper", "--soft", "--raise"].map((n) => [c, n, 4.5, "chữ"])),
   ...["--hoa-loc", "--hoa-quyen", "--hoa-khoa", "--hoa-ky"].map((n) => ["--on-hoa", n, 4.5, "chữ trên ô Tứ Hóa"]),
   ["--c-tag-fg", "--c-tag-bg", 4.5, "tên cung"], ["--son", "--son-s", 4.5, "nhãn Mệnh"],
