@@ -135,10 +135,8 @@ export default function PopoverSao({
       const center = (r.left + r.right) / 2;
       const left = Math.max(12, Math.min(window.innerWidth - w - 12, Math.round(center - w / 2)));
       const conDuoi = window.innerHeight - r.bottom - 12;
-      const top =
-        conDuoi >= h + 8
-          ? Math.round(r.bottom + 8)
-          : Math.max(12, Math.round(r.top - h - 8));
+      const ganSao = conDuoi >= h + 8 ? r.bottom + 8 : r.top - h - 8;
+      const top = Math.max(12, Math.min(window.innerHeight - h - 12, Math.round(ganSao)));
       setPos({ top, left });
     };
     tinhViTri();

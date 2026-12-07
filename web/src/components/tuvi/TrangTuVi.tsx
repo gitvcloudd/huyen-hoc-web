@@ -67,6 +67,10 @@ export default function TrangTuVi({
   const [kieuDoc, setKieuDoc] = useState<"lien" | "mot">("lien");
   const [an, setAn] = useState<Set<string>>(new Set());
   const [zoom, setZoom] = useState(false);
+  const dongZoom = useCallback(() => {
+    setZoom(false);
+    requestAnimationFrame(() => document.getElementById("zoomB")?.focus());
+  }, []);
   const [taiMo, setTaiMo] = useState(false);
   const [anNgay, setAnNgay] = useState(false);
   const [aiMo, setAiMo] = useState(false);
@@ -198,7 +202,7 @@ export default function TrangTuVi({
     const f = (e: KeyboardEvent) => {
       if (e.key !== "Escape" || (e.target as Element).closest("input,textarea,select,.thm-m")) return;
       if (taiMo) { e.preventDefault(); setTaiMo(false); taiB.current?.focus(); return; }
-      if (zoom) { e.preventDefault(); setZoom(false); return; }
+      if (zoom) { e.preventDefault(); dongZoom(); return; }
       if (saoXem) {
         e.preventDefault();
         setSaoXem(null);
@@ -212,7 +216,7 @@ export default function TrangTuVi({
     };
     document.addEventListener("keydown", f);
     return () => document.removeEventListener("keydown", f);
-  }, [taiMo, zoom, saoXem, sel, select]);
+  }, [taiMo, zoom, dongZoom, saoXem, sel, select]);
 
   useEffect(() => {
     if (!taiMo) return;
@@ -724,7 +728,7 @@ export default function TrangTuVi({
           sel={sel}
           an={[...an].join(" ")}
           onSelect={(i) => select(i, true)}
-          onDong={() => { setZoom(false); requestAnimationFrame(() => document.getElementById("zoomB")?.focus()); }}
+          onDong={dongZoom}
         />
       ) : null}
       {xuat ? (
@@ -793,7 +797,12 @@ function LopPhong({ m, van, sel, an, onSelect, onDong }: { m: TLaSo; van: Return
         if (daKeo) { el.scrollLeft = keo.l - dx; el.scrollTop = keo.t - dy; }
       }
     };
-    const up = (e: PointerEvent) => { pts.delete(e.pointerId); if (pts.size < 2) d0 = 0; if (!pts.size) keo = null; };
+    const up = (e: PointerEvent) => {
+      if (!pts.delete(e.pointerId) || pts.size >= 2) return;
+      d0 = 0;
+      const conLai = pts.values().next().value;
+      keo = conLai ? { ...conLai, l: el.scrollLeft, t: el.scrollTop } : null;
+    };
     const click = (e: MouseEvent) => { if (daKeo) { e.stopPropagation(); e.preventDefault(); daKeo = false; } };
     const wheel = (e: WheelEvent) => { if (!e.ctrlKey) return; e.preventDefault(); const r = el.getBoundingClientRect(); datK(kRef.current * (e.deltaY < 0 ? 1.1 : 1 / 1.1), e.clientX - r.left, e.clientY - r.top); };
     el.addEventListener("pointerdown", down);
