@@ -2,18 +2,18 @@
    đậm: chữ, đạt 4,5:1 trên nền giấy và trên bậc nhạt; vừa: nền đặc của thanh, chấm, nút vòng, nét đạt 3:1; nhạt: nền ô.
    Đo bằng web/scripts/kiem/kiem_tuong_phan.mjs. Tầng 1 là màu gốc, tầng 2 là vai trò theo theme. */
 :root{
-  /* Sáng (giấy ngà trong mặc định) */
-  --p-nh-sa-moc-d:#1C5E40; --p-nh-sa-moc-v:#2F7D56; --p-nh-sa-moc-n:#E3EFE6;
-  --p-nh-sa-hoa-d:#9A2A1E; --p-nh-sa-hoa-v:#C24130; --p-nh-sa-hoa-n:#F8E3DC;
-  --p-nh-sa-tho-d:#734C00; --p-nh-sa-tho-v:#A06E12; --p-nh-sa-tho-n:#F6EAD0;
-  --p-nh-sa-kim-d:#4D535E; --p-nh-sa-kim-v:#767C86; --p-nh-sa-kim-n:#ECEEEF;
-  --p-nh-sa-thuy-d:#234B82; --p-nh-sa-thuy-v:#3464A8; --p-nh-sa-thuy-n:#E4ECF7;
-  /* Tối (mực huyền #0E0C0A): bậc đậm là chữ sáng trên nền tối */
-  --p-nh-to-moc-d:#7CC49B; --p-nh-to-moc-v:#4C9E70; --p-nh-to-moc-n:#1A2B21;
-  --p-nh-to-hoa-d:#E57A6B; --p-nh-to-hoa-v:#CF5C4C; --p-nh-to-hoa-n:#361F1C;
-  --p-nh-to-tho-d:#D9B366; --p-nh-to-tho-v:#B5852E; --p-nh-to-tho-n:#302617;
-  --p-nh-to-kim-d:#CFC8BC; --p-nh-to-kim-v:#8C867C; --p-nh-to-kim-n:#282623;
-  --p-nh-to-thuy-d:#93B4E8; --p-nh-to-thuy-v:#4E7AC4; --p-nh-to-thuy-n:#1B2535;
+  /* Sáng (trên mặt thẻ Băng Ngọc #F5FAFC và khay Sương Lam #D7E8F0) */
+  --p-nh-sa-moc-d:#155C40; --p-nh-sa-moc-v:#237A57; --p-nh-sa-moc-n:#DFF0E8;
+  --p-nh-sa-hoa-d:#A62B20; --p-nh-sa-hoa-v:#C23F32; --p-nh-sa-hoa-n:#FADFD9;
+  --p-nh-sa-tho-d:#704A08; --p-nh-sa-tho-v:#9E6B14; --p-nh-sa-tho-n:#F3E7CC;
+  --p-nh-sa-kim-d:#3E5060; --p-nh-sa-kim-v:#607385; --p-nh-sa-kim-n:#E6EEF4;
+  --p-nh-sa-thuy-d:#0D558F; --p-nh-sa-thuy-v:#1B6FB3; --p-nh-sa-thuy-n:#DCEEFF;
+  /* Tối (trên mặt thẻ Đá Đêm #131D28 và khay #182432) */
+  --p-nh-to-moc-d:#7AC89B; --p-nh-to-moc-v:#4C9E70; --p-nh-to-moc-n:#172B23;
+  --p-nh-to-hoa-d:#EC8478; --p-nh-to-hoa-v:#D15E50; --p-nh-to-hoa-n:#341E1E;
+  --p-nh-to-tho-d:#DFB968; --p-nh-to-tho-v:#B5862E; --p-nh-to-tho-n:#2D2517;
+  --p-nh-to-kim-d:#CAD4DE; --p-nh-to-kim-v:#7F8E9D; --p-nh-to-kim-n:#212B35;
+  --p-nh-to-thuy-d:#86C2F4; --p-nh-to-thuy-v:#4B82C8; --p-nh-to-thuy-n:#17293C;
 }
 [data-theme="sang"]{
   --nh-moc-d:var(--p-nh-sa-moc-d); --nh-moc-v:var(--p-nh-sa-moc-v); --nh-moc-n:var(--p-nh-sa-moc-n);
