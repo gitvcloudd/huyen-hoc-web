@@ -1,9 +1,9 @@
 "use client";
-/* Trang Xem tuổi nhanh (Mức 3): Mệnh nạp âm, Cửu diệu, 8 niên hạn, Thái Tuế, Kim lâu, Hoang ốc, Tam tai, Xông đất.
-   Có hộp chú thích học thuật nêu rõ đây là phép tra dân gian rút gọn theo năm sinh. */
+/* Trang Xem tuổi nhanh (Hướng 2 — Thanh chọn tuổi & 4 thẻ kết quả hiển thị trọn ngay trên màn hình 1). */
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import DauTrang from "@/components/khung/DauTrang";
+import { TieuDeCongCu } from "@/components/khung/DauTrang";
+import { LinhThuCoDai } from "@/components/trang-chu/linh-thu-trien";
 import { XEM_TUOI_UI as C } from "@/chu/vi";
 import { yearCanChi } from "@/lib/lich/lich";
 import { useHomNay } from "@/lib/lich/use-hom-nay";
@@ -30,166 +30,191 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
   }, []);
 
   const kq = useMemo(() => xemTuoiNhanh(namSinh, gt, namXem), [namSinh, gt, namXem]);
+  const chiIdx = ((namSinh - 4) % 12 + 12) % 12;
+
+  const huyHieuTuoi = (
+    <div className="alt-tc-zodiac-pill" aria-hidden="true">
+      <span className="alt-tc-z-icon"><LinhThuCoDai idx={chiIdx} /></span>
+      <div>
+        <strong>{kq.canChiSinh} ({namSinh})</strong>
+        <small>{kq.napAmSinh.ten} · {gt === "nam" ? "Nam" : "Nữ"}</small>
+      </div>
+      <span className="han alt-tc-z-han" lang="zh">{kq.hanSinh}</span>
+    </div>
+  );
 
   return (
-    <main id="noi-dung" className="alt-page-in">
-      <DauTrang loai="xem-tuoi" nhan={C.nhan} tieuDe={C.tieuDe} moTa={C.moTa} />
-      <div className="alt-in">
+    <main id="noi-dung" className="alt-main alt-util-main">
+      <TieuDeCongCu
+        nhan={C.nhan}
+        tieuDe="Xem tuổi"
+        tieuDeNghieng="theo năm sinh"
+        moTa={C.moTa}
+        phuPhai={huyHieuTuoi}
+      />
 
-        <section className="alt-filter-box khung-kep" aria-label="Thông số xem tuổi">
-          <div className="alt-filter-row">
-            <label>
-              <span>{C.namSinh}</span>
-              <select value={namSinh} onChange={(e) => setNamSinh(+e.target.value)}>
-                {dsNamSinh.map((y) => (
-                  <option key={y} value={y}>{y} ({yearCanChi(y).label})</option>
-                ))}
-              </select>
-            </label>
-            <div className="alt-gt-group">
-              <span className="alt-lbl" id="xt-gt">{C.gioiTinh}</span>
-              <div className="sx alt-seg" role="group" aria-labelledby="xt-gt">
-                <button type="button" aria-pressed={gt === "nam"} onClick={() => setGt("nam")}>Nam</button>
-                <button type="button" aria-pressed={gt === "nu"} onClick={() => setGt("nu")}>Nữ</button>
+      <section className="alt-util-stage" id="khung-xem-tuoi">
+        <div className="alt-in">
+          <div className="alt-filter-box alt-so-panel" role="region" aria-label="Thông số xem tuổi">
+            <span className="bt-ke bt-ke-tl" aria-hidden="true" />
+            <span className="bt-ke bt-ke-br" aria-hidden="true" />
+            <div className="alt-filter-row alt-xt-form-row">
+              <label>
+                <span>{C.namSinh}</span>
+                <select value={namSinh} onChange={(e) => setNamSinh(+e.target.value)}>
+                  {dsNamSinh.map((y) => (
+                    <option key={y} value={y}>{y} ({yearCanChi(y).label})</option>
+                  ))}
+                </select>
+              </label>
+              <div className="alt-gt-group">
+                <span className="alt-lbl" id="xt-gt">{C.gioiTinh}</span>
+                <div className="sx alt-seg" role="group" aria-labelledby="xt-gt">
+                  <button type="button" aria-pressed={gt === "nam"} onClick={() => setGt("nam")}>Nam</button>
+                  <button type="button" aria-pressed={gt === "nu"} onClick={() => setGt("nu")}>Nữ</button>
+                </div>
               </div>
+              <label>
+                <span>{C.namXem}</span>
+                <select value={namXem} onChange={(e) => setNamXemChon(+e.target.value)}>
+                  {dsNamXem.map((y) => (
+                    <option key={y} value={y}>{y} ({yearCanChi(y).label})</option>
+                  ))}
+                </select>
+              </label>
             </div>
-            <label>
-              <span>{C.namXem}</span>
-              <select value={namXem} onChange={(e) => setNamXemChon(+e.target.value)}>
-                {dsNamXem.map((y) => (
-                  <option key={y} value={y}>{y} ({yearCanChi(y).label})</option>
-                ))}
-              </select>
-            </label>
           </div>
-        </section>
 
-        <aside className="alt-note-box" role="note">
-          <p>{C.luuYHocThuat}</p>
-          <div className="alt-note-links">
-            <Link className="alt-btn-pri" href="/tu-vi">{C.moTuVi}</Link>
-            <Link className="alt-btn-sec" href="/bat-tu">{C.moBatTu}</Link>
-          </div>
-        </aside>
-
-        <div className="alt-xt-grid">
-          {/* 1. Bản mệnh nạp âm */}
-          <article className="alt-xt-card khung-kep">
-            <span className="alt-eyebrow">01 · LỤC THẬP HOA GIÁP</span>
-            <h2>{C.khoiMenh}</h2>
-            <div className="alt-xt-hero">
-              <div>
-                <strong>{kq.canChiSinh}</strong>
-                <span className="alt-xt-sub">Tuổi {kq.conGiap} · {kq.tuoiMu > 0 ? `${kq.tuoiMu} tuổi mụ năm ${kq.namXem}` : "Năm xem trước năm sinh"}</span>
+          <div className="alt-xt-grid alt-xt-grid-top">
+            {/* 1. Bản mệnh nạp âm */}
+            <article className="alt-xt-card khung-kep">
+              <span className="alt-eyebrow">01 · LỤC THẬP HOA GIÁP</span>
+              <h2>{C.khoiMenh}</h2>
+              <div className="alt-xt-hero">
+                <span className="alt-xt-zodiac" aria-hidden="true">
+                  <LinhThuCoDai idx={chiIdx} />
+                </span>
+                <div className="alt-xt-hero-txt">
+                  <strong>{kq.canChiSinh}</strong>
+                  <span className="alt-xt-sub">Tuổi {kq.conGiap} · {kq.tuoiMu > 0 ? `${kq.tuoiMu} tuổi mụ năm ${kq.namXem}` : "Năm xem trước năm sinh"}</span>
+                </div>
+                <span className="han alt-xt-han" lang="zh" aria-hidden="true">{kq.hanSinh}</span>
               </div>
-              <span className="han alt-xt-han" lang="zh" aria-hidden="true">{kq.hanSinh}</span>
-            </div>
-            <dl className="alt-kv">
-              <div><dt>Nạp âm</dt><dd>{kq.napAmSinh.ten} (Hành {kq.napAmSinh.hanh})</dd></div>
-              <div><dt>Sinh trợ</dt><dd>{kq.napAmSinh.ten} sinh {kq.napAmSinh.sinh}</dd></div>
-              <div><dt>Tương khắc</dt><dd>{kq.napAmSinh.hanh} khắc {kq.napAmSinh.khac}</dd></div>
-              <div><dt>Năm {kq.namXem}</dt><dd>{kq.canChiNamXem} · {kq.napAmNamXem.ten} ({kq.napAmNamXem.hanh})</dd></div>
-            </dl>
-          </article>
+              <dl className="alt-kv">
+                <div><dt>Nạp âm</dt><dd>{kq.napAmSinh.ten} (Hành {kq.napAmSinh.hanh})</dd></div>
+                <div><dt>Sinh trợ</dt><dd>{kq.napAmSinh.ten} sinh {kq.napAmSinh.sinh}</dd></div>
+                <div><dt>Tương khắc</dt><dd>{kq.napAmSinh.hanh} khắc {kq.napAmSinh.khac}</dd></div>
+                <div><dt>Năm {kq.namXem}</dt><dd>{kq.canChiNamXem} · {kq.napAmNamXem.ten} ({kq.napAmNamXem.hanh})</dd></div>
+              </dl>
+            </article>
 
-          {/* 2. Sao hạn & Thái Tuế */}
-          <article className="alt-xt-card khung-kep">
-            <span className="alt-eyebrow">02 · VẬN NIÊN DÂN GIAN</span>
-            <h2>{C.khoiSaoHan}</h2>
-            {kq.saoChieu ? (
+            {/* 2. Sao hạn & Thái Tuế */}
+            <article className="alt-xt-card khung-kep">
+              <span className="alt-eyebrow">02 · VẬN NIÊN DÂN GIAN</span>
+              <h2>{C.khoiSaoHan}</h2>
+              {kq.saoChieu ? (
+                <div className="alt-xt-list">
+                  <div className="alt-xt-row">
+                    <div className="alt-xt-rh">
+                      <b>Sao {kq.saoChieu.ten}</b>
+                      <span className={`alt-badge is-${kq.saoChieu.muc === "tot" ? "tot" : kq.saoChieu.muc === "luu-y" ? "luu-y" : "thuong"}`}>
+                        {kq.saoChieu.nhanMuc} · {kq.saoChieu.hanh}
+                      </span>
+                    </div>
+                    <p>{kq.saoChieu.moTa}</p>
+                  </div>
+                  {kq.nienHan ? (
+                    <div className="alt-xt-row">
+                      <div className="alt-xt-rh">
+                        <b>Hạn {kq.nienHan.ten}</b>
+                        <span className={`alt-badge is-${kq.nienHan.muc === "luu-y" ? "luu-y" : "thuong"}`}>
+                          {kq.nienHan.muc === "luu-y" ? "Nên giữ gìn" : "Ổn định"}
+                        </span>
+                      </div>
+                      <p>{kq.nienHan.moTa}</p>
+                    </div>
+                  ) : null}
+                </div>
+              ) : (
+                <p className="alt-xt-empty">Cửu diệu và tám niên hạn dân gian thường tính từ 10 tuổi mụ trở lên.</p>
+              )}
+
+              <div className="alt-xt-row alt-xt-sep">
+                <div className="alt-xt-rh">
+                  <b>{kq.thaiTue.loai}</b>
+                  <span className={`alt-badge is-${kq.thaiTue.pham ? "luu-y" : "tot"}`}>
+                    {kq.thaiTue.pham ? "Có lưu ý" : "Bình an"}
+                  </span>
+                </div>
+                <p>{kq.thaiTue.moTa}</p>
+              </div>
+            </article>
+
+            {/* 3. Tuổi làm nhà */}
+            <article className="alt-xt-card khung-kep">
+              <span className="alt-eyebrow">03 · KHỞI TẠO &amp; CƯ TRÚ</span>
+              <h2>{C.khoiLamNha}</h2>
               <div className="alt-xt-list">
                 <div className="alt-xt-row">
                   <div className="alt-xt-rh">
-                    <b>Sao {kq.saoChieu.ten}</b>
-                    <span className={`alt-badge is-${kq.saoChieu.muc === "tot" ? "tot" : kq.saoChieu.muc === "luu-y" ? "luu-y" : "thuong"}`}>
-                      {kq.saoChieu.nhanMuc} · {kq.saoChieu.hanh}
+                    <b>Tam Tai: {kq.tamTai.pham ? `Phạm năm thứ ${kq.tamTai.namThu}` : "Không phạm"}</b>
+                    <span className={`alt-badge is-${kq.tamTai.pham ? "luu-y" : "tot"}`}>
+                      {kq.tamTai.pham ? "Cần cân nhắc" : "Thuận"}
                     </span>
                   </div>
-                  <p>{kq.saoChieu.moTa}</p>
+                  <p>{kq.tamTai.moTa}</p>
                 </div>
-                {kq.nienHan ? (
+                <div className="alt-xt-row">
+                  <div className="alt-xt-rh">
+                    <b>Kim Lâu: {kq.kimLau.loai}</b>
+                    <span className={`alt-badge is-${kq.kimLau.pham ? "luu-y" : "tot"}`}>
+                      {kq.kimLau.pham ? "Kiêng dân gian" : "Không phạm"}
+                    </span>
+                  </div>
+                  <p>{kq.kimLau.moTa}</p>
+                </div>
+                {kq.hoangOc ? (
                   <div className="alt-xt-row">
                     <div className="alt-xt-rh">
-                      <b>Hạn {kq.nienHan.ten}</b>
-                      <span className={`alt-badge is-${kq.nienHan.muc === "luu-y" ? "luu-y" : "thuong"}`}>
-                        {kq.nienHan.muc === "luu-y" ? "Nên giữ gìn" : "Bình hòa"}
+                      <b>Hoang Ốc: {kq.hoangOc.cung}</b>
+                      <span className={`alt-badge is-${kq.hoangOc.tot ? "tot" : "luu-y"}`}>
+                        {kq.hoangOc.tot ? "Cung tốt" : "Nên tránh"}
                       </span>
                     </div>
-                    <p>{kq.nienHan.moTa}</p>
+                    <p>{kq.hoangOc.moTa}</p>
                   </div>
                 ) : null}
               </div>
-            ) : (
-              <p className="alt-xt-empty">Cửu diệu và tám niên hạn dân gian thường tính từ 10 tuổi mụ trở lên.</p>
-            )}
+            </article>
 
-            <div className="alt-xt-row alt-xt-sep">
-              <div className="alt-xt-rh">
-                <b>{kq.thaiTue.loai}</b>
-                <span className={`alt-badge is-${kq.thaiTue.pham ? "luu-y" : "tot"}`}>
-                  {kq.thaiTue.pham ? "Có lưu ý" : "Bình an"}
-                </span>
-              </div>
-              <p>{kq.thaiTue.moTa}</p>
-            </div>
-          </article>
-
-          {/* 3. Tuổi làm nhà */}
-          <article className="alt-xt-card khung-kep">
-            <span className="alt-eyebrow">03 · KHỞI TẠO & CƯ TRÚ</span>
-            <h2>{C.khoiLamNha}</h2>
-            <div className="alt-xt-list">
-              <div className="alt-xt-row">
-                <div className="alt-xt-rh">
-                  <b>Tam Tai: {kq.tamTai.pham ? `Phạm năm thứ ${kq.tamTai.namThu}` : "Không phạm"}</b>
-                  <span className={`alt-badge is-${kq.tamTai.pham ? "luu-y" : "tot"}`}>
-                    {kq.tamTai.pham ? "Cần cân nhắc" : "Thuận"}
-                  </span>
-                </div>
-                <p>{kq.tamTai.moTa}</p>
-              </div>
-              <div className="alt-xt-row">
-                <div className="alt-xt-rh">
-                  <b>Kim Lâu: {kq.kimLau.loai}</b>
-                  <span className={`alt-badge is-${kq.kimLau.pham ? "luu-y" : "tot"}`}>
-                    {kq.kimLau.pham ? "Kiêng dân gian" : "Không phạm"}
-                  </span>
-                </div>
-                <p>{kq.kimLau.moTa}</p>
-              </div>
-              {kq.hoangOc ? (
-                <div className="alt-xt-row">
-                  <div className="alt-xt-rh">
-                    <b>Hoang Ốc: {kq.hoangOc.cung}</b>
-                    <span className={`alt-badge is-${kq.hoangOc.tot ? "tot" : "luu-y"}`}>
-                      {kq.hoangOc.tot ? "Cung tốt" : "Nên tránh"}
-                    </span>
+            {/* 4. Gợi ý tuổi xông đất */}
+            <article className="alt-xt-card khung-kep">
+              <span className="alt-eyebrow">04 · ĐẦU XUÂN NĂM {kq.namXem}</span>
+              <h2>{C.khoiXongDat}</h2>
+              <div className="alt-xd-list">
+                {kq.xongDat.map((x) => (
+                  <div key={x.namSinh} className="alt-xd-item">
+                    <div className="alt-xd-top">
+                      <b>{x.canChi} ({x.namSinh})</b>
+                      <span className="han" lang="zh" aria-hidden="true">{x.han}</span>
+                      <small>{x.napAm}</small>
+                    </div>
+                    <p>{x.lyDo}</p>
                   </div>
-                  <p>{kq.hoangOc.moTa}</p>
-                </div>
-              ) : null}
-            </div>
-          </article>
+                ))}
+              </div>
+            </article>
+          </div>
 
-          {/* 4. Gợi ý tuổi xông đất */}
-          <article className="alt-xt-card khung-kep">
-            <span className="alt-eyebrow">04 · ĐẦU XUÂN NĂM {kq.namXem}</span>
-            <h2>{C.khoiXongDat}</h2>
-            <div className="alt-xd-list">
-              {kq.xongDat.map((x) => (
-                <div key={x.namSinh} className="alt-xd-item">
-                  <div className="alt-xd-top">
-                    <b>{x.canChi} ({x.namSinh})</b>
-                    <span className="han" lang="zh" aria-hidden="true">{x.han}</span>
-                    <small>{x.napAm}</small>
-                  </div>
-                  <p>{x.lyDo}</p>
-                </div>
-              ))}
+          <aside className="alt-note-box" role="note">
+            <p>{C.luuYHocThuat}</p>
+            <div className="alt-note-links">
+              <Link className="alt-btn-sec" href="/tu-vi">{C.moTuVi} →</Link>
+              <Link className="alt-btn-sec" href="/bat-tu">{C.moBatTu} →</Link>
             </div>
-          </article>
+          </aside>
         </div>
-      </div>
+      </section>
     </main>
   );
 }

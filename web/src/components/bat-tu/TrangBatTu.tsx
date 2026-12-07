@@ -5,15 +5,16 @@
    - Tầng 3: Khối Ngũ hành (vòng tương sinh chạy vòng + 5 thanh lực + thanh vượng/nhược).
    - Tầng 4: Trục Đại vận thoi 45° + 10 Lưu niên + Lưu nguyệt.
    - Tầng 5: Khung luận 6+5 chương (Đọc bài / Xem căn cứ + chip sáng chữ trên bàn) + ngăn Hỏi AI cuối khối. */
-import { BAT_TU as C, DOC_SANG, KET_QUA as Q, TEN_TRANG } from "@/chu/vi";
+import { BAT_TU as C, DOC_SANG, KET_QUA as Q, KHUNG, TEN_TRANG } from "@/chu/vi";
+import Link from "next/link";
+import ChiaSe from "@/components/khung/ChiaSe";
 import GhiChuUngDung from "@/components/khung/GhiChuUngDung";
-import { ChanTrang } from "@/components/khung/ThanhDau";
+import ThanhCongCuNoi from "@/components/khung/ThanhCongCuNoi";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useSearchParams } from "next/navigation";
 import HoiAI from "@/components/khung/HoiAI";
-import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
-import { DS, datHash, docHash, duongDanSua, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
+import { DS, datHash, docHash, duongDan, duongDanSua, ngayHien, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
 import { homNayChuoi } from "@/lib/nam-xem";
 import { BO_TINH, DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import { chuanBiIn, docAnTen, ghiAnTen, giuIn, sinhIn, tenIn } from "@/lib/in";
@@ -39,8 +40,15 @@ type LaSoBT = { p: Phieu; may: PhieuMay; qh: QuanHe[] };
 type Tang = "goc" | "dai" | "nien" | "nguyet";
 const SLUG: Record<string, string> = { tong: "tong-quan", c1: "tinh-cach", c2: "gia-dinh", c3: "su-nghiep", c4: "tai-chinh", c5: "tinh-cam", c6: "con-cai", c7: "suc-khoe", c8: "noi-o", c9: "nguyen-tac", van: "van-trinh" };
 
-export default function TrangBatTu({ hs }: { hs: HoSo }) {
+export default function TrangBatTu({
+  hs,
+  onSuaNgay,
+}: {
+  hs: HoSo;
+  onSuaNgay?: (focusGio?: boolean) => void;
+}) {
   const gia0 = useSearchParams().get("gia");
+  if (gia0 === "nem") throw new Error("lỗi giả để kiểm trang lỗi");
   const [gia, setGia] = useState(gia0);
   const [ls, setLs] = useState<LaSoBT | { loi: string } | null>(null);
   const [bai, setBai] = useState<TrangThaiBai>({ trang_thai: "tai" });
@@ -54,7 +62,6 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const [nguonDoc, setNguonDoc] = useState<"sau" | "nen">("sau");
   const [daChepAI, setDaChepAI] = useState(false);
   const chepTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
-  const [mtab, setMtab] = useState<MTab>(() => (typeof location !== "undefined" && docHash().get("c") ? "luan" : "laso"));
   const [aiMo, setAiMo] = useState(false);
   const [che, setChe] = useState<Che>(() => (docHash().get("t") === "can-cu" ? "cancu" : "doc"));
   const [kieuDoc, setKieuDoc] = useState<"lien" | "mot">("lien");
@@ -343,13 +350,6 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
     document.getElementById(id)?.scrollIntoView({ behavior: reduce() ? "auto" : "smooth", block: "start" });
   }, []);
 
-  const datMTab = useCallback((t: MTab) => {
-    setMtab(t);
-    if (t === "laso") cuonId("lcol");
-    else if (t === "luan") cuonId("rc");
-    else { setAiMo(true); requestAnimationFrame(() => cuonId("hoi-ai")); }
-  }, [cuonId]);
-
   const veLuan = useCallback(() => {
     requestAnimationFrame(() => requestAnimationFrame(() => {
       const el = document.querySelector(".bt-chon") as HTMLElement | null;
@@ -371,7 +371,6 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
       setGhim(o && o.length || qh ? { o: o || [], qh } : null);
       setRo(null);
       if (laMobile()) {
-        setMtab("laso");
         requestAnimationFrame(() => {
           const el = document.getElementById("ban");
           el?.scrollIntoView({ block: "start" });
@@ -387,13 +386,11 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
     setVan(v);
     setTang(t);
     setChuong("van");
-    setMtab("luan");
     cuonToi(id);
   }, []);
 
   const onChuong = useCallback((k: string) => {
     setChuong(k);
-    setMtab("luan");
     if (kieuDoc === "lien") cuonToi(`bt-sec-${k}`);
     else cuonToi("rc");
   }, [kieuDoc]);
@@ -523,101 +520,162 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
   const ncInfoT1 = MO_TA_NHAT_CHU[canNC];
 
   return (
-    <div className="alt-page">
-      <ThanhKetQua hs={hs} mon="bat-tu" mtab={mtab} onMTab={datMTab} tang={tangUI("tl", "tl")} hanhDong={hanhDongTai} />
+    <div id="ket-qua" className="kq-mon kq-bat-tu">
+      {!hs.gio ? (
+        <p className="gio-ty" id="gio-ty">
+          <span className="alt-in kq-gioty-in">
+            <span>{KHUNG.gioTy}</span>
+            <a
+              href={duongDanSua(hs, MON_TRANG)}
+              onClick={(e) => {
+                if (onSuaNgay) {
+                  e.preventDefault();
+                  onSuaNgay(true);
+                }
+              }}
+            >
+              {KHUNG.nhapGio}
+            </a>
+          </span>
+        </p>
+      ) : null}
 
-      <div className="bt-page alt-in">
-        {/* TẦNG 1: 4 TRỤ LỚN DÀN NGANG + ĐƯỜNG NỐI HỢP/XUNG */}
-        <section className="lcol bt-khay" id="lcol" aria-label={C.laSoBatTu}>
-          <div className="bt-head-row">
+      {/* SECTION 1 (1240px · Chuyển vùng kem ấm): TIÊU ĐỀ BẢN MỆNH & CHÂN DUNG NHẬT CHỦ MỞ ĐẦU */}
+      <section className="kq-sec kq-sec-alt vtc-reveal" id="bt-chan-dung" aria-label="Chân dung Nhật chủ và nét riêng">
+        <div className="alt-in bt-sec-in">
+          <div className="kq-head-bar">
             <div>
               <span className="alt-eyebrow">TỨ TRỤ NGUYÊN CỤC · BÁT TỰ</span>
-              <h1 className="bt-h1">{C.laSoBatTu} <em>{hs.d.split("-").reverse().map(Number).join("/")}</em></h1>
+              <h2 className="bt-h1">
+                {C.laSoBatTu}{" "}
+                <em>{hs.ten && hs.ten !== "Lá số giả" ? hs.ten : ngayHien(hs)}</em>
+              </h2>
             </div>
-            <div className="bt-head-act">
-              <button type="button" id="taiM" className="tv-pill-btn tv-pill-pri" disabled={!la} onClick={() => setXuat("png")}>
-                {ICO.tai}
-                {C.anhKhay}
-              </button>
-              <button type="button" id="chepAiB" className="tv-pill-btn" disabled={!la} onClick={() => { void xuLyChepAI(); }}>
-                {daChepAI ? Q.daChepAI : Q.chepAI}
-              </button>
+            <div className="kq-head-tools">
+              {tangUI("tl", "tl")}
+              <Link className="tv-pill-btn" href={duongDan(hs, "tu-vi")}>
+                Xem Tử Vi →
+              </Link>
+              <ChiaSe hs={hs} />
+              {hanhDongTai}
             </div>
           </div>
           <GhiChuUngDung />
 
           {!ls ? (
-            <XuongBan />
+            <div className="bt-khay"><XuongBan /></div>
           ) : "loi" in ls ? (
             <div className="bt-loi" role="alert">
               <h2>{C.khongLap}</h2>
               <p>{ls.loi}</p>
-              <a className="bt-thu" href={duongDanSua(hs, MON_TRANG)}>{Q.suaNgay}</a>
+              <a
+                className="bt-thu"
+                href={duongDanSua(hs, MON_TRANG)}
+                onClick={(e) => {
+                  if (onSuaNgay) {
+                    e.preventDefault();
+                    onSuaNgay(false);
+                  }
+                }}
+              >
+                {Q.suaNgay}
+              </a>
             </div>
           ) : (
-            <>
-              {/* TẦNG 1: CHÂN DUNG CỐT LÕI MỞ ĐẦU (NHẬT CHỦ + ĐỊNH GIỌNG + NÉT RIÊNG) */}
-              <section className="bt-nc-card khung-kep" data-h={slugNC} aria-label="Ấn Nhật chủ">
-                <div className="bt-nc-an">
-                  <span className="bt-nc-ring" aria-hidden="true" />
-                  <span className="bt-nc-glow" aria-hidden="true" />
-                  <span className="bt-nc-han han" lang="zh">{hanChu(canNC)}</span>
-                </div>
-                <div className="bt-nc-info">
-                  <span className="alt-eyebrow">NHẬT CHỦ · TRỤ NGÀY</span>
-                  <h2>{canNC} ({amDuong(canNC)} {hanhNC})</h2>
-                  {ncInfoT1 ? (
-                    <p className="bt-nc-mota">
-                      <b>{ncInfoT1.hinhAnh}.</b> {ncInfoT1.netChinh}
-                    </p>
-                  ) : null}
-                  {pl?.dinhGiong ? <p className="bt-nc-dinhgiong">“{pl.dinhGiong}”</p> : null}
-                  <p>
-                    Sinh trụ Ngày <b>{ls.p.tu_tru[2].can_chi}</b> · Lệnh tháng <b>{ls.p.tu_tru[1].chi}</b> ({ls.p.tu_tru[1].thap_than_can}).{" "}
-                    {ls.may.cach_may?.cach ? `Cách cục sơ bộ: ${ls.may.cach_may.cach}.` : ""}
+            <div className="bt-nc-card khung-kep" data-h={slugNC} aria-label="Ấn Nhật chủ">
+              <div className="bt-nc-an">
+                <span className="bt-nc-ring" aria-hidden="true" />
+                <span className="bt-nc-glow" aria-hidden="true" />
+                <span className="bt-nc-han han" lang="zh">{hanChu(canNC)}</span>
+              </div>
+              <div className="bt-nc-info">
+                <span className="alt-eyebrow">NHẬT CHỦ · TRỤ NGÀY</span>
+                <h3>{canNC} ({amDuong(canNC)} {hanhNC})</h3>
+                {ncInfoT1 ? (
+                  <p className="bt-nc-mota">
+                    <b>{ncInfoT1.hinhAnh}.</b> {ncInfoT1.netChinh}
                   </p>
-                  {nen ? (
-                    <div className="bt-nc-chips">
-                      {nen.dung.length ? <span><b>Dụng:</b> {nen.dung.join(", ")}</span> : null}
-                      {nen.hi.length ? <span><b>Hỉ:</b> {nen.hi.join(", ")}</span> : null}
-                      {nen.ky.length ? <span><b>Kỵ:</b> {nen.ky.join(", ")}</span> : null}
-                    </div>
-                  ) : null}
-                  {pl?.chanDung.length ? (
-                    <div className="bt-nc-net" aria-label="Nét riêng của lá số">
-                      {pl.chanDung.map((c) => (
-                        <article key={c.ma} className="bt-nc-net-item">
-                          <p>{c.net}</p>
-                          {c.khongPhai ? <small><b>Không phải:</b> {c.khongPhai}</small> : null}
-                        </article>
-                      ))}
-                    </div>
-                  ) : null}
-                </div>
-              </section>
+                ) : null}
+                {pl?.dinhGiong ? <p className="bt-nc-dinhgiong">“{pl.dinhGiong}”</p> : null}
+                <p>
+                  Sinh trụ Ngày <b>{ls.p.tu_tru[2].can_chi}</b> · Lệnh tháng <b>{ls.p.tu_tru[1].chi}</b> ({ls.p.tu_tru[1].thap_than_can}).{" "}
+                  {ls.may.cach_may?.cach ? `Cách cục sơ bộ: ${ls.may.cach_may.cach}.` : ""}
+                </p>
+                {nen ? (
+                  <div className="bt-nc-chips">
+                    {nen.dung.length ? <span><b>Dụng:</b> {nen.dung.join(", ")}</span> : null}
+                    {nen.hi.length ? <span><b>Hỉ:</b> {nen.hi.join(", ")}</span> : null}
+                    {nen.ky.length ? <span><b>Kỵ:</b> {nen.ky.join(", ")}</span> : null}
+                  </div>
+                ) : null}
+                {pl?.chanDung.length ? (
+                  <div className="bt-nc-net" aria-label="Nét riêng của lá số">
+                    {pl.chanDung.map((c) => (
+                      <article key={c.ma} className="bt-nc-net-item">
+                        <p>{c.net}</p>
+                        {c.khongPhai ? <small><b>Không phải:</b> {c.khongPhai}</small> : null}
+                      </article>
+                    ))}
+                  </div>
+                ) : null}
+              </div>
+            </div>
+          )}
+        </div>
+      </section>
 
-              {/* TẦNG 2: BÀN 4 TRỤ + TỪ ĐIỂN CHẠM + KHỐI NGŨ HÀNH */}
-              <BanTuTru id="ban" p={ls.p} qh={ls.qh} hienTang={hienTang} chon={chon} sang={sangHien?.o || null} sangQh={sangHien?.qh || null} onChon={onChon} />
+      {/* SECTION 2 (1240px · Nền đá ngà phẳng làm nổi 4 thẻ sớ cổ điển): BÀN BỐN TRỤ + TỪ ĐIỂN CHẠM + NGŨ HÀNH */}
+      {la ? (
+        <section className="kq-sec vtc-reveal" id="lcol" aria-label={C.laSoBatTu}>
+          <div className="alt-in bt-sec-in lcol bt-khay">
+            <div className="bt-head-row">
+              <div>
+                <span className="alt-eyebrow">LÁ SỐ TỨ TRỤ</span>
+                <h2 className="kq-h2">Bốn trụ <em>năm, tháng, ngày, giờ</em></h2>
+              </div>
+              <div className="bt-head-act">
+                <span className="bt-sinh-tom">
+                  {ngayHien(hs)}{hs.gio ? ` · ${hs.gio}` : ""} · {amDuong(la.p.tu_tru[0].can)} {hs.gt === "nu" ? "nữ" : "nam"}
+                </span>
+                <button type="button" id="taiM" className="tv-pill-btn" onClick={() => setXuat("png")}>
+                  {ICO.tai}
+                  {C.anhKhay}
+                </button>
+                <button type="button" id="chepAiB" className="tv-pill-btn" onClick={() => { void xuLyChepAI(); }}>
+                  {daChepAI ? Q.daChepAI : Q.chepAI}
+                </button>
+              </div>
+            </div>
+            <GhiChuUngDung />
+
+            <BanTuTru id="ban" p={la.p} qh={la.qh} hienTang={hienTang} chon={chon} sang={sangHien?.o || null} sangQh={sangHien?.qh || null} onChon={onChon} />
+            <div className="bt-ban-foot">
+              <p className="bt-ban-dan">
+                Mỗi trụ gồm Thiên can ở trên và Địa chi ở dưới; dòng nhỏ trên cùng là mười thần so với Nhật chủ, các ô dưới chi là tàng can ẩn bên trong. Chạm vào từng chữ hoặc đường nối để xem giải nghĩa.
+              </p>
               <div className="bt-ban-tools">
                 <ChuGiai />
                 <label className="bt-sw"><input type="checkbox" checked={hienTang} onChange={(e) => setHienTang(e.target.checked)} /><span>{C.hienTang}</span></label>
               </div>
-              {chon && nc ? (
-                <NCProvider value={nc}>
-                  <TheChon chon={chon} onDong={() => setChon(null)} />
-                </NCProvider>
-              ) : null}
-              <p className="sr" role="status" aria-live="polite">{docSang}</p>
+            </div>
+            {chon && nc ? (
+              <NCProvider value={nc}>
+                <TheChon chon={chon} onDong={() => setChon(null)} />
+              </NCProvider>
+            ) : null}
+            <p className="sr" role="status" aria-live="polite">{docSang}</p>
 
-              <KhoiNguHanh may={ls.may} nhatChu={ls.p.nhat_chu.can} nen={nen} thanBai={pl?.nc?.["thân"]} />
+            <KhoiNguHanh may={la.may} nhatChu={la.p.nhat_chu.can} nen={nen} thanBai={pl?.nc?.["thân"]} />
 
-              {ls.p.canh_bao.length ? <p className="bt-cb">{ls.p.canh_bao.join(" ")}</p> : null}
-            </>
-          )}
+            {la.p.canh_bao.length ? <p className="bt-cb">{la.p.canh_bao.join(" ")}</p> : null}
+          </div>
         </section>
+      ) : null}
 
-        {/* TẦNG 3 & 4: SÁCH LUẬN LIỀN MẠCH 10 CHƯƠNG + THƯỚC VẬN Ở CHƯƠNG 10 + 2 KHỐI KẾT */}
-        <main className="rcol bt-luan" id="rc">
+      {/* SECTION 3 (1240px · Chuyển vùng kem ấm tôn tờ sách #FBFAF8): SÁCH LUẬN LIỀN MẠCH 11 CHƯƠNG + THƯỚC VẬN + 2 KHỐI KẾT */}
+      <section className="kq-sec kq-sec-alt rcol bt-luan vtc-reveal" id="rc" aria-label="Bài luận Bát Tự">
+        <div className="alt-in bt-sec-in">
+          <div className="kq-luan-sheet">
           <div className="bt-luan-top">
             <div>
               <span className="alt-eyebrow">LUẬN GIẢI TỬ BÌNH · ĐIỀU HẬU</span>
@@ -745,7 +803,13 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
                 : <p className="dang-tai">{C.dangTaiBai}</p>}
             </div>
           </div>
+          </div>
+        </div>
+      </section>
 
+      {/* SECTION 4 (1240px): HỎI THÊM AI */}
+      <section className="kq-sec vtc-reveal" aria-label="Hỏi thêm về bản Bát Tự">
+        <div className="alt-in bt-sec-in">
           <details className="tv-ai-drawer" id="hoi-ai" open={aiMo} onToggle={(e) => setAiMo(e.currentTarget.open)}>
             <summary id="hoiAiB">
               <b>Hỏi thêm về lá số này</b>
@@ -757,10 +821,32 @@ export default function TrangBatTu({ hs }: { hs: HoSo }) {
           </details>
 
           <p className="pb pb-khay">{DONG_PHIEN_BAN}</p>
-        </main>
-      </div>
+        </div>
+      </section>
 
-      <ChanTrang />
+      <ThanhCongCuNoi
+        hs={hs}
+        mon="bat-tu"
+        tangUI={tangUI("tl cc-tl", "tl-noi")}
+        mucNhay={[
+          { id: "nhap-lieu", nhan: "↑ Khung nhập ngày giờ sinh" },
+          { id: "bt-chan-dung", nhan: "Chân dung Nhật chủ" },
+          { id: "lcol", nhan: "Bàn Bốn Trụ & Ngũ hành" },
+          { id: "rc", nhan: "Bài luận 11 chương" },
+          { id: "bt-sec-van", nhan: "Thước Đại vận & Lưu niên" },
+          { id: "hoi-ai", nhan: "Hỏi thêm AI" },
+        ]}
+        onSuaNgay={() => onSuaNgay?.(false)}
+        onTaiAnh={() => setXuat("png")}
+        onInBai={() => setXuat("in")}
+        onChepAI={() => { void xuLyChepAI(); }}
+        daChepAI={daChepAI}
+        coAnTen={!!tenIn(hs, false)}
+        anTen={anTen}
+        onDoiAnTen={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}
+        choAnh={!la}
+        choIn={choIn}
+      />
       <p className="sr" role="status" aria-live="polite">{daChepAI ? Q.chepAIBao : ""}</p>
       {xuat && la ? <Xuat kieu={xuat} la={la} bai={baiL} nen={nen} pl={pl} hs={hs} anTen={anTen} tenFile={tenFile} nguon={nguonHien} onXong={() => setXuat(null)} /> : null}
     </div>

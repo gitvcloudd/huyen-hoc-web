@@ -22,16 +22,19 @@
 @media (min-resolution:2dppx){:root{--dp:.5px}}
 @media (min-resolution:3dppx){:root{--dp:.34px}}
 
-/* ---------- Sáng (Mặc định: Giấy dó ấm · Mực than · Đỏ son · Vàng đồng) ---------- */
+/* ---------- Sáng (Mặc định: Trắng ngà đá #F1EFEB · Kem ấm chuyển vùng #F3EDE2/#EBE3D4 · Mặt thẻ sữa #FBFAF8) ---------- */
 [data-theme="sang"]{
-  --bg:#F3F0EA; --bg-2:#EAE4D8; --soft:#EAE4D8; --card:#FCFBF8; --paper:#FCFBF8; --raise:#FFFFFF; --tray:#E4DDD0;
-  --bg-rgb:243,240,234; --hdr-rgb:252,251,248; --util-bg:#F8F6F1; --hero-bg:#F5EFE3;
-  --grid-line:rgba(42,36,32,.055);
-  --card-sheen:linear-gradient(180deg,rgba(200,155,63,.075) 0%,rgba(252,251,248,0) 46%);
-  --ink:#231E1A; --ink2:#463D35; --ink3:#5A5047;
-  --rule:#D9CEBC; --line:#8C7E6A; --edge:#7A6C58;
+  --bg:#F1EFEB; --bg-tb:#F3EDE2; --bg-2:#EAE4DA; --tb-nen-2:#EBE3D4; --soft:#EBE3D4; --card:#FBFAF8; --paper:#FBFAF8; --raise:#FFFFFF; --tray:#E6DFD2;
+  --bg-rgb:241,239,235; --hdr-rgb:251,250,248; --util-bg:#F1EFEB; --hero-bg:#F1EFEB;
+  --vien-mo:rgba(20,23,28,.10);
+  --vien-kim:rgba(134,96,31,.32);
+  --quang-vang:rgba(176,128,52,.18);
+  --grid-line:rgba(20,23,28,.08);
+  --card-sheen:radial-gradient(70% 80% at 100% 0%,rgba(154,42,30,.045),transparent 60%);
+  --ink:#14171C; --ink2:#3A3F47; --ink3:#525760;
+  --rule:#DCD3C2; --line:#867760; --edge:#766752;
   --son:#9A2A1E; --son-rgb:154,42,30; --son-s:#F7E2DB;
-  --gold:#A47B2A; --gold-rgb:164,123,42; --gold-ink:#705014; --gold-s:#F4E8CE; --gold-hi:#705014;
+  --gold:#B08034; --gold-rgb:176,128,52; --gold-ink:#6C4C16; --gold-s:#F5E9D0; --gold-hi:#6C4C16;
   --accent-rgb:154,42,30;
   --ngoc:#1C5E40; --ngoc-s:#E2EFE5;
   --cat:#1C5E40; --sat:#9A2A1E; --tap:#463D35; --maj:#231E1A;
@@ -67,10 +70,13 @@
 
 /* ---------- Tối (Mực huyền · Vàng kim · Son dịu) ---------- */
 [data-theme="toi"]{
-  --bg:#0E0C0A; --bg-2:#14110D; --soft:#15120E; --card:#16130E; --paper:#1B1712; --raise:#241F18; --tray:#15120E;
-  --bg-rgb:14,12,10; --hdr-rgb:14,12,10; --util-bg:#14110E; --hero-bg:#0E0C0A;
+  --bg:#0E0C0A; --bg-tb:#0E0C0A; --bg-2:#14110D; --tb-nen-2:#15120E; --soft:#15120E; --card:#16130E; --paper:#1B1712; --raise:#241F18; --tray:#15120E;
+  --bg-rgb:14,12,10; --hdr-rgb:18,15,12; --util-bg:#120F0C; --hero-bg:#0E0C0A;
+  --vien-mo:rgba(224,189,114,.12);
+  --vien-kim:rgba(201,164,92,.36);
+  --quang-vang:rgba(201,164,92,.14);
   --grid-line:rgba(224,189,114,.065);
-  --card-sheen:linear-gradient(180deg,rgba(201,164,92,.08) 0%,rgba(22,19,14,0) 48%);
+  --card-sheen:radial-gradient(70% 80% at 100% 0%,rgba(201,164,92,.075),transparent 60%);
   --ink:#F2E8D4; --ink2:#D8CCB6; --ink3:#B8A98E;
   --rule:#382E1E; --line:#7A6B52; --edge:#8E7D60;
   --son:#E57A6B; --son-rgb:229,122,107; --son-s:#361F1C;
@@ -140,13 +146,13 @@ body::after{
   -webkit-text-fill-color:transparent;
 }
 
-/* ---------- Scroll-reveal an toàn (không bao giờ kẹt opacity: 0) ---------- */
+/* ---------- Scroll-reveal mượt theo cuộn thực ---------- */
 .vtc-reveal{opacity:1;transform:none}
-.vtc-reveal[data-reveal="wait"]{opacity:0;transform:translateY(18px)}
+.vtc-reveal[data-reveal="wait"]{opacity:0;transform:translateY(30px)}
 .vtc-reveal[data-reveal="in"]{
   opacity:1;
   transform:translateY(0);
-  transition:opacity .75s var(--ease),transform .75s var(--ease);
+  transition:opacity .88s var(--ease),transform .88s var(--ease);
 }
 
 @media (prefers-reduced-motion:reduce){

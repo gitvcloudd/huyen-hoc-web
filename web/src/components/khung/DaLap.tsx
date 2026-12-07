@@ -93,7 +93,10 @@ export default function DaLap() {
         <div className="dl-m" role="dialog" aria-label={C.tieuDe}>
           <p className="dl-h">{C.luuO}</p>
           <DanhSachDaLap onMo={() => setMo(false)} />
-          <div className="dl-c"><Link href="/lap-la-so" onClick={() => setMo(false)}>{C.lapMoi}</Link></div>
+          <div className="dl-c">
+            <Link href="/ho-so" onClick={() => setMo(false)}>Mở Hồ sơ của tôi</Link>
+            <Link href="/tu-vi" onClick={() => setMo(false)}>+ Tử Vi mới</Link>
+          </div>
         </div>
       ) : null}
     </div>

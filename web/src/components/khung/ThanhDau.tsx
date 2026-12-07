@@ -3,15 +3,15 @@
    - Tầng trên (min-height: 40px): ngày dương, ngày âm, Can Chi ngày, chấm sáng Hoàng đạo/Hắc đạo + 2 lối tắt.
    - Thanh chính dính (sticky 76px, backdrop-filter blur): ấn triện 問 hình thoi 45° + Vấn Thiên Các | 6 mục Mức 3 | Hồ sơ · Theme icon · CTA pill ánh lướt.
    - Hỗ trợ lối bỏ qua bàn phím cho cả trang thường (#noi-dung) lẫn trang kết quả (#lcol, #rc). */
-import { Suspense, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { usePathname, useSearchParams } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { KHUNG, TEN_TRANG, TRANG_CHU } from "@/chu/vi";
 import { duongDan, GIA_TU_VI, ngayHien } from "@/lib/ho-so";
 import { useHomNay } from "@/lib/lich/use-hom-nay";
 import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import AnTrien from "./AnTrien";
-import DaLap, { useDanhSach } from "./DaLap";
+import { useDanhSach } from "./DaLap";
 import ThemeMenu from "./ThemeMenu";
 
 export const MUC_CHINH = [
@@ -20,22 +20,20 @@ export const MUC_CHINH = [
   { href: "/lich-van-nien", t: KHUNG.lichVanNien, match: "/lich-van-nien" },
   { href: "/chon-ngay-tot", t: KHUNG.chonNgayTot, match: "/chon-ngay-tot" },
   { href: "/xem-tuoi", t: KHUNG.xemTuoi, match: "/xem-tuoi" },
-  { href: "/ho-so", t: KHUNG.hoSoCuaToi, match: "/ho-so" },
+  { href: "/phuong-phap", t: KHUNG.phuongPhapGon, match: "/phuong-phap" },
 ] as const;
 
-function NavChinh({ monMacDinh = null }: { monMacDinh?: string | null }) {
+function NavChinh() {
   const pathname = usePathname();
-  const sp = useSearchParams();
-  const monSearch = sp.get("mon") ?? monMacDinh;
   return (
     <nav className="alt-mn" aria-label={KHUNG.menuMon}>
       {MUC_CHINH.map((x) => {
         const active =
           x.href === "/tu-vi"
-            ? Boolean(pathname === "/tu-vi" || (pathname === "/lap-la-so" && monSearch === "tu-vi") || pathname?.endsWith("/tu-vi"))
+            ? Boolean(pathname === "/tu-vi" || pathname?.endsWith("/tu-vi"))
             : x.href === "/bat-tu"
-              ? Boolean(pathname === "/bat-tu" || (pathname === "/lap-la-so" && monSearch === "bat-tu") || pathname?.endsWith("/bat-tu"))
-              : Boolean(x.match && (x.match === "/ho-so" ? pathname === "/ho-so" : pathname === x.match));
+              ? Boolean(pathname === "/bat-tu" || pathname?.endsWith("/bat-tu"))
+              : pathname === x.match;
         return (
           <Link key={x.href} href={x.href} aria-current={active ? "page" : undefined}>
             {x.t}
@@ -46,19 +44,8 @@ function NavChinh({ monMacDinh = null }: { monMacDinh?: string | null }) {
   );
 }
 
-function NavChinhFallback() {
-  return (
-    <nav className="alt-mn" aria-label={KHUNG.menuMon}>
-      {MUC_CHINH.map((x) => (
-        <Link key={x.href} href={x.href}>
-          {x.t}
-        </Link>
-      ))}
-    </nav>
-  );
-}
-
 export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolean }) {
+  const pathname = usePathname();
   const { ngay } = useHomNay();
   const { ds } = useDanhSach();
   const [mo, setMo] = useState(false);
@@ -103,6 +90,7 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
         <>
           <a className="bo-qua" href="#lcol">{KHUNG.boQuaLaSo}</a>
           <a className="bo-qua" href="#rc">{KHUNG.boQuaLuan}</a>
+          <a className="bo-qua" href="#nhap-lieu">Tới khung nhập liệu</a>
         </>
       ) : (
         <a className="bo-qua" href="#noi-dung">{KHUNG.boQuaNoiDung}</a>
@@ -140,14 +128,18 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
             </span>
           </Link>
 
-          <Suspense fallback={<NavChinhFallback />}>
-            <NavChinh />
-          </Suspense>
+          <NavChinh />
 
           <div className="alt-nav-act">
-            <DaLap />
             <ThemeMenu />
-            <Link className="alt-cta alt-cta-shimmer" href="/lap-la-so">{KHUNG.lapLaSo}</Link>
+            <Link
+              className="alt-cta-vien"
+              href="/ho-so"
+              aria-current={pathname === "/ho-so" ? "page" : undefined}
+            >
+              <span>{KHUNG.hoSoNut}</span>
+              {ds.length > 0 ? <em className="alt-cta-cnt">{ds.length}</em> : null}
+            </Link>
             <button
               ref={mb}
               type="button"
@@ -186,7 +178,7 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
             {MUC_CHINH.map((x) => (
               <Link key={x.href} href={x.href} onClick={() => setMo(false)}>{x.t}</Link>
             ))}
-            <Link href="/phuong-phap" onClick={() => setMo(false)}>{KHUNG.phuongPhap}</Link>
+            <Link href="/ho-so" onClick={() => setMo(false)}>{KHUNG.hoSoNut}</Link>
           </nav>
           {ds.length ? (
             <div className="hm-sh-ds">
@@ -203,7 +195,7 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
             </div>
           ) : null}
           <div className="alt-sh-foot">
-            <Link className="alt-cta" href="/lap-la-so" onClick={() => setMo(false)}>{KHUNG.lapLaSo}</Link>
+            <Link className="alt-cta-vien" href="/ho-so" onClick={() => setMo(false)}>{KHUNG.hoSoNut}</Link>
           </div>
         </div>
       </div>
@@ -214,6 +206,7 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
 export function ChanTrang() {
   return (
     <footer className="alt-ft">
+      <span className="alt-ft-thoi" aria-hidden="true" />
       <div className="alt-in alt-ft-in">
         <div className="alt-ft-brand">
           <AnTrien size={36} />
@@ -226,7 +219,7 @@ export function ChanTrang() {
           {MUC_CHINH.map((x) => (
             <Link key={x.href} href={x.href}>{x.t}</Link>
           ))}
-          <Link href="/phuong-phap">{KHUNG.phuongPhap}</Link>
+          <Link href="/ho-so">{KHUNG.hoSoNut}</Link>
         </nav>
         <p className="pb alt-ft-pb">{DONG_PHIEN_BAN}</p>
       </div>

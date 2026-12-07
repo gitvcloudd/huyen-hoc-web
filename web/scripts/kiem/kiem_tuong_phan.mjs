@@ -125,7 +125,8 @@ if (process.argv[2] === "dong") {
   const CA = [
     [1440, "chu", "/", []],
     [1440, "chu lật con giáp", "/", [".cg-flip-btn"]],
-    [1440, "nhap", "/lap-la-so", []],
+    [1440, "nhap tu-vi", "/tu-vi", []],
+    [1440, "nhap bat-tu", "/bat-tu", []],
     [1440, "lich-ngay", "/lich-van-nien", []], [1440, "lich-thang", "/lich-van-nien?che=thang", []], [1440, "lich-doi", "/lich-van-nien?che=doi-ngay", []],
     [1440, "chon-ngay", "/chon-ngay-tot", []], [1440, "xem-tuoi", "/xem-tuoi", []], [1440, "ho-so", "/ho-so", []], [1440, "phuong-phap", "/phuong-phap", []],
     [1440, "tu-vi", TU_VI, []], [1440, "tu-vi chọn", TU_VI, ["#ch .cell.is-life"]], [1440, "tu-vi Hỏi AI", TU_VI, ["#hoiAiB"]],

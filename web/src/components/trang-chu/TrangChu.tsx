@@ -236,21 +236,19 @@ function MinhHoa4x4() {
             );
           })}
           <div className="alt-mini-center">
-            <span className="han" lang="zh" aria-hidden="true">紫微斗數</span>
-            <b>LÁ SỐ MẪU</b>
-            <small>19/09/1990 · 20:00 · Nam</small>
-            <small>{MAU_LA_SO.cuc}</small>
+            <svg key={sel} className="alt-mini-svg" viewBox="100 100 200 200" preserveAspectRatio="none" aria-hidden="true">
+              <line x1={x0} y1={y0} x2={xa} y2={ya} className="alt-tia-th" vectorEffect="non-scaling-stroke" />
+              <line x1={x0} y1={y0} x2={xb} y2={yb} className="alt-tia-th" vectorEffect="non-scaling-stroke" />
+              <line x1={xa} y1={ya} x2={xb} y2={yb} className="alt-tia-th alt-tia-th-day" vectorEffect="non-scaling-stroke" />
+              <line x1={x0} y1={y0} x2={xx} y2={yx} className="alt-tia-xc" vectorEffect="non-scaling-stroke" />
+            </svg>
+            <div className="alt-mini-plaque">
+              <span className="han" lang="zh" aria-hidden="true">紫微斗數</span>
+              <b>LÁ SỐ MẪU</b>
+              <small>19/09/1990 · 20:00 · Nam</small>
+              <small>{MAU_LA_SO.cuc}</small>
+            </div>
           </div>
-          <svg key={sel} className="alt-mini-svg" viewBox="0 0 400 400" preserveAspectRatio="none" aria-hidden="true">
-            <line x1={x0} y1={y0} x2={xa} y2={ya} className="alt-tia-th" />
-            <line x1={x0} y1={y0} x2={xb} y2={yb} className="alt-tia-th" />
-            <line x1={xa} y1={ya} x2={xb} y2={yb} className="alt-tia-th alt-tia-th-day" />
-            <line x1={x0} y1={y0} x2={xx} y2={yx} className="alt-tia-xc" />
-            <circle cx={x0} cy={y0} r="4.5" fill="var(--son)" />
-            <circle cx={xa} cy={ya} r="3.5" fill="var(--son)" />
-            <circle cx={xb} cy={yb} r="3.5" fill="var(--son)" />
-            <circle cx={xx} cy={yx} r="3.5" fill="var(--gold)" />
-          </svg>
         </div>
       </div>
     </div>
@@ -263,7 +261,7 @@ export default function TrangChu() {
   useReveal();
 
   return (
-    <div className="alt-page">
+    <div className="alt-page alt-home">
       <ThanhDau />
       <main id="noi-dung" className="alt-main">
         {/* Khối 1: Hero 2 cột (0.9fr / 1.1fr) + Thiên Bàn 4 vòng đồng tâm */}
@@ -277,7 +275,7 @@ export default function TrangChu() {
               </h1>
               <p className="alt-hero-p alt-stagger" style={{ animationDelay: "0.24s" }}>{C.moTa}</p>
               <div className="alt-hero-cta alt-stagger" style={{ animationDelay: "0.36s" }}>
-                <Link className="alt-btn-pri" href="/lap-la-so">{C.ctaChinh} →</Link>
+                <Link className="alt-btn-pri" href="/tu-vi">{C.ctaChinh} →</Link>
                 <a className="alt-btn-sec" href="#lich-hom-nay">{C.ctaPhu}</a>
               </div>
               <dl className="alt-stats alt-stagger" style={{ animationDelay: "0.48s" }}>
@@ -301,7 +299,7 @@ export default function TrangChu() {
             <div className="alt-sec-head">
               <span className="alt-eyebrow">CÔNG CỤ CỐT LÕI</span>
               <h2>
-                {C.danhMucTieuDe} <em>Mức 3</em>
+                {C.danhMucTieuDe} <em>cốt lõi</em>
               </h2>
               <p>{C.danhMucMoTa}</p>
             </div>

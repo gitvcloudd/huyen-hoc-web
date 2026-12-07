@@ -10,8 +10,8 @@ export const { webkit } = pw;
 export const chromium = process.env.TRINH_DUYET === "webkit" ? pw.webkit : pw.chromium;
 // Lá số giả (không phải người thật), dùng cho ảnh báo cáo và kiểm thử.
 // Thông tin sinh ở phần # (YEU_CAU_HAU_TRUONG.md A2); năm xem cố định 2026 để ảnh và phép so điểm ảnh ổn định.
-export const TU_VI = "/ho-so/mauphuongan4x/tu-vi#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026&ten=L%C3%A1+s%E1%BB%91+m%E1%BA%ABu";
-export const BAT_TU = "/ho-so/maubattugia94/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026&ten=L%C3%A1+s%E1%BB%91+gi%E1%BA%A3";
+export const TU_VI = "/tu-vi#ma=mauphuongan4x&l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026&ten=L%C3%A1+s%E1%BB%91+m%E1%BA%ABu";
+export const BAT_TU = "/bat-tu#ma=maubattugia94&l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026&ten=L%C3%A1+s%E1%BB%91+gi%E1%BA%A3";
 /** Trang Bát tự với trạng thái giả lập của bài luận (dang, loi): tham số ?gia= nằm trước phần #. */
 export const BAT_TU_GIA = (g) => BAT_TU.replace("/bat-tu#", `/bat-tu?gia=${g}#`);
 export const VP = { 390: [390, 844], 768: [768, 1024], 1024: [1024, 768], 1280: [1280, 800], 1440: [1440, 900], 1536: [1536, 864], 2048: [2048, 1100] };

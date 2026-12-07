@@ -13,7 +13,7 @@ export default function KhongCo() {
       <main className="loi-trang" id="noi-dung">
         <h1>{LOI_TRANG.khongCo.tieuDe}</h1>
         <p>{LOI_TRANG.khongCo.cau}</p>
-        <p className="loi-lo"><Link className="go" href="/lap-la-so">{LOI_TRANG.lapLaSo}</Link><Link href="/">{LOI_TRANG.trangChu}</Link></p>
+        <p className="loi-lo"><Link className="go" href="/tu-vi">Về trang Tử Vi</Link><Link href="/">{LOI_TRANG.trangChu}</Link></p>
       </main>
       <ChanTrang />
     </>

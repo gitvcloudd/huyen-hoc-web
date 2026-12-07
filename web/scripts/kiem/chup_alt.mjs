@@ -11,7 +11,6 @@ const CA = [
   { ten: "trang_chu", url: "/", full: true },
   { ten: "nhap_tu_vi", url: "/tu-vi" },
   { ten: "nhap_bat_tu", url: "/bat-tu" },
-  { ten: "lap_la_so", url: "/lap-la-so" },
   { ten: "tu_vi", url: TU_VI, full: true, act: async (p) => { await p.waitForSelector("#ch .cell"); await p.waitForTimeout(400); } },
   { ten: "bat_tu", url: BAT_TU, full: true, act: async (p) => { await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await p.waitForTimeout(500); } },
   { ten: "lich_ngay", url: "/lich-van-nien" },

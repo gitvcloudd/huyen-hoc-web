@@ -9,6 +9,30 @@ import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { CUNG_VI, MA_HANH, TEN_TRU, TRU, amDuong, hanChu, hanhCua, maO, type Phieu, type QuanHe, type Tru } from "@/lib/bat-tu/phieu";
 import { giuTrongKhung, soLan, xepDuong, type DuongVe } from "@/lib/bat-tu/ve-duong";
 
+const THAP_THAN_HAN: Record<string, string> = {
+  "Nhật chủ": "日主",
+  "Tỷ Kiên": "比肩",
+  "Kiếp Tài": "劫財",
+  "Thực Thần": "食神",
+  "Thương Quan": "傷官",
+  "Thiên Tài": "偏財",
+  "Chính Tài": "正財",
+  "Thất Sát": "七殺",
+  "Thiên Quan": "七殺",
+  "Chính Quan": "正官",
+  "Thiên Ấn": "偏印",
+  "Kiêu Thần": "偏印",
+  "Chính Ấn": "正印",
+};
+
+const CUNG_VI_DAY: Record<Tru, string> = {
+  nam: "tổ tiên, gốc gác, tuổi nhỏ",
+  thang: "cha mẹ, anh em, tuổi trẻ",
+  ngay: "bản thân và bạn đời",
+  gio: "con cái, tuổi già",
+};
+void CUNG_VI;
+
 export type Chon = { kieu: "o"; o: string } | { kieu: "qh"; id: string };
 type Props = {
   p: Phieu; qh: QuanHe[]; hienTang: boolean;
@@ -74,63 +98,78 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
   );
   const kv = (t: string) => [...(p.khong_vong.theo_tru_ngay?.chi_nguyen_cuc_roi_vao || []).includes(t) ? [C.khongVong] : [], ...(p.khong_vong.theo_tru_nam?.chi_nguyen_cuc_roi_vao || []).includes(t) ? [C.khongVongNam] : []];
 
+  const soHang = hienTang ? 7 : 6;
+
   return (
     <div className={`bt-ban${coSang ? " is-sang" : ""}${noi.size ? " is-noi" : ""}`} ref={ban} id={id} data-tang={hienTang ? "1" : "0"}
       style={{ paddingTop: dem.tren, paddingBottom: dem.duoi, ["--lan" as string]: `${tham.lan}px` }}>
-      <div className="bt-cot" style={{ gridTemplateRows: `repeat(${hienTang ? 8 : 6},auto)` }}>
+      <div className="bt-cot" style={{ gridTemplateRows: `repeat(${soHang},auto)` }}>
         {TRU.map((t: Tru, i) => {
           const x = p.tu_tru[i], ngay = t === "ngay";
           const ts = x.truong_sinh_nhat_chu;
           const chip = [...kv(TEN_TRU[t]), ...((p.dich_ma.co_trong_nguyen_cuc || []).includes(TEN_TRU[t]) ? [C.dichMa] : [])];
           const napAm = nguHanhNapAm(chiSoCan(x.can), chiSoChi(x.chi));
+          const nhanTT = ngay ? C.nhatChu : x.thap_than_can;
+          const hanTT = THAP_THAN_HAN[nhanTT] || "";
           return (
             <section key={t} className={`bt-tru${ngay ? " is-ngay" : ""}`} data-tru={t} data-h={mh(x.can)} aria-label={C.tru(TEN_TRU[t], x.can_chi)}
-              style={{ gridRow: `span ${hienTang ? 8 : 6}`, ["--stagger" as string]: `${i * 130}ms` }}>
-              <header className="bt-th"><b>{TEN_TRU[t]}</b><small>{CUNG_VI[t]}</small></header>
-              <div className="bt-tt">{ngay ? C.nhatChu : x.thap_than_can}</div>
-              <div className="bt-oc">
+              style={{ gridRow: `span ${soHang}`, ["--stagger" as string]: `${i * 110}ms` }}>
+              <header className="bt-th">
+                {hanTT ? <span className="bt-th-han han" lang="zh" aria-hidden="true">{hanTT}</span> : null}
+                <b><span className="bt-th-tien">Trụ </span><span className="bt-th-ten">{TEN_TRU[t].toLowerCase()}</span></b>
+                <small>{CUNG_VI_DAY[t]}</small>
+              </header>
+              <div className="bt-tt-row">
+                <span className="bt-tt">{nhanTT}</span>
+              </div>
+              <div className="bt-oc is-can">
                 {nut(
                   maO(t, "can"),
                   x.can,
                   C.nutCan(x.can, TEN_TRU[t], amDuong(x.can), x.hanh_can, ngay ? C.nhatChu.toLowerCase() : x.thap_than_can),
                   <>
-                    <span className="bt-o-main">
+                    <span className="bt-o-chu">
                       <b className="bt-ten bt-o-ten">{x.can}</b>
-                      <small className="bt-o-sub">{amDuong(x.can)} {x.hanh_can}</small>
+                      <span className="bt-o-han han" lang="zh" aria-hidden="true">{hanChu(x.can)}</span>
                     </span>
-                    <span className="bt-o-han han" lang="zh">{hanChu(x.can)}</span>
+                    <small className="bt-o-sub">{amDuong(x.can)} {x.hanh_can}</small>
                   </>,
-                  "bt-o bt-o-so"
+                  "bt-o bt-o-so is-can"
                 )}
               </div>
-              <div className="bt-oc">
+              <div className="bt-oc is-chi">
                 {nut(
                   maO(t, "chi"),
                   x.chi,
                   C.nutChi(x.chi, TEN_TRU[t], amDuong(x.chi), x.hanh_chi),
                   <>
-                    <span className="bt-o-main">
+                    <span className="bt-o-chu">
                       <b className="bt-ten bt-o-ten">{x.chi}</b>
-                      <small className="bt-o-sub">{amDuong(x.chi)} {x.hanh_chi}</small>
+                      <span className="bt-o-han han" lang="zh" aria-hidden="true">{hanChu(x.chi)}</span>
                     </span>
+                    <small className="bt-o-sub">{x.hanh_chi}</small>
                     <LinhThuCoDai idx={chiSoChi(x.chi)} className="bt-o-thu" />
-                    <span className="bt-o-han han" lang="zh">{hanChu(x.chi)}</span>
                   </>,
-                  "bt-o bt-o-so"
+                  "bt-o bt-o-so is-chi"
                 )}
               </div>
               {hienTang ? (
-                <>
-                  <ul className="bt-tc" aria-label={C.tangCanTrong(x.chi)}>
-                    {x.tang_can.map((h, k) => (
-                      <li key={k}>{nut(`${t}-tang-${k}`, h.can, C.nutTang(h.can, h.vi_tri, x.chi, TEN_TRU[t], hanhCua(h.can), h.thap_than), <><b>{h.can}</b><small>{h.thap_than}</small></>, "bt-tg")}</li>
-                    ))}
-                  </ul>
-                  <div className="bt-ts"><small>{C.truongSinh}</small><b>{ts.he_duong_thuan_am_nghich}</b>{ts.he_ngu_hanh_dong_hanh !== ts.he_duong_thuan_am_nghich ? <small>{C.dongHanh(ts.he_ngu_hanh_dong_hanh)}</small> : null}</div>
-                </>
+                <ul className="bt-tc" aria-label={C.tangCanTrong(x.chi)}>
+                  {x.tang_can.map((h, k) => (
+                    <li key={k}>{nut(`${t}-tang-${k}`, h.can, C.nutTang(h.can, h.vi_tri, x.chi, TEN_TRU[t], hanhCua(h.can), h.thap_than), <><b>{h.can}</b><small>{h.thap_than}</small></>, "bt-tg")}</li>
+                  ))}
+                </ul>
               ) : null}
               <p className="bt-napam">{napAm.ten}</p>
-              <div className="bt-chip">{chip.map((c) => <span key={c}>{c}</span>)}</div>
+              <div className="bt-phu">
+                {hienTang ? (
+                  <div className="bt-ts">
+                    <small>{C.truongSinh}:</small> <b>{ts.he_duong_thuan_am_nghich}</b>
+                    {ts.he_ngu_hanh_dong_hanh !== ts.he_duong_thuan_am_nghich ? <small> ({C.dongHanh(ts.he_ngu_hanh_dong_hanh)})</small> : null}
+                  </div>
+                ) : null}
+                {chip.length ? <div className="bt-chip">{chip.map((c) => <span key={c}>{c}</span>)}</div> : null}
+              </div>
             </section>
           );
         })}
@@ -170,10 +209,10 @@ export default function BanTuTru({ p, qh, hienTang, chon, sang, sangQh, onChon, 
 export function XuongBan() {
   return (
     <div className="bt-ban bt-xuong" role="status" aria-label={C.dangLapNhan}>
-      <div className="bt-cot" style={{ gridTemplateRows: "repeat(8,auto)" }}>
+      <div className="bt-cot" style={{ gridTemplateRows: "repeat(7,auto)" }}>
         {[0, 1, 2, 3].map((k) => (
-          <div key={k} className="bt-tru" style={{ gridRow: "span 8" }} aria-hidden="true">
-            <i className="x-dong" /><i className="x-dong ngan" /><i className="x-dong ngan" />
+          <div key={k} className="bt-tru" style={{ gridRow: "span 7" }} aria-hidden="true">
+            <i className="x-dong" /><i className="x-dong ngan" />
             <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>
             <div className="bt-oc"><i className="x-o" /><i className="x-dong ngan" /></div>
             <i className="x-khoi" /><i className="x-dong ngan" /><i className="x-dong ngan" />

@@ -152,7 +152,7 @@ export default function BangLichNgay({
 
       {hienNutLap ? (
         <div className="alt-lich-foot">
-          <Link className="alt-link-line" href={`/lap-la-so?mon=tu-vi#ngay=${ddStr}`}>
+          <Link className="alt-link-line" href={`/tu-vi#ngay=${ddStr}`}>
             {LICH_UI.lapLaSoNgayNay}
           </Link>
         </div>

@@ -12,7 +12,7 @@ export default function Loi({ retry }: { error: Error & { digest?: string }; ret
       <main className="loi-trang" id="noi-dung">
         <h1>{LOI_TRANG.loi.tieuDe}</h1>
         <p>{LOI_TRANG.loi.cau}</p>
-        <p className="loi-lo"><button type="button" className="go" onClick={() => retry()}>{LOI_TRANG.thuLai}</button><Link href="/lap-la-so">{LOI_TRANG.lapLaSo}</Link><Link href="/">{LOI_TRANG.trangChu}</Link></p>
+        <p className="loi-lo"><button type="button" className="go" onClick={() => retry()}>{LOI_TRANG.thuLai}</button><Link href="/tu-vi">Về trang Tử Vi</Link><Link href="/">{LOI_TRANG.trangChu}</Link></p>
       </main>
       <ChanTrang />
     </>

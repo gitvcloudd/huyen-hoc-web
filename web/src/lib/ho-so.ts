@@ -73,11 +73,72 @@ export function docThamSo(ma: string, q: URLSearchParams): HoSo | null {
     ten: q.get("ten") || undefined, noi: q.get("noi") || undefined,
   };
 }
-/** Đường dẫn trang kết quả: /ho-so/<mã>/<môn>#l=…&d=…; `ten` thì kèm tên (chỉ khi người dùng chọn lúc chia sẻ). */
-export const duongDan = (h: HoSo, mon: Mon, opt: { ten?: boolean } = {}) => `/ho-so/${h.ma}/${mon}#${thamSo(h, opt)}`;
-/** Trang nhập điền sẵn hồ sơ này để sửa (giữ mã). Thông tin nằm ở phần #, không có tên. */
-export const duongDanSua = (h: HoSo, mon: Mon) => `/lap-la-so#sua=${h.ma}&mon=${mon}&${thamSo({ ...h, nx: undefined })}`;
-/** Đọc hồ sơ từ đường dẫn đang mở: phần # trước; đường dẫn cũ dạng ?… vẫn đọc được (cu = true để đổi sang #). */
+/** Sinh mã ổn định từ thông tin sinh khi đường dẫn # thiếu ma=. */
+export function maOnDinhTuChuoi(s: string) {
+  let h1 = 0x811c9dc5, h2 = 0x9e3779b9;
+  for (let i = 0; i < s.length; i++) {
+    const c = s.charCodeAt(i);
+    h1 = Math.imul(h1 ^ c, 0x01000193);
+    h2 = Math.imul(h2 ^ c, 0x85ebca6b);
+  }
+  const out: string[] = [];
+  const a = h1 >>> 0, b = h2 >>> 0;
+  for (let i = 0; i < 12; i++) {
+    const v = i < 6 ? a : b;
+    out.push(BANG[(v >>> ((i % 6) * 5)) % 32]);
+  }
+  return out.join("");
+}
+
+/** Đường dẫn trang môn kèm kết quả ở phần #: /tu-vi#ma=…&l=…&d=… hoặc /bat-tu#ma=…&l=…&d=… */
+export const duongDan = (h: HoSo, mon: Mon, opt: { ten?: boolean } = {}) => {
+  const q = thamSo(h, opt);
+  const p = new URLSearchParams();
+  p.set("ma", h.ma);
+  for (const [k, v] of q.entries()) p.set(k, v);
+  return `/${mon}#${p}`;
+};
+
+/** Đường dẫn sửa thông tin sinh ngay trên trang môn (giữ mã hồ sơ, không kèm tên). */
+export const duongDanSua = (h: HoSo, mon: Mon) => {
+  const q = thamSo({ ...h, nx: undefined });
+  const p = new URLSearchParams();
+  p.set("sua", h.ma);
+  p.set("ma", h.ma);
+  for (const [k, v] of q.entries()) p.set(k, v);
+  return `/${mon}#${p}`;
+};
+
+/** Đọc hồ sơ trên trang môn (/tu-vi hoặc /bat-tu) từ phần # (ưu tiên) hoặc ? cũ. */
+export function docHoSoTrangMon(search: string, hash: string): {
+  hs: HoSo | null;
+  cu: boolean;
+  suaMa: string | null;
+  ngayGoiY: string;
+} {
+  const qh = new URLSearchParams(hash.replace(/^#/, ""));
+  const suaRaw = qh.get("sua") || "";
+  const suaMa = maHopLe(suaRaw) ? suaRaw : null;
+  const ngayGoiY = qh.get("ngay") || "";
+  const maHash = qh.get("ma") || suaMa || "";
+  const dHash = qh.get("d");
+  if (dHash) {
+    const ma = maHopLe(maHash) ? maHash : maOnDinhTuChuoi(`${dHash}|${qh.get("l") || "duong"}|${qh.get("g") || "nam"}|${qh.get("gio") || qh.get("chi") || ""}`);
+    const hs = docThamSo(ma, qh);
+    if (hs) return { hs, cu: false, suaMa, ngayGoiY };
+  }
+  const qs = new URLSearchParams(search.replace(/^\?/, ""));
+  const dSearch = qs.get("d");
+  if (dSearch) {
+    const maS = qs.get("ma") || "";
+    const ma = maHopLe(maS) ? maS : maOnDinhTuChuoi(`${dSearch}|${qs.get("l") || "duong"}|${qs.get("g") || "nam"}|${qs.get("gio") || qs.get("chi") || ""}`);
+    const hs = docThamSo(ma, qs);
+    if (hs) return { hs, cu: true, suaMa: null, ngayGoiY };
+  }
+  return { hs: null, cu: false, suaMa, ngayGoiY };
+}
+
+/** Đọc hồ sơ từ đường dẫn chia sẻ cũ /ho-so/[ma]/[mon]: phần # trước; đường dẫn cũ dạng ?… vẫn đọc được (cu = true để đổi sang #). */
 export function docDuongDan(ma: string, search: string, hash: string): { hs: HoSo | null; cu: boolean } {
   const h = docThamSo(ma, new URLSearchParams(hash.replace(/^#/, "")));
   if (h) return { hs: h, cu: false };
@@ -92,7 +153,9 @@ export { so as soTrongKhoang };
 export function datHash(them: Record<string, string | number | null | undefined>) {
   const q = new URLSearchParams(location.hash.replace(/^#/, ""));
   for (const [k, v] of Object.entries(them)) { if (v == null || v === "") q.delete(k); else q.set(k, String(v)); }
-  history.replaceState(history.state, "", `${location.pathname}#${q}`);
+  const gia = new URLSearchParams(location.search).get("gia");
+  const qs = gia ? `?gia=${encodeURIComponent(gia)}` : "";
+  history.replaceState(history.state, "", `${location.pathname}${qs}#${q}`);
 }
 
 /** Ngày sinh để hiện: 19/9/1990 (kèm "âm lịch" nếu là lịch âm). */

@@ -6,7 +6,7 @@ import { THEMES, TU_VI, chromium, den, moTrang } from "./chung.mjs";
 
 const [, , wsO = "2048,1440,1024,768,390", wsT = "2048,1440,1024,768,390"] = process.argv;
 const KHO = [["2015-07-20", "12:30", "nu"], ["2021-04-01", "16:30", "nam"], ["1964-08-04", "11:30", "nu"], ["1967-03-20", "16:30", "nam"], ["1964-06-20", "10:30", "nam"], ["1946-01-06", "07:30", "nam"], ["1990-09-19", "20:00", "nam"]];
-const urlKho = ([d, gio, g], k) => `/ho-so/kiemocung${"abcdefg"[k]}x/tu-vi#l=duong&d=${d}&g=${g}&gio=${gio}&nx=2026`;
+const urlKho = ([d, gio, g], k) => `/tu-vi#ma=kiemocung${"abcdefg"[k]}x&l=duong&d=${d}&g=${g}&gio=${gio}&nx=2026`;
 const b = await chromium.launch();
 let loi = 0;
 

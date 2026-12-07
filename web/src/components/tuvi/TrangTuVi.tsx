@@ -4,14 +4,15 @@
    - Tầng 2: Hộp xem nhanh cung đang chọn (0.9fr / 1.5fr), 3 nút nhảy Tam hợp/Xung chiếu, nút "Đọc bài luận cung này ↓".
    - Tầng 3: Dải 12 Đại hạn ngang + 3 thẻ tóm tắt vận + 4 ô Tứ Hóa + Lưu niên / Lưu nguyệt.
    - Tầng 4: Bài luận nền 13 chương WP7 kiểu thư tịch + mục lục 6+7 + "↑ Về lá số" gọn đầu khối + ngăn Hỏi AI thu gọn cuối trang. */
-import { KET_QUA as Q, TU_VI as C, TEN_TRANG } from "@/chu/vi";
+import { KHUNG, KET_QUA as Q, TU_VI as C, TEN_TRANG } from "@/chu/vi";
+import Link from "next/link";
+import ChiaSe from "@/components/khung/ChiaSe";
 import GhiChuUngDung from "@/components/khung/GhiChuUngDung";
-import { ChanTrang } from "@/components/khung/ThanhDau";
+import ThanhCongCuNoi from "@/components/khung/ThanhCongCuNoi";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import HoiAI from "@/components/khung/HoiAI";
-import ThanhKetQua, { type MTab } from "@/components/khung/ThanhKetQua";
-import { DS, datHash, docHash, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
+import { DS, datHash, docHash, duongDan, duongDanSua, ngayHien, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
 import { namXemTuVi } from "@/lib/nam-xem";
 import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import { chuanBiIn, docAnTen, ghiAnTen, giuIn, sinhIn, tenIn } from "@/lib/in";
@@ -48,7 +49,13 @@ const ICO = {
 const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:767px)").matches;
 const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-export default function TrangTuVi({ hs }: { hs: HoSo }) {
+export default function TrangTuVi({
+  hs,
+  onSuaNgay,
+}: {
+  hs: HoSo;
+  onSuaNgay?: (focusGio?: boolean) => void;
+}) {
   const m = useMemo<TLaSo>(() => lap({ lich: hs.lich, d: hs.d, gio: hs.gio, chi: hs.chi, gt: hs.gt, nhuan: hs.nhuan, ten: hs.ten, nam: hs.nx ?? namXemTuVi() }), [hs]);
   const [sel, setSel] = useState<number | null>(() => soTrongKhoang(docHash().get("cung"), 0, 11));
   const [vc, setVc] = useState<VanChon>(() => {
@@ -59,7 +66,6 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   const [tab, setTab] = useState(() => { const c = docHash().get("c"); return c && TABS.some((x) => x[0] === c) ? c : "tong"; });
   const [kieuDoc, setKieuDoc] = useState<"lien" | "mot">("lien");
   const [an, setAn] = useState<Set<string>>(new Set());
-  const [mtab, setMtab] = useState<MTab>(() => (typeof location !== "undefined" && docHash().get("c") ? "luan" : "laso"));
   const [zoom, setZoom] = useState(false);
   const [taiMo, setTaiMo] = useState(false);
   const [anNgay, setAnNgay] = useState(false);
@@ -110,7 +116,7 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
       `12 cung:\n${cungStr}`,
     ].filter(Boolean).join("\n");
   }, [m]);
-  const rc = useRef<HTMLElement>(null), lcol = useRef<HTMLElement>(null), xemRef = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null);
+  const rc = useRef<HTMLElement>(null), lcol = useRef<HTMLElement>(null), xemRef = useRef<HTMLDivElement>(null), taiB = useRef<HTMLButtonElement>(null);
 
   useEffect(() => { DS.them(hs); }, [hs]);
   useEffect(() => {
@@ -136,7 +142,6 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
 
   const chonTabVaCuon = useCallback((t: string) => {
     setTab(t);
-    setMtab("luan");
     if (kieuDoc === "lien") {
       requestAnimationFrame(() => requestAnimationFrame(() => cuonSmooth(document.getElementById(`tv-sec-${t}`))));
     } else {
@@ -188,16 +193,6 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
       },
     };
   }, [m, sel, select]);
-
-  const datMTab = (t: MTab) => {
-    setMtab(t);
-    if (t === "laso") cuonSmooth(lcol.current);
-    else if (t === "luan") cuonSmooth(rc.current);
-    else {
-      setAiMo(true);
-      requestAnimationFrame(() => cuonSmooth(document.getElementById("hoi-ai")));
-    }
-  };
 
   useEffect(() => {
     const f = (e: KeyboardEvent) => {
@@ -308,12 +303,47 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
   );
 
   return (
-    <div className="alt-page">
-      <ThanhKetQua hs={hs} mon="tu-vi" mtab={mtab} onMTab={datMTab} tang={tang("tl", "tl")} hanhDong={hanhDongTai} />
+    <div id="ket-qua" className="kq-mon kq-tu-vi">
+      {!hs.gio ? (
+        <p className="gio-ty" id="gio-ty">
+          <span className="alt-in kq-gioty-in">
+            <span>{KHUNG.gioTy}</span>
+            <a
+              href={duongDanSua(hs, "tu-vi")}
+              onClick={(e) => {
+                if (onSuaNgay) {
+                  e.preventDefault();
+                  onSuaNgay(true);
+                }
+              }}
+            >
+              {KHUNG.nhapGio}
+            </a>
+          </span>
+        </p>
+      ) : null}
 
-      <div className="tv-doc alt-in">
-        {/* TẦNG 1: LÁ SỐ 4×4 RỘNG 1240PX */}
-        <section className="lcol tv-tang1" id="lcol" ref={lcol} aria-label={Q.laSo}>
+      {/* SECTION 1 (1240px): BÀN LÁ SỐ TỬ VI 4×4 */}
+      <section className="kq-sec lcol tv-tang1 vtc-reveal" id="lcol" ref={lcol} aria-label={Q.laSo}>
+        <div className="alt-in tv-sec-in">
+          <div className="kq-head-bar">
+            <div>
+              <span className="alt-eyebrow">BÀN LÁ SỐ MƯỜI HAI CUNG · NAM PHÁI</span>
+              <h2 className="kq-h2">
+                Lá số Tử Vi{" "}
+                <em>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten : ngayHien(hs)}</em>
+              </h2>
+            </div>
+            <div className="kq-head-tools">
+              {tang("tl", "tl")}
+              <Link className="tv-pill-btn" href={duongDan(hs, "bat-tu")}>
+                Xem Bát Tự →
+              </Link>
+              <ChiaSe hs={hs} />
+              {hanhDongTai}
+            </div>
+          </div>
+
           <div className={anNgay ? "an-ngay" : undefined}>
             <LaSo
               m={m}
@@ -367,10 +397,13 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
             </div>
             <GhiChuUngDung />
           </div>
-        </section>
+        </div>
+      </section>
 
-        {/* TẦNG 2: HỘP XEM NHANH CUNG ĐANG CHỌN (0.9fr / 1.5fr) */}
-        <section className="tv-xem khung-kep" id="tv-xem" ref={xemRef} aria-live="polite" aria-label="Xem nhanh cung đang chọn">
+      {/* SECTION 2 (1240px · Chuyển vùng kem ấm): XEM NHANH CUNG & ĐẠI HẠN, TỨ HÓA */}
+      <section className="kq-sec kq-sec-alt vtc-reveal" aria-label="Cung đang chọn và vận hạn">
+        <div className="alt-in tv-sec-in">
+          <div className="tv-xem khung-kep" id="tv-xem" ref={xemRef} aria-live="polite" aria-label="Xem nhanh cung đang chọn">
           <div className="tv-xem-l">
             <span className="alt-eyebrow">{sel == null ? "CUNG MỆNH MẶC ĐỊNH" : "CUNG ĐANG CHỌN"}</span>
             <h2>
@@ -498,10 +531,9 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               </button>
             </div>
           </div>
-        </section>
+          </div>
 
-        {/* TẦNG 3: 12 ĐẠI HẠN NGANG + 3 THẺ TÓM TẮT + 4 Ô TỨ HÓA + LƯU NIÊN / LƯU NGUYỆT */}
-        <section className="tv-tang3" id="vcs" aria-label="Đại hạn, Lưu niên và Tứ Hóa">
+          <div className="tv-tang3" id="vcs" aria-label="Đại hạn, Lưu niên và Tứ Hóa">
           <div className="vc vc-dai khung-kep">
             <div className="vc-h">
               <b>{C.daiHanTen} (12 cung)</b>
@@ -589,10 +621,14 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               </div>
             </div>
           ) : null}
-        </section>
+          </div>
+        </div>
+      </section>
 
-        {/* TẦNG 4: BÀI LUẬN NỀN 13 CHƯƠNG KIỂU THƯ TỊCH */}
-        <main className="rcol tv-tang4" id="rc" ref={rc}>
+      {/* SECTION 3 (1240px): SÁCH LUẬN 13 CHƯƠNG NAM PHÁI */}
+      <section className="kq-sec rcol tv-tang4 vtc-reveal" id="rc" ref={rc} aria-label="Bài luận 13 chương">
+        <div className="alt-in tv-sec-in">
+          <div className="kq-luan-sheet">
           <div className="tv-luan-top">
             <div>
               <span className="alt-eyebrow">LUẬN GIẢI NGUYÊN CỤC · 13 CHƯƠNG</span>
@@ -630,8 +666,13 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
               )}
             </div>
           </div>
+          </div>
+        </div>
+      </section>
 
-          {/* Ngăn Hỏi AI gọn riêng ở cuối phần luận (bỏ khung pill Ouranic ở đầu trang) */}
+      {/* SECTION 4 (1240px · Chuyển vùng kem ấm): HỎI THÊM AI */}
+      <section className="kq-sec kq-sec-alt vtc-reveal" aria-label="Hỏi thêm về lá số">
+        <div className="alt-in tv-sec-in">
           <details className="tv-ai-drawer" id="hoi-ai" open={aiMo} onToggle={(e) => setAiMo(e.currentTarget.open)}>
             <summary id="hoiAiB">
               <b>Hỏi thêm về lá số này</b>
@@ -643,10 +684,30 @@ export default function TrangTuVi({ hs }: { hs: HoSo }) {
           </details>
 
           <p className="pb pb-khay">{DONG_PHIEN_BAN}</p>
-        </main>
-      </div>
+        </div>
+      </section>
 
-      <ChanTrang />
+      <ThanhCongCuNoi
+        hs={hs}
+        mon="tu-vi"
+        tangUI={tang("tl cc-tl", "tl-noi")}
+        mucNhay={[
+          { id: "nhap-lieu", nhan: "↑ Biểu mẫu nhập ngày sinh" },
+          { id: "lcol", nhan: "Bàn lá số 12 cung" },
+          { id: "tv-xem", nhan: "Cung đang chọn" },
+          { id: "vcs", nhan: "Đại hạn · Lưu niên · Tứ Hóa" },
+          { id: "rc", nhan: "Bài luận 13 chương" },
+          { id: "hoi-ai", nhan: "Hỏi thêm AI" },
+        ]}
+        onSuaNgay={() => onSuaNgay?.(false)}
+        onTaiAnh={() => setXuat("png")}
+        onInBai={() => setXuat("in")}
+        onChepAI={() => { void xuLyChepAI(); }}
+        daChepAI={daChepAI}
+        coAnTen={!!tenIn(hs, false)}
+        anTen={anTen}
+        onDoiAnTen={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}
+      />
       <PopoverSao
         info={saoXem}
         onDong={() => {

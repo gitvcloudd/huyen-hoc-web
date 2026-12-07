@@ -105,9 +105,15 @@ console.log("== Máy tính 1536 (Tử Vi cuộn dọc 1240px)");
   r = await p.evaluate(() => ({ html: document.documentElement.dataset.theme, k: localStorage.getItem("hh-theme") }));
   ok(r.html === "sang" && r.k === "sang", "bấm lại nút icon theme trở về Sáng");
 
-  ok((await p.locator('.mon-sw a[aria-current="page"]').textContent()) === "Tử Vi", "công tắc môn đang ở Tử Vi");
-  await p.locator(".dl-b").click(); await p.waitForTimeout(150);
-  ok((await p.locator(".dl-m li").count()) >= 1, "Lá số đã lập có hồ sơ vừa mở");
+  ok((await p.locator('.alt-mn a[aria-current="page"]').textContent()) === "Tử Vi", "thanh đầu đang đánh dấu mục Tử Vi");
+  ok((await p.locator('.alt-nav-act .alt-cta-vien[href="/ho-so"]').count()) === 1 && (await p.locator(".alt-nav-act .alt-cta-btn").count()) === 0, "thanh đầu dùng nút viền mảnh Hồ sơ của tôi, không còn nút đỏ đặc");
+  await p.evaluate(() => window.scrollTo(0, 620)); await p.waitForTimeout(200);
+  ok(await p.locator(".cc-le.is-hien .cc-pill-doc").isVisible(), "cuộn xuống hiện thanh công cụ mảnh neo lề phải");
+  await p.locator(".cc-pill-doc").click(); await p.waitForTimeout(180);
+  ok(await p.locator(".cc-ngan").isVisible(), "bấm viên thuốc Công cụ mở ngăn kéo bên phải");
+  await p.keyboard.press("Escape"); await p.waitForTimeout(150);
+  ok(!(await p.locator(".cc-backdrop").isVisible()), "Esc đóng ngăn kéo Công cụ");
+  ok((await p.locator(".hs-dai-chip").count()) >= 1, "dải tự điền Hồ sơ có hồ sơ vừa mở");
   ok(!p._loi.length, "không lỗi console", p._loi.join(" | "));
   await ctx.close();
 }
@@ -161,19 +167,18 @@ console.log("\n== Trang chủ 5 khối Vòng 2 và Trang nhập 3 bước (1440)
   await p.locator(".alt-mini-cell", { hasText: "Quan Lộc" }).click(); await p.waitForTimeout(150);
   ok(/Cung Quan Lộc/.test(await p.locator(".alt-mh-card").innerText()) && (await p.locator(".alt-mini-svg line").count()) === 4, "minh họa 4×4: bấm cung đổi tóm tắt và vẽ 4 tia");
 
-  await p.locator(".alt-tool-links a", { hasText: "Bát Tự Tứ Trụ" }).click(); await p.waitForURL(/\/(bat-tu|lap-la-so\?mon=bat-tu)/); await p.waitForTimeout(400);
-  ok(await p.evaluate(() => document.querySelector('.mon-chon [aria-pressed="true"]').textContent === "Bát Tự"), "bấm lối tắt Bát Tự sang trang nhập chọn sẵn Bát Tự");
-  ok((await p.locator(".alt-step").count()) === 3, "trang nhập có đủ 3 bước 壹 貳 參");
+  await p.locator(".alt-tool-links a", { hasText: "Bát Tự Tứ Trụ" }).click(); await p.waitForURL(/\/bat-tu$/); await p.waitForTimeout(400);
+  ok((await p.locator(".bt-phieu").count()) === 1 && (await p.locator(".mon-chon").count()) === 0 && (await p.locator(".alt-hb-bt").count()) === 1, "lối tắt Bát Tự mở thẳng trang riêng /bat-tu với Lá mẫu Bốn trụ & khung nhập riêng");
+  await den(p, "/tu-vi");
+  ok((await p.locator(".tv-phieu-row").count()) === 3 && (await p.locator(".alt-hb-tv").count()) === 1, "trang riêng /tu-vi có Lá mẫu 12 cung & đủ 3 phân khu 壹 貳 參");
   await p.locator(".alt-canh-grid button", { hasText: "Tuất" }).click(); await p.waitForTimeout(100);
   const gio = await p.evaluate(() => ({ t: document.querySelector(".gio-r").textContent, b: [...document.querySelectorAll(".gio-r b")].map((x) => x.textContent).join() }));
   ok(gio.t === "19:00 thuộc giờ Tuất (19:00–20:59)" && gio.b === "giờ Tuất", "chọn canh giờ Tuất đồng bộ ô giờ", gio.t);
   await p.selectOption('[aria-label="Ngày sinh"]', "19"); await p.selectOption('[aria-label="Tháng sinh"]', "9"); await p.selectOption('[aria-label="Năm sinh"]', "1990");
-  await p.locator('.sx button', { hasText: "Nam" }).click();
-  await p.locator(".mon-chon button").first().click(); await p.locator(".go").click(); await p.waitForURL(/\/ho-so\/[a-z2-9]{12}\/tu-vi#/); await p.waitForTimeout(600);
-  ok(await p.evaluate(() => !!document.querySelector("#ch .cell")), "lập lá số mở trang Tử Vi với mã hồ sơ khó đoán");
-  await den(p, "/lap-la-so");
-  await p.locator(".fc-co button").click(); await p.waitForTimeout(150);
-  ok((await p.locator(".fc-ds li").count()) >= 1, "Dùng hồ sơ đã có: hiện danh sách đã lập");
+  await p.locator(".sx button", { hasText: "Nam" }).click();
+  await p.locator(".go").click(); await p.waitForURL(/\/tu-vi#ma=[a-z2-9]{12}&/); await p.waitForTimeout(600);
+  ok(await p.evaluate(() => !!document.querySelector("#ch .cell")), "lập lá số hiển thị ngay kết quả 1240px bên dưới trang /tu-vi");
+  ok((await p.locator(".hs-dai-chip").count()) >= 1, "dải mỏng tự điền từ Hồ sơ cập nhật ngay hồ sơ vừa lập");
   ok(!p._loi.length, "không lỗi trang", p._loi.join(" | "));
   await ctx.close();
 }
@@ -190,9 +195,9 @@ console.log("\n== Điện thoại 390 × 844 (4×4 HTML cqw, chạm cuộn xuố
   }));
   ok(hm.tools === 3 && hm.gioCols === 6 && hm.cgCols === 3 && hm.tran <= 0, "trang chủ mobile: 6×2 canh giờ, 3×4 con giáp, 0 tràn ngang", JSON.stringify(hm));
 
-  await den(p, "/lap-la-so");
+  await den(p, "/tu-vi");
   const formCols = await p.evaluate(() => getComputedStyle(document.querySelector(".alt-canh-grid")).gridTemplateColumns.split(" ").length);
-  ok(formCols === 3, "trang nhập mobile: lưới 12 canh giờ xuống 3×4", String(formCols));
+  ok(formCols === 3, "trang Tử Vi mobile: lưới 12 canh giờ xuống 3×4", String(formCols));
 
   await den(p, TU_VI);
   await p.waitForSelector("#ch .cell");

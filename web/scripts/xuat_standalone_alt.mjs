@@ -14,8 +14,8 @@ const OUT_FILE = path.join(REPO_DIR, "docs", "thiet_ke", "phuong_an", "alt_thien
 const BASE = process.env.BASE || "http://localhost:3101";
 
 // Hai lá số giả công khai chuẩn dự án (tuyệt đối không dùng dữ liệu người thật)
-const URL_TU_VI = "/ho-so/mauphuongan4x/tu-vi#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026&ten=L%C3%A1+s%E1%BB%91+m%E1%BA%ABu";
-const URL_BAT_TU = "/ho-so/maubattugia94/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026&ten=L%C3%A1+s%E1%BB%91+gi%E1%BA%A3";
+const URL_TU_VI = "/tu-vi#ma=mauphuongan4x&l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026&ten=L%C3%A1+s%E1%BB%91+m%E1%BA%ABu";
+const URL_BAT_TU = "/bat-tu#ma=maubattugia94&l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026&ten=L%C3%A1+s%E1%BB%91+gi%E1%BA%A3";
 
 function mimeOf(p) {
   const ext = path.extname(p).toLowerCase();
@@ -107,7 +107,12 @@ async function layHtmlManHinh(p) {
   const raw = await p.evaluate(() => {
     const clone = document.body.cloneNode(true);
     clone.querySelectorAll("#khai-mon, script, nextjs-portal, #tv-sao-pop, #zoom, .xuat, #in").forEach((el) => el.remove());
-    clone.querySelectorAll(".vtc-reveal").forEach((el) => el.classList.add("is-in"));
+    clone.querySelectorAll(".vtc-reveal").forEach((el) => {
+      el.removeAttribute("data-reveal");
+      el.classList.remove("is-in");
+    });
+    clone.querySelectorAll(".cc-le, .cc-goc-duoi").forEach((el) => el.classList.remove("is-hien"));
+    clone.querySelectorAll(".cc-backdrop").forEach((el) => { el.hidden = true; });
     return clone.innerHTML;
   });
   return lamSachHtml(raw);
@@ -117,6 +122,16 @@ console.log(`Đang kết nối ${BASE} để chụp dữ liệu standalone...`);
 const cssInline = gopCssTuChua();
 const browser = await pw.chromium.launch();
 const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+await ctx.addInitScript(() => {
+  try {
+    if (!localStorage.getItem("hh-ho-so")) {
+      localStorage.setItem("hh-ho-so", JSON.stringify([
+        { ma: "mauphuongan4x", lich: "duong", d: "1990-09-19", gio: "20:00", chi: null, gt: "nam", ten: "Lá số mẫu", tao: 1700000001000, sua: 1700000002000 },
+        { ma: "maubattugia94", lich: "duong", d: "1994-08-12", gio: "07:20", chi: null, gt: "nu", ten: "Lá số giả", tao: 1700000000000, sua: 1700000001000 },
+      ]));
+    }
+  } catch { /* bỏ qua */ }
+});
 const p = await ctx.newPage();
 
 // 1. Trang chủ + Khai Môn + Thiên Bàn 12 cung + Minh họa 4x4
@@ -171,13 +186,7 @@ if (mhDefaultIdx >= 0) {
 const htmlTrangChu = await layHtmlManHinh(p);
 console.log("  ✓ Đã chụp Trang chủ + Khai Môn + 12 cung Thiên Bàn");
 
-// 2. Lập lá số
-await p.goto(BASE + "/lap-la-so", { waitUntil: "networkidle" });
-await p.waitForTimeout(150);
-const htmlLapLaSo = await layHtmlManHinh(p);
-console.log("  ✓ Đã chụp Lập lá số");
-
-// 3. Tử Vi (13 chương + Căn cứ sách + 12 cung + 37 sao Popover + Phóng to 2x)
+// 2. Tử Vi trọn vẹn trên trang riêng /tu-vi (Hero 2 cột + Dải tự điền + Phiếu nhập + 13 chương + Căn cứ sách + 12 cung + Popover + Phóng to 2x)
 await p.goto(BASE + URL_TU_VI, { waitUntil: "networkidle" });
 await p.waitForSelector("#ch .cell", { state: "attached" });
 await p.waitForFunction(() => {
@@ -384,13 +393,12 @@ await browser.close();
 
 const SCREENS = [
   { id: "trang-chu", nhan: "Trang chủ", html: htmlTrangChu },
-  { id: "lap-la-so", nhan: "Lập lá số", html: htmlLapLaSo },
   { id: "tu-vi", nhan: "Tử Vi · 13 chương", html: htmlTuVi },
   { id: "bat-tu", nhan: "Bát Tự · 11 chương", html: htmlBatTu },
   { id: "lich-van-nien", nhan: "Lịch vạn niên", html: htmlLichVanNien },
   { id: "chon-ngay-tot", nhan: "Chọn ngày tốt", html: htmlChonNgayTot },
   { id: "xem-tuoi", nhan: "Xem tuổi", html: htmlXemTuoi },
-  { id: "ho-so", nhan: "Hồ sơ", html: htmlHoSo },
+  { id: "ho-so", nhan: "Hồ sơ của tôi", html: htmlHoSo },
   { id: "phuong-phap", nhan: "Phương pháp", html: htmlPhuongPhap },
 ];
 
@@ -410,34 +418,52 @@ const payloadJson = JSON.stringify({
 }).replace(/<\//g, "<\\/");
 
 const extraCss = `
-/* Bảo đảm phần tử reveal hiển thị ngay trên bản HTML độc lập & đường nối Bát Tự không tràn ngang ở mobile */
-.vtc-reveal { opacity: 1 !important; transform: none !important; }
+/* Bảo đảm ẩn màn không mở & đường nối Bát Tự không tràn ngang ở mobile; giữ nguyên hiệu ứng cuộn .vtc-reveal */
 .vtc-screen[hidden] { display: none !important; }
 #scr-bat-tu .bt-dn { max-width: 100%; overflow: hidden; }
 
-/* Thanh điều khiển xem thử giao diện (chỉ có ở bản standalone, tự ẩn khi in) */
+/* Thanh điều khiển xem thử giao diện nổi gọn góc dưới trái (không chiếm chiều cao đầu trang, không dùng nút đỏ đặc) */
 .vtc-demo-bar {
-  position: relative;
-  z-index: 70;
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 88;
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px 14px;
-  padding: 8px 16px;
-  background: var(--paper, #FAF6EE);
-  border-bottom: 1px solid var(--gold, #C49A45);
-  box-shadow: 0 2px 10px rgba(24, 18, 10, 0.08);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  max-width: min(560px, calc(100vw - 32px));
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--card, #FBFAF8);
+  border: 1px solid var(--gold, #C49A45);
+  box-shadow: 0 18px 42px -12px rgba(24, 18, 10, 0.28);
   font-size: 13px;
 }
+.vtc-demo-bar.is-thu-gon {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
 .vtc-demo-bar.is-thu-gon .vtc-demo-nav,
-.vtc-demo-bar.is-thu-gon .vtc-demo-badge {
+.vtc-demo-bar.is-thu-gon .vtc-demo-badge,
+.vtc-demo-bar.is-thu-gon .vtc-demo-thm,
+.vtc-demo-bar.is-thu-gon #vtc-replay-km {
   display: none;
 }
+.vtc-demo-bar.is-thu-gon #vtc-toggle-bar {
+  background: var(--card, #FBFAF8);
+  border: 1px solid var(--gold, #C49A45);
+  box-shadow: 0 10px 26px -8px rgba(24, 18, 10, 0.24);
+  font-weight: 600;
+}
 .vtc-demo-badge {
+  font-family: var(--f-mono, monospace);
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 0.04em;
-  color: var(--son, #9E2A2B);
+  letter-spacing: 0.08em;
+  color: var(--gold-ink, #7A5A1E);
   white-space: nowrap;
 }
 .vtc-demo-nav {
@@ -452,12 +478,12 @@ const extraCss = `
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
-  min-width: 44px;
-  padding: 6px 12px;
+  min-height: 40px;
+  min-width: 40px;
+  padding: 5px 12px;
   border-radius: 999px;
   border: 1px solid var(--line, rgba(138, 108, 56, 0.28));
-  background: transparent;
+  background: var(--paper, #FAF6EE);
   color: var(--ink, #1F1A14);
   font: inherit;
   cursor: pointer;
@@ -466,14 +492,14 @@ const extraCss = `
 .vtc-demo-pill:hover,
 .vtc-demo-thm:hover,
 .vtc-demo-act:hover {
-  border-color: var(--son, #9E2A2B);
+  border-color: var(--gold, #C49A45);
 }
 .vtc-demo-pill[aria-current="true"],
 .vtc-demo-thm[aria-pressed="true"] {
-  background: var(--son, #9E2A2B);
-  border-color: var(--son, #9E2A2B);
-  color: #FAF6EE;
-  font-weight: 600;
+  background: var(--gold-s, rgba(196, 154, 69, 0.18));
+  border-color: var(--gold, #C49A45);
+  color: var(--ink, #1F1A14);
+  font-weight: 700;
 }
 .vtc-demo-right {
   display: flex;
@@ -505,7 +531,7 @@ const extraCss = `
   transform: translateY(0);
 }
 @media (max-width: 767px) {
-  .vtc-demo-bar { padding: 6px 10px; gap: 6px; }
+  .vtc-demo-bar { left: 12px; bottom: 12px; max-width: calc(100vw - 92px); padding: 10px 12px; }
   .vtc-demo-nav { overflow-x: auto; flex-wrap: nowrap; max-width: 100%; scrollbar-width: none; padding-bottom: 2px; }
   .vtc-demo-pill { white-space: nowrap; flex: 0 0 auto; }
 }
@@ -517,7 +543,59 @@ const extraCss = `
 const clientJs = `
 (function () {
   var DATA = JSON.parse(document.getElementById("vtc-data").textContent);
-  var MAU_THANH = { sang: "#F3EDE2", am: "#EFE6D5", toi: "#0E0C0A" };
+  var MAU_THANH = { sang: "#F1EFEB", toi: "#0E0C0A" };
+  var revealObs = null;
+
+  function khoiTaoReveal() {
+    if (revealObs) { revealObs.disconnect(); revealObs = null; }
+    var scr = document.getElementById("scr-" + curScreen);
+    if (!scr) return;
+    var els = Array.prototype.slice.call(scr.querySelectorAll(".vtc-reveal"));
+    if (!els.length) return;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || typeof IntersectionObserver === "undefined") {
+      els.forEach(function (el) { el.dataset.reveal = "in"; });
+      return;
+    }
+    var vh = window.innerHeight || 900;
+    revealObs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          en.target.dataset.reveal = "in";
+          if (revealObs) revealObs.unobserve(en.target);
+        }
+      });
+    }, { threshold: 0, rootMargin: "0px 0px -44px 0px" });
+    els.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < vh * 0.92 && r.bottom > 0) {
+        el.dataset.reveal = "in";
+      } else {
+        el.dataset.reveal = "wait";
+        revealObs.observe(el);
+      }
+    });
+  }
+
+  function capNhatCongCuNoi() {
+    var scr = document.getElementById("scr-" + curScreen);
+    if (!scr) return;
+    var hien = window.scrollY > 280;
+    scr.querySelectorAll(".cc-le, .cc-goc-duoi").forEach(function (el) {
+      el.classList.toggle("is-hien", hien);
+    });
+  }
+
+  function dongNganCongCu() {
+    document.querySelectorAll(".cc-backdrop").forEach(function (b) { b.hidden = true; });
+    document.querySelectorAll(".cc-pill-doc, .cc-pill-ngang").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+    document.documentElement.classList.remove("zm-on");
+  }
+
+  function dongMenuMobile() {
+    document.querySelectorAll(".hm-sheet").forEach(function (s) { s.hidden = true; });
+    document.querySelectorAll(".alt-menu-b").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+    document.documentElement.classList.remove("zm-on");
+  }
   var curScreen = "trang-chu";
   var tbPin = null;
   var tvSel = null;
@@ -650,7 +728,10 @@ const clientJs = `
     pop.style.top = top + "px";
   }
 
-  window.addEventListener("scroll", capNhatSaoPop, { passive: true, capture: true });
+  window.addEventListener("scroll", function () {
+    capNhatSaoPop();
+    capNhatCongCuNoi();
+  }, { passive: true, capture: true });
   window.addEventListener("resize", function () {
     capNhatSaoPop();
     if (curScreen === "tu-vi") requestAnimationFrame(dinhViLaSoTuVi);
@@ -667,6 +748,8 @@ const clientJs = `
     if (!target) return;
     dongSaoPop();
     dongZoom();
+    dongNganCongCu();
+    dongMenuMobile();
     curScreen = id;
     document.querySelectorAll(".vtc-screen").forEach(function (el) {
       el.hidden = el.id !== "scr-" + id;
@@ -675,15 +758,18 @@ const clientJs = `
       b.setAttribute("aria-current", b.getAttribute("data-go") === id ? "true" : "false");
     });
     if (!giuViTriCuon) window.scrollTo({ top: 0, behavior: "auto" });
-    if (id === "tu-vi") requestAnimationFrame(dinhViLaSoTuVi);
+    requestAnimationFrame(function () {
+      khoiTaoReveal();
+      capNhatCongCuNoi();
+      if (id === "tu-vi") dinhViLaSoTuVi();
+    });
   }
 
   function anhXaHrefSangManHinh(href) {
     if (!href) return null;
     var u = href.split("#")[0].split("?")[0];
     if (u === "/" || u === "") return "trang-chu";
-    if (u === "/lap-la-so") return "lap-la-so";
-    if (u.indexOf("/tu-vi") !== -1) return "tu-vi";
+    if (u === "/lap-la-so" || u.indexOf("/tu-vi") !== -1) return "tu-vi";
     if (u.indexOf("/bat-tu") !== -1) return "bat-tu";
     if (u === "/lich-van-nien") {
       if (href.indexOf("doi-ngay") !== -1) setTimeout(function () { chonLvnTab(2); }, 20);
@@ -855,15 +941,15 @@ const clientJs = `
   // --- Tương tác Lịch vạn niên / Chọn ngày tốt / Xem tuổi ---
   function chonLvnTab(idx) {
     var scr = document.getElementById("scr-lich-van-nien");
-    if (scr && DATA.lvnPanels[idx]) scr.innerHTML = DATA.lvnPanels[idx];
+    if (scr && DATA.lvnPanels[idx]) { scr.innerHTML = DATA.lvnPanels[idx]; requestAnimationFrame(khoiTaoReveal); }
   }
   function chonCntPill(idx) {
     var scr = document.getElementById("scr-chon-ngay-tot");
-    if (scr && DATA.cntPanels[idx]) scr.innerHTML = DATA.cntPanels[idx];
+    if (scr && DATA.cntPanels[idx]) { scr.innerHTML = DATA.cntPanels[idx]; requestAnimationFrame(khoiTaoReveal); }
   }
   function chonXtGt(idx) {
     var scr = document.getElementById("scr-xem-tuoi");
-    if (scr && DATA.xtPanels[idx]) scr.innerHTML = DATA.xtPanels[idx];
+    if (scr && DATA.xtPanels[idx]) { scr.innerHTML = DATA.xtPanels[idx]; requestAnimationFrame(khoiTaoReveal); }
   }
 
   // --- Lắng nghe sự kiện toàn trang ---
@@ -927,7 +1013,7 @@ const clientJs = `
       var bar = document.getElementById("vtc-demo-bar");
       if (bar) {
         var thu = bar.classList.toggle("is-thu-gon");
-        t.closest("#vtc-toggle-bar").textContent = thu ? "Mở thanh" : "Thu gọn";
+        t.closest("#vtc-toggle-bar").textContent = thu ? "❖ Đổi màn xem thử" : "Thu gọn ×";
       }
       return;
     }
@@ -937,6 +1023,72 @@ const clientJs = `
     if (thmBtn) {
       var cur = document.documentElement.dataset.theme === "toi" ? "sang" : "toi";
       datTheme(cur);
+      return;
+    }
+
+    // Menu di động (#menuB / .hm-sheet)
+    var menuBtn = t.closest(".alt-menu-b");
+    if (menuBtn) {
+      var scrM = document.getElementById("scr-" + curScreen);
+      var sh = scrM && scrM.querySelector(".hm-sheet");
+      if (sh) {
+        sh.hidden = false;
+        menuBtn.setAttribute("aria-expanded", "true");
+        document.documentElement.classList.add("zm-on");
+      }
+      return;
+    }
+    if (t.closest(".hm-sheet .hm-x") || (t.classList && t.classList.contains("hm-sheet"))) {
+      dongMenuMobile();
+      return;
+    }
+
+    // Thanh công cụ nổi lề phải (.cc-pill-doc, .cc-pill-ngang, .cc-len-dau, .cc-jump)
+    var ccOpen = t.closest(".cc-pill-doc, .cc-pill-ngang");
+    if (ccOpen) {
+      var scrC = document.getElementById("scr-" + curScreen);
+      var bd = scrC && scrC.querySelector(".cc-backdrop");
+      if (bd) {
+        bd.hidden = false;
+        ccOpen.setAttribute("aria-expanded", "true");
+        document.documentElement.classList.add("zm-on");
+      }
+      return;
+    }
+    if (t.closest(".cc-ngan .hm-x") || (t.classList && t.classList.contains("cc-backdrop"))) {
+      dongNganCongCu();
+      return;
+    }
+    var ccJump = t.closest(".cc-jump[data-jump]");
+    if (ccJump) {
+      var jid = ccJump.getAttribute("data-jump");
+      dongNganCongCu();
+      var scrJ = document.getElementById("scr-" + curScreen);
+      var elJ = scrJ && jid ? scrJ.querySelector("#" + jid) : null;
+      if (elJ) elJ.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    if (t.closest(".cc-len-dau")) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+
+    // Nút CTA trên Hero 2 cột (cuộn xuống khung nhập hoặc phần kết quả)
+    var heroPri = t.closest(".alt-hero-cta .alt-btn-pri");
+    if (heroPri && !heroPri.hasAttribute("href")) {
+      var scrH = document.getElementById("scr-" + curScreen);
+      var nhapEl = scrH && (scrH.querySelector("#nhap-lieu") || scrH.querySelector("#tao-ho-so"));
+      if (nhapEl) nhapEl.scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
+    }
+    var heroSec = t.closest(".alt-hero-cta .alt-btn-sec, .hs-dai-chip");
+    if (heroSec && !heroSec.hasAttribute("href")) {
+      var scrK = document.getElementById("scr-" + curScreen);
+      var kqEl = scrK && scrK.querySelector("#ket-qua");
+      if (kqEl) {
+        kqEl.scrollIntoView({ behavior: "smooth", block: "start" });
+        baoThongBao("Đang xem lá số mẫu tích hợp sẵn bên dưới.");
+      }
       return;
     }
 
@@ -1159,10 +1311,15 @@ const clientJs = `
 
   document.addEventListener("submit", function (e) {
     e.preventDefault();
-    if (curScreen === "lap-la-so") {
-      var dangBatTu = !!document.querySelector('#scr-lap-la-so [aria-pressed="true"][data-mon="bat-tu"], #scr-lap-la-so input[value="bat-tu"]:checked');
-      chuyenManHinh(dangBatTu ? "bat-tu" : "tu-vi");
-      baoThongBao("Đang mở lá số mẫu tích hợp sẵn trong tệp HTML thử nghiệm ngoại tuyến.");
+    if (curScreen === "tu-vi" || curScreen === "bat-tu") {
+      var scrS = document.getElementById("scr-" + curScreen);
+      var kqS = scrS && scrS.querySelector("#ket-qua");
+      if (kqS) kqS.scrollIntoView({ behavior: "smooth", block: "start" });
+      baoThongBao("Đang cuộn xuống lá số mẫu tích hợp sẵn. Để lập lá số theo ngày sinh riêng, hãy dùng bản chạy thật Next.js.");
+      return;
+    }
+    if (curScreen === "ho-so") {
+      baoThongBao("Bản chạy thật lưu Hồ sơ trực tiếp vào trình duyệt để tự điền cho cả Tử Vi & Bát Tự.");
       return;
     }
     if (e.target.closest(".hai")) {
@@ -1174,6 +1331,8 @@ const clientJs = `
     if (e.key === "Escape") {
       if (document.getElementById("zoom")) { dongZoom(); return; }
       if (document.getElementById("tv-sao-pop")) { dongSaoPop(); return; }
+      if (document.querySelector(".cc-backdrop:not([hidden])")) { dongNganCongCu(); return; }
+      if (document.querySelector(".hm-sheet:not([hidden])")) { dongMenuMobile(); return; }
       if (curScreen === "trang-chu" && tbPin !== null) {
         tbPin = null;
         capNhatThienBan(null);
@@ -1181,10 +1340,12 @@ const clientJs = `
     }
   });
 
-  // Khởi tạo theme + hiệu ứng Khai Môn mở cổng lần đầu
+  // Khởi tạo theme + reveal cuộn + hiệu ứng Khai Môn mở cổng lần đầu
   var savedTheme = "sang";
   try { savedTheme = localStorage.getItem("hh-theme") || "sang"; } catch (e) {}
   datTheme(savedTheme);
+  khoiTaoReveal();
+  capNhatCongCuNoi();
   if (location.search.indexOf("khaimon=0") === -1) {
     phatKhaiMon(false);
   }
@@ -1204,8 +1365,8 @@ const htmlOut = `<!DOCTYPE html>
 <body>
   ${khaiMonHtml}
 
-  <nav class="vtc-demo-bar" id="vtc-demo-bar" aria-label="Thanh chuyển nhanh bản thử nghiệm">
-    <span class="vtc-demo-badge">VẤN THIÊN CÁC · BẢN THỬ NGHIỆM ALT</span>
+  <nav class="vtc-demo-bar is-thu-gon" id="vtc-demo-bar" aria-label="Thanh chuyển nhanh bản thử nghiệm">
+    <span class="vtc-demo-badge">BẢN XEM THỬ NGOẠI TUYẾN · CHUYỂN NHANH</span>
     <div class="vtc-demo-nav">
       ${SCREENS.map((s, idx) => `<button type="button" class="vtc-demo-pill" data-go="${s.id}" aria-current="${idx === 0 ? "true" : "false"}">${s.nhan}</button>`).join("\n      ")}
     </div>
@@ -1213,7 +1374,7 @@ const htmlOut = `<!DOCTYPE html>
       <button type="button" class="vtc-demo-thm" data-t="sang" aria-pressed="true">Sáng</button>
       <button type="button" class="vtc-demo-thm" data-t="toi" aria-pressed="false">Tối</button>
       <button type="button" class="vtc-demo-act" id="vtc-replay-km">Mở lại Khai Môn</button>
-      <button type="button" class="vtc-demo-act" id="vtc-toggle-bar">Thu gọn</button>
+      <button type="button" class="vtc-demo-act" id="vtc-toggle-bar">❖ Đổi màn xem thử</button>
     </div>
   </nav>
 

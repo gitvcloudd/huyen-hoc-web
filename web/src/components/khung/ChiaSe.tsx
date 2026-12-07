@@ -9,7 +9,10 @@ import { docKemTen, ghiKemTen } from "@/lib/in";
 /** Đường dẫn để gửi: chỗ đang mở, bỏ tên và nơi sinh; kèm tên khi người dùng chọn. */
 export function duongDanChiaSe(hs: HoSo, kemTen: boolean) {
   const q = new URLSearchParams(location.hash.replace(/^#/, ""));
-  q.delete("ten"); q.delete("noi");
+  q.set("ma", hs.ma);
+  q.delete("sua");
+  q.delete("ten");
+  q.delete("noi");
   if (kemTen && hs.ten) q.set("ten", hs.ten);
   return `${location.origin}${location.pathname}#${q}`;
 }

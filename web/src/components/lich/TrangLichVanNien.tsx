@@ -1,11 +1,11 @@
 "use client";
-/* Trang Lịch vạn niên gộp 3 chế độ:
+/* Trang Lịch vạn niên (Hướng 2 — Công cụ là nhân vật chính ngay trên khung màn hình 1):
    1. Lịch ngày & 12 canh giờ
    2. Lịch tháng (bấm ô ngày để xem chi tiết)
-   3. Đổi ngày âm–dương 2 chiều (hỗ trợ tháng nhuận, kèm lối mở /lap-la-so) */
+   3. Đổi ngày âm–dương 2 chiều (hỗ trợ tháng nhuận, kèm lối mở /tu-vi) */
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import DauTrang from "@/components/khung/DauTrang";
+import { TieuDeCongCu } from "@/components/khung/DauTrang";
 import { LICH_UI as C } from "@/chu/vi";
 import {
   congNgay,
@@ -25,7 +25,7 @@ export type CheDoLich = "ngay" | "thang" | "doi-ngay";
 const THU_NGAN = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"] as const;
 
 export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLich }) {
-  const { ngay: homNay, canhGioHienTai } = useHomNay();
+  const { ngay: homNay, canhGioHienTai, phutTrongNgay } = useHomNay();
   const [che, setChe] = useState<CheDoLich>(cheDau);
 
   // Lịch ngày
@@ -69,231 +69,257 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
     return out;
   }, []);
 
+  const thanhCheDo = (
+    <div className="alt-subtabs" role="tablist" aria-label={C.tieuDe}>
+      {C.cheDo.map((x) => (
+        <button
+          key={x.k}
+          type="button"
+          role="tab"
+          aria-selected={che === x.k}
+          onClick={() => setChe(x.k)}
+        >
+          {x.t}
+        </button>
+      ))}
+    </div>
+  );
+
   return (
-    <main id="noi-dung" className="alt-page-in">
-      <DauTrang loai="lich" nhan={C.nhan} tieuDe={C.tieuDe} moTa={C.moTa} />
-      <div className="alt-in">
+    <main id="noi-dung" className="alt-main alt-util-main">
+      <TieuDeCongCu
+        nhan={C.nhan}
+        tieuDe="Lịch vạn niên"
+        tieuDeNghieng="âm dương"
+        moTa={C.moTa}
+        phuPhai={thanhCheDo}
+      />
 
-        <div className="alt-subtabs" role="tablist" aria-label={C.tieuDe}>
-          {C.cheDo.map((x) => (
-            <button
-              key={x.k}
-              type="button"
-              role="tab"
-              aria-selected={che === x.k}
-              onClick={() => setChe(x.k)}
-            >
-              {x.t}
-            </button>
-          ))}
+      <section className="alt-util-stage" id="khung-lich">
+        <div className="alt-in">
+          {che === "ngay" ? (
+            <section className="alt-tool-panel">
+              <div className="alt-day-bar">
+                <div className="alt-day-nav">
+                  <button type="button" className="alt-btn-sec" onClick={() => setNgayChon(congNgay(duongChon, -1))}>{C.homTruoc}</button>
+                  <button type="button" className="alt-btn-sec" onClick={() => setNgayChon(null)}>{C.homNay}</button>
+                  <button type="button" className="alt-btn-sec" onClick={() => setNgayChon(congNgay(duongChon, 1))}>{C.homSau}</button>
+                </div>
+                <div className="alt-day-pick">
+                  <span className="alt-day-pick-lbl">Chọn ngày dương</span>
+                  <div className="alt-day-selects">
+                    <select
+                      aria-label="Chọn ngày dương"
+                      value={duongChon.day}
+                      onChange={(e) => setNgayChon({ ...duongChon, day: +e.target.value })}
+                    >
+                      {Array.from(
+                        { length: new Date(duongChon.year, duongChon.month, 0).getDate() },
+                        (_, i) => <option key={i} value={i + 1}>Ngày {i + 1}</option>
+                      )}
+                    </select>
+                    <select
+                      aria-label="Chọn tháng dương"
+                      value={duongChon.month}
+                      onChange={(e) => {
+                        const mm = +e.target.value;
+                        const maxD = new Date(duongChon.year, mm, 0).getDate();
+                        setNgayChon({ year: duongChon.year, month: mm, day: Math.min(duongChon.day, maxD) });
+                      }}
+                    >
+                      {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}
+                    </select>
+                    <select
+                      aria-label="Chọn năm dương"
+                      value={duongChon.year}
+                      onChange={(e) => {
+                        const yy = +e.target.value;
+                        const maxD = new Date(yy, duongChon.month, 0).getDate();
+                        setNgayChon({ year: yy, month: duongChon.month, day: Math.min(duongChon.day, maxD) });
+                      }}
+                    >
+                      {dsNam.map((y) => <option key={y} value={y}>{y}</option>)}
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <BangLichNgay
+                ngay={ttNgay}
+                canhGioHienTai={laHomNay ? canhGioHienTai : undefined}
+                phutTrongNgay={laHomNay ? phutTrongNgay : undefined}
+                hienNutLap
+              />
+            </section>
+          ) : null}
+
+          {che === "thang" ? (
+            <section className="alt-tool-panel">
+              <div className="alt-cal-bar">
+                <button type="button" className="alt-btn-sec" onClick={() => doiThang(-1)}>{C.thangTruoc}</button>
+                <div className="alt-cal-title">
+                  <h2 className="sr">Tháng {mThang} / {yThang}</h2>
+                  <div className="alt-cal-selects">
+                    <select aria-label="Tháng dương" value={mThang} onChange={(e) => setThangChon({ m: +e.target.value, y: yThang })}>
+                      {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}
+                    </select>
+                    <select aria-label="Năm dương" value={yThang} onChange={(e) => setThangChon({ m: mThang, y: +e.target.value })}>
+                      {dsNam.map((y) => <option key={y} value={y}>{y}</option>)}
+                    </select>
+                  </div>
+                </div>
+                <button type="button" className="alt-btn-sec" onClick={() => doiThang(1)}>{C.thangSau}</button>
+              </div>
+
+              <div className="alt-cal-wrap khung-kep">
+                <div className="alt-cal-dow" aria-hidden="true">
+                  {THU_NGAN.map((t) => <span key={t}>{t}</span>)}
+                </div>
+                <div className="alt-cal-grid" role="grid" aria-label={`Lịch tháng ${mThang} năm ${yThang}`}>
+                  {luoiThang.map((o) => {
+                    const selected =
+                      o.duong.day === duongChon.day &&
+                      o.duong.month === duongChon.month &&
+                      o.duong.year === duongChon.year;
+                    const isToday =
+                      o.duong.day === homNay.duong.day &&
+                      o.duong.month === homNay.duong.month &&
+                      o.duong.year === homNay.duong.year;
+                    return (
+                      <button
+                        key={`${o.duong.year}-${o.duong.month}-${o.duong.day}`}
+                        type="button"
+                        className={`alt-cal-cell${o.trongThang ? "" : " is-out"}${selected ? " is-sel" : ""}${isToday ? " is-today" : ""}`}
+                        aria-pressed={selected}
+                        aria-label={`Ngày ${o.duong.day}/${o.duong.month}/${o.duong.year}, tức ${o.am.day}/${o.am.month} âm lịch, ${o.hoangDao ? C.hoangDao : C.hacDao}`}
+                        onClick={() => setNgayChon(o.duong)}
+                      >
+                        <span className="alt-cal-d">{o.duong.day}</span>
+                        <span className={`alt-cal-a${o.am.day === 1 || o.am.day === 15 ? " is-mung1" : ""}`}>
+                          {o.am.day === 1 ? `1/${o.am.month}${o.am.leap ? "n" : ""}` : o.am.day}
+                        </span>
+                        <span className="alt-cal-cc">{o.canChiNgay.label}</span>
+                        {o.hoangDao ? <i className="alt-cal-hd" aria-hidden="true" title={C.hoangDao} /> : null}
+                        {o.tietKhiBatDau ? <em className="alt-cal-tk">{o.tietKhiBatDau}</em> : null}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              <div className="alt-cal-detail">
+                <BangLichNgay
+                  ngay={ttNgay}
+                  canhGioHienTai={laHomNay ? canhGioHienTai : undefined}
+                  phutTrongNgay={laHomNay ? phutTrongNgay : undefined}
+                  hienNutLap
+                />
+              </div>
+            </section>
+          ) : null}
+
+          {che === "doi-ngay" ? (
+            <section className="alt-tool-panel alt-doi-grid">
+              <article className="alt-doi-card khung-kep">
+                <div className="alt-doi-head">
+                  <span className="han alt-doi-seal" lang="zh" aria-hidden="true">陽</span>
+                  <h2>{C.doiChieu.duongSangAm}</h2>
+                </div>
+                <div className="alt-doi-inputs">
+                  <label>
+                    <span>{C.doiChieu.ngay}</span>
+                    <select value={dNgay} onChange={(e) => setDNgay(e.target.value)}>
+                      {Array.from({ length: 31 }, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
+                    </select>
+                  </label>
+                  <label>
+                    <span>{C.doiChieu.thang}</span>
+                    <select value={dThang} onChange={(e) => setDThang(e.target.value)}>
+                      {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}
+                    </select>
+                  </label>
+                  <label>
+                    <span>{C.doiChieu.nam}</span>
+                    <select value={dNam} onChange={(e) => setDNam(e.target.value)}>
+                      {dsNam.map((y) => <option key={y} value={y}>{y}</option>)}
+                    </select>
+                  </label>
+                </div>
+                <div className="alt-doi-res" aria-live="polite">
+                  {kqDuongSangAm.ok ? (
+                    <>
+                      <span className="alt-doi-k">{C.doiChieu.ketQua}</span>
+                      <strong>{kqDuongSangAm.ngay.thuTen}, {dinhDangNgayAm(kqDuongSangAm.ngay.am)} âm lịch</strong>
+                      <p>
+                        Ngày {kqDuongSangAm.ngay.canChiNgay.label} · Tháng {kqDuongSangAm.ngay.canChiThang.label} ·{" "}
+                        {kqDuongSangAm.ngay.hoangDao ? C.hoangDao : C.hacDao} · Trực {kqDuongSangAm.ngay.truc.ten}
+                      </p>
+                      <Link
+                        className="alt-link-line"
+                        href={`/tu-vi#ngay=${kqDuongSangAm.ngay.duong.year}-${String(kqDuongSangAm.ngay.duong.month).padStart(2, "0")}-${String(kqDuongSangAm.ngay.duong.day).padStart(2, "0")}`}
+                      >
+                        {C.lapLaSoNgayNay}
+                      </Link>
+                    </>
+                  ) : (
+                    <p className="alt-loi-txt" role="alert">{kqDuongSangAm.loi}</p>
+                  )}
+                </div>
+              </article>
+
+              <article className="alt-doi-card khung-kep">
+                <div className="alt-doi-head">
+                  <span className="han alt-doi-seal" lang="zh" aria-hidden="true">陰</span>
+                  <h2>{C.doiChieu.amSangDuong}</h2>
+                </div>
+                <div className="alt-doi-inputs">
+                  <label>
+                    <span>{C.doiChieu.ngay}</span>
+                    <select value={aNgay} onChange={(e) => setANgay(e.target.value)}>
+                      {Array.from({ length: 30 }, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
+                    </select>
+                  </label>
+                  <label>
+                    <span>{C.doiChieu.thang}</span>
+                    <select value={aThang} onChange={(e) => setAThang(e.target.value)}>
+                      {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}
+                    </select>
+                  </label>
+                  <label>
+                    <span>{C.doiChieu.nam}</span>
+                    <select value={aNam} onChange={(e) => setANam(e.target.value)}>
+                      {dsNam.map((y) => <option key={y} value={y}>{y}</option>)}
+                    </select>
+                  </label>
+                </div>
+                <label className="ck alt-doi-ck">
+                  <input type="checkbox" checked={aNhuan} onChange={(e) => setANhuan(e.target.checked)} />
+                  <span>{C.doiChieu.thangNhuan}</span>
+                </label>
+                <div className="alt-doi-res" aria-live="polite">
+                  {kqAmSangDuong.ok ? (
+                    <>
+                      <span className="alt-doi-k">{C.doiChieu.ketQua}</span>
+                      <strong>{kqAmSangDuong.ngay.thuTen}, {dinhDangNgayDuong(kqAmSangDuong.ngay.duong)} dương lịch</strong>
+                      <p>
+                        Ngày {kqAmSangDuong.ngay.canChiNgay.label} · Tháng {kqAmSangDuong.ngay.canChiThang.label} ·{" "}
+                        {kqAmSangDuong.ngay.hoangDao ? C.hoangDao : C.hacDao} · Tiết {kqAmSangDuong.ngay.tietKhi.ten}
+                      </p>
+                      <Link
+                        className="alt-link-line"
+                        href={`/tu-vi#ngay=${kqAmSangDuong.ngay.duong.year}-${String(kqAmSangDuong.ngay.duong.month).padStart(2, "0")}-${String(kqAmSangDuong.ngay.duong.day).padStart(2, "0")}`}
+                      >
+                        {C.lapLaSoNgayNay}
+                      </Link>
+                    </>
+                  ) : (
+                    <p className="alt-loi-txt" role="alert">{kqAmSangDuong.loi}</p>
+                  )}
+                </div>
+              </article>
+            </section>
+          ) : null}
         </div>
-
-        {che === "ngay" ? (
-          <section className="alt-tool-panel">
-            <div className="alt-day-bar">
-              <div className="alt-day-nav">
-                <button type="button" className="alt-btn-sec" onClick={() => setNgayChon(congNgay(duongChon, -1))}>{C.homTruoc}</button>
-                <button type="button" className="alt-btn-sec" onClick={() => setNgayChon(null)}>{C.homNay}</button>
-                <button type="button" className="alt-btn-sec" onClick={() => setNgayChon(congNgay(duongChon, 1))}>{C.homSau}</button>
-              </div>
-              <div className="alt-day-pick">
-                <span className="alt-day-pick-lbl">Chọn ngày dương</span>
-                <div className="alt-day-selects">
-                  <select
-                    aria-label="Chọn ngày dương"
-                    value={duongChon.day}
-                    onChange={(e) => setNgayChon({ ...duongChon, day: +e.target.value })}
-                  >
-                    {Array.from(
-                      { length: new Date(duongChon.year, duongChon.month, 0).getDate() },
-                      (_, i) => <option key={i} value={i + 1}>Ngày {i + 1}</option>
-                    )}
-                  </select>
-                  <select
-                    aria-label="Chọn tháng dương"
-                    value={duongChon.month}
-                    onChange={(e) => {
-                      const mm = +e.target.value;
-                      const maxD = new Date(duongChon.year, mm, 0).getDate();
-                      setNgayChon({ year: duongChon.year, month: mm, day: Math.min(duongChon.day, maxD) });
-                    }}
-                  >
-                    {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}
-                  </select>
-                  <select
-                    aria-label="Chọn năm dương"
-                    value={duongChon.year}
-                    onChange={(e) => {
-                      const yy = +e.target.value;
-                      const maxD = new Date(yy, duongChon.month, 0).getDate();
-                      setNgayChon({ year: yy, month: duongChon.month, day: Math.min(duongChon.day, maxD) });
-                    }}
-                  >
-                    {dsNam.map((y) => <option key={y} value={y}>{y}</option>)}
-                  </select>
-                </div>
-              </div>
-            </div>
-            <BangLichNgay ngay={ttNgay} canhGioHienTai={laHomNay ? canhGioHienTai : undefined} hienNutLap />
-          </section>
-        ) : null}
-
-        {che === "thang" ? (
-          <section className="alt-tool-panel">
-            <div className="alt-cal-bar">
-              <button type="button" className="alt-btn-sec" onClick={() => doiThang(-1)}>{C.thangTruoc}</button>
-              <div className="alt-cal-title">
-                <h2 className="sr">Tháng {mThang} / {yThang}</h2>
-                <div className="alt-cal-selects">
-                  <select aria-label="Tháng dương" value={mThang} onChange={(e) => setThangChon({ m: +e.target.value, y: yThang })}>
-                    {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}
-                  </select>
-                  <select aria-label="Năm dương" value={yThang} onChange={(e) => setThangChon({ m: mThang, y: +e.target.value })}>
-                    {dsNam.map((y) => <option key={y} value={y}>{y}</option>)}
-                  </select>
-                </div>
-              </div>
-              <button type="button" className="alt-btn-sec" onClick={() => doiThang(1)}>{C.thangSau}</button>
-            </div>
-
-            <div className="alt-cal-wrap khung-kep">
-              <div className="alt-cal-dow" aria-hidden="true">
-                {THU_NGAN.map((t) => <span key={t}>{t}</span>)}
-              </div>
-              <div className="alt-cal-grid" role="grid" aria-label={`Lịch tháng ${mThang} năm ${yThang}`}>
-                {luoiThang.map((o) => {
-                  const selected =
-                    o.duong.day === duongChon.day &&
-                    o.duong.month === duongChon.month &&
-                    o.duong.year === duongChon.year;
-                  const isToday =
-                    o.duong.day === homNay.duong.day &&
-                    o.duong.month === homNay.duong.month &&
-                    o.duong.year === homNay.duong.year;
-                  return (
-                    <button
-                      key={`${o.duong.year}-${o.duong.month}-${o.duong.day}`}
-                      type="button"
-                      className={`alt-cal-cell${o.trongThang ? "" : " is-out"}${selected ? " is-sel" : ""}${isToday ? " is-today" : ""}`}
-                      aria-pressed={selected}
-                      aria-label={`Ngày ${o.duong.day}/${o.duong.month}/${o.duong.year}, tức ${o.am.day}/${o.am.month} âm lịch, ${o.hoangDao ? C.hoangDao : C.hacDao}`}
-                      onClick={() => setNgayChon(o.duong)}
-                    >
-                      <span className="alt-cal-d">{o.duong.day}</span>
-                      <span className={`alt-cal-a${o.am.day === 1 ? " is-mung1" : ""}`}>
-                        {o.am.day === 1 ? `1/${o.am.month}${o.am.leap ? "n" : ""}` : o.am.day}
-                      </span>
-                      <span className="alt-cal-cc">{o.canChiNgay.label}</span>
-                      {o.hoangDao ? <i className="alt-cal-hd" aria-hidden="true" title={C.hoangDao} /> : null}
-                      {o.tietKhiBatDau ? <em className="alt-cal-tk">{o.tietKhiBatDau}</em> : null}
-                    </button>
-                  );
-                })}
-              </div>
-            </div>
-
-            <div className="alt-cal-detail">
-              <BangLichNgay ngay={ttNgay} canhGioHienTai={laHomNay ? canhGioHienTai : undefined} hienNutLap />
-            </div>
-          </section>
-        ) : null}
-
-        {che === "doi-ngay" ? (
-          <section className="alt-tool-panel alt-doi-grid">
-            <article className="alt-doi-card khung-kep">
-              <h2>{C.doiChieu.duongSangAm}</h2>
-              <div className="alt-doi-inputs">
-                <label>
-                  <span>{C.doiChieu.ngay}</span>
-                  <select value={dNgay} onChange={(e) => setDNgay(e.target.value)}>
-                    {Array.from({ length: 31 }, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
-                  </select>
-                </label>
-                <label>
-                  <span>{C.doiChieu.thang}</span>
-                  <select value={dThang} onChange={(e) => setDThang(e.target.value)}>
-                    {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}
-                  </select>
-                </label>
-                <label>
-                  <span>{C.doiChieu.nam}</span>
-                  <select value={dNam} onChange={(e) => setDNam(e.target.value)}>
-                    {dsNam.map((y) => <option key={y} value={y}>{y}</option>)}
-                  </select>
-                </label>
-              </div>
-              <div className="alt-doi-res" aria-live="polite">
-                {kqDuongSangAm.ok ? (
-                  <>
-                    <span className="alt-doi-k">{C.doiChieu.ketQua}</span>
-                    <strong>{kqDuongSangAm.ngay.thuTen}, {dinhDangNgayAm(kqDuongSangAm.ngay.am)} âm lịch</strong>
-                    <p>
-                      Ngày {kqDuongSangAm.ngay.canChiNgay.label} · Tháng {kqDuongSangAm.ngay.canChiThang.label} ·{" "}
-                      {kqDuongSangAm.ngay.hoangDao ? C.hoangDao : C.hacDao} · Trực {kqDuongSangAm.ngay.truc.ten}
-                    </p>
-                    <Link
-                      className="alt-link-line"
-                      href={`/lap-la-so?mon=tu-vi#ngay=${kqDuongSangAm.ngay.duong.year}-${String(kqDuongSangAm.ngay.duong.month).padStart(2, "0")}-${String(kqDuongSangAm.ngay.duong.day).padStart(2, "0")}`}
-                    >
-                      {C.lapLaSoNgayNay}
-                    </Link>
-                  </>
-                ) : (
-                  <p className="alt-loi-txt" role="alert">{kqDuongSangAm.loi}</p>
-                )}
-              </div>
-            </article>
-
-            <article className="alt-doi-card khung-kep">
-              <h2>{C.doiChieu.amSangDuong}</h2>
-              <div className="alt-doi-inputs">
-                <label>
-                  <span>{C.doiChieu.ngay}</span>
-                  <select value={aNgay} onChange={(e) => setANgay(e.target.value)}>
-                    {Array.from({ length: 30 }, (_, i) => <option key={i} value={i + 1}>{i + 1}</option>)}
-                  </select>
-                </label>
-                <label>
-                  <span>{C.doiChieu.thang}</span>
-                  <select value={aThang} onChange={(e) => setAThang(e.target.value)}>
-                    {Array.from({ length: 12 }, (_, i) => <option key={i} value={i + 1}>Tháng {i + 1}</option>)}
-                  </select>
-                </label>
-                <label>
-                  <span>{C.doiChieu.nam}</span>
-                  <select value={aNam} onChange={(e) => setANam(e.target.value)}>
-                    {dsNam.map((y) => <option key={y} value={y}>{y}</option>)}
-                  </select>
-                </label>
-              </div>
-              <label className="ck alt-doi-ck">
-                <input type="checkbox" checked={aNhuan} onChange={(e) => setANhuan(e.target.checked)} />
-                <span>{C.doiChieu.thangNhuan}</span>
-              </label>
-              <div className="alt-doi-res" aria-live="polite">
-                {kqAmSangDuong.ok ? (
-                  <>
-                    <span className="alt-doi-k">{C.doiChieu.ketQua}</span>
-                    <strong>{kqAmSangDuong.ngay.thuTen}, {dinhDangNgayDuong(kqAmSangDuong.ngay.duong)} dương lịch</strong>
-                    <p>
-                      Ngày {kqAmSangDuong.ngay.canChiNgay.label} · Tháng {kqAmSangDuong.ngay.canChiThang.label} ·{" "}
-                      {kqAmSangDuong.ngay.hoangDao ? C.hoangDao : C.hacDao} · Tiết {kqAmSangDuong.ngay.tietKhi.ten}
-                    </p>
-                    <Link
-                      className="alt-link-line"
-                      href={`/lap-la-so?mon=tu-vi#ngay=${kqAmSangDuong.ngay.duong.year}-${String(kqAmSangDuong.ngay.duong.month).padStart(2, "0")}-${String(kqAmSangDuong.ngay.duong.day).padStart(2, "0")}`}
-                    >
-                      {C.lapLaSoNgayNay}
-                    </Link>
-                  </>
-                ) : (
-                  <p className="alt-loi-txt" role="alert">{kqAmSangDuong.loi}</p>
-                )}
-              </div>
-            </article>
-          </section>
-        ) : null}
-      </div>
+      </section>
     </main>
   );
 }

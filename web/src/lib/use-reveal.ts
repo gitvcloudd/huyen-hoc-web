@@ -5,7 +5,7 @@
      rồi mở ngay khi vào vùng nhìn (hoặc tự mở sau 2,2 giây để không bao giờ kẹt opacity: 0). */
 import { useEffect } from "react";
 
-export function useReveal(selector = ".vtc-reveal") {
+export function useReveal(dep?: unknown, selector = ".vtc-reveal") {
   useEffect(() => {
     const els = [...document.querySelectorAll<HTMLElement>(selector)];
     if (!els.length) return;
@@ -21,8 +21,9 @@ export function useReveal(selector = ".vtc-reveal") {
     const vh = window.innerHeight || 900;
     const cho: HTMLElement[] = [];
     for (const el of els) {
+      if (el.dataset.reveal === "in") continue;
       const r = el.getBoundingClientRect();
-      if (r.top < vh * 1.05) {
+      if (r.top < vh * 0.96 && r.bottom > 0) {
         el.dataset.reveal = "in";
       } else {
         el.dataset.reveal = "wait";
@@ -40,21 +41,12 @@ export function useReveal(selector = ".vtc-reveal") {
           }
         }
       },
-      { threshold: 0.05, rootMargin: "0px 0px 40px 0px" }
+      { threshold: 0, rootMargin: "0px 0px -44px 0px" }
     );
     cho.forEach((el) => io.observe(el));
 
-    // Dự phòng tối đa 2,2s để nội dung luôn hiển thị ngay cả khi chụp/đo không cuộn
-    const t = window.setTimeout(() => {
-      cho.forEach((el) => {
-        if (el.dataset.reveal !== "in") el.dataset.reveal = "in";
-      });
-      io.disconnect();
-    }, 2200);
-
     return () => {
-      window.clearTimeout(t);
       io.disconnect();
     };
-  }, [selector]);
+  }, [dep, selector]);
 }

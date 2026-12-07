@@ -1,18 +1,13 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import ThanhDau, { ChanTrang } from "@/components/khung/ThanhDau";
-import LapLaSo from "@/components/nhap/LapLaSo";
+import TrangMonBatTu from "@/components/bat-tu/TrangMonBatTu";
 
-export const metadata: Metadata = { title: "Lập bản Bát Tự Tứ Trụ" };
+export const metadata: Metadata = { title: "Lá số Tứ Trụ Bát Tự" };
 
 export default function Page() {
   return (
-    <div className="alt-page">
-      <ThanhDau />
-      <Suspense fallback={<LapLaSo monDau="bat-tu" />}>
-        <LapLaSo monDau="bat-tu" />
-      </Suspense>
-      <ChanTrang />
-    </div>
+    <Suspense fallback={<div className="dang-tai">Đang mở trang Bát Tự…</div>}>
+      <TrangMonBatTu />
+    </Suspense>
   );
 }

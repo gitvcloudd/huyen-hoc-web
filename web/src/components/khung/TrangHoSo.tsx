@@ -1,15 +1,19 @@
 "use client";
-/* Trang quản lý Hồ sơ đã lập (/ho-so): tìm kiếm, mở nhanh cả Tử Vi & Bát Tự, sửa giờ sinh, xóa/hoàn tác, xuất/nhập tệp JSON. */
+/* Trang riêng /ho-so (Hướng 2 — Đưa danh sách hồ sơ đã lưu & khung tạo nhanh lên ngay màn hình 1). */
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import DauTrang from "@/components/khung/DauTrang";
+import { useRouter } from "next/navigation";
+import { TieuDeCongCu } from "@/components/khung/DauTrang";
+import { PhieuTaoHoSo } from "@/components/nhap/FormMonRieng";
 import { DA_LAP, HO_SO_UI as C, KHUNG } from "@/chu/vi";
 import { useDanhSach } from "@/components/khung/DaLap";
-import { DS, DS_TOI_DA, duongDan, duongDanSua, ngayHien, nhapDanhSach, xuatDanhSach, type HoSo } from "@/lib/ho-so";
+import { DS, DS_TOI_DA, duongDan, GIA_BAT_TU, GIA_TU_VI, ngayHien, nhapDanhSach, xuatDanhSach, type HoSo } from "@/lib/ho-so";
 
 export default function TrangHoSo() {
+  const router = useRouter();
   const { ds, luuDuoc } = useDanhSach();
   const [tuKhoa, setTuKhoa] = useState("");
+  const [hoSoSua, setHoSoSua] = useState<HoSo | null>(null);
   const [hoanTac, setHoanTac] = useState<{ cau: string; ds: HoSo[] } | null>(null);
   const [bao, setBao] = useState("");
   const tep = useRef<HTMLInputElement>(null);
@@ -29,6 +33,7 @@ export default function TrangHoSo() {
   const xoa = (ma?: string, ten?: string) => {
     const truoc = DS.xoa(ma);
     setBao("");
+    if (hoSoSua && (!ma || hoSoSua.ma === ma)) setHoSoSua(null);
     setHoanTac({ cau: ma ? DA_LAP.daXoaMot(ten || "") : DA_LAP.daXoaHet, ds: truoc });
   };
 
@@ -52,89 +57,144 @@ export default function TrangHoSo() {
     if (tep.current) tep.current.value = "";
   };
 
+  const cuonToi = (id: string) => {
+    document.getElementById(id)?.scrollIntoView({
+      behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
+      block: "start",
+    });
+  };
+
+  const congCuHoSo = (
+    <div className="alt-hs-tools">
+      <button type="button" className="alt-btn-sec" onClick={() => cuonToi("tao-ho-so")}>+ Tạo hồ sơ mới</button>
+      {ds.length ? <button type="button" className="alt-btn-sec" onClick={xuat}>{DA_LAP.xuat}</button> : null}
+      <button type="button" className="alt-btn-sec" onClick={() => tep.current?.click()}>{DA_LAP.nhap}</button>
+      {ds.length ? <button type="button" className="alt-btn-sec" onClick={() => xoa()}>{DA_LAP.xoaHet}</button> : null}
+      <input ref={tep} type="file" accept="application/json,.json" hidden aria-label={DA_LAP.nhap} onChange={(e) => nhap(e.target.files?.[0])} />
+    </div>
+  );
+
   return (
-    <main id="noi-dung" className="alt-page-in">
-      <DauTrang loai="ho-so" nhan={C.nhan} tieuDe={C.tieuDe} moTa={C.moTa} />
-      <div className="alt-in">
+    <main id="noi-dung" className="alt-main alt-util-main">
+      <TieuDeCongCu
+        nhan="LƯU TRỮ CỤC BỘ · TỰ ĐỘNG ĐIỀN HAI MÔN"
+        tieuDe="Hồ sơ"
+        tieuDeNghieng="của tôi"
+        moTa="Lưu ngày giờ sinh trên trình duyệt này (tối đa 500 hồ sơ, không gửi máy chủ). Chọn Tử Vi hoặc Bát Tự trên từng hồ sơ để mở thẳng bàn lá số."
+        phuPhai={congCuHoSo}
+      />
 
-        <section className="alt-hs-box khung-kep">
-          {!luuDuoc ? <p className="ds-chan">{DA_LAP.khongLuuDuoc}</p> : null}
+      {/* Danh sách hồ sơ ngay màn hình 1 */}
+      <section className="alt-util-stage" id="danh-sach-ho-so">
+        <div className="alt-in">
+          <div className="alt-hs-box khung-kep">
+            {!luuDuoc ? <p className="ds-chan">{DA_LAP.khongLuuDuoc}</p> : null}
 
-          <div className="alt-hs-bar">
-            <div className="alt-hs-search">
-              <label htmlFor="hs-tim">{C.timKiem}</label>
-              <input
-                id="hs-tim"
-                type="search"
-                value={tuKhoa}
-                placeholder={C.timPlaceholder}
-                onChange={(e) => setTuKhoa(e.target.value)}
-              />
+            <div className="alt-hs-bar">
+              <div className="alt-hs-count">
+                <span className="alt-eyebrow">DANH SÁCH TRÊN THIẾT BỊ NÀY</span>
+                <h2>Hồ sơ đã lưu <em>({ds.length})</em></h2>
+              </div>
+              {ds.length > 0 ? (
+                <div className="alt-hs-search">
+                  <label htmlFor="hs-tim">{C.timKiem}</label>
+                  <input
+                    id="hs-tim"
+                    type="search"
+                    value={tuKhoa}
+                    placeholder={C.timPlaceholder}
+                    onChange={(e) => setTuKhoa(e.target.value)}
+                  />
+                </div>
+              ) : null}
             </div>
-            <div className="alt-hs-tools">
-              <Link className="alt-btn-pri" href="/lap-la-so">{DA_LAP.lapMoi}</Link>
-              {ds.length ? <button type="button" className="alt-btn-sec" onClick={xuat}>{DA_LAP.xuat}</button> : null}
-              <button type="button" className="alt-btn-sec" onClick={() => tep.current?.click()}>{DA_LAP.nhap}</button>
-              {ds.length ? <button type="button" className="alt-btn-sec" onClick={() => xoa()}>{DA_LAP.xoaHet}</button> : null}
-              <input ref={tep} type="file" accept="application/json,.json" hidden aria-label={DA_LAP.nhap} onChange={(e) => nhap(e.target.files?.[0])} />
-            </div>
-          </div>
 
-          <p className="ds-bao" role="status" aria-live="polite">
-            {hoanTac ? (
-              <>
-                {hoanTac.cau} ·{" "}
-                <button type="button" onClick={() => { DS.datLai(hoanTac.ds); setHoanTac(null); }}>
-                  {DA_LAP.hoanTac}
-                </button>
-              </>
+            <p className="ds-bao" role="status" aria-live="polite">
+              {hoanTac ? (
+                <>
+                  {hoanTac.cau} ·{" "}
+                  <button type="button" onClick={() => { DS.datLai(hoanTac.ds); setHoanTac(null); }}>
+                    {DA_LAP.hoanTac}
+                  </button>
+                </>
+              ) : (
+                bao
+              )}
+            </p>
+
+            {ds.length >= DS_TOI_DA - 50 ? <p className="ds-chan">{DA_LAP.ganDay(ds.length, DS_TOI_DA)}</p> : null}
+
+            {!ds.length ? (
+              <div className="alt-empty">
+                <p>{DA_LAP.trong}</p>
+                <div className="alt-hs-samples">
+                  <Link className="alt-btn-sec" href={duongDan(GIA_TU_VI, "tu-vi")}>Mở thử Tử Vi mẫu</Link>
+                  <Link className="alt-btn-sec" href={duongDan(GIA_BAT_TU, "bat-tu")}>Mở thử Bát Tự mẫu</Link>
+                </div>
+              </div>
+            ) : !loc.length ? (
+              <div className="alt-empty">
+                <p>{C.khongTimThay}</p>
+              </div>
             ) : (
-              bao
+              <ul className="alt-hs-list">
+                {loc.map((h) => (
+                  <li key={h.ma} className="alt-hs-item">
+                    <div className="alt-hs-info">
+                      <strong>{h.ten || ngayHien(h)}</strong>
+                      <span>
+                        {ngayHien(h, true)} · {h.gt === "nu" ? "Nữ" : "Nam"} · {h.gio ? h.gio : DA_LAP.khongGio}
+                        {h.noi ? ` · ${h.noi}` : ""}
+                      </span>
+                    </div>
+                    <div className="alt-hs-act">
+                      <Link className="alt-btn-sec is-mon" href={duongDan(h, "tu-vi")}>{KHUNG.monTuVi} →</Link>
+                      <Link className="alt-btn-sec is-mon" href={duongDan(h, "bat-tu")}>{KHUNG.monBatTu} →</Link>
+                      <button
+                        type="button"
+                        className="alt-btn-sec"
+                        onClick={() => {
+                          setHoSoSua(h);
+                          cuonToi("tao-ho-so");
+                        }}
+                      >
+                        {C.sua}
+                      </button>
+                      <button
+                        type="button"
+                        className="ds-x"
+                        aria-label={DA_LAP.xoaMot(h.ten || ngayHien(h))}
+                        onClick={() => xoa(h.ma, h.ten || ngayHien(h))}
+                      >
+                        ×
+                      </button>
+                    </div>
+                  </li>
+                ))}
+              </ul>
             )}
-          </p>
+          </div>
+        </div>
+      </section>
 
-          {ds.length >= DS_TOI_DA - 50 ? <p className="ds-chan">{DA_LAP.ganDay(ds.length, DS_TOI_DA)}</p> : null}
-
-          {!ds.length ? (
-            <div className="alt-empty">
-              <p>{DA_LAP.trong}</p>
-              <Link className="alt-btn-pri" href="/lap-la-so">{DA_LAP.lapMoi}</Link>
-            </div>
-          ) : !loc.length ? (
-            <div className="alt-empty">
-              <p>{C.khongTimThay}</p>
-            </div>
-          ) : (
-            <ul className="alt-hs-list">
-              {loc.map((h) => (
-                <li key={h.ma} className="alt-hs-item">
-                  <div className="alt-hs-info">
-                    <strong>{h.ten || ngayHien(h)}</strong>
-                    <span>
-                      {ngayHien(h, true)} · {h.gt === "nu" ? "Nữ" : "Nam"} · {h.gio ? h.gio : DA_LAP.khongGio}
-                      {h.noi ? ` · ${h.noi}` : ""}
-                    </span>
-                  </div>
-                  <div className="alt-hs-act">
-                    <Link className="alt-btn-sec" href={duongDan(h, "tu-vi")}>{KHUNG.monTuVi}</Link>
-                    <Link className="alt-btn-sec" href={duongDan(h, "bat-tu")}>{KHUNG.monBatTu}</Link>
-                    <Link className="alt-btn-sec" href={duongDanSua(h, "tu-vi")}>{C.sua}</Link>
-                    <button
-                      type="button"
-                      className="ds-x"
-                      aria-label={DA_LAP.xoaMot(h.ten || ngayHien(h, true))}
-                      title={DA_LAP.xoa}
-                      onClick={() => xoa(h.ma, h.ten || ngayHien(h))}
-                    >
-                      ×
-                    </button>
-                  </div>
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
-      </div>
+      {/* Khung tạo / cập nhật hồ sơ bên dưới */}
+      <section className="kq-sec kq-sec-alt">
+        <div className="alt-in">
+          <PhieuTaoHoSo
+            hoSoSua={hoSoSua}
+            onHuySua={() => setHoSoSua(null)}
+            onDaLuu={(hs, moMon) => {
+              setHoSoSua(null);
+              if (moMon) {
+                router.push(duongDan(hs, moMon));
+                return;
+              }
+              setBao(`Đã lưu hồ sơ «${hs.ten || ngayHien(hs)}» vào trình duyệt này.`);
+              cuonToi("danh-sach-ho-so");
+            }}
+          />
+        </div>
+      </section>
     </main>
   );
 }

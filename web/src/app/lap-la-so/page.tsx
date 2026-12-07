@@ -1,22 +1,17 @@
-import type { Metadata } from "next";
-import { Suspense } from "react";
-import ThanhDau, { ChanTrang } from "@/components/khung/ThanhDau";
-import LapLaSo, { type MonChon } from "@/components/nhap/LapLaSo";
+"use client";
+/* Trang gộp /lap-la-so đã bỏ hẳn: tự động chuyển hướng sang trang riêng /tu-vi hoặc /bat-tu (giữ nguyên phần #). */
+import { useEffect } from "react";
 
-export const metadata: Metadata = { title: "Lập lá số" };
-
-/** Môn mặc định theo tranh vừa bấm (?mon=). */
-async function TheoMon({ searchParams }: { searchParams: Promise<{ mon?: string }> }) {
-  const { mon } = await searchParams;
-  const m: MonChon = mon === "bat-tu" || mon === "ca-hai" ? mon : "tu-vi";
-  return <LapLaSo key={m} monDau={m} />;
-}
-export default function Page({ searchParams }: { searchParams: Promise<{ mon?: string }> }) {
-  return (
-    <>
-      <ThanhDau />
-      <Suspense fallback={<LapLaSo />}><TheoMon searchParams={searchParams} /></Suspense>
-      <ChanTrang />
-    </>
-  );
+export default function Page() {
+  useEffect(() => {
+    const qs = new URLSearchParams(location.search);
+    const qh = new URLSearchParams(location.hash.replace(/^#/, ""));
+    const mon = qs.get("mon") === "bat-tu" || qh.get("mon") === "bat-tu" ? "bat-tu" : "tu-vi";
+    qh.delete("mon");
+    const sua = qh.get("sua");
+    if (sua && !qh.get("ma")) qh.set("ma", sua);
+    const h = qh.toString();
+    window.location.replace(`/${mon}${h ? `#${h}` : ""}`);
+  }, []);
+  return <div className="dang-tai">Đang chuyển tới trang chuyên môn…</div>;
 }

@@ -102,7 +102,7 @@ for (const mon of MON) {
 }
 console.log("== Bát Tự hồ sơ mới (bài nền): in đủ lá số và bài nền");
 {
-  const r = await inPdf({ url: "/ho-so/kiemnenbattu/bat-tu#l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026", theme: "sang", cho: ".bt-luan .tabs" });
+  const r = await inPdf({ url: "/bat-tu#ma=kiemnenbattu&l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026", theme: "sang", cho: ".bt-luan .tabs" });
   const { trang } = await docPdf(r.buf);
   const toanBo = trang.join(" ").replace(/\s+/g, " ");
   ok(trang.length >= 4 && trang.length <= 25 && trang[0].includes("Vấn Thiên Các · Bát Tự · 19/9/1990"), "bài nền đủ trang in", `${trang.length} trang`);

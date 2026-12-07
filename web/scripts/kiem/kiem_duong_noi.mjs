@@ -15,9 +15,8 @@ const [, , ws = "2048,1536,1440,1280,1024,768,390", ts = "sang,toi"] = process.a
 const b = await chromium.launch();
 let loi = 0, ca = 0;
 for (const [ma, d, gio, g] of LA_SO) for (const w of ws.split(",").map(Number)) for (const t of ts.split(",")) {
-  const { ctx, p, mob } = await moTrang(b, w, t);
-  await den(p, `/ho-so/${ma}/bat-tu#l=duong&d=${d}&g=${g}&gio=${gio}&nx=2026`);
-  if (mob) await p.locator("#mt-laso").click();
+  const { ctx, p } = await moTrang(b, w, t);
+  await den(p, `/bat-tu#ma=${ma}&l=duong&d=${d}&g=${g}&gio=${gio}&nx=2026`);
   await p.waitForSelector("#ban .bt-tru", { timeout: 30000 });
   await p.waitForTimeout(500);
   const kq = await p.evaluate(() => {
