@@ -58,14 +58,16 @@ export default function KetQua({ mon }: { mon: Mon }) {
 
   if (!hs) {
     return (
-      <div className="alt-page">
+      <div className="alt-page alt-page-he-thong">
         <ThanhDau />
-        <main className="loi-hs" id="noi-dung">
-          <h1>{KHUNG.khongMo}</h1>
-          <p>{KHUNG.khongMoCau}</p>
-          <div className="loi-lo">
-            <Link className="go" href={`/${mon}`}>{mon === "bat-tu" ? "Về trang Bát Tự" : "Về trang Tử Vi"}</Link>
-            <Link href="/ho-so">{KHUNG.hoSoNut}</Link>
+        <main className="alt-main alt-main-he-thong" id="noi-dung">
+          <div className="loi-hs khung-kep">
+            <h1>{KHUNG.khongMo}</h1>
+            <p>{KHUNG.khongMoCau}</p>
+            <div className="loi-lo">
+              <Link className="go" href={`/${mon}`}>{mon === "bat-tu" ? "Về trang Bát Tự" : "Về trang Tử Vi"}</Link>
+              <Link href="/ho-so">{KHUNG.hoSoNut}</Link>
+            </div>
           </div>
         </main>
         <ChanTrang />
@@ -73,5 +75,11 @@ export default function KetQua({ mon }: { mon: Mon }) {
     );
   }
 
-  return <div className="dang-tai">Đang mở lá số…</div>;
+  return (
+    <div className="alt-page alt-page-he-thong">
+      <main className="alt-main alt-main-he-thong" id="noi-dung">
+        <p className="dang-tai khung-kep" role="status">Đang mở lá số…</p>
+      </main>
+    </div>
+  );
 }

@@ -6,15 +6,17 @@ import { LOI_TRANG } from "@/chu/vi";
 
 export default function Loi({ retry }: { error: Error & { digest?: string }; retry: () => void }) {
   return (
-    <>
+    <div className="alt-page alt-page-he-thong">
       <title>{LOI_TRANG.loi.tieuDe}</title>
       <ThanhDau />
-      <main className="loi-trang" id="noi-dung">
-        <h1>{LOI_TRANG.loi.tieuDe}</h1>
-        <p>{LOI_TRANG.loi.cau}</p>
-        <p className="loi-lo"><button type="button" className="go" onClick={() => retry()}>{LOI_TRANG.thuLai}</button><Link href="/tu-vi">Về trang Tử Vi</Link><Link href="/">{LOI_TRANG.trangChu}</Link></p>
+      <main className="alt-main alt-main-he-thong" id="noi-dung">
+        <div className="loi-trang khung-kep">
+          <h1>{LOI_TRANG.loi.tieuDe}</h1>
+          <p>{LOI_TRANG.loi.cau}</p>
+          <p className="loi-lo"><button type="button" className="go" onClick={() => retry()}>{LOI_TRANG.thuLai}</button><Link href="/tu-vi">Về trang Tử Vi</Link><Link href="/">{LOI_TRANG.trangChu}</Link></p>
+        </div>
       </main>
       <ChanTrang />
-    </>
+    </div>
   );
 }

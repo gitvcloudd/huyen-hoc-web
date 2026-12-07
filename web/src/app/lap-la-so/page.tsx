@@ -13,5 +13,11 @@ export default function Page() {
     const h = qh.toString();
     window.location.replace(`/${mon}${h ? `#${h}` : ""}`);
   }, []);
-  return <div className="dang-tai">Đang chuyển tới trang chuyên môn…</div>;
+  return (
+    <div className="alt-page alt-page-he-thong">
+      <main className="alt-main alt-main-he-thong" id="noi-dung">
+        <p className="dang-tai khung-kep" role="status">Đang chuyển tới trang chuyên môn…</p>
+      </main>
+    </div>
+  );
 }

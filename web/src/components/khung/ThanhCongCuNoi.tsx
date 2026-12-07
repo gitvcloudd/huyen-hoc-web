@@ -6,6 +6,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import ChiaSe from "@/components/khung/ChiaSe";
+import GhiChuUngDung from "@/components/khung/GhiChuUngDung";
 import { KHUNG, KET_QUA as Q } from "@/chu/vi";
 import { duongDan, ngayHien, type HoSo, type Mon } from "@/lib/ho-so";
 
@@ -74,7 +75,7 @@ export default function ThanhCongCuNoi({
   useEffect(() => {
     if (!mo) return;
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") {
+      if (e.key === "Escape" && !nganRef.current?.querySelector('.cs-b[aria-expanded="true"]')) {
         e.preventDefault();
         e.stopPropagation();
         dong();
@@ -101,13 +102,12 @@ export default function ThanhCongCuNoi({
       {/* Viên thuốc dọc neo sát lề phải trên màn rộng */}
       <div className={`cc-le${hien ? " is-hien" : ""}`}>
         <button
-          ref={nutMoRef}
           type="button"
           className="cc-pill-doc"
           aria-haspopup="dialog"
           aria-expanded={mo}
           aria-label="Mở ngăn công cụ lá số"
-          onClick={() => setMo(true)}
+          onClick={(e) => { nutMoRef.current = e.currentTarget; setMo(true); }}
         >
           <span className="cc-pill-an han" lang="zh" aria-hidden="true">冊</span>
           <i className="cc-pill-cham" aria-hidden="true" />
@@ -122,7 +122,7 @@ export default function ThanhCongCuNoi({
           className="cc-pill-ngang"
           aria-haspopup="dialog"
           aria-expanded={mo}
-          onClick={() => setMo(true)}
+          onClick={(e) => { nutMoRef.current = e.currentTarget; setMo(true); }}
         >
           <span className="han" lang="zh" aria-hidden="true">冊</span>
           <span>Công cụ</span>
@@ -154,6 +154,14 @@ export default function ThanhCongCuNoi({
           role="dialog"
           aria-modal="true"
           aria-label="Công cụ lá số đang xem"
+          onKeyDown={(e) => {
+            if (e.key !== "Tab") return;
+            const muc = Array.from(e.currentTarget.querySelectorAll<HTMLElement>("button:not(:disabled),a[href],input:not(:disabled)"))
+              .filter((el) => el.getClientRects().length);
+            const dau = muc[0], cuoi = muc.at(-1);
+            if (e.shiftKey && document.activeElement === dau) { e.preventDefault(); cuoi?.focus(); }
+            else if (!e.shiftKey && document.activeElement === cuoi) { e.preventDefault(); dau?.focus(); }
+          }}
         >
           <div className="cc-ngan-head">
             <div>
@@ -206,7 +214,6 @@ export default function ThanhCongCuNoi({
             <div className="cc-sec">
               <span className="cc-sec-lbl">Chia sẻ &amp; xuất bản</span>
               <div className="cc-export-grid">
-                <ChiaSe hs={hs} />
                 <button type="button" className="cc-btn" disabled={choAnh} onClick={() => { setMo(false); onTaiAnh(); }}>
                   {Q.taiLaSo} (PNG)
                 </button>
@@ -216,7 +223,9 @@ export default function ThanhCongCuNoi({
                 <button type="button" className="cc-btn" disabled={choAnh} onClick={() => { onChepAI(); }}>
                   {daChepAI ? Q.daChepAI : Q.chepAIMenu}
                 </button>
+                <ChiaSe hs={hs} />
               </div>
+              <GhiChuUngDung />
               {coAnTen && onDoiAnTen ? (
                 <label className="ck cc-anten">
                   <input type="checkbox" checked={!!anTen} onChange={onDoiAnTen} />
