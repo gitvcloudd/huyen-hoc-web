@@ -84,7 +84,7 @@ flowchart LR
 | Mã | Tên gói việc | Phụ thuộc | Ranh giới tệp độc quyền | Trạng thái | AI đảm nhận & Giờ (+07:00) | Commit |
 |---|---|---|---|---|---|---|
 | **R0** | Khóa mốc Git Vòng 7 & chuẩn bị tài sản tranh WebP | Không | Git branch + `web/public/tranh/nen-lam-ngoc-{sang,toi}.webp` + `docs/thiet_ke/anh_mau_lam_ngoc/` | `CHỜ RÀ SOÁT` | Codex · 18:07 07/12 (+07:00) | `e1a93ea` |
-| **R1** | Hệ biến Thiết kế Lam Ngọc / Huyền Dạ & Chuẩn nút/form gốc | `R0` | `alt-theme.css`, `ngu-hanh.css`, `alt-base.css`, `alt.css` (L1–101) | `CHỜ LÀM` | — | — |
+| **R1** | Hệ biến Thiết kế Lam Ngọc / Huyền Dạ & Chuẩn nút/form gốc | `R0` | `alt-theme.css`, `ngu-hanh.css`, `alt-base.css`, `alt.css` (L1–101) | `CHỜ RÀ SOÁT` | Codex · 18:12 07/12 (+07:00) | `b4d28f8` |
 | **R2** | Ấn đứng `問天`, Thanh đầu 1 tầng, Khai Môn, `/vao`, Font & Icon | `R1` | `AnTrien.tsx`, `ThanhDau.tsx`, `ThemeMenu.tsx`, `KhaiMon.tsx`, `NhapMa.tsx`, `vao/page.tsx`, `theme.ts`, `layout.tsx`, `manifest.ts`, `phong_han.mjs`, `bieu_tuong.mjs`, `alt.css` (L102–227, L1933–2057) | `CHỜ LÀM` | — | — |
 | **R3** | Dựng Preview kiểm mắt 2 màn chuyên môn (`/tu-vi` & `/bat-tu`) | `R1` | Thư mục `scratch/` hoặc `docs/thiet_ke/anh_mau_lam_ngoc/preview_{tuvi,battu}_{sang,toi}.png` | `CHỜ LÀM` | — | — |
 | **R4** | Trang chủ Lam Ngọc, Thiên Viên Địa Phương, 24 Tiết khí & Song Quyển | `R2` | `TrangChu.tsx`, `ThienVienDiaPhuongSvg.tsx`, `alt-trang-chu.css` (tạo mới, gỡ CSS cũ L228–613 khỏi `alt.css`) | `CHỜ LÀM` | — | — |
@@ -540,3 +540,11 @@ $env:BASE="http://localhost:3100"; node scripts\xuat_standalone_alt.mjs; Remove-
 - **Ảnh chụp bằng chứng:** Hai ảnh mẫu toàn trang Sáng và Tối v2 ở khổ thiết kế 1.440 px, tệp PNG 2.880 × 2.918 px, lưu tại [thư mục ảnh mẫu](anh_mau_lam_ngoc/).
 - **Điểm lưu ý / Đề xuất điều chỉnh gửi Điều phối viên:** Mốc Git gồm 46 tệp đã theo dõi và 5 tệp mới của Vòng 5–7. Bản kế hoạch được lưu trên nhánh thiết kế lại. Chuyển 5 lỗi soát chữ từ mốc Vòng 7 cho phiên Điều phối vì tệp chữ nằm ngoài ranh giới R0. Các mốc Git hiện ở máy cục bộ.
 - **Commit Git:** Mốc Vòng 7 `20c4544` trên `main` và nhánh lưu `vong7-truoc-redesign`. Ảnh R0 `e1a93ea` trên `redesign-lam-ngoc`.
+
+### [Gói R1] — Hệ màu Lam Ngọc, Ngũ hành và kiểu điều khiển dùng chung · `CHỜ RÀ SOÁT`
+- **AI thực hiện & Thời gian:** Codex · `2026-12-07 18:17 +07:00`.
+- **Tệp đã tạo / sửa:** `web/src/styles/alt-theme.css`, `web/src/styles/ngu-hanh.css`, `web/src/styles/alt-base.css` và phần đầu `web/src/styles/alt.css`. Cập nhật Bảng 2.3 và Mục 7 trong tệp kế hoạch này.
+- **Kết quả chạy kiểm & Số đo:** Hai bảng màu khớp từng dòng với Mục 3.2 và 3.3. `node scripts/kiem/kiem_tuong_phan.mjs` đạt 87/87 cặp Sáng và 87/87 cặp Tối. Thanh cuộn đạt 3,65:1 (Sáng) và 3,57:1 (Tối). Kiểm trên bản dựng bằng Chromium đạt 4/4 tổ hợp Sáng/Tối tại 390 và 1.440 px, gồm màu hệ thống, nền, bôi đen chữ, độ đục lớp vân, màu ấn thanh đầu, nút 4 px và ô Hỏi AI 16 px trên điện thoại. `tsc`, `eslint`, `npm.cmd run build` và `git diff --check` đạt. Bản dựng báo cảnh báo `metadataBase`. `lint_chu.py` báo 5 lỗi chặn và 6 cảnh báo đã thấy ở mốc Vòng 7.
+- **Ảnh chụp bằng chứng:** Đối chiếu với [hai ảnh mẫu Sáng/Tối của R0](anh_mau_lam_ngoc/). Kết quả R1 ghi theo phép kiểm trực tiếp trên Chromium.
+- **Điểm lưu ý / Đề xuất điều chỉnh gửi Điều phối viên:** Phần `alt.css` từ thanh đầu trở đi khớp mốc trước R1. R2 phụ trách hình học ấn đứng, màu ấn riêng trong Khai Môn và siêu dữ liệu. R7 phụ trách các quy tắc riêng của biểu mẫu, ngăn công cụ và trang tiện ích, gồm các chỗ ghi đè màu ô đánh dấu hoặc bo góc nút trong `alt.css`.
+- **Commit Git:** `b4d28f8` trên `redesign-lam-ngoc`.
