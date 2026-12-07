@@ -1,8 +1,5 @@
 "use client";
-/* Thanh đầu 2 tầng kính mờ & Chân trang chung cho toàn bộ website alt-thien-ban Vòng 2:
-   - Tầng trên (min-height: 40px): ngày dương, ngày âm, Can Chi ngày, chấm sáng Hoàng đạo/Hắc đạo + 2 lối tắt.
-   - Thanh chính dính (sticky 76px, backdrop-filter blur): ấn triện 問 hình thoi 45° + Vấn Thiên Các | 6 mục Mức 3 | Hồ sơ · Theme icon · CTA pill ánh lướt.
-   - Hỗ trợ lối bỏ qua bàn phím cho cả trang thường (#noi-dung) lẫn trang kết quả (#lcol, #rc). */
+/* Thanh đầu, ngăn điều hướng và chân trang dùng chung. */
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -13,6 +10,9 @@ import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
 import AnTrien from "./AnTrien";
 import { useDanhSach } from "./DaLap";
 import ThemeMenu from "./ThemeMenu";
+
+const THU_CAC = "Thư các";
+const MO_TA_THU_CAC = "Thư các mệnh lý & lịch pháp";
 
 export const MUC_CHINH = [
   { href: "/tu-vi", t: KHUNG.monTuVi, match: "/tu-vi" },
@@ -27,6 +27,7 @@ function NavChinh() {
   const pathname = usePathname();
   return (
     <nav className="alt-mn" aria-label={KHUNG.menuMon}>
+      <Link className="alt-mn-trang-chu" href="/" aria-current={pathname === "/" ? "page" : undefined}>{THU_CAC}</Link>
       {MUC_CHINH.map((x) => {
         const active =
           x.href === "/tu-vi"
@@ -46,7 +47,7 @@ function NavChinh() {
 
 export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolean }) {
   const pathname = usePathname();
-  const { ngay } = useHomNay();
+  const { ngay, sanSang } = useHomNay();
   const { ds } = useDanhSach();
   const [mo, setMo] = useState(false);
   const sh = useRef<HTMLDivElement>(null);
@@ -81,8 +82,9 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
     }
   };
 
-  const ngayDuongNgan = `${String(ngay.duong.day).padStart(2, "0")}/${String(ngay.duong.month).padStart(2, "0")}`;
-  const ngayAmLabel = `${ngay.am.day}/${ngay.am.month}${ngay.am.leap ? " nhuận" : ""} âm`;
+  const ngayDuong = `${ngay.duong.day}/${ngay.duong.month}/${ngay.duong.year}`;
+  const ngayAm = `${String(ngay.am.day).padStart(2, "0")}/${String(ngay.am.month).padStart(2, "0")}${ngay.am.leap ? " nhuận" : ""} âm`;
+  const tiet = ngay.mocTietHienTai.ten;
 
   return (
     <header className="alt-hdr">
@@ -96,48 +98,29 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
         <a className="bo-qua" href="#noi-dung">{KHUNG.boQuaNoiDung}</a>
       )}
 
-      <div className="alt-util">
-        <div className="alt-in alt-util-in">
-          <div className="alt-util-l">
-            <span className="alt-util-txt">
-              <span className="alt-util-thu">{ngay.thuTen}, </span>
-              {ngayDuongNgan}
-              <span className="alt-util-nam">/{ngay.duong.year}</span>
-              {" · "}
-              {ngayAmLabel} · <span className="alt-util-ngay">Ngày </span>
-              {ngay.canChiNgay.label}
-            </span>
-            <span className={`alt-hd-tag ${ngay.hoangDao ? "is-tot" : "is-thuong"}`}>
-              <i className="alt-hd-dot" aria-hidden="true" />
-              {ngay.hoangDao ? KHUNG.hoangDao : KHUNG.hacDao}
-            </span>
-          </div>
-          <div className="alt-util-r">
-            <Link href="/lich-van-nien?che=thang">Lịch tháng</Link>
-            <Link href={duongDan(GIA_TU_VI, "tu-vi")}>{KHUNG.laSoMauTat}</Link>
-          </div>
-        </div>
-      </div>
-
       <div className="alt-nav-bar">
         <div className="alt-in alt-nav-in">
           <Link className="alt-brand" href="/">
-            <AnTrien size={48} />
+            <AnTrien size={42} />
             <span className="alt-brand-txt">
               <b>{TEN_TRANG}</b>
+              <small>{MO_TA_THU_CAC}</small>
             </span>
           </Link>
 
           <NavChinh />
 
           <div className="alt-nav-act">
+            <Link className="alt-nav-tiet" href="/lich-van-nien">
+              {sanSang ? <>Tiết <b>{tiet}</b> · {ngayAm}</> : KHUNG.lichVanNien}
+            </Link>
             <ThemeMenu />
             <Link
               className="alt-cta-vien"
               href="/ho-so"
               aria-current={pathname === "/ho-so" ? "page" : undefined}
             >
-              <span>{KHUNG.hoSoNut}</span>
+              <span>{KHUNG.hoSoCuaToi}</span>
               {ds.length > 0 ? <em className="alt-cta-cnt">{ds.length}</em> : null}
             </Link>
             <button
@@ -174,7 +157,24 @@ export default function ThanhDau({ boQuaKetQua = false }: { boQuaKetQua?: boolea
             <b>{TEN_TRANG}</b>
             <button type="button" className="hm-x" aria-label={TRANG_CHU.dongDanhSach} onClick={dong}>×</button>
           </div>
+          {sanSang ? (
+            <div className="alt-sh-ngay">
+              <b>{ngay.thuTen}, {ngayDuong}</b>
+              <span>{ngayAm} · Ngày {ngay.canChiNgay.label}</span>
+              <span>Tiết {tiet}</span>
+              <span className={`alt-hd-tag ${ngay.hoangDao ? "is-tot" : "is-thuong"}`}>
+                <i className="alt-hd-dot" aria-hidden="true" />
+                {ngay.hoangDao ? KHUNG.hoangDao : KHUNG.hacDao}
+              </span>
+              <span>Giờ Hoàng đạo · {ngay.canhGio.filter((gio) => gio.hoangDao).map((gio) => gio.branch).join(", ")}</span>
+              <div className="alt-sh-lich-lien-ket">
+                <Link href="/lich-van-nien?che=thang" onClick={() => setMo(false)}>Lịch tháng</Link>
+                <Link href={duongDan(GIA_TU_VI, "tu-vi")} onClick={() => setMo(false)}>{KHUNG.laSoMauTat}</Link>
+              </div>
+            </div>
+          ) : null}
           <nav className="alt-sh-nav" aria-label={KHUNG.menuMon}>
+            <Link href="/" aria-current={pathname === "/" ? "page" : undefined} onClick={() => setMo(false)}>{THU_CAC}</Link>
             {MUC_CHINH.map((x) => (
               <Link key={x.href} href={x.href} onClick={() => setMo(false)}>{x.t}</Link>
             ))}

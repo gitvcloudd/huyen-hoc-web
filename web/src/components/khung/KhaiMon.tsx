@@ -1,5 +1,5 @@
 import AnTrien from "@/components/khung/AnTrien";
-import { KHAI_MON_UI } from "@/chu/vi";
+import { TEN_TRANG } from "@/chu/vi";
 
 const HANG_DINH = [0, 1, 2, 3, 4] as const;
 
@@ -57,7 +57,7 @@ export default function KhaiMon() {
           <div className="km-an-wrap">
             <AnTrien size={76} />
           </div>
-          <div className="km-ten">{KHAI_MON_UI.nhan}</div>
+          <div className="km-ten">{TEN_TRANG}</div>
         </div>
       </div>
     </div>
