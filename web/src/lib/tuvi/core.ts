@@ -67,7 +67,54 @@ export type Hoa = "Lộc" | "Quyền" | "Khoa" | "Kỵ";
 export const HOA_Y: Record<Hoa, string> = { "Lộc": "thêm thuận lợi, dễ được", "Quyền": "thêm quyền, chủ động, đôi khi cứng", "Khoa": "thêm tiếng tốt, học vấn, được giúp", "Kỵ": "vướng mắc, lo nghĩ, dễ trở ngại" };
 export const BR: Record<string, string> = { "Miếu": "M", "Vượng": "V", "Đắc": "Đ", "Bình": "B", "Hãm": "H" };
 export const SANG = (b?: string) => b === "Miếu" || b === "Vượng" || b === "Đắc";
-export const hanh = (name: string) => (CHINH[name] || PHU[name] || { h: "" }).h || "";
+
+/** Bảng Ngũ hành bổ sung chuẩn Nam phái cho toàn bộ phụ tinh, vòng Bác Sỹ, vòng Thái Tuế & tạp diệu. */
+const HANH_PHU_BO_SUNG: Record<string, string> = {
+  // Vòng Bác Sỹ (12)
+  "Bác Sỹ": "Thủy", "Bác Sĩ": "Thủy", "Lực Sĩ": "Hỏa", "Thanh Long": "Thủy", "Tiểu Hao": "Hỏa",
+  "Tướng Quân": "Mộc", "Tấu Thư": "Kim", "Phi Liêm": "Hỏa", "Hỷ Thần": "Hỏa",
+  "Bệnh Phù": "Thổ", "Đại Hao": "Hỏa", "Phục Binh": "Hỏa", "Quan Phủ": "Hỏa",
+  // Vòng Thái Tuế (12)
+  "Thái Tuế": "Hỏa", "Thiếu Dương": "Hỏa", "Tang Môn": "Mộc", "Thiếu Âm": "Thủy",
+  "Quan Phù": "Hỏa", "Tử Phù": "Hỏa", "Tuế Phá": "Hỏa", "Long Đức": "Thủy",
+  "Bạch Hổ": "Kim", "Phúc Đức": "Thổ", "Điếu Khách": "Hỏa", "Trực Phù": "Hỏa",
+  // Tạp diệu & trung tinh
+  "Tam Thai": "Thủy", "Bát Tọa": "Mộc", "Ân Quang": "Mộc", "Thiên Quý": "Thổ",
+  "Long Trì": "Thủy", "Phượng Các": "Thổ", "Giải Thần": "Mộc", "Thiên Tài": "Thổ",
+  "Thiên Thọ": "Thổ", "Cô Thần": "Thổ", "Quả Tú": "Thổ", "Thiên Khốc": "Thủy",
+  "Thiên Hư": "Thủy", "Quốc Ấn": "Thổ", "Đường Phù": "Mộc", "Thai Phụ": "Kim",
+  "Phong Cáo": "Thổ", "Thiên Quan": "Hỏa", "Thiên Phúc": "Thổ", "Lưu Hà": "Thủy",
+  "Kiếp Sát": "Hỏa", "Hoa Cái": "Kim", "Phá Toái": "Hỏa", "Thiên Không": "Hỏa",
+  "Địa Giải": "Thổ", "Thiên Giải": "Hỏa", "Thiên Đức": "Hỏa", "Nguyệt Đức": "Hỏa",
+  "Thiên Sứ": "Thủy", "Thiên Thương": "Thổ", "Thiên La": "Kim", "Địa Võng": "Kim",
+  "Đẩu Quân": "Hỏa", "Thiên Trù": "Thổ", "Thiên Y": "Thủy", "Lưu Niên Văn Tinh": "Kim",
+  "Văn Tinh": "Kim", "Thiên Diêu": "Thủy", "Kinh Dương": "Kim",
+};
+
+/** Phân nhóm Cát (cột trái) / Hung (cột phải) cho vòng Bác Sỹ & Thái Tuế khi đưa lên 2 cột lá số. */
+export const SAO_VONG_CAT = new Set([
+  "Bác Sỹ", "Bác Sĩ", "Lực Sĩ", "Thanh Long", "Tướng Quân", "Tấu Thư", "Hỷ Thần",
+  "Thiếu Dương", "Thiếu Âm", "Long Đức", "Phúc Đức",
+]);
+
+/** Bảng độ sáng Nam phái (Tý=0..Hợi=11) cho Lục Sát, Văn Xương/Khúc, Thiên Hình/Riêu/Mã. */
+const BR_PHU_BANG: Record<string, readonly string[]> = {
+  "Kình Dương": ["Hãm", "Miếu", "Hãm", "Hãm", "Miếu", "Hãm", "Hãm", "Miếu", "Hãm", "Hãm", "Miếu", "Hãm"],
+  "Kinh Dương": ["Hãm", "Miếu", "Hãm", "Hãm", "Miếu", "Hãm", "Hãm", "Miếu", "Hãm", "Hãm", "Miếu", "Hãm"],
+  "Đà La": ["Hãm", "Đắc", "Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc", "Hãm"],
+  "Hỏa Tinh": ["Hãm", "Đắc", "Miếu", "Đắc", "Hãm", "Đắc", "Miếu", "Đắc", "Hãm", "Hãm", "Miếu", "Hãm"],
+  "Linh Tinh": ["Hãm", "Đắc", "Miếu", "Đắc", "Hãm", "Đắc", "Miếu", "Đắc", "Hãm", "Hãm", "Miếu", "Hãm"],
+  "Địa Không": ["Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc"],
+  "Địa Kiếp": ["Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc"],
+  "Văn Xương": ["Đắc", "Miếu", "Hãm", "Đắc", "Đắc", "Miếu", "Hãm", "Đắc", "Đắc", "Miếu", "Hãm", "Đắc"],
+  "Văn Khúc": ["Đắc", "Miếu", "Hãm", "Đắc", "Đắc", "Miếu", "Hãm", "Đắc", "Đắc", "Miếu", "Hãm", "Đắc"],
+  "Thiên Hình": ["Hãm", "Hãm", "Đắc", "Đắc", "Hãm", "Hãm", "Hãm", "Hãm", "Đắc", "Đắc", "Hãm", "Hãm"],
+  "Thiên Riêu": ["Hãm", "Hãm", "Đắc", "Đắc", "Hãm", "Hãm", "Hãm", "Hãm", "Đắc", "Đắc", "Hãm", "Hãm"],
+  "Thiên Diêu": ["Hãm", "Hãm", "Đắc", "Đắc", "Hãm", "Hãm", "Hãm", "Hãm", "Đắc", "Đắc", "Hãm", "Hãm"],
+  "Thiên Mã": ["Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc", "Hãm", "Hãm", "Đắc"],
+};
+export const brPhu = (name: string, chiIdx: number): string | undefined => BR_PHU_BANG[name]?.[mod(chiIdx)];
+export const hanh = (name: string) => (CHINH[name] || PHU[name])?.h || HANH_PHU_BO_SUNG[name] || "";
 export const HOA_CLS: Record<Hoa, string> = { "Lộc": "loc", "Quyền": "quyen", "Khoa": "khoa", "Kỵ": "ky" };
 
 /* ---------------- Kiểu dữ liệu lá số ---------------- */
@@ -85,6 +132,7 @@ export type LaSo = {
   namCC: string; amDuong: string; cuc: string; napAm: string; life: number; body: number;
   patterns: Pattern[]; age: number; tuTru: string[]; menhChu: string; thanChu: string; menhCuc: string; thuanLy: string;
   tieuHan: Record<number, string>; nguyet: Record<number, number>; curDecade: number;
+  tieuHanNamIdx: number; luuNam: Record<number, string[]>;
   _h: Map<string, Horo>;
 };
 
@@ -107,7 +155,8 @@ export function lap(inp: DauVao): LaSo {
   const palaces: Cung[] = c.palaces.map((p) => {
     const o: Cung = { i: p.index, chi: p.branch, cc: p.stemBranch, name: p.name, life: p.isLife, body: p.isBody, tuan: !!p.tuan, triet: !!p.triet, major: [], good: [], bad: [], misc: [] };
     for (const s of p.stars) {
-      const st: Sao = { name: s.name, br: s.brightness || undefined, hoa: hoaOf(s.transformation) };
+      const br = s.brightness || (s.kind !== "major" ? brPhu(s.name, p.index) : undefined);
+      const st: Sao = { name: s.name, br, hoa: hoaOf(s.transformation) };
       if (s.kind === "major") o.major.push(st);
       else if (s.kind === "growth") o.growth = s.name;
       else if (s.kind === "scholar") o.scholar = s.name;
@@ -160,6 +209,27 @@ export function lap(inp: DauVao): LaSo {
     m.nguyet[h.month.palaceIndex] = mo;
   }
   m.curDecade = decades.findIndex((d) => m.age >= d.fromAge && m.age <= d.toAge);
+  // Lưu niên mặc định của năm đang xem (Tiểu hạn năm xem + bộ sao Lưu theo cung)
+  const hNow = horo(m, `${viewYear}-08-01`);
+  m.tieuHanNamIdx = hNow.minorLimit.palaceIndex;
+  const luuNam: Record<number, string[]> = {};
+  const addLuu = (idx: number, ten: string) => {
+    const k = mod(idx);
+    if (!luuNam[k]) luuNam[k] = [];
+    if (!luuNam[k].includes(ten)) luuNam[k].push(ten);
+  };
+  const yPart = hNow.year as unknown as {
+    stars?: { name: string; palaceIndex: number }[];
+    transformations?: { type: string; star: string; palaceIndex: number }[];
+  };
+  for (const s of yPart.stars || []) addLuu(s.palaceIndex, s.name.replace(/^Lưu\s+/, ""));
+  const yChi = mod(viewYear - 4);
+  addLuu(yChi + 2, "Tang Môn");
+  addLuu(yChi + 8, "Bạch Hổ");
+  addLuu(6 - yChi, "Thiên Khốc");
+  addLuu(6 + yChi, "Thiên Hư");
+  for (const t of yPart.transformations || []) addLuu(t.palaceIndex, t.type);
+  m.luuNam = luuNam;
   return m;
 }
 

@@ -1,7 +1,22 @@
 # Báo cáo triển khai nhánh giao diện `alt-thien-ban` (Mức 3)
 
-> **Cập nhật Vòng 8b (Lấp đầy chiều sâu 4 lớp Màn 1 cho `/bat-tu` và `/tu-vi`, giữ nguyên Section 2 dưới nếp cuộn & đóng gói HTML độc lập):** 07/12/2026 17:44 (`+07:00`) · **Nhánh Git:** `main` · **Kho nguồn:** `d:\AI AGENTS\Antigravity\Huyen hoc cao cap`
-> **Máy chủ cục bộ:** Đã tắt cổng `3100` (`port3100_listen=0`) · **Bản HTML độc lập:** `docs/thiet_ke/phuong_an/alt_thien_ban_standalone.html` (`3.708,2 KB`)
+> **Cập nhật Vòng 9 (Thiết kế lại lá số Tử Vi gọn tỷ lệ `831px` + bố cục 2 cột cạnh thẻ xem nhanh & tăng mật độ chi tiết chuẩn Nam phái):** 07/12/2026 21:09 (`+07:00`) · **Nhánh Git:** `main` · **Kho nguồn:** `d:\AI AGENTS\Antigravity\Huyen hoc cao cap`
+> **Máy chủ cục bộ:** Đã tắt cổng `3100` (`port3100_listen=0`) · **Bản HTML độc lập:** `docs/thiet_ke/phuong_an/alt_thien_ban_standalone.html` (`3.705,3 KB`)
+
+---
+
+# Phần XVI · Vòng 9 — Thiết Kế Lại Lá Số Tử Vi Gọn Tỷ Lệ `831px` & Tăng Mật Độ Chi Tiết Chuẩn Nam Phái (07/12/2026)
+
+1. **Khóa kích thước lá số về `831px` & đặt sân khấu 2 cột cạnh thẻ xem nhanh ([TrangTuVi.tsx](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/web/src/components/tuvi/TrangTuVi.tsx), [alt-tu-vi.css](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/web/src/styles/alt-tu-vi.css)):**
+   - Khóa khung `#fr` về chuẩn `min(831px, 65%)` cạnh thẻ xem nhanh `#tv-xem` dán dọc bên phải (`.tv-stage`, từ `>= 1120px`), hạ kích thước lá số từ `~1436×1436px` xuống `831×893px` ở `1920×1080` và `757×842px` ở `1440×900` để toàn bộ 12 cung nằm gọn trong 1 màn hình máy tính.
+2. **Bổ sung đầy đủ lớp dữ liệu tra cứu trên từng ô cung ([core.ts](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/web/src/lib/tuvi/core.ts), [LaSo.tsx](file:///d:/AI%20AGENTS/Antigravity/Huyen%20hoc%20cao%20cap/web/src/components/tuvi/LaSo.tsx)):**
+   - Dải màu đầu cung `.c-rib` nổi bật **Đại hạn hiện tại** (đỏ son) và **Tiểu hạn năm xem** (vàng kim).
+   - Tô đủ **5 màu Ngũ hành** cho hơn 108 phụ tinh, vòng Bác Sỹ và vòng Thái Tuế; tách vòng Bác Sỹ/Thái Tuế vào đúng cột Cát (trái) / Hung (phải), trả lại chân cung gọn 1 hàng (`Tràng Sinh` · `Tuần/Triệt` · `Tiểu hạn`), xóa triệt để lỗi đè chữ `Bạch Hổ` lên `Tiểu hạn`.
+   - Hiển thị độ sáng Nam phái `(M) (V) (Đ) (B) (H)` cho Lục Sát (`Kình Dương, Đà La, Hỏa Tinh, Linh Tinh, Địa Không, Địa Kiếp`), `Văn Xương`, `Văn Khúc`, `Thiên Hình`, `Thiên Riêu`, `Thiên Mã`.
+   - Hiển thị mặc định **Nguyệt hạn (`Th. 1–12`)** và **sao Lưu Niên năm xem** trên dải gạch đứt mảnh `.tvls-luu`.
+   - Gọt Thiên Bàn `2×2` thành bảng 2 cột `.cn-kv-2` rõ nhãn `Mệnh chủ ... · Thân cư ...`, và đưa thanh chú giải 5 hành + độ sáng `.tv-chart-leg` vào ngay chân `.frame` (chặn rớt dòng cho `.maj` và `.tv-chart-leg` để bản ảnh PNG `1662px` sắc nét tuyệt đối).
+3. **Nghiệm thu & đóng gói (`alt_thien_ban_standalone.html` — `3.705,3 KB`):**
+   - Đạt sạch `tsc`, `eslint` (`0` lỗi), `next build` (`26/26`), `kiem_la_so_tu_vi.mjs` (`7` lá số nặng × `5` khổ × `2` theme: `0` tràn ô, `0` cắt chữ, `0` chạm Tuần/Triệt), `kiem_tuong_tac_tu_vi.mjs` (`46/46`), `kiem_tuong_phan.mjs dong` (`87/87` × 2 + `60/60`), `kiem_tro_nang.mjs` (`0` lỗi), `kiem_in.mjs` (`29`/`26`/`17` trang), rà soát ảnh web + ảnh PNG `1662px` qua subagent xác nhận **ĐẠT**, và tắt sạch máy chủ tạm cổng `3100`.
 
 ---
 

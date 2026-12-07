@@ -231,7 +231,10 @@ for (const h of saoHandles) {
     return { key: `${ten}|${cung}|${br}|${hoa}`, shortKey: ten };
   });
   if (!meta.shortKey || tvStars[meta.key]) continue;
-  await h.click({ force: true });
+  await h.evaluate((el) => {
+    el.scrollIntoView({ block: "center", behavior: "instant" });
+    el.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }));
+  });
   await p.waitForTimeout(35);
   const popHtml = await p.evaluate(() => document.getElementById("tv-sao-pop")?.innerHTML || "");
   if (popHtml) {

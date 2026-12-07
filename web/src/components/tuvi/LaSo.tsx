@@ -6,9 +6,17 @@
    - Ô giữa 2×2 Thiên Bàn có vòng Địa Chi SVG chìm xoay chậm và chữ nằm TRÊN lớp tia svg.lines.
    - Mobile <= 767px: giữ nguyên HTML 4×4 thu phóng đều theo cqw (KHÔNG thay bằng ảnh PNG). */
 import { Fragment, useEffect, useLayoutEffect, useRef } from "react";
-import { BR, GRID, HOA_CLS, TANG, TANG_NGAN, hanh, mod, type Cung, type Hoa, type HoaVan, type LaSo as TLaSo, type Sao, type Van } from "@/lib/tuvi/core";
+import { BR, GRID, HOA_CLS, SAO_VONG_CAT, TANG, TANG_NGAN, hanh, mod, type Cung, type Hoa, type HoaVan, type LaSo as TLaSo, type Sao, type Van } from "@/lib/tuvi/core";
 import { chiHan, danhDauO, veDuong, veLai } from "@/lib/tuvi/hinh";
 import { coNghiaSao, type ThongTinSaoMo } from "./PopoverSao";
+
+const HANH_LEG = [
+  { h: "moc", ten: "Mộc" },
+  { h: "hoa", ten: "Hỏa" },
+  { h: "tho", ten: "Thổ" },
+  { h: "kim", ten: "Kim" },
+  { h: "thuy", ten: "Thủy" },
+] as const;
 
 const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:767px)").matches;
 
@@ -40,6 +48,7 @@ function Badges({ s, vh }: { s: Sao; vh: HoaVan[] }) {
 }
 
 function SaoO({ s, cls, vh }: { s: Sao; cls: string; vh: HoaVan[] }) {
+  const bCode = s.br ? BR[s.br] || "" : "";
   return (
     <span
       className={`s ${cls}`}
@@ -49,7 +58,7 @@ function SaoO({ s, cls, vh }: { s: Sao; cls: string; vh: HoaVan[] }) {
       data-hoa={s.hoa || undefined}
       data-co-nghia={coNghiaSao(s.name) ? "1" : undefined}
     >
-      {s.name}{s.br ? <i title={s.br}>{BR[s.br] || ""}</i> : null}<Badges s={s} vh={vh} />
+      {s.name}{bCode ? <i title={s.br}>({bCode})</i> : null}<Badges s={s} vh={vh} />
     </span>
   );
 }
@@ -75,15 +84,43 @@ export function Cell({
 }) {
   const vh = (van?.hoa || []).filter((h) => h.i === p.i);
   const tags = van && van.tang !== "goc" ? (["dai", "nien", "nguyet"] as const).filter((k) => van.ten[k]) : [];
-  const luu = van?.luu ? van.luu.filter((s) => s.i === p.i) : [];
+  const luuVan = van?.luu && van.tang !== "goc" ? van.luu.filter((s) => s.i === p.i).map((s) => s.name.replace(/^Lưu\s+/, "")) : [];
+  const luuList = van && (van.tang === "nien" || van.tang === "nguyet") ? luuVan : (m.luuNam[p.i] || []);
   const vn = van && van.ten && van.tang !== "goc" ? Object.entries(van.ten) : [];
   const nhan = `Cung ${p.name}, ${p.cc}${p.major.length ? ", " + p.major.map((s) => s.name).join(", ") : ", vô chính diệu"}`;
-  const hasStars = p.good.length + p.bad.length + p.misc.length > 0;
+
+  // Gộp vòng Bác Sỹ & Thái Tuế vào đúng cột Cát (trái) / Hung (phải) để chân cung gọn 1 hàng
+  const vongCat: Sao[] = [];
+  const vongSat: Sao[] = [];
+  for (const ten of [p.scholar, p.yearRing]) {
+    if (!ten) continue;
+    if (SAO_VONG_CAT.has(ten)) vongCat.push({ name: ten });
+    else vongSat.push({ name: ten });
+  }
+  const dsCat = [...p.good, ...vongCat];
+  const dsSat = [...p.bad, ...vongSat];
+  const hasStars = dsCat.length + dsSat.length + p.misc.length > 0;
   const active = sel === p.i;
+
+  const curDh = m.curDecade >= 0 ? m.decades[m.curDecade] : undefined;
+  const isDaiNow = curDh?.palaceIndex === p.i;
+  const isTieuNow = m.tieuHanNamIdx === p.i;
+  const ribText = isDaiNow && isTieuNow
+    ? `Đại hạn ${curDh!.fromAge}–${curDh!.toAge} · Tiểu hạn ${m.viewYear}`
+    : isDaiNow
+      ? `Đại hạn ${curDh!.fromAge}–${curDh!.toAge} tuổi`
+      : isTieuNow
+        ? `Tiểu hạn năm ${m.viewYear}`
+        : "";
+  const thangAm = m.nguyet[p.i];
 
   const content = (
     <>
       <span className="cell-chi-bg han" lang="zh" aria-hidden="true">{chiHan(p.chi)}</span>
+
+      {ribText ? (
+        <span className={`c-rib ${isDaiNow ? "is-dai" : "is-tieu"}`}>{ribText}</span>
+      ) : null}
 
       <span className="c-head">
         <span className="mcc">{p.cc}</span>
@@ -117,7 +154,7 @@ export function Cell({
                 data-hoa={s.hoa || undefined}
                 data-co-nghia={coNghiaSao(s.name) ? "1" : undefined}
               >{s.name}</span>
-              {s.br ? <span className="br" data-br={s.br} title={s.br}>{BR[s.br] || s.br}</span> : null}
+              {s.br ? <span className="br" data-br={s.br} title={s.br}>({BR[s.br] || s.br})</span> : null}
               <Badges s={s} vh={vh} />
             </span>
           ))
@@ -131,32 +168,20 @@ export function Cell({
 
       {hasStars ? (
         <span className="o-sao">
-          {p.good.map((s) => <SaoO key={"c" + s.name} s={s} cls="cat" vh={vh} />)}
-          {p.bad.map((s) => <SaoO key={"s" + s.name} s={s} cls="sat" vh={vh} />)}
+          {dsCat.map((s) => <SaoO key={"c" + s.name} s={s} cls="cat" vh={vh} />)}
+          {dsSat.map((s) => <SaoO key={"s" + s.name} s={s} cls="sat" vh={vh} />)}
           {p.misc.map((s) => <SaoO key={"t" + s.name} s={s} cls="tap" vh={vh} />)}
         </span>
       ) : null}
 
-      {luu.length ? (
-        <span className="tvls-luu">
-          {luu.map((s) => (
-            <span
-              key={"l" + s.name}
-              className="s luu"
-              data-sao={s.name}
-              data-co-nghia={coNghiaSao(s.name) ? "1" : undefined}
-            >
-              {s.name}
-            </span>
-          ))}
-        </span>
-      ) : null}
+      <span className="tvls-luu">
+        {thangAm ? <b className="tvls-th">Th. {thangAm}</b> : null}
+        {luuList.length ? <span className="tvls-luu-txt">Lưu: {luuList.join(", ")}</span> : null}
+      </span>
 
       <span className="pf">
         <span className="rings">
-          <span>{p.scholar || ""}</span>
           <span>{p.growth || ""}</span>
-          <span>{p.yearRing || ""}</span>
         </span>
         <span className="meta">
           {vn.length ? (
@@ -175,9 +200,10 @@ export function Cell({
     </>
   );
 
+  const cellCls = `cell${p.life ? " is-life" : ""}${p.body ? " is-body" : ""}${ribText ? " has-rib" : ""}`;
   if (la) {
     return (
-      <div className={`cell${p.life ? " is-life" : ""}${p.body ? " is-body" : ""}`} data-i={p.i}>
+      <div className={cellCls} data-i={p.i}>
         {content}
       </div>
     );
@@ -186,7 +212,7 @@ export function Cell({
   return (
     <button
       type="button"
-      className={`cell${p.life ? " is-life" : ""}${p.body ? " is-body" : ""}`}
+      className={cellCls}
       data-i={p.i}
       aria-pressed={active}
       aria-label={nhan}
@@ -267,30 +293,18 @@ export function Center({ m, onReset }: { m: TLaSo; onReset?: () => void }) {
 
       <div className="tvls-giua-in">
         <div className="cb"><span>TỬ VI ĐẨU SỐ · VẤN THIÊN CÁC</span></div>
-        <div className="cs">{m.ten && m.ten !== "Lá số mẫu" ? m.ten : `Năm ${m.namCC} · ${m.amDuong}`}</div>
-        <div className="cs-sub">
-          {m.cuc}{m.napAm ? ` · ${m.napAm}` : ""}{m.menhCuc ? ` · ${m.menhCuc}` : ""} · {m.thuanLy}
-        </div>
+        <div className="cs">{m.ten && m.ten !== "Lá số mẫu" ? m.ten : `Lá số tuổi ${m.namCC}`}</div>
 
-        <div className="cn-tt">
-          <span>Tứ trụ</span>
-          <table className="tutru">
-            <thead><tr><th>Năm</th><th>Tháng</th><th>Ngày</th><th>Giờ</th></tr></thead>
-            <tbody>
-              <tr>
-                {m.tuTru.map((t, k) => (
-                  <td key={k}>{t.split(" ").map((x, j) => <span key={j}>{x}</span>)}</td>
-                ))}
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <dl className="cn-kv">
-          <dt>Dương lịch</dt><dd>{`${d}/${mo}/${y} ${m.inp.gio || ""}`}</dd>
-          <dt>Âm lịch</dt><dd>{`${m.lunar.day}/${m.lunar.month} ${m.namCC}, ${m.gioChi}`}</dd>
-          <dt>Mệnh chủ</dt><dd>{m.menhChu} ({m.palaces[m.life].chi})</dd>
-          <dt>Thân chủ</dt><dd>{m.thanChu} ({m.palaces[m.body].chi})</dd>
+        <dl className="cn-kv-2">
+          <dt>Dương lịch</dt><dd>{`${d}/${mo}/${y}`}</dd>
+          <dt>Âm lịch</dt><dd>{`${String(m.lunar.day).padStart(2, "0")}/${String(m.lunar.month).padStart(2, "0")} năm ${m.namCC}`}</dd>
+          <dt>Giờ sinh</dt><dd>{`${m.gioChi} (${m.gioKhoang})`}</dd>
+          <dt>Can chi</dt><dd>{`Tháng ${m.tuTru[1]}, ngày ${m.tuTru[2]}, giờ ${m.tuTru[3]}`}</dd>
+          <dt>Âm dương</dt><dd>{`${m.amDuong} · ${m.thuanLy}`}</dd>
+          <dt>Bản mệnh</dt><dd>{m.napAm || "—"}</dd>
+          <dt>Cục</dt><dd>{`${m.cuc}${m.menhCuc ? ` · ${m.menhCuc}` : ""}`}</dd>
+          <dt>Mệnh / Thân</dt><dd>{`Mệnh chủ ${m.menhChu} · Thân cư ${m.palaces[m.body].name}`}</dd>
+          <dt>Năm xem</dt><dd>{`${m.viewYear} (${m.age} tuổi âm)`}</dd>
         </dl>
 
         <span className="pill">Đại hạn hiện tại <b>{cur.fromAge}–{cur.toAge} tuổi</b> · {cur.palace}</span>
@@ -360,6 +374,17 @@ export default function LaSo({ m, van, sel, an = "", saoDangMo, onSelect, onChon
             {m.palaces.map((p) => <Cell key={p.i} m={m} p={p} van={van} sel={sel} saoDangMo={saoDangMo} onSelect={onSelect} onChonSao={onChonSao} />)}
             <Center m={m} onReset={() => onSelect?.(null)} />
           </div>
+        </div>
+        <div className="tv-chart-leg" aria-label="Chú giải 5 màu Ngũ hành và độ sáng sao">
+          <div className="tv-hanh-cg">
+            <span className="tv-hanh-lbl">Màu sao theo hành:</span>
+            {HANH_LEG.map((h) => (
+              <span key={h.h} className="tv-hanh-muc" data-h={h.h}>
+                <i aria-hidden="true" />{h.ten}
+              </span>
+            ))}
+          </div>
+          <span className="tv-br-cg">(M) miếu · (V) vượng · (Đ) đắc · (B) bình hòa · (H) hãm</span>
         </div>
       </div>
     </div>
