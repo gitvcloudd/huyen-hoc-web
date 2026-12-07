@@ -228,6 +228,9 @@ export function lap(inp: DauVao): LaSo {
   addLuu(yChi + 8, "Bạch Hổ");
   addLuu(6 - yChi, "Thiên Khốc");
   addLuu(6 + yChi, "Thiên Hư");
+  addLuu(3 - yChi, "Hồng Loan");
+  addLuu([9, 6, 3, 0][yChi % 4], "Đào Hoa");
+  addLuu([5, 2, 11, 8][yChi % 4], "Kiếp Sát");
   for (const t of yPart.transformations || []) addLuu(t.palaceIndex, t.type);
   m.luuNam = luuNam;
   return m;
