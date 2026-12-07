@@ -292,8 +292,10 @@ export function Center({ m, onReset }: { m: TLaSo; onReset?: () => void }) {
       </svg>
 
       <div className="tvls-giua-in">
-        <div className="cb"><span>TỬ VI ĐẨU SỐ · VẤN THIÊN CÁC</span></div>
-        <div className="cs">{m.ten && m.ten !== "Lá số mẫu" ? m.ten : `Lá số tuổi ${m.namCC}`}</div>
+        <div className="cb"><span>Vấn Thiên Các</span></div>
+        <div className="cb-sub">LÁ SỐ TỬ VI</div>
+        <div className="cs">{m.namCC}</div>
+        {m.ten && m.ten !== "Lá số mẫu" ? <div className="cs-ten">{m.ten}</div> : null}
 
         <dl className="cn-kv-2">
           <dt>Dương lịch</dt><dd>{`${d}/${mo}/${y}`}</dd>
