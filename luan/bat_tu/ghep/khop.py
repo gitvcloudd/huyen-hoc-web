@@ -2,6 +2,9 @@
 """Tầng khớp (1 & 2) cho Bát Tự nền: nạp 7 kho YAML và khớp toàn bộ đặc trưng lá số."""
 from __future__ import annotations
 
+from ngon_ngu import (GIONG_DO_MANH, GIONG_THAP_THAN, GIONG_CACH, SAN_PHAM_THAP_THAN,
+                      KHONG_PHAI_DU_PHONG, NET_HANH_DU_PHONG, CACH_LAM_THAP_THAN, MOI_TRUONG_THEO_NHOM)
+import re
 import importlib.util
 from pathlib import Path
 from typing import Any
@@ -102,7 +105,7 @@ TEN_HANH_THOI_QUEN = {
     "Hỏa": "Giữ nhịp thở đều, tránh thức khuya kéo dài và hạn chế chất kích thích",
     "Thổ": "Ăn đúng bữa, nhai chậm, ưu tiên đồ ấm dễ tiêu và giữ bụng ấm",
     "Kim": "Tập hít thở sâu ngoài trời thoáng khí và giữ ấm cổ họng khi trở gió",
-    "Thủy": "Uống đủ nước ấm trong ngày, giữ ấm lưng chân và tránh dồn sức về đêm",
+    "Thủy": "Giữ giờ ngủ đều, giữ ấm lưng chân và nghỉ đủ sau những ngày phải gắng sức",
 }
 
 
@@ -319,7 +322,7 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         float(luc.get("Thủy", 0)) >= 0.24 and float(luc.get("Hỏa", 0)) >= 0.24
     ):
         them("BT.SK.CHIEN", cc_tu_tru, "Hai hành đối lập cùng có lực mạnh trong cục (SK-02)", diem=18.0)
-    if float(luc.get("Thổ", 0)) >= 0.34 or float(luc.get("Thổ", 0)) <= 0.07:
+    if float(luc.get("Thổ", 0)) >= 0.34:
         them("BT.SK.THO_LECH", cc_tu_tru, f"Tỷ trọng Thổ chênh lệch ({round(float(luc.get('Thổ', 0)) * 100)}%, SK-06)", diem=17.0)
 
     # 3. Thập thần lộ can (Năm, Tháng, Giờ)
@@ -441,6 +444,9 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
             elif is_can_qh and "xung" in dl_low:
                 them(f"BT.QH.CAN.XUNG.{cap}", cc_qh, detail, diem=18.5)
                 co_xung_phan_ngam_hinh = True
+            elif "phản ngâm" in dl_low:
+                them("BT.QH.PHAN_NGAM", cc_qh, detail, diem=20.0)
+                co_xung_phan_ngam_hinh = True
             elif "lục xung" in dl_low or ("xung" in dl_low and "thiên can" not in dl_low):
                 them(f"BT.QH.CHI.XUNG.{cap}", cc_qh, detail, diem=19.0)
                 co_xung_phan_ngam_hinh = True
@@ -449,11 +455,8 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
                 co_xung_phan_ngam_hinh = True
             elif "tam hình" in dl_low or "tương hình" in dl_low or "lục hại" in dl_low or "tương hại" in dl_low or "phá" in dl_low:
                 them(f"BT.QH.CHI.HHP.{cap}", cc_qh, detail, diem=16.0)
-                if "tam hình" in dl_low:
+                if "tý" in dl_low and "mão" in dl_low and "hình" in dl_low:
                     them("BT.QH.TAM_HINH", cc_qh, detail, diem=17.5)
-                co_xung_phan_ngam_hinh = True
-            elif "phản ngâm" in dl_low:
-                them("BT.QH.PHAN_NGAM", cc_qh, detail, diem=20.0)
                 co_xung_phan_ngam_hinh = True
             elif "phục ngâm" in dl_low:
                 them("BT.QH.PHUC_NGAM", cc_qh, detail, diem=17.0)
@@ -464,6 +467,9 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         th_str = str(to_hop)
         if "tam hợp" in th_str.lower() or "tam hội" in th_str.lower():
             them("BT.QH.TAM_HOP", f"{th_str}; {cc_co_ban}", th_str, diem=18.0)
+        if "tam hình" in th_str.lower():
+            them("BT.QH.TAM_HINH", f"{th_str}; {cc_co_ban}", th_str, diem=17.5)
+            co_xung_phan_ngam_hinh = True
 
     if not co_xung_phan_ngam_hinh:
         them("BT.QH.AN_TINH", cc_tu_tru, "Bốn trụ không có xung mạnh hay tam hình", diem=13.0)
@@ -555,12 +561,14 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         them("BT.TS.DM.AN_TINH", cc_tu_tru, "Không thấy Dịch Mã nổi rõ ở bốn trụ", diem=15.0)
 
     chi_thang = nl["chi"]
-    if chi_thang in ("Tỵ", "Ngọ", "Mùi") or float(luc.get("Hỏa", 0)) >= 0.28:
-        them("BT.TS.MT.NONG", f"{chi_thang} tháng", "Khí hậu mùa sinh hoặc cục thiên ấm nóng (MT-03)", diem=17.0)
-    elif chi_thang in ("Hợi", "Tý", "Sửu") or float(luc.get("Thủy", 0)) >= 0.28:
-        them("BT.TS.MT.LANH", f"{chi_thang} tháng", "Khí hậu mùa sinh hoặc cục thiên mát lạnh (MT-03)", diem=17.0)
+    hoa, thuy = float(luc.get("Hỏa", 0)), float(luc.get("Thủy", 0))
+    if chi_thang in ("Tỵ", "Ngọ", "Mùi"):
+        mt, ly_mt = ("CAN", "Mùa hạ có Thủy điều hòa") if thuy >= 0.28 else ("NONG", "Mùa hạ thiên ấm nóng")
+    elif chi_thang in ("Hợi", "Tý", "Sửu"):
+        mt, ly_mt = ("CAN", "Mùa đông có Hỏa sưởi ấm") if hoa >= 0.28 else ("LANH", "Mùa đông thiên mát lạnh")
     else:
-        them("BT.TS.MT.CAN", f"{chi_thang} tháng", "Khí hậu sinh ôn hòa hoặc trung bình (MT-02)", diem=15.5)
+        mt, ly_mt = ("NONG", "Cục thế thiên ấm nóng do Hỏa nhiều, Thủy ít") if hoa >= 0.34 and thuy < 0.15 else ("LANH", "Cục thế thiên mát lạnh do Thủy nhiều, Hỏa ít") if thuy >= 0.34 and hoa < 0.15 else ("CAN", "Mùa sinh và cục thế tương đối ôn hòa")
+    them(f"BT.TS.MT.{mt}", cc_tu_tru, ly_mt, diem=15.5 if mt == "CAN" else 17.0)
 
     kv = dac_trung.get("khong_vong") or {}
     kv_ngay = (kv.get("theo_ngay") or [None, None, []])[2] or []
@@ -600,7 +608,7 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         co_che.append({
             "ma": "C1",
             "kyThuat": f"{cc_co_ban} · Định hướng cách cục sơ bộ: {cach_uv['cach']} ({cach_uv.get('cach_lay', 'chờ xét')})",
-            "doiThuong": f"Trục khí tháng {nl['chi']} định hướng cách tạo giá trị chủ đạo trong công việc",
+            "doiThuong": "Nền khí tháng sinh gợi ra cách làm việc và hướng tạo giá trị phù hợp nhất với bạn",
             "chuongChu": 3,
             "bieuHien": "Học đúng hướng sở trường, tránh ôm đồm việc trái tính",
         })
@@ -608,7 +616,7 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         "ma": "C2",
         "kyThuat": f"{cc_tu_tru} · Ngũ hành trội {hanh_troi} ({round(float(luc.get(hanh_troi, 0)) * 100)}%)"
         + (f", ít {', '.join(yeu_khuyet)}" if yeu_khuyet else ""),
-        "doiThuong": "Nhịp tiêu hao sức lực và vùng cơ quan nhạy cảm chịu ảnh hưởng trực tiếp từ độ lệch ngũ hành",
+        "doiThuong": "Sự phân bố năm hành gợi những lưu ý về nếp ăn ngủ và cách giữ sức bền hằng ngày",
         "chuongChu": 7,
         "bieuHien": "Điều chỉnh nhịp nghỉ ngơi và thói quen ăn uống để giữ sức bền",
     })
@@ -617,7 +625,7 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         co_che.append({
             "ma": "C3",
             "kyThuat": f"Tương tác {cap_lbl}: {cc_qh}",
-            "doiThuong": "Sự tương tác giữa hai trụ làm tính cách và hoàn cảnh thay đổi rõ nét theo từng giai đoạn",
+            "doiThuong": "Các mối liên hệ trong lá số gợi những bước chuyển về hoàn cảnh sống và quan hệ gần gũi",
             "chuongChu": 5 if "Ngày" in cap_lbl else 2,
             "bieuHien": "Cần thỏa thuận rõ ràng và giữ khoảng đệm bình tĩnh khi xảy ra bất đồng",
         })
@@ -629,62 +637,61 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         co_che.append({
             "ma": "C4",
             "kyThuat": f"{dm_chips} · Dịch Mã tại trụ {', '.join(dm_tb)}",
-            "doiThuong": "Công việc hoặc chỗ ở gắn liền với di chuyển, công tác xa hoặc thay đổi môi trường",
+            "doiThuong": "Công việc hoặc chỗ ở thường gắn với việc đi lại, công tác xa hoặc thay đổi môi trường",
             "chuongChu": 8,
             "bieuHien": "Chủ động chuẩn bị sức khỏe và lịch trình cho những đợt thay đổi nơi làm việc",
         })
 
     # Chân dung từ thẻ tính cách đã khớp (gán chuỗi chip A5 trong truong 'tu', mỗi thẻ một câu đối chứng riêng)
-    khong_phai_mau = [
-        "Làm việc tùy hứng, thiếu chuẩn mực riêng khi đứng trước sức ép",
-        "Thụ động chờ thời hoặc khép kín hoàn toàn khỏi tập thể",
-        "Dễ buông xuôi cam kết khi hoàn cảnh chung thay đổi bất ngờ",
-    ]
     chan_dung: list[dict[str, Any]] = []
     for uv in ung_vien:
         if uv["id"].startswith("BT.TT.THE.") and len(chan_dung) < 3:
             item = uv["item"]
-            cd_str = str(item.get("ly") or item["loi"][0]).strip()
+            cd_str = str(item.get("net_rieng") or item["loi"][0].split(". ")[0]).strip()
             idx_cd = len(chan_dung)
             chan_dung.append({
                 "ma": f"CD{idx_cd + 1}",
                 "net": cd_str,
-                "khongPhai": khong_phai_mau[idx_cd % len(khong_phai_mau)],
+                "khongPhai": str(item.get("khong_phai") or KHONG_PHAI_DU_PHONG.get(nc["hanh"], "không có chính kiến riêng")),
                 "tu": uv["can_cu"],
             })
     if not chan_dung:
+        cau_loi = re.split(r"(?<=[.!?])\s+", str(dl.kho[core_id]["loi"][0]).strip())
+        net_du_phong = cau_loi[1] if len(cau_loi) > 1 else f"{cau_loi[0]} {NET_HANH_DU_PHONG[nc['hanh']]}"
         chan_dung.append({
             "ma": "CD1",
-            "net": f"Nhật chủ {nc['can']} sinh tháng {nl['chi']} tạo nét tính cách riêng biệt qua nhịp sinh hoạt hằng ngày",
-            "khongPhai": "Áp đặt một khuôn mẫu cố định cho mọi chặng đời",
+            "net": net_du_phong,
+            "khongPhai": KHONG_PHAI_DU_PHONG.get(nc["hanh"], "không có chính kiến riêng"),
             "tu": cc_co_ban,
         })
 
     # Tóm tắt 2 đoạn đầy đặn cho mở bài Tổng quan (mỗi câu <= 25 chữ qua cổng lint_chu, không lộ thuật ngữ máy)
-    cach_txt = cach_uv.get("cach") or "đặc trưng hỗn hợp"
-    phan_yeu = (
-        f"còn {', '.join(yeu_khuyet)} khá mỏng nên cần chú ý bồi đắp thêm qua sinh hoạt hằng ngày"
-        if yeu_khuyet
-        else "các hành còn lại phân bố tương đối hài hòa"
-    )
-    phan_qh = (
-        f"Tương tác giữa cặp trụ {qh_noi_bat[0][0]} làm nhịp sống và các mối quan hệ chuyển biến rõ theo từng chặng tuổi."
-        if qh_noi_bat
-        else "Bốn trụ ít va đập mạnh nên các bước chuyển hoàn cảnh thường diễn ra tuần tự, vừa sức."
-    )
+    cach_txt = cach_uv.get("cach") or ""
+    do_manh = GIONG_DO_MANH.get(str(nh.get("nac_than", 2)), GIONG_DO_MANH["2"])
+    giong_viec = GIONG_THAP_THAN.get(tt_lo.get("thang")) or GIONG_CACH.get(cach_txt) or "Bạn cần thử sức thực tế để nhận ra cách làm phù hợp với mình."
+    phan_yeu = f"Hành {hanh_troi} nổi trội; {', '.join(yeu_khuyet)} có mặt ít hơn trong bốn trụ." if yeu_khuyet else f"Hành {hanh_troi} nổi trội, các hành còn lại không quá chênh lệch."
+    from ngon_ngu import GIONG_QUAN_HE
+    qh_dau = qh_noi_bat[0][1].lower() if qh_noi_bat else ""
+    nhom_qh_tom_tat = "it" if not qh_dau else "xung" if "xung" in qh_dau else "khac" if any(s in qh_dau for s in ("hình", "hại", "phá")) else "hop"
+    phan_qh = GIONG_QUAN_HE[nhom_qh_tom_tat]
     so_y = [
-        f"Nhật chủ {nc['can']} ({nc['hanh']} {nc['am_duong']}) sinh vào tháng {nl['chi']} ({nl['mua']}), sức mạnh bản mệnh ở mức {nh.get('nhan_than_may', 'trung bình')}. Trên bốn trụ, hành {hanh_troi} chiếm tỷ trọng nổi trội nhất; {phan_yeu}. Sự phân bố này tạo nên nét riêng trong cách bạn dùng sức lực, làm việc và nghỉ ngơi hằng ngày.",
-        f"Trong công việc, lá số nghiêng về hướng {cach_txt} kết hợp cùng điểm nhấn {tt_lo.get('thang') or 'hòa khí'} ở trụ Tháng. {phan_qh} Khi đi đúng sở trường chuyên môn và biết giữ chừng mực lúc giao vận, bạn dễ đứng vững lâu dài.",
+        f"Nhật chủ {nc['can']}, sinh tháng {nl['chi']} ({nl['mua']}). {do_manh} {phan_yeu}",
+        f"{giong_viec} {phan_qh}",
     ]
 
     # d3 & h7 đúng khóa KhungLuan.tsx
-    yeu_chinh = yeu_khuyet[0] if yeu_khuyet else hanh_troi
+    yeu_chinh = hanh_troi
+    nhom_thang = NHOM_SAO_CHUC_MANG.get(tt_lo.get("thang"))
+    nhom_ban_khi = NHOM_SAO_CHUC_MANG.get((tu_tru[1].get("tang_can") or [{}])[0].get("thap_than"))
+    nhom_nghe = nhom_thang or nhom_ban_khi or "ty_kiep"
+    if nhom_nghe in ("quan_sat", "an") and not (lo["quan_sat"] or lo["an"] or nhom_ban_khi in ("quan_sat", "an")):
+        nhom_nghe = "ty_kiep"
     d3 = {
-        "môi trường hợp": "Cơ quan quy củ, chuẩn mực rõ ràng" if tong["quan_sat"] and tong["an"] else "Môi trường tự chủ, đo lường bằng kết quả thực tế",
-        "sản phẩm": str(tt_lo.get("thang") or cach_txt),
-        "cách làm": "Phát triển tay nghề chuyên sâu và giữ uy tín từng khâu bàn giao",
-        "môi trường khó": "Nơi thiếu phân công ranh giới hoặc thay đổi tiêu chí đánh giá liên tục",
-        "trục": f"Tháng {nl['chi']} ({tt_lo.get('thang') or cach_txt})",
+        "môi trường hợp": MOI_TRUONG_THEO_NHOM[nhom_nghe],
+        "sản phẩm": SAN_PHAM_THAP_THAN.get(tt_lo.get("thang"), "Thành quả từ việc học hỏi và thực hành đều đặn"),
+        "cách làm": CACH_LAM_THAP_THAN.get(tt_lo.get("thang"), "Làm vừa sức, hỏi rõ điều chưa hiểu và giữ chữ tín"),
+        "môi trường khó": "Nơi gò ép cách làm, ít lắng nghe và không ghi nhận công sức" if nhom_nghe in ("ty_kiep", "thuc_thuong") else "Nơi phân công không rõ trách nhiệm hoặc thường xuyên thay đổi yêu cầu đánh giá",
+        "trục": f"Trụ tháng {tu_tru[1]['can']} {nl['chi']} · can tháng {tt_lo.get('thang') or 'chưa rõ'}, nguyệt lệnh {nl['ban_khi']}",
     }
     h7 = {
         "hướng chính": TEN_HANH_THOI_QUEN.get(yeu_chinh, "Giữ giờ ăn ngủ ổn định"),

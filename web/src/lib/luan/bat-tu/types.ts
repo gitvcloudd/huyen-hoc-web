@@ -13,11 +13,19 @@ export type MucYBatTu = {
   ma_the?: string;
   nguon_can_cu: string[];
   ly?: string;
+  net_rieng?: string;
+  khong_phai?: string;
   viec_nen_lam?: string;
   soat: { trung_thanh?: string; tu_nhien?: number; nguoi_soat?: string; ngay?: string };
 };
 
 export type HangSoBatTu = {
+  NHAN_THAN_NGAN: Record<string, string>;
+  NET_HANH_DU_PHONG: Record<string, string>;
+  CACH_LAM_THAP_THAN: Record<string, string>;
+  MOI_TRUONG_THEO_NHOM: Record<string, string>;
+  NHAC_QUAN_HE_DAI_VAN_TRE: Record<"xung" | "hop" | "khac", string[]>;
+  GIONG_QUAN_HE: Record<string, string>;
   KHUYEN_CAO_7: string;
   TEN_CHUONG_BT: Record<string, string>;
   KHONG_DU_MAC_DINH: Record<string, string[]>;
@@ -26,6 +34,12 @@ export type HangSoBatTu = {
   TEN_HANH_THOI_QUEN: Record<string, string>;
   CONG_NOI_DOI_LAP: string[];
   NHAC_QUAN_HE_NAM: Record<"xung" | "hop" | "khac", string[]>;
+  NHAC_QUAN_HE_DAI_VAN: Record<"xung" | "hop" | "khac", string[]>;
+  GIONG_DO_MANH: Record<string, string>;
+  GIONG_THAP_THAN: Record<string, string>;
+  GIONG_CACH: Record<string, string>;
+  SAN_PHAM_THAP_THAN: Record<string, string>;
+  KHONG_PHAI_DU_PHONG: Record<string, string>;
 };
 
 export type GoiBatTu = {

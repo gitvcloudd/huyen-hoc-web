@@ -69,7 +69,7 @@ function useFormSinh(
       if (hoSoDien.gio) {
         const [hh, mn] = hoSoDien.gio.split(":").map(Number);
         setH(String(hh));
-        setMi(String(mn - (mn % 5)));
+        setMi(String(mn));
         setKbg(false);
       } else if (hoSoDien.chi != null) {
         setH("");
@@ -174,14 +174,9 @@ function useFormSinh(
     if (hoiMien && !mien) { baoLoi("mien", C.loi.mien); return null; }
     if (nuocNgoai && !vung) { baoLoi("vung", C.loi.muiGio); return null; }
     setLoi(null);
-    const ma =
-      maSua &&
-      hoSoDien &&
-      hoSoDien.d === `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}` &&
-      hoSoDien.lich === lich &&
-      hoSoDien.gt === gt
-        ? maSua
-        : maSua || taoMa();
+    const ngayMoi = `${y}-${String(m).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+    const khopNguoiCu = Boolean(maSua && hoSoDien) && hoSoDien!.d === ngayMoi && hoSoDien!.lich === lich && hoSoDien!.gt === gt;
+    const ma = ((dangSua && maSua) || khopNguoiCu) ? maSua! : taoMa();
     return {
       ma,
       lich,
@@ -201,7 +196,9 @@ function useFormSinh(
 
   const datTrang = () => {
     setMaSua(null);
-    setDaDien("");
+    setDaDien(khoaDien);
+    setLich("duong");
+    setMoPhu(false);
     setTen("");
     setNoi("");
     setGt("");
@@ -328,7 +325,7 @@ export function PhieuNhapTuVi({
     <form id="nhap-lieu" className="alt-fc tv-phieu" onSubmit={gui} noValidate ref={formRef}>
       <div className="tv-phieu-row" role="group" aria-labelledby="tv-b1">
         <div className="tv-phieu-side" id="tv-b1">
-          <span className="tv-seal-num han" lang="zh" aria-hidden="true">壹</span>
+          <span className="tv-seal-num" aria-hidden="true">01</span>
           <div>
             <b>{C.buoc1}</b>
             <small>Tên gợi nhớ, giới tính và năm xem hạn</small>
@@ -358,7 +355,7 @@ export function PhieuNhapTuVi({
 
       <div className="tv-phieu-row" role="group" aria-labelledby="tv-b2">
         <div className="tv-phieu-side" id="tv-b2">
-          <span className="tv-seal-num han" lang="zh" aria-hidden="true">貳</span>
+          <span className="tv-seal-num" aria-hidden="true">02</span>
           <div>
             <b>Ngày sinh</b>
             <small>Tự đổi âm dương theo lịch Việt Nam</small>
@@ -396,7 +393,7 @@ export function PhieuNhapTuVi({
 
       <div className="tv-phieu-row" role="group" aria-labelledby="tv-b3">
         <div className="tv-phieu-side" id="tv-b3">
-          <span className="tv-seal-num han" lang="zh" aria-hidden="true">參</span>
+          <span className="tv-seal-num" aria-hidden="true">03</span>
           <div>
             <b>Canh giờ Tử Vi</b>
             <small>Chọn theo 12 canh giờ hoặc giờ đồng hồ</small>
@@ -427,7 +424,7 @@ export function PhieuNhapTuVi({
                   {Array.from({ length: 24 }, (_, k) => <option key={k} value={k}>{C.gioSo(k)}</option>)}
                 </select>
                 <select aria-label={C.phut} value={f.mi} disabled={f.kbg} onChange={(e) => f.setMi(e.target.value)}>
-                  {Array.from({ length: 12 }, (_, k) => <option key={k} value={k * 5}>{C.phutSo(k * 5)}</option>)}
+                  {Array.from({ length: 60 }, (_, k) => <option key={k} value={k}>{C.phutSo(k)}</option>)}
                 </select>
               </div>
               <p className="gio-r" aria-live="polite">
@@ -445,7 +442,7 @@ export function PhieuNhapTuVi({
               <label className="ck"><input type="checkbox" checked={f.kbg} onChange={(e) => f.setKbg(e.target.checked)} /> {C.khongBietGio}</label>
               <label className="ck"><input type="checkbox" checked={f.nuocNgoai} onChange={(e) => { f.setNuocNgoai(e.target.checked); f.setDoiVe7(null); if (e.target.checked) f.setMoPhu(true); }} /> {C.nuocNgoai}</label>
               <button type="button" className="phieu-more-btn" aria-expanded={f.moPhu} onClick={() => f.setMoPhu(!f.moPhu)}>
-                {f.moPhu ? "Ẩn nơi sinh" : "+ Ghi nơi sinh"}
+                {f.moPhu ? C.anNoiSinh : C.themNoiSinh}
               </button>
             </div>
 
@@ -475,6 +472,7 @@ export function PhieuNhapTuVi({
 
       <div className="tv-phieu-foot">
         <div className="tv-phieu-cta-row">
+      {f.maSua || f.d || f.ten ? <button type="button" className="alt-btn-sec lap-nguoi-moi" onClick={f.datTrang}>{C.lapNguoiMoi}</button> : null}
           <button className="go alt-btn-pri" type="submit">Lập lá số Tử Vi ↓</button>
           <button type="button" className="alt-btn-sec" onClick={onXemMau}>
             Xem thử lá số mẫu ({ngayHien(GIA_TU_VI)}, {GIA_TU_VI.gio})
@@ -550,7 +548,7 @@ export function PhieuNhapBatTu({
             </select>
             <select aria-label={C.thangSinh} data-o="m" {...f.loiO("m")} value={f.m} onChange={(e) => f.setM(e.target.value)}>
               <option value="">{C.thang}</option>
-              {Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>T.{k + 1}</option>)}
+              {Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>{C.thangSo(k + 1)}</option>)}
             </select>
             <select aria-label={C.namSinh} data-o="y" {...f.loiO("y")} value={f.y} onChange={(e) => f.setY(e.target.value)}>
               <option value="">{C.nam}</option>
@@ -574,7 +572,7 @@ export function PhieuNhapBatTu({
               {Array.from({ length: 24 }, (_, k) => <option key={k} value={k}>{C.gioSo(k)}</option>)}
             </select>
             <select aria-label={C.phut} value={f.mi} disabled={f.kbg} onChange={(e) => f.setMi(e.target.value)}>
-              {Array.from({ length: 12 }, (_, k) => <option key={k} value={k * 5}>{C.phutSo(k * 5)}</option>)}
+              {Array.from({ length: 60 }, (_, k) => <option key={k} value={k}>{C.phutSo(k)}</option>)}
             </select>
           </div>
           <label className="ck"><input type="checkbox" checked={f.kbg} onChange={(e) => f.setKbg(e.target.checked)} /> {C.khongBietGio}</label>
@@ -585,7 +583,7 @@ export function PhieuNhapBatTu({
           <div className="fc-field-top">
             <label className="l" htmlFor="nxChon">Năm xem vận</label>
             <button type="button" className="phieu-more-btn" aria-expanded={f.moPhu} onClick={() => f.setMoPhu(!f.moPhu)}>
-              {f.moPhu ? "Ẩn múi giờ" : "Nơi sinh / Múi giờ"}
+              {f.moPhu ? C.anNoiSinh : C.themNoiSinh}
             </button>
           </div>
           <select id="nxChon" value={f.nxChon} onChange={(e) => f.setNxChon(e.target.value)}>
@@ -598,6 +596,7 @@ export function PhieuNhapBatTu({
         {/* Cột 3 Hàng 2: Nút Lập tứ trụ */}
         <div className="fc-field bt-submit-col">
           <span className="l bt-submit-spacer" aria-hidden="true">&nbsp;</span>
+      {f.maSua || f.d || f.ten ? <button type="button" className="alt-btn-sec lap-nguoi-moi" onClick={f.datTrang}>{C.lapNguoiMoi}</button> : null}
           <button className="go alt-btn-pri bt-go-btn" type="submit">Lập tứ trụ Bát Tự ↓</button>
           <button type="button" className="bt-mau-inline" onClick={onXemMau}>
             Xem thử tứ trụ mẫu ({ngayHien(GIA_BAT_TU)}, {GIA_BAT_TU.gio})
@@ -644,7 +643,7 @@ export function PhieuTaoHoSo({
   onHuySua?: () => void;
 }) {
   const formRef = useRef<HTMLFormElement>(null);
-  const f = useFormSinh(formRef, { hoSoDien: hoSoSua });
+  const f = useFormSinh(formRef, { hoSoDien: hoSoSua, dangSua: Boolean(hoSoSua) });
 
   const luu = (moMon?: "tu-vi" | "bat-tu") => {
     const hs = f.taoHoSoHopLe();
@@ -709,7 +708,7 @@ export function PhieuTaoHoSo({
             </select>
             <select aria-label={C.thangSinh} data-o="m" {...f.loiO("m")} value={f.m} onChange={(e) => f.setM(e.target.value)}>
               <option value="">{C.thang}</option>
-              {Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>T.{k + 1}</option>)}
+              {Array.from({ length: 12 }, (_, k) => <option key={k} value={k + 1}>{C.thangSo(k + 1)}</option>)}
             </select>
             <select aria-label={C.namSinh} data-o="y" {...f.loiO("y")} value={f.y} onChange={(e) => f.setY(e.target.value)}>
               <option value="">{C.nam}</option>
@@ -729,7 +728,7 @@ export function PhieuTaoHoSo({
               {Array.from({ length: 24 }, (_, k) => <option key={k} value={k}>{C.gioSo(k)}</option>)}
             </select>
             <select aria-label={C.phut} value={f.mi} disabled={f.kbg} onChange={(e) => f.setMi(e.target.value)}>
-              {Array.from({ length: 12 }, (_, k) => <option key={k} value={k * 5}>{C.phutSo(k * 5)}</option>)}
+              {Array.from({ length: 60 }, (_, k) => <option key={k} value={k}>{C.phutSo(k)}</option>)}
             </select>
           </div>
           <label className="ck"><input type="checkbox" checked={f.kbg} onChange={(e) => f.setKbg(e.target.checked)} /> {C.khongBietGio}</label>

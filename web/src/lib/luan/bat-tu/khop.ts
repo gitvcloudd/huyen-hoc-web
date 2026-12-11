@@ -206,7 +206,7 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
   if ((Number(luc["Kim"] || 0) >= 0.24 && Number(luc["Mộc"] || 0) >= 0.24) || (Number(luc["Thủy"] || 0) >= 0.24 && Number(luc["Hỏa"] || 0) >= 0.24)) {
     them("BT.SK.CHIEN", ccTuTru, "Hai hành đối lập cùng có lực mạnh trong cục (SK-02)", { diem: 18.0 });
   }
-  if (Number(luc["Thổ"] || 0) >= 0.34 || Number(luc["Thổ"] || 0) <= 0.07) {
+  if (Number(luc["Thổ"] || 0) >= 0.34) {
     them("BT.SK.THO_LECH", ccTuTru, `Tỷ trọng Thổ chênh lệch (${pyRound((luc["Thổ"] || 0) * 100)}%, SK-06)`, { diem: 17.0 });
   }
 
@@ -327,6 +327,9 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
       } else if (isCanQh && dlLow.includes("xung")) {
         them(`BT.QH.CAN.XUNG.${cap}`, ccQh, detail, { diem: 18.5 });
         coXungPhanNgamHinh = true;
+      } else if (dlLow.includes("phản ngâm")) {
+        them("BT.QH.PHAN_NGAM", ccQh, detail, { diem: 20.0 });
+        coXungPhanNgamHinh = true;
       } else if (dlLow.includes("lục xung") || (dlLow.includes("xung") && !dlLow.includes("thiên can"))) {
         them(`BT.QH.CHI.XUNG.${cap}`, ccQh, detail, { diem: 19.0 });
         coXungPhanNgamHinh = true;
@@ -335,10 +338,7 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
         coXungPhanNgamHinh = true;
       } else if (dlLow.includes("tam hình") || dlLow.includes("tương hình") || dlLow.includes("lục hại") || dlLow.includes("tương hại") || dlLow.includes("phá")) {
         them(`BT.QH.CHI.HHP.${cap}`, ccQh, detail, { diem: 16.0 });
-        if (dlLow.includes("tam hình")) them("BT.QH.TAM_HINH", ccQh, detail, { diem: 17.5 });
-        coXungPhanNgamHinh = true;
-      } else if (dlLow.includes("phản ngâm")) {
-        them("BT.QH.PHAN_NGAM", ccQh, detail, { diem: 20.0 });
+        if (dlLow.includes("tý") && dlLow.includes("mão") && dlLow.includes("hình")) them("BT.QH.TAM_HINH", ccQh, detail, { diem: 17.5 });
         coXungPhanNgamHinh = true;
       } else if (dlLow.includes("phục ngâm")) {
         them("BT.QH.PHUC_NGAM", ccQh, detail, { diem: 17.0 });
@@ -352,6 +352,10 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     const thLow = toHop.toLowerCase();
     if (thLow.includes("tam hợp") || thLow.includes("tam hội")) {
       them("BT.QH.TAM_HOP", `${toHop}; ${ccCoBan}`, toHop, { diem: 18.0 });
+    }
+    if (thLow.includes("tam hình")) {
+      them("BT.QH.TAM_HINH", `${toHop}; ${ccCoBan}`, toHop, { diem: 17.5 });
+      coXungPhanNgamHinh = true;
     }
   }
   if (!coXungPhanNgamHinh) {
@@ -453,13 +457,16 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
   }
 
   const chiThang = nl.chi;
-  if (chiThang === "Tỵ" || chiThang === "Ngọ" || chiThang === "Mùi" || Number(luc["Hỏa"] || 0) >= 0.28) {
-    them("BT.TS.MT.NONG", `${chiThang} tháng`, "Khí hậu mùa sinh hoặc cục thiên ấm nóng (MT-03)", { diem: 17.0 });
-  } else if (chiThang === "Hợi" || chiThang === "Tý" || chiThang === "Sửu" || Number(luc["Thủy"] || 0) >= 0.28) {
-    them("BT.TS.MT.LANH", `${chiThang} tháng`, "Khí hậu mùa sinh hoặc cục thiên mát lạnh (MT-03)", { diem: 17.0 });
+  const hoa = Number(luc["Hỏa"] || 0), thuy = Number(luc["Thủy"] || 0);
+  let mt: string, lyMt: string;
+  if (["Tỵ", "Ngọ", "Mùi"].includes(chiThang)) {
+    [mt, lyMt] = thuy >= 0.28 ? ["CAN", "Mùa hạ có Thủy điều hòa"] : ["NONG", "Mùa hạ thiên ấm nóng"];
+  } else if (["Hợi", "Tý", "Sửu"].includes(chiThang)) {
+    [mt, lyMt] = hoa >= 0.28 ? ["CAN", "Mùa đông có Hỏa sưởi ấm"] : ["LANH", "Mùa đông thiên mát lạnh"];
   } else {
-    them("BT.TS.MT.CAN", `${chiThang} tháng`, "Khí hậu sinh ôn hòa hoặc trung bình (MT-02)", { diem: 15.5 });
+    [mt, lyMt] = hoa >= 0.34 && thuy < 0.15 ? ["NONG", "Cục thế thiên ấm nóng do Hỏa nhiều, Thủy ít"] : thuy >= 0.34 && hoa < 0.15 ? ["LANH", "Cục thế thiên mát lạnh do Thủy nhiều, Hỏa ít"] : ["CAN", "Mùa sinh và cục thế tương đối ôn hòa"];
   }
+  them(`BT.TS.MT.${mt}`, ccTuTru, lyMt, { diem: mt === "CAN" ? 15.5 : 17.0 });
 
   const kvNgay = dt.khong_vong.theo_ngay[2] || [];
   const kvNam = dt.khong_vong.theo_nam[2] || [];
@@ -501,7 +508,7 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     coChe.push({
       ma: "C1",
       kyThuat: `${ccCoBan} · Định hướng cách cục sơ bộ: ${cachUv.cach} (${cachUv.cach_lay || "chờ xét"})`,
-      doiThuong: `Trục khí tháng ${nl.chi} định hướng cách tạo giá trị chủ đạo trong công việc`,
+      doiThuong: "Nền khí tháng sinh gợi ra cách làm việc và hướng tạo giá trị phù hợp nhất với bạn",
       chuongChu: 3,
       bieuHien: "Học đúng hướng sở trường, tránh ôm đồm việc trái tính",
     });
@@ -511,7 +518,7 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     kyThuat:
       `${ccTuTru} · Ngũ hành trội ${hanhTroi} (${pyRound((luc[hanhTroi] || 0) * 100)}%)` +
       (yeuKhuyet.length ? `, ít ${yeuKhuyet.join(", ")}` : ""),
-    doiThuong: "Nhịp tiêu hao sức lực và vùng cơ quan nhạy cảm chịu ảnh hưởng trực tiếp từ độ lệch ngũ hành",
+    doiThuong: "Sự phân bố năm hành gợi những lưu ý về nếp ăn ngủ và cách giữ sức bền hằng ngày",
     chuongChu: 7,
     bieuHien: "Điều chỉnh nhịp nghỉ ngơi và thói quen ăn uống để giữ sức bền",
   });
@@ -520,7 +527,7 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     coChe.push({
       ma: "C3",
       kyThuat: `Tương tác ${capLbl}: ${ccQh}`,
-      doiThuong: "Sự tương tác giữa hai trụ làm tính cách và hoàn cảnh thay đổi rõ nét theo từng giai đoạn",
+      doiThuong: "Các mối liên hệ trong lá số gợi những bước chuyển về hoàn cảnh sống và quan hệ gần gũi",
       chuongChu: capLbl.includes("Ngày") ? 5 : 2,
       bieuHien: "Cần thỏa thuận rõ ràng và giữ khoảng đệm bình tĩnh khi xảy ra bất đồng",
     });
@@ -533,59 +540,60 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     coChe.push({
       ma: "C4",
       kyThuat: `${dmChips} · Dịch Mã tại trụ ${dmTb.join(", ")}`,
-      doiThuong: "Công việc hoặc chỗ ở gắn liền với di chuyển, công tác xa hoặc thay đổi môi trường",
+      doiThuong: "Công việc hoặc chỗ ở thường gắn với việc đi lại, công tác xa hoặc thay đổi môi trường",
       chuongChu: 8,
       bieuHien: "Chủ động chuẩn bị sức khỏe và lịch trình cho những đợt thay đổi nơi làm việc",
     });
   }
 
-  const khongPhaiMau = [
-    "Làm việc tùy hứng, thiếu chuẩn mực riêng khi đứng trước sức ép",
-    "Thụ động chờ thời hoặc khép kín hoàn toàn khỏi tập thể",
-    "Dễ buông xuôi cam kết khi hoàn cảnh chung thay đổi bất ngờ",
-  ];
   const chanDung: KetQuaKhopBatTu["chan_dung"] = [];
   for (const uv of ungVien) {
     if (uv.id.startsWith("BT.TT.THE.") && chanDung.length < 3) {
       const loiList = goi.loi[uv.id] || [];
-      const cdStr = String(uv.y.ly || loiList[0] || "").trim();
+      const cdStr = String(uv.y.net_rieng || (loiList[0] || "").split(". ")[0]).trim();
       const idxCd = chanDung.length;
       chanDung.push({
         ma: `CD${idxCd + 1}`,
         net: cdStr,
-        khongPhai: khongPhaiMau[idxCd % khongPhaiMau.length],
+        khongPhai: uv.y.khong_phai || goi.hangSo.KHONG_PHAI_DU_PHONG[nc.hanh] || "không có chính kiến riêng",
         tu: uv.can_cu,
       });
     }
   }
   if (!chanDung.length) {
+    const cauLoi = (goi.loi[dt.ma_nhom_loi][0] || "").trim().split(/(?<=[.!?])\s+/);
+    const netDuPhong = cauLoi.length > 1 ? cauLoi[1] : `${cauLoi[0]} ${goi.hangSo.NET_HANH_DU_PHONG[nc.hanh]}`;
     chanDung.push({
       ma: "CD1",
-      net: `Nhật chủ ${nc.can} sinh tháng ${nl.chi} tạo nét tính cách riêng biệt qua nhịp sinh hoạt hằng ngày`,
-      khongPhai: "Áp đặt một khuôn mẫu cố định cho mọi chặng đời",
+      net: netDuPhong,
+      khongPhai: goi.hangSo.KHONG_PHAI_DU_PHONG[nc.hanh] || "không có chính kiến riêng",
       tu: ccCoBan,
     });
   }
 
-  const cachTxt = cachUv.cach || "đặc trưng hỗn hợp";
-  const phanYeu = yeuKhuyet.length
-    ? `còn ${yeuKhuyet.join(", ")} khá mỏng nên cần chú ý bồi đắp thêm qua sinh hoạt hằng ngày`
-    : "các hành còn lại phân bố tương đối hài hòa";
-  const phanQh = qhNoiBat.length
-    ? `Tương tác giữa cặp trụ ${qhNoiBat[0][0]} làm nhịp sống và các mối quan hệ chuyển biến rõ theo từng chặng tuổi.`
-    : "Bốn trụ ít va đập mạnh nên các bước chuyển hoàn cảnh thường diễn ra tuần tự, vừa sức.";
+  const cachTxt = cachUv.cach || "";
+  const doManh = goi.hangSo.GIONG_DO_MANH[String(nh.nac_than ?? 2)] || goi.hangSo.GIONG_DO_MANH["2"];
+  const giongViec = goi.hangSo.GIONG_THAP_THAN[ttLo.thang || ""] || goi.hangSo.GIONG_CACH[cachTxt] || "Bạn cần thử sức thực tế để nhận ra cách làm phù hợp với mình.";
+  const phanYeu = yeuKhuyet.length ? `Hành ${hanhTroi} nổi trội; ${yeuKhuyet.join(", ")} có mặt ít hơn trong bốn trụ.` : `Hành ${hanhTroi} nổi trội, các hành còn lại không quá chênh lệch.`;
+  const qhDau = qhNoiBat[0]?.[1].toLowerCase() || "";
+  const nhomQhTomTat = !qhDau ? "it" : qhDau.includes("xung") ? "xung" : ["hình", "hại", "phá"].some(s => qhDau.includes(s)) ? "khac" : "hop";
+  const phanQh = goi.hangSo.GIONG_QUAN_HE[nhomQhTomTat];
   const soY = [
-    `Nhật chủ ${nc.can} (${nc.hanh} ${nc.am_duong}) sinh vào tháng ${nl.chi} (${nl.mua}), sức mạnh bản mệnh ở mức ${nh.nhan_than_may || "trung bình"}. Trên bốn trụ, hành ${hanhTroi} chiếm tỷ trọng nổi trội nhất; ${phanYeu}. Sự phân bố này tạo nên nét riêng trong cách bạn dùng sức lực, làm việc và nghỉ ngơi hằng ngày.`,
-    `Trong công việc, lá số nghiêng về hướng ${cachTxt} kết hợp cùng điểm nhấn ${ttLo.thang || "hòa khí"} ở trụ Tháng. ${phanQh} Khi đi đúng sở trường chuyên môn và biết giữ chừng mực lúc giao vận, bạn dễ đứng vững lâu dài.`,
+    `Nhật chủ ${nc.can}, sinh tháng ${nl.chi} (${nl.mua}). ${doManh} ${phanYeu}`,
+    `${giongViec} ${phanQh}`,
   ];
 
-  const yeuChinh = yeuKhuyet[0] || hanhTroi;
+  const yeuChinh = hanhTroi;
+  const nhomThang = NHOM_SAO_CHUC_MANG[ttLo.thang || ""];
+  const nhomBanKhi = NHOM_SAO_CHUC_MANG[tuTru[1].tang_can[0]?.thap_than || ""];
+  let nhomNghe = nhomThang || nhomBanKhi || "ty_kiep";
+  if (["quan_sat", "an"].includes(nhomNghe) && !(lo.quan_sat || lo.an || ["quan_sat", "an"].includes(nhomBanKhi))) nhomNghe = "ty_kiep";
   const d3 = {
-    "môi trường hợp": tong.quan_sat && tong.an ? "Cơ quan quy củ, chuẩn mực rõ ràng" : "Môi trường tự chủ, đo lường bằng kết quả thực tế",
-    "sản phẩm": String(ttLo.thang || cachTxt),
-    "cách làm": "Phát triển tay nghề chuyên sâu và giữ uy tín từng khâu bàn giao",
-    "môi trường khó": "Nơi thiếu phân công ranh giới hoặc thay đổi tiêu chí đánh giá liên tục",
-    "trục": `Tháng ${nl.chi} (${ttLo.thang || cachTxt})`,
+    "môi trường hợp": goi.hangSo.MOI_TRUONG_THEO_NHOM[nhomNghe],
+    "sản phẩm": goi.hangSo.SAN_PHAM_THAP_THAN[ttLo.thang || ""] || "Thành quả từ việc học hỏi và thực hành đều đặn",
+    "cách làm": goi.hangSo.CACH_LAM_THAP_THAN[ttLo.thang || ""] || "Làm vừa sức, hỏi rõ điều chưa hiểu và giữ chữ tín",
+    "môi trường khó": ["ty_kiep", "thuc_thuong"].includes(nhomNghe) ? "Nơi gò ép cách làm, ít lắng nghe và không ghi nhận công sức" : "Nơi phân công không rõ trách nhiệm hoặc thường xuyên thay đổi yêu cầu đánh giá",
+    "trục": `Trụ tháng ${tuTru[1].can} ${nl.chi} · can tháng ${ttLo.thang || "chưa rõ"}, nguyệt lệnh ${nl.ban_khi}`,
   };
   const h7 = {
     "hướng chính": thoiQuenMap[yeuChinh] || "Giữ giờ ăn ngủ ổn định",

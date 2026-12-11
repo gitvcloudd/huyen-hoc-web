@@ -10,7 +10,6 @@ import DaiTuDienHoSo from "@/components/nhap/DaiTuDienHoSo";
 import { PhieuNhapTuVi } from "@/components/nhap/FormMonRieng";
 import TrangTuVi from "./TrangTuVi";
 import { DS, docHoSoTrangMon, duongDan, duongDanSua, GIA_TU_VI, thamSo, type HoSo } from "@/lib/ho-so";
-import { useReveal } from "@/lib/use-reveal";
 
 const nghe = (f: () => void) => {
   addEventListener("hashchange", f);
@@ -38,7 +37,6 @@ export default function TrangMonTuVi() {
   const [focusGioKey, setFocusGioKey] = useState(0);
   const daCuonDau = useRef("");
 
-  useReveal(khoaHs);
 
   // Chuyển đường dẫn ?l=... cũ sang #ma=... sạch sẽ
   useEffect(() => {
@@ -102,11 +100,11 @@ export default function TrangMonTuVi() {
           tieuDe="Lá số"
           tieuDeNghieng="Tử Vi"
           cauDe="An sao Nam phái theo sách cổ, đối chiếu từng cung."
-          moTa="An đủ mười hai cung, 108 sao Nam phái, Tứ Hóa và vận hạn theo lịch Việt Nam (UTC+7). Đọc liền mạch mười ba chương luận giải đối chiếu 4.128 luật trích dẫn sách cổ."
+          moTa="An đủ mười hai cung, 108 sao Nam phái, Tứ Hóa và vận hạn theo lịch Việt Nam (UTC+7). Đọc liền mạch mười ba chương luận giải đối chiếu 4.127 luật trích dẫn sách cổ."
           chiSo={[
             ["12", "cung & 108 sao Nam phái"],
             ["13", "chương luận liền mạch"],
-            ["4.128", "luật trích dẫn sách cổ"],
+            ["4.127", "luật trích dẫn sách cổ"],
           ]}
           cuonDan="Cuộn xuống để lập lá số ↓"
         >

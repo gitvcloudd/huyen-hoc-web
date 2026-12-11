@@ -3,9 +3,39 @@
 // Mọi lá số ở đây là lá số giả.
 import os from "node:os";
 import path from "node:path";
+import { spawn } from "node:child_process";
+import { createServer } from "node:net";
 import { BASE, chromium, den, moTrang } from "./chung.mjs";
-// Dừng máy chủ phụ cùng các tiến trình con (Windows: taskkill; nơi khác: cả nhóm tiến trình, vì spawn chạy qua shell).
-const dungMay = (spawn, may) => { if (process.platform === "win32") spawn("taskkill", ["/pid", String(may.pid), "/T", "/F"]); else { try { process.kill(-may.pid, "SIGTERM"); } catch { may.kill(); } } };
+
+async function mayKiem(env) {
+  const port = await new Promise((resolve, reject) => {
+    const tam = createServer();
+    tam.once("error", reject);
+    tam.listen(0, "127.0.0.1", () => {
+      const p = tam.address().port;
+      tam.close(() => resolve(p));
+    });
+  });
+  const url = `http://127.0.0.1:${port}`;
+  const may = spawn(process.execPath, ["node_modules/next/dist/bin/next", "start", "-p", String(port), "-H", "127.0.0.1"], {
+    env: { ...process.env, ...env }, windowsHide: true, stdio: "ignore",
+  });
+  let loiKhoiDong;
+  may.once("error", (loi) => { loiKhoiDong = loi; });
+  try {
+    for (let k = 0; k < 80; k++) {
+      if (loiKhoiDong) throw loiKhoiDong;
+      if (may.exitCode !== null) throw new Error(`Máy chủ kiểm đã thoát với mã ${may.exitCode}`);
+      const r = await fetch(url + "/robots.txt", { signal: AbortSignal.timeout(1000) }).catch(() => null);
+      if (r?.ok) return { url, dong: () => may.kill() };
+      await new Promise((resolve) => setTimeout(resolve, 250));
+    }
+    throw new Error("Máy chủ kiểm chưa sẵn sàng");
+  } catch (loi) {
+    may.kill();
+    throw loi;
+  }
+}
 
 const chon = (process.argv[2] || "").split(",").filter(Boolean);
 const lam = (n) => !chon.length || chon.includes(n);
@@ -184,6 +214,8 @@ if (lam("a5")) {
   await p.locator(".ds-bao button").click(); await cho(p);
   ok(await dem() === 25, "Hoàn tác: trở lại 25");
   await p.locator(".alt-hs-tools button", { hasText: "Xóa danh sách" }).click(); await cho(p);
+  ok(await dem() === 25, "Xóa danh sách: chạm đầu chỉ yêu cầu xác nhận");
+  await p.locator(".alt-hs-tools button", { hasText: "Xác nhận xóa hết?" }).click(); await cho(p);
   ok(await dem() === 0 && /Đã xóa danh sách/.test(await p.locator(".ds-bao").innerText()), "Xóa danh sách: trống, có dòng Đã xóa · Hoàn tác");
   await p.locator(".ds-bao button").click(); await cho(p);
   ok(await dem() === 25, "Hoàn tác sau khi xóa cả danh sách: trở lại đủ 25");
@@ -277,11 +309,15 @@ if (lam("b4")) {
   await den(p, "/"); await den(p, url); await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await cho(p, 600);
   ok(n === 1, "mở lại trong cùng phiên: không gọi bộ tính lần hai", String(n));
   const xuong = await moTrang(b, 1440, "sang");
-  await xuong.ctx.route("**/api/bat-tu", async (r) => { await new Promise((ok2) => setTimeout(ok2, 1500)); await r.continue(); });
-  await xuong.p.goto(BASE + "/ho-so/kiemkhungxuong/bat-tu#l=duong&d=1988-03-04&g=nam&gio=09:10");
-  await xuong.p.waitForSelector(".bt-xuong", { timeout: 5000 }).catch(() => {});
+  let moBoTinh;
+  const choBoTinh = new Promise((resolve) => { moBoTinh = resolve; });
+  await xuong.ctx.route("**/api/bat-tu", async (r) => { await choBoTinh; await r.continue(); });
+  await xuong.p.goto(BASE + "/ho-so/kiemkhungxuong/bat-tu#l=duong&d=1988-03-04&g=nam&gio=09:10", { waitUntil: "domcontentloaded" });
+  await xuong.p.waitForSelector(".bt-xuong", { state: "attached", timeout: 10000 });
   const x = await xuong.p.evaluate(() => ({ co: document.querySelectorAll(".bt-xuong .bt-tru").length, nhan: document.querySelector(".bt-xuong")?.getAttribute("aria-label") }));
   ok(x.co === 4 && x.nhan === "Đang lập lá số", "trong lúc chờ: khung xương bốn thẻ trụ", JSON.stringify(x));
+  moBoTinh();
+  await xuong.p.waitForSelector("#ban .bt-tru", { state: "attached", timeout: 30000 });
   await xuong.ctx.close(); await ctx.close();
 }
 
@@ -300,16 +336,13 @@ if (lam("b6")) {
   j = await r.json();
   ok(r.status === 400 && !/Traceback|engine|bazi_calc|\\\\/.test(JSON.stringify(j)), "lỗi nhập không lộ đường dẫn máy, tên script", `${r.status} ${j.loi}`);
   // Giả Python treo: chạy thêm một máy chủ ở cổng phụ (tránh trùng BASE) với BAT_TU_SCRIPT trỏ tới tệp ngủ 120 giây, hạn chờ 3 giây.
-  const { spawn } = await import("node:child_process");
-  const portTreo = new URL(BASE).port === "3101" ? 3103 : 3101;
-  const may = spawn(`npx next start -p ${portTreo}`, { cwd: process.cwd(), shell: true, env: { ...process.env, BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" }, detached: process.platform !== "win32" });
-  let san = false; may.stdout.on("data", (d) => { if (/ready/i.test(String(d))) san = true; });
-  for (let k = 0; k < 80 && !san; k++) await new Promise((x) => setTimeout(x, 250));
-  const t0 = Date.now();
-  r = await fetch(`http://localhost:${portTreo}/api/bat-tu`, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
-  j = await r.json(); const ms = Date.now() - t0;
-  ok(r.status === 504 && /quá lâu/.test(j.loi) && ms < 10000, "Python treo: dừng sau hạn chờ, 504, câu tiếng Việt", `${r.status} ${j.loi} ${ms} ms`);
-  dungMay(spawn, may);
+  const may = await mayKiem({ BAT_TU_SCRIPT: "scripts/kiem/gia/py_treo.py", BAT_TU_HAN_CHO_MS: "3000" });
+  try {
+    const t0 = Date.now();
+    r = await fetch(may.url + "/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
+    j = await r.json(); const ms = Date.now() - t0;
+    ok(r.status === 504 && /quá lâu/.test(j.loi) && ms < 10000, "Python treo: dừng sau hạn chờ, 504, câu tiếng Việt", `${r.status} ${j.loi} ${ms} ms`);
+  } finally { may.dong(); }
 }
 
 if (lam("b7")) {
@@ -322,7 +355,7 @@ if (lam("b7")) {
   for (const u of ["/icon.png", "/apple-icon.png", "/favicon.ico", "/og.png"]) { const r = await fetch(BASE + u); ok(r.ok && (await r.arrayBuffer()).byteLength > 0, `có ${u}`); }
   const { ctx, p } = await moTrang(b, 1440, "toi");
   await den(p, "/");
-  ok(await p.evaluate(() => document.querySelector('meta[name="theme-color"]')?.getAttribute("content")) === "#0E0C0A", "theme-color theo theme Tối");
+  ok(await p.evaluate(() => document.querySelector('meta[name="theme-color"]')?.getAttribute("content")) === "#0D141C", "theme-color theo theme Tối");
   await ctx.close();
 }
 
@@ -396,46 +429,44 @@ if (lam("tn")) {
 }
 
 if (lam("ma")) {
-  console.log("== Lớp mã vào trang (máy chủ riêng ở cổng 3102, mã sinh ngẫu nhiên lúc kiểm)");
-  const { spawn } = await import("node:child_process");
+  console.log("== Lớp mã vào trang (máy chủ riêng, mã sinh ngẫu nhiên lúc kiểm)");
   const { randomBytes } = await import("node:crypto");
   const MA = randomBytes(9).toString("base64url");
-  const may = spawn("npx next start -p 3102", { cwd: process.cwd(), shell: true, env: { ...process.env, MA_VAO_TRANG: MA }, detached: process.platform !== "win32" });
-  let san = false; may.stdout.on("data", (d) => { if (/ready/i.test(String(d))) san = true; });
-  for (let k = 0; k < 80 && !san; k++) await new Promise((x) => setTimeout(x, 250));
-  const G = "http://localhost:3102";
-  let r = await fetch(G + "/", { redirect: "manual" });
-  ok(r.status === 307 && /\/vao$/.test(r.headers.get("location") || ""), "chưa có mã: trang chủ chuyển tới /vao", `${r.status} ${r.headers.get("location")}`);
-  r = await fetch(G + "/ho-so/kiemmavaotrang/bat-tu", { redirect: "manual" });
-  ok(r.status === 307 && (r.headers.get("location") || "").includes("/vao?tiep=%2Fho-so%2Fkiemmavaotrang%2Fbat-tu"), "trang kết quả chuyển tới /vao, nhớ chỗ định mở", r.headers.get("location") || "");
-  r = await fetch(G + "/api/bat-tu/bai?ma=kiemmavaotrang");
-  ok(r.status === 401 && (await r.json()).loi === "Cần mã vào trang.", "/api/* bị chặn: 401");
-  r = await fetch(G + "/api/bat-tu", { method: "POST", body: "{}" });
-  ok(r.status === 401, "POST /api/bat-tu bị chặn: 401");
-  r = await fetch(G + "/robots.txt");
-  ok(r.status === 200, "robots.txt không bị chặn");
-  r = await fetch(G + "/vao");
-  ok(r.status === 200 && /Nhập mã vào trang/.test(await r.text()), "trang nhập mã mở được");
-  r = await fetch(G + "/api/vao", { method: "POST", body: JSON.stringify({ ma: "sai-ma" }) });
-  ok(r.status === 401 && /Mã chưa đúng/.test((await r.json()).loi) && !r.headers.get("set-cookie"), "mã sai: 401, câu báo, không đặt cookie");
-  r = await fetch(G + "/api/vao", { method: "POST", body: JSON.stringify({ ma: MA }) });
-  const ck = r.headers.get("set-cookie") || "";
-  ok(r.status === 200 && /HttpOnly/i.test(ck) && /Secure/i.test(ck) && /SameSite=Lax/i.test(ck) && /Max-Age=2592000/.test(ck) && !ck.includes(MA), "mã đúng: cookie HttpOnly, Secure, SameSite=Lax, hạn 30 ngày, không chứa mã", ck.replace(/=([0-9a-f]{8})[0-9a-f]+/, "=$1…"));
-  const cookie = ck.split(";")[0];
-  r = await fetch(G + "/api/bat-tu/bai?ma=kiemmavaotrang", { headers: { cookie } });
-  ok(r.status === 200, "có cookie: /api/* trả lời");
-  // Luồng trên trình duyệt: mở đường dẫn có phần #, nhập mã, quay về đúng lá số
-  const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } }); const p = await ctx.newPage();
-  await p.goto(G + "/ho-so/maubattugia94/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026", { waitUntil: "networkidle" });
-  ok(p.url().includes("/vao?tiep=") && p.url().includes("#l=duong&d=1994-08-12"), "trình duyệt: chuyển tới /vao, giữ phần #", p.url().replace(G, ""));
-  await p.fill("#ma-vao", "sai-ma"); await p.locator(".vao-f .go").click(); await p.waitForTimeout(1200);
-  ok(/Mã chưa đúng/.test(await p.locator("#vao-loi").innerText()), "trình duyệt: mã sai thì báo");
-  await p.fill("#ma-vao", MA); await p.locator(".vao-f .go").click();
-  await p.waitForURL(/\/(bat-tu#ma=maubattugia94|ho-so\/maubattugia94\/bat-tu#l=duong)/, { timeout: 15000 }).catch(() => {});
-  await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }).catch(() => {});
-  ok(await p.locator("#ban .bt-tru").count() === 4, "trình duyệt: mã đúng thì vào đúng lá số", p.url().replace(G, ""));
-  await ctx.close();
-  dungMay(spawn, may);
+  const may = await mayKiem({ MA_VAO_TRANG: MA });
+  try {
+    const G = may.url;
+    let r = await fetch(G + "/", { redirect: "manual" });
+    ok(r.status === 307 && /\/vao$/.test(r.headers.get("location") || ""), "chưa có mã: trang chủ chuyển tới /vao", `${r.status} ${r.headers.get("location")}`);
+    r = await fetch(G + "/ho-so/kiemmavaotrang/bat-tu", { redirect: "manual" });
+    ok(r.status === 307 && (r.headers.get("location") || "").includes("/vao?tiep=%2Fho-so%2Fkiemmavaotrang%2Fbat-tu"), "trang kết quả chuyển tới /vao, nhớ chỗ định mở", r.headers.get("location") || "");
+    r = await fetch(G + "/api/bat-tu/bai?ma=kiemmavaotrang");
+    ok(r.status === 401 && (await r.json()).loi === "Cần mã vào trang.", "/api/* bị chặn: 401");
+    r = await fetch(G + "/api/bat-tu", { method: "POST", body: "{}" });
+    ok(r.status === 401, "POST /api/bat-tu bị chặn: 401");
+    r = await fetch(G + "/robots.txt");
+    ok(r.status === 200, "robots.txt không bị chặn");
+    r = await fetch(G + "/vao");
+    ok(r.status === 200 && /Nhập mã vào trang/.test(await r.text()), "trang nhập mã mở được");
+    r = await fetch(G + "/api/vao", { method: "POST", body: JSON.stringify({ ma: "sai-ma" }) });
+    ok(r.status === 401 && /Mã chưa đúng/.test((await r.json()).loi) && !r.headers.get("set-cookie"), "mã sai: 401, câu báo, không đặt cookie");
+    r = await fetch(G + "/api/vao", { method: "POST", body: JSON.stringify({ ma: MA }) });
+    const ck = r.headers.get("set-cookie") || "";
+    ok(r.status === 200 && /HttpOnly/i.test(ck) && /Secure/i.test(ck) && /SameSite=Lax/i.test(ck) && /Max-Age=2592000/.test(ck) && !ck.includes(MA), "mã đúng: cookie HttpOnly, Secure, SameSite=Lax, hạn 30 ngày, không chứa mã", ck.replace(/=([0-9a-f]{8})[0-9a-f]+/, "=$1…"));
+    const cookie = ck.split(";")[0];
+    r = await fetch(G + "/api/bat-tu/bai?ma=kiemmavaotrang", { headers: { cookie } });
+    ok(r.status === 200, "có cookie: /api/* trả lời");
+    // Luồng trên trình duyệt: mở đường dẫn có phần #, nhập mã, quay về đúng lá số
+    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 } }); const p = await ctx.newPage();
+    await p.goto(G + "/ho-so/maubattugia94/bat-tu#l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026", { waitUntil: "networkidle" });
+    ok(p.url().includes("/vao?tiep=") && p.url().includes("#l=duong&d=1994-08-12"), "trình duyệt: chuyển tới /vao, giữ phần #", p.url().replace(G, ""));
+    await p.fill("#ma-vao", "sai-ma"); await p.locator(".vao-f .go").click(); await p.waitForTimeout(1200);
+    ok(/Mã chưa đúng/.test(await p.locator("#vao-loi").innerText()), "trình duyệt: mã sai thì báo");
+    await p.fill("#ma-vao", MA); await p.locator(".vao-f .go").click();
+    await p.waitForURL(/\/(bat-tu#ma=maubattugia94|ho-so\/maubattugia94\/bat-tu#l=duong)/, { timeout: 15000 }).catch(() => {});
+    await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }).catch(() => {});
+    ok(await p.locator("#ban .bt-tru").count() === 4, "trình duyệt: mã đúng thì vào đúng lá số", p.url().replace(G, ""));
+    await ctx.close();
+  } finally { may.dong(); }
 }
 
 if (lam("chep")) {

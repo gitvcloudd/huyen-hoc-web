@@ -1,20 +1,13 @@
 "use client";
 /* Trang Chọn ngày tốt (Hướng 2 — Bàn lọc 6 việc & kết quả đối chiếu là tâm điểm ngay trên màn hình 1). */
 import { useMemo, useState } from "react";
+import NetKhac from "@/components/khung/NetKhac";
 import { TieuDeCongCu } from "@/components/khung/DauTrang";
 import { CHON_NGAY_UI as C } from "@/chu/vi";
 import { locNgayTot, VIEC_CHON_NGAY, type LoaiViec } from "@/lib/lich/chon-ngay";
-import { dinhDangNgayDuong, yearCanChi } from "@/lib/lich/lich";
+import { dinhDangNgayDuong, yearCanChi, nhanNgayAm } from "@/lib/lich/lich";
 import { useHomNay } from "@/lib/lich/use-hom-nay";
 
-const HAN_VIEC: Record<LoaiViec, string> = {
-  "cuoi-hoi": "囍",
-  "khai-truong": "開",
-  "dong-tho": "土",
-  "nhap-trach": "宅",
-  "xuat-hanh": "行",
-  "ky-hop-dong": "契",
-};
 
 export default function TrangChonNgayTot() {
   const { ngay: homNay } = useHomNay();
@@ -35,9 +28,9 @@ export default function TrangChonNgayTot() {
 
   const dsNamSinh = useMemo(() => {
     const out: number[] = [];
-    for (let y = 2015; y >= 1940; y--) out.push(y);
+    for (let y = Math.max(2026, homNay.duong.year); y >= 1920; y--) out.push(y);
     return out;
-  }, []);
+  }, [homNay.duong.year]);
 
   const ketQua = useMemo(
     () =>
@@ -93,7 +86,7 @@ export default function TrangChonNgayTot() {
                   aria-pressed={viec === v.ma}
                   onClick={() => setViec(v.ma)}
                 >
-                  <i className="han alt-viec-han" lang="zh" aria-hidden="true">{HAN_VIEC[v.ma]}</i>
+                  <i className="alt-viec-han" aria-hidden="true"><NetKhac loai={v.ma} size={15} /></i>
                   <span>{v.ten}</span>
                 </button>
               ))}
@@ -153,10 +146,8 @@ export default function TrangChonNgayTot() {
                   >
                     <div className="alt-ngay-date">
                       <span className="alt-ngay-thu">{ngay.thuTen}</span>
-                      <strong className="alt-ngay-so">{String(ngay.duong.day).padStart(2, "0")}/{String(ngay.duong.month).padStart(2, "0")}</strong>
-                      <small className="alt-ngay-am">
-                        {ngay.am.day}/{ngay.am.month}{ngay.am.leap ? "n" : ""} âm · {ngay.canChiNgay.label}
-                      </small>
+                      <strong className="alt-ngay-so">{String(ngay.duong.day).padStart(2, "0")}</strong>
+                      <small className="alt-ngay-thang">Tháng {ngay.duong.month} · {ngay.duong.year}</small>
                     </div>
 
                     <div className="alt-ngay-body">
@@ -164,7 +155,7 @@ export default function TrangChonNgayTot() {
                         <div>
                           <span className="alt-ngay-duong">{dinhDangNgayDuong(ngay.duong)}</span>
                           <h3>
-                            Mùng {ngay.am.day}/{ngay.am.month}{ngay.am.leap ? " nhuận" : ""} âm · Ngày {ngay.canChiNgay.label}
+                            {nhanNgayAm(ngay.am.day, true)}/{ngay.am.month}{ngay.am.leap ? " nhuận" : ""} âm · <span className="alt-ngay-cc">Ngày {ngay.canChiNgay.label}</span>
                           </h3>
                         </div>
                         <span className={`alt-muc-pill is-${kq.muc}`}>{kq.nhanMuc}</span>

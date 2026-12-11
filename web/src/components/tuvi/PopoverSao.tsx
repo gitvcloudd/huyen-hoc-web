@@ -135,10 +135,8 @@ export default function PopoverSao({
       const center = (r.left + r.right) / 2;
       const left = Math.max(12, Math.min(window.innerWidth - w - 12, Math.round(center - w / 2)));
       const conDuoi = window.innerHeight - r.bottom - 12;
-      const top =
-        conDuoi >= h + 8
-          ? Math.round(r.bottom + 8)
-          : Math.max(12, Math.round(r.top - h - 8));
+      const ganSao = conDuoi >= h + 8 ? r.bottom + 8 : r.top - h - 8;
+      const top = Math.max(12, Math.min(window.innerHeight - h - 12, Math.round(ganSao)));
       setPos({ top, left });
     };
     tinhViTri();
@@ -162,7 +160,7 @@ export default function PopoverSao({
   }, [info, onDong]);
 
   if (!info || typeof document === "undefined") return null;
-  const dt = moTaSao(info.ten);
+  const dt = moTaSao(info.ten) || (info.hoa ? { chinh: undefined, phu: undefined, goc: info.ten, laLuu: false, nhom: "Tứ Hóa", hanhTen: hanh(info.ten) || "Thổ", hanhSlug: HANH_SLUG[hanh(info.ten)] || "tho", tuHoa: { y: HOA_Y[info.hoa], hoa: info.hoa } } : null);
   if (!dt) return null;
 
   const brDayDu = info.br ? DO_SANG_DAY_DU[info.br] || `${info.br} (${BR[info.br] || info.br})` : "";

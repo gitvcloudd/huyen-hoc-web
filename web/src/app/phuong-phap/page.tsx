@@ -22,10 +22,6 @@ export default function Page() {
         <section className="alt-util-stage">
           <div className="alt-in">
             <article className="alt-pp-card khung-kep">
-              <span className="fc-goc fc-goc-tl" aria-hidden="true" />
-              <span className="fc-goc fc-goc-tr" aria-hidden="true" />
-              <span className="fc-goc fc-goc-bl" aria-hidden="true" />
-              <span className="fc-goc fc-goc-br" aria-hidden="true" />
 
               <section className="alt-pp-sec">
                 <div className="alt-pp-head">
@@ -54,12 +50,13 @@ export default function Page() {
                 </div>
                 <div className="alt-pp-body">
                   <p>
-                    Bốn trụ Năm, Tháng, Ngày, Giờ cùng Đại vận và Lưu niên được lập theo ranh 24 Tiết khí chính xác tới phút (NASA/IMCCE VSOP87D rút gọn, nạp qua hàm Python R12.5). Lịch sử đổi múi giờ Việt Nam giai đoạn 1947–1975 và giờ sinh ở nước ngoài được quy đổi rõ ràng trước khi lập trụ.
+                    Bốn trụ Năm, Tháng, Ngày, Giờ cùng Đại vận và Lưu niên được lập theo ranh 24 Tiết khí chính xác tới phút (bộ tính thiên văn NASA/IMCCE VSOP87D rút gọn). Lịch sử đổi múi giờ Việt Nam giai đoạn 1947–1975 và giờ sinh ở nước ngoài được quy đổi rõ ràng trước khi lập trụ.
                   </p>
+                  <p>Bài Xem ngay gồm 10 chương với 145 thẻ căn cứ. Luận sâu và Hỏi AI sử dụng tóm tắt lá số ẩn danh để giải thích thêm theo câu hỏi của bạn.</p>
                   <ul className="alt-pp-tags" aria-label="Thông số Bát Tự">
                     <li>24 Tiết khí chuẩn phút (VSOP87D)</li>
                     <li>Quy đổi múi giờ 1947–1975</li>
-                    <li>Bộ tính R12.5 · Tàng can &amp; Vận trình</li>
+                    <li>Tàng can &amp; Đại vận, lưu niên</li>
                   </ul>
                 </div>
               </section>
@@ -91,7 +88,7 @@ export default function Page() {
                 </div>
                 <div className="alt-pp-body">
                   <p>
-                    Toàn bộ thông tin ngày giờ sinh của bạn nằm sau dấu <code>#</code> trên đường dẫn trình duyệt, nên máy chủ lưu trữ và hệ thống tạo ô xem trước của ứng dụng nhắn tin không nhận được dữ liệu cá nhân của bạn. Danh sách <b>Hồ sơ đã lập</b> chỉ lưu cục bộ trong trình duyệt hiện tại và có thể xuất ra tệp JSON bất cứ lúc nào.
+                    Tử Vi tính hoàn toàn trên trình duyệt. Khi lập Bát Tự, ngày giờ sinh được gửi ẩn danh tới máy chủ để tính trụ theo tiết khí, không kèm họ tên hoặc nơi sinh. Luận sâu và Hỏi AI chỉ gửi tóm tắt lá số ẩn danh. Thông tin trên đường dẫn nằm sau dấu #; danh sách hồ sơ lưu cục bộ trên trình duyệt và có thể xuất ra tệp JSON.
                   </p>
                   <ul className="alt-pp-tags" aria-label="Nguyên tắc bảo mật">
                     <li>Dữ liệu sinh nằm sau dấu #</li>

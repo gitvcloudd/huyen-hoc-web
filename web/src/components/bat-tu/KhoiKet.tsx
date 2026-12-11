@@ -46,7 +46,10 @@ export function KhoiDucKet({
 
   const canTranh: string[] = [];
   for (const c of (pl?.chanDung || []).slice(0, 2)) {
-    if (c.khongPhai) canTranh.push(c.khongPhai);
+    if (c.khongPhai) {
+      const doiChung = c.khongPhai.trim().replace(/[.。]+$/, "");
+      canTranh.push(`Tránh hiểu nhầm thành ${doiChung.charAt(0).toLowerCase()}${doiChung.slice(1)}.`);
+    }
   }
   if (c3?.d3?.["môi trường khó"]) {
     canTranh.push(`Môi trường nên dè chừng: ${c3.d3["môi trường khó"]}.`);

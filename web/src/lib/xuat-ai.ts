@@ -216,10 +216,10 @@ export function taoVanBanAIBatTu({
   if (pl?.nen) {
     const ds = [
       pl.nen["dụng"] ? `Dụng: ${pl.nen["dụng"]}` : "",
-      pl.nen["hỉ"] ? `Hỉ: ${pl.nen["hỉ"]}` : "",
+      (pl.nen["hỉ"] || pl.nen["hỷ"]) ? `Hỷ: ${pl.nen["hỉ"] || pl.nen["hỷ"]}` : "",
       pl.nen["kỵ"] ? `Kỵ: ${pl.nen["kỵ"]}` : "",
     ].filter(Boolean);
-    if (ds.length) dong.push(`- **Dụng / Hỉ / Kỵ:** ${ds.join(" · ")}`);
+    if (ds.length) dong.push(`- **Dụng / Hỷ / Kỵ:** ${ds.join(" · ")}`);
   }
 
   dong.push("");
@@ -252,7 +252,7 @@ export function taoVanBanAIBatTu({
 
   if (bai) {
     dong.push("");
-    dong.push(`## 5. Tóm tắt bài luận hiện hành (${nguon === "nen" ? "Bài nền" : "Bài sâu"})`);
+    dong.push(`## 5. Tóm tắt bài luận hiện hành (${nguon === "nen" ? "Xem ngay" : "Luận sâu"})`);
     for (const m of bai.mo) {
       const tom = trichDoanDau(m.khoi);
       if (tom) dong.push(`- **${m.ten}:** ${tom}`);

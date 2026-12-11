@@ -13,11 +13,11 @@
     "g8_khuyen_cao_7": 50,
     "g9_pham_vi_0": 50
   },
-  "ti_le_chip_min": 96.61,
-  "ti_le_chip_tb": 99.17,
+  "ti_le_chip_min": 96.72,
+  "ti_le_chip_tb": 99.03,
   "ti_le_chip_max": 100.0,
-  "tong_tu_min": 1795,
-  "tong_tu_tb": 1964.6,
-  "tong_tu_max": 2162,
+  "tong_tu_min": 1310,
+  "tong_tu_tb": 1435.9,
+  "tong_tu_max": 1603,
   "ca_khong_dat": []
 }

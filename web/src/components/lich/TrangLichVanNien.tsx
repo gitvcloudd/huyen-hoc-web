@@ -4,6 +4,7 @@
    2. Lịch tháng (bấm ô ngày để xem chi tiết)
    3. Đổi ngày âm–dương 2 chiều (hỗ trợ tháng nhuận, kèm lối mở /tu-vi) */
 import { useMemo, useState } from "react";
+import NetKhac from "@/components/khung/NetKhac";
 import Link from "next/link";
 import { TieuDeCongCu } from "@/components/khung/DauTrang";
 import { LICH_UI as C } from "@/chu/vi";
@@ -52,12 +53,12 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
   };
 
   // Đổi ngày âm–dương
-  const [dNgay, setDNgay] = useState("19");
-  const [dThang, setDThang] = useState("9");
-  const [dNam, setDNam] = useState("1990");
-  const [aNgay, setANgay] = useState("1");
-  const [aThang, setAThang] = useState("8");
-  const [aNam, setANam] = useState("1990");
+  const [dNgay, setDNgay] = useState(String(homNay.duong.day));
+  const [dThang, setDThang] = useState(String(homNay.duong.month));
+  const [dNam, setDNam] = useState(String(homNay.duong.year));
+  const [aNgay, setANgay] = useState(String(homNay.am.day));
+  const [aThang, setAThang] = useState(String(homNay.am.month));
+  const [aNam, setANam] = useState(String(homNay.duong.year));
   const [aNhuan, setANhuan] = useState(false);
 
   const kqDuongSangAm = useMemo(() => doiDuongSangAm(+dNgay, +dThang, +dNam), [dNgay, dThang, dNam]);
@@ -191,14 +192,18 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
                         className={`alt-cal-cell${o.trongThang ? "" : " is-out"}${selected ? " is-sel" : ""}${isToday ? " is-today" : ""}`}
                         aria-pressed={selected}
                         aria-label={`Ngày ${o.duong.day}/${o.duong.month}/${o.duong.year}, tức ${o.am.day}/${o.am.month} âm lịch, ${o.hoangDao ? C.hoangDao : C.hacDao}`}
-                        onClick={() => setNgayChon(o.duong)}
+                        onClick={() => { setNgayChon(o.duong); if (window.innerWidth <= 767) requestAnimationFrame(() => document.querySelector(".alt-cal-detail")?.scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"})); }}
                       >
-                        <span className="alt-cal-d">{o.duong.day}</span>
-                        <span className={`alt-cal-a${o.am.day === 1 || o.am.day === 15 ? " is-mung1" : ""}`}>
-                          {o.am.day === 1 ? `1/${o.am.month}${o.am.leap ? "n" : ""}` : o.am.day}
+                        <span className="alt-cal-row">
+                          <span className="alt-cal-d">{o.duong.day}</span>
+                          <span className="alt-cal-top-r">
+                            {o.hoangDao ? <i className="alt-cal-hd" aria-hidden="true" title={C.hoangDao} /> : null}
+                            <span className={`alt-cal-a${o.am.day === 1 || o.am.day === 15 ? " is-mung1" : ""}`}>
+                              {o.am.day === 1 ? `1/${o.am.month}${o.am.leap ? "n" : ""}` : o.am.day}
+                            </span>
+                          </span>
                         </span>
                         <span className="alt-cal-cc">{o.canChiNgay.label}</span>
-                        {o.hoangDao ? <i className="alt-cal-hd" aria-hidden="true" title={C.hoangDao} /> : null}
                         {o.tietKhiBatDau ? <em className="alt-cal-tk">{o.tietKhiBatDau}</em> : null}
                       </button>
                     );
@@ -206,6 +211,7 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
                 </div>
               </div>
 
+              <p className="alt-cal-legend"><i aria-hidden="true" /> Ngày Hoàng đạo · Chữ đỏ: Mùng 1 / Rằm · Viền vàng: Hôm nay · Viền đỏ: Đang chọn</p>
               <div className="alt-cal-detail">
                 <BangLichNgay
                   ngay={ttNgay}
@@ -221,7 +227,7 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
             <section className="alt-tool-panel alt-doi-grid">
               <article className="alt-doi-card khung-kep">
                 <div className="alt-doi-head">
-                  <span className="han alt-doi-seal" lang="zh" aria-hidden="true">陽</span>
+                  <span className="han alt-doi-seal" aria-hidden="true"><NetKhac loai="duong" size={20} /></span>
                   <h2>{C.doiChieu.duongSangAm}</h2>
                 </div>
                 <div className="alt-doi-inputs">
@@ -259,6 +265,7 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
                       >
                         {C.lapLaSoNgayNay}
                       </Link>
+                      <Link className="alt-link-line" href={`/bat-tu#ngay=${kqDuongSangAm.ngay.duong.year}-${String(kqDuongSangAm.ngay.duong.month).padStart(2,"0")}-${String(kqDuongSangAm.ngay.duong.day).padStart(2,"0")}`}>Lập Bát Tự cho ngày này →</Link>
                     </>
                   ) : (
                     <p className="alt-loi-txt" role="alert">{kqDuongSangAm.loi}</p>
@@ -268,7 +275,7 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
 
               <article className="alt-doi-card khung-kep">
                 <div className="alt-doi-head">
-                  <span className="han alt-doi-seal" lang="zh" aria-hidden="true">陰</span>
+                  <span className="han alt-doi-seal" aria-hidden="true"><NetKhac loai="am" size={20} /></span>
                   <h2>{C.doiChieu.amSangDuong}</h2>
                 </div>
                 <div className="alt-doi-inputs">
@@ -310,6 +317,7 @@ export default function TrangLichVanNien({ cheDau = "ngay" }: { cheDau?: CheDoLi
                       >
                         {C.lapLaSoNgayNay}
                       </Link>
+                      <Link className="alt-link-line" href={`/bat-tu#ngay=${kqAmSangDuong.ngay.duong.year}-${String(kqAmSangDuong.ngay.duong.month).padStart(2,"0")}-${String(kqAmSangDuong.ngay.duong.day).padStart(2,"0")}`}>Lập Bát Tự cho ngày này →</Link>
                     </>
                   ) : (
                     <p className="alt-loi-txt" role="alert">{kqAmSangDuong.loi}</p>

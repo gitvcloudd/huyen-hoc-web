@@ -1,8 +1,5 @@
-# Kho lời Bát Tự nền v1: Dịch Mã, Không Vong & Môi trường sống (Chương 8, Chương 9)
-# Diễn giải thực tế về di chuyển, chỗ ở, sự độc lập; tuyệt đối không mê tín hù dọa.
-
+# R15.1: biên tập theo đặc tả; giữ điều kiện và nguồn căn cứ.
 muc_loi:
-  # ==================== DỊCH MÃ TỬ BÌNH THEO TRỤ (Chương 8) ====================
   - id: "BT.TS.DM.NAM"
     loai: "cau_bo_sung"
     chuong: 8
@@ -19,13 +16,12 @@ muc_loi:
     viec_nen_lam: "Chuẩn bị tâm thế tự lập và chủ động xây mạng lưới người quen tại nơi ở mới."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có xu hướng sớm bước ra khỏi phạm vi sinh hoạt gần gia đình để đi học, thực tập hoặc gây dựng công việc ở một nơi khác. Việc thay đổi môi trường ngay từ chặng đầu giúp bạn dạn dĩ và tự xoay xở tốt hơn."
-      - "Cuộc sống của bạn thường gắn với một lần chuyển địa bàn sinh sống đáng kể so với quê quán ban đầu. Dù đôi khi nhớ nhà, bạn vẫn tìm thấy nhiều cơ hội mở mang kiến thức và công việc ở nơi đất mới."
-
+      - "Bạn dễ rời môi trường gần gia đình từ sớm để học hành hoặc gây dựng công việc. Những lần tự xoay xở ở nơi mới thường khiến bạn dạn dĩ hơn."
+      - "Việc học hoặc mưu sinh có thể đưa bạn rời nơi quen thuộc ngay từ chặng đầu. Những trải nghiệm sớm bên ngoài thường rèn thêm sự dạn dĩ và khả năng tự lo."
   - id: "BT.TS.DM.THANG"
     loai: "cau_bo_sung"
     chuong: 8
@@ -33,7 +29,7 @@ muc_loi:
     chu_de: "di_xa"
     cuc: "trung"
     muc: 2
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "DC-01"
     nguon_can_cu:
@@ -42,13 +38,12 @@ muc_loi:
     viec_nen_lam: "Giữ điều khoản thuê nhà linh hoạt và sắp xếp đồ đạc gọn nhẹ để tiện di chuyển theo công việc."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Công việc của bạn dễ kéo theo nhiều chuyến đi công tác, gặp gỡ đối tác bên ngoài hoặc những đợt chuyển khu vực làm việc theo từng dự án. Khi được di chuyển và tiếp xúc môi trường mới, đầu óc bạn thường linh hoạt hơn ngồi cố định một chỗ."
-      - "Chỗ ở và lịch sinh hoạt của bạn hay thay đổi theo chính bước chuyển nghề nghiệp ở giai đoạn trưởng thành. Giữ sẵn phương án đi lại thuận tiện và không chất quá nhiều đồ đạc cồng kềnh giúp bạn chuyển chỗ nhẹ nhàng."
-
+      - "Công việc dễ có những chuyến đi, gặp gỡ bên ngoài hoặc thay đổi nơi làm theo từng đợt. Tiếp xúc môi trường mới thường khiến bạn hứng thú hơn ngồi mãi một chỗ."
+      - "Bạn dễ có công việc cần đi lại, gặp gỡ hoặc làm ở nhiều nơi. Sự thay đổi môi trường thường đem thêm hứng thú và cách nhìn thực tế mới."
   - id: "BT.TS.DM.NGAY"
     loai: "cau_bo_sung"
     chuong: 8
@@ -65,13 +60,12 @@ muc_loi:
     viec_nen_lam: "Thống nhất sớm với gia đình về kế hoạch đi xa hoặc sắp xếp chỗ ở ổn định từng chặng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn không hợp cảm giác bị trói chân quá lâu trong một nếp sống lặp đi lặp lại mà hay tự tìm cớ đi đây đi đó cho thoáng đầu. Ngay cả trong đời sống gia đình, những chuyến đi chung hoặc đổi gió cuối tuần giúp không khí dễ chịu hơn."
-      - "Bạn có khả năng thích nghi nhanh khi chuyển sang một khu phố hay thành phố khác sinh sống cùng người thân. Tuy nhiên, nếu dời chỗ ở quá liên tục mà thiếu kế hoạch dài hạn, bạn sẽ dễ tốn kém chi phí sắp đặt lại từ đầu."
-
+      - "Một nếp sống lặp lại quá lâu dễ khiến bạn muốn đi đâu đó cho thư thái. Những chuyến đi cùng người thân cũng có thể đem thêm câu chuyện và sự gần gũi."
+      - "Bạn thường cần những lần ra ngoài, đổi nơi sinh hoạt để đầu óc thư thái. Nếu được cùng người thân trải nghiệm một chuyến đi, đời sống chung cũng dễ có thêm niềm vui."
   - id: "BT.TS.DM.GIO"
     loai: "cau_bo_sung"
     chuong: 8
@@ -88,13 +82,12 @@ muc_loi:
     viec_nen_lam: "Ưu tiên nhà ở gần trục giao thông thuận tiện và giữ thể lực tốt cho những chuyến đi xa."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Ngay cả khi công việc đã vào guồng ổn định, bạn vẫn có duyên đi lại nhiều ở giai đoạn trung niên hoặc làm việc với các đối tác ở xa. Nhờ duy trì hoạt động bên ngoài vừa phải, tinh thần của bạn về sau vẫn giữ được sự nhanh nhẹn."
-      - "Kế hoạch chỗ ở của bạn ở chặng sau có thể gắn với nhu cầu chuyển tới nơi thoáng hơn, thuận tiện đi lại hoặc có thêm một chốn đi về thứ hai. Việc tính sớm yếu tố giao thông và tiện ích y tế giúp bạn chọn nơi cư trú bền vững."
-
+      - "Ở chặng giữa và chặng sau, bạn vẫn dễ có việc đi lại hoặc kết nối với người ở xa. Hoạt động vừa sức bên ngoài thường khiến đời sống bớt đơn điệu."
+      - "Các mối liên hệ ở xa hoặc việc đi lại có thể còn theo bạn tới chặng sau. Hoạt động ngoài nhà vừa sức sẽ làm những ngày tháng ấy bớt lặp lại."
   - id: "BT.TS.DM.MANH_PHAI"
     loai: "cau_bo_sung"
     chuong: 8
@@ -111,13 +104,12 @@ muc_loi:
     viec_nen_lam: "Sắp xếp lịch công tác gọn theo từng đợt để cân bằng thời gian nghỉ ngơi ở nhà."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn không phải người thay đổi địa chỉ liên tục, nhưng vẫn hay có những đợt đi lại ngắn ngày vì công việc hoặc việc riêng gia đình. Sau mỗi chuyến đi như vậy, bạn thường thích quay về đúng góc sinh hoạt quen thuộc của mình để hồi sức."
-      - "Mức độ xê dịch của bạn nằm ở quãng vừa phải, đủ để mở rộng góc nhìn mà vẫn giữ được nền sinh hoạt ổn định. Khi có cơ hội đào tạo hay làm dự án ngắn hạn ở xa, bạn nên cân nhắc tham gia để đổi mới nhịp làm việc."
-
+      - "Bạn vẫn có những đợt đi lại ngắn ngày, dù không thường xuyên đổi chỗ ở. Sau mỗi chuyến đi, nơi quen thuộc lại là chỗ bạn muốn trở về nghỉ ngơi."
+      - "Bạn có thể đi vì việc chung hoặc chuyện gia đình rồi lại muốn trở về chỗ quen. Những chuyến ngắn thường hợp hơn cảm giác phải thay đổi nơi sống liên tục."
   - id: "BT.TS.DM.AN_TINH"
     loai: "cau_bo_sung"
     chuong: 8
@@ -133,14 +125,12 @@ muc_loi:
     viec_nen_lam: "Đầu tư chăm chút nơi ở cố định thay vì chuyển đổi chỗ ở quá thường xuyên."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn chuộng sự quen thuộc và an ổn, thường mất thời gian làm quen khi chuyển tới một khu vực hoàn toàn xa lạ. Một khi đã tìm được chỗ ở hợp nếp sinh hoạt, bạn có xu hướng gắn bó lâu dài và chăm chút góc sống rất kỹ."
-      - "Thay vì thay đổi chỗ ở liên tục để tìm vận may, bạn lại rèn được tay nghề vững hơn khi ổn định chỗ ngồi và mở rộng mạng lưới ngay tại địa bàn đang sống. Sự bền rễ ấy cũng giúp tích sản nhà cửa theo năm tháng dễ tụ hơn."
-
-  # ==================== KHÔNG GIAN SỐNG (MT-02, MT-03) ====================
+      - "Bạn thích nơi quen thuộc và cần thời gian thích nghi khi chuyển tới chỗ mới. Một khi đã thấy hợp nếp sống, bạn thường muốn gắn bó và chăm chút lâu dài."
+      - "Khi đã tìm được nơi hợp thói quen, bạn thường muốn ở lâu và chăm chút kỹ. Việc chuyển tới vùng xa lạ cần thêm thời gian chuẩn bị để cảm thấy yên tâm."
   - id: "BT.TS.MT.NONG"
     loai: "cau_bo_sung"
     chuong: 8
@@ -153,17 +143,16 @@ muc_loi:
     ma_the: "MT-03"
     nguon_can_cu:
       - "Môi trường sống theo điều hòa mùa sinh (MT-02, MT-03 - mùa nóng)"
-    ly: "Sinh vào giai đoạn nắng nóng, bạn dễ thấy thư thái trong không gian thông gió tốt và nhiều cây xanh."
+    ly: "Mùa sinh hoặc cục thế thiên ấm nóng, hợp không gian thông thoáng, dịu nắng và có cây xanh."
     viec_nen_lam: "Ưu tiên nơi ở thoáng khí, có bóng mát hoặc gần mặt nước và tách khu bếp khỏi bàn làm việc."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Về không gian sinh hoạt, bạn dễ giữ đầu óc tỉnh táo ở những căn phòng thoáng gió, có ánh sáng dịu và tầm nhìn hướng ra cây xanh hay mặt nước. Nếu ở nơi quá bí bách hoặc nóng nực về chiều, tâm trạng bạn rất nhanh căng và dễ cáu."
-      - "Khi chọn thuê hoặc mua nhà ở, tiêu chí thông gió tự nhiên và độ yên tĩnh đáng được ưu tiên hơn diện tích hào nhoáng. Bày thêm vài chậu cây nhỏ ở góc bàn làm việc cũng mang lại cảm giác dễ chịu trong những ngày làm việc căng."
-
+      - "Bạn thường dễ chịu hơn ở nơi thoáng, dịu nắng và có góc nhìn ra cây xanh. Những chiều oi bức, một khoảng nghỉ mát mẻ cũng khiến sinh hoạt nhẹ nhàng hơn."
+      - "Một nơi ở thông thoáng, tránh nắng gắt thường hợp với bạn. Có thể chăm chút thêm bóng mát và ánh sáng dịu ở góc nghỉ quen thuộc."
   - id: "BT.TS.MT.LANH"
     loai: "cau_bo_sung"
     chuong: 8
@@ -176,17 +165,16 @@ muc_loi:
     ma_the: "MT-03"
     nguon_can_cu:
       - "Môi trường sống theo điều hòa mùa sinh (MT-02, MT-03 - mùa lạnh)"
-    ly: "Sinh vào giai đoạn thời tiết lạnh ẩm, bạn hợp căn nhà đón nắng sáng tự nhiên, khô ráo và ấm áp."
+    ly: "Mùa sinh hoặc cục thế thiên mát lạnh, hợp căn nhà đón nắng sớm, khô ráo và ấm áp."
     viec_nen_lam: "Chọn phòng có cửa sổ đón nắng, tránh khu vực ẩm thấp thiếu ánh sáng mặt trời."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn thấy dễ chịu và làm việc có tinh thần hơn hẳn trong những căn phòng khô ráo, đón được nắng tự nhiên và có ánh đèn ấm vào buổi tối. Ngược lại, nhà ở ẩm thấp hoặc thiếu cửa sổ rất dễ khiến bạn thấy uể oải kéo dài."
-      - "Lúc cân nhắc chỗ ở mới, bạn nên kiểm tra kỹ hướng nắng, độ thoáng của tầng phòng và khả năng chống nồm ẩm theo mùa. Một góc làm việc gọn gàng cạnh cửa sổ sáng sẽ giúp bạn giữ sự tập trung tốt hơn nhiều."
-
+      - "Bạn thường thấy dễ chịu hơn ở căn phòng khô ráo, có nắng sớm và đủ ấm về tối. Một góc sinh hoạt sáng sủa sẽ hợp hơn nơi ẩm bí lâu ngày."
+      - "Nơi ở đón được nắng nhẹ và giữ khô thoáng thường đem lại cảm giác dễ chịu cho bạn. Lúc trời lạnh, nên chăm chút sự ấm áp ở chỗ nghỉ."
   - id: "BT.TS.MT.CAN"
     loai: "cau_bo_sung"
     chuong: 8
@@ -203,14 +191,12 @@ muc_loi:
     viec_nen_lam: "Tách bạch góc đặt bàn làm việc khỏi giường ngủ để giữ chất lượng nghỉ ngơi."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Môi trường sống phù hợp với bạn là nơi sạch sẽ, ánh sáng tự nhiên vừa đủ và có góc làm việc tách riêng khỏi chỗ nghỉ ngơi. Bạn dễ giữ nếp sinh hoạt ổn định hơn khi đồ đạc trong nhà được sắp xếp theo trật tự rõ ràng."
-      - "Bạn ít bị phụ thuộc thái quá vào vị trí địa lý cụ thể, miễn là chỗ ở thuận tiện đi lại và không quá ồn ào vào ban đêm. Luôn dành một khoảng nhỏ yên tĩnh để đọc sách hay rà việc cuối ngày sẽ giúp tinh thần nhẹ nhõm hơn."
-
-  # ==================== KHÔNG VONG (Chương 8 & Chương 9) ====================
+      - "Nơi ở sạch sẽ, sáng vừa đủ và có góc nghỉ tách khỏi chỗ làm thường hợp với bạn. Sắp xếp gọn gàng cũng khiến việc giữ nếp sinh hoạt dễ hơn."
+      - "Một không gian gọn và dễ chịu sẽ thuận cho sinh hoạt đều đặn. Bạn có thể bắt đầu từ việc sắp lại những thứ mình dùng mỗi ngày."
   - id: "BT.TS.KV.NAM"
     loai: "cau_bo_sung"
     chuong: 8
@@ -226,13 +212,12 @@ muc_loi:
     viec_nen_lam: "Chủ động tự tạo nền tảng nghề nghiệp và tích lũy riêng thay vì chờ chia phần chung."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn ít có thói quen ỷ lại vào nền tảng sẵn có của họ hàng bên cha mẹ mà thường tự tìm đường lập thân khá sớm. Khoảng cách địa lý hoặc nếp sống riêng khiến bạn quen tự xoay xở những cột mốc lớn của bản thân."
-      - "Chuyện tài sản hay chỗ dựa truyền từ thế hệ trước ít khi rơi sẵn vào tay bạn một cách dễ dàng. Bù lại, chính sự tự lập ngay từ sớm lại rèn cho bạn tính chủ động và không phụ thuộc vào ai."
-
+      - "Bạn thường tự tìm hướng lập thân thay vì dựa nhiều vào họ hàng. Khoảng cách địa lý hoặc cách sống riêng khiến những việc lớn có phần phải tự thu xếp."
+      - "Bạn ít trông chờ họ hàng sắp sẵn con đường cho mình. Do khoảng cách hoặc nếp sống riêng, nhiều lựa chọn quan trọng thường được bạn tự cân nhắc từ sớm."
   - id: "BT.TS.KV.THANG"
     loai: "cau_bo_sung"
     chuong: 9
@@ -248,13 +233,12 @@ muc_loi:
     viec_nen_lam: "Kiểm tra kỹ vai trò và quyền lợi thực tế trước khi ký hợp đồng gắn bó dài hạn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn hay nhìn thấy khoảng trống hoặc điều bất hợp lý trong cách tổ chức cũ, nên khó hòa nhập hoàn toàn vào những môi trường rập khuôn cứng nhắc. Khi đi theo chuyên môn độc lập hoặc nhóm dự án linh hoạt, bạn thường thấy nhẹ đầu hơn."
-      - "Trong quan hệ đồng nghiệp hay anh chị em cùng trang lứa, bạn chọn lọc rất kỹ người để trao đổi sâu chứ không giao du ào ạt. Lúc nhận việc mới, bạn nên hỏi rõ quyền tự quyết của mình thay vì chỉ nghe lời giới thiệu chung chung."
-
+      - "Bạn dễ thấy những điều chưa hợp lý trong cách tổ chức cũ. Một công việc có sự chủ động hoặc nhóm biết lắng nghe thường khiến bạn thoải mái hơn nơi quá rập khuôn."
+      - "Bạn khó thấy thoải mái ở nơi không chấp nhận câu hỏi hay cách nghĩ khác. Khi có quyền chủ động chuyên môn, bạn thường dễ tập trung và tìm ra hướng riêng hơn."
   - id: "BT.TS.KV.NGAY"
     loai: "cau_bo_sung"
     chuong: 9
@@ -270,13 +254,12 @@ muc_loi:
     viec_nen_lam: "Trao đổi rõ với bạn đời về nhu cầu thời gian riêng để tránh hiểu nhầm là lạnh nhạt."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Dù rất quan tâm tới người thân, bạn vẫn luôn cần một khoảng không gian riêng để tự sắp xếp suy nghĩ mỗi ngày. Nếu bạn giữ im lặng quá lâu mà không giải thích, người gần gũi nhất có thể hiểu nhầm rằng bạn đang giữ khoảng cách."
-      - "Trong những quyết định chung của gia đình riêng, bạn ít khi bị cuốn theo cảm tính nhất thời mà thường lùi lại một bước để cân nhắc kỹ. Nói rõ nhu cầu riêng của bản thân ngay từ đầu giúp đôi bên dễ thông cảm hơn."
-
+      - "Dù thương người thân, bạn vẫn cần lúc ở riêng để thu xếp suy nghĩ. Nói rõ nhu cầu ấy sẽ tránh việc im lặng bị hiểu nhầm thành xa cách."
+      - "Khoảng yên tĩnh là nhu cầu riêng, dù bạn vẫn quan tâm sâu tới gia đình. Một lời giải thích ngắn sẽ khiến người thân biết mình đang cần nghỉ, thay vì nghĩ rằng bị xa lánh."
   - id: "BT.TS.KV.GIO"
     loai: "cau_bo_sung"
     chuong: 9
@@ -288,17 +271,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Không Vong tại trụ Giờ - Tài liệu 10"
-    ly: "Không Vong tại trụ Giờ gợi ý nếp sống tuổi lớn độc lập, giữ ranh giới tài chính và sinh hoạt gọn gàng."
+    ly: "Không Vong tại trụ Giờ gợi ý nếp sống tuổi lớn độc lập, tách bạch chuyện tiền bạc và giữ nếp sinh hoạt gọn gàng."
     viec_nen_lam: "Chuẩn bị kế hoạch tài chính tự chủ và không ràng buộc quá chặt vào kỳ vọng lên con cái."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Ở chặng sau, bạn có xu hướng thích giữ đời sống gọn nhẹ, ít vướng bận chuyện chung đụng và tôn trọng lối sống riêng của thế hệ sau. Nhờ tâm thế tự chủ ấy, bạn không đặt nặng việc phải dựa dẫm tài chính vào con cháu."
-      - "Trong những kế hoạch dài hạn cuối chặng công việc, bạn nên rà kỹ các điều khoản giấy tờ để tránh còn phần việc bỏ ngỏ kéo dài sang giai đoạn nghỉ ngơi. Càng tinh giản thủ tục sớm, tuổi trung niên trở đi của bạn càng thảnh thơi."
-
+      - "Càng về sau, bạn càng thích sống gọn nhẹ và tôn trọng lựa chọn riêng của con cháu. Sự tự chủ đem lại yên tâm, nhưng vẫn có thể đi cùng việc nhận sự chăm sóc."
+      - "Bạn thường muốn chặng sau ít vướng bận và không can thiệp quá sâu vào đời sống con cháu. Có thể giữ sự tự chủ mà vẫn để người thân được hỏi han, đỡ đần."
   - id: "BT.TS.KV.KHONG"
     loai: "cau_bo_sung"
     chuong: 9
@@ -311,12 +293,12 @@ muc_loi:
     nguon_can_cu:
       - "Nguyên cục không có trụ rơi vào Không Vong"
     ly: "Các trụ nguyên cục đều đứng chắc vị trí, ít mang dấu hiệu trống trải hay hụt chỗ tựa đột ngột."
-    viec_nen_lam: "Duy trì thói quen lưu trữ hồ sơ và kiểm tra chéo các điều khoản cam kết dài hạn."
+    viec_nen_lam: "Duy trì thói quen lưu trữ hồ sơ và rà soát kỹ các điều khoản cam kết dài hạn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Mối liên kết giữa công việc, gia đình và kết quả thực tế của bạn giữ được tính liền mạch tương đối rõ, ít bị cảm giác hẫng hụt khi chuyển giai đoạn. Khi bạn đầu tư công sức vào một nền tảng cụ thể, kết quả thu về thường bám sát kỳ vọng."
-      - "Bạn dễ cảm thấy yên tâm khi mọi cam kết với người xung quanh đều có bằng chứng giấy tờ và người chịu trách nhiệm rành mạch. Tiếp tục giữ nguyên tắc ký xác nhận sau mỗi thỏa thuận quan trọng giúp mọi việc vận hành êm xuôi."
+      - "Mối liên kết giữa công việc, gia đình và kết quả thực tế của bạn có tính liền mạch nên ít bị hụt hẫng khi chuyển giao giữa các giai đoạn."
+      - "Công việc, gia đình và điều bạn gây dựng thường giữ được sự liền mạch. Khi chuyển sang một giai đoạn khác, bạn ít có cảm giác mọi công sức trước đó trở nên xa rời."

@@ -6,7 +6,7 @@ import { useRouter } from "next/navigation";
 import { TieuDeCongCu } from "@/components/khung/DauTrang";
 import { PhieuTaoHoSo } from "@/components/nhap/FormMonRieng";
 import { DA_LAP, HO_SO_UI as C, KHUNG } from "@/chu/vi";
-import { useDanhSach } from "@/components/khung/DaLap";
+import { useDanhSach } from "@/lib/use-ho-so";
 import { DS, DS_TOI_DA, duongDan, GIA_BAT_TU, GIA_TU_VI, ngayHien, nhapDanhSach, xuatDanhSach, type HoSo } from "@/lib/ho-so";
 
 export default function TrangHoSo() {
@@ -15,6 +15,8 @@ export default function TrangHoSo() {
   const [tuKhoa, setTuKhoa] = useState("");
   const [hoSoSua, setHoSoSua] = useState<HoSo | null>(null);
   const [hoanTac, setHoanTac] = useState<{ cau: string; ds: HoSo[] } | null>(null);
+  const [choXacNhanXoaHet, setChoXacNhanXoaHet] = useState(false);
+  useEffect(() => { if (!choXacNhanXoaHet) return; const t = setTimeout(() => setChoXacNhanXoaHet(false), 5000); return () => clearTimeout(t); }, [choXacNhanXoaHet]);
   const [bao, setBao] = useState("");
   const tep = useRef<HTMLInputElement>(null);
 
@@ -66,10 +68,10 @@ export default function TrangHoSo() {
 
   const congCuHoSo = (
     <div className="alt-hs-tools">
-      <button type="button" className="alt-btn-sec" onClick={() => cuonToi("tao-ho-so")}>+ Tạo hồ sơ mới</button>
+      <button type="button" className="alt-btn-pri" onClick={() => cuonToi("tao-ho-so")}>+ Tạo hồ sơ mới</button>
       {ds.length ? <button type="button" className="alt-btn-sec" onClick={xuat}>{DA_LAP.xuat}</button> : null}
       <button type="button" className="alt-btn-sec" onClick={() => tep.current?.click()}>{DA_LAP.nhap}</button>
-      {ds.length ? <button type="button" className="alt-btn-sec" onClick={() => xoa()}>{DA_LAP.xoaHet}</button> : null}
+      {ds.length ? <button type="button" className="alt-btn-sec is-danger" onBlur={() => setChoXacNhanXoaHet(false)} onClick={() => { if (choXacNhanXoaHet) { xoa(); setChoXacNhanXoaHet(false); } else setChoXacNhanXoaHet(true); }}>{choXacNhanXoaHet ? "Xác nhận xóa hết?" : DA_LAP.xoaHet}</button> : null}
       <input ref={tep} type="file" accept="application/json,.json" hidden aria-label={DA_LAP.nhap} onChange={(e) => nhap(e.target.files?.[0])} />
     </div>
   );
@@ -150,7 +152,7 @@ export default function TrangHoSo() {
                     <div className="alt-hs-act">
                       <Link className="alt-btn-sec is-mon" href={duongDan(h, "tu-vi")}>{KHUNG.monTuVi} →</Link>
                       <Link className="alt-btn-sec is-mon" href={duongDan(h, "bat-tu")}>{KHUNG.monBatTu} →</Link>
-                      <button
+                      <div className="alt-hs-act-sub"><button
                         type="button"
                         className="alt-btn-sec"
                         onClick={() => {
@@ -167,7 +169,7 @@ export default function TrangHoSo() {
                         onClick={() => xoa(h.ma, h.ten || ngayHien(h))}
                       >
                         ×
-                      </button>
+                      </button></div>
                     </div>
                   </li>
                 ))}

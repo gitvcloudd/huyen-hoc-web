@@ -1,10 +1,11 @@
-// Chụp bộ ảnh đối chiếu alt-thien-ban Vòng 2 ở khổ 1440 và 390 (dpr 3), chế độ Sáng (giấy dó) và Tối (mực huyền).
-// Gồm 11 ảnh viewport × 2 khổ × 2 chế độ (44 ảnh) + 8 ảnh fullPage cho / và /tu-vi (tổng 52 ảnh), dùng lá số giả.
+// Chụp các màn Lam Ngọc ở bảy khổ, hai chế độ, dùng hồ sơ giả.
 import fs from "node:fs";
+import { chupDai } from "./chup_dai.mjs";
 import path from "node:path";
 import { BAT_TU, TU_VI, chromium, den, moTrang } from "./chung.mjs";
 
 const dir = process.argv[2] || "../docs/thiet_ke/alt_thien_ban_anh";
+const kho = process.argv[3]?.split(",").map(Number) ?? [320, 390, 768, 1024, 1280, 1440, 2048];
 fs.mkdirSync(dir, { recursive: true });
 
 const CA = [
@@ -37,7 +38,7 @@ const b = await chromium.launch();
 let loi = 0;
 let dem = 0;
 
-for (const w of [1440, 390]) {
+for (const w of kho) {
   for (const t of ["sang", "toi"]) {
     for (const c of CA) {
       const { ctx, p } = await moTrang(b, w, t, { reducedMotion: "reduce" });
@@ -58,7 +59,9 @@ for (const w of [1440, 390]) {
       await p.screenshot({ path: path.join(dir, `alt_${w}_${t}_${c.ten}.png`) });
       dem++;
       if (c.full) {
-        await p.screenshot({ path: path.join(dir, `alt_${w}_${t}_${c.ten}_full.png`), fullPage: true });
+        await p.evaluate(async()=>{for(let y=0;y<document.body.scrollHeight;y+=900){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,20));}window.scrollTo(0,0);});
+        await p.addStyleTag({content:"*{backdrop-filter:none!important;animation:none!important}.vtc-reveal{opacity:1!important;translate:none!important}"});
+        await chupDai(p,path.join(dir, `alt_${w}_${t}_${c.ten}_full.png`));
         dem++;
       }
       await ctx.close();

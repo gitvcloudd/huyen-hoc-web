@@ -1,8 +1,5 @@
-# Kho lời Bát Tự nền v1: Đại vận & Lưu niên (Chương 10 - tab Vận trình)
-# Tuyệt đối không phán tốt/xấu, cát/hung, hên/xui; chỉ nêu chủ đề công việc, đời sống và việc nên làm thực tế.
-
+# R15.1: biên tập theo đặc tả; giữ điều kiện và nguồn căn cứ.
 muc_loi:
-  # ==================== 10 MỤC ĐẠI VẬN (cột Ý chính bảng 10 Đại vận) ====================
   - id: "BT.VAN.DV.TY_KIEN"
     loai: "van_trinh"
     chuong: 10
@@ -16,12 +13,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Tỷ Kiên"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn ưu tiên sự tự chủ khi làm việc và sẵn sàng cạnh tranh ngang hàng, cần giữ ranh giới chia phần rõ ràng."
-
+      - "Bạn muốn tự quyết nhiều hơn trong nghề nghiệp và hợp tác trên thế ngang hàng. Việc chia trách nhiệm cần rõ để sự cạnh tranh không lấn át tình đồng nghiệp."
+      - "Sự tự chủ trở thành điều quan trọng với bạn. Khi cùng làm, mỗi bên cần được ghi nhận đúng công sức và có khoảng riêng để phát triển nghề."
+    ly: "Bạn muốn tự quyết nhiều hơn trong nghề nghiệp và hợp tác trên thế ngang hàng."
   - id: "BT.VAN.DV.KIEP_TAI"
     loai: "van_trinh"
     chuong: 10
@@ -35,12 +33,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Kiếp Tài"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có xu hướng mở rộng quan hệ cộng sự mới và xoay vòng tiền bạc khá mạnh, nên tránh góp vốn làm ăn chung nếu thiếu giấy tờ rõ ràng."
-
+      - "Quan hệ cộng sự có thể mở rộng, kéo theo việc góp tiền hoặc cùng làm ăn. Bạn cần cân nhắc lời mời hợp tác, tránh nhận phần rủi ro quá sức."
+      - "Những cuộc gặp gỡ mới dễ dẫn tới dự định chung. Trước khi bỏ vốn, cần hiểu rõ ai chịu trách nhiệm và khoản nào mình có thể chấp nhận mất."
+    ly: "Quan hệ cộng sự có thể mở rộng, kéo theo việc góp tiền hoặc cùng làm ăn."
   - id: "BT.VAN.DV.THUC_THAN"
     loai: "van_trinh"
     chuong: 10
@@ -54,12 +53,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Thực Thần"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn chú trọng làm ra sản phẩm bằng tay nghề, truyền đạt kinh nghiệm và chăm sóc nhịp sống đều đặn."
-
+      - "Tay nghề và những việc tự làm được là chỗ dựa của chặng này. Bạn cũng quan tâm hơn tới việc chia sẻ kinh nghiệm và duy trì sinh hoạt điều độ."
+      - "Niềm vui thường đến từ việc làm ra thứ hữu ích, hướng dẫn người khác hoặc chăm chút đời sống. Thành quả bền cần cả sự chuyên tâm lẫn thời gian nghỉ ngơi."
+    ly: "Tay nghề và những việc tự làm được là chỗ dựa của chặng này."
   - id: "BT.VAN.DV.THUONG_QUAN"
     loai: "van_trinh"
     chuong: 10
@@ -73,12 +73,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Thương Quan"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn dễ đổi mới cách làm, thử thách chuyên môn cao và cần lưu ý cách góp ý khi làm việc với cấp trên."
-
+      - "Nhu cầu thử cách mới và khẳng định chuyên môn rõ hơn. Khi chưa đồng ý với người quản lý, bạn cần nói có căn cứ để ý tưởng được nghe đầy đủ."
+      - "Bạn muốn thay đổi điều đã cũ và làm việc theo cách riêng. Sự sáng tạo đáng quý, nhưng lời phản biện quá gay gắt có thể che mất điều đúng mình muốn nói."
+    ly: "Nhu cầu thử cách mới và khẳng định chuyên môn rõ hơn."
   - id: "BT.VAN.DV.THIEN_TAI"
     loai: "van_trinh"
     chuong: 10
@@ -92,12 +93,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Thiên Tài"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn mở rộng giao dịch bên ngoài, có nhiều đầu việc xoay dòng tiền và cơ hội làm thêm."
-
+      - "Cơ hội làm ăn và gặp gỡ bên ngoài có thể nhiều hơn. Bạn cần nhìn cả phần vốn, thời gian và công sức trước khi nhận thêm một việc mới."
+      - "Sự linh hoạt đem tới nhiều mối quen biết và nguồn thu khác nhau. Đừng vì thấy cơ hội liên tiếp mà dồn hết khoản dự phòng vào những việc chưa hiểu kỹ."
+    ly: "Cơ hội làm ăn và gặp gỡ bên ngoài có thể nhiều hơn."
   - id: "BT.VAN.DV.CHINH_TAI"
     loai: "van_trinh"
     chuong: 10
@@ -111,12 +113,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Chính Tài"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn ưu tiên thu nhập ổn định, quản lý ngân sách gia đình chặt chẽ và tích lũy từng bước."
-
+      - "Bạn chú trọng nguồn thu đều, trách nhiệm gia đình và khoản dành dụm lâu dài. Những lựa chọn vừa sức thường hợp hơn việc đánh đổi sự yên ổn để kiếm nhanh."
+      - "Thu xếp tiền bạc cho mái nhà trở thành mối quan tâm rõ. Bạn có thể đi từng bước, giữ chi tiêu chừng mực và dành riêng phần cần thiết cho tương lai."
+    ly: "Bạn chú trọng nguồn thu đều, trách nhiệm gia đình và khoản dành dụm lâu dài."
   - id: "BT.VAN.DV.THAT_SAT"
     loai: "van_trinh"
     chuong: 10
@@ -130,12 +133,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Thất Sát"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn thường phải gánh trọng trách lớn, chịu áp lực tiến độ cao và rèn khả năng xử lý việc khó."
-
+      - "Trách nhiệm lớn hoặc việc khó có thể đòi hỏi bạn quyết đoán hơn. Sắp thứ tự cần làm và nhờ người cùng gánh sẽ bớt phải chịu sức ép một mình."
+      - "Đây là chặng dễ có những việc buộc bạn phải đứng ra xử lý. Bản lĩnh cần đi cùng cách lượng sức, không phải nhận mọi thử thách chỉ để chứng tỏ mình."
+    ly: "Trách nhiệm lớn hoặc việc khó có thể đòi hỏi bạn quyết đoán hơn."
   - id: "BT.VAN.DV.CHINH_QUAN"
     loai: "van_trinh"
     chuong: 10
@@ -149,12 +153,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Chính Quan"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn làm việc theo khuôn khổ tổ chức, giữ uy tín chức trách và chuẩn hóa giấy tờ rõ ràng."
-
+      - "Bạn quan tâm hơn tới uy tín, vai trò đảm nhận và việc làm đúng điều đã cam kết. Giấy tờ cùng trách nhiệm chung cần được thu xếp rõ ràng."
+      - "Công việc có phép tắc và danh dự nghề nghiệp trở nên đáng lưu tâm. Sự nghiêm túc sẽ có ích nếu vẫn chừa chỗ cho cách giải quyết phù hợp từng hoàn cảnh."
+    ly: "Bạn quan tâm hơn tới uy tín, vai trò đảm nhận và việc làm đúng điều đã cam kết."
   - id: "BT.VAN.DV.THIEN_AN"
     loai: "van_trinh"
     chuong: 10
@@ -168,12 +173,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Thiên Ấn"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn đi sâu vào kỹ thuật riêng, điều chỉnh nếp sinh hoạt và suy ngẫm hướng đi dài hạn."
-
+      - "Bạn muốn đào sâu một chuyên môn và suy xét lại hướng đi lâu dài. Cần giữ sinh hoạt đều, tránh để những điều đang nghĩ khiến mình xa dần người gần gũi."
+      - "Thời gian tự học và tìm hiểu điều riêng có ý nghĩa hơn với bạn. Những suy nghĩ sâu sẽ hữu ích khi được thử bằng việc làm và trao đổi với người đáng tin."
+    ly: "Bạn muốn đào sâu một chuyên môn và suy xét lại hướng đi lâu dài."
   - id: "BT.VAN.DV.CHINH_AN"
     loai: "van_trinh"
     chuong: 10
@@ -187,13 +193,13 @@ muc_loi:
       - "Vận trình theo Thập Thần Đại vận - Chính Ấn"
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn chú tâm học tập nâng bằng cấp, củng cố hậu cần gia đình và đón nhận hỗ trợ từ người đi trước."
-
-  # ==================== 10 MỤC LƯU NIÊN (Chương 10 - Từng năm) ====================
+      - "Việc học thêm, chuẩn bị kiến thức và nhận lời chỉ dẫn có thể giữ vai trò quan trọng. Bạn cũng dành tâm sức cho sự yên ổn của gia đình."
+      - "Bạn dễ muốn củng cố điều đã biết trước khi chọn bước tiếp theo. Sự dìu dắt từ người đi trước đáng quý, đồng thời cần tự quyết những việc thuộc về mình."
+    ly: "Việc học thêm, chuẩn bị kiến thức và nhận lời chỉ dẫn có thể giữ vai trò quan trọng."
   - id: "BT.VAN.LN.TY_KIEN"
     loai: "van_trinh"
     chuong: 10
@@ -205,16 +211,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Tỷ Kiên"
-    viec_nen_lam: "Làm rõ phần việc và tỷ lệ chia quyền lợi ngay trước khi nhận dự án chung."
+    viec_nen_lam: "Giữ sự tự chủ, trao đổi bình đẳng và nói rõ phần mình có thể đảm nhận."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
       - "Chủ đề nổi bật trong năm xoay quanh tính tự chủ công việc, sự cạnh tranh ngang hàng và nhu cầu kết nối lại với bạn bè hoặc đồng nghiệp cùng trang lứa."
-      - "Nhịp việc năm này đòi hỏi bạn tự đứng ra gánh vác nhiều khâu cốt lõi hơn trước, đồng thời giữ ranh giới sòng phẳng mỗi khi bàn chuyện hợp tác."
-
+      - "Bạn muốn tự quyết và trực tiếp lo những việc quan trọng hơn. Khi cùng làm với người ngang hàng, cần nói rõ trách nhiệm để tránh giành phần quyết định."
+      - "Những mối quan hệ bạn bè hoặc đồng nghiệp có thể được nối lại. Sự cạnh tranh có ích khi mỗi người vẫn tôn trọng lựa chọn và công sức của nhau."
   - id: "BT.VAN.LN.KIEP_TAI"
     loai: "van_trinh"
     chuong: 10
@@ -226,16 +232,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Kiếp Tài"
-    viec_nen_lam: "Khóa riêng quỹ dự phòng cá nhân và không đứng tên vay mượn hộ người khác."
+    viec_nen_lam: "Cân nhắc trước khi góp tiền hoặc nhận lời giúp; dành riêng phần cần cho gia đình."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Năm này xuất hiện nhiều giao dịch tập thể, lời mời hùn hạp hoặc các khoản chi đột xuất cho người thân, bạn bè cần kiểm soát kỹ."
-      - "Nhịp tương tác xã hội tăng lên kèm theo việc xoay vòng tiền bạc nhiều hơn, nhắc bạn phải tách rạch ròi tài khoản chung và riêng."
-
+      - "Các lời mời cùng làm hoặc khoản chi giúp người quen có thể nhiều hơn. Bạn cần xem kỹ phần tiền của mình trước khi nhận lời."
+      - "Chuyện chia sẻ tiền bạc và trách nhiệm dễ trở nên đáng lưu tâm. Việc nào là giúp đỡ, việc nào là góp vốn cần được phân biệt rõ."
+      - "Bạn dễ gặp thêm người cùng chí hướng. Nếu có dự định chung, đừng bỏ qua việc thỏa thuận cách dùng tiền và giải quyết khi bất đồng."
   - id: "BT.VAN.LN.THUC_THAN"
     loai: "van_trinh"
     chuong: 10
@@ -247,16 +253,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Thực Thần"
-    viec_nen_lam: "Đóng gói kết quả tay nghề thành sản phẩm hoặc tài liệu hoàn chỉnh và giữ giờ nghỉ đều."
+    viec_nen_lam: "Dành thời gian cho việc làm có ích, niềm vui vừa sức và chia sẻ điều mình biết."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Trọng tâm năm này hướng về việc làm ra sản phẩm cụ thể từ tay nghề riêng, chia sẻ kinh nghiệm và giữ sinh hoạt điều độ."
-      - "Bạn dễ có nhiều ý tưởng thực tế để cải thiện chất lượng chuyên môn, đồng thời dành thêm sự quan tâm tới đời sống tinh thần và bữa ăn giấc ngủ."
-
+      - "Tay nghề và việc làm ra điều hữu ích là điểm đáng chú ý. Bạn cũng có thể muốn chăm chút hơn cho bữa ăn, giấc ngủ và niềm vui riêng."
+      - "Một sở thích hoặc việc chuyên môn có thể đem lại thành quả rõ hơn. Dành thời gian chia sẻ kinh nghiệm cũng là điều có ý nghĩa."
+      - "Bạn quan tâm tới chất lượng những gì tự tay làm ra. Giữ sinh hoạt đều sẽ có ích hơn cố làm thật nhiều rồi nghỉ bù."
   - id: "BT.VAN.LN.THUONG_QUAN"
     loai: "van_trinh"
     chuong: 10
@@ -268,16 +274,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Thương Quan"
-    viec_nen_lam: "Trình bày đề xuất đổi mới kèm số liệu cụ thể và giữ giọng trao đổi mềm mỏng với người duyệt."
+    viec_nen_lam: "Trình bày điều muốn thay đổi kèm lý do rõ ràng và giữ giọng trao đổi chừng mực."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Năm này thúc đẩy nhu cầu đổi mới quy trình cũ, khẳng định dấu ấn chuyên môn cá nhân và nói thẳng điều bạn thấy chưa hợp lý."
-      - "Nhịp làm việc dễ nảy sinh nhiều tranh luận chuyên môn hoặc ý định thay đổi cách làm hiện tại, đòi hỏi bạn giữ bình tĩnh khi phản biện."
-
+      - "Bạn muốn thay đổi cách làm cũ và nói rõ điều chưa hợp lý. Cần để lời góp ý đi cùng lý lẽ, tránh khiến tranh luận trở thành bất hòa."
+      - "Ý tưởng mới và nhu cầu khẳng định chuyên môn dễ nổi bật. Người khác sẽ dễ nghe hơn khi bạn giải thích cụ thể điều muốn cải thiện."
+      - "Có những điều quen thuộc bạn không còn muốn làm theo. Trước khi thay đổi, cần xem cách mới có thực sự giải quyết được vấn đề hay không."
   - id: "BT.VAN.LN.THIEN_TAI"
     loai: "van_trinh"
     chuong: 10
@@ -289,16 +295,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Thiên Tài"
-    viec_nen_lam: "Rà lại các đầu việc phụ để tránh dàn trải và giữ một phần tiền mặt thanh khoản."
+    viec_nen_lam: "Tìm hiểu kỹ các lời mời cùng làm và giữ khoản tiền có thể dùng ngay khi cần."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Chủ đề chính của năm gắn với mở rộng quan hệ đối ngoại, giao dịch thương mại bên ngoài và nhiều lời mời hợp tác ngắn hạn."
-      - "Dòng tiền và cơ hội việc làm thêm trong năm luân chuyển khá nhanh, đòi hỏi bạn cân đối kỹ tính thanh khoản trước khi dồn vốn."
-
+      - "Các cuộc gặp gỡ hoặc cơ hội làm thêm có thể nhiều hơn. Khoản tiền phải dùng ngay cần được giữ riêng trước khi tính chuyện bỏ vốn."
+      - "Bạn dễ quan tâm tới một nguồn thu khác hoặc lời mời hợp tác ngắn hạn. Hãy hiểu rõ công việc trước khi dành nhiều thời gian và tiền bạc."
+      - "Quan hệ bên ngoài có thể mở thêm cơ hội làm ăn. Sự hào hứng cần đi cùng tính toán, nhất là khi có nhiều việc cùng đòi hỏi tiền."
   - id: "BT.VAN.LN.CHINH_TAI"
     loai: "van_trinh"
     chuong: 10
@@ -310,16 +316,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Chính Tài"
-    viec_nen_lam: "Lập bảng theo dõi thu chi hằng tháng và củng cố nguồn thu chính từ công việc ổn định."
+    viec_nen_lam: "Thu xếp khoản chi cần thiết, giữ nguồn thu vừa sức và quan tâm sự yên ổn của mái nhà."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Nhịp năm này thiên về giải quyết các bài toán thực tế như thu chi gia đình, tiền lương đều đặn và sắp xếp lại tài sản tích lũy."
-      - "Các quyết định lớn trong năm nghiêng nhiều về tính thực tế, cần bạn chăm chút đều đặn cho nguồn thu chính và trách nhiệm gia đình."
-
+      - "Thu chi gia đình và nguồn thu chính là những việc cần chăm lo. Bạn dễ muốn sắp xếp lại khoản dành dụm cho một mục tiêu thực tế."
+      - "Những lựa chọn thiết thực được đặt lên trước: tiền sinh hoạt, công việc ổn định và trách nhiệm với người nhà. Có kế hoạch vừa sức sẽ dễ theo đuổi lâu hơn."
+      - "Bạn có thể thấy cần thu vén kỹ hơn cho mái nhà. Chú ý những khoản nhỏ đều đặn thường hữu ích hơn chỉ chờ một nguồn thu lớn."
   - id: "BT.VAN.LN.THAT_SAT"
     loai: "van_trinh"
     chuong: 10
@@ -331,16 +337,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Thất Sát"
-    viec_nen_lam: "Sắp xếp thứ tự ưu tiên việc gấp, bảo vệ giấc ngủ và chia sẻ bớt phần việc phụ."
+    viec_nen_lam: "Chọn điều quan trọng để lo trước, nhờ người cùng chia sẻ và giữ thời gian nghỉ."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Áp lực tiến độ và những nhiệm vụ đòi hỏi quyết đoán cao nổi lên rõ hơn trong năm này, buộc bạn phải sắp xếp lại thứ tự ưu tiên."
-      - "Năm này mang tới những bài kiểm tra về sức chịu đựng và khả năng xử lý sự cố dứt điểm, nhắc bạn chú ý chăm sóc giấc ngủ và thời gian nghỉ sau giờ làm."
-
+      - "Việc khó hoặc thời hạn gấp có thể tạo sức ép rõ hơn. Bạn cần chọn điều quan trọng để làm trước và giữ thời gian nghỉ sau những đợt bận."
+      - "Có lúc bạn phải quyết nhanh hoặc đứng ra xử lý sự cố. Đừng vì trách nhiệm mà nhận cả những phần có thể nhờ người cùng làm."
+      - "Sức chịu đựng dễ được thử thách qua những yêu cầu mới. Chia nhỏ từng việc và nói sớm khi quá tải sẽ bớt căng thẳng kéo dài."
   - id: "BT.VAN.LN.CHINH_QUAN"
     loai: "van_trinh"
     chuong: 10
@@ -352,16 +358,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Chính Quan"
-    viec_nen_lam: "Đọc kỹ quy định, hoàn thiện hồ sơ giấy tờ và giữ đúng cam kết tiến độ với cấp trên."
+    viec_nen_lam: "Đọc kỹ giấy tờ, giữ đúng điều đã hẹn và thu xếp rõ phần trách nhiệm chung."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Trọng tâm năm nay liên quan nhiều tới quy trình tổ chức, đánh giá của cấp trên, thủ tục giấy tờ và trách nhiệm chức danh."
-      - "Nhịp công việc yêu cầu sự chuẩn mực, làm đúng quy định và hoàn thiện hồ sơ pháp lý hoặc chứng nhận nghề nghiệp minh bạch."
-
+      - "Trách nhiệm đảm nhận, đánh giá từ nơi làm việc và giấy tờ cần được chú ý. Điều đã cam kết nên kiểm tra kỹ để tránh thiếu sót không đáng có."
+      - "Bạn quan tâm hơn tới uy tín và việc làm đúng quy định. Những thủ tục chưa rõ cần hỏi lại thay vì đoán theo kinh nghiệm cũ."
+      - "Vai trò của bạn trong việc chung có thể được nhìn nhận rõ hơn. Sự nghiêm túc cần đi cùng cách trao đổi công bằng với người cùng làm."
   - id: "BT.VAN.LN.THIEN_AN"
     loai: "van_trinh"
     chuong: 10
@@ -373,16 +379,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Thiên Ấn"
-    viec_nen_lam: "Dành thời gian nghiên cứu kỹ năng chuyên sâu, điều chỉnh thói quen ăn ngủ và sắp xếp lại không gian sống."
+    viec_nen_lam: "Dành thời gian học điều mình thích, giữ sinh hoạt đều và trò chuyện với người tin cậy."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Năm này nghiêng về tự nghiên cứu chuyên môn đặc thù, điều chỉnh thói quen sinh hoạt cá nhân và rà soát lại hướng đi lâu dài."
-      - "Bạn có xu hướng lắng lại để học thêm kỹ năng mới hoặc sắp xếp lại nơi ở, chú ý tránh suy nghĩ quá nhiều gây mỏi tinh thần."
-
+      - "Bạn muốn tự tìm hiểu sâu hơn hoặc nghĩ lại hướng đi lâu dài. Cần tránh để suy nghĩ nhiều làm xáo trộn sinh hoạt và sự gần gũi với người thân."
+      - "Việc học riêng và thu xếp lại không gian sống có thể trở nên đáng quan tâm. Một vài cuộc trao đổi chân thành sẽ làm rõ điều bạn còn phân vân."
+      - "Những câu hỏi chưa có lời giải khiến bạn muốn dành thời gian suy ngẫm. Khi đã hiểu thêm, nên thử bằng một việc nhỏ thay vì chỉ tiếp tục nghĩ."
   - id: "BT.VAN.LN.CHINH_AN"
     loai: "van_trinh"
     chuong: 10
@@ -394,12 +400,413 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lưu niên theo Thập Thần - Chính Ấn"
-    viec_nen_lam: "Đăng ký khóa bồi dưỡng bài bản, chuẩn hóa tài liệu và quan tâm sức khỏe người lớn trong nhà."
+    viec_nen_lam: "Hỏi người am hiểu khi cần, chăm việc học và dành sự quan tâm cho người thân."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Chủ đề năm nay gắn với việc học tập lấy chứng chỉ, củng cố tài liệu chuyên môn và quan tâm tới giấy tờ nhà cửa hay người thân lớn tuổi."
-      - "Nhịp năm thuận cho việc bồi dưỡng kiến thức bài bản, chuẩn hóa quy trình làm việc và giữ nền sinh hoạt gia đình êm ả."
+      - "Học hành bài bản, tài liệu cần thiết và sự quan tâm tới người thân lớn tuổi là những điều đáng lưu tâm. Bạn có thể nhận được lời chỉ dẫn hữu ích."
+      - "Bạn muốn củng cố kiến thức và thu xếp cho gia đình yên ổn hơn. Điều được người đi trước truyền lại cần được chọn lọc theo hoàn cảnh của mình."
+      - "Có thể bạn sẽ dành thêm tâm sức cho việc học hoặc giấy tờ nhà cửa. Sự chuẩn bị cẩn thận khiến những bước tiếp theo bớt vội vàng."
+  - id: "BT.VAN.DV.TY_KIEN.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Tỷ Kiên"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Việc tự làm bài, tự thu xếp đồ dùng và kết bạn ngang tuổi trở nên đáng chú ý. Sự tự lập cần được khuyến khích vừa sức, không biến thành đòi hỏi phải hơn bạn bè."
+      - "Bạn muốn được tự chọn và thử sức nhiều hơn. Gia đình có thể để bạn lo những việc nhỏ, đồng thời có mặt khi việc học hoặc quan hệ bạn bè gặp khó."
+    ly: "Việc tự làm bài, tự thu xếp đồ dùng và kết bạn ngang tuổi trở nên đáng chú ý."
+  - id: "BT.VAN.DV.TY_KIEN.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Tỷ Kiên"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Bạn muốn giữ quyền tự quyết trong sinh hoạt và có niềm vui riêng. Con cháu quan tâm vẫn nên tôn trọng những việc bạn còn tự làm được."
+      - "Sự độc lập ở tuổi này mang lại cảm giác chủ động. Giữ một sở thích vừa sức và vài người bạn thân sẽ làm đời sống phong phú hơn."
+    ly: "Bạn muốn giữ quyền tự quyết trong sinh hoạt và có niềm vui riêng."
+  - id: "BT.VAN.DV.KIEP_TAI.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Kiếp Tài"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Bạn bè và các hoạt động chung có sức cuốn hút hơn. Cần học cách chia sẻ, giữ đồ dùng riêng và không làm theo lời rủ rê chỉ vì sợ khác nhóm."
+      - "Tinh thần thi đua dễ mạnh lên trong học tập và vui chơi. Người lớn cần hướng dẫn cách ứng xử công bằng, tránh để thắng thua lấn át tình bạn."
+    ly: "Bạn bè và các hoạt động chung có sức cuốn hút hơn."
+  - id: "BT.VAN.DV.KIEP_TAI.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Kiếp Tài"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Bạn vẫn dễ nhiệt tình với bạn bè, họ hàng và muốn đỡ đần con cháu. Khoản dành cho sinh hoạt, chăm sóc bản thân cần được giữ riêng trước."
+      - "Các cuộc gặp gỡ đem lại niềm vui nhưng cũng có thể kéo theo lời nhờ giúp. Bạn nên cân nhắc sức mình, nhất là chuyện cho vay hoặc đứng tên hộ."
+    ly: "Bạn vẫn dễ nhiệt tình với bạn bè, họ hàng và muốn đỡ đần con cháu."
+  - id: "BT.VAN.DV.THUC_THAN.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thực Thần"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Năng khiếu, việc thực hành và niềm vui khám phá cần có chỗ để phát triển. Học xen với nghỉ ngơi, ăn ngủ đều sẽ phù hợp hơn ép học liên tục."
+      - "Bạn dễ hứng thú khi được tự tay làm, kể chuyện hoặc thử một sở thích mới. Sự khích lệ từ gia đình có ý nghĩa hơn việc so thành tích với người khác."
+    ly: "Năng khiếu, việc thực hành và niềm vui khám phá cần có chỗ để phát triển."
+  - id: "BT.VAN.DV.THUC_THAN.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thực Thần"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Niềm vui có thể nằm ở bữa cơm gia đình, một sở thích cũ hoặc việc chia sẻ điều đã biết. Sinh hoạt điều độ và hoạt động vừa sức vẫn cần được giữ đều."
+      - "Bạn có thêm chỗ cho thú vui giản dị và những cuộc trò chuyện thong thả. Truyền lại kinh nghiệm theo cách nhẹ nhàng sẽ khiến con cháu dễ gần hơn."
+    ly: "Niềm vui có thể nằm ở bữa cơm gia đình, một sở thích cũ hoặc việc chia sẻ điều đã biết."
+  - id: "BT.VAN.DV.THUONG_QUAN.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thương Quan"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Cá tính và nhu cầu đặt câu hỏi dễ bộc lộ rõ. Người lớn nên lắng nghe điều bạn thắc mắc, đồng thời hướng dẫn cách nói thẳng mà vẫn lễ phép."
+      - "Bạn muốn được thử cách khác thay vì chỉ làm đúng mẫu. Điều cần học là giải thích ý mình và tiếp nhận góp ý, không xem mỗi lời nhắc như sự ngăn cản."
+    ly: "Cá tính và nhu cầu đặt câu hỏi dễ bộc lộ rõ."
+  - id: "BT.VAN.DV.THUONG_QUAN.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thương Quan"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Bạn vẫn muốn tìm điều mới và giữ cách nghĩ riêng. Khi trao đổi với con cháu, lời góp ý mềm hơn thường có sức thuyết phục hơn việc nhắc mãi kinh nghiệm cũ."
+      - "Sự sắc sảo còn là niềm vui nếu được dùng vào đọc, viết hoặc một sở thích. Hãy để người trẻ có chỗ tự thử, kể cả khi cách làm chưa giống bạn."
+    ly: "Bạn vẫn muốn tìm điều mới và giữ cách nghĩ riêng."
+  - id: "BT.VAN.DV.THIEN_TAI.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thiên Tài"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Những trải nghiệm ngoài lớp học dễ thu hút bạn. Có thể học cách dùng tiền nhỏ, giúp việc nhà và quan sát đời sống mà chưa cần mang trách nhiệm kiếm tiền."
+      - "Bạn tò mò trước người mới, nơi mới và các việc thực tế. Gia đình nên hướng dẫn cách chi tiêu vừa phải, đồng thời giữ việc học làm nền tảng."
+    ly: "Những trải nghiệm ngoài lớp học dễ thu hút bạn."
+  - id: "BT.VAN.DV.THIEN_TAI.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thiên Tài"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Bạn vẫn quan tâm chuyện thu xếp tiền bạc và gặp gỡ người quen. Những khoản lớn nên được hỏi kỹ, tránh để lòng tin khiến phần an toàn của mình bị ảnh hưởng."
+      - "Sự tháo vát và các mối quen biết vẫn có ích trong sinh hoạt. Đừng nhận một lời mời bỏ tiền khi chưa hiểu rõ, dù người giới thiệu có thân tình."
+    ly: "Bạn vẫn quan tâm chuyện thu xếp tiền bạc và gặp gỡ người quen."
+  - id: "BT.VAN.DV.CHINH_TAI.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Chính Tài"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Nếp sinh hoạt và ý thức giữ gìn đồ dùng cần được hình thành từng chút. Bạn có thể tập tiết kiệm khoản nhỏ và hiểu công sức của người chăm lo cho mình."
+      - "Những thói quen như học đúng giờ, tự dọn góc riêng và dùng tiền có chừng mực sẽ có ích. Người lớn cần kiên nhẫn hướng dẫn thay vì giao quá nhiều trách nhiệm."
+    ly: "Nếp sinh hoạt và ý thức giữ gìn đồ dùng cần được hình thành từng chút."
+  - id: "BT.VAN.DV.CHINH_TAI.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Chính Tài"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Sự yên tâm thường gắn với khoản chi sinh hoạt rõ ràng và mái nhà ổn định. Bạn nên có phần dành cho chăm sóc bản thân, không chỉ lo để lại cho con cháu."
+      - "Bạn chú trọng gìn giữ thành quả và thu vén cuộc sống hằng ngày. Các khoản cần thiết nên được thu xếp đơn giản để nghỉ ngơi mà vẫn thấy chủ động."
+    ly: "Sự yên tâm thường gắn với khoản chi sinh hoạt rõ ràng và mái nhà ổn định."
+  - id: "BT.VAN.DV.THAT_SAT.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thất Sát"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Yêu cầu học hành và kỷ luật có thể khiến bạn thấy nhiều sức ép. Cần có người lớn biết lắng nghe, cùng chia nhỏ việc khó và để bạn được nghỉ đủ."
+      - "Những thử thách mới có thể rèn sự can đảm nếu phù hợp lứa tuổi. Không nên dùng trách phạt hoặc so sánh để buộc bạn chứng tỏ mình mạnh mẽ."
+    ly: "Yêu cầu học hành và kỷ luật có thể khiến bạn thấy nhiều sức ép."
+  - id: "BT.VAN.DV.THAT_SAT.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thất Sát"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Bạn có thể còn muốn gánh nhiều việc trong nhà. Chia sẻ trách nhiệm với con cháu và dành đủ thời gian nghỉ sẽ cần thiết hơn việc cố tự xoay xở tất cả."
+      - "Tinh thần cứng cỏi vẫn đáng quý, nhưng cơ thể cần được lượng sức theo thực tế. Việc khó nên cùng người thân bàn, thay vì một mình ôm lo lắng."
+    ly: "Bạn có thể còn muốn gánh nhiều việc trong nhà."
+  - id: "BT.VAN.DV.CHINH_QUAN.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Chính Quan"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Việc học, giữ lời và làm theo phép tắc được chú trọng. Một nề nếp rõ nhưng không quá nghiêm sẽ cho bạn cảm giác an tâm để tự tin lớn lên."
+      - "Bạn cần được chỉ dẫn điều nên làm và hiểu lý do đằng sau các quy tắc. Khi mắc lỗi, lời giải thích bình tĩnh thường có ích hơn việc chỉ trách phạt."
+    ly: "Việc học, giữ lời và làm theo phép tắc được chú trọng."
+  - id: "BT.VAN.DV.CHINH_QUAN.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Chính Quan"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Bạn coi trọng nền nếp gia đình và muốn làm chỗ dựa tinh thần cho con cháu. Giữ điều cốt yếu mà bớt khắt khe chuyện nhỏ sẽ khiến nhà cửa ấm áp hơn."
+      - "Sự ngay ngắn và giữ lời vẫn là điều người thân nể trọng ở bạn. Chấp nhận nếp sống mới của con cháu cũng là cách gìn giữ sự gần gũi."
+    ly: "Bạn coi trọng nền nếp gia đình và muốn làm chỗ dựa tinh thần cho con cháu."
+  - id: "BT.VAN.DV.THIEN_AN.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thiên Ấn"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Bạn có thể thích tự tìm hiểu và cần những khoảng yên tĩnh. Người lớn nên để ý cả sở thích riêng lẫn cảm giác được kết nối với gia đình, bạn học."
+      - "Cách học riêng cần được lắng nghe thay vì vội coi là khác thường. Một người hướng dẫn kiên nhẫn sẽ khiến bạn dám hỏi và chia sẻ điều mình đang nghĩ."
+    ly: "Bạn có thể thích tự tìm hiểu và cần những khoảng yên tĩnh."
+  - id: "BT.VAN.DV.THIEN_AN.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Thiên Ấn"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Những giờ đọc, suy ngẫm hoặc tìm hiểu sở thích có thể đem lại sự thanh thản. Cần giữ liên lạc với người thân để khoảng riêng không thành cô quạnh."
+      - "Bạn dễ muốn sống yên tĩnh và chọn lọc những cuộc gặp. Vài người bạn tâm tình cùng nếp ăn ngủ đều sẽ khiến khoảng thời gian riêng dễ chịu hơn."
+    ly: "Những giờ đọc, suy ngẫm hoặc tìm hiểu sở thích có thể đem lại sự thanh thản."
+  - id: "BT.VAN.DV.CHINH_AN.TRE"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Chính Ấn"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Sự chăm sóc từ gia đình và thầy cô là chỗ dựa quan trọng. Bạn cần được khích lệ học hành, đồng thời tập tự làm những việc phù hợp với tuổi mình."
+      - "Việc đọc, học và nhận lời chỉ dẫn có thể chiếm nhiều sự chú ý. Người lớn nên nâng đỡ mà vẫn để bạn tự thử, không làm thay mọi việc."
+    ly: "Sự chăm sóc từ gia đình và thầy cô là chỗ dựa quan trọng."
+  - id: "BT.VAN.DV.CHINH_AN.CAO"
+    loai: "van_trinh"
+    chuong: 10
+    muc_ten: "Bảng đại vận"
+    chu_de: "thoi_van"
+    cuc: "trung"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Vận trình theo Thập Thần Đại vận - Chính Ấn"
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
+    loi:
+      - "Sự chăm sóc của người thân và cảm giác yên ổn có ý nghĩa hơn. Bạn có thể dành thời gian đọc, kể chuyện cũ hoặc trao lại điều mình đã hiểu cho con cháu."
+      - "Gia đình là chỗ để bạn nghỉ ngơi và nhận sự quan tâm. Đón nhận giúp đỡ không làm mất sự tự chủ; vẫn có những điều bạn được quyền chọn theo ý mình."
+    ly: "Sự chăm sóc của người thân và cảm giác yên ổn có ý nghĩa hơn."

@@ -4,14 +4,17 @@ import "@/styles/ngu-hanh.css";
 import "@/styles/alt-theme.css";
 import "@/styles/alt-base.css";
 import "@/styles/alt.css";
+import "@/styles/alt-trang-chu.css";
 import "@/styles/alt-tu-vi.css";
 import "@/styles/bat-tu.css";
 import "@/styles/in.css";
 import KhaiMon from "@/components/khung/KhaiMon";
+import HieuUngCuon from "@/components/khung/HieuUngCuon";
 import { KHAI_MON_SCRIPT, THEME_SCRIPT } from "@/lib/theme";
 import { MO_TA_TRANG, TEN_TRANG } from "@/chu/vi";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://vanthiencac.vercel.app"),
   title: { default: TEN_TRANG, template: `%s · ${TEN_TRANG}` },
   description: MO_TA_TRANG,
   applicationName: TEN_TRANG,
@@ -20,19 +23,18 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", title: TEN_TRANG, description: MO_TA_TRANG, images: ["/og.png"] },
   robots: { index: false, follow: false },
 };
-export const viewport: Viewport = { width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, colorScheme: "light dark" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="vi" data-theme="sang" suppressHydrationWarning>
       <head>
-        {/* đặt theme trước lần vẽ đầu (không nháy màu) */}
-        {/* màu thanh trình duyệt trên điện thoại theo theme (B7); THEME_SCRIPT và datTheme sửa giá trị */}
-        <meta name="theme-color" content="#F3EDE2" />
+        {/* Đặt giao diện và màu thanh trình duyệt trước lần vẽ đầu. */}
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT + KHAI_MON_SCRIPT }} />
       </head>
       <body>
         <KhaiMon />
+        <HieuUngCuon />
         {children}
       </body>
     </html>

@@ -812,6 +812,50 @@ muc_thay:
     nguon: "wp8_1_nguoi_dung"
     muc: chan
 
+  # R15: lỗi đã đối chiếu với bảy mẫu chỉnh của người dùng.
+  - tranh: "bấm nút chốt việc"
+    dung: "chốt công việc"
+    muc: chan
+  - tranh: "có độ giữ lại"
+    dung: "giữ được, tích lũy được"
+    muc: chan
+  - tranh: "ở mức thân nhược"
+    dung: "cần lượng sức và có người chia sẻ"
+    muc: chan
+  - tranh: "ở mức thân vượng"
+    dung: "có sức tự chủ"
+    muc: chan
+  - tranh: "cách máy ứng viên"
+    dung: "(diễn giải xu hướng làm việc)"
+    muc: chan
+  - tranh: "chỉ chỉ"
+    dung: "chỉ"
+    muc: chan
+  - tranh: "lò lửa đầu hè"
+    dung: "(nói thẳng nét tính cách)"
+    muc: chan
+  - tranh: "đất ẩm cuối xuân"
+    dung: "(nói thẳng nét tính cách)"
+    muc: chan
+  - tranh: "nước đầu xuân tưới"
+    dung: "(nói thẳng nét tính cách)"
+    muc: chan
+  - tranh: "nghiệm thu"
+    dung: "kiểm tra, nhận kết quả"
+    muc: canh_bao
+  - tranh: "tính thanh khoản"
+    dung: "khoản tiền có thể dùng ngay"
+    muc: canh_bao
+  - tranh: "tích sản"
+    dung: "dành dụm, gây dựng tài sản"
+    muc: canh_bao
+  - tranh: "bản mô tả công việc"
+    dung: "phần việc đã thỏa thuận"
+    muc: canh_bao
+  - tranh: "tín hiệu tình cảm"
+    dung: "sự quan tâm, lời bày tỏ"
+    muc: canh_bao
+
 # Danh sách từ nhạy cảm theo 05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 6 (D1).
 # Không đưa vào bài nền (chặn tuyệt đối), chỉ giữ ở tab căn cứ.
 tu_nhay_cam:

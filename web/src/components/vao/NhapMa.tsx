@@ -5,6 +5,7 @@ import { VAO as C } from "@/chu/vi";
 
 export default function NhapMa() {
   const [ma, setMa] = useState("");
+  const [hien, setHien] = useState(false);
   const [loi, setLoi] = useState("");
   const [cho, setCho] = useState(false);
   const o = useRef<HTMLInputElement>(null);
@@ -24,7 +25,22 @@ export default function NhapMa() {
   return (
     <form className="vao-f" onSubmit={gui} noValidate>
       <label className="l" htmlFor="ma-vao">{C.nhan}</label>
-      <input ref={o} id="ma-vao" type="password" autoComplete="current-password" value={ma} onChange={(e) => setMa(e.target.value)} aria-invalid={!!loi} aria-describedby={loi ? "vao-loi" : "vao-ghi"} />
+      <div className="vao-o">
+        <input ref={o} id="ma-vao" type={hien ? "text" : "password"} autoComplete="current-password" spellCheck={false} value={ma} onChange={(e) => setMa(e.target.value)} aria-invalid={!!loi} aria-describedby={loi ? "vao-loi" : "vao-ghi"} />
+        <button
+          type="button"
+          className="vao-mat"
+          aria-controls="ma-vao"
+          onClick={() => setHien((giaTri) => !giaTri)}
+        >
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12Z" />
+            <circle cx="12" cy="12" r="2.5" />
+            {hien ? <path d="m3 3 18 18" /> : null}
+          </svg>
+          <span className="sr">{hien ? "Ẩn mã" : "Hiện mã"}</span>
+        </button>
+      </div>
       <button className="go" type="submit" disabled={cho}>{cho ? C.dangKiem : C.nut}</button>
       <p className="err" id="vao-loi" role="alert" hidden={!loi}>{loi}</p>
       <p className="vao-ghi" id="vao-ghi">{C.ghiChu}</p>

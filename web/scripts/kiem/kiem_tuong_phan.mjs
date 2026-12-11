@@ -1,4 +1,4 @@
-// Kiểm tương phản cho web (alt-thien-ban Vòng 2), cả ba theme Sáng, Ấm, Tối.
+// Kiểm tương phản cho web (Lam Ngọc), hai chế độ Sáng và Tối.
 //   node scripts/kiem/kiem_tuong_phan.mjs            → phần tĩnh: cặp màu trong styles/ngu-hanh.css và styles/alt-theme.css
 //   node scripts/kiem/kiem_tuong_phan.mjs dong       → thêm phần động: mở các trang, đo mọi chữ thật trên nền thật (kể cả background-clip: text)
 import fs from "node:fs";
@@ -35,6 +35,7 @@ const ratio = (a, b) => Math.min(...hexes(a).flatMap((x) => hexes(b).map((y) => 
 
 const CHU = ["--ink", "--ink2", "--ink3", "--son", "--cat", "--sat", "--tap", "--maj", "--blue", "--green", "--purple"];
 const PAIRS = [
+  ["--jade", "--bg", 4.5, "chữ Lam Ngọc"], ["--indigo", "--bg", 4.5, "chữ Lam Khổng Tước"],
   ...CHU.flatMap((c) => ["--bg", "--paper", "--soft", "--raise"].map((n) => [c, n, 4.5, "chữ"])),
   ...["--hoa-loc", "--hoa-quyen", "--hoa-khoa", "--hoa-ky"].map((n) => ["--on-hoa", n, 4.5, "chữ trên ô Tứ Hóa"]),
   ["--c-tag-fg", "--c-tag-bg", 4.5, "tên cung"], ["--son", "--son-s", 4.5, "nhãn Mệnh"],
@@ -125,12 +126,14 @@ if (process.argv[2] === "dong") {
   const CA = [
     [1440, "chu", "/", []],
     [1440, "chu lật con giáp", "/", [".cg-flip-btn"]],
+    [1440, "Thiên Bàn chọn cung", "/", ['.tb-nut[aria-controls="tb-tam"]']],
     [1440, "nhap tu-vi", "/tu-vi", []],
     [1440, "nhap bat-tu", "/bat-tu", []],
     [1440, "lich-ngay", "/lich-van-nien", []], [1440, "lich-thang", "/lich-van-nien?che=thang", []], [1440, "lich-doi", "/lich-van-nien?che=doi-ngay", []],
     [1440, "chon-ngay", "/chon-ngay-tot", []], [1440, "xem-tuoi", "/xem-tuoi", []], [1440, "ho-so", "/ho-so", []], [1440, "phuong-phap", "/phuong-phap", []],
     [1440, "tu-vi", TU_VI, []], [1440, "tu-vi chọn", TU_VI, ["#ch .cell.is-life"]], [1440, "tu-vi Hỏi AI", TU_VI, ["#hoiAiB"]],
     [390, "chu", "/", []], [390, "chu menu", "/", ["#menuB"]], [390, "lich-thang", "/lich-van-nien?che=thang", []], [390, "xem-tuoi", "/xem-tuoi", []],
+    [390, "chọn việc trên điện thoại", "/chon-ngay-tot", [".alt-viec-pills button:nth-child(2)"]],
     [390, "tu-vi lá số", TU_VI, ["#ch .cell"]], [390, "tu-vi chọn Mệnh", TU_VI, ["#ch .cell.is-life"]],
     [1440, "bát tự", BAT_TU, ["!.bt-ban"]], [1440, "bát tự chọn chữ", BAT_TU, ["!.bt-ban", '.bt-o[data-o="ngay-can"]']], [1440, "bát tự căn cứ", BAT_TU, ["!.bt-luan", '[data-che="cancu"]']],
     [1440, "bát tự vận trình", BAT_TU, ["!.bt-luan", '[data-chuong="van"]']], [390, "bát tự lá số", BAT_TU, ["!.bt-ban"]],

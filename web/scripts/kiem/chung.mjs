@@ -14,13 +14,13 @@ export const TU_VI = "/tu-vi#ma=mauphuongan4x&l=duong&d=1990-09-19&g=nam&gio=20:
 export const BAT_TU = "/bat-tu#ma=maubattugia94&l=duong&d=1994-08-12&g=nu&gio=07:20&nx=2026&ten=L%C3%A1+s%E1%BB%91+gi%E1%BA%A3";
 /** Trang Bát tự với trạng thái giả lập của bài luận (dang, loi): tham số ?gia= nằm trước phần #. */
 export const BAT_TU_GIA = (g) => BAT_TU.replace("/bat-tu#", `/bat-tu?gia=${g}#`);
-export const VP = { 390: [390, 844], 768: [768, 1024], 1024: [1024, 768], 1280: [1280, 800], 1440: [1440, 900], 1536: [1536, 864], 2048: [2048, 1100] };
+export const VP = { 320: [320, 700], 390: [390, 844], 540: [540, 900], 768: [768, 1024], 1024: [1024, 768], 1280: [1280, 800], 1440: [1440, 900], 1536: [1536, 864], 2048: [2048, 1100] };
 export const THEMES = ["sang", "toi"];
 
 /** Mở một trang mới ở khổ w, theme t; điện thoại dpr 3. */
 export async function moTrang(b, w, t, extra = {}) {
   const mob = w <= 760;
-  const ctx = await b.newContext({ viewport: { width: VP[w][0], height: VP[w][1] }, deviceScaleFactor: mob ? 3 : 1, isMobile: mob, hasTouch: mob, ...extra });
+  const ctx = await b.newContext({ reducedMotion: "reduce", viewport: { width: VP[w][0], height: VP[w][1] }, deviceScaleFactor: mob ? 3 : 1, isMobile: mob, hasTouch: mob, ...extra });
   await ctx.addInitScript((t) => { try { localStorage.setItem("hh-theme", t); } catch { /* trình duyệt chặn lưu */ } }, t);
   const p = await ctx.newPage();
   p._loi = []; p.on("pageerror", (e) => p._loi.push(e.message)); p.on("console", (m) => { if (m.type() === "error") p._loi.push("console: " + m.text()); });

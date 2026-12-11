@@ -1,6 +1,7 @@
 "use client";
 /* Khối Ngũ hành của khay (YEU_CAU_VIEC2.md mục 5 và 8): vòng ngũ hành, thanh lực "máy đo", thanh vượng/nhược 5 nấc,
    các chip Cách, Dụng, Hỉ, Kỵ. Lực lấy từ phieu_may.json; Dụng, Hỉ, Kỵ chỉ lấy từ dòng NỀN của phiếu luận. */
+import { useId } from "react";
 import { BAT_TU as C } from "@/chu/vi";
 import { HANH, MA_HANH, NAC, hanhCua, nacThan, type Hanh, type PhieuMay } from "@/lib/bat-tu/phieu";
 
@@ -10,9 +11,10 @@ const tachHanh = (s?: string) => (s || "").split(/[,;\s]+/).map((x) => x.trim())
 const phanTram = (v: number) => `${Math.round(v * 100)}%`;
 
 export type Nen = { cach?: string; dung: Hanh[]; hi: Hanh[]; ky: Hanh[] } | null;
-export const docNen = (nen?: Record<string, string>): Nen => (nen ? { cach: nen["cách"], dung: tachHanh(nen["dụng"]), hi: tachHanh(nen["hỉ"]), ky: tachHanh(nen["kỵ"]) } : null);
+export const docNen = (nen?: Record<string, string>): Nen => (nen ? { cach: nen["cách"], dung: tachHanh(nen["dụng"]), hi: tachHanh(nen["hỉ"] || nen["hỷ"]), ky: tachHanh(nen["kỵ"]) } : null);
 
 export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: PhieuMay; nhatChu: string; nen: Nen; thanBai?: string }) {
+  const muiId = useId();
   const luc = may.luc_ngu_hanh;
   const max = Math.max(...HANH.map((h) => luc[h] || 0), 0.01);
   const hNC = hanhCua(nhatChu) as Hanh;
@@ -38,10 +40,10 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
       <div className="bt-nh-vong">
         <svg viewBox="0 0 390 300" role="img" aria-label={tomTat}>
           <defs>
-            <marker id="bt-mui" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="var(--ink3)" /></marker>
+            <marker id={muiId} viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="var(--ink3)" /></marker>
           </defs>
           <path className="bt-khac" d={sao} />
-          {cung.map((d, i) => <path key={i} className="bt-sinh" d={d} markerEnd="url(#bt-mui)" />)}
+          {cung.map((d, i) => <path key={i} className="bt-sinh" d={d} markerEnd={`url(#${muiId})`} />)}
           {pos.map(({ h, x, y, a }) => {
             const r = rCua(h), m = MA_HANH[h], v = vai(h);
             const D = R + r + (v === "dung" ? 10 : v ? 7 : 0) + 6, ax = cx + D * Math.cos(a), ay = cy + D * Math.sin(a), sa = Math.sin(a);
@@ -88,9 +90,7 @@ export default function KhoiNguHanh({ may, nhatChu, nen, thanBai }: { may: Phieu
         </div>
         <div className="bt-nen-c">
           {cachSach || cachMay ? <span className="bt-c"><small>{C.cach}</small><b>{cachMay || cachSach}</b>{cachSach && cachSach !== cachMay ? <em>{cachSach}</em> : null}</span> : null}
-          {nen ? ([[C.dung, nen.dung], [C.hi, nen.hi], [C.ky, nen.ky]] as const).map(([t, ds]) => ds.length ? (
-            <span key={t} className="bt-c"><small>{t}</small>{ds.map((h) => <b key={h} data-h={MA_HANH[h]} className="bt-c-h">{h}</b>)}</span>
-          ) : null) : null}
+
         </div>
         <p className="bt-nh-luuy">
           Phần trăm chỉ đo độ có mặt của tám chữ trên bàn. Không tự suy thiếu hành nào là phải đi bù màu sắc hay đồ vật hành đó; hành hợp hay kỵ xét theo mùa sinh và toàn bài.

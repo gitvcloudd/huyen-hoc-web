@@ -1,67 +1,174 @@
 "use client";
-/* Trang chủ alt-thien-ban Vòng 2 (5 khối giàu chiều sâu):
-   1. Hero 2 cột (0.9fr / 1.1fr): quầng sáng + 45 hạt sao, cột trái stagger 5 bước, cột phải Thiên Bàn 4 vòng + 12 huy hiệu đối xoay.
-   2. Danh mục công cụ Mức 3 gọn 3 nhóm lớn bo mềm 16px, 0 liên kết rỗng.
-   3. Lịch hôm nay, Cung Mặt Trời Bézier theo giờ thực UTC+7 & dải 12 canh giờ (1 hàng 12 cột / 6×2 mobile).
-   4. Lưới thẻ lật 3D 12 con giáp (6×2 / 4×3 / 3×4) nối dữ liệu xemTuoiNhanh thật từ xem-tuoi.ts.
-   5. Minh họa lá số Tử Vi 4×4 tự vẽ nét Tam hợp / Xung chiếu trên lá số giả chuẩn. */
-import { useMemo, useState } from "react";
+
+import { useMemo, useRef, useState } from "react";
+import NetKhac from "@/components/khung/NetKhac";
+import { preload } from "react-dom";
 import Link from "next/link";
+import { kinhDoMatTroi, TIET_KHI_TABLE } from "@nhatnguyet/am-lich";
 import { TRANG_CHU as C } from "@/chu/vi";
 import ThanhDau, { ChanTrang } from "@/components/khung/ThanhDau";
 import BangLichNgay from "@/components/lich/BangLichNgay";
 import { useHomNay } from "@/lib/lich/use-hom-nay";
 import { xemTuoiNhanh } from "@/lib/lich/xem-tuoi";
-import { duongDan, GIA_TU_VI } from "@/lib/ho-so";
-import { CUNG, GRID, lap, mod, quanHe } from "@/lib/tuvi/core";
-import { useReveal } from "@/lib/use-reveal";
-import ThienBanSvg from "./ThienBanSvg";
+import ThienVienDiaPhuongSvg from "./ThienVienDiaPhuongSvg";
 import { ChuTrienDiaChi, LinhThuCoDai, THAP_NHI_GIAP } from "./linh-thu-trien";
 
-const MAU_LA_SO = lap({
-  lich: GIA_TU_VI.lich,
-  d: GIA_TU_VI.d,
-  gio: GIA_TU_VI.gio,
-  gt: GIA_TU_VI.gt,
-  ten: GIA_TU_VI.ten,
-  nam: 2026,
-});
+const PHONG_MAN_DAU = [
+  new URL("../../../node_modules/@fontsource/tinos/files/tinos-latin-700-normal.woff2", import.meta.url).href,
+  new URL("../../../node_modules/@fontsource/tinos/files/tinos-vietnamese-700-normal.woff2", import.meta.url).href,
+  new URL("../../../node_modules/@fontsource/tinos/files/tinos-latin-700-italic.woff2", import.meta.url).href,
+  new URL("../../../node_modules/@fontsource/tinos/files/tinos-vietnamese-700-italic.woff2", import.meta.url).href,
+] as const;
 
-const NHOM_CONG_CU = [
+const TAI_TRANH = `(() => {
+  const link = document.createElement("link");
+  link.rel = "preload";
+  link.as = "image";
+  link.fetchPriority = "high";
+  const theme = document.documentElement.dataset.theme === "toi" ? "toi" : "sang";
+  link.href = "/tranh/nen-lam-ngoc-" + theme + ".webp";
+  document.head.appendChild(link);
+})();`;
+
+const QUYEN = [
   {
-    han: "命",
-    ten: "Mệnh lý & Lá số",
-    moTa: "Lập lá số theo ngày giờ sinh, lưu trạng thái đọc trên đường dẫn và trích dẫn sách gốc.",
-    links: [
-      { han: "紫", ten: "Lá số Tử Vi Nam phái", href: "/tu-vi" },
-      { han: "八", ten: "Bát Tự Tứ Trụ điều hậu", href: "/bat-tu" },
-      { han: "樣", ten: "Xem thử lá số mẫu", href: duongDan(GIA_TU_VI, "tu-vi") },
-    ],
+    mon: "tu-vi", href: "/tu-vi", nhan: "Quyển Giáp · Tinh đẩu", han: "12 cung · Tam hợp · Tứ hóa",
+    ten: "Tử Vi Đẩu Số Nam Phái",
+    moTa: "Lập mười hai cung theo Tam hợp và Tứ Hóa. Đọc mười ba chương luận giải, từ tính cách và sự nghiệp đến nhà đất, gia đình.",
+    trich: "Bạn có dáng của người đứng đầu: tự trọng, quen tự quyết, không thích bị sai bảo.",
+    ghiChu: "Đối chiếu 4.127 luật từ 14 bộ sách gốc", nut: "Bước vào Quyển Tử Vi",
   },
   {
-    han: "曆",
-    ten: "Lịch pháp & Chọn ngày",
-    moTa: "Tra lịch âm dương Việt Nam UTC+7, 24 tiết khí, 12 canh giờ hoàng đạo và chọn ngày theo việc.",
-    links: [
-      { han: "日", ten: "Lịch vạn niên & 12 canh giờ", href: "/lich-van-nien" },
-      { han: "換", ten: "Đổi ngày Âm – Dương", href: "/lich-van-nien?che=doi-ngay" },
-      { han: "吉", ten: "Chọn ngày tốt theo tuổi", href: "/chon-ngay-tot" },
-    ],
-  },
-  {
-    han: "冊",
-    ten: "Xem tuổi & Hồ sơ",
-    moTa: "Tra cứu phong tục đầu năm theo năm sinh và quản lý bộ hồ sơ lưu gọn trên trình duyệt.",
-    links: [
-      { han: "歲", ten: "Xem tuổi, Thái Tuế, Tam Tai", href: "/xem-tuoi" },
-      { han: "書", ten: "Hồ sơ lá số đã lập", href: "/ho-so" },
-      { han: "理", ten: "Phương pháp & nguồn sách", href: "/phuong-phap" },
-    ],
+    mon: "bat-tu", href: "/bat-tu", nhan: "Quyển Ất · Khí hậu", han: "Tứ trụ · Tiết khí · Điều hậu",
+    ten: "Bát Tự Tử Bình Điều Hậu",
+    moTa: "Xem bốn trụ theo tiết khí, tra nghĩa từng chữ và theo dõi đại vận, lưu niên, lưu nguyệt.",
+    trich: "Bạn có vẻ ngoài điềm tĩnh, sống sâu sắc và giữ nhiều dự định dài hơi từ sớm.",
+    ghiChu: "10 chương luận nền · Luận sâu từng bước", nut: "Bước vào Quyển Bát Tự",
   },
 ] as const;
 
+const TIEN_ICH = [
+  { han: "lich", ten: "Nhật lịch & 12 canh giờ", moTa: "Âm dương lịch Việt Nam UTC+7 và mốc tiết khí", href: "/lich-van-nien" },
+  { han: "cat", ten: "Chọn ngày tốt", moTa: "Lọc ngày theo việc, trực, sao và tuổi gia chủ", href: "/chon-ngay-tot" },
+  { han: "nien", ten: "Phong tục xem tuổi", moTa: "Nạp âm, Thái Tuế, Tam Tai và xông đất đầu năm", href: "/xem-tuoi" },
+] as const;
+
+const SAO = [[78, 98], [118, 76], [158, 86], [194, 98], [222, 122], [262, 114], [284, 85]] as const;
+const TU_TRU = [
+  { ten: "Năm", can: "戊", chi: "寅", hanh: "tho" },
+  { ten: "Tháng", can: "壬", chi: "戌", hanh: "thuy" },
+  { ten: "Nhật chủ", can: "丙", chi: "午", hanh: "hoa" },
+  { ten: "Giờ", can: "乙", chi: "未", hanh: "moc" },
+] as const;
+
+function BiaSach({ tuVi }: { tuVi: boolean }) {
+  return tuVi ? (
+    <svg className="book-tinh-do" viewBox="0 0 620 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="#72A1B1"><path opacity=".25" d="M0 130C90 62 150 102 240 120S420 80 620 108V160H0Z"/><path opacity=".45" d="M0 148C130 106 180 160 300 132S470 114 620 138V160H0Z"/><path opacity=".70" d="M0 158C140 126 190 150 290 150S490 130 620 153V160H0Z"/></g>
+      <path d="M-30 150A260 260 0 0 1 490 150M-15 150A245 245 0 0 1 475 150" fill="none" stroke="#E5C175" opacity=".36"/>
+      <path d="M254 137c24-7 48-7 72 0m-56 9c20-5 42-5 62 0" fill="none" stroke="#FAFDFE" strokeWidth="1" opacity=".26"/>
+      <g className="book-bac-dau">
+        <polyline points={SAO.map(([x, y]) => x + "," + y).join(" ")} />
+        {SAO.map(([x, y]) => <circle key={x} cx={x} cy={y} r="3.4" />)}
+      </g>
+      <g className="book-tam-phuong" transform="translate(454 84) scale(0.84)">
+        <circle r="64" /><circle r="48" className="book-vong-dut" />
+        <path d="M0-56 50 28-50 28Z" />
+        <path className="book-net-xung" d="M0-56V64" />
+        <circle cy="-56" r="4.8" className="book-sao-menh" />
+        <circle cx="-50" cy="28" r="3.8" /><circle cx="50" cy="28" r="3.8" /><circle cy="64" r="3.8" />
+      </g>
+    </svg>
+  ) : (
+    <>
+      <svg className="book-son-thuy" viewBox="0 0 620 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><radialGradient id="bt-sun"><stop stopColor="#F4D996" stopOpacity=".6"/><stop offset="1" stopColor="#E5C175" stopOpacity="0"/></radialGradient></defs><circle cx="156" cy="64" r="26" fill="url(#bt-sun)"/>
+        <path fill="#669CA9" opacity=".4" d="M0 118C50 114 65 42 104 65S153 103 191 63 245 46 278 83 352 101 400 68 514 88 620 61V160H0Z"/>
+        <path fill="#39788E" opacity=".65" d="M0 138C65 136 96 70 138 88S198 133 243 96 313 86 359 111 483 80 620 100V160H0Z"/>
+        <path fill="#143C52" d="M0 154C73 131 100 145 146 129S221 112 269 140 400 115 470 142 560 125 620 144V160H0Z"/>
+        <path d="M19 113C57 97 78 57 104 65S153 103 191 63M8 150h78m-45 5h93m20-5h63" fill="none" stroke="#E5C175" strokeWidth=".8" opacity=".55"/>
+      </svg>
+      <div className="book-tu-tru" aria-hidden="true">
+        {TU_TRU.map((tru) => (
+          <div key={tru.ten} data-h={tru.hanh} className="book-tru">
+            <b>{tru.ten}</b><span className="han" lang="zh-Hant">{tru.can}</span><span className="han" lang="zh-Hant">{tru.chi}</span>
+          </div>
+        ))}
+      </div>
+    </>
+  );
+}
+
+function SongQuyen() {
+  return (
+    <section className="alt-sec home-books" aria-labelledby="home-books-title">
+      <div className="alt-in">
+        <div className="home-books-head">
+          <div>
+            <span className="alt-eyebrow">Song quyển trụ cột</span>
+            <h2 id="home-books-title">Hai cõi khảo cứu trong cùng một gác sách</h2>
+          </div>
+          <p>Mỗi môn có một cách lập lá số và một bộ luận riêng. Bạn có thể đọc bài trước rồi mở căn cứ sách khi cần.</p>
+        </div>
+        <div className="book-grid">
+          {QUYEN.map((q) => (
+            <article key={q.mon} className={`book-card book-card-${q.mon}`}>
+              <div className="book-art">
+                <BiaSach tuVi={q.mon === "tu-vi"} />
+                <span className="book-nhan">{q.nhan}</span>
+              </div>
+              <div className="book-body">
+                <div className="book-title"><h3>{q.ten}</h3><span className="book-phu">{q.han}</span></div>
+                <p>{q.moTa}</p>
+                <blockquote>“{q.trich}”</blockquote>
+                <div className="book-foot">
+                  <span>{q.ghiChu}</span>
+                  <Link href={q.href}>{q.nut} <span aria-hidden="true">→</span></Link>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+        <nav className="trio-grid" aria-label="Tiện ích lịch pháp">
+          {TIEN_ICH.map((t) => (
+            <Link key={t.href} href={t.href} className="trio-cell">
+              <span className="trio-an"><NetKhac loai={t.han} /></span>
+              <span><strong>{t.ten}</strong><small>{t.moTa}</small></span>
+            </Link>
+          ))}
+        </nav>
+      </div>
+    </section>
+  );
+}
+
+function DaiTietKhi({ kinhDo, index }: { kinhDo: number; index: number }) {
+  const soTiet = TIET_KHI_TABLE.length;
+  const tietXungQuanh = Array.from({ length: 7 }, (_, i) => TIET_KHI_TABLE[(index + i - 2 + soTiet) % soTiet]);
+  return (
+    <div className="ecliptic-bar" role="group" aria-label="Hoàng đạo 24 tiết khí">
+      <p className="ecliptic-label">Hoàng đạo 24 tiết khí · Kinh độ {Math.floor(kinhDo)}°</p>
+      <ul>
+        {tietXungQuanh.map((tiet, viTri) => (
+          <li key={viTri} aria-current={tiet.index === index ? "true" : undefined}>{tiet.ten}</li>
+        ))}
+      </ul>
+      <span className="ecliptic-tz">Giờ Việt Nam UTC+7</span>
+    </div>
+  );
+}
+
 function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
   const [latIdx, setLatIdx] = useState<number | null>(null);
+  const luoi = useRef<HTMLDivElement>(null);
+
+  function doiMat(idx: number, lat: boolean) {
+    setLatIdx(lat ? idx : null);
+    const nut = lat ? ".cg-unflip-btn" : ".cg-flip-btn";
+    requestAnimationFrame(() => {
+      luoi.current?.querySelector<HTMLButtonElement>(`[data-giap="${idx}"] ${nut}`)?.focus({ preventScroll: true });
+    });
+  }
   const ds = useMemo(
     () =>
       THAP_NHI_GIAP.map((g) => {
@@ -80,22 +187,28 @@ function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
             <h2>
               Mười hai con giáp <em>trong năm nay</em>
             </h2>
-            <p>Rê chuột hoặc chạm vào từng thẻ để lật xem Thái Tuế, Tam Tai và mở tra cứu chi tiết.</p>
+            <p>Lật từng thẻ để xem Thái Tuế, Tam Tai và tra cứu theo năm sinh.</p>
           </div>
           <Link className="alt-btn-sec" href="/xem-tuoi">Tra theo năm sinh →</Link>
         </div>
 
-        <div className="alt-cg-grid">
+        <div className="alt-cg-grid" ref={luoi}>
           {ds.map((g, idx) => {
             const laNamNay = g.chi === chiNam;
             const dangLat = latIdx === idx;
             return (
               <article
                 key={g.chi}
+                data-giap={idx}
+                onKeyDown={(e) => {
+                  if (e.key === "Escape" && dangLat) {
+                    e.preventDefault();
+                    doiMat(idx, false);
+                  }
+                }}
                 className={`cg-card${laNamNay ? " is-namnay" : ""}${dangLat ? " is-lat" : ""}`}
               >
                 <div className="cg-inner">
-                  {/* Mặt trước sáng */}
                   <div className="cg-face cg-truoc">
                     {laNamNay ? <span className="cg-badge-nam">Năm {namAm}</span> : null}
                     <ChuTrienDiaChi idx={idx} className="cg-trien" aria-hidden="true" />
@@ -110,14 +223,14 @@ function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
                       className="cg-flip-btn"
                       aria-expanded={dangLat}
                       aria-label={`Lật xem vận tuổi ${g.chi} năm ${namAm}`}
-                      onClick={() => setLatIdx(dangLat ? null : idx)}
+                      aria-controls={`cg-sau-${idx}`}
+                      onClick={() => doiMat(idx, true)}
                     >
                       Lật xem <span className="cg-flip-nam">năm </span>{namAm} ↻
                     </button>
                   </div>
 
-                  {/* Mặt sau sơn mài tối */}
-                  <div className="cg-face cg-sau">
+                  <div className="cg-face cg-sau" id={`cg-sau-${idx}`}>
                     <div className="cg-sau-head">
                       <strong>Tuổi {g.chi}</strong>
                       <span>{g.kq.canChiSinh}</span>
@@ -139,7 +252,7 @@ function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
                         type="button"
                         className="cg-unflip-btn"
                         aria-label={`Đóng mặt sau tuổi ${g.chi}`}
-                        onClick={() => setLatIdx(null)}
+                        onClick={() => doiMat(idx, false)}
                       >
                         Lật lại
                       </button>
@@ -155,190 +268,45 @@ function ConGiap3D({ namAm, chiNam }: { namAm: number; chiNam: string }) {
   );
 }
 
-function MinhHoa4x4() {
-  const [sel, setSel] = useState<number>(MAU_LA_SO.life);
-  const q = useMemo(() => quanHe(sel), [sel]);
-  const pChon = MAU_LA_SO.palaces[sel];
-
-  const tamO = (i: number): [number, number] => {
-    const [row, col] = GRID[i];
-    return [(col - 0.5) * 100, (row - 0.5) * 100];
-  };
-  const [x0, y0] = tamO(sel);
-  const [xx, yx] = tamO(q.xung);
-  const [xa, ya] = tamO(q.tamHop[0]);
-  const [xb, yb] = tamO(q.tamHop[1]);
-
-  return (
-    <div className="alt-mh-grid">
-      <div className="alt-mh-info">
-        <span className="alt-eyebrow">{C.minhHoaPhu}</span>
-        <h2>
-          {C.minhHoaTieuDe} <em>tự vẽ tia</em>
-        </h2>
-        <p>{C.minhHoaMoTa}</p>
-
-        <div className="alt-mh-card khung-kep" aria-live="polite">
-          <div className="alt-mh-card-h">
-            <strong>Cung {pChon.name}</strong>
-            <span>{pChon.cc}{pChon.body ? " · Thân cư" : ""}</span>
-          </div>
-          <p className="alt-mh-y">{CUNG[pChon.name]}.</p>
-          <p className="alt-mh-sao">
-            <b>Chính tinh:</b>{" "}
-            {pChon.major.length
-              ? pChon.major.map((s) => `${s.name}${s.br ? ` (${s.br})` : ""}`).join(", ")
-              : `Vô chính diệu (mượn ${MAU_LA_SO.palaces[mod(pChon.i + 6)].major.map((s) => s.name).join(", ") || "không"})`}
-          </p>
-          <p className="alt-mh-rel">
-            <span className="alt-leg-th">Nét liền: Tam hợp ({MAU_LA_SO.palaces[q.tamHop[0]].name}, {MAU_LA_SO.palaces[q.tamHop[1]].name})</span>
-            <span className="alt-leg-xc">Nét đứt: Xung chiếu ({MAU_LA_SO.palaces[q.xung].name})</span>
-          </p>
-        </div>
-
-        <p className="alt-mh-note">{C.minhHoaGhiChu}</p>
-        <div className="alt-mh-act">
-          <Link className="alt-btn-pri" href={duongDan(GIA_TU_VI, "tu-vi")}>{C.moTronLaSoMau}</Link>
-          <Link className="alt-btn-sec" href="/tu-vi">Lập lá số của bạn</Link>
-        </div>
-      </div>
-
-      <div className="alt-mini-wrap khung-kep">
-        <div className="alt-mini-grid" role="group" aria-label="Bàn lá số Tử Vi 4×4 tương tác">
-          {MAU_LA_SO.palaces.map((p) => {
-            const [r, col] = GRID[p.i];
-            const rel =
-              p.i === sel
-                ? "goc"
-                : p.i === q.xung
-                  ? "xung"
-                  : q.tamHop.includes(p.i)
-                    ? "tamhop"
-                    : "xa";
-            return (
-              <button
-                key={p.i}
-                type="button"
-                className={`alt-mini-cell${p.life ? " is-life" : ""}`}
-                data-rel={rel}
-                aria-pressed={p.i === sel}
-                style={{ gridRow: r, gridColumn: col }}
-                onClick={() => setSel(p.i)}
-              >
-                <span className="alt-mc-top">
-                  <small>{p.cc}</small>
-                  <b>{p.name}</b>
-                </span>
-                <span className="alt-mc-sao">
-                  {p.major.length ? p.major.map((s) => s.name).join(" · ") : "Vô chính diệu"}
-                </span>
-              </button>
-            );
-          })}
-          <div className="alt-mini-center">
-            <svg key={sel} className="alt-mini-svg" viewBox="100 100 200 200" preserveAspectRatio="none" aria-hidden="true">
-              <line x1={x0} y1={y0} x2={xa} y2={ya} className="alt-tia-th" vectorEffect="non-scaling-stroke" />
-              <line x1={x0} y1={y0} x2={xb} y2={yb} className="alt-tia-th" vectorEffect="non-scaling-stroke" />
-              <line x1={xa} y1={ya} x2={xb} y2={yb} className="alt-tia-th alt-tia-th-day" vectorEffect="non-scaling-stroke" />
-              <line x1={x0} y1={y0} x2={xx} y2={yx} className="alt-tia-xc" vectorEffect="non-scaling-stroke" />
-            </svg>
-            <div className="alt-mini-plaque">
-              <span className="han" lang="zh" aria-hidden="true">紫微斗數</span>
-              <b>LÁ SỐ MẪU</b>
-              <small>19/09/1990 · 20:00 · Nam</small>
-              <small>{MAU_LA_SO.cuc}</small>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
-}
-
 export default function TrangChu() {
   const { ngay, canhGioHienTai, phutTrongNgay } = useHomNay();
-  const [chonCung, setChonCung] = useState<number | null>(null);
-  useReveal();
+  const { day, month, year } = ngay.duong;
+  const kinhDo = useMemo(() => kinhDoMatTroi(day, month, year, phutTrongNgay / 60, 7), [day, month, year, phutTrongNgay]);
+  const tiet = TIET_KHI_TABLE[Math.floor(kinhDo / 15)];
+
+  for (const href of PHONG_MAN_DAU) preload(href, { as: "font", type: "font/woff2", crossOrigin: "anonymous" });
 
   return (
     <div className="alt-page alt-home">
       <ThanhDau />
       <main id="noi-dung" className="alt-main">
-        {/* Khối 1: Hero 2 cột (0.9fr / 1.1fr) + Thiên Bàn 4 vòng đồng tâm */}
-        <section className="alt-hero">
-          <div className="alt-in alt-hero-grid">
-            <div className="alt-hero-l">
-              <p className="alt-eyebrow alt-stagger" style={{ animationDelay: "0s" }}>{C.nhanDan}</p>
-              <h1 className="alt-h1 alt-stagger" style={{ animationDelay: "0.12s" }}>
-                {C.tieuDeChinh}
-                <em className="gold-text">{C.tieuDeNghieng}</em>
-              </h1>
-              <p className="alt-hero-p alt-stagger" style={{ animationDelay: "0.24s" }}>{C.moTa}</p>
-              <div className="alt-hero-cta alt-stagger" style={{ animationDelay: "0.36s" }}>
-                <Link className="alt-btn-pri" href="/tu-vi">{C.ctaChinh} →</Link>
-                <a className="alt-btn-sec" href="#lich-hom-nay">{C.ctaPhu}</a>
-              </div>
-              <dl className="alt-stats alt-stagger" style={{ animationDelay: "0.48s" }}>
-                {C.chiSo.map((x) => (
-                  <div key={x.so}>
-                    <dt>{x.so}</dt>
-                    <dd>{x.nhan}</dd>
-                  </div>
-                ))}
-              </dl>
+        <section className="alt-hero" aria-labelledby="home-title">
+          <script dangerouslySetInnerHTML={{ __html: TAI_TRANH }} />
+          <div className="alt-in home-hero-in">
+            <div className="home-hero-lead">
+              <p className="alt-eyebrow">Thiên Viên Địa Phương · Khảo cứu cổ thư</p>
+              <h1 id="home-title">Ngước nhìn tinh đẩu, <em>cúi xét tứ thời</em></h1>
+              <p className="home-hero-sub">Luận giải Tử Vi Đẩu Số và Bát Tự Tử Bình bằng tiếng Việt rõ ràng, có căn cứ từ sách xưa.</p>
             </div>
-            <div className="alt-hero-r">
-              <ThienBanSvg ngay={ngay} chonCung={chonCung} onChonCung={setChonCung} />
+            <ThienVienDiaPhuongSvg ngay={ngay} tiet={tiet.ten} canhGioHienTai={canhGioHienTai} />
+            <div className="home-hero-actions">
+              <Link className="alt-btn-pri" href="/tu-vi">Khởi lập lá số Tử Vi <span aria-hidden="true">→</span></Link>
+              <Link className="alt-btn-sec" href="/bat-tu">Khởi lập bàn Tứ Trụ Bát Tự <span aria-hidden="true">→</span></Link>
             </div>
           </div>
-        </section>
-
-        {/* Khối 2: Danh mục công cụ Mức 3 (3 nhóm lớn, 0 liên kết rỗng) */}
-        <section className="alt-sec alt-sec-alt vtc-reveal">
           <div className="alt-in">
-            <div className="alt-sec-head">
-              <span className="alt-eyebrow">CÔNG CỤ CỐT LÕI</span>
-              <h2>
-                {C.danhMucTieuDe} <em>cốt lõi</em>
-              </h2>
-              <p>{C.danhMucMoTa}</p>
-            </div>
-            <div className="alt-tools-grid">
-              {NHOM_CONG_CU.map((m) => (
-                <article key={m.ten} className="alt-tool-card khung-kep">
-                  <div className="alt-tool-head">
-                    <span className="alt-tool-badge han" lang="zh" aria-hidden="true">{m.han}</span>
-                    <div>
-                      <h3>{m.ten}</h3>
-                      <p>{m.moTa}</p>
-                    </div>
-                  </div>
-                  <ul className="alt-tool-links">
-                    {m.links.map((lk) => (
-                      <li key={lk.href}>
-                        <Link href={lk.href}>
-                          <span className="alt-tool-chip han" lang="zh" aria-hidden="true">{lk.han}</span>
-                          <span>{lk.ten}</span>
-                          <i aria-hidden="true">→</i>
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </article>
-              ))}
-            </div>
+            <DaiTietKhi kinhDo={kinhDo} index={tiet.index} />
           </div>
         </section>
 
-        {/* Khối 3: Lịch hôm nay & 12 canh giờ + Cung Mặt Trời Bézier */}
-        <section className="alt-sec vtc-reveal" id="lich-hom-nay">
+        <SongQuyen />
+
+        <section className="alt-sec home-calendar" id="lich-hom-nay">
           <div className="alt-in">
             <div className="alt-sec-head alt-sec-row">
               <div>
-                <span className="alt-eyebrow">HOÀNG ĐẠO · TIẾT KHÍ · 12 CANH GIỜ</span>
-                <h2>
-                  Lịch hôm nay <em>và 12 canh giờ</em>
-                </h2>
+                <span className="alt-eyebrow">Hoàng đạo · Tiết khí · 12 canh giờ</span>
+                <h2>Lịch hôm nay <em>và 12 canh giờ</em></h2>
                 <p>{C.lichHomNayMoTa}</p>
               </div>
               <Link className="alt-btn-sec" href="/lich-van-nien">{C.moLichDayDu}</Link>
@@ -347,15 +315,7 @@ export default function TrangChu() {
           </div>
         </section>
 
-        {/* Khối 4: Lật thẻ 3D 12 con giáp nối xem-tuoi.ts thật */}
         <ConGiap3D namAm={ngay.am.year} chiNam={ngay.canChiNam.chi} />
-
-        {/* Khối 5: Minh họa lá số Tử Vi 4×4 tự vẽ tia */}
-        <section className="alt-sec vtc-reveal">
-          <div className="alt-in">
-            <MinhHoa4x4 />
-          </div>
-        </section>
       </main>
       <ChanTrang />
     </div>

@@ -10,7 +10,6 @@ import DaiTuDienHoSo from "@/components/nhap/DaiTuDienHoSo";
 import { PhieuNhapBatTu } from "@/components/nhap/FormMonRieng";
 import TrangBatTu from "./TrangBatTu";
 import { DS, docHoSoTrangMon, duongDan, duongDanSua, GIA_BAT_TU, thamSo, type HoSo } from "@/lib/ho-so";
-import { useReveal } from "@/lib/use-reveal";
 
 const nghe = (f: () => void) => {
   addEventListener("hashchange", f);
@@ -38,7 +37,6 @@ export default function TrangMonBatTu() {
   const [focusGioKey, setFocusGioKey] = useState(0);
   const daCuonDau = useRef("");
 
-  useReveal(khoaHs);
 
   useEffect(() => {
     if (!doc.cu || !hs) return;
@@ -103,11 +101,11 @@ export default function TrangMonBatTu() {
           tieuDe="Lá số"
           tieuDeNghieng="Tứ Trụ"
           cauDe="Luận khí chất theo tiết khí, đối chứng từng chữ trên bàn."
-          moTa="Lập bốn trụ Năm, Tháng, Ngày, Giờ theo ranh hai mươi tư tiết khí chuẩn phút. Chạm từng chữ xem giải nghĩa bình dân, cân lực Ngũ hành, thước Đại vận và 11 chương luận giải."
+          moTa="Lập bốn trụ Năm, Tháng, Ngày, Giờ theo ranh hai mươi tư tiết khí chuẩn phút. Chạm từng chữ xem giải nghĩa bình dân, cân lực Ngũ hành, Đại vận & lưu niên và 10 chương luận giải."
           chiSo={[
             ["24", "tiết khí chuẩn phút"],
             ["11", "chương luận & đại vận"],
-            ["150", "thẻ căn cứ đối chiếu"],
+            ["145", "thẻ căn cứ đối chiếu"],
           ]}
           cuonDan="Cuộn xuống để lập tứ trụ ↓"
         >

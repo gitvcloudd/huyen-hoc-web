@@ -91,6 +91,8 @@ console.log("== Máy tính 1536 (Tử Vi cuộn dọc 1240px)");
   ok(r.goi && r.ls && r.luan && r.mo, "in bài luận: trang in có lá số, bài luận và mục gập mở hết", JSON.stringify(r));
 
   // Hỏi AI dạng ngăn kéo cuối khối
+  // Cổng giao diện dùng đáp án giả, không phụ thuộc mạng hay hạn mức Gemini.
+  await p.route("**/api/hoi-ai", (route) => route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ tra_loi: "Bạn có thể đọc phần Đi xa và đối chiếu với kế hoạch của mình." }) }));
   await p.locator("#hoiAiB").click(); await p.waitForTimeout(200);
   await p.locator("#aiI").fill("Năm nay đi xa có tốt không?"); await p.locator(".ai-o button").click(); await p.waitForTimeout(200);
   ok((await p.locator(".msg").count()) === 2, "ngăn Hỏi AI: gửi tin hiện câu hỏi và câu trả lời mẫu");
@@ -118,9 +120,9 @@ console.log("== Máy tính 1536 (Tử Vi cuộn dọc 1240px)");
   await ctx.close();
 }
 
-console.log("\n== Trang chủ 5 khối Vòng 2 và Trang nhập 3 bước (1440)");
+console.log("\n== Trang chủ Lam Ngọc và Trang nhập 3 bước (1440)");
 {
-  const { ctx, p } = await moTrang(b, 1440, "sang");
+  const { ctx, p } = await moTrang(b, 1440, "sang", { reducedMotion: "no-preference" });
   await den(p, "/");
   const kmInfo = await p.evaluate(() => ({
     ss: sessionStorage.getItem("hh-khai-mon"),
@@ -146,28 +148,36 @@ console.log("\n== Trang chủ 5 khối Vòng 2 và Trang nhập 3 bước (1440)
     linhThu: document.querySelectorAll(".tb-nut .tb-nut-thu").length,
     trienChi: document.querySelectorAll(".tb-trien-chi").length,
     pillsThua: document.querySelectorAll(".alt-tb-pills").length,
-    sunOrb: document.querySelectorAll(".alt-sun-orb").length,
-    tools: document.querySelectorAll(".alt-tool-card").length,
+    books: document.querySelectorAll(".book-card").length,
+    tiet: document.querySelectorAll(".ecliptic-bar li").length,
+    tietHienTai: document.querySelectorAll('.ecliptic-bar li[aria-current="true"]').length,
+    vach: document.querySelectorAll(".tb-vach").length,
+    vachChinh: document.querySelectorAll(".tb-vach.is-chinh").length,
+    trienCan: document.querySelectorAll(".tb-trien-can").length,
+    tools: document.querySelectorAll(".trio-cell").length,
     gio: document.querySelectorAll(".alt-gio-o").length,
     hd: document.querySelectorAll(".alt-gio-o.is-hd").length,
     conGiap: document.querySelectorAll(".cg-card").length,
-    mini: document.querySelectorAll(".alt-mini-cell").length,
   }));
-  ok(hc.badges === 12 && hc.linhThu === 12 && hc.trienChi === 12 && hc.pillsThua === 0 && hc.sunOrb === 1 && hc.tools === 3 && hc.gio === 12 && hc.hd === 6 && hc.conGiap === 12 && hc.mini === 12,
-    "trang chủ Vòng 3: 12 con giáp cổ đại, 12 chữ Triện (0 nút thừa), Mặt Trời Bézier, 3 nhóm công cụ, 12 canh giờ, 12 thẻ con giáp 3D, bàn 4×4", JSON.stringify(hc));
+  ok(hc.badges === 12 && hc.linhThu === 12 && hc.trienChi === 12 && hc.pillsThua === 0 && hc.books === 2 && hc.tiet === 7 && hc.tietHienTai === 1 && hc.vach === 96 && hc.vachChinh === 24 && hc.trienCan === 0 && hc.tools === 3 && hc.gio === 12 && hc.hd === 6 && hc.conGiap === 12,
+    "trang chủ Lam Ngọc: 96 vạch, 12 địa chi, bỏ vòng thiên can, 2 quyển, 3 tiện ích, 7 tiết khí lân cận, 12 canh giờ và 12 thẻ con giáp", JSON.stringify(hc));
 
   await p.locator(".tb-ban").hover(); await p.waitForTimeout(100);
-  await p.locator(".tb-nut", { hasText: "Ngọ" }).click(); await p.waitForTimeout(200);
+  await p.emulateMedia({reducedMotion:"reduce"});
+  const nutNgo = p.getByRole("button", { name: "Tuổi Ngọ (Ngựa)" });
+  await nutNgo.hover({ force: true });
+  await nutNgo.click(); await p.waitForTimeout(200);
   const tamTxt = await p.locator(".tb-tam").innerText();
   ok(/Tuổi Ngọ/.test(tamTxt) && /Ngựa/.test(tamTxt), "chọn con giáp trên Thiên Bàn: tâm hiện Tuổi Ngọ · Ngựa", tamTxt.replace(/\s+/g, " "));
+
+  await p.keyboard.press("Escape");
+  await p.locator(".tb-tam .tb-tam-ngay").waitFor();
+  ok(await p.locator(".tb-nut[aria-pressed='true']").count() === 0, "Escape đưa đồ hình về Nhật ấn hôm nay");
 
   await p.locator(".cg-card", { hasText: "Tuổi Ngọ" }).locator(".cg-flip-btn").click(); await p.waitForTimeout(200);
   ok(await p.locator(".cg-card.is-lat").count() === 1 && /Thái Tuế/.test(await p.locator(".cg-card.is-lat .cg-sau").innerText()), "lật thẻ 3D Tuổi Ngọ hiện Thái Tuế / Tam Tai thật");
 
-  await p.locator(".alt-mini-cell", { hasText: "Quan Lộc" }).click(); await p.waitForTimeout(150);
-  ok(/Cung Quan Lộc/.test(await p.locator(".alt-mh-card").innerText()) && (await p.locator(".alt-mini-svg line").count()) === 4, "minh họa 4×4: bấm cung đổi tóm tắt và vẽ 4 tia");
-
-  await p.locator(".alt-tool-links a", { hasText: "Bát Tự Tứ Trụ" }).click(); await p.waitForURL(/\/bat-tu$/); await p.waitForTimeout(400);
+  await p.locator('.book-card a[href="/bat-tu"]').click(); await p.waitForURL(/\/bat-tu$/); await p.waitForTimeout(400);
   ok((await p.locator(".bt-phieu").count()) === 1 && (await p.locator(".mon-chon").count()) === 0 && (await p.locator(".alt-hb-bt").count()) === 1, "lối tắt Bát Tự mở thẳng trang riêng /bat-tu với Lá mẫu Bốn trụ & khung nhập riêng");
   await den(p, "/tu-vi");
   ok((await p.locator(".tv-phieu-row").count()) === 3 && (await p.locator(".alt-hb-tv").count()) === 1, "trang riêng /tu-vi có Lá mẫu 12 cung & đủ 3 phân khu 壹 貳 參");
@@ -188,12 +198,12 @@ console.log("\n== Điện thoại 390 × 844 (4×4 HTML cqw, chạm cuộn xuố
   const { ctx, p } = await moTrang(b, 390, "sang");
   await den(p, "/");
   const hm = await p.evaluate(() => ({
-    tools: document.querySelectorAll(".alt-tool-card").length,
+    tools: document.querySelectorAll(".trio-cell").length,
     gioCols: getComputedStyle(document.querySelector(".alt-gio-grid")).gridTemplateColumns.split(" ").length,
     cgCols: getComputedStyle(document.querySelector(".alt-cg-grid")).gridTemplateColumns.split(" ").length,
     tran: document.documentElement.scrollWidth - document.documentElement.clientWidth,
   }));
-  ok(hm.tools === 3 && hm.gioCols === 6 && hm.cgCols === 3 && hm.tran <= 0, "trang chủ mobile: 6×2 canh giờ, 3×4 con giáp, 0 tràn ngang", JSON.stringify(hm));
+  ok(hm.tools === 3 && hm.gioCols === 3 && hm.cgCols === 3 && hm.tran <= 0, "trang chủ mobile: 3×4 canh giờ, 3×4 con giáp, 0 tràn ngang", JSON.stringify(hm));
 
   await den(p, "/tu-vi");
   const formCols = await p.evaluate(() => getComputedStyle(document.querySelector(".alt-canh-grid")).gridTemplateColumns.split(" ").length);

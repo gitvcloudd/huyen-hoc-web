@@ -95,7 +95,7 @@ const CUU_DIEU: Readonly<Record<string, Omit<ThongTinSaoHan, "ten">>> = {
   "Vân Hớn": { hanh: "Hỏa", muc: "trung-binh", nhanMuc: "Trung bình", moTa: "Bình hòa, nên kiềm chế nóng nảy, tránh va chạm lời nói và giữ điều độ sinh hoạt." },
   "Kế Đô": { hanh: "Thổ", muc: "luu-y", nhanMuc: "Cần thận trọng", moTa: "Nhắc giữ tâm lý bình tĩnh, tránh tự ti hay ôm đồm chuyện buồn; hợp dồn sức vào việc quen thuộc." },
   "Thái Âm": { hanh: "Thủy", muc: "tot", nhanMuc: "Thuận lợi", moTa: "Hài hòa cho gia đạo, đất đai và tích lũy; có lợi cho nữ giới nhiều hơn, công việc đi vào nề nếp." },
-  "Mộc Đức": { hanh: "Mộc", muc: "tot", nhanMuc: "Rất thuận", moTa: "Chủ về hòa thuận, gặp người giúp đỡ và nhiều tin vui trong gia đình, công việc." },
+  "Mộc Đức": { hanh: "Mộc", muc: "tot", nhanMuc: "Rất thuận", moTa: "Thiên về hòa thuận, gặp người giúp đỡ và nhiều tin vui trong gia đình, công việc." },
 };
 
 const SAO_NAM: readonly string[] = ["Mộc Đức", "La Hầu", "Thổ Tú", "Thủy Diệu", "Thái Bạch", "Thái Dương", "Vân Hớn", "Kế Đô", "Thái Âm"];

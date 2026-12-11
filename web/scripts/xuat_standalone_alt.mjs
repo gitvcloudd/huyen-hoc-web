@@ -1,6 +1,6 @@
-// Xuất bản HTML độc lập (single-file standalone) của giao diện alt-thien-ban (Vòng 3.5c + WP9)
+// Xuất bản HTML độc lập của giao diện Lam Ngọc
 // để người dùng mở trực tiếp bằng file:/// trên trình duyệt, không cần máy chủ hay mạng.
-// Cách chạy (khi máy chủ cổng 3101 đang bật, BASE=http://localhost:3101):
+// Cách chạy (khi máy chủ cổng 3100 đang bật):
 //   node scripts/xuat_standalone_alt.mjs
 import fs from "node:fs";
 import path from "node:path";
@@ -11,7 +11,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const WEB_DIR = path.resolve(__dirname, "..");
 const REPO_DIR = path.resolve(WEB_DIR, "..");
 const OUT_FILE = path.join(REPO_DIR, "docs", "thiet_ke", "phuong_an", "alt_thien_ban_standalone.html");
-const BASE = process.env.BASE || "http://localhost:3101";
+const BASE = process.env.BASE || "http://localhost:3100";
 
 // Hai lá số giả công khai chuẩn dự án (tuyệt đối không dùng dữ liệu người thật)
 const URL_TU_VI = "/tu-vi#ma=mauphuongan4x&l=duong&d=1990-09-19&g=nam&gio=20:00&nx=2026&ten=L%C3%A1+s%E1%BB%91+m%E1%BA%ABu";
@@ -46,23 +46,14 @@ function docDataUri(urlPath) {
   return `data:${mimeOf(abs)};base64,${b64}`;
 }
 
-function gopCssTuChua() {
-  const dirs = [
-    path.join(WEB_DIR, ".next", "static", "chunks"),
-    path.join(WEB_DIR, ".next", "static", "css"),
-  ];
-  const cssFiles = [];
-  for (const d of dirs) {
-    if (!fs.existsSync(d)) continue;
-    for (const f of fs.readdirSync(d).sort()) {
-      if (f.endsWith(".css")) cssFiles.push(path.join(d, f));
-    }
-  }
-  if (cssFiles.length === 0) {
-    throw new Error("Không tìm thấy tệp .css đã biên dịch trong .next/static/. Hãy chạy npm run build trước.");
+function gopCssTuChua(cssLinks) {
+  if (cssLinks.size === 0) {
+    throw new Error("Không thấy stylesheet Next.js. Hãy dựng và chạy bản production trước.");
   }
 
-  let css = cssFiles.map((f) => fs.readFileSync(f, "utf8")).join("\n");
+  let css = [...cssLinks].map((href) =>
+    fs.readFileSync(path.join(WEB_DIR, ".next", "static", href.slice("/_next/static/".length)), "utf8")
+  ).join("\n");
 
   // Lọc bỏ các khối @font-face thuộc bảng mã ngoại ngữ không dùng & bỏ bản dự phòng .woff cổ để giữ tệp gọn
   css = css.replace(/@font-face\{[^}]*\}/g, (block) => {
@@ -71,7 +62,7 @@ function gopCssTuChua() {
   });
 
   // Nhúng toàn bộ phông và ảnh cục bộ (cả ../media/ của Turbopack lẫn /phong/, /_next/static/) thành data URI
-  css = css.replace(/url\((['"]?)((?:\/_next\/static\/|\.\.\/media\/|\/phong\/|\/bieu-tuong\/)[^'")]+)\1\)/g, (_m, _q, u) => {
+  css = css.replace(/url\((['"]?)((?:\/_next\/static\/|\.\.\/media\/|\/phong\/|\/bieu-tuong\/|\/tranh\/)[^'")]+)\1\)/g, (_m, _q, u) => {
     return `url("${docDataUri(u)}")`;
   });
 
@@ -119,9 +110,8 @@ async function layHtmlManHinh(p) {
 }
 
 console.log(`Đang kết nối ${BASE} để chụp dữ liệu standalone...`);
-const cssInline = gopCssTuChua();
 const browser = await pw.chromium.launch();
-const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1, reducedMotion: "reduce" });
 await ctx.addInitScript(() => {
   try {
     if (!localStorage.getItem("hh-ho-so")) {
@@ -133,9 +123,25 @@ await ctx.addInitScript(() => {
   } catch { /* bỏ qua */ }
 });
 const p = await ctx.newPage();
+const cssLinks = new Set();
 
-// 1. Trang chủ + Khai Môn + Thiên Bàn 12 cung + Minh họa 4x4
-await p.goto(BASE + "/", { waitUntil: "networkidle" });
+async function moManHinh(url) {
+  await p.goto(BASE + url, { waitUntil: "networkidle" });
+  const hrefs = await p.locator('link[rel="stylesheet"]').evaluateAll((links) => links.map((link) => new URL(link.href).pathname));
+  for (const href of hrefs) {
+    if (href.startsWith("/_next/static/")) cssLinks.add(href);
+  }
+}
+
+async function chupThienBan() {
+  return p.evaluate(() => ({
+    tam: document.querySelector(".tb-tam")?.innerHTML || "",
+    tia: document.querySelector(".tb-tia")?.innerHTML || "",
+  }));
+}
+
+// 1. Trang chủ + Khai Môn + Thiên Viên Địa Phương
+await moManHinh("/");
 await p.evaluate(() => document.fonts.ready);
 const khaiMonHtml = lamSachHtml(
   await p.evaluate(() => document.getElementById("khai-mon")?.outerHTML || "")
@@ -144,50 +150,25 @@ const khaiMonHtml = lamSachHtml(
 await p.evaluate(() => { delete document.documentElement.dataset.khaiMon; });
 await p.waitForTimeout(150);
 
-const tbDefault = await p.evaluate(() => ({
-  tia: document.querySelector(".tb-tia")?.innerHTML || "",
-  tam: document.querySelector(".tb-tam")?.innerHTML || "",
-}));
+const tbDefault = await chupThienBan();
+const tbDefaultFaces = [tbDefault];
+for(let face=1;face<3;face++){await p.locator(".tb-tam-btn").click();tbDefaultFaces.push(await chupThienBan());}
+await p.locator(".tb-tam-btn").click();
 
 const tbStates = [];
 for (let i = 0; i < 12; i++) {
   await p.locator(".tb-cc .tb-nut").nth(i).hover({ force: true });
   await p.waitForTimeout(45);
-  tbStates.push(
-    await p.evaluate(() => ({
-      tia: document.querySelector(".tb-tia")?.innerHTML || "",
-      tam: document.querySelector(".tb-tam")?.innerHTML || "",
-    }))
-  );
+  tbStates.push(await chupThienBan());
 }
 await p.mouse.move(5, 5);
 await p.waitForTimeout(60);
 
-const mhDefaultIdx = await p.evaluate(() => {
-  const all = [...document.querySelectorAll(".alt-mini-cell")];
-  return all.findIndex((el) => el.getAttribute("aria-pressed") === "true");
-});
-const mhStates = [];
-for (let i = 0; i < 12; i++) {
-  await p.locator(".alt-mini-cell").nth(i).click();
-  await p.waitForTimeout(35);
-  mhStates.push(
-    await p.evaluate(() => ({
-      card: document.querySelector(".alt-mh-card")?.innerHTML || "",
-      svg: document.querySelector(".alt-mini-svg")?.innerHTML || "",
-      rels: [...document.querySelectorAll(".alt-mini-cell")].map((el) => el.getAttribute("data-rel") || "xa"),
-    }))
-  );
-}
-if (mhDefaultIdx >= 0) {
-  await p.locator(".alt-mini-cell").nth(mhDefaultIdx).click();
-  await p.waitForTimeout(40);
-}
 const htmlTrangChu = await layHtmlManHinh(p);
 console.log("  ✓ Đã chụp Trang chủ + Khai Môn + 12 cung Thiên Bàn");
 
 // 2. Tử Vi trọn vẹn trên trang riêng /tu-vi (Hero 2 cột + Dải tự điền + Phiếu nhập + 13 chương + Căn cứ sách + 12 cung + Popover + Phóng to 2x)
-await p.goto(BASE + URL_TU_VI, { waitUntil: "networkidle" });
+await moManHinh(URL_TU_VI);
 await p.waitForSelector("#ch .cell", { state: "attached" });
 await p.waitForFunction(() => {
   const el = document.querySelector(".tv-luan-than");
@@ -214,7 +195,6 @@ await p.evaluate(() => {
     if ((d.querySelector("summary")?.textContent || "").includes("Căn cứ sách")) d.open = false;
   });
 });
-const tvTabs = {};
 await p.locator('[role="tab"][data-tab="tong"]').click();
 await p.waitForTimeout(50);
 
@@ -231,10 +211,7 @@ for (const h of saoHandles) {
     return { key: `${ten}|${cung}|${br}|${hoa}`, shortKey: ten };
   });
   if (!meta.shortKey || tvStars[meta.key]) continue;
-  await h.evaluate((el) => {
-    el.scrollIntoView({ block: "center", behavior: "instant" });
-    el.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }));
-  });
+  await h.click({ force: true });
   await p.waitForTimeout(35);
   const popHtml = await p.evaluate(() => document.getElementById("tv-sao-pop")?.innerHTML || "");
   if (popHtml) {
@@ -287,7 +264,7 @@ const htmlTuVi = await layHtmlManHinh(p);
 console.log(`  ✓ Đã chụp Tử Vi (${tvTabKeys.length} chương, ${Object.keys(tvStars).length} khóa sao, 12 cung)`);
 
 // 4. Bát Tự (11 chương × Bài sâu / Bài nền × Đọc bài / Xem căn cứ)
-await p.goto(BASE + URL_BAT_TU, { waitUntil: "networkidle" });
+await moManHinh(URL_BAT_TU);
 await p.waitForSelector("#ban", { state: "visible" });
 await p.waitForFunction(() => {
   const el = document.querySelector(".bt-luan-than");
@@ -344,7 +321,7 @@ const htmlBatTu = await layHtmlManHinh(p);
 console.log(`  ✓ Đã chụp Bát Tự (${btTabKeys.length} chương liền mạch × ${dsNguonBt.length} nguồn × 2 chế độ)`);
 
 // 5. Lịch vạn niên (3 chế độ: Lịch ngày, Lịch tháng, Đổi ngày)
-await p.goto(BASE + "/lich-van-nien", { waitUntil: "networkidle" });
+await moManHinh("/lich-van-nien");
 await p.waitForTimeout(150);
 const lvnTabCount = await p.locator('[role="tab"]').count();
 const lvnPanels = [];
@@ -357,7 +334,7 @@ const htmlLichVanNien = lvnPanels[0] || (await layHtmlManHinh(p));
 console.log(`  ✓ Đã chụp Lịch vạn niên (${lvnPanels.length} chế độ)`);
 
 // 6. Chọn ngày tốt (các bộ lọc việc)
-await p.goto(BASE + "/chon-ngay-tot", { waitUntil: "networkidle" });
+await moManHinh("/chon-ngay-tot");
 await p.waitForTimeout(150);
 const cntCount = await p.locator(".alt-viec-pills button").count();
 const cntPanels = [];
@@ -370,7 +347,7 @@ const htmlChonNgayTot = cntPanels[0] || (await layHtmlManHinh(p));
 console.log(`  ✓ Đã chụp Chọn ngày tốt (${cntPanels.length} nhóm việc)`);
 
 // 7. Xem tuổi (Nam / Nữ)
-await p.goto(BASE + "/xem-tuoi", { waitUntil: "networkidle" });
+await moManHinh("/xem-tuoi");
 await p.waitForTimeout(150);
 const xtCount = await p.locator(".alt-gt-group button").count();
 const xtPanels = [];
@@ -383,16 +360,17 @@ const htmlXemTuoi = xtPanels[0] || (await layHtmlManHinh(p));
 console.log(`  ✓ Đã chụp Xem tuổi (${xtPanels.length} trạng thái)`);
 
 // 8. Hồ sơ đã lập & Phương pháp
-await p.goto(BASE + "/ho-so", { waitUntil: "networkidle" });
+await moManHinh("/ho-so");
 await p.waitForTimeout(150);
 const htmlHoSo = await layHtmlManHinh(p);
 
-await p.goto(BASE + "/phuong-phap", { waitUntil: "networkidle" });
+await moManHinh("/phuong-phap");
 await p.waitForTimeout(150);
 const htmlPhuongPhap = await layHtmlManHinh(p);
 console.log("  ✓ Đã chụp Hồ sơ & Phương pháp");
 
 await browser.close();
+const cssInline = gopCssTuChua(cssLinks);
 
 const SCREENS = [
   { id: "trang-chu", nhan: "Trang chủ", html: htmlTrangChu },
@@ -407,11 +385,10 @@ const SCREENS = [
 
 const payloadJson = JSON.stringify({
   tbDefault,
+  tbDefaultFaces,
   tbStates,
-  mhStates,
   tvDefault,
   tvCung,
-  tvTabs,
   tvStars,
   tvZoomHtml,
   btTabs,
@@ -424,6 +401,8 @@ const extraCss = `
 /* Bảo đảm ẩn màn không mở & đường nối Bát Tự không tràn ngang ở mobile; giữ nguyên hiệu ứng cuộn .vtc-reveal */
 .vtc-screen[hidden] { display: none !important; }
 #scr-bat-tu .bt-dn { max-width: 100%; overflow: hidden; }
+.vtc-screen :is(.tv-ch-sec,.bt-sec-ch)[hidden]{display:none}
+.vtc-screen :is(.tv-ch-sec,.bt-sec-ch):not(.co-lien *){margin-top:0;padding-top:0;border-top:0}
 
 /* Thanh điều khiển xem thử giao diện nổi gọn góc dưới trái (không chiếm chiều cao đầu trang, không dùng nút đỏ đặc) */
 .vtc-demo-bar {
@@ -499,7 +478,7 @@ const extraCss = `
 }
 .vtc-demo-pill[aria-current="true"],
 .vtc-demo-thm[aria-pressed="true"] {
-  background: var(--gold-s, rgba(196, 154, 69, 0.18));
+  background: var(--c-pick-bg);
   border-color: var(--gold, #C49A45);
   color: var(--ink, #1F1A14);
   font-weight: 700;
@@ -546,16 +525,17 @@ const extraCss = `
 const clientJs = `
 (function () {
   var DATA = JSON.parse(document.getElementById("vtc-data").textContent);
-  var MAU_THANH = { sang: "#F1EFEB", toi: "#0E0C0A" };
+  var MAU_THANH = { sang: "#E4EFF4", toi: "#0D141C" };
   var revealObs = null;
 
   function khoiTaoReveal() {
     if (revealObs) { revealObs.disconnect(); revealObs = null; }
     var scr = document.getElementById("scr-" + curScreen);
     if (!scr) return;
+    scr.querySelectorAll(".home-books .book-card,.trio-grid,.home-calendar .alt-lich-card,.alt-cg-grid .cg-card,.alt-so-panel,.alt-ngay-item,.alt-xt-card,.tv-xem,.tv-tang3,.bt-nh,.bt-tv").forEach(function(el) { el.classList.add("vtc-reveal"); });
     var els = Array.prototype.slice.call(scr.querySelectorAll(".vtc-reveal"));
     if (!els.length) return;
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches || typeof IntersectionObserver === "undefined") {
+    if (CSS.supports("(animation-timeline: view()) and (animation-range: entry)") || matchMedia("(prefers-reduced-motion: reduce)").matches || typeof IntersectionObserver === "undefined") {
       els.forEach(function (el) { el.dataset.reveal = "in"; });
       return;
     }
@@ -601,7 +581,12 @@ const clientJs = `
   }
   var curScreen = "trang-chu";
   var tbPin = null;
+  var tbMat = 0;
+  var tbDangRe = null;
+  var tbDangFocus = null;
   var tvSel = null;
+  var tvTab = "tong";
+  var docLien = { "tu-vi": true, "bat-tu": true };
   var btNguon = "sau";
   var btChe = "doc";
   var btChuong = "tong";
@@ -786,19 +771,20 @@ const clientJs = `
   }
 
   // --- Tương tác Thiên Bàn (Trang chủ) ---
-  function capNhatThienBan(idx) {
+  function capNhatThienBan() {
     var scr = document.getElementById("scr-trang-chu");
     if (!scr) return;
     var ban = scr.querySelector(".tb-ban");
-    var tia = scr.querySelector(".tb-tia");
     var tam = scr.querySelector(".tb-tam");
-    if (!ban || !tia || !tam) return;
-    ban.classList.toggle("is-pinned", tbPin !== null);
-    var h = idx !== null && idx !== undefined ? idx : tbPin;
-    var st = h !== null && DATA.tbStates[h] ? DATA.tbStates[h] : DATA.tbDefault;
-    tia.innerHTML = st.tia || "";
-    tia.classList.toggle("is-on", h !== null);
-    tam.innerHTML = st.tam || "";
+    if (!ban || !tam) return;
+    var h = tbDangRe ?? tbDangFocus ?? tbPin;
+    ban.classList.toggle("is-dung", h !== null);
+    var st = h !== null && DATA.tbStates[h] ? DATA.tbStates[h] : DATA.tbDefaultFaces[tbMat];
+    if (tam.getAttribute("data-hien") !== String(h)+":"+tbMat) {
+      tam.innerHTML = st.tam || "";
+      ban.querySelector(".tb-tia").innerHTML = st.tia || "";
+      tam.setAttribute("data-hien", String(h)+":"+tbMat);
+    }
     var th1 = h !== null ? (h + 4) % 12 : -1;
     var th2 = h !== null ? (h + 8) % 12 : -1;
     var xung = h !== null ? (h + 6) % 12 : -1;
@@ -811,14 +797,30 @@ const clientJs = `
   }
 
   // --- Tương tác Tử Vi ---
+  function capNhatKieuDoc(mon) {
+    var laTuVi = mon === "tu-vi";
+    var scr = document.getElementById("scr-" + mon);
+    var grid = scr.querySelector(laTuVi ? ".tv-sach-grid" : ".bt-sach-grid");
+    var chuong = laTuVi ? tvTab : btChuong;
+    grid.classList.toggle("co-lien", docLien[mon]);
+    scr.querySelectorAll("[data-kieu]").forEach(function (b) {
+      b.setAttribute("aria-pressed", String((b.getAttribute("data-kieu") === "lien") === docLien[mon]));
+    });
+    grid.querySelectorAll("[data-sec]").forEach(function (sec) {
+      sec.hidden = !docLien[mon] && sec.getAttribute("data-sec") !== chuong;
+    });
+  }
+
   function chonTabTuVi(k) {
+    tvTab = k;
     var scr = document.getElementById("scr-tu-vi");
     if (!scr) return;
     scr.querySelectorAll('[role="tab"][data-tab]').forEach(function (b) {
       b.setAttribute("aria-selected", b.getAttribute("data-tab") === k ? "true" : "false");
     });
+    capNhatKieuDoc("tu-vi");
     var sec = scr.querySelector("#tv-sec-" + k);
-    if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (sec && docLien["tu-vi"]) sec.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   function chonCungTuVi(idx) {
@@ -914,12 +916,14 @@ const clientJs = `
       b.setAttribute("aria-selected", b.getAttribute("data-chuong") === btChuong ? "true" : "false");
     });
     var panel = scr.querySelector("#bt-panel");
+    panel.setAttribute("aria-labelledby", "tab-" + btChuong);
     var html = DATA.btTabs[btNguon + ":" + btChe] || DATA.btTabs["sau:" + btChe];
     if (panel && html && (!cuonChuong || panel.getAttribute("data-key") !== btNguon + ":" + btChe)) {
       panel.innerHTML = html;
       panel.setAttribute("data-key", btNguon + ":" + btChe);
     }
-    if (cuonChuong) {
+    capNhatKieuDoc("bat-tu");
+    if (cuonChuong && docLien["bat-tu"]) {
       var sec = scr.querySelector("#bt-sec-" + btChuong);
       if (sec) sec.scrollIntoView({ behavior: "smooth", block: "start" });
     }
@@ -956,13 +960,29 @@ const clientJs = `
   }
 
   // --- Lắng nghe sự kiện toàn trang ---
-  document.addEventListener("mouseover", function (e) {
+  function chiSoNutThienBan(nut) {
+    return Array.from(document.querySelectorAll("#scr-trang-chu .tb-cc .tb-nut")).indexOf(nut);
+  }
+
+  document.addEventListener("focusin", function (e) {
+    if (curScreen !== "trang-chu") return;
+    var nut = e.target.closest(".tb-nut:focus-visible");
+    if (!nut) return;
+    tbDangFocus = chiSoNutThienBan(nut);
+    capNhatThienBan();
+  });
+  document.addEventListener("focusout", function (e) {
+    if (curScreen !== "trang-chu" || !e.target.closest(".tb-nut")) return;
+    tbDangFocus = null;
+    capNhatThienBan();
+  });
+
+  document.addEventListener("pointerover", function (e) {
     if (curScreen === "trang-chu") {
       var nut = e.target.closest(".tb-cc .tb-nut");
-      if (nut) {
-        var all = Array.prototype.slice.call(document.querySelectorAll("#scr-trang-chu .tb-cc .tb-nut"));
-        var idx = all.indexOf(nut);
-        if (idx >= 0) capNhatThienBan(idx);
+      if (nut && e.pointerType === "mouse" && !nut.contains(e.relatedTarget)) {
+        tbDangRe = chiSoNutThienBan(nut);
+        capNhatThienBan();
       }
     } else if (curScreen === "bat-tu") {
       var chip = e.target.closest("[data-sang-o], [data-sang-qh], .bt-chip-c");
@@ -974,10 +994,13 @@ const clientJs = `
     }
   });
 
-  document.addEventListener("mouseout", function (e) {
+  document.addEventListener("pointerout", function (e) {
     if (curScreen === "trang-chu") {
       var ban = e.target.closest(".tb-ban");
-      if (ban && !ban.contains(e.relatedTarget)) capNhatThienBan(null);
+      if (ban && !ban.contains(e.relatedTarget)) {
+        tbDangRe = null;
+        capNhatThienBan();
+      }
     } else if (curScreen === "bat-tu" && !btGhim) {
       var chip = e.target.closest("[data-sang-o], [data-sang-qh], .bt-chip-c");
       if (chip && !chip.contains(e.relatedTarget)) toSangBanBatTu([], null);
@@ -1112,12 +1135,13 @@ const clientJs = `
     if (curScreen === "trang-chu") {
       var tbNut = t.closest(".tb-cc .tb-nut");
       if (tbNut) {
-        var dsNut = Array.prototype.slice.call(document.querySelectorAll("#scr-trang-chu .tb-cc .tb-nut"));
-        var idx = dsNut.indexOf(tbNut);
+        var idx = chiSoNutThienBan(tbNut);
         tbPin = tbPin === idx ? null : idx;
-        capNhatThienBan(tbPin);
+        tbDangRe = tbDangFocus = null;
+        capNhatThienBan();
         return;
       }
+      if(t.closest(".tb-tam-btn") && tbPin === null){tbMat=(tbMat+1)%3;capNhatThienBan();return;}
       var flipBtn = t.closest(".cg-flip-btn");
       if (flipBtn) {
         var card = flipBtn.closest(".cg-card");
@@ -1134,23 +1158,13 @@ const clientJs = `
         if (card2) card2.classList.remove("is-lat");
         return;
       }
-      var miniCell = t.closest(".alt-mini-cell");
-      if (miniCell) {
-        var dsMini = Array.prototype.slice.call(document.querySelectorAll("#scr-trang-chu .alt-mini-cell"));
-        var mIdx = dsMini.indexOf(miniCell);
-        var mst = DATA.mhStates[mIdx];
-        if (mst) {
-          var mCard = document.querySelector("#scr-trang-chu .alt-mh-card");
-          var mSvg = document.querySelector("#scr-trang-chu .alt-mini-svg");
-          if (mCard) mCard.innerHTML = mst.card;
-          if (mSvg) mSvg.innerHTML = mst.svg;
-          dsMini.forEach(function (el, k) {
-            el.setAttribute("data-rel", mst.rels[k] || "xa");
-            el.setAttribute("aria-pressed", k === mIdx ? "true" : "false");
-          });
-        }
-        return;
-      }
+    }
+
+    var nutKieuDoc = t.closest("[data-kieu]");
+    if (nutKieuDoc && (curScreen === "tu-vi" || curScreen === "bat-tu")) {
+      docLien[curScreen] = nutKieuDoc.getAttribute("data-kieu") === "lien";
+      capNhatKieuDoc(curScreen);
+      return;
     }
 
     if (curScreen === "tu-vi") {
@@ -1336,9 +1350,9 @@ const clientJs = `
       if (document.getElementById("tv-sao-pop")) { dongSaoPop(); return; }
       if (document.querySelector(".cc-backdrop:not([hidden])")) { dongNganCongCu(); return; }
       if (document.querySelector(".hm-sheet:not([hidden])")) { dongMenuMobile(); return; }
-      if (curScreen === "trang-chu" && tbPin !== null) {
-        tbPin = null;
-        capNhatThienBan(null);
+      if (curScreen === "trang-chu") {
+        tbPin = tbDangRe = tbDangFocus = null;
+        capNhatThienBan();
       }
     }
   });
@@ -1360,9 +1374,9 @@ const htmlOut = `<!DOCTYPE html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#F3EDE2" />
+  <meta name="theme-color" content="#E4EFF4" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Vấn Thiên Các · Bản thử nghiệm giao diện độc lập (alt-thien-ban Vòng 3.5c)</title>
+  <title>Vấn Thiên Các · Bản xem thử Lam Ngọc R11</title>
   <style>${cssInline}\n${extraCss}</style>
 </head>
 <body>
