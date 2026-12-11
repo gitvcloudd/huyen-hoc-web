@@ -7,7 +7,7 @@
    - Mobile <= 767px: giữ nguyên HTML 4×4 thu phóng đều theo cqw (KHÔNG thay bằng ảnh PNG). */
 import { Fragment, useEffect, useLayoutEffect, useRef } from "react";
 import { BR, GRID, HOA_CLS, TANG, TANG_NGAN, hanh, mod, type Cung, type Hoa, type HoaVan, type LaSo as TLaSo, type Sao, type Van } from "@/lib/tuvi/core";
-import { chiHan, danhDauO, veDuong, veLai } from "@/lib/tuvi/hinh";
+import { danhDauO, veDuong, veLai } from "@/lib/tuvi/hinh";
 import { coNghiaSao, type ThongTinSaoMo } from "./PopoverSao";
 
 const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:767px)").matches;
@@ -20,7 +20,6 @@ const HANH_SLUG: Record<string, string> = {
   Thủy: "thuy",
 };
 const hs = (name: string) => HANH_SLUG[hanh(name)] || "kim";
-const DIA_CHI_HAN = ["子", "丑", "寅", "卯", "辰", "巳", "午", "未", "申", "酉", "戌", "亥"] as const;
 
 export function HoaNhan({ loai, tang }: { loai: Hoa; tang?: string }) {
   return (
@@ -83,14 +82,13 @@ export function Cell({
 
   const content = (
     <>
-      <span className="cell-chi-bg han" lang="zh" aria-hidden="true">{chiHan(p.chi)}</span>
 
       <span className="c-head">
         <span className="mcc">{p.cc}</span>
         <span className="tag">
           {p.name}
-          {p.life ? <i className="an-menh han" lang="zh" aria-hidden="true">命</i> : null}
-          {p.body ? <i className="an-than han" lang="zh" aria-hidden="true">身</i> : null}
+
+          {p.body ? <i className="an-than" aria-hidden="true">Thân</i> : null}
         </span>
         <span className="ma">{p.dh ? `${p.dh.from}–${p.dh.to}` : ""}</span>
       </span>
@@ -143,6 +141,7 @@ export function Cell({
             <span
               key={"l" + s.name}
               className="s luu"
+              data-h={hs(s.name)}
               data-sao={s.name}
               data-co-nghia={coNghiaSao(s.name) ? "1" : undefined}
             >
@@ -230,7 +229,7 @@ export function Cell({
   );
 }
 
-export function Center({ m, onReset }: { m: TLaSo; onReset?: () => void }) {
+export function Center({ m, onReset, anNgay }: { anNgay?: boolean; m: TLaSo; onReset?: () => void }) {
   const [y, mo, d] = m.date.split("-"), cur = m.decades[Math.max(0, m.curDecade)];
   return (
     <div
@@ -239,35 +238,11 @@ export function Center({ m, onReset }: { m: TLaSo; onReset?: () => void }) {
         if (onReset && !(e.target as Element).closest("button,a,input,select")) onReset();
       }}
     >
-      {/* Vòng tròn 12 Địa Chi chìm xoay chậm sau chữ Thiên Bàn */}
-      <svg viewBox="0 0 360 360" className="tvls-giua-vong" aria-hidden="true">
-        <circle cx="180" cy="180" r="158" fill="none" stroke="var(--gold)" strokeWidth="1" strokeDasharray="3 6" />
-        <circle cx="180" cy="180" r="118" fill="none" stroke="var(--rule)" strokeWidth="1" />
-        {DIA_CHI_HAN.map((ch, k) => {
-          const a = ((k * 30 - 90) * Math.PI) / 180;
-          const x = +(180 + 138 * Math.cos(a)).toFixed(1);
-          const y2 = +(180 + 138 * Math.sin(a)).toFixed(1);
-          return (
-            <text
-              key={ch}
-              x={x}
-              y={y2}
-              textAnchor="middle"
-              dominantBaseline="central"
-              className="han"
-              fontSize="16"
-              fill="var(--gold-ink)"
-              transform={`rotate(${k * 30} ${x} ${y2})`}
-            >
-              {ch}
-            </text>
-          );
-        })}
-      </svg>
 
-      <div className="tvls-giua-in">
-        <div className="cb"><span>TỬ VI ĐẨU SỐ · VẤN THIÊN CÁC</span></div>
-        <div className="cs">{m.ten && m.ten !== "Lá số mẫu" ? m.ten : `Năm ${m.namCC} · ${m.amDuong}`}</div>
+
+      <div className="tvls-giua-in tvls-diep">
+        <span className="tvls-ke" aria-hidden="true" /><div className="cb"><span>VẤN THIÊN CÁC · MỆNH BÀN TỬ VI</span></div>
+        <div className="cs">{!anNgay && m.ten && m.ten !== "Lá số mẫu" ? m.ten : `Năm ${m.namCC} · ${m.amDuong}`}</div>
         <div className="cs-sub">
           {m.cuc}{m.napAm ? ` · ${m.napAm}` : ""}{m.menhCuc ? ` · ${m.menhCuc}` : ""} · {m.thuanLy}
         </div>
@@ -279,7 +254,7 @@ export function Center({ m, onReset }: { m: TLaSo; onReset?: () => void }) {
             <tbody>
               <tr>
                 {m.tuTru.map((t, k) => (
-                  <td key={k}>{t.split(" ").map((x, j) => <span key={j}>{x}</span>)}</td>
+                  <td key={k}>{t.split(" ").map((x,j)=><span key={j} data-h={(j===0?{Giáp:"moc",Ất:"moc",Bính:"hoa",Đinh:"hoa",Mậu:"tho",Kỷ:"tho",Canh:"kim",Tân:"kim",Nhâm:"thuy",Quý:"thuy"}:{Dần:"moc",Mão:"moc",Tỵ:"hoa",Ngọ:"hoa",Thìn:"tho",Tuất:"tho",Sửu:"tho",Mùi:"tho",Thân:"kim",Dậu:"kim",Hợi:"thuy",Tý:"thuy"} as Record<string,string>)[x]}>{x}</span>)}</td>
                 ))}
               </tr>
             </tbody>
@@ -287,10 +262,10 @@ export function Center({ m, onReset }: { m: TLaSo; onReset?: () => void }) {
         </div>
 
         <dl className="cn-kv">
-          <dt>Dương lịch</dt><dd>{`${d}/${mo}/${y} ${m.inp.gio || ""}`}</dd>
-          <dt>Âm lịch</dt><dd>{`${m.lunar.day}/${m.lunar.month} ${m.namCC}, ${m.gioChi}`}</dd>
+          <dt>Dương lịch</dt><dd>{anNgay ? "Đã ẩn" : `${d}/${mo}/${y} ${m.inp.gio || ""}`}</dd>
+          <dt>Âm lịch</dt><dd>{anNgay ? "Đã ẩn" : `${m.lunar.day}/${m.lunar.month} ${m.namCC}, ${m.gioChi}`}</dd>
           <dt>Mệnh chủ</dt><dd>{m.menhChu} ({m.palaces[m.life].chi})</dd>
-          <dt>Thân chủ</dt><dd>{m.thanChu} ({m.palaces[m.body].chi})</dd>
+          <dt>Thân chủ</dt><dd>{m.thanChu} (tuổi {m.namCC.split(" ")[1]})</dd>
         </dl>
 
         <span className="pill">Đại hạn hiện tại <b>{cur.fromAge}–{cur.toAge} tuổi</b> · {cur.palace}</span>
@@ -303,6 +278,7 @@ export function Center({ m, onReset }: { m: TLaSo; onReset?: () => void }) {
 }
 
 type Props = {
+  anNgay?: boolean;
   m: TLaSo;
   van: Van;
   sel: number | null;
@@ -315,7 +291,7 @@ type Props = {
   dungId?: string;
 };
 
-export default function LaSo({ m, van, sel, an = "", saoDangMo, onSelect, onChonSao, id, frId, dungId = "" }: Props) {
+export default function LaSo({ anNgay, m, van, sel, an = "", saoDangMo, onSelect, onChonSao, id, frId, dungId = "" }: Props) {
   const fr = useRef<HTMLDivElement>(null), ch = useRef<HTMLDivElement>(null);
   const selRef = useRef(sel);
   useEffect(() => { selRef.current = sel; });
@@ -358,7 +334,7 @@ export default function LaSo({ m, van, sel, an = "", saoDangMo, onSelect, onChon
         <div className="chart" id={id} ref={ch} data-mode="du" data-an={an}>
           <div className="grid" key={dungId}>
             {m.palaces.map((p) => <Cell key={p.i} m={m} p={p} van={van} sel={sel} saoDangMo={saoDangMo} onSelect={onSelect} onChonSao={onChonSao} />)}
-            <Center m={m} onReset={() => onSelect?.(null)} />
+            <Center anNgay={anNgay} m={m} onReset={() => onSelect?.(null)} />
           </div>
         </div>
       </div>

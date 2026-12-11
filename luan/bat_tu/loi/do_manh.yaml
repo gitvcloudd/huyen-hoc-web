@@ -1,8 +1,5 @@
-# Kho lời Bát Tự nền v1: Độ mạnh thân, Ngũ hành nổi trội/khuyết và Xu hướng Sức khỏe (Chương 7)
-# Tuyệt đối không chốt Dụng thần, Hỉ thần, Kỵ thần; không chẩn đoán bệnh lý y khoa.
-
+# R15.1: biên tập theo đặc tả; giữ điều kiện và nguồn căn cứ.
 muc_loi:
-  # ==================== 5 NẤC THÂN (Chương 1 & Tổng quan) ====================
   - id: "BT.MANH.THAN.0"
     loai: "cau_bo_sung"
     chuong: 1
@@ -18,13 +15,12 @@ muc_loi:
     viec_nen_lam: "Chọn việc có quy trình hỗ trợ sẵn và chia nhỏ đầu việc thay vì tự ôm hết."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn thường làm việc tốt nhất trong môi trường có người phân công rõ ràng và đồng đội cùng chia sẻ áp lực. Khi phải tự mình gánh mọi khâu quá lâu, bạn dễ hụt hơi hoặc phân vân trước quyết định lớn."
-      - "Bạn biết lắng nghe hoàn cảnh và dễ thích nghi với quy chuẩn chung của tập thể hơn là tự tách ra đi một mình. Nếu biết mượn sức từ công cụ và người tin cậy xung quanh, hiệu quả công việc của bạn tăng lên rất rõ."
-
+      - "Bạn dễ làm tốt khi có người cùng chia sẻ và phần việc được phân công vừa sức; tự gánh mọi khâu quá lâu thường làm bạn mệt và khó quyết định."
+      - "Có người tin cậy để hỏi ý kiến, bạn thường tự tin hơn khi bắt đầu việc mới. Tìm sự hỗ trợ không làm mất đi phần trách nhiệm của mình."
   - id: "BT.MANH.THAN.1"
     loai: "cau_bo_sung"
     chuong: 1
@@ -40,13 +36,12 @@ muc_loi:
     viec_nen_lam: "Làm việc đều đặn theo kế hoạch và chủ động nhờ người có kinh nghiệm góp ý ở bước quan trọng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có sự khéo léo trong cách phối hợp với người xung quanh và ít khi đẩy căng thẳng đi quá giới hạn. Tuy vậy, lúc gặp nhiều yêu cầu dồn cùng một tuần, bạn dễ chần chừ nếu thiếu người chốt giúp hướng ưu tiên."
-      - "Bạn làm việc chắc chắn khi có kế hoạch rõ ràng và sự ủng hộ từ cộng sự quen việc. Khi khối lượng công việc tăng bất ngờ, bạn nên chia phần phụ cho người khác thay vì cố làm thâu đêm một mình."
-
+      - "Khéo phối hợp và ít muốn đẩy căng thẳng lên cao, bạn thường làm chắc khi có kế hoạch rõ. Lúc việc dồn bất ngờ, bạn có thể cần người cùng cân nhắc điều nên làm trước."
+      - "Bạn biết lắng nghe và thích nghi, nhưng không nhất thiết phải chiều mọi yêu cầu. Nhận vừa sức sẽ bền hơn cố làm thâu đêm để không phụ lòng người khác."
   - id: "BT.MANH.THAN.2"
     loai: "cau_bo_sung"
     chuong: 1
@@ -62,13 +57,12 @@ muc_loi:
     viec_nen_lam: "Linh hoạt luân phiên giữa lúc tự làm sâu và lúc bàn bạc chung theo từng giai đoạn dự án."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn giữ được sự cân đối giữa tính tự chủ cá nhân và khả năng phối hợp với người khác. Lúc cần tự quyết bạn vẫn đủ dứt khoát, còn khi làm tập thể bạn cũng dễ tìm được tiếng nói chung."
-      - "Nhịp làm việc của bạn tương đối ổn định, ít bị chao đảo quá mức khi môi trường thay đổi. Nhờ vậy, bạn có thể đảm nhận tốt cả vai trò làm chuyên môn độc lập lẫn người điều phối nhóm nhỏ."
-
+      - "Bạn có thể tự quyết khi cần, đồng thời vẫn biết nhờ sự đóng góp của người khác. Sự cân bằng ấy tạo điều kiện để bạn vừa làm độc lập vừa phối hợp trong nhóm."
+      - "Trong hoàn cảnh thay đổi, bạn thường giữ được sự ổn định tương đối và biết điều chỉnh phần việc cho phù hợp."
   - id: "BT.MANH.THAN.3"
     loai: "cau_bo_sung"
     chuong: 1
@@ -84,13 +78,12 @@ muc_loi:
     viec_nen_lam: "Dành thêm thời gian lắng nghe phản biện trước khi chốt những thay đổi ảnh hưởng tới nhiều người."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có sức bền tốt và thói quen tự mình đứng ra giải quyết công việc khó thay vì trông chờ người khác dọn đường. Tính chủ động cao giúp bạn tiến nhanh, nhưng đôi khi bạn cũng dễ giữ chặt quan điểm riêng."
-      - "Bạn quen tự gánh trách nhiệm chính và giữ lập trường khá vững trước lời bàn ra tán vào. Để hợp tác lâu dài êm thuận hơn, bạn chỉ cần mở thêm một bước hỏi ý kiến cộng sự trước khi bấm nút chốt việc."
-
+      - "Bạn chủ động và bền bỉ, thường muốn tự giải quyết phần khó trước khi nhờ người khác. Điều cần giữ là đừng xem mọi góp ý khác mình như sự cản trở."
+      - "Bạn quen tự gánh trách nhiệm chính và giữ lập trường khá vững trước lời bàn ra tán vào. Để các hợp tác lâu dài thuận lợi, ít tranh chấp thì nên hỏi thêm ý kiến cộng sự trước khi chốt công việc."
   - id: "BT.MANH.THAN.4"
     loai: "cau_bo_sung"
     chuong: 1
@@ -106,14 +99,12 @@ muc_loi:
     viec_nen_lam: "Tập trung năng lượng vào một mục tiêu lớn có sản phẩm cụ thể thay vì dàn trải nhiều việc vặt."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn sở hữu nội lực mạnh, làm việc dứt khoát và hiếm khi chịu ngồi yên ở những vị trí gò bó thiếu quyền tự quyết. Khi thiếu mục tiêu lớn để dồn sức, bạn rất dễ sốt ruột hoặc phản ứng gay gắt với chuyện vụn vặt."
-      - "Bạn có xu hướng tự cầm trịch đường đi của mình và ít khi chịu đi theo lối mòn do người khác sắp sẵn. Chính cá tính mạnh mẽ ấy đòi hỏi bạn phải chọn môi trường có tiêu chuẩn rõ ràng để dồn sức đúng chỗ."
-
-  # ==================== 5 HÀNH NỔI TRỘI (Chương 1) ====================
+      - "Mong muốn tự quyết rất rõ, khiến bạn khó chịu khi bị gò bó mà không hiểu lý do. Khi chưa có việc xứng sức, bạn cũng dễ sốt ruột vì chuyện nhỏ."
+      - "Bạn có ý chí mạnh, thích tự chọn đường đi. Một người dám góp ý thẳng và những nguyên tắc chung rõ ràng thường cần thiết để sự quyết liệt không trở nên áp đặt."
   - id: "BT.MANH.TROI.MOC"
     loai: "cau_bo_sung"
     chuong: 1
@@ -129,13 +120,12 @@ muc_loi:
     viec_nen_lam: "Kiểm tra lại tính khả thi và nguồn lực trước khi mở rộng thêm nhánh việc mới."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn sống tình nghĩa, giàu ý tưởng mở rộng và thường muốn làm mọi việc ngày càng lớn hơn theo năm tháng. Dù vậy, lúc hăng hái quá bạn dễ ôm nhiều kế hoạch cùng lúc trước khi kiểm đủ nguồn lực."
-      - "Bạn có tinh thần cầu tiến rõ rệt, hay tìm cách cải thiện quy trình cũ và sẵn sàng bênh vực người mình coi trọng. Chỉ cần giữ thêm bước kiểm tra tiến độ thực tế, kế hoạch của bạn sẽ đi đường dài rất vững."
-
+      - "Bạn thường nghĩ tới việc mở rộng, học thêm và bênh vực người mình coi trọng. Hào hứng với nhiều dự định có thể khiến bạn nhận việc trước khi tính đủ sức mình."
+      - "Tình nghĩa đi cùng chí vươn lên; bạn không dễ bằng lòng với cách làm đã cũ nếu còn thấy điều có thể cải thiện."
   - id: "BT.MANH.TROI.HOA"
     loai: "cau_bo_sung"
     chuong: 1
@@ -151,13 +141,12 @@ muc_loi:
     viec_nen_lam: "Tập thói quen chậm lại một nhịp trước khi trả lời những tin nhắn dễ gây tranh cãi."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn nhiệt tình, truyền cảm hứng nhanh cho người xung quanh và ít khi giấu giếm cảm xúc thật của mình. Mặt cần giữ là lúc nóng ruột, lời nói thẳng của bạn dễ bật ra hơi gắt trước khi kịp cân nhắc ngữ cảnh."
-      - "Bạn phản ứng lanh lẹ, thích giải quyết việc dứt điểm ngay trong ngày chứ không quen dây dưa kéo dài. Nếu rèn thêm sự kiên nhẫn ở khâu rà soát chi tiết cuối cùng, kết quả bạn làm ra sẽ trọn vẹn hơn nhiều."
-
+      - "Sự nhiệt tình thường bộc lộ ngay trong lời nói và hành động của bạn. Khi nóng ruột, bạn dễ nói thẳng hơn mức người nghe có thể đón nhận."
+      - "Bạn thích giải quyết việc dứt điểm và có khả năng làm người khác hào hứng theo. Phần việc cần kiên nhẫn rà lại thường khó giữ sự chú ý của bạn hơn lúc bắt đầu."
   - id: "BT.MANH.TROI.THO"
     loai: "cau_bo_sung"
     chuong: 1
@@ -173,13 +162,12 @@ muc_loi:
     viec_nen_lam: "Chủ động thử nghiệm thay đổi nhỏ định kỳ để tránh giữ nếp cũ quá lâu."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn coi trọng chữ tín, suy nghĩ cẩn trọng và thường thích chuẩn bị chắc phần nền trước khi nhận lời người khác. Điểm dễ vướng là đôi khi bạn suy đi tính lại khá lâu nên bỏ lỡ nhịp chuyển nhanh."
-      - "Bạn làm việc bền sức, đáng tin cậy trong vai trò giữ hậu cần và ít khi thay đổi cam kết giữa chừng. Khi gặp bối cảnh mới đòi hỏi xoay chuyển gấp, bạn cần cho phép mình thử nghiệm sớm hơn một chút."
-
+      - "Bạn coi trọng chữ tín, muốn chuẩn bị chắc trước khi nhận lời. Nếu suy tính mãi để tránh mọi rủi ro, bạn có thể chậm trước một thay đổi cần thử sớm."
+      - "Là chỗ dựa và lo liệu việc phía sau thường phù hợp với sức bền của bạn. Sự đáng tin không đòi hỏi mọi việc đều phải giữ nguyên như trước."
   - id: "BT.MANH.TROI.KIM"
     loai: "cau_bo_sung"
     chuong: 1
@@ -192,16 +180,15 @@ muc_loi:
     nguon_can_cu:
       - "Ngũ hành nổi trội - Kim"
     ly: "Tỷ lệ Kim chiếm ưu thế trong lá số, gắn với sự rạch ròi, trọng nguyên tắc và tính quyết đoán."
-    viec_nen_lam: "Diễn đạt góp ý theo hướng đưa giải pháp thay vì chỉ chỉ thẳng chỗ sai."
+    viec_nen_lam: "Diễn đạt góp ý theo hướng đưa giải pháp thay vì chỉ ra chỗ sai."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn rạch ròi về đúng sai, giữ nguyên tắc rõ ràng và sẵn sàng cắt bỏ những việc rườm rà không hiệu quả. Tuy vậy, sự cứng rắn thái quá đôi lúc làm người đối diện thấy bạn hơi khó gần trong buổi đầu."
-      - "Bạn thích mọi thỏa thuận phải minh bạch từng điều khoản và hiếm khi chấp nhận lối làm việc đại khái cho xong chuyện. Bớt khắt khe với những lỗi nhỏ ban đầu của người mới sẽ giúp bạn dễ thu phục lòng người hơn."
-
+      - "Bạn muốn điều đúng sai và trách nhiệm được nói rõ, ít chấp nhận cách làm qua loa. Quá khắt khe với lỗi nhỏ đôi khi khiến người mới khó gần gũi."
+      - "Sự rành mạch và dám bỏ điều không còn cần thiết là một nét mạnh; cách góp ý mềm mỏng sẽ khiến người khác dễ hiểu thiện ý hơn."
   - id: "BT.MANH.TROI.THUY"
     loai: "cau_bo_sung"
     chuong: 1
@@ -217,14 +204,12 @@ muc_loi:
     viec_nen_lam: "Ghi rõ kế hoạch hành động cụ thể sau mỗi buổi bàn bạc để tránh xoay hướng quá nhiều."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn nhạy bén trước tâm lý người khác, ăn nói khéo léo và dễ tìm ra lối xoay xở khi tình thế thay đổi. Điều cần để ý là lúc có quá nhiều phương án trong đầu, bạn dễ phân vân và đổi hướng hơi sớm."
-      - "Bạn học hỏi nhanh, giỏi kết nối thông tin và biết cách ứng biến mềm mỏng trong giao tiếp hằng ngày. Khi đã chốt xong một mục tiêu dài hạn, bạn nên bám theo lịch trình cố định để tránh tản lực."
-
-  # ==================== 5 HÀNH YẾU / KHUYẾT (< 10%, Chương 1) ====================
+      - "Bạn học nhanh, biết kết nối thông tin và xoay xở khi tình thế thay đổi. Nhiều lựa chọn cùng xuất hiện có thể khiến bạn đổi hướng trước lúc thật sự cần."
+      - "Khả năng hiểu tâm lý và ăn nói linh hoạt thường mở ra cách giải quyết ít đối đầu cho bạn."
   - id: "BT.MANH.KHUYET.MOC"
     loai: "cau_bo_sung"
     chuong: 1
@@ -240,13 +225,12 @@ muc_loi:
     viec_nen_lam: "Giữ thói quen vận động ngoài trời và lập lộ trình dài hạn theo từng quý."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn thường chú trọng giải quyết việc trước mắt hơn là vạch kế hoạch mở rộng cho ba năm sau. Đôi lúc thiếu động lực tự khởi xướng khiến bạn chậm thay đổi dù môi trường hiện tại đã chật chội."
-      - "Lúc gặp chuyện phải chờ kết quả nảy mầm từng tháng, bạn dễ mất kiên nhẫn nếu chưa thấy lợi ích rõ ràng ngay. Tập đặt mốc nhỏ mỗi hai tuần sẽ giúp bạn giữ được đà bền bỉ hơn."
-
+      - "Bạn có thể quen xử lý việc trước mắt hơn là tự khởi xướng một kế hoạch dài hơi. Điều đáng suy ngẫm là mình đang cần thêm thời gian hay đang ngại bắt đầu."
+      - "Khi thành quả cần chờ lâu mới rõ, bạn đôi lúc khó giữ sự kiên nhẫn. Mức độ một hành trong lá số không tự quyết định khả năng học hỏi của bạn."
   - id: "BT.MANH.KHUYET.HOA"
     loai: "cau_bo_sung"
     chuong: 1
@@ -262,13 +246,12 @@ muc_loi:
     viec_nen_lam: "Chủ động chia sẻ ý tưởng và tìm người cộng sự cởi mở để giữ nhiệt cho tập thể."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn sống điềm đạm, ít phô bày cảm xúc ra mặt và thường chọn cách lắng nghe trước khi lên tiếng giữa đám đông. Vì vậy, người mới quen đôi lúc nhầm tưởng bạn lạnh nhạt dù bên trong bạn rất chu đáo."
-      - "Bạn làm việc khá ổn định từng bước nhưng ít khi tự tạo bầu không khí sôi nổi cho tập thể. Hợp tác cùng những người hoạt bát sẽ giúp công việc của bạn có thêm động lực và sức lan tỏa."
-
+      - "Bạn ít phô bày cảm xúc và thường lắng nghe trước khi lên tiếng. Người mới quen có thể hiểu nhầm vẻ điềm đạm ấy thành lạnh nhạt."
+      - "Bạn không thích khuấy động không khí nhưng vẫn rất quan tâm người khác. Sự chu đáo thường nằm trong những việc làm cụ thể."
   - id: "BT.MANH.KHUYET.THO"
     loai: "cau_bo_sung"
     chuong: 1
@@ -284,13 +267,12 @@ muc_loi:
     viec_nen_lam: "Giữ giờ ăn ngủ cố định và lập danh sách rà soát định kỳ cho các việc dài hạn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn ưa sự linh hoạt, không thích nếp sinh hoạt lặp đi lặp lại một kiểu quá lâu và hay thay đổi lịch trình phút chót. Tuy nhiên, nếu thiếu bước lưu giữ tài liệu gọn gàng, bạn dễ mất công làm lại việc cũ."
-      - "Bạn xoay xở nhanh trong tình huống đột xuất nhưng đôi khi lại ngại khâu hậu cần tỉ mỉ kéo dài nhiều tháng. Tự đặt lịch nhắc cố định hằng tuần giúp bạn giữ nền tảng chắc hơn mà không bị nặng đầu."
-
+      - "Bạn thích sự linh hoạt hơn những công việc lặp đều kéo dài. Nếu ít chú ý việc lưu giữ và sắp xếp, bạn có thể mất công tìm lại điều mình đã làm."
+      - "Xoay xở lúc bất ngờ thường dễ với bạn hơn duy trì một nếp việc nhỏ qua nhiều tháng."
   - id: "BT.MANH.KHUYET.KIM"
     loai: "cau_bo_sung"
     chuong: 1
@@ -306,13 +288,12 @@ muc_loi:
     viec_nen_lam: "Tập chốt rành mạch giới hạn thời gian và chi phí ngay từ đầu cuộc trao đổi."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn sống mềm mỏng, ngại làm mất lòng người quen nên hay nhận thêm phần việc ngoài trách nhiệm của mình. Về lâu dài, việc cả nể ấy dễ khiến lịch cá nhân của bạn bị chật cứng bởi việc nhờ vả."
-      - "Khi cần đặt giới hạn dứt khoát hoặc đòi hỏi quyền lợi sòng phẳng cho mình, bạn thường đắn đo khá lâu. Rèn thói quen đưa tiêu chí bằng văn bản giúp bạn giữ được sự công bằng mà vẫn nhẹ nhàng."
-
+      - "Bạn mềm mỏng và dễ nhận lời vì ngại làm người quen thất vọng. Điều khó hơn đôi khi là nói rõ phần mình có thể nhận và điều cần từ chối."
+      - "Mong giữ hòa khí có lúc khiến bạn đắn đo khi bảo vệ quyền lợi chính đáng. Sòng phẳng vẫn có thể đi cùng lời nói nhẹ nhàng."
   - id: "BT.MANH.KHUYET.THUY"
     loai: "cau_bo_sung"
     chuong: 1
@@ -328,14 +309,12 @@ muc_loi:
     viec_nen_lam: "Dành thời gian lắng nghe bối cảnh của người đối diện và giữ thói quen nghỉ ngơi thư giãn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn quen nói thẳng đi vào trọng tâm và làm việc theo nguyên tắc hơn là khéo léo dò ý xung quanh. Trong môi trường cần thương lượng mềm dẻo, thêm một câu hỏi gợi mở sẽ giúp đối tác dễ đồng thuận hơn."
-      - "Lúc công việc căng thẳng, đầu óc bạn dễ bám chặt vào một hướng giải quyết duy nhất thay vì thả lỏng tìm đường vòng. Tự cho phép mình đổi không khí cuối tuần giúp bạn nhìn vấn đề sáng rõ hơn hẳn."
-
-  # ==================== CHƯƠNG 7: SỨC KHỎE (SK-01..SK-06 & 5 HÀNH) ====================
+      - "Bạn thường nói thẳng và theo một cách giải quyết đã cân nhắc kỹ. Gặp việc cần thương lượng, thử hỏi thêm mong muốn của người kia có thể mở ra hướng khác."
+      - "Lúc căng thẳng, bạn dễ tập trung quá lâu vào một lối giải quyết; cần có khoảng dừng để nhìn lại điều chưa nghĩ tới."
   - id: "BT.SK.VUONG.MOC"
     loai: "cau_bo_sung"
     chuong: 7
@@ -349,17 +328,16 @@ muc_loi:
     nguon_can_cu:
       - "Trích Thiên Tủy ch.25 Bệnh Tật - Ngũ hành thiên lệch (Mộc vượng, SK-03)"
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md"
-    ly: "Mộc chiếm tỷ trọng lớn dễ gây căng ở hệ gan mật, gân cơ và làm người hay cáu bẳn khi thiếu nghỉ."
-    viec_nen_lam: "Duy trì vận động giãn cơ nhẹ hằng ngày và tránh thức khuya dồn áp lực kéo dài."
+    ly: "Mộc nổi trội được liên hệ với gân cơ, cổ vai gáy và mắt; cần để ý khi căng thẳng hoặc ngồi lâu."
+    viec_nen_lam: "Xen kẽ việc ngồi với vận động nhẹ, cho mắt nghỉ và thả lỏng vùng cổ vai."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Nhóm cơ quan bạn cần để ý sớm là vùng gan mật, hệ gân cơ vùng vai gáy và trạng thái căng thẳng thần kinh khi dồn nhiều việc cùng lúc. Khi làm việc liên tục mà thiếu vận động thả lỏng, bạn hay thấy cứng cổ vai hoặc ngủ chập chờn."
-      - "Thói quen dồn sức giải quyết việc gấp dễ làm hệ thần kinh và gân cơ của bạn bị căng quá mức. Bạn nên duy trì các bài giãn cơ nhẹ buổi tối và hạn chế ăn uống muộn vào những tuần bận rộn."
-
+      - "Cổ vai và mắt thường dễ mỏi hơn sau những đợt tập trung lâu hoặc dồn nhiều bực bội. Xen kẽ vận động nhẹ sẽ dễ giữ sức hơn."
+      - "Bạn nên để ý cảm giác căng gân cơ khi ngồi lâu hoặc làm việc quá sức. Một quãng nghỉ mắt, vươn vai giữa buổi sẽ phù hợp hơn cố làm liền."
   - id: "BT.SK.VUONG.HOA"
     loai: "cau_bo_sung"
     chuong: 7
@@ -373,17 +351,16 @@ muc_loi:
     nguon_can_cu:
       - "Trích Thiên Tủy ch.25 Bệnh Tật - Ngũ hành thiên lệch (Hỏa vượng, SK-03)"
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md"
-    ly: "Hỏa chiếm tỷ trọng lớn khiến hệ tim mạch, tuần hoàn, mắt và giấc ngủ dễ phản ứng sớm lúc quá tải."
-    viec_nen_lam: "Tắt thiết bị điện tử trước giờ ngủ một tiếng, uống đủ nước và giảm đồ cay nóng."
+    ly: "Hỏa nổi trội được liên hệ với sự hưng phấn, giấc ngủ và nhịp hồi sức sau căng thẳng."
+    viec_nen_lam: "Dành khoảng yên tĩnh trước giờ ngủ và tránh dồn nhiều việc căng thẳng sát cuối ngày."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Vùng nhạy cảm hơn cả là hệ tuần hoàn, đôi mắt và chất lượng giấc ngủ mỗi khi bạn làm việc quá khuya hoặc suy nghĩ dồn dập. Sau nhiều ngày nhìn màn hình liên tục, mắt bạn dễ khô nhức và đầu óc khó hạ nhiệt để ngủ sâu."
-      - "Nhịp sống gấp gáp và tâm trạng dễ bốc hỏa khiến tim mạch và giấc ngủ của bạn chịu áp lực sớm hơn các hệ khác. Giữ giờ đi ngủ ổn định và tránh dùng nhiều chất kích thích buổi chiều giúp thể trạng êm dịu rõ rệt."
-
+      - "Sau ngày bận rộn, bạn dễ còn tỉnh táo dù cơ thể đã cần nghỉ. Nên dành một khoảng yên tĩnh buổi tối để giấc ngủ bớt bị xáo trộn."
+      - "Những đợt căng thẳng hoặc nhiều tranh luận có thể khiến bạn khó thư giãn ngay. Giữ giờ nghỉ đều và giảm việc kích thích sát giờ ngủ sẽ dễ hồi sức hơn."
   - id: "BT.SK.VUONG.THO"
     loai: "cau_bo_sung"
     chuong: 7
@@ -397,17 +374,16 @@ muc_loi:
     nguon_can_cu:
       - "Trích Thiên Tủy ch.25 Bệnh Tật - Ngũ hành thiên lệch (Thổ vượng, SK-03)"
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md"
-    ly: "Thổ chiếm tỷ trọng lớn dễ làm hệ tiêu hóa và nhịp trao đổi chất bị trì trệ nếu ngồi lâu một chỗ."
-    viec_nen_lam: "Ăn đúng bữa với khẩu phần vừa phải và đi bộ nhẹ mỗi ngày ít nhất ba mươi phút."
+    ly: "Thổ nổi trội được liên hệ với tiêu hóa và nếp ăn uống, dễ nặng nề hơn nếu ăn thất thường hoặc ngồi lâu."
+    viec_nen_lam: "Giữ giờ ăn đều, ăn thong thả và vận động nhẹ phù hợp với sức mình."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Hệ tiêu hóa và dạ dày là vùng dễ lên tiếng sớm nhất khi bạn ăn uống thất thường hoặc hay lo nghĩ quá nhiều trong lúc làm việc. Ngồi yên quá lâu trước bàn giấy suốt nhiều ngày cũng dễ khiến cơ thể bạn có cảm giác nặng nề, chậm tiêu."
-      - "Để giữ bộ máy tiêu hóa khỏe khoắn, bạn nên ưu tiên bữa ăn thanh đạm, đúng giờ và duy trì thói quen vận động đều đặn hằng tuần. Tránh ăn quá no vào buổi tối muộn giúp giấc ngủ và dạ dày đều nhẹ nhàng hơn."
-
+      - "Bạn thường cần để ý bữa ăn và cảm giác nặng nề sau những ngày ít vận động. Ăn thong thả, đúng giờ và đi lại nhẹ sẽ dễ duy trì sự thoải mái hơn."
+      - "Ngồi lâu và ăn vội dễ làm sinh hoạt của bạn thiếu nhẹ nhàng. Nên thu xếp bữa ăn đều, vừa sức và có lúc đứng dậy đi lại."
   - id: "BT.SK.VUONG.KIM"
     loai: "cau_bo_sung"
     chuong: 7
@@ -421,17 +397,16 @@ muc_loi:
     nguon_can_cu:
       - "Trích Thiên Tủy ch.25 Bệnh Tật - Ngũ hành thiên lệch (Kim vượng, SK-03)"
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md"
-    ly: "Kim chiếm tỷ trọng lớn làm đường hô hấp, cổ họng và làn da nhạy hơn khi giao mùa hanh khô."
-    viec_nen_lam: "Giữ ấm vùng cổ họng trong phòng điều hòa và giữ ẩm đều cho không gian sống."
+    ly: "Kim nổi trội được liên hệ với cổ họng, đường thở và làn da, nhất là khi giao mùa hanh khô."
+    viec_nen_lam: "Giữ phòng thoáng sạch, tránh khói bụi và chú ý vùng cổ họng khi thời tiết đổi."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Đường hô hấp, vùng cổ họng và làn da là những điểm nhạy cảm nhất của bạn mỗi dịp chuyển mùa hanh khô hoặc ngồi phòng lạnh lâu. Sau những đợt chạy việc căng mà nói nhiều, bạn dễ thấy khô rát họng hoặc mệt ở vùng ngực trên."
-      - "Bạn nên chú ý giữ ấm vùng cổ, uống đủ nước ấm và giữ thông thoáng không khí trong phòng làm việc. Việc chừa sẵn khoảng nghỉ phục hồi ngay sau các chặng việc gấp giúp đường hô hấp đỡ bị quá tải."
-
+      - "Khi trời hanh khô hoặc đổi mùa, cổ họng và làn da thường là những chỗ bạn cần chăm chút hơn. Không gian thoáng sạch sẽ dễ chịu hơn nơi nhiều khói bụi."
+      - "Bạn nên để ý đường thở và cảm giác khô rát khi sinh hoạt trong phòng bí hoặc quá lạnh. Giữ nơi nghỉ sạch, thoáng và hợp thời tiết là điều đáng quan tâm."
   - id: "BT.SK.VUONG.THUY"
     loai: "cau_bo_sung"
     chuong: 7
@@ -445,17 +420,16 @@ muc_loi:
     nguon_can_cu:
       - "Trích Thiên Tủy ch.25 Bệnh Tật - Ngũ hành thiên lệch (Thủy vượng, SK-03)"
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md"
-    ly: "Thủy chiếm tỷ trọng lớn đòi hỏi giữ ấm cơ thể, điều tiết sức bền thận tiết niệu và tránh nhiễm lạnh kéo dài."
-    viec_nen_lam: "Giữ ấm bàn chân khi thời tiết chuyển lạnh, ngủ đủ giấc và tập thể lực vừa sức."
+    ly: "Thủy nổi trội được liên hệ với giữ ấm lưng chân, sức bền và khả năng hồi phục khi sinh hoạt quá sức."
+    viec_nen_lam: "Giữ ấm lưng chân khi trời lạnh, ngủ đều và tránh dồn sức về đêm."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Hệ thận tiết niệu, vùng thắt lưng và sức bền thể lực là phần cần được chăm sóc đều đặn, nhất là lúc thời tiết lạnh ẩm. Nếu thức đêm kéo dài hoặc bỏ bữa liên tục, bạn dễ cảm thấy mỏi lưng và suy giảm sức đề kháng."
-      - "Thể trạng của bạn khá nhạy với môi trường lạnh ẩm và thói quen sinh hoạt đảo lộn giờ giấc. Giữ ấm cơ thể, duy trì giấc ngủ đủ tiếng và tập luyện vừa sức sẽ giữ nền thể lực ổn định quanh năm."
-
+      - "Bạn thường cần thêm thời gian hồi sức sau những đợt thức khuya hoặc gắng sức lâu. Giữ ấm lưng chân và ngủ đều sẽ hợp hơn cố làm tới kiệt sức."
+      - "Nhịp nghỉ ngơi đáng được giữ kỹ, nhất là khi trời lạnh và việc nhiều. Bạn nên lượng sức, tránh kéo dài những đêm phải thức muộn."
   - id: "BT.SK.YEU.MOC"
     loai: "cau_bo_sung"
     chuong: 7
@@ -467,17 +441,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md - Hành yếu (Mộc)"
-    ly: "Mộc yếu dưới 10% nhắc bạn quan tâm thêm tới độ dẻo dai của gân cơ, cổ vai gáy và thời gian nghỉ cho mắt."
-    viec_nen_lam: "Đứng dậy vươn vai mỗi giờ làm việc và tăng vận động ngoài trời."
+    ly: "Mộc mỏng được liên hệ với độ dẻo dai của gân cơ, cổ vai gáy và nhu cầu nghỉ mắt."
+    viec_nen_lam: "Duy trì vận động nhẹ, thay đổi tư thế ngồi và cho mắt nghỉ sau lúc tập trung."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Độ dẻo dai của gân cơ, vùng cổ vai gáy và sự thư giãn của đôi mắt cần được bạn chăm sóc kỹ hơn vào những tuần ngồi máy tính nhiều. Vận động ngoài trời xen kẽ giờ làm giúp cơ thể bớt uể oải rõ rệt."
-      - "Vì ít có thói quen giãn cơ chủ động nên sau các đợt công việc nặng, bạn dễ bị mỏi khớp cổ tay hoặc căng cơ lưng trên. Nghỉ mắt vài phút mỗi giờ làm việc là thói quen đơn giản nhưng mang lại lợi ích lâu dài."
-
+      - "Gân cơ và vùng cổ vai thường dễ mỏi nếu bạn ít vận động hoặc giữ một tư thế quá lâu. Nên dành những quãng ngắn để vươn vai và nghỉ mắt."
+      - "Bạn cần chăm chút sự dẻo dai qua những hoạt động vừa sức và đều đặn. Tránh để việc tập trung lâu khiến mình quên đổi tư thế hoặc cho mắt nghỉ."
   - id: "BT.SK.YEU.HOA"
     loai: "cau_bo_sung"
     chuong: 7
@@ -489,17 +462,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md - Hành yếu (Hỏa)"
-    ly: "Hỏa yếu dưới 10% gợi ý cần chú ý tuần hoàn máu, giữ ấm tay chân và ánh sáng sinh hoạt."
-    viec_nen_lam: "Tập thể dục nhịp nhẹ để tăng tuần hoàn và ưu tiên chỗ ở đủ ánh sáng tự nhiên."
+    ly: "Hỏa mỏng gợi lưu ý về nhịp ngủ nghỉ, cảm giác ấm áp và việc hồi sức sau ngày thiếu vận động."
+    viec_nen_lam: "Giữ giờ ngủ đều, vận động vừa sức và dành thời gian thư giãn buổi tối."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn nên để ý khả năng giữ ấm tay chân và nhịp tuần hoàn chung, đặc biệt khi ngồi lâu trong phòng điều hòa hoặc vào mùa lạnh. Những bài đi bộ nhanh hay tập thể dục nhịp nhẹ hằng ngày giúp tinh thần và thể lực tỉnh táo hơn."
-      - "Khi làm việc ở không gian thiếu nắng tự nhiên quá lâu, bạn dễ có cảm giác uể oải và kém hứng khởi vào buổi chiều. Duy trì vận động đều đặn và ăn uống đủ ấm giúp cải thiện sức bền đáng kể."
-
+      - "Bạn có thể thấy khó lấy lại sự hứng khởi khi nhiều ngày chỉ ngồi yên hoặc ngủ thất thường. Vận động nhẹ và nghỉ đều sẽ dễ duy trì sức sống hơn."
+      - "Sau những ngày căng thẳng, nên dành đủ thời gian để thư giãn và hồi sức. Một nếp ngủ nghỉ ổn định thường hợp hơn lúc cố quá sức, lúc nghỉ bù kéo dài."
   - id: "BT.SK.YEU.THO"
     loai: "cau_bo_sung"
     chuong: 7
@@ -511,17 +483,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md - Hành yếu (Thổ)"
-    ly: "Thổ yếu dưới 10% nhắc bạn giữ nếp ăn uống điều độ để bảo vệ dạ dày và khả năng hấp thu."
-    viec_nen_lam: "Không bỏ bữa sáng và hạn chế ăn vội đồ lạnh trong ngày bận rộn."
+    ly: "Thổ mỏng được liên hệ với tiêu hóa và khả năng thích nghi với những thay đổi trong giờ ăn."
+    viec_nen_lam: "Ăn đều bữa, tránh ăn vội và chọn lượng thức ăn phù hợp với thể trạng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Hệ tiêu hóa của bạn dễ bị ảnh hưởng mỗi khi lịch sinh hoạt xáo trộn, bỏ bữa sáng hoặc ăn uống vội vàng qua loa cho kịp giờ làm. Giữ đúng giờ ăn và chọn món nấu chín dễ tiêu sẽ giúp bạn duy trì năng lượng ổn định."
-      - "Vào những giai đoạn di chuyển nhiều hoặc đổi môi trường ăn uống, dạ dày bạn thường phản ứng sớm hơn các cơ quan khác. Chỉ cần giữ đều ba bữa gọn gàng và hạn chế đồ quá lạnh, thể trạng của bạn sẽ vững hơn hẳn."
-
+      - "Nếp ăn uống thường cần được giữ đều, nhất là những hôm bạn bận hoặc lo nghĩ nhiều. Bỏ bữa rồi ăn dồn dễ khiến cơ thể khó chịu hơn."
+      - "Bạn nên để ý cảm giác tiêu hóa khi giờ ăn thay đổi liên tục. Thu xếp những bữa vừa phải và ăn thong thả sẽ dễ giữ sự ổn định hơn."
   - id: "BT.SK.YEU.KIM"
     loai: "cau_bo_sung"
     chuong: 7
@@ -533,17 +504,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md - Hành yếu (Kim)"
-    ly: "Kim yếu dưới 10% gợi ý chăm sóc thêm đường thở, làn da và khả năng phục hồi khi thời tiết đổi."
-    viec_nen_lam: "Tập hít thở sâu ngoài nơi thoáng khí và giữ vệ sinh môi trường phòng ngủ."
+    ly: "Kim mỏng được liên hệ với cổ họng, đường thở, làn da và việc hồi sức khi thời tiết đổi."
+    viec_nen_lam: "Giữ phòng ngủ thoáng sạch, tránh khói bụi và chú ý cổ họng khi trở gió."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Hệ hô hấp và đường ruột trên nền thể trạng thiếu cân đối đòi hỏi bạn giữ không gian sinh hoạt thoáng sạch và tránh khói bụi. Tập hít thở sâu vào buổi sáng giúp nâng dung tích phổi và giảm mệt mỏi giữa ngày."
-      - "Làn da và cổ họng của bạn có xu hướng nhạy với thay đổi độ ẩm hoặc môi trường máy lạnh kéo dài. Bổ sung đủ nước và giữ lịch vận động ngoài trời đều đặn sẽ hỗ trợ rất tốt cho sức đề kháng."
-
+      - "Cổ họng, đường thở và làn da thường cần được để ý khi giao mùa. Bạn nên giữ nơi nghỉ thoáng sạch và tránh ở lâu trong không khí nhiều khói bụi."
+      - "Sau những ngày bận rộn hoặc thời tiết đổi nhanh, bạn có thể cần nghỉ kỹ hơn. Một không gian sạch, dễ thở sẽ phù hợp hơn nơi quá bí hoặc hanh khô."
   - id: "BT.SK.YEU.THUY"
     loai: "cau_bo_sung"
     chuong: 7
@@ -555,17 +525,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Tài liệu thực hành 19_SUC_KHOE_THEO_BAT_TU.md - Hành yếu (Thủy)"
-    ly: "Thủy yếu dưới 10% nhắc bạn bảo vệ giấc ngủ sâu, hệ bài tiết và bù đủ lượng nước hằng ngày."
-    viec_nen_lam: "Uống nước đều trong ngày và sắp xếp thời gian nghỉ ngơi phục hồi cuối tuần."
+    ly: "Thủy mỏng được liên hệ với giấc ngủ sâu, giữ ấm lưng chân và nhịp hồi sức sau khi gắng sức."
+    viec_nen_lam: "Giữ giờ ngủ ổn định, chú ý lưng chân khi trời lạnh và nghỉ đủ sau những đợt bận."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Sức bền thể lực và chức năng hồi phục của bạn dễ sụt xuống nếu mải chạy theo tiến độ công việc mà quên uống đủ nước hay ngủ bù sau đêm thức khuya. Hãy ưu tiên giữ giấc ngủ sâu và giảm bớt việc về đêm."
-      - "Hệ bài tiết và vùng lưng dưới cũng là điểm đáng quan tâm khi bạn phải đứng hoặc ngồi làm việc sai tư thế nhiều giờ liền. Giữ thói quen uống nước đều đặn theo từng cốc nhỏ giúp cơ thể nhẹ nhõm hơn."
-
+      - "Giấc ngủ sâu và thời gian hồi phục là những điều bạn nên giữ kỹ. Những đêm thức muộn liên tiếp dễ khiến sức bền giảm rõ hơn vào ngày sau."
+      - "Bạn thường cần tránh dồn sức quá lâu, nhất là khi đã thiếu ngủ. Giữ ấm lưng chân và nghỉ đủ giữa các đợt bận rộn sẽ dễ lấy lại sức hơn."
   - id: "BT.SK.CAN_BANG"
     loai: "cau_bo_sung"
     chuong: 7
@@ -578,17 +547,16 @@ muc_loi:
     ma_the: "SK-01"
     nguon_can_cu:
       - "Trích Thiên Tủy ch.25 Bệnh Tật (SK-01)"
-    ly: "Các ngũ hành phân bố tương đối đồng đều, không hành nào quá lệch tạo nền thể trạng căn bản ổn định."
-    viec_nen_lam: "Duy trì lịch sinh hoạt điều độ, vận động đều và khám sức khỏe định kỳ."
+    ly: "Các hành tương đối cân đối gợi nền thể trạng ổn định, dễ hồi sức hơn khi duy trì sinh hoạt đều."
+    viec_nen_lam: "Giữ nếp ăn ngủ đều, vận động vừa sức và duy trì việc chăm sóc sức khỏe thường ngày."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Nền tảng thể trạng chung của bạn tương đối cân đối, ít có điểm lệch quá mạnh nên khả năng tự hồi phục sau mệt mỏi khá tốt. Chỉ cần không ép mình thức đêm liên tục nhiều tuần liền, sức bền hằng ngày của bạn vẫn giữ được ổn định."
-      - "Cơ thể bạn thích nghi khá đều với nhịp sinh hoạt bình thường và hiếm khi suy sụp kéo dài vì cảm mạo thông thường. Giữ thói quen vận động ba buổi mỗi tuần và khám sức khỏe định kỳ là đủ để duy trì phong độ lâu dài."
-
+      - "Nền thể trạng của bạn nhìn chung khá ổn định và dễ hồi sức khi giữ nếp sinh hoạt đều. Điều đáng quý là tiếp tục chăm mình cả lúc đang thấy khỏe."
+      - "Bạn thường lấy lại sức khá thuận nếu được ăn ngủ và nghỉ ngơi đúng nếp. Sự ổn định ấy nên được gìn giữ bằng vận động vừa sức mỗi ngày."
   - id: "BT.SK.CHIEN"
     loai: "cau_bo_sung"
     chuong: 7
@@ -601,17 +569,16 @@ muc_loi:
     ma_the: "SK-02"
     nguon_can_cu:
       - "Trích Thiên Tủy ch.25 Bệnh Tật - Khí huyết giằng co (SK-02, F14 <= -2)"
-    ly: "Các trụ kề nhau thiên về khắc chế lẫn nhau, dễ kéo theo cảm giác mệt mỏi từng đợt lúc căng thẳng."
-    viec_nen_lam: "Chia ca nghỉ ngắn giữa ngày và tránh dồn nhiều lịch hẹn sát giờ nhau."
+    ly: "Hai hành đối ứng cùng mạnh gợi thể trạng dễ mệt theo từng đợt căng thẳng và cần khoảng nghỉ giữa các đợt bận."
+    viec_nen_lam: "Chừa khoảng nghỉ giữa các việc căng thẳng, không dồn nhiều lịch hẹn sát nhau."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Thể trạng của bạn đôi lúc hơi thất thường, dễ tụt năng lượng đột ngột sau những tuần làm việc căng thẳng hay tranh luận kéo dài. Những dấu hiệu mệt mỏi ấy thường dịu nhanh khi bạn chủ động giảm bớt lịch làm việc và ngủ đủ giấc."
-      - "Nhịp hồi phục của bạn chịu ảnh hưởng khá rõ từ trạng thái tinh thần và sức ép môi trường xung quanh. Đặt sẵn khoảng nghỉ ngơi cố định sau mỗi dự án lớn giúp cơ thể không bị dồn mệt từ đợt này sang đợt khác."
-
+      - "Sức lực có thể lên xuống theo từng đợt căng thẳng, nhất là khi nhiều việc cùng dồn lại. Chừa khoảng nghỉ giữa các chặng bận sẽ dễ hồi phục hơn."
+      - "Bạn dễ thấy mệt sau những giai đoạn phải liên tục căng mình ứng phó. Nên thu xếp lúc nghỉ xen kẽ, thay vì đợi mọi việc xong hết mới chăm lại sức mình."
   - id: "BT.SK.THO_LECH"
     loai: "cau_bo_sung"
     chuong: 7
@@ -624,13 +591,13 @@ muc_loi:
     ma_the: "SK-06"
     nguon_can_cu:
       - "Trích Thiên Tủy ch.25 Bệnh Tật - Thổ lệch mùa sinh (SK-06)"
-    ly: "Thành phần Thổ dày kết hợp mùa sinh nóng khô hoặc lạnh ẩm khiến cơ thể nhạy khi thời tiết đổi đột ngột."
-    viec_nen_lam: "Giữ nếp ăn chín uống sạch và chọn thực đơn hợp thời tiết giao mùa."
+    ly: "Thổ dày gợi cơ thể nhạy với thời tiết ẩm nồm hoặc hanh nóng, trong đó tiêu hóa thường cần được chú ý."
+    viec_nen_lam: "Giữ bữa ăn điều độ, ăn chín uống sạch và điều chỉnh sinh hoạt khi trời đổi ẩm hoặc nóng khô."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Cơ thể bạn phản ứng khá sớm trước sự thay đổi đột ngột của thời tiết ẩm nồm hoặc nắng gắt kéo dài, nhất là ở đường tiêu hóa. Chú ý chọn thức ăn dễ tiêu và giữ không gian ngủ khô thoáng giúp bạn đỡ cảm thấy nặng người."
-      - "Vào những đợt giao mùa có độ ẩm cao hoặc trời hanh khô, hệ tiêu hóa và giấc ngủ của bạn dễ chệch nhịp đôi chút. Điều chỉnh khẩu phần ăn nhẹ bụng hơn trong vài ngày đầu chuyển tiết sẽ giúp cơ thể bắt nhịp êm ái."
+      - "Khi trời chuyển ẩm nồm hoặc hanh nóng, cơ thể bạn thường nhạy hơn, nhất là ở đường tiêu hóa. Nên giữ bữa ăn đều và thu xếp sinh hoạt theo thời tiết."
+      - "Những thay đổi thời tiết đột ngột có thể khiến bạn thấy nặng nề hoặc ăn uống kém thoải mái. Giữ nếp ăn ngủ ổn định sẽ dễ thích nghi hơn."

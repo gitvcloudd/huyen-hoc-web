@@ -1,8 +1,5 @@
-# Kho lời Bát Tự nền v1: Lục thân (Cha mẹ, Anh chị em - Ch.2; Phối ngẫu - Ch.5; Con cái - Ch.6)
-# Loại trừ hoàn toàn 5 thẻ TY-01, TY-02, TY-03, TY-04, TY-09; không phán số con hay định mệnh.
-
+# R15.1: biên tập theo đặc tả; giữ điều kiện và nguồn căn cứ.
 muc_loi:
-  # ==================== CUNG PHỐI NGẪU THEO 10 THẬP THẦN (Chương 5) ====================
   - id: "BT.LT.CUNG.TY_KIEN"
     loai: "cau_bo_sung"
     chuong: 5
@@ -18,13 +15,12 @@ muc_loi:
     viec_nen_lam: "Thống nhất cách phân công việc nhà và ngân sách riêng ngay từ lúc mới dọn về chung."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Người bạn đời phù hợp với bạn thường có tính cách thẳng thắn, tự lập và không quen phụ thuộc hoàn toàn vào nửa kia. Khi sống chung, cả hai giống hai người bạn đồng hành ngang hàng hơn là một bên dẫn dắt một bên nghe theo."
-      - "Bạn dễ gắn bó với người có lập trường riêng và biết tự lo công việc của mình. Tuy vậy, do cả hai đều quen tự quyết nên những lúc bất đồng chuyện nhỏ, bạn cần chủ động nhường một bước để tránh tranh thắng thua trong nhà."
-
+      - "Bạn dễ gắn bó với người thẳng thắn và tự lập. Đời sống chung hợp cách cùng bàn bạc, mỗi người có chính kiến mà vẫn coi người kia là bạn đồng hành."
+      - "Bạn thường quý người có thể tự đứng vững mà vẫn muốn cùng mình đi đường dài. Hai người dễ gần nhau khi được trao đổi bình đẳng và giữ một phần tự do riêng."
   - id: "BT.LT.CUNG.KIEP_TAI"
     loai: "cau_bo_sung"
     chuong: 5
@@ -40,13 +36,12 @@ muc_loi:
     viec_nen_lam: "Tách rõ khoản chi chung của gia đình với quỹ riêng từng người để giữ sự thoải mái."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong đời sống chung, sự thẳng tính của bạn và bạn đời giúp mọi khúc mắc dễ nói ra sớm chứ ít giữ ấm ức âm thầm. Điều cần chú ý là cách chi tiêu và hỗ trợ họ hàng hai bên cần bàn rõ từ đầu để tránh hiểu lầm."
-      - "Người đi cùng bạn thường nhiệt tình với gia đình và bạn bè nhưng đôi khi hơi vội trong các khoản chi bất ngờ. Đặt ra quy tắc cùng thống nhất trước mọi khoản chi lớn sẽ giúp tình cảm đôi bên bền lâu hơn."
-
+      - "Hai người có thể nói thẳng điều không hài lòng thay vì giữ trong lòng. Chuyện chi tiêu và giúp đỡ họ hàng cần được cùng bàn để sự rộng rãi của một bên không làm bên kia lo lắng."
+      - "Sự thẳng thắn có thể làm chuyện khó nói được giải quyết sớm. Riêng tiền bạc và việc lo cho họ hàng cần được cùng thống nhất, tránh một người nhận lời rồi người kia phải lo."
   - id: "BT.LT.CUNG.THUC_THAN"
     loai: "cau_bo_sung"
     chuong: 5
@@ -62,13 +57,12 @@ muc_loi:
     viec_nen_lam: "Duy trì những bữa cơm chung ấm cúng và các sở thích thư giãn cùng nhau mỗi tuần."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn coi trọng sự êm ấm và thoải mái trong ngôi nhà chung, thích những buổi trò chuyện nhẹ nhàng bên bữa cơm hơn là không khí nặng nề nguyên tắc. Người đi cùng bạn thường có nét hiền hòa, biết quan tâm tới cảm xúc sinh hoạt hằng ngày."
-      - "Trong tình cảm, bạn dễ giữ sự gắn bó nhờ cách chăm sóc thiết thực và sự kiên nhẫn lắng nghe đối phương. Dù bận rộn công việc đến đâu, một vài khoảnh khắc thư giãn chung cuối tuần cũng đủ nuôi dưỡng thiện cảm dài lâu."
-
+      - "Điều bạn quý ở một mái nhà là sự êm ấm, những bữa cơm và cuộc trò chuyện dễ chịu. Người hợp với bạn thường hiền hòa, biết quan tâm từ những việc nhỏ."
+      - "Một mái nhà dễ chịu có ý nghĩa với bạn hơn việc giữ mọi thứ thật hoàn hảo. Bạn dễ quý người biết hỏi han, chăm bữa ăn và tạo cảm giác được nghỉ ngơi bên nhau."
   - id: "BT.LT.CUNG.THUONG_QUAN"
     loai: "cau_bo_sung"
     chuong: 5
@@ -84,13 +78,12 @@ muc_loi:
     viec_nen_lam: "Góp ý nhẹ nhàng vào cách làm thay vì phê bình gay gắt trước mặt người khác."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn đặt tiêu chuẩn khá tinh tế trong giao tiếp với người thương và nhanh nhận ra những thay đổi nhỏ trong thái độ của họ. Khi tâm trạng không vui, lời nói sắc sảo của bạn vô tình dễ làm không khí gia đình căng lên nhanh chóng."
-      - "Người gắn bó dài lâu với bạn cần đủ khéo léo để trân trọng tài năng riêng của bạn nhưng vẫn giữ được sự tôn trọng lẫn nhau. Tập thói quen nói thẳng điều mình mong muốn một cách dịu giọng sẽ giảm rất nhiều hiểu lầm."
-
+      - "Bạn tinh ý với thay đổi nhỏ trong thái độ người thương và mong được trò chuyện chân thành. Lúc buồn, lời nói quá sắc có thể làm người kia tổn thương hơn bạn nghĩ."
+      - "Những lời nói và cử chỉ nhỏ của người thương thường được bạn cảm nhận khá rõ. Khi chưa vui, nên nói điều mình cần thay vì dùng sự sắc sảo để chỉ ra lỗi của nhau."
   - id: "BT.LT.CUNG.THIEN_TAI"
     loai: "cau_bo_sung"
     chuong: 5
@@ -103,16 +96,15 @@ muc_loi:
     nguon_can_cu:
       - "Lục thân cung phối ngẫu - Thiên Tài"
     ly: "Bản khí cung ngày là Tài cởi mở, mẫu bạn đời thường nhanh nhẹn và thực tế trong đối ngoại."
-    viec_nen_lam: "Cùng thống nhất kế hoạch tài chính dài hạn và giữ ranh giới rõ trong giao lưu bên ngoài."
+    viec_nen_lam: "Cùng thống nhất kế hoạch tài chính dài hạn và giữ sự chừng mực trong giao lưu bên ngoài."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có xu hướng bị thu hút bởi người tháo vát, cởi mở trong giao tiếp và biết xoay xở thực tế ngoài xã hội. Đời sống chung sẽ khá linh hoạt và giàu trải nghiệm mới nếu hai người cùng chia sẻ mục tiêu làm ăn hay đi lại."
-      - "Người bạn đời thường hào phóng với bạn bè và có góc nhìn thực tế về tiền bạc lẫn cách đối nhân xử thế. Đôi bên chỉ cần giữ sự minh bạch trong giao lưu xã hội và lịch trình đi lại để giữ lòng tin trọn vẹn."
-
+      - "Người tháo vát, cởi mở và biết xoay xở thường khiến bạn có cảm tình. Đời sống chung có thêm niềm vui khi cả hai được cùng trải nghiệm và chia sẻ những dự định thực tế."
+      - "Bạn dễ thấy gần gũi với người năng động, biết gặp gỡ và thu xếp việc thực tế. Cùng chia sẻ chuyện đi lại hoặc dự định làm ăn có thể khiến đời sống chung thêm phong phú."
   - id: "BT.LT.CUNG.CHINH_TAI"
     loai: "cau_bo_sung"
     chuong: 5
@@ -128,13 +120,12 @@ muc_loi:
     viec_nen_lam: "Trân trọng những đóng góp âm thầm hằng ngày và giữ sự minh bạch về kế hoạch chung."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn hợp gắn bó với người sống thực tế, biết thu vén việc nhà cửa chu đáo và nghiêm túc với trách nhiệm chung. Đời sống hôn nhân thường xoay quanh những kế hoạch thiết thực như giữ chuyện thu chi ổn định và xây tổ ấm bền vững."
-      - "Sự chân thành, chung thủy và lối sống có chừng mực là điểm tựa chính giúp mối quan hệ của bạn đi đường dài. Tuy đôi lúc đối phương hơi kỹ tính chuyện vặt trong nhà, sự chu toàn đó lại giúp nền tảng gia đình rất vững."
-
+      - "Bạn quý người biết thu vén và nghiêm túc với cuộc sống chung. Sự gắn bó thường lớn lên qua những việc thiết thực như chăm nhà, lo chi tiêu và cùng giữ lời hứa."
+      - "Sự bền lòng và biết vun vén là điều bạn tìm kiếm ở người thương. Hai người thường bày tỏ tình cảm qua việc cùng lo mái nhà, giữ thu chi vừa sức và có trách nhiệm với nhau."
   - id: "BT.LT.CUNG.THAT_SAT"
     loai: "cau_bo_sung"
     chuong: 5
@@ -150,13 +141,12 @@ muc_loi:
     viec_nen_lam: "Tách áp lực công việc ngoài cửa trước khi vào nhà và tôn trọng nhịp riêng của nhau."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Người bạn đời thường có cá tính mạnh, tác phong dứt khoát và không ngại đứng ra bảo vệ người thân lúc có biến cố. Mặt cần dung hòa là khi cả hai cùng mệt vì công việc bên ngoài, cách nói ngắn gọn dứt khoát dễ bị hiểu thành gay gắt."
-      - "Trong tình cảm, bạn hay nể những người có bản lĩnh xử lý việc lớn thay vì kiểu quá mềm yếu thiếu lập trường. Giữ nguyên tắc không tranh cãi lúc đang nóng giúp hai người tránh va chạm không đáng có."
-
+      - "Người đi cùng bạn thường mạnh mẽ, quyết đoán và sẵn sàng bảo vệ gia đình. Khi cả hai đều mệt, cần nói chậm lại để sự dứt khoát không bị hiểu thành lạnh lùng."
+      - "Bạn dễ gắn bó với người có bản lĩnh và dám lo cho gia đình khi có chuyện. Những lúc căng thẳng, đôi bên cần thêm lời hỏi han để sự mạnh mẽ không thành khoảng cách."
   - id: "BT.LT.CUNG.CHINH_QUAN"
     loai: "cau_bo_sung"
     chuong: 5
@@ -172,13 +162,12 @@ muc_loi:
     viec_nen_lam: "Giữ thái độ tôn trọng thẳng thắn nhưng vẫn chừa nét mềm mại trong đời sống riêng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn đề cao sự đứng đắn, giữ chữ tín và tinh thần trách nhiệm ở người đi cùng mình trên chặng đường dài. Đời sống gia đình nhờ vậy thường có nếp sống quy củ, rõ ràng vai trò và được người thân hai bên tin cậy."
-      - "Bạn dễ tìm thấy sự nể trọng ở một người biết giữ phép tắc và chín chắn khi giải quyết chuyện gia đình. Thêm chút cởi mở chia sẻ cảm xúc mềm mỏng sẽ giúp bầu không khí ở nhà đỡ khô khan hơn."
-
+      - "Sự đứng đắn và giữ lời khiến bạn thấy an tâm trong tình cảm. Bạn mong hai người cùng có trách nhiệm, chứ không chỉ để một người lo giữ gìn tổ ấm."
+      - "Người sống đứng đắn và giữ chữ tín thường đem lại cho bạn cảm giác tin cậy. Nền nếp gia đình sẽ ấm áp hơn nếu trách nhiệm luôn đi cùng sự quan tâm."
   - id: "BT.LT.CUNG.THIEN_AN"
     loai: "cau_bo_sung"
     chuong: 5
@@ -194,13 +183,12 @@ muc_loi:
     viec_nen_lam: "Khuyến khích đối phương nói rõ điều chưa hài lòng thay vì tự đoán ý nhau trong im lặng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Người bạn đời thường có trực giác tốt, hiểu biết sâu nhưng cách bộc lộ tình cảm hay kín đáo và hơi thất thường theo tâm trạng. Trong nhà, đôi bên hợp kiểu tôn trọng không gian yên tĩnh của nhau hơn là ồn ào phô trương."
-      - "Bạn dễ đồng cảm với người có chiều sâu suy nghĩ và sống khá độc lập về đời sống tinh thần. Khi thấy đối phương ít nói hơn thường ngày, chủ động hỏi han nhẹ nhàng sẽ phá vỡ khoảng lặng rất nhanh."
-
+      - "Người thương có thể hiểu sâu nhưng bày tỏ khá kín đáo. Hai người cần tôn trọng khoảng yên tĩnh của nhau, đồng thời nói rõ những điều chỉ im lặng thì khó đoán được."
+      - "Sự thấu hiểu có thể sâu dù lời bày tỏ không nhiều. Đừng chờ người kia tự đoán mọi tâm sự; nói rõ một nhu cầu nhỏ đôi khi gần gũi hơn im lặng kéo dài."
   - id: "BT.LT.CUNG.CHINH_AN"
     loai: "cau_bo_sung"
     chuong: 5
@@ -216,14 +204,12 @@ muc_loi:
     viec_nen_lam: "Chia sẻ cân bằng việc chăm sóc gia đình để tránh một người ôm hết phần lo toan."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn tìm kiếm sự bình yên, tin cậy và cảm giác được che chở tinh thần trong mối quan hệ lâu dài. Người bạn đời thường sống có tình nghĩa, biết nhường nhịn và lo lắng chu đáo cho sức khỏe lẫn nếp sinh hoạt của bạn."
-      - "Không khí gia đình riêng của bạn thiên về sự nhẹ nhàng, bền bỉ và trọng nghĩa tình hơn là những cung bậc quá kịch tính. Tuy vậy, bạn vẫn nên chủ động chia sẻ trách nhiệm thường nhật để đối phương không thấy nặng gánh."
-
-  # ==================== TRẠNG THÁI SAO PHỐI NGẪU (Chương 5) ====================
+      - "Bạn mong một mối quan hệ có sự tin cậy và chăm sóc chân thành. Người phù hợp thường biết nhường nhịn, để ý sức khỏe và khiến bạn được yên lòng khi trở về nhà."
+      - "Điều bạn mong là được bình yên bên một người có tình nghĩa. Sự chăm sóc hằng ngày và cách nhường nhịn đúng lúc thường khiến mối gắn bó thêm vững."
   - id: "BT.LT.SAO.TRONG_CUNG"
     loai: "cau_bo_sung"
     chuong: 5
@@ -239,13 +225,12 @@ muc_loi:
     viec_nen_lam: "Dành thời gian chất lượng cho người thương ngay giữa lịch làm việc bận rộn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong đời sống riêng, bạn coi trọng sự đồng hành sát cánh cùng người thương và dễ đặt bạn đời ở vị trí ưu tiên trong các quyết định lớn. Sự gắn bó từ những việc nhỏ hằng ngày giúp tình cảm hai người thêm chắc chắn."
-      - "Khi đã chọn gắn bó nghiêm túc, bạn có xu hướng xây dựng tổ ấm gọn ghẽ và ít thích tách rời quá lâu vì công việc. Duy trì thói quen lắng nghe chuyện hằng ngày của đối phương sẽ giữ được độ ấm lâu bền."
-
+      - "Bạn coi trọng việc có người thương cùng chia sẻ những quyết định lớn. Sự gần gũi được nuôi bằng những lần hỏi han, cùng lo việc nhỏ và có mặt khi người kia cần."
+      - "Bạn thường muốn người thương có mặt trong những lựa chọn quan trọng. Đồng hành không chỉ là cùng quyết việc lớn mà còn là biết chia sẻ những lo toan bình thường."
   - id: "BT.LT.SAO.LO_NAM_THANG"
     loai: "cau_bo_sung"
     chuong: 5
@@ -262,13 +247,12 @@ muc_loi:
     viec_nen_lam: "Mở lòng kết nối qua các hoạt động nghề nghiệp, hội nhóm chuyên môn hoặc người thân giới thiệu."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Những mối quan hệ đáng tin cậy của bạn thường bắt nguồn từ môi trường học tập, đồng nghiệp cùng ngành hoặc qua lời giới thiệu của người quen biết từ trước. Khi hai người có cùng bối cảnh sinh hoạt hay công việc, sự thấu hiểu hình thành khá tự nhiên."
-      - "Bạn dễ chú ý tới người cùng nhịp trao đổi trong công việc hoặc những người đã từng cùng vượt qua một dự án chung. Tạo cơ hội giao lưu lành mạnh trong cộng đồng nghề nghiệp là cách tự nhiên để mở rộng kết nối tình cảm."
-
+      - "Duyên gặp gỡ thường đến từ trường học, công việc hoặc lời giới thiệu của người quen. Có chung bối cảnh sống khiến hai người dễ hiểu nhau hơn ngay từ đầu."
+      - "Những người đã có chung trường lớp, công việc hoặc mối quen biết thường dễ tạo sự tin cậy với bạn. Sự thấu hiểu có cơ hội lớn lên từ những điều cả hai đã cùng biết."
   - id: "BT.LT.SAO.LO_GIO"
     loai: "cau_bo_sung"
     chuong: 5
@@ -285,13 +269,12 @@ muc_loi:
     viec_nen_lam: "Giữ tiêu chuẩn rõ ràng nhưng cho đôi bên cơ hội tìm hiểu thực tế qua thời gian."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn không phải kiểu người dễ rung động vội vàng rồi quyết định chóng vánh trong chuyện hôn nhân. Khi nền tảng công việc và nhận thức cá nhân đã chín muồi hơn, sự gắn bó bạn chọn thường bền chặt và thực tế."
-      - "Trong chuyện tình cảm, bạn hay đặt sự ổn định đường dài lên trước những cảm xúc bồng bột nhất thời. Đừng tự tạo áp lực phải chạy theo mốc tuổi của người khác, hãy chọn đúng người phù hợp với nhịp sống của mình."
-
+      - "Bạn thường cần thời gian để biết mình thực sự muốn gắn bó với ai. Khi công việc và cách nhìn cuộc sống đã vững hơn, lựa chọn tình cảm cũng rõ ràng hơn."
+      - "Bạn ít muốn quyết vội chuyện gắn bó lâu dài. Khi đã hiểu mình và có cuộc sống vững hơn, bạn thường chọn người đồng hành bằng cả tình cảm lẫn sự cân nhắc thực tế."
   - id: "BT.LT.SAO.AN"
     loai: "cau_bo_sung"
     chuong: 5
@@ -307,14 +290,12 @@ muc_loi:
     viec_nen_lam: "Chủ động bày tỏ thiện cảm rõ ràng và mở rộng vòng giao tiếp thay vì chờ đợi thụ động."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có xu hướng dồn nhiều tâm sức cho công việc và đời sống cá nhân nên tín hiệu tình cảm ít khi tự tìm đến ồ ạt. Khi gặp người hợp ý, bạn cần chủ động bày tỏ sự quan tâm rõ ràng hơn thay vì giữ kín trong lòng."
-      - "Chuyện gắn bó đôi lứa của bạn thường phụ thuộc lớn vào sự chủ động sắp xếp thời gian và mức độ cởi mở của chính bạn. Tham gia thêm các hoạt động cộng đồng nhẹ nhàng giúp bạn tăng cơ hội gặp người cùng tần số."
-
-  # ==================== THẺ LỤC THÂN AN TOÀN (HN-01,05,07,08,09 & TY-05,06,08) ====================
+      - "Bạn hay tập trung vào cuộc sống cá nhân nên chuyện tình duyên ít khi tự dưng gõ cửa; gặp người hợp ý, bạn cần chủ động bật đèn xanh rõ hơn."
+      - "Bạn quen dành nhiều tâm sức cho cuộc sống riêng nên đôi lúc người có cảm tình chưa biết cách tới gần. Nếu cũng quý mến, hãy để họ nhận ra bằng sự chủ động rõ ràng."
   - id: "BT.LT.THE.HN-01"
     loai: "cau_bo_sung"
     chuong: 5
@@ -322,7 +303,7 @@ muc_loi:
     chu_de: "tinh_cam"
     cuc: "tot"
     muc: 2
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "HN-01"
     nguon_can_cu:
@@ -331,13 +312,12 @@ muc_loi:
     viec_nen_lam: "Giữ nếp trò chuyện bình tĩnh hằng ngày để duy trì sự êm ả lâu dài."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Nền tảng đời sống chung của bạn nhìn chung yên ổn, ít bị những biến cố xáo trộn bất ngờ từ phía ngoài xen vào. Bạn đời thường giữ được vai trò người bạn đồng hành đáng tin cậy trong những giai đoạn bình thường lẫn lúc bận rộn."
-      - "Không gian gia đình riêng của bạn có xu hướng giữ được sự thanh bình và ổn định theo thời gian. Tránh mang những bực bội nhỏ bên ngoài về nhà giúp mái ấm luôn là chỗ nghỉ ngơi thật sự."
-
+      - "Đời sống chung nhìn chung có sự yên ổn và ít bị chuyện bên ngoài làm xáo trộn mạnh. Người thương thường là chỗ dựa đáng tin cả lúc bình thường lẫn khi bận rộn."
+      - "Người thương thường có thể cùng bạn giữ sự ổn định qua những bận rộn bình thường. Tổ ấm ít bị chuyện bên ngoài chi phối mạnh, nhưng vẫn cần được hai người chăm sóc đều."
   - id: "BT.LT.THE.HN-05"
     loai: "cau_bo_sung"
     chuong: 5
@@ -354,13 +334,12 @@ muc_loi:
     viec_nen_lam: "Đặt nguyên tắc tạm dừng tranh luận lúc đang căng giọng và hẹn giờ trao đổi lại sau."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Đời sống vợ chồng dễ có va chạm quan điểm rõ rệt ở cách chi tiêu, lịch sinh hoạt hay chuyện gia đình hai bên khi áp lực công việc tăng cao. Mức độ căng hay dịu phụ thuộc rất nhiều vào việc đôi bên có chịu nhường lời lúc đang nóng hay không."
-      - "Chuyện tình cảm lâu dài của bạn khó tránh những giai đoạn lệch nhịp cần ngồi lại nói chuyện thẳng thắn. Nếu sớm đặt ra quy tắc không lớn tiếng khi mệt mỏi, hai người vẫn giữ được sự tôn trọng và đi cùng nhau bền vững."
-
+      - "Khi áp lực tăng, khác biệt về chi tiêu, giờ giấc hoặc gia đình hai bên dễ thành tranh cãi. Tạm nhường lời lúc đang nóng thường có ích hơn cố phân đúng sai ngay."
+      - "Tiền bạc, lịch sinh hoạt hoặc chuyện hai bên gia đình dễ thành điểm bất đồng khi ai cũng mệt. Việc cần bàn vẫn còn đó; chờ bình tâm rồi nói thường dễ hiểu nhau hơn."
   - id: "BT.LT.THE.HN-07"
     loai: "cau_bo_sung"
     chuong: 5
@@ -377,13 +356,12 @@ muc_loi:
     viec_nen_lam: "Giữ ranh giới rõ ràng trong quan hệ bạn bè khác giới và minh bạch thời gian cho gia đình."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Mối quan hệ tình cảm của bạn dễ chịu áp lực nếu thiếu ranh giới minh bạch với bạn bè hoặc sự so sánh từ môi trường bên ngoài. Giữ thái độ rõ ràng và ưu tiên sự tin cậy giữa hai người là cách bảo vệ mối quan hệ tốt nhất."
-      - "Đôi khi sự nhiệt tình giao lưu xã hội hoặc lời góp ý từ người ngoài dễ làm nảy sinh ghen tuông, hiểu lầm không đáng có. Chủ động chia sẻ thẳng lịch trình và giữ giới hạn chừng mực giúp bạn đời yên tâm hơn nhiều."
-
+      - "Sự so sánh hoặc người ngoài can dự quá sâu dễ làm tình cảm nặng nề. Hai người cần dành cho nhau sự rõ ràng và tin cậy trước khi nghe thêm ý kiến xung quanh."
+      - "Tình cảm dễ chịu sức ép nếu thường bị đem so với người khác hoặc để bạn bè can dự quá sâu. Hai người cần dành sự ưu tiên cho nhau qua những lựa chọn cụ thể."
   - id: "BT.LT.THE.HN-08"
     loai: "cau_bo_sung"
     chuong: 5
@@ -391,7 +369,7 @@ muc_loi:
     chu_de: "tinh_cam"
     cuc: "tot"
     muc: 2
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "HN-08"
     nguon_can_cu:
@@ -400,13 +378,12 @@ muc_loi:
     viec_nen_lam: "Trân trọng thiện chí từ người thương và đáp lại bằng sự quan tâm rõ ràng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Trong mối quan hệ gần gũi, người bạn đời thường có xu hướng hướng về bạn và sẵn lòng sắp xếp sinh hoạt chung xoay quanh tổ ấm. Sự ăn ý tự nhiên ấy giúp hai người dễ đồng lòng hơn khi bước qua những giai đoạn khó khăn."
-      - "Bạn có điểm tựa khá rõ về tình cảm nhờ sự quan tâm hướng nội của đối phương dành cho gia đình. Khi bạn cũng cởi mở đáp lại bằng sự lắng nghe chân thành, mối liên kết giữa hai người càng thêm bền chặt."
-
+      - "Người thương thường muốn cùng bạn vun vén cuộc sống và sẵn lòng thu xếp cho tổ ấm. Sự gần gũi ấy là chỗ dựa khi hai người cùng gặp một giai đoạn khó khăn."
+      - "Bạn đời thường muốn hướng về tổ ấm và cùng bạn thu xếp những việc chung. Sự đồng lòng ấy cần được đón nhận và chia sẻ, không nên coi là điều người kia đương nhiên phải làm."
   - id: "BT.LT.THE.HN-09"
     loai: "cau_bo_sung"
     chuong: 5
@@ -423,13 +400,12 @@ muc_loi:
     viec_nen_lam: "Lắng nghe có chọn lọc gợi ý làm quen từ người thân đáng tin cậy nhưng tự mình quyết định."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn khá có duyên gặp được người phù hợp thông qua lời giới thiệu của người lớn tuổi, người thân trong nhà hoặc đồng nghiệp lâu năm. Những mối quan hệ có sự bảo chứng ban đầu từ người tin cậy thường dễ tạo cảm giác an tâm cho bạn."
-      - "Khi nhận lời làm quen qua sự mai mối tự nhiên của gia đình hay bạn bè thân, bạn đừng quá ngại mà hãy dành một hai buổi trò chuyện thử. Sự nghiêm túc từ đầu giúp câu chuyện đỡ mất thời gian vòng vo."
-
+      - "Người thân hoặc người quen lâu năm có thể là cầu nối cho một mối duyên phù hợp. Sự tin cậy ban đầu khiến bạn an tâm hơn, nhưng hai người vẫn cần tự tìm hiểu nhau."
+      - "Một lời giới thiệu từ người thân hoặc người quen đáng tin có thể mở ra duyên gặp gỡ. Cảm giác yên tâm ban đầu là thuận lợi, còn sự phù hợp vẫn cần thời gian tự tìm hiểu."
   - id: "BT.LT.THE.TY-05"
     loai: "cau_bo_sung"
     chuong: 5
@@ -446,13 +422,12 @@ muc_loi:
     viec_nen_lam: "Trao đổi thẳng về định hướng tương lai sau một thời gian tìm hiểu thay vì để lửng kéo dài."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Chuyện tình cảm của bạn đôi lúc dễ rơi vào trạng thái thân quen kéo dài nhưng lại chậm bước sang giai đoạn cam kết rõ ràng. Một khi cả hai cùng chủ động đặt mục tiêu chung thay vì chờ hoàn cảnh đẩy đi, nút thắt dùng dằng sẽ tự mở."
-      - "Bạn thường cân nhắc khá nhiều yếu tố gia đình hay hoàn cảnh trước khi quyết định gắn bó trọn đời. Nói chuyện thẳng thắn về kỳ vọng thực tế của hai phía sẽ giúp mối quan hệ đỡ tốn thời gian chờ đợi mơ hồ."
-
+      - "Tình cảm có thể gần gũi đã lâu mà chưa rõ bước tiếp theo. Một cuộc nói chuyện chân thành về mong muốn của mỗi người sẽ có ích hơn tiếp tục chờ đợi."
+      - "Hai người có thể ở gần nhau lâu mà chưa nói rõ mong muốn gắn bó. Chỉ khi cùng hiểu điều mỗi bên đang chờ, tình cảm mới có cơ hội bước sang một chặng rõ ràng hơn."
   - id: "BT.LT.THE.TY-06"
     loai: "cau_bo_sung"
     chuong: 5
@@ -469,13 +444,12 @@ muc_loi:
     viec_nen_lam: "Cho nhau đủ thời gian trải nghiệm sinh hoạt thực tế trước khi quyết định bước ngoặt lớn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn dễ gặp gỡ và có cảm tình với người hợp gu, nhưng chặng chuyển từ yêu đương tìm hiểu sang gắn bó chung nhà thường cần thời gian dài hơn bình thường. Nhờ trải qua thử thách thực tế, bạn sẽ nhận ra ai thật sự hợp gắn bó bền lâu."
-      - "Trong những mối quan hệ đầu, cả hai dễ nhận ra điểm khác biệt về thói quen sinh hoạt sau giai đoạn mới quen. Kiên nhẫn quan sát cách đối phương ứng xử lúc gặp việc khó sẽ giúp bạn chọn đúng bạn đồng hành."
-
+      - "Bạn dễ có cảm tình với người hợp ý, nhưng chuyện gắn bó chung nhà thường cần thêm thời gian. Những việc cùng trải qua mới làm rõ hai người có thực sự phù hợp hay không."
+      - "Gặp người hợp ý không khó bằng biết có thể gắn bó lâu dài hay không. Bạn thường cần thêm thời gian và những việc thực tế cùng trải qua để nhận ra điều đó."
   - id: "BT.LT.THE.TY-08"
     loai: "cau_bo_sung"
     chuong: 5
@@ -492,14 +466,12 @@ muc_loi:
     viec_nen_lam: "Tôn trọng nhu cầu độc lập của bản thân nhưng vẫn dành thời gian mở lòng với người chân thành."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn quen tự lo liệu chu đáo cho cuộc sống riêng và đặt chuẩn mực khá cao về sự đồng điệu tinh thần, nên hoàn toàn thoải mái dù có quãng thời gian độc thân dài. Bạn chỉ muốn bước vào mối quan hệ khi thấy hai người thật sự tôn trọng tự chủ của nhau."
-      - "Cuộc sống tự lập vững vàng khiến bạn không vội vàng gật đầu chỉ để chiều theo sức ép tuổi tác từ xung quanh. Giữ thói quen mở lòng với những kết nối chất lượng giúp bạn gặp được người đồng hành xứng đáng."
-
-  # ==================== CHƯƠNG 2: GIA ĐÌNH, CHA MẸ & ANH CHỊ EM ====================
+      - "Bạn quen tự lo cuộc sống và không thấy cần vội vàng chỉ để có đôi. Điều đáng chờ là một người tôn trọng sự độc lập và thực sự hiểu mình."
+      - "Sự độc lập khiến bạn có thể sống yên ổn cả trong những quãng chưa có đôi. Bạn chỉ muốn gần một người khi vẫn được là mình và được tôn trọng những điều riêng."
   - id: "BT.LT.GD.AN_QUAN"
     loai: "cau_bo_sung"
     chuong: 2
@@ -516,13 +488,12 @@ muc_loi:
     viec_nen_lam: "Giữ liên lạc ấm áp với cha mẹ và trao đổi thẳng khi cần đổi hướng cách sống riêng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Gia đình bên cha mẹ thường coi trọng nếp sống quy củ, việc học hành và giữ lời hứa ngay từ nhỏ. Nhờ nền tảng nghiêm túc ban đầu ấy, bạn sớm hình thành ý thức tự trọng và biết cách hành xử đúng mực."
-      - "Cha mẹ hoặc người lớn trong nhà có sự quan tâm rõ rệt tới định hướng trưởng thành của bạn, sẵn sàng nâng đỡ trong khả năng của gia đình. Tuy vậy, khi trưởng thành bạn vẫn cần trao đổi nhẹ nhàng nếu muốn chọn lối đi mới khác truyền thống cũ."
-
+      - "Nếp nhà coi trọng việc học, giữ lời và cách cư xử có trước có sau. Những điều được dạy từ nhỏ thường theo bạn vào cách đối đãi với người thân khi trưởng thành."
+      - "Gia đình thường dạy bạn coi trọng việc học và cách sống ngay ngắn. Điều được truyền lại không chỉ là lời nhắc, mà còn là ý thức giữ danh dự qua việc làm."
   - id: "BT.LT.GD.TAI_PHA"
     loai: "cau_bo_sung"
     chuong: 2
@@ -539,13 +510,12 @@ muc_loi:
     viec_nen_lam: "Tách rõ ràng khoản chi riêng và việc làm ăn chung để giữ hòa khí trong nhà."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong quan hệ với anh chị em hoặc người thân cùng thế hệ, tình cảm bình thường khá thẳng thắn nhưng dễ nảy sinh nhạy cảm hễ đụng tới quyền lợi tiền bạc chung. Để giữ hòa khí lâu dài, mọi khoản đóng góp hay vay mượn trong nhà nên ghi chép minh bạch."
-      - "Cách nghĩ thực tế của bạn và người lớn trong gia đình đôi lúc khác nhau về việc giữ tiền an toàn hay mạnh dạn đầu tư mở rộng. Khi tài chính cá nhân hoàn toàn độc lập, những cuộc trò chuyện trong nhà sẽ nhẹ nhàng hơn nhiều."
-
+      - "Tình anh chị em có thể thẳng thắn nhưng dễ nhạy cảm khi liên quan tới tiền chung. Các khoản giúp đỡ, vay mượn nên nói rõ để không phải đem tình cảm ra phân xử về sau."
+      - "Chuyện tiền chung dễ làm tình thân nhạy cảm hơn những bất đồng thông thường. Ghi rõ các khoản đã góp hoặc vay không làm mất tình nghĩa; đó là cách tránh hiểu lầm cho cả nhà."
   - id: "BT.LT.GD.TU_LAP"
     loai: "cau_bo_sung"
     chuong: 2
@@ -562,13 +532,12 @@ muc_loi:
     viec_nen_lam: "Chủ động hỏi thăm người thân định kỳ dù bận rộn tự lập ở xa."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn sớm hình thành nếp tự lo mọi việc cá nhân và ít dựa dẫm vào chỗ nâng đỡ sẵn của gia đình. Anh chị em hoặc người thân cùng lứa cũng thường mỗi người một hướng riêng, tôn trọng tự do của nhau nhiều hơn là can thiệp sâu."
-      - "Từ lúc bước vào tuổi trưởng thành, bạn dần tự quyết định con đường học hành, nghề nghiệp và tách nếp sinh hoạt độc lập. Giữ thói quen liên lạc đều và minh bạch việc chung giúp gia đình luôn giữ được sự gắn kết ấm áp."
-
+      - "Bạn sớm quen tự lo và ít chờ gia đình thu xếp sẵn. Người thân cùng lứa cũng thường có hướng riêng; sự quan tâm không nhất thiết phải đi cùng việc can thiệp sâu."
+      - "Anh chị em hoặc người cùng lứa thường tôn trọng việc mỗi người tự chọn hướng đi. Bạn quen tự xoay xở, nhưng vẫn có thể mở lời khi thực sự cần người nhà chia sẻ."
   - id: "BT.LT.GD.AN_TINH"
     loai: "cau_bo_sung"
     chuong: 2
@@ -585,14 +554,12 @@ muc_loi:
     viec_nen_lam: "Duy trì dịp sum họp gia đình định kỳ và lắng nghe nhau lúc cần giải quyết việc chung."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Quan hệ giữa bạn với cha mẹ và anh chị em giữ được mức êm ả chừng mực, ít phát sinh biến cố gay gắt kéo dài. Khi gia đình có việc chung cần bàn bạc, mọi người thường sẵn sàng đóng góp ý kiến hoặc hỗ trợ vừa sức của mình."
-      - "Không khí giao tiếp giữa các thế hệ trong nhà khá thực tế và bình tĩnh. Chỉ cần giữ sự tôn trọng ranh giới sinh hoạt riêng của từng thành viên, tình cảm gia đình sẽ luôn giữ được sự gắn bó."
-
-  # ==================== CHƯƠNG 6: CON CÁI, THẾ HỆ SAU & TUỔI VỀ SAU ====================
+      - "Quan hệ trong nhà nhìn chung êm ả, ít bất hòa gay gắt kéo dài. Khi có việc cần bàn, mọi người thường sẵn lòng góp ý hoặc đỡ đần trong khả năng của mình."
+      - "Sự quan tâm trong nhà thường chừng mực và ít những xung đột gay gắt lâu ngày. Khi có việc chung, mỗi người có thể đỡ đần theo sức thay vì một người phải gánh hết."
   - id: "BT.LT.CC.THUC_THUONG"
     loai: "cau_bo_sung"
     chuong: 6
@@ -609,13 +576,12 @@ muc_loi:
     viec_nen_lam: "Khuyến khích trẻ hoặc người trẻ tự trải nghiệm việc vừa sức thay vì làm hộ mọi khâu."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn tương tác với con cái hoặc thế hệ nhỏ tuổi theo cách làm mẫu trực tiếp và khơi gợi khả năng tự xoay xở hơn là chỉ nhắc nhở lý thuyết suông. Ngoài vai trò gia đình, bạn cũng có duyên dìu dắt học trò hay cộng sự trẻ nắm vững tay nghề."
-      - "Ở giai đoạn trung niên trở đi, kinh nghiệm thực hành và sản phẩm bạn tích lũy dễ trở thành bài học thiết thực cho người đi sau. Chú ý kiên nhẫn chờ tốc độ tiếp thu tự nhiên của người trẻ sẽ giúp không khí dạy dỗ vui vẻ hơn."
-
+      - "Bạn thường dạy người trẻ bằng cách cùng làm và cho các em tự thử. Ngoài chuyện con cái, bạn cũng có duyên hướng dẫn học trò hoặc người mới vào nghề."
+      - "Bạn có duyên chỉ dẫn bằng việc làm, để người trẻ nhìn rồi tự thử. Sự khơi gợi khả năng xoay xở thường có ích hơn nhắc mãi điều các em phải nhớ."
   - id: "BT.LT.CC.QUAN_SAT"
     loai: "cau_bo_sung"
     chuong: 6
@@ -632,13 +598,12 @@ muc_loi:
     viec_nen_lam: "Ghi nhận nỗ lực nhỏ của trẻ trước khi góp ý chỉnh sửa lỗi sai."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn đặt nhiều tâm huyết vào việc rèn nề nếp, kỷ luật và tinh thần trách nhiệm cho con cái hoặc học trò của mình. Tuy vậy, sự nghiêm khắc quá mức đôi lúc làm người trẻ thấy áp lực và ngại chia sẻ suy nghĩ thật với bạn."
-      - "Việc nuôi dạy và đồng hành cùng thế hệ sau đòi hỏi nhiều sự kiên nhẫn và biết lắng nghe khác biệt tuổi tác. Khi bạn tách rạch ròi chuẩn mực công việc với nhịp trưởng thành tự nhiên của trẻ, quan hệ hai thế hệ sẽ gần gũi hơn hẳn."
-
+      - "Bạn mong con cái hoặc học trò có nề nếp và biết chịu trách nhiệm. Sự nghiêm khắc cần đi cùng lắng nghe, để người trẻ dám kể cả những lần chưa làm tốt."
+      - "Bạn coi trọng việc người trẻ giữ lời và có trách nhiệm với điều mình làm. Cần cho các em được giải thích và sửa lỗi để kỷ luật không trở thành nỗi sợ."
   - id: "BT.LT.CC.AN"
     loai: "cau_bo_sung"
     chuong: 6
@@ -655,13 +620,12 @@ muc_loi:
     viec_nen_lam: "Tạo không gian ấm áp để trò chuyện nhưng vẫn chừa quyền tự lập cho người trẻ."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn quan tâm sâu sắc tới môi trường học tập và sự an ổn tinh thần của con cái hoặc thế hệ nhỏ hơn trong nhà. Cách chăm lo nhẹ nhàng, giàu sự lắng nghe giúp mối quan hệ giữa bạn và lớp trẻ giữ được sự tin cậy ấm áp."
-      - "Ở giai đoạn trung niên và tuổi cao niên, bạn chuộng nếp sống thanh thản bên sách vở, tri thức hoặc việc truyền đạt kinh nghiệm sống. Chỉ cần tránh bao bọc quá kỹ những việc người trẻ tự làm được, không khí gia đình sẽ rất dễ chịu."
-
+      - "Bạn để ý tới việc học và cảm giác yên tâm của con cái. Sự chăm sóc nhẹ nhàng thường khiến người trẻ tin cậy, sẵn lòng tìm bạn khi gặp điều khó nói."
+      - "Chuyện học và cảm giác yên ổn của con cái thường được bạn chăm lo khá kỹ. Lắng nghe mà chưa vội phê bình sẽ khiến các em dám tìm tới cả lúc gặp khó khăn."
   - id: "BT.LT.CC.TAI"
     loai: "cau_bo_sung"
     chuong: 6
@@ -678,13 +642,12 @@ muc_loi:
     viec_nen_lam: "Dạy thế hệ sau thói quen quản lý chi tiêu sớm và giữ quỹ an toàn đứng tên riêng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có ý thức lo trước phần nền tảng kinh tế thực tế cho gia đình và thường hướng dẫn lớp trẻ hiểu giá trị của lao động ngay từ sớm. Về chặng sau của cuộc đời, khả năng thu vén gọn gàng giúp đời sống riêng của bạn khá chủ động."
-      - "Bạn không muốn tạo gánh nặng tài chính cho thế hệ sau nên luôn cố gắng giữ một khoản tích lũy ổn định cho tuổi nghỉ ngơi. Dạy con cái cách tự lập chi tiêu từ những việc nhỏ cũng là điều bạn rất quan tâm."
-
+      - "Bạn muốn lo trước điều kiện sống cho gia đình và dạy người trẻ biết quý công sức lao động. Thói quen thu vén cũng cho bạn thêm sự chủ động ở chặng sau."
+      - "Bạn muốn người trẻ hiểu giá trị lao động và có điều kiện sống vững vàng. Khả năng thu xếp tiền bạc cũng khiến bạn bớt lệ thuộc hơn khi bước vào chặng sau."
   - id: "BT.LT.CC.TY_KIEP"
     loai: "cau_bo_sung"
     chuong: 6
@@ -700,9 +663,9 @@ muc_loi:
     viec_nen_lam: "Giữ công việc nhẹ nhàng phù hợp sức khỏe và tôn trọng không gian sống riêng giữa hai thế hệ."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn coi trọng tính tự lập ngay cả ở tuổi cao niên, thích tự lo sinh hoạt phí và giữ một công việc nhẹ nhàng hay sở thích cá nhân hơn là nghỉ ngơi thụ động hoàn toàn. Khi trao đổi với con cháu, bạn thích nói chuyện bình đẳng như những người bạn."
-      - "Giữa hai thế hệ trong nhà sẽ hòa thuận nhất khi mỗi người đều có không gian sống và quyết định cá nhân riêng. Không áp đặt suy nghĩ của mình lên lựa chọn nghề nghiệp hay lối sống của lớp trẻ giúp tình cảm gia đình thêm bền chặt."
+      - "Khi có tuổi, bạn vẫn muốn tự lo việc vừa sức và giữ một sở thích riêng. Trò chuyện bình đẳng với con cháu thường đem lại sự gần gũi hơn việc luôn phân vai người lớn, trẻ nhỏ."
+      - "Bạn thích còn được tự làm những việc nhỏ và giữ phần sinh hoạt riêng khi có tuổi. Với con cháu, cách trò chuyện như bạn bè thường khiến bạn thấy được tôn trọng hơn."

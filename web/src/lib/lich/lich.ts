@@ -76,11 +76,11 @@ export const BANG_TRUC: readonly ThongTinTruc[] = [
   { index: 4, ten: "Định", nhom: "tot", moTa: "An định, chắc chắn; rất hợp ký kết, cưới hỏi, nhập trạch, an vị.", viecHop: ["cưới hỏi", "ký hợp đồng", "nhập trạch", "khai trương"], viecKy: ["kiện tụng", "xuất hành xa"] },
   { index: 5, ten: "Chấp", nhom: "trung-binh", moTa: "Giữ gìn, xây nền; hợp khởi công, sửa chữa, ký kết dài hạn.", viecHop: ["động thổ", "ký hợp đồng", "nhập trạch"], viecKy: ["xuất tiền lớn", "di chuyển xa"] },
   { index: 6, ten: "Phá", nhom: "xau", moTa: "Xung phá, biến động; chỉ hợp tháo dỡ đồ cũ, không nên làm việc trọng đại.", viecHop: ["tháo dỡ cũ"], viecKy: ["cưới hỏi", "khai trương", "động thổ", "nhập trạch", "ký hợp đồng"] },
-  { index: 7, ten: "Nguy", nhom: "xau", moTa: "Chênh vênh, dễ trắc trở; nên thận trọng khi đi xa, khởi sự hoặc leo cao.", viecHop: ["cúng tế, nghỉ ngơi"], viecKy: ["xuất hành", "động thổ", "cưới hỏi", "khai trương"] },
+  { index: 7, ten: "Nguy", nhom: "xau", moTa: "Chênh vênh, dễ trắc trở; nên thận trọng khi đi xa, khởi sự hoặc việc nhiều rủi ro.", viecHop: ["cúng tế, nghỉ ngơi"], viecKy: ["xuất hành", "động thổ", "cưới hỏi", "khai trương"] },
   { index: 8, ten: "Thành", nhom: "tot", moTa: "Thành tựu, viên mãn; hợp hầu hết việc lớn như cưới hỏi, khai trương, động thổ.", viecHop: ["cưới hỏi", "khai trương", "động thổ", "nhập trạch", "ký hợp đồng", "xuất hành"], viecKy: ["kiện tụng"] },
   { index: 9, ten: "Thu", nhom: "trung-binh", moTa: "Thu hoạch, thu hồi; hợp thu tiền, nhập kho, kết thúc dự án.", viecHop: ["thu tài", "ký hợp đồng", "nhập trạch"], viecKy: ["khởi công mới", "xuất hành xa"] },
   { index: 10, ten: "Khai", nhom: "tot", moTa: "Mở mang, thông suốt; rất tốt cho khai trương, xuất hành, động thổ, cưới hỏi.", viecHop: ["khai trương", "xuất hành", "động thổ", "cưới hỏi", "nhập trạch", "ký hợp đồng"], viecKy: ["an táng"] },
-  { index: 11, ten: "Bế", nhom: "xau", moTa: "Đóng lại, khép kín; hợp tu sửa kín đáo, không hợp khai trương hay xuất hành.", viecHop: ["đắp đê, tu sửa nhỏ"], viecKy: ["khai trương", "cưới hỏi", "xuất hành", "ký hợp đồng"] },
+  { index: 11, ten: "Bế", nhom: "xau", moTa: "Đóng lại, khép kín; hợp tu sửa kín đáo, không hợp khai trương hay xuất hành.", viecHop: ["tu sửa nhỏ, thu gọn việc cũ"], viecKy: ["khai trương", "cưới hỏi", "xuất hành", "ký hợp đồng"] },
 ];
 
 /** 12 thần trực ngày (Hoàng đạo / Hắc đạo). */
@@ -318,7 +318,7 @@ export function dinhDangNgayDuong(d: SolarDate): string {
 }
 
 export function dinhDangNgayAm(a: LunarDate): string {
-  return `${a.day}/${a.month}${a.leap ? " nhuận" : ""} năm ${yearCanChi(a.year).label}`;
+  return `${nhanNgayAm(a.day, true)}/${a.month}${a.leap ? " nhuận" : ""} năm ${yearCanChi(a.year).label}`;
 }
 
 export function nguHanhHanh(h: string): string {
@@ -328,4 +328,8 @@ export function nguHanhHanh(h: string): string {
 export function chiSoChiCuaHanh(chi: string): string {
   const i = DIA_CHI.indexOf(chi);
   return i >= 0 ? CHI_NGU_HANH[i] : "";
+}
+
+export function nhanNgayAm(day: number, vietHoa = false): string {
+  return `${day <= 10 ? (vietHoa ? "Mùng" : "mùng") : (vietHoa ? "Ngày" : "ngày")} ${day}`;
 }

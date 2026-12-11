@@ -1,3 +1,4 @@
+import { nhanNgayAm } from "./lich";
 /* Bộ lọc Chọn ngày tốt theo 6 loại việc phổ thông + năm sinh gia chủ.
    Mọi ngày đều hiển thị lý do minh bạch (Hoàng đạo/Hắc đạo, Trực, Sao, ngày kỵ dân gian, xung tuổi), không chấm điểm mơ hồ. */
 import { CAN_NGU_HANH, chiSoCan, chiSoChi, mod, yearCanChi } from "@nhatnguyet/am-lich";
@@ -84,8 +85,8 @@ export function danhGiaNgay(ngay: ThongTinNgay, viec: LoaiViec, namSinhAm?: numb
   else if (kyTruc) luuY.push(`Trực ${ngay.truc.ten} thường tránh cho việc ${moTa.ten.toLowerCase()}`);
   else lyDoThuan.push(`Trực ${ngay.truc.ten} bình hòa`);
 
-  if (ngay.tamNuong) luuY.push(`Ngày Tam nương theo tục dân gian (mùng ${ngay.am.day} âm)`);
-  if (ngay.nguyetKy) luuY.push(`Ngày Nguyệt kỵ theo tục dân gian (mùng ${ngay.am.day} âm)`);
+  if (ngay.tamNuong) luuY.push(`Ngày Tam nương theo tục dân gian (${nhanNgayAm(ngay.am.day)} âm)`);
+  if (ngay.nguyetKy) luuY.push(`Ngày Nguyệt kỵ theo tục dân gian (${nhanNgayAm(ngay.am.day)} âm)`);
 
   let xungTuoi = false;
   let haiTuoi = false;

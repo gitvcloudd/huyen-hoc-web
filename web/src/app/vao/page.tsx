@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: VAO.tieuDe };
 export default function Page() {
   return (
     <div className="alt-page">
-      <ThanhDau />
+      <ThanhDau toiGian />
       <main className="alt-main vao" id="noi-dung">
         <div className="khung-kep vao-the">
           <AnTrien size={62} />

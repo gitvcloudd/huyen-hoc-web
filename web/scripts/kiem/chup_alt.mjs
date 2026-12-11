@@ -1,5 +1,6 @@
 // Chụp các màn Lam Ngọc ở bảy khổ, hai chế độ, dùng hồ sơ giả.
 import fs from "node:fs";
+import { chupDai } from "./chup_dai.mjs";
 import path from "node:path";
 import { BAT_TU, TU_VI, chromium, den, moTrang } from "./chung.mjs";
 
@@ -58,7 +59,9 @@ for (const w of kho) {
       await p.screenshot({ path: path.join(dir, `alt_${w}_${t}_${c.ten}.png`) });
       dem++;
       if (c.full) {
-        await p.screenshot({ path: path.join(dir, `alt_${w}_${t}_${c.ten}_full.png`), fullPage: true });
+        await p.evaluate(async()=>{for(let y=0;y<document.body.scrollHeight;y+=900){window.scrollTo(0,y);await new Promise(r=>setTimeout(r,20));}window.scrollTo(0,0);});
+        await p.addStyleTag({content:"*{backdrop-filter:none!important;animation:none!important}.vtc-reveal{opacity:1!important;translate:none!important}"});
+        await chupDai(p,path.join(dir, `alt_${w}_${t}_${c.ten}_full.png`));
         dem++;
       }
       await ctx.close();

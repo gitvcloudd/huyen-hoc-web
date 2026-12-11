@@ -43,7 +43,15 @@ async function quet(p) {
       if (e.tagName === "A" && e.closest("p")) continue; // liên kết trong câu văn: miễn theo 2.5.5
       const r = e.getBoundingClientRect();
       const ngoaiLe = e.classList.contains("bt-nhan") && r.height >= 20 && r.width >= 44; // xem đầu tệp
-      if ((r.width < 44 || r.height < 44) && e.type !== "checkbox" && !ngoaiLe) nho.push(`${e.tagName.toLowerCase()} "${ten(e).slice(0, 26)}" ${Math.round(r.width)}×${Math.round(r.height)}`);
+      // R12: nút kim khí 28px có ::after mở vùng chạm thực lên 44px.
+      const moRong = ["::before", "::after"].map((pseudo) => {
+        const s = getComputedStyle(e, pseudo);
+        if (s.content === "none" || s.content === "normal" || s.pointerEvents === "none" || s.position !== "absolute") return [0, 0];
+        return [Math.max(0, -parseFloat(s.left)) + Math.max(0, -parseFloat(s.right)), Math.max(0, -parseFloat(s.top)) + Math.max(0, -parseFloat(s.bottom))];
+      });
+      const hitW = r.width + Math.max(0, ...moRong.map((a) => a[0]).filter(Number.isFinite));
+      const hitH = r.height + Math.max(0, ...moRong.map((a) => a[1]).filter(Number.isFinite));
+      if ((hitW < 44 || hitH < 44) && e.type !== "checkbox" && !ngoaiLe) nho.push(`${e.tagName.toLowerCase()} "${ten(e).slice(0, 26)}" ${Math.round(hitW)}×${Math.round(hitH)}`);
       if ((e.tagName === "BUTTON" || e.tagName === "A" || e.getAttribute("role") === "button") && !ten(e)) khongTen.push(e.outerHTML.slice(0, 60));
       if ((e.tagName === "INPUT" || e.tagName === "SELECT") && e.type !== "hidden") {
         const id = e.id, lab = (id && document.querySelector(`label[for="${id}"]`)) || e.closest("label") || e.getAttribute("aria-label") || e.getAttribute("aria-labelledby");

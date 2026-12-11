@@ -1,5 +1,6 @@
 # Node / Next.js
 node_modules/
+.playwright-browsers/
 .next/
 out/
 build/
@@ -43,3 +44,15 @@ luan/tu_vi/kiem/bai_12_cung_50.json
 
 # Tệp HTML tham khảo cục bộ (không đưa vào git theo 02 mục 6)
 Van thien cac demo2.html
+
+# Thư mục ảnh chụp & PDF đối chiếu nặng sinh tự động trong các đợt QA cục bộ (giữ trên máy, không phình lịch sử git)
+docs/thiet_ke/anh_mau_lam_ngoc/r9_antigravity/
+docs/thiet_ke/anh_mau_lam_ngoc/r11/
+docs/thiet_ke/anh_mau_lam_ngoc/r12/
+docs/thiet_ke/anh_mau_lam_ngoc/r13/
+docs/thiet_ke/anh_mau_lam_ngoc/r13_chot/
+docs/thiet_ke/anh_mau_lam_ngoc/r14/
+docs/thiet_ke/anh_mau_lam_ngoc/r14_1/
+docs/thiet_ke/anh_mau_lam_ngoc/r15/
+docs/thiet_ke/anh_mau_lam_ngoc/r15_1/
+docs/thiet_ke/anh_mau_lam_ngoc/r15_2/

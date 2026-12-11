@@ -25,6 +25,7 @@ for (const w of [1440, 390]) {
   await p.waitForTimeout(150);
   await p.locator('[role="tab"]', { hasText: "Đổi ngày" }).click();
   await p.waitForSelector(".alt-doi-card");
+  for (const [i, v] of ["19", "9", "1990"].entries()) await p.locator(".alt-doi-card").first().locator("select").nth(i).selectOption(v);
   ok(/Canh Ngọ/.test(await p.locator(".alt-doi-res").first().innerText()), "Đổi ngày: 19/09/1990 ra năm Canh Ngọ");
   await p.locator(".alt-doi-card").nth(1).locator("select").nth(0).selectOption("10");
   await p.locator(".alt-doi-card").nth(1).locator("select").nth(1).selectOption("5");

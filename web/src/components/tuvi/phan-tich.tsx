@@ -1,7 +1,7 @@
 "use client";
 /* Khung phân tích Tử Vi Vòng 2: hiển thị bài luận nền 13 chương WP7 + Căn cứ sách gốc tải lười.
    Đã gỡ bỏ hoàn toàn biểu đồ lục giác Radar kiểu Ouranic; giữ chuẩn trang in PDF & Tam phương tứ chính. */
-import { Fragment, useCallback, useState, type ReactNode } from "react";
+import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { TU_VI as C } from "@/chu/vi";
 import type { BaiLuanNen, CanCuMap, CanCuRule, ChuongLuan, MucLuan } from "@/lib/luan/tu-vi";
 import { TEN_CUNG_TO_SLUG, docCanCuDaCo, taiCanCuCung } from "@/lib/luan/tu-vi/tai-goi";
@@ -21,9 +21,14 @@ const TERM: Record<string, string> = {
 export function term(s: string): ReactNode {
   let parts: (string | { k: string })[] = [s];
   for (const k of Object.keys(TERM)) parts = parts.flatMap((x) => (typeof x === "string" ? x.split(k).flatMap((y, i) => (i ? [{ k }, y] : [y])) : [x]));
-  return parts.map((x, i) => (typeof x === "string" ? <Fragment key={i}>{x}</Fragment> : <span key={i} className="term" title={TERM[x.k]}>{x.k}</span>));
+  return parts.map((x, i) => (typeof x === "string" ? <Fragment key={i}>{x}</Fragment> : <ChuGiaiTu key={i} ten={x.k} />));
 }
 
+function ChuGiaiTu({ten}: {ten:string}) {
+ const [mo,setMo] = useState(false); const wrap=useRef<HTMLSpanElement>(null), nut=useRef<HTMLButtonElement>(null);
+ useEffect(()=>{if(!mo)return; const ngoai=(e:PointerEvent)=>{if(!wrap.current?.contains(e.target as Node))setMo(false)};const phim=(e:KeyboardEvent)=>{if(e.key==="Escape"){setMo(false);nut.current?.focus()}};document.addEventListener("pointerdown",ngoai);document.addEventListener("keydown",phim);return()=>{document.removeEventListener("pointerdown",ngoai);document.removeEventListener("keydown",phim)}},[mo]);
+ return <span className="term-wrap" ref={wrap}><button className="term-btn" type="button" aria-expanded={mo} ref={nut} onClick={()=>setMo(!mo)}>{ten}</button>{mo?<span className="term-pop" role="note">{TERM[ten]}</span>:null}</span>;
+}
 function tabDichChoCung(tenCung: string): string {
   if (tenCung === "Mệnh") return "tc";
   return tabOf(tenCung);
@@ -243,11 +248,9 @@ export function BaiLuan({
       ? `thế vô chính diệu mượn sức của ${va(g.muon.map((s) => s.name))} từ cung đối diện`
       : "thế vô chính diệu";
   const canBangHoi = g.cat.length > g.sat.length
-    ? `hội được nhiều cát tinh nâng đỡ (${g.cat.length} sao thuận / ${g.sat.length} sao thử thách) nên càng chủ động càng dễ mở đường thuận lợi`
-    : g.sat.length > g.cat.length
-      ? `đi kèm ${g.sat.length} sao thử thách đối trọng với ${g.cat.length} sao trợ lực, đòi hỏi sự kiên nhẫn và chuẩn bị kỹ trước mỗi quyết định lớn`
-      : `lực sao thuận và sao thử thách cân bằng nhau (${g.cat.length} cát / ${g.sat.length} sát), kết quả tùy thuộc lớn vào cách bạn làm từng bước vững vàng`;
-  const cauCotLoiCung = `Tại cung ${p.name} (${p.cc}), tổ hợp ${tenSaoCung} ${canBangHoi}.`;
+    ? "có nhiều điều kiện thuận lợi; bạn nên chủ động nắm cơ hội và làm việc có kế hoạch"
+    : g.sat.length > g.cat.length ? "có những điểm cần kiên nhẫn; chuẩn bị kỹ sẽ giúp bạn ứng phó vững vàng hơn" : "có cả thuận lợi lẫn điều cần lưu ý; kết quả còn tùy cách bạn lựa chọn và hành động";
+  const cauCotLoiCung = `Ở cung ${p.name}, ${tenSaoCung} cho thấy bạn ${canBangHoi}.`;
 
   const allCanCuSet = new Set<number>();
   if (chuong) {

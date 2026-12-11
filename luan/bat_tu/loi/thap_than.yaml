@@ -1,8 +1,5 @@
-# Kho lời Bát Tự nền v1: 10 Thập thần × 3 vị trí lộ can, Thẻ tính cách TT-01..TT-11, Học tập, Nghề nghiệp, Tài chính & Nguyên tắc
-# Bám sát R12.4; không chốt Dụng/Hỉ/Kỵ; không dùng 5 thẻ TY-01..04, TY-09.
-
+# R15.1: biên tập theo đặc tả; giữ điều kiện và nguồn căn cứ.
 muc_loi:
-  # ==================== 10 THẬP THẦN LỘ CAN TRỤ NĂM (Chương 2) ====================
   - id: "BT.TT.LO.NAM.TY_KIEN"
     loai: "cau_bo_sung"
     chuong: 2
@@ -18,13 +15,12 @@ muc_loi:
     viec_nen_lam: "Giữ thái độ sòng phẳng khi chia sẻ việc chung với anh chị em hoặc họ hàng cùng lứa."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Từ nhỏ bạn đã sống trong không khí khá bình đẳng với anh chị em hoặc bạn đồng trang lứa, ít khi được nuông chiều hay ưu ái một mình. Chính hoàn cảnh đó rèn cho bạn tính tự lo việc riêng khá sớm."
-      - "Bạn thường đi lên bằng sức tự lập của bản thân nhiều hơn là trông vào tài sản hay sự sắp đặt sẵn từ thế hệ trước. Quan hệ với anh em và bạn cũ sẽ bền nhất khi tách bạch rõ chuyện tình cảm với chuyện tiền nong."
-
+      - "Nếp nhà thuở nhỏ dành cho anh chị em sự đối đãi khá bình đẳng. Bạn ít được ưu ái riêng. Thói quen tự lo và coi trọng tình bạn ngang hàng thường hình thành từ sớm."
+      - "Từ nhỏ, bạn đã học cách tự làm những việc trong khả năng của mình. Quan hệ anh em, bạn cũ gần gũi hơn khi đôi bên tôn trọng sự độc lập của nhau."
   - id: "BT.TT.LO.NAM.KIEP_TAI"
     loai: "cau_bo_sung"
     chuong: 2
@@ -40,13 +36,12 @@ muc_loi:
     viec_nen_lam: "Tự chủ ngân sách cá nhân sớm và tránh đứng chung tài sản phức tạp với nhiều người thân."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Gia đình bên cha mẹ thuở nhỏ có thể từng trải qua giai đoạn xoay xở vất vả hoặc thay đổi chỗ ở, buộc bạn sớm học cách tự đứng trên đôi chân mình. Nhờ va chạm sớm, bạn có bản lĩnh thực tế khá vững."
-      - "Bạn ít khi giữ thói quen dựa dẫm vào chỗ tựa sẵn từ họ hàng hay anh chị em lớn hơn. Tuy vậy, khi đứng ra gánh giúp việc nhà, bạn nên tính rõ giới hạn khả năng của mình để không bị hụt nguồn lực riêng."
-
+      - "Thuở nhỏ, gia đình có thể từng phải xoay xở hoặc thay đổi chỗ ở. Những trải nghiệm sớm ấy rèn cho bạn sự tháo vát và thói quen tự lo liệu."
+      - "Hoàn cảnh lớn lên không phải lúc nào cũng sẵn người thu xếp mọi việc. Bạn thường tự lập sớm; khi đỡ đần người nhà, cần biết sức mình đến đâu."
   - id: "BT.TT.LO.NAM.THUC_THAN"
     loai: "cau_bo_sung"
     chuong: 2
@@ -62,13 +57,12 @@ muc_loi:
     viec_nen_lam: "Giữ nếp quan tâm ấm áp với gia đình và nuôi dưỡng sự điềm tĩnh sẵn có."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Quãng thời gian lớn lên trong gia đình bên cha mẹ nhìn chung nhẹ nhàng, ít phải chịu sự gò ép khắt khe quá mức. Nhờ không khí sinh hoạt ấm áp thuở nhỏ, bạn thường có tâm lý lạc quan và cư xử khá chừng mực."
-      - "Người lớn trong nhà thường tạo điều kiện cho bạn phát triển năng khiếu hoặc lối sống thoải mái theo khả năng của gia đình. Nếp sinh hoạt ôn hòa đó tiếp tục giúp bạn giữ sự điềm đạm khi trưởng thành."
-
+      - "Tuổi thơ thường có sự chăm sóc nhẹ nhàng. Bạn ít bị gò ép quá mức. Khi trưởng thành, sự lạc quan và niềm vui bình dị vẫn là điều bạn biết trân trọng."
+      - "Trong nhà, người lớn thường dành chỗ cho sở thích và năng khiếu của bạn. Sự nâng đỡ ấy để lại một cách sống ôn hòa, không quá nặng chuyện hơn thua."
   - id: "BT.TT.LO.NAM.THUONG_QUAN"
     loai: "cau_bo_sung"
     chuong: 2
@@ -84,13 +78,12 @@ muc_loi:
     viec_nen_lam: "Chọn cách trao đổi nhẹ nhàng, kiên nhẫn giải thích cho người lớn hiểu ý tưởng mới của mình."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Ngay từ thời niên thiếu, bạn đã bộc lộ cá tính riêng khá rõ và ít chịu làm theo thói quen cũ nếu chưa thấy hợp lý. Sự thẳng thắn sớm đó đôi khi làm cha mẹ hoặc người lớn trong nhà thấy bạn hơi bướng."
-      - "Bạn có xu hướng tự tìm hướng đi khác với nghề nghiệp hay nếp sống truyền thống của gia đình. Khi tự chứng minh được bằng kết quả công việc vững vàng, người thân sẽ dần yên tâm và ủng hộ bạn hơn."
-
+      - "Cá tính riêng bộc lộ từ sớm: điều chưa thấy hợp lý, bạn khó làm theo chỉ vì người lớn bảo vậy. Sự thẳng thắn đôi khi bị hiểu thành bướng bỉnh."
+      - "Từ tuổi thiếu niên, bạn đã muốn tự chọn cách học và hướng đi. Khi khác ý người nhà, giải thích bằng việc làm cụ thể thường dễ được lắng nghe hơn tranh luận kéo dài."
   - id: "BT.TT.LO.NAM.THIEN_TAI"
     loai: "cau_bo_sung"
     chuong: 2
@@ -106,13 +99,12 @@ muc_loi:
     viec_nen_lam: "Học cách quản lý tiền bạc thận trọng dù lớn lên trong môi trường chi tiêu cởi mở."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Gia đình bên cha mẹ có phần cởi mở trong tư duy làm ăn và sớm cho bạn tiếp xúc với cách tính toán thực tế ngoài xã hội. Nhờ vậy, bạn khá lanh lợi trong giao tiếp và không quá bỡ ngỡ trước chuyện tiền nong lúc mới vào nghề."
-      - "Quan hệ với cha hoặc người thân trụ cột trong nhà thiên về trao đổi thực tế và tôn trọng quyền tự do trải nghiệm. Chỉ cần rèn thêm thói quen giữ kỷ luật chi tiêu, bạn sẽ tận dụng rất tốt sự năng động sẵn có."
-
+      - "Nếp nhà khá cởi mở với chuyện làm ăn, đi lại và giao tiếp. Nhờ sớm tiếp xúc đời sống thực tế, bạn ít bỡ ngỡ trước chuyện tiền nong khi vào đời."
+      - "Người thân thường cho bạn cơ hội quan sát cách buôn bán, tính toán hoặc ứng xử ngoài xã hội. Bạn học nhanh từ những trải nghiệm ấy, nhưng vẫn cần tự rèn cách chi tiêu."
   - id: "BT.TT.LO.NAM.CHINH_TAI"
     loai: "cau_bo_sung"
     chuong: 2
@@ -128,13 +120,12 @@ muc_loi:
     viec_nen_lam: "Duy trì thói quen trân trọng đồng tiền từ lao động và giữ nếp sống tiết chế."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn lớn lên trong nếp nhà coi trọng sự cần cù, sống thực tế và giữ chừng mực trong chi tiêu hằng ngày. Ảnh hưởng tích cực ấy giúp bạn sớm biết quý trọng sức lao động và ít chạy theo hào nhoáng bề ngoài."
-      - "Người lớn trong gia đình thường dạy bạn bằng những bài học thực tế về trách nhiệm và cách thu vén từng khoản nhỏ. Nhờ nền tảng vững vàng đó, bạn bước vào đời với tâm thế đi từng bước chắc chắn."
-
+      - "Gia đình coi trọng sự cần cù, biết thu vén và quý công sức lao động. Những điều được dạy từ nhỏ khiến bạn chuộng cuộc sống thực tế hơn vẻ hào nhoáng."
+      - "Nếp sống chừng mực trong nhà thường theo bạn tới khi trưởng thành. Bạn biết lo những khoản nhỏ và hiểu rằng sự yên ổn phải được vun vén từng ngày."
   - id: "BT.TT.LO.NAM.THAT_SAT"
     loai: "cau_bo_sung"
     chuong: 2
@@ -150,13 +141,12 @@ muc_loi:
     viec_nen_lam: "Giữ đối thoại cởi mở với cha mẹ để bớt cảm giác xa cách từ những năm đầu đời."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Thời thơ ấu và đầu tuổi trẻ của bạn thường gắn với yêu cầu kỷ luật chặt chẽ từ người lớn hoặc áp lực phải nhanh chóng trưởng thành. Hoàn cảnh nghiêm khắc ấy giúp bạn có sức chịu đựng tốt nhưng đôi lúc tạo khoảng cách ngại tâm sự với gia đình."
-      - "Bạn sớm quen tự giải quyết khó khăn của mình thay vì than vãn xin trợ giúp từ người thân. Khi đã vững vàng hơn trong sự nghiệp, chủ động mở lời hỏi thăm cha mẹ sẽ làm không khí gia đình nhẹ nhàng hơn nhiều."
-
+      - "Tuổi nhỏ thường đi cùng kỷ luật nghiêm hoặc yêu cầu phải tự lập sớm. Bạn chịu khó và ít kêu ca, nhưng đôi khi ngại kể với người nhà những điều mình đang lo."
+      - "Người lớn có thể đặt ở bạn những đòi hỏi khá cao từ sớm. Sự cứng cỏi đi cùng nhu cầu được cảm thông; chuyện khó nói nên chia sẻ dần với người bạn tin."
   - id: "BT.TT.LO.NAM.CHINH_QUAN"
     loai: "cau_bo_sung"
     chuong: 2
@@ -172,13 +162,12 @@ muc_loi:
     viec_nen_lam: "Giữ vững nếp sống nghiêm túc nhưng giữ lòng khoan dung để không tự gò bó bản thân."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Gia đình bên cha mẹ chú trọng giữ gìn nề nếp, coi trọng danh dự, chữ tín và thái độ cư xử đúng mực với mọi người xung quanh. Thói quen giữ khuôn phép từ nhỏ giúp bạn sớm tạo được sự tin cậy khi bước ra xã hội."
-      - "Bạn thường nhận được sự định hướng nghiêm túc về học tập và cách giữ gìn uy tín cá nhân ngay từ chặng đầu đời. Chính nền tảng quy củ đó trở thành điểm tựa tinh thần vững vàng suốt quá trình trưởng thành."
-
+      - "Nếp nhà chú trọng lễ nghĩa, chữ tín và cách cư xử ngay ngắn. Bạn sớm biết giữ lời, làm việc có trước có sau và để ý tới danh dự gia đình."
+      - "Từ nhỏ, bạn thường được dạy phải làm đúng điều đã hứa và biết kính trọng người khác. Nền nếp ấy trở thành chỗ dựa khi đi học rồi bước vào đời."
   - id: "BT.TT.LO.NAM.THIEN_AN"
     loai: "cau_bo_sung"
     chuong: 2
@@ -194,13 +183,12 @@ muc_loi:
     viec_nen_lam: "Chủ động kết nối với họ hàng thân thiết thay vì giữ hết tâm tư cho riêng mình."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Từ nhỏ bạn đã có đời sống nội tâm sâu, thích quan sát lặng lẽ và không quen bộc lộ hết cảm xúc với người thân. Cách quan tâm trong gia đình đôi khi hơi kín đáo hoặc lệch pha khi bày tỏ tình cảm so với mong đợi của bạn."
-      - "Bạn sớm hình thành thói quen tự tìm hiểu, tự học những lĩnh vực ít người theo thay vì đi theo khuôn mẫu phổ thông. Mở lòng trò chuyện nhiều hơn với cha mẹ và anh chị em giúp bạn bớt cảm giác lạc lõng trong chính nhà mình."
-
+      - "Thuở nhỏ, bạn đã thích quan sát và suy nghĩ một mình. Người nhà có thể quan tâm kín đáo, khiến bạn đôi lúc chưa cảm nhận được tình thương theo cách mình mong đợi."
+      - "Có những điều bạn thích tự tìm hiểu hơn là hỏi ngay người lớn. Khi sự quan tâm trong nhà chưa đúng điều mình cần, nói rõ mong muốn sẽ bớt cảm giác xa cách."
   - id: "BT.TT.LO.NAM.CHINH_AN"
     loai: "cau_bo_sung"
     chuong: 2
@@ -216,14 +204,12 @@ muc_loi:
     viec_nen_lam: "Trân trọng chỗ dựa tinh thần của gia đình đồng thời tập tính quyết đoán tự lập khi trưởng thành."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có nền tảng chăm sóc khá chu đáo từ cha mẹ hoặc người lớn tuổi, đặc biệt là sự đầu tư cho việc học hành tử tế ngay từ nhỏ. Không khí ấm áp ấy nuôi dưỡng lòng nhân hậu và thái độ sống biết nghĩ cho người khác."
-      - "Sự hỗ trợ và dìu dắt từ gia đình ở chặng đầu giúp bạn đi học, vào nghề thuận lợi hơn so với nhiều người tự bươn chải một mình. Khi trưởng thành, bạn chỉ cần rèn thêm bản lĩnh quyết đoán lúc bước ra ngoài vòng an toàn."
-
-  # ==================== 10 THẬP THẦN LỘ CAN TRỤ THÁNG (Chương 3) ====================
+      - "Gia đình thường chăm lo việc học và dành cho bạn sự dìu dắt khá chu đáo. Sự che chở đó nuôi dưỡng lòng biết ơn, đồng thời khiến bước tự lập cần thêm thời gian."
+      - "Bạn thường nhận được lời khuyên hoặc điều kiện học hành từ người lớn trong nhà. Khi trưởng thành, điều cần luyện thêm là tự quyết những việc trước đây đã có người lo hộ."
   - id: "BT.TT.LO.THANG.TY_KIEN"
     loai: "cau_bo_sung"
     chuong: 3
@@ -239,13 +225,12 @@ muc_loi:
     viec_nen_lam: "Xây dựng thế mạnh chuyên môn riêng để đứng vững giữa môi trường nhiều người cùng ngành."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong môi trường nghề nghiệp, bạn quen giữ vị thế độc lập, có chính kiến rõ ràng và thường thu hút những đồng nghiệp ngang tầm năng lực. Sức cạnh tranh cùng ngành khá cao nên bạn chỉ bật lên mạnh mẽ khi sở hữu một kỹ năng mũi nhọn khó thay thế."
-      - "Bạn không hợp kiểu làm việc phục tùng thụ động mà làm tốt nhất ở vai trò chuyên viên độc lập hoặc trưởng nhóm dự án ngang hàng. Khi hợp tác với người khác, việc phân công rõ ràng sản phẩm đầu ra giúp tránh va chạm cái tôi."
-
+      - "Trong công việc, bạn thích được trao đổi ngang hàng và tự chịu trách nhiệm về chuyên môn. Cạnh tranh dễ trở thành động lực khi mỗi người được ghi nhận đúng năng lực."
+      - "Bạn có chính kiến và khó làm tốt nếu chỉ được yêu cầu nghe lời. Một nghề thật vững cùng cách phân chia công việc rõ ràng sẽ khiến hợp tác bớt va chạm."
   - id: "BT.TT.LO.THANG.KIEP_TAI"
     loai: "cau_bo_sung"
     chuong: 3
@@ -261,13 +246,12 @@ muc_loi:
     viec_nen_lam: "Tập trung vào các dự án theo cơ chế khoán kết quả rõ ràng và giữ minh bạch phần công lợi."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có sức xông xáo nhanh nhạy khi dẫn dắt nhóm hành động hoặc mở rộng mạng lưới đối tác bên ngoài. Tuy vậy, môi trường làm việc của bạn hay xuất hiện sự cạnh tranh trực diện, đòi hỏi bạn giữ ranh giới phần việc thật minh bạch."
-      - "Bạn hợp với những công việc đòi hỏi tốc độ triển khai, đàm phán thực tế hoặc phối hợp nhiều nhân sự theo từng chiến dịch. Tránh nhận các thỏa thuận chia thưởng chỉ nói miệng để giữ bền mối quan hệ đồng nghiệp."
-
+      - "Sự xông xáo khiến bạn hợp việc cần gặp gỡ, thuyết phục và cùng nhiều người hành động. Mặt dễ vướng là tranh phần lợi hoặc nhận lời quá nhanh khi đang hào hứng."
+      - "Bạn thường là người đứng ra kết nối hoặc thúc đẩy mọi người bắt tay vào làm. Chuyện chia công, chia tiền cần nói rõ từ đầu để tình đồng nghiệp không bị tổn thương."
   - id: "BT.TT.LO.THANG.THUC_THAN"
     loai: "cau_bo_sung"
     chuong: 3
@@ -283,13 +267,12 @@ muc_loi:
     viec_nen_lam: "Tập trung nâng độ tinh xảo của sản phẩm cốt lõi và giữ uy tín giao việc đúng hẹn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Giá trị công việc của bạn đến rõ nhất từ sản phẩm tay nghề, giải pháp chuyên môn hoặc khả năng truyền đạt dễ hiểu do tự mình làm ra. Bạn tạo dựng uy tín bền vững nhờ chất lượng công việc thật hơn là dựa vào chức danh hành chính."
-      - "Môi trường lý tưởng cho bạn là nơi đánh giá công sức bằng sản phẩm bàn giao và cho phép bạn chủ động cách triển khai. Khi chịu giữ kỷ luật tiến độ đều đặn, tay nghề của bạn dễ mang lại nguồn khách hàng quay lại lâu dài."
-
+      - "Tay nghề và khả năng giải thích dễ hiểu là điều khiến người khác tìm đến bạn. Bạn gây dựng uy tín bằng những việc tự làm được, hơn là nhờ tên gọi chức vụ."
+      - "Công việc có ý nghĩa nhất khi bạn được làm ra thứ hữu ích và thấy người khác dùng được. Chất lượng đều đặn khiến khách hàng hoặc cộng sự muốn gắn bó lâu dài."
   - id: "BT.TT.LO.THANG.THUONG_QUAN"
     loai: "cau_bo_sung"
     chuong: 3
@@ -302,16 +285,15 @@ muc_loi:
     nguon_can_cu:
       - "Thương Quan lộ can trụ Tháng"
     ly: "Thương Quan lộ trụ Tháng tạo sắc bén về ý tưởng đổi mới và kỹ thuật cao, nhưng dễ cọ xát với quy chế cứng."
-    viec_nen_lam: "Chọn vai trò sáng tạo chuyên sâu hoặc tự chủ sản phẩm và chú ý cách góp ý khéo với cấp trên."
+    viec_nen_lam: "Chọn vai trò sáng tạo chuyên sâu hoặc tự chủ sản phẩm và chú ý cách góp ý chừng mực với người cùng làm."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có khả năng nhìn ra lỗ hổng rất nhanh và hay nghĩ ra cách làm mới hiệu quả hơn quy trình cũ. Nếu làm ở những nơi trọng kết quả thực chất và cho quyền cải tiến, bạn dễ trở thành người giải quyết bài toán hóc búa cho cả nhóm."
-      - "Ngược lại, bạn rất dễ ngột ngạt trong bộ máy nặng hình thức, nhiều tầng kiểm duyệt mà thiếu lý lẽ thuyết phục. Giữ giọng trao đổi ôn hòa khi phản biện giúp tài năng chuyên môn của bạn được ghi nhận mà không mất lòng xung quanh."
-
+      - "Bạn nhanh nhận ra chỗ bất hợp lý và thường muốn thử cách làm khác. Nơi biết lắng nghe ý kiến sẽ hợp hơn môi trường chỉ coi trọng việc tuân theo nếp cũ."
+      - "Ý tưởng mới là thế mạnh của bạn, nhất là khi một việc đã làm lâu mà chưa hiệu quả. Góp ý thẳng nhưng có căn cứ sẽ dễ được đón nhận hơn lời phê bình gay gắt."
   - id: "BT.TT.LO.THANG.THIEN_TAI"
     loai: "cau_bo_sung"
     chuong: 3
@@ -327,13 +309,12 @@ muc_loi:
     viec_nen_lam: "Gắn sự linh hoạt thương mại với quy trình quản trị rủi ro rõ ràng trước khi mở rộng quy mô."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có tư duy thực tế nhạy bén với nhu cầu thị trường, biết nhìn ra chỗ nối giữa người cần và người có nguồn lực. Công việc phù hợp với bạn thường cần giao tiếp linh hoạt, đàm phán thương mại hoặc quản lý dòng vốn dự án."
-      - "Bạn dễ xoay chuyển sang nhiều mảng việc khác nhau thay vì bó hẹp vào một bàn giấy đơn điệu suốt ngày. Chỉ cần giữ thói quen kiểm soát hợp đồng và dòng tiền cẩn thận, sự nhạy bén đó giúp bạn mở rộng cơ hội nghề nghiệp rất nhanh."
-
+      - "Bạn nhạy với nhu cầu thực tế, biết tìm người có thứ mình cần và người cần thứ mình có. Công việc giao tiếp, buôn bán hoặc thu xếp nguồn tiền thường hợp sở trường."
+      - "Khi gặp một cơ hội làm ăn, bạn nhìn khá nhanh ra cách kết nối các bên. Điều cần giữ là tính toán đủ phần chi phí trước khi hứng khởi mở rộng việc mới."
   - id: "BT.TT.LO.THANG.CHINH_TAI"
     loai: "cau_bo_sung"
     chuong: 3
@@ -349,13 +330,12 @@ muc_loi:
     viec_nen_lam: "Theo đuổi các lĩnh vực cần sự chuẩn xác, quản trị ngân sách hoặc vận hành ổn định lâu dài."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong công việc, bạn được đồng nghiệp tin tưởng nhờ tác phong làm thật, cẩn thận từng con số và ít khi hứa suông quá khả năng. Bạn hợp phát triển trong những tổ chức minh bạch chế độ đãi ngộ hoặc mảng vận hành đòi hỏi độ tin cậy cao."
-      - "Bạn chuộng lộ trình thăng tiến đi lên vững chắc từng bậc từ thực lực hơn là đánh cược may rủi. Nếu đôi lúc mạnh dạn nhận thêm các dự án mới có tính thử thách vừa sức, thu nhập và vị trí của bạn sẽ mở rộng rõ hơn."
-
+      - "Trong công việc, sự cẩn thận và giữ lời khiến bạn được tin cậy. Bạn hợp nơi trả công rõ ràng, coi trọng việc làm thật và không thường xuyên thay đổi thỏa thuận."
+      - "Bạn ít hứa quá sức và thường kiểm tra kỹ những gì liên quan tới tiền bạc. Một nơi làm việc ổn định, minh bạch sẽ cho bạn điều kiện phát triển lâu dài."
   - id: "BT.TT.LO.THANG.THAT_SAT"
     loai: "cau_bo_sung"
     chuong: 3
@@ -371,13 +351,12 @@ muc_loi:
     viec_nen_lam: "Chọn vai trò có quyền hạn đi kèm trách nhiệm rõ ràng và chú ý nghỉ ngơi phục hồi sức bền."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Môi trường công việc của bạn thường có áp lực cạnh tranh cao hoặc đòi hỏi giải quyết các tình huống khẩn cấp, ít khi được ngồi nhàn. Chính sức ép đó lại tôi luyện cho bạn sự quyết đoán và uy tín đứng mũi chịu sào trong dự án khó."
-      - "Bạn không ngại việc nặng miễn là được trao quyền tự quyết tương xứng để xử lý cho dứt điểm. Tuy vậy, khi nhận nhiệm vụ có hạn chót sát nút liên tục, bạn cần đặt giới hạn bảo vệ sức khỏe và thời gian riêng."
-
+      - "Công việc thường đặt bạn trước sức ép hoặc những tình huống cần quyết nhanh. Bạn có khả năng đứng mũi chịu sào, nhưng không nên nhận hết phần khó về mình."
+      - "Khi mọi người còn lúng túng, bạn thường đủ quyết đoán để bắt tay xử lý. Sức chịu đựng là lợi thế; biết nhờ người cùng gánh việc cũng cần thiết không kém."
   - id: "BT.TT.LO.THANG.CHINH_QUAN"
     loai: "cau_bo_sung"
     chuong: 3
@@ -393,13 +372,12 @@ muc_loi:
     viec_nen_lam: "Giữ tác phong chuyên nghiệp, đúng hẹn và phát triển theo hướng quản lý có hệ thống."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn hợp phát triển trong môi trường chuyên nghiệp có hệ thống quy trình minh bạch, phân quyền rõ ràng và ghi nhận công sức đúng hẹn. Tác phong chuẩn mực giúp bạn dễ được cấp trên tin tưởng giao những việc mang tính đại diện hay quản lý."
-      - "Trong tập thể, bạn thường đóng vai trò người giữ kỷ luật chung và giải quyết công việc theo đúng quy định. Duy trì thêm sự linh hoạt trong các tình huống mới mẻ sẽ giúp bạn mở rộng ảnh hưởng hơn nữa."
-
+      - "Bạn hợp nơi có phép tắc rõ ràng và đánh giá công sức công bằng. Cách làm nghiêm túc khiến người khác yên tâm giao cho bạn những việc cần trách nhiệm."
+      - "Chữ tín và sự ngay ngắn là nền tảng nghề nghiệp của bạn. Khi đã có nguyên tắc vững, linh hoạt với hoàn cảnh cụ thể sẽ khiến việc điều hành bớt cứng nhắc."
   - id: "BT.TT.LO.THANG.THIEN_AN"
     loai: "cau_bo_sung"
     chuong: 3
@@ -415,13 +393,12 @@ muc_loi:
     viec_nen_lam: "Rèn thói quen trình bày kết quả nghiên cứu bằng ngôn ngữ đơn giản để dễ phối hợp với đội ngũ chung."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn dễ bộc lộ năng lực ở các lĩnh vực đòi hỏi phân tích chuyên sâu, kỹ thuật đặc thù hoặc giải pháp độc đáo ít người đụng tới. Thay vì chạy theo công việc lặp lại đại trà, bạn làm tốt nhất khi được giao không gian tự nghiên cứu."
-      - "Điểm cần lưu ý trong công việc là tránh ôm đồm suy tính quá nhiều phương án mà chậm đưa sản phẩm ra kiểm chứng thực tế. Tăng cường trao đổi ngắn gọn với đồng nghiệp giúp ý tưởng của bạn sớm được ứng dụng rộng hơn."
-
+      - "Những việc cần đào sâu, tự nghiên cứu hoặc tìm cách giải khác thường hợp với bạn. Điểm cần tránh là nghĩ mãi mà chưa đem điều đã hiểu ra thử trong thực tế."
+      - "Bạn có thể theo đuổi một vấn đề khá lâu để hiểu tới gốc. Trao đổi với người cùng nghề sẽ làm rõ chỗ còn thiếu. Đó cũng là cách đưa ý tưởng tới gần việc làm hơn."
   - id: "BT.TT.LO.THANG.CHINH_AN"
     loai: "cau_bo_sung"
     chuong: 3
@@ -437,14 +414,12 @@ muc_loi:
     viec_nen_lam: "Kết hợp nền tảng học thuật vững với thực hành dự án thật để gia tăng giá trị thực tế."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn hợp các công việc gắn với tri thức, đào tạo, tư vấn chuyên môn hoặc bộ phận tham mưu chiến lược trong tổ chức ổn định. Sự điềm đạm và đáng tin cậy giúp bạn hay nhận được sự bảo trợ của cấp trên hoặc người đi trước."
-      - "Bằng cấp bài bản và sự hiểu sâu nền tảng lý thuyết mang lại lợi thế rõ cho uy tín lâu dài của bạn. Khi chủ động bước thêm một nhịp sang triển khai thực tế, năng lực đó sẽ chuyển thành kết quả rất vững vàng."
-
-  # ==================== 10 THẬP THẦN LỘ CAN TRỤ GIỜ (Chương 1 - Động lực & chặng sau) ====================
+      - "Bạn hợp việc dạy học, tư vấn hoặc dùng kiến thức để hỗ trợ người khác. Sự chín chắn thường đem lại lòng tin từ người đi trước và cơ hội được dìu dắt."
+      - "Học hành bài bản là lợi thế rõ trong nghề nghiệp của bạn. Khi kết hợp điều đã học với kinh nghiệm tự làm, lời khuyên của bạn sẽ có sức thuyết phục hơn."
   - id: "BT.TT.LO.GIO.TY_KIEN"
     loai: "cau_bo_sung"
     chuong: 1
@@ -460,13 +435,12 @@ muc_loi:
     viec_nen_lam: "Xây dựng tài sản và thói quen nghề nghiệp độc lập cho giai đoạn trung niên."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Càng trưởng thành, bạn càng chuộng lối sống tự chủ, không thích dựa dẫm vào ai và luôn giữ cho mình một phần công việc riêng. Sự kiên định giúp bạn không dễ bị lung lay trước những biến động xung quanh."
-      - "Động lực sâu bên trong bạn là tự mình khẳng định giá trị thay vì sống dưới cái bóng của người khác. Giữ thêm sự mềm dẻo khi phối hợp với thế hệ trẻ giúp tinh thần tự chủ ấy trở thành điểm tựa tốt cho gia đình."
-
+      - "Càng về sau, bạn càng muốn tự quyết cuộc sống và giữ một việc mình yêu thích. Sự kiên định đáng quý, nhưng vẫn cần chỗ cho cách nghĩ khác của người trẻ."
+      - "Mong muốn tự đứng vững theo bạn qua nhiều giai đoạn cuộc đời. Bạn không thích dựa dẫm; nhận sự quan tâm đúng lúc cũng là một cách để người thân được gần gũi hơn."
   - id: "BT.TT.LO.GIO.KIEP_TAI"
     loai: "cau_bo_sung"
     chuong: 1
@@ -482,13 +456,12 @@ muc_loi:
     viec_nen_lam: "Tách riêng phần tích lũy an toàn đứng tên mình trước khi tham gia hoạt động tập thể."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn giữ được nguồn năng lượng hành động dồi dào và tinh thần xông xáo ngay cả khi bước qua chặng trung niên. Tuy nhiên, tính hào sảng hay lo giúp người khác đôi lúc dễ làm hao hụt phần tích lũy riêng nếu thiếu ranh giới."
-      - "Trong những kế hoạch dài hạn ở chặng sau, bạn cần tránh tâm lý cả nể đứng ra bảo lãnh hoặc bỏ vốn vội cho bạn bè. Khóa chặt khoản dự phòng an toàn giúp bạn thoải mái dồn trọn sự nhiệt tình mà không lo rủi ro."
-
+      - "Ở chặng sau, bạn vẫn nhiệt tình và hay đứng ra lo giúp người khác. Cần dành riêng phần dự phòng của mình trước khi góp tiền hoặc nhận gánh hộ ai."
+      - "Sự hào sảng thường không giảm đi theo tuổi tác. Khi có người quen cần giúp, bạn nên cân nhắc cả khả năng của mình để lòng tốt không thành nỗi lo về sau."
   - id: "BT.TT.LO.GIO.THUC_THAN"
     loai: "cau_bo_sung"
     chuong: 1
@@ -504,13 +477,12 @@ muc_loi:
     viec_nen_lam: "Nuôi dưỡng một sở thích sáng tạo hoặc công việc truyền đạt tay nghề bền vững."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Sâu bên trong, bạn hướng tới cuộc sống thong dong, có niềm vui từ công việc sáng tạo vừa sức và chăm chút đời sống tinh thần. Càng có tuổi, bạn càng biết cách tận hưởng những niềm vui giản dị mà không quá sân si."
-      - "Bạn có khả năng chắt lọc kinh nghiệm sống thành lời khuyên nhẹ nhàng, dễ đi vào lòng người khác. Duy trì một sở thích lành mạnh hoặc việc hướng dẫn lớp kế cận sẽ giúp chặng sau của bạn rất an vui."
-
+      - "Bạn mong một cuộc sống thong thả, có thời gian cho điều mình thích và những người thân yêu. Càng có tuổi, niềm vui thường nằm trong những việc giản dị mỗi ngày."
+      - "Chặng sau dễ có niềm vui từ một sở thích, việc sáng tạo vừa sức hoặc chia sẻ điều đã biết. Bạn không cần bận rộn liên tục mới cảm thấy đời sống có ý nghĩa."
   - id: "BT.TT.LO.GIO.THUONG_QUAN"
     loai: "cau_bo_sung"
     chuong: 1
@@ -526,13 +498,12 @@ muc_loi:
     viec_nen_lam: "Dành năng lượng sáng tạo cho sản phẩm chuyên môn thay vì tranh thắng thua câu chữ trong nhà."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Đầu óc bạn luôn giữ được sự nhanh nhạy, thích tìm tòi cái mới và ít chịu để mình trở nên lạc hậu theo tuổi tác. Chỉ cần chú ý tiết chế lời nói sắc bén khi góp ý cho người thân hay lớp trẻ để tránh tạo áp lực vô tình."
-      - "Nhu cầu tự khẳng định dấu ấn cá nhân thông qua sản phẩm hoặc ý tưởng riêng vẫn rất mạnh ở bạn qua nhiều giai đoạn. Khi tìm được kênh sáng tạo phù hợp, bạn dễ duy trì sự hứng khởi lâu dài."
-
+      - "Sự ham tìm tòi khiến bạn giữ được đầu óc nhanh nhạy qua năm tháng. Khi góp ý cho con cháu, cần chừa chỗ để các em được thử cách riêng."
+      - "Dù đã nhiều trải nghiệm, bạn vẫn muốn học điều mới và để lại dấu ấn của mình. Lời góp ý sẽ gần gũi hơn nếu bớt sắc bén và dành thời gian nghe người trẻ."
   - id: "BT.TT.LO.GIO.THIEN_TAI"
     loai: "cau_bo_sung"
     chuong: 1
@@ -548,13 +519,12 @@ muc_loi:
     viec_nen_lam: "Giữ sự tỉnh táo quản trị vốn khi tham gia thêm dự án đầu tư ngoài công việc chính."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có đầu óc thực dụng lành mạnh, luôn để ý tới hiệu quả tài chính và cơ hội mở rộng công việc về đường dài. Càng đi qua nhiều trải nghiệm, khả năng nhìn cơ hội đầu tư hay quản lý nguồn lực của bạn càng sắc nét."
-      - "Tính cách thoáng đạt giúp bạn dễ kết giao với nhiều tầng lớp xã hội và duy trì nhiều kênh kết nối hữu ích. Giữ nguyên tắc cân bằng giữa mạo hiểm vừa sức và phần giữ an toàn giúp thành quả chặng sau thêm dày dặn."
-
+      - "Kinh nghiệm khiến bạn ngày càng biết tính toán và nhìn ra cơ hội thực tế. Trong những dự định dài hạn, phần an toàn cho gia đình vẫn cần được đặt trước."
+      - "Càng từng trải, bạn càng hiểu giá trị của các mối quen biết và cách thu xếp tiền bạc. Sự linh hoạt chỉ bền khi đi cùng việc cân nhắc rủi ro vừa sức."
   - id: "BT.TT.LO.GIO.CHINH_TAI"
     loai: "cau_bo_sung"
     chuong: 1
@@ -567,16 +537,15 @@ muc_loi:
     nguon_can_cu:
       - "Chính Tài lộ can trụ Giờ"
     ly: "Chính Tài lộ trụ Giờ biểu hiện thói quen tích lũy thực tế, càng về sau càng coi trọng sự ổn định gia đình."
-    viec_nen_lam: "Kiên trì kế hoạch tích sản đều đặn dài hạn và tận hưởng thành quả lao động chắc chắn."
+    viec_nen_lam: "Kiên trì kế hoạch dành dụm đều đặn dài hạn và tận hưởng thành quả lao động chắc chắn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Mục tiêu lâu dài của bạn rất thực tế: xây dựng nền tảng vật chất an toàn và đảm bảo sự ổn định cho tổ ấm nhỏ. Bạn không thích đánh đổi sự yên bình hằng ngày lấy những cuộc phiêu lưu thiếu chắc chắn."
-      - "Nhờ thói quen thu chi chừng mực và kiên trì tích tiểu thành đại, sự vững vàng tài chính của bạn thường hiện rõ hơn ở nửa sau cuộc đời. Đôi lúc bạn cũng nên cho phép bản thân chi tiêu thư giãn hợp lý sau thời gian dài tiết kiệm."
-
+      - "Điều bạn muốn giữ lâu dài là một mái nhà yên ổn và khoản dành dụm đủ dùng. Bạn ít muốn đánh đổi sự chắc chắn để theo một cơ hội lớn."
+      - "Thói quen thu vén từng chút khiến sự vững vàng thường rõ hơn ở chặng sau. Nhưng cuộc sống không chỉ có tiết kiệm. Bạn cũng nên dành một phần hợp lý cho nghỉ ngơi."
   - id: "BT.TT.LO.GIO.THAT_SAT"
     loai: "cau_bo_sung"
     chuong: 1
@@ -592,13 +561,12 @@ muc_loi:
     viec_nen_lam: "Tập buông bớt lo âu thái quá về việc chưa xảy ra và giữ thói quen rèn luyện thể lực."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có ý thức tự vệ và tầm nhìn phòng ngừa rủi ro rất cao, hiếm khi để mình rơi vào thế bị động hoàn toàn. Mặt cần giữ là tránh để nỗi lo lắng về những kịch bản xấu làm đầu óc bạn luôn căng thẳng khó nghỉ ngơi."
-      - "Động lực bên trong thúc đẩy bạn phải mạnh mẽ và không ngừng tiến lên để nắm quyền kiểm soát cuộc sống của mình. Học cách tin tưởng chia sẻ phần việc cho người thân tín giúp bạn nhẹ gánh hơn ở chặng sau."
-
+      - "Bạn hay nghĩ trước những chuyện có thể trục trặc để chuẩn bị cách ứng phó. Nếu lo xa tới mức khó nghỉ ngơi, hãy chia sẻ bớt việc với người thân tín."
+      - "Tinh thần tự bảo vệ khiến bạn ít chịu ở thế bị động. Càng về sau, biết giao bớt trách nhiệm sẽ có ích hơn việc một mình kiểm soát tất cả."
   - id: "BT.TT.LO.GIO.CHINH_QUAN"
     loai: "cau_bo_sung"
     chuong: 1
@@ -614,13 +582,12 @@ muc_loi:
     viec_nen_lam: "Giữ vững chữ tín cá nhân đồng thời giữ thái độ cởi mở nhẹ nhàng với mọi người."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Giá trị bạn giữ vững suốt đường dài là chữ tín, trách nhiệm và sự ngay thẳng trong từng cam kết lớn nhỏ. Nhờ vậy, càng trưởng thành bạn càng được người xung quanh nể trọng và tìm đến xin lời khuyên."
-      - "Bạn có xu hướng đặt ra khuôn khổ rõ ràng cho cả bản thân lẫn những người làm việc chung. Khi kết hợp giữa nguyên tắc vững chắc và lòng bao dung, uy tín của bạn sẽ lan tỏa rất tự nhiên."
-
+      - "Chữ tín và cách sống có trách nhiệm là điều bạn muốn giữ suốt đời. Càng trưởng thành, bạn càng coi trọng việc làm gương cho người gần gũi."
+      - "Bạn thường được tìm đến khi người khác cần lời khuyên chín chắn. Giữ nguyên tắc mà vẫn bao dung với thiếu sót của người trẻ sẽ làm uy tín ấy thêm bền."
   - id: "BT.TT.LO.GIO.THIEN_AN"
     loai: "cau_bo_sung"
     chuong: 1
@@ -636,13 +603,12 @@ muc_loi:
     viec_nen_lam: "Gắn việc suy ngẫm hay đọc sách với vận động ngoài trời và giao lưu bạn bè tích cực."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có đời sống nội tâm phong phú, thích tìm hiểu bản chất sự việc hoặc những môn nghiên cứu có chiều sâu triết lý. Càng về sau, bạn càng trân trọng khoảng thời gian yên tĩnh chất lượng hơn là những cuộc vui ồn ào."
-      - "Thói quen suy nghĩ sâu sắc giúp bạn nhìn ra những góc khuất mà người khác dễ bỏ qua, nhưng đôi khi cũng dễ làm bạn tự thu mình quá kỹ. Duy trì vài kết nối bạn bè thân tình giúp tinh thần luôn cởi mở."
-
+      - "Bạn trân trọng những khoảng yên tĩnh để đọc, suy ngẫm hoặc tìm hiểu điều mình thích. Đời sống nội tâm sâu nhưng không nên khiến bạn xa dần những người thân thiết."
+      - "Càng về sau, những cuộc trò chuyện có chiều sâu càng đáng quý hơn gặp gỡ đông người. Một vài người bạn hiểu mình có thể làm những năm tháng ấy ấm áp hơn."
   - id: "BT.TT.LO.GIO.CHINH_AN"
     loai: "cau_bo_sung"
     chuong: 1
@@ -658,14 +624,12 @@ muc_loi:
     viec_nen_lam: "Tiếp tục học hỏi tri thức mới và chia sẻ kinh nghiệm nhẹ nhàng cho thế hệ sau."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn giữ được sự điềm đạm, lòng trắc ẩn và niềm vui học hỏi không ngừng qua từng giai đoạn cuộc đời. Ở chặng nghỉ ngơi về sau, bạn dễ tìm thấy sự thanh thản bên sách vở, gia đình và những công việc mang ý nghĩa hỗ trợ cộng đồng."
-      - "Khả năng suy xét chín chắn giúp bạn tránh được nhiều quyết định hấp tấp gây hối tiếc. Giữ sự kết nối vừa phải với đời sống bên ngoài giúp tinh thần bạn luôn tươi mới."
-
-  # ==================== 12 MÃ THẺ TÍNH CÁCH MÁY (TT-01..TT-11 kể cả TT-04?) ====================
+      - "Bạn giữ niềm vui học hỏi và thường tìm sự yên ổn bên gia đình, sách vở. Chia sẻ kinh nghiệm vừa sức cũng là cách để chặng sau có thêm ý nghĩa."
+      - "Cách nhìn chín chắn khiến bạn ít bị cuốn vào quyết định hấp tấp. Bạn dễ thấy thanh thản khi được quan tâm người thân mà vẫn có thời gian học điều mình yêu thích."
   - id: "BT.TT.THE.TT-01"
     loai: "cau_bo_sung"
     chuong: 1
@@ -682,13 +646,14 @@ muc_loi:
     viec_nen_lam: "Chủ động đặt mục tiêu bứt phá rõ nét ở mảng công việc mình muốn theo sâu."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn ứng xử có chừng mực, biết trước biết sau và hiếm khi hành động quá trớn làm người xung quanh khó xử. Dù ít khi tạo ấn tượng quá gai góc lúc mới gặp, sự ổn định và đáng tin của bạn lại giữ chân người khác rất lâu."
-      - "Tính cách hài hòa giúp bạn dễ thích nghi với nhiều kiểu người và giữ được nhịp bình tĩnh trước biến động. Khi muốn tạo bước ngoặt lớn trong sự nghiệp, bạn chỉ cần quyết liệt hơn một chút ở giai đoạn chốt mục tiêu."
-
+      - "Cách cư xử chừng mực khiến người khác thấy yên tâm khi ở bên bạn. Bạn biết dung hòa, nhưng trước một lựa chọn lớn vẫn cần nói rõ điều mình muốn."
+      - "Bạn ít làm người khác khó xử và thường giữ được bình tĩnh khi có chuyện. Sự ổn định ấy đáng tin cậy, dù đôi lúc chính kiến cần được bày tỏ mạnh hơn."
+    net_rieng: "Bạn cư xử chừng mực, biết dung hòa và khiến người khác yên tâm vì sự ổn định của mình."
+    khong_phai: "người chỉ biết chiều lòng người khác và thiếu chính kiến."
   - id: "BT.TT.THE.TT-02"
     loai: "cau_bo_sung"
     chuong: 1
@@ -705,13 +670,14 @@ muc_loi:
     viec_nen_lam: "Giữ một quy chuẩn ứng xử nhất quán bất kể tâm trạng lúc vui hay lúc căng thẳng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Khi hợp ý hoặc đang thấy thoải mái, bạn rất hào phóng và sẵn sàng giúp đỡ người khác không tính toán. Nhưng lúc bị chạm vào điểm nhạy cảm hay trái ý, bạn lại dễ so đo từng chi tiết nhỏ khiến người xung quanh khó đoán tâm trạng của bạn."
-      - "Cảm xúc của bạn dễ lên xuống khá rõ giữa lúc phấn chấn hết mình và lúc căng thẳng dồn nén. Lập quy tắc phản hồi chậm vài giờ trong các việc quan trọng giúp bạn giữ được sự ổn định trước tập thể."
-
+      - "Khi vui, bạn rộng rãi và sẵn lòng giúp đỡ; khi bị tổn thương, bạn lại dễ để ý từng điều nhỏ. Người thân đôi lúc khó biết nên gần gũi bạn thế nào."
+      - "Cảm xúc có thể đưa bạn từ hết lòng với người khác tới khắt khe chỉ vì một chuyện trái ý. Đợi mình bình tâm rồi mới đáp lời sẽ tránh được nhiều hối tiếc."
+    net_rieng: "Bạn rộng rãi khi vui nhưng dễ khắt khe từng chi tiết lúc cảm thấy bị tổn thương."
+    khong_phai: "lúc nào cũng hào phóng hoặc lúc nào cũng so đo."
   - id: "BT.TT.THE.TT-03"
     loai: "cau_bo_sung"
     chuong: 1
@@ -728,13 +694,14 @@ muc_loi:
     viec_nen_lam: "Giải tỏa sớm căng thẳng khi việc dồn dập thay vì nén lâu tới lúc bộc phát."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn giữ được vẻ điềm tĩnh và uy tín tự nhiên, nghiêm túc trong việc nhưng không gay gắt hay khoe khoang năng lực. Chỉ tới khi áp lực bên ngoài dồn dập quá ngưỡng chịu đựng, cơn nóng nảy nén lâu mới dễ bộc phát ra ngoài."
-      - "Người tiếp xúc lâu với bạn thường nể ở sự vững vàng, biết kìm chế và không chấp nhặt chuyện vặt. Hãy chia sẻ bớt áp lực qua vận động hoặc trao đổi thẳng sớm hơn để không phải ôm bực bội một mình."
-
+      - "Vẻ điềm đạm khiến người khác thường tin rằng bạn chịu được mọi chuyện. Nhưng bực bội dồn lâu vẫn có thể bộc phát. Điều khó chịu cần được nói ra sớm."
+      - "Bạn nghiêm túc, ít khoe khoang và thường giữ được bình tĩnh trước sức ép. Đừng vì muốn mọi việc yên ổn mà nhận hết phần căng thẳng về mình."
+    net_rieng: "Bạn điềm tĩnh và nghiêm túc, nhưng bực bội tích tụ lâu vẫn có thể bất ngờ bộc phát."
+    khong_phai: "người không biết giận hay không cần được chia sẻ."
   - id: "BT.TT.THE.TT-04"
     loai: "cau_bo_sung"
     chuong: 1
@@ -751,13 +718,14 @@ muc_loi:
     viec_nen_lam: "Giải phóng năng lượng qua thể thao đều đặn và chọn việc đòi hỏi hành động dứt khoát."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Khi bị ngăn trở vô lý hoặc thách thức trực diện, bạn thường phản ứng rất gay gắt và khó ngồi yên chịu đựng. Nguồn năng lượng mạnh mẽ đó cần được giải tỏa đều qua vận động thể lực hoặc các công việc hành động dứt khoát."
-      - "Bạn sống nhiệt huyết, thẳng thắn tới mức bộc trực và sẵn sàng đối đầu khi thấy điều bất công. Nếu giữ một khoảng dừng ngắn để kiểm tra lại lời nói trước khi đáp trả, bạn sẽ giữ được sức mạnh mà bớt va chạm."
-
+      - "Khi thấy bị cản trở vô lý, bạn dễ phản ứng mạnh và khó chịu đựng trong im lặng. Tạm dừng trước khi đáp trả sẽ bớt những lời quá nặng."
+      - "Bạn nhiệt tình và dám đứng ra trước điều bất công. Mặt dễ vướng là nổi nóng quá nhanh khi bị thách thức, khiến chuyện có thể giải thích lại thành tranh cãi."
+    net_rieng: "Bạn nhiệt tình, thẳng thắn và thường phản ứng mạnh khi bị cản trở hoặc thách thức trực diện."
+    khong_phai: "lúc nào cũng muốn gây gổ, dù không bị cản trở hay thách thức."
   - id: "BT.TT.THE.TT-04Q"
     loai: "cau_bo_sung"
     chuong: 1
@@ -774,13 +742,14 @@ muc_loi:
     viec_nen_lam: "Duy trì thói quen hạ nhiệt bằng nghỉ ngơi và tránh tranh luận trong lúc vội vàng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong nhịp sống bình thường bạn làm việc hăng hái và cởi mở, nhưng vào những giai đoạn dồn việc gấp, bạn khá dễ nóng ruột và mất kiên nhẫn với người chậm chạp. Chủ động chia nhịp nghỉ giữa chặng giúp tính khí dịu đi đáng kể."
-      - "Bạn giàu quyết tâm hành động và không thích chờ đợi quá lâu, nên dễ nổi cáu khi tiến độ bị kéo lùi. Đặt mục tiêu rõ ràng cho từng ngày và giữ thói quen tập thể dục đều giúp bạn cân bằng tốt nguồn năng lượng dư."
-
+      - "Bình thường, bạn cởi mở và làm việc hăng hái. Sự nóng nảy thường lộ rõ khi việc dồn dập hoặc phải chờ người khác quá lâu."
+      - "Bạn thích bắt tay vào làm và không quen chờ đợi kéo dài. Trong những ngày bận rộn, nghỉ một quãng ngắn sẽ dễ giữ sự kiên nhẫn với người xung quanh hơn."
+    net_rieng: "Bạn thường cởi mở, hăng hái; sự thiếu kiên nhẫn dễ lộ rõ khi việc dồn dập hoặc phải chờ lâu."
+    khong_phai: "lúc bình thường cũng nóng nảy và khó gần."
   - id: "BT.TT.THE.TT-05"
     loai: "cau_bo_sung"
     chuong: 1
@@ -797,13 +766,14 @@ muc_loi:
     viec_nen_lam: "Tận dụng khả năng xoay xở nhiều đầu việc nhưng vẫn chốt kỹ giới hạn để tránh quá tải."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn suy nghĩ nhanh nhạy, xoay xở linh hoạt nhiều việc cùng lúc và dễ nắm bắt ý chính ngay trong cuộc trao đổi đầu. Bề ngoài bạn cư xử mềm mỏng dễ chịu, nhưng một khi đã chốt hướng đi thì rất kiên định và ít lùi bước."
-      - "Khả năng thích nghi thông minh giúp bạn mở rộng quan hệ thuận lợi ở nhiều môi trường khác nhau. Đôi lúc chính vì xử lý nhanh nên bạn dễ nhận quá nhiều việc, cần chọn lọc lại đâu là việc thật sự trọng tâm."
-
+      - "Bạn nhanh ý, dễ nắm điều cốt lõi và biết thay đổi cách làm theo tình huống. Bề ngoài mềm mỏng nhưng một khi đã chọn, bạn khá kiên định."
+      - "Cách nói chuyện nhẹ nhàng đôi lúc che đi sự quyết đoán của bạn. Bạn có thể nhường cách làm, còn điều đã suy xét kỹ thì ít khi bỏ cuộc."
+    net_rieng: "Bạn nhanh ý và linh hoạt, bề ngoài mềm mỏng nhưng khá kiên định với điều đã suy xét kỹ."
+    khong_phai: "yếu đuối hoặc dễ đổi lập trường chỉ vì nói năng mềm mỏng."
   - id: "BT.TT.THE.TT-06"
     loai: "cau_bo_sung"
     chuong: 1
@@ -820,13 +790,14 @@ muc_loi:
     viec_nen_lam: "Kiểm soát tốc độ phản hồi khi gặp mâu thuẫn để tránh nói hoặc làm quá mức cần thiết."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Lúc bị cản trở hoặc dồn vào thế bí, bạn hay phản ứng cứng rắn và vội vàng nên dễ nói hoặc làm hơi quá mức cần thiết. Khi cơn căng thẳng đi qua, chính bạn thường nhận ra mình có thể xử lý nhẹ nhàng hơn."
-      - "Bạn có sức bứt phá mạnh lúc gặp thử thách nhưng cần tránh tâm lý háo thắng nhất thời. Rèn thói quen dừng năm phút trước khi đưa ra câu trả lời dứt khoát sẽ giữ lại nhiều thiện cảm quý giá."
-
+      - "Khi bị dồn vào thế khó, bạn dễ phản ứng cứng và quyết quá nhanh. Sau khi bình tâm, bạn thường nhận ra vẫn có cách nói nhẹ nhàng hơn."
+      - "Sức ép khiến lời nói và hành động của bạn dễ mạnh hơn điều mình thực sự muốn. Chậm lại một chút trước lúc đáp trả sẽ bớt những việc phải sửa sau đó."
+    net_rieng: "Bạn dễ phản ứng cứng và quyết vội khi bị dồn ép, rồi nhận ra có thể xử lý nhẹ hơn."
+    khong_phai: "cố tình muốn làm người khác tổn thương mỗi khi phản ứng quá mạnh."
   - id: "BT.TT.THE.TT-07"
     loai: "cau_bo_sung"
     chuong: 1
@@ -843,13 +814,14 @@ muc_loi:
     viec_nen_lam: "Duy trì sự nhã nhặn sẵn có nhưng giữ sức bền cho mục tiêu riêng của bản thân."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn cư xử lịch thiệp, biết nhường nhịn đúng lúc và giữ phép tắc với người xung quanh mà vẫn kiên trì lập trường cốt lõi của mình. Cách giao tiếp ôn tồn giúp bạn dễ nhận được sự tin cậy trong tập thể."
-      - "Dù dồn nhiều tâm sức chăm lo cho công việc hay người khác, bạn vẫn giữ được chỗ tựa ổn định cho bản thân không bị kiệt sức. Hãy giữ đều nhịp nghỉ ngơi để duy trì phong thái điềm đạm lâu dài."
-
+      - "Bạn biết giữ phép lịch sự và nhường nhịn mà không dễ bỏ điều mình tin là đúng. Sự ôn tồn thường khiến người khác sẵn lòng nghe bạn hơn."
+      - "Cách cư xử mềm mỏng đi cùng một lập trường khá bền. Khi cần từ chối, bạn có thể nói rõ giới hạn mà vẫn giữ được sự tôn trọng đôi bên."
+    net_rieng: "Bạn lịch thiệp, biết nhường nhịn mà vẫn giữ được điều mình tin là đúng trong những việc quan trọng."
+    khong_phai: "không có lập trường riêng chỉ vì biết nhường nhịn."
   - id: "BT.TT.THE.TT-08"
     loai: "cau_bo_sung"
     chuong: 1
@@ -866,13 +838,14 @@ muc_loi:
     viec_nen_lam: "Đặt tiêu chí chọn rõ ràng trước khi cân nhắc và tránh nhìn mãi vào được mất nhỏ trước mắt."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn thường cân nhắc khá lâu trước khi đưa ra quyết định lớn, đôi lúc hay đổi ý giữa chừng và dễ để tâm tới những được mất nhỏ trước mắt. Khi mệt mỏi vì suy nghĩ nhiều, bạn càng khó dứt khoát hơn."
-      - "Sự cẩn thận là điểm tốt nhưng nếu đắn đo quá kỹ bạn lại bỏ lỡ thời điểm hành động thuận lợi. Viết ra tối đa ba tiêu chí quan trọng nhất cho mỗi lựa chọn sẽ giúp bạn chốt hướng nhanh và tự tin hơn."
-
+      - "Trước việc lớn, bạn thường cân nhắc lâu. Một điều vừa nghĩ thêm cũng có thể khiến bạn đổi ý. Càng mệt mỏi, bạn càng khó dứt khoát."
+      - "Bạn nhìn thấy nhiều mặt được mất nên không dễ quyết ngay. Giới hạn thời gian cân nhắc và chọn vài điều thật quan trọng sẽ bớt bị cuốn vào chi tiết nhỏ."
+    net_rieng: "Bạn cân nhắc nhiều mặt trước việc lớn, nhưng càng mệt mỏi càng dễ do dự hoặc đổi ý."
+    khong_phai: "thiếu năng lực hay muốn trốn trách nhiệm mỗi khi chưa dứt khoát."
   - id: "BT.TT.THE.TT-09"
     loai: "cau_bo_sung"
     chuong: 1
@@ -889,13 +862,14 @@ muc_loi:
     viec_nen_lam: "Giữ tiêu chuẩn rõ ràng khi làm việc nhưng chừa nét mềm mỏng lúc trao đổi riêng với người thân."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn ăn nói thẳng thắn nhưng biết giữ chừng mực, dám quyết những việc khó và sắp xếp mọi thứ theo trình tự rõ ràng. Bên trong bạn giữ nguyên tắc chặt chẽ, còn bên ngoài vẫn chu đáo với người biết điều."
-      - "Khả năng gánh vác công việc lớn một cách có phương pháp giúp bạn sớm tạo uy tín trong tập thể. Chỉ cần chú ý thả lỏng bớt sự khắt khe khi quay về đời sống gia đình để người thân đỡ áp lực."
-
+      - "Bạn có nguyên tắc, biết sắp xếp và đủ quyết đoán trước việc khó. Sự ngay thẳng vẫn đi cùng thái độ chu đáo, biết nghĩ cho hoàn cảnh người khác."
+      - "Điều đã nhận lời, bạn thường muốn làm rõ ràng và tới nơi tới chốn. Người gần gũi dễ tin bạn vì vừa thấy sự dứt khoát, vừa được đối đãi có tình."
+    net_rieng: "Bạn có nguyên tắc, biết sắp xếp và quyết đoán, đồng thời vẫn chu đáo với hoàn cảnh người khác."
+    khong_phai: "lạnh lùng hoặc không biết cảm thông chỉ vì giữ nguyên tắc rõ ràng."
   - id: "BT.TT.THE.TT-10"
     loai: "cau_bo_sung"
     chuong: 1
@@ -912,13 +886,14 @@ muc_loi:
     viec_nen_lam: "Giữ cam kết bằng văn bản rõ ràng và không nhận lời hứa vượt khả năng thực hiện."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn ứng biến rất nhanh trước hoàn cảnh mới và giỏi nắm bắt tâm lý người xung quanh. Tuy vậy, khi bị cuốn theo môi trường bên ngoài quá nhiều, bạn dễ thay đổi hướng đi hoặc làm chưa khớp hết với lời đã nói."
-      - "Tự đặt ra một vài nguyên tắc bất di bất dịch cho riêng mình là chìa khóa giúp bạn giữ uy tín lâu dài. Trước khi nhận lời hứa với ai, hãy kiểm kỹ xem quỹ thời gian thực tế của mình có đủ đáp ứng không."
-
+      - "Bạn thích nghi nhanh và dễ hiểu tâm lý người khác. Nhưng nếu quá thuận theo hoàn cảnh, điều đã nói và việc thực sự làm có thể chưa khớp nhau."
+      - "Sự linh hoạt mở ra nhiều cách xoay xở, nhưng cũng khiến bạn dễ đổi hướng. Trước khi hứa, cần chọn điều mình có thể theo đuổi tới cùng."
+    net_rieng: "Bạn hiểu tâm lý và thích nghi nhanh, nhưng dễ đổi hướng nếu quá thuận theo hoàn cảnh bên ngoài."
+    khong_phai: "cố tình gian dối mỗi khi việc làm chưa khớp hết với lời nói."
   - id: "BT.TT.THE.TT-11"
     loai: "cau_bo_sung"
     chuong: 1
@@ -935,14 +910,14 @@ muc_loi:
     viec_nen_lam: "Biến suy nghĩ thành sản phẩm cụ thể ngay theo từng chặng ngắn để giữ vững phong độ."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có tính cách cởi mở, nói năng thẳng thắn và tiếp thu mọi việc khá nhanh nhạy. Tư duy đi liền với hành động giúp bạn chuyển hóa ý tưởng thành kết quả cụ thể nhanh hơn nhiều người xung quanh."
-      - "Nhờ mạch chuyển đổi thông suốt, bạn ít khi bị bế tắc quá lâu ở khâu bắt đầu việc mới. Duy trì đà làm việc đều đặn và tránh chủ quan bỏ qua bước kiểm tra cuối sẽ giúp thành quả của bạn càng chắc chắn."
-
-  # ==================== TỔ HỢP HỌC TẬP (Chương 1: HV-01..HV-10) ====================
+      - "Bạn cởi mở và thẳng thắn. Việc tiếp thu điều mới cũng khá nhanh. Khi đã hiểu một ý tưởng, bạn thường muốn thử ngay để biến điều vừa nghĩ thành việc cụ thể."
+      - "Từ suy nghĩ tới hành động thường không mất nhiều thời gian với bạn. Cách trao đổi rõ ràng và tinh thần sẵn sàng học hỏi khiến việc chung tiến triển nhanh hơn."
+    net_rieng: "Bạn cởi mở, tiếp thu nhanh và thường muốn biến điều vừa hiểu thành việc làm cụ thể ngay."
+    khong_phai: "luôn hấp tấp hay bỏ qua suy xét chỉ vì bắt tay vào làm nhanh."
   - id: "BT.TT.HV.QUAN_AN"
     loai: "cau_bo_sung"
     chuong: 1
@@ -959,13 +934,12 @@ muc_loi:
     viec_nen_lam: "Lập thời khóa biểu học tập có hệ thống và theo đuổi chứng nhận chuyên môn chính quy."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn tiếp thu tốt qua hệ thống giáo trình bài bản, có lộ trình từng bước và đánh giá bằng các kỳ thi chính thức. Nhờ thái độ học nghiêm túc và giữ kỷ luật ôn tập, bạn dễ đạt bằng cấp hay chứng chỉ chuyên môn đáng tin cậy."
-      - "Khi cần học kiến thức mới, bạn thích nắm vững khung khái niệm cốt lõi trước rồi mới đi vào bài tập chi tiết. Phương pháp học có hệ thống ấy giúp bạn giữ kiến thức nền khá chắc qua nhiều năm."
-
+      - "Bạn học tốt khi có người hướng dẫn. Tài liệu bài bản và từng bước rõ ràng cũng rất có ích. Thói quen ôn đều thường hợp hơn việc dồn sức ngay trước kỳ thi."
+      - "Một chương trình học có đầu có cuối thường hợp với bạn. Bạn dễ theo đuổi bằng cấp hoặc chứng chỉ khi hiểu rõ yêu cầu và giữ được nề nếp học tập."
   - id: "BT.TT.HV.THUC_THUONG"
     loai: "cau_bo_sung"
     chuong: 1
@@ -973,7 +947,7 @@ muc_loi:
     chu_de: "tai_nang"
     cuc: "tot"
     muc: 2
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "HV-07"
     nguon_can_cu:
@@ -982,13 +956,12 @@ muc_loi:
     viec_nen_lam: "Gắn mỗi nội dung mới học với một bài tập thực hành có sản phẩm cụ thể."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn tiếp thu nhanh nhất bằng cách làm thử ngay trên bài toán thực tế thay vì ngồi nghe giảng lý thuyết suông kéo dài. Khi tự tay làm qua một quy trình và viết lại hướng dẫn theo ngôn ngữ của mình, bạn nhớ cực kỳ lâu."
-      - "Những môn học bắt buộc phải học thuộc lòng từng câu chữ dễ khiến bạn nhanh chán và mất động lực giữa chừng. Chuyển mục tiêu học thành từng sản phẩm thực hành nhỏ giúp bạn duy trì đà tiến bộ rất ổn định."
-
+      - "Tự tay làm thử thường khiến bạn hiểu và nhớ nhanh hơn chỉ nghe giảng. Sau mỗi lần thực hành, ghi lại cách làm bằng lời của mình sẽ giữ được điều đã học."
+      - "Bạn học qua trải nghiệm khá nhanh, nhất là khi thấy ngay kết quả của cách mình thử. Lý thuyết sẽ dễ tiếp thu hơn nếu đi cùng một việc cụ thể."
   - id: "BT.TT.HV.AN_THUONG"
     loai: "cau_bo_sung"
     chuong: 1
@@ -1005,13 +978,12 @@ muc_loi:
     viec_nen_lam: "Tìm người hướng dẫn giỏi chuyên môn nhưng cởi mở với góc nhìn phản biện của bạn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn vừa có sức đọc hiểu tài liệu chuyên sâu vừa có khả năng biến kiến thức thành phương pháp ứng dụng riêng. Nếu gặp người thầy hiểu tính và cho phép đặt câu hỏi phản biện, tốc độ tiến bộ của bạn vượt rất nhanh."
-      - "Trong môi trường học thuật hoặc nghiên cứu ứng dụng, bạn nổi bật nhờ khả năng hệ thống hóa những vấn đề phức tạp thành mô hình gọn gàng. Đừng ngại chia sẻ ghi chú của mình để vừa kiểm chứng lại vừa giúp người khác cùng hiểu."
-
+      - "Bạn vừa có sức đọc sâu, vừa muốn tìm cách ứng dụng điều đã biết. Một người thầy chấp nhận câu hỏi khác biệt sẽ hợp với cách học của bạn."
+      - "Điều hấp dẫn bạn là hiểu tới gốc rồi tự tìm cách làm riêng. Khi được giải thích và tranh luận có căn cứ, bạn tiến bộ nhanh hơn việc chỉ học thuộc."
   - id: "BT.TT.HV.TAI_PHA_AN"
     loai: "cau_bo_sung"
     chuong: 1
@@ -1028,13 +1000,12 @@ muc_loi:
     viec_nen_lam: "Ưu tiên hoàn thành từng khóa ngắn hạn gắn trực tiếp với thu nhập nghề nghiệp."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Ngay từ thời đi học bạn đã có đầu óc thực tế, dễ bị cuốn vào chuyện đi làm sớm, tự kiếm tiền hoặc các hoạt động xã hội hơn là chỉ ngồi yên trên giảng đường. Vì vậy, bạn thường học hiệu quả hơn khi biết rõ kiến thức đó dùng được vào việc gì."
-      - "Khi cần học thêm kỹ năng mới ở tuổi trưởng thành, bạn hợp với các khóa thực chiến ngắn ngày gắn liền bài toán nghề nghiệp đang làm. Xếp lịch học gọn cố định vào hai buổi tối mỗi tuần sẽ dễ duy trì tới cuối khóa hơn."
-
+      - "Bạn dễ bị thu hút bởi trải nghiệm làm việc, kiếm tiền hoặc hoạt động xã hội từ sớm. Việc học sẽ có sức cuốn hút hơn khi thấy rõ điều đó dùng vào đâu."
+      - "Kiến thức gắn với đời sống thực tế thường giữ được sự chú ý của bạn. Cần tránh bỏ dở nền tảng chỉ vì một cơ hội kiếm tiền trước mắt."
   - id: "BT.TT.HV.TY_KIEP"
     loai: "cau_bo_sung"
     chuong: 1
@@ -1051,13 +1022,12 @@ muc_loi:
     viec_nen_lam: "Tham gia nhóm học cùng mục tiêu hoặc các khóa huấn luyện có thực hành đội nhóm."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn dễ tiếp thu khi được trao đổi trực tiếp cùng bạn học hoặc tham gia các hoạt động thực hành có tính cạnh tranh lành mạnh. Ngồi đọc sách một mình quá lâu trong phòng kín dễ khiến bạn buồn ngủ và mất tập trung."
-      - "Những kỹ năng thiên về vận hành, thể thao, quản lý đội nhóm hoặc xử lý tình huống thực tế thường hợp với bạn hơn hẳn lý thuyết hàn lâm khô khan. Tìm một hai người bạn đồng hành cùng học sẽ giúp bạn giữ kỷ luật tốt hơn."
-
+      - "Học cùng bạn bè, trao đổi trực tiếp hoặc thi đua vừa phải thường khiến bạn hứng thú hơn. Cách học một mình quá lâu dễ làm bạn mất tập trung."
+      - "Bạn dễ hiểu ra vấn đề khi được cùng người khác giải bài hoặc thực hành. Nên giữ một phần thời gian tự ôn để biết điều gì mình đã thực sự nắm vững."
   - id: "BT.TT.HV.LY_KY"
     loai: "cau_bo_sung"
     chuong: 1
@@ -1074,13 +1044,12 @@ muc_loi:
     viec_nen_lam: "Ưu tiên các khóa học có cấu trúc rõ ràng, bài tập phân tích tình huống thực tế."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Thiên hướng học tập tự nhiên của bạn nghiêng về các lĩnh vực có logic mạch lạc như kỹ thuật, phân tích số liệu, tài chính hoặc thiết kế quy trình. Bạn dễ nắm bắt cấu trúc tổng thể của vấn đề rồi bóc tách từng khâu xử lý gọn gàng."
-      - "Khi chọn hướng đào tạo nâng cao, bạn hợp với giáo trình giải thích rõ nguyên nhân kết quả thay vì nói chung chung cảm tính. Kết hợp học logic với kỹ năng trình bày ngắn gọn giúp kiến thức của bạn dễ ứng dụng trong nhiều nghề."
-
+      - "Bạn hợp những môn có lý lẽ mạch lạc như kỹ thuật, số liệu hoặc tài chính. Thường bạn muốn hiểu cấu trúc chung trước rồi mới đi sâu từng phần."
+      - "Những bài toán có thể phân tích từng bước thường hợp cách nghĩ của bạn. Tập giải thích lại bằng lời đơn giản sẽ làm rõ cả những chỗ tưởng rằng mình đã hiểu."
   - id: "BT.TT.HV.VAN_NGON"
     loai: "cau_bo_sung"
     chuong: 1
@@ -1097,14 +1066,12 @@ muc_loi:
     viec_nen_lam: "Phát triển kỹ năng viết, diễn đạt ý tưởng và trao đổi trực tiếp qua thảo luận."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có khả năng nắm bắt tốt các môn thiên về ngôn ngữ, truyền thông, văn hóa, sư phạm hoặc thiết kế ý tưởng sáng tạo. Việc trao đổi, thuyết trình và đọc tài liệu mở rộng giúp tư duy của bạn bật ra rất nhiều góc nhìn mới."
-      - "Khi cần học chuyên môn mới, bạn nhớ nhanh nhất nếu được viết lại ý chính thành câu chữ của mình hoặc thảo luận cùng người khác. Kết hợp thế mạnh diễn đạt với bước sắp xếp dữ liệu hệ thống sẽ giúp bạn tiến rất vững."
-
-  # ==================== HƯỚNG CÔNG VIỆC & VỊ THẾ (Chương 3: NG-01..NG-10, VT-02, VT-12) ====================
+      - "Bạn dễ tiếp thu qua ngôn ngữ, văn hóa, việc kể chuyện hoặc trao đổi ý tưởng. Đọc rộng và trò chuyện với người khác thường mở thêm cách nhìn cho bạn."
+      - "Việc viết, thuyết trình hoặc giải thích cho người khác là cách học khá hợp với bạn. Năng khiếu diễn đạt cần đi cùng việc kiểm tra kỹ điều mình đang nói."
   - id: "BT.TT.NG.CHUYEN_MON"
     loai: "cau_bo_sung"
     chuong: 3
@@ -1112,7 +1079,7 @@ muc_loi:
     chu_de: "cong_viec"
     cuc: "tot"
     muc: 2
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "NG-05"
     nguon_can_cu:
@@ -1121,13 +1088,12 @@ muc_loi:
     viec_nen_lam: "Xây dựng bộ hồ sơ sản phẩm thực tế đã làm để khẳng định tay nghề với khách hàng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Hướng tạo giá trị rõ nét nhất của bạn là trực tiếp làm ra sản phẩm chất lượng, tư vấn giải pháp kỹ thuật hoặc sáng tạo nội dung chuyên môn. Bạn đi đường dài tốt nhất khi uy tín được đo bằng kết quả cầm nắm thấy được."
-      - "Thay vì lệ thuộc quá nhiều vào chức danh giấy tờ, tay nghề thực chất cho phép bạn chuyển sang nhận dự án độc lập hoặc làm cố vấn chuyên môn rất thuận lợi. Giữ đều thói quen tổng hợp lại các sản phẩm đã bàn giao giúp bạn dễ tăng giá trị công việc."
-
+      - "Tay nghề, lời tư vấn có ích hoặc một sản phẩm làm tốt là chỗ dựa nghề nghiệp của bạn. Thành quả cụ thể thường có sức thuyết phục hơn lời tự giới thiệu."
+      - "Bạn dễ gây dựng tên tuổi qua những việc tự mình làm được. Càng giữ chất lượng ổn định, bạn càng có cơ hội được khách hàng và người cùng nghề tin cậy."
   - id: "BT.TT.NG.KINH_DOANH"
     loai: "cau_bo_sung"
     chuong: 3
@@ -1144,13 +1110,12 @@ muc_loi:
     viec_nen_lam: "Bắt đầu ở quy mô thử nghiệm vừa sức, kiểm soát dòng tiền trước khi mở rộng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có thiên hướng hợp với mảng dịch vụ khách hàng, giao dịch thương mại, vận hành kinh doanh hoặc kết nối nguồn lực giữa các bên. Khi nắm vững thị trường ngách mình am hiểu, bạn dễ biến nhu cầu thực tế thành nguồn doanh thu ổn định."
-      - "Trong quá trình mở rộng việc kinh doanh riêng, bước tính toán chi phí cố định và thử nghiệm quy mô nhỏ rất quan trọng với bạn. Tránh đầu tư dàn trải vào những lĩnh vực mình chưa trực tiếp kiểm tra chất lượng đầu ra."
-
+      - "Bạn hợp việc giao tiếp với khách hàng, buôn bán hoặc thu xếp để các bên cùng làm được việc. Hiểu sâu một nhóm nhu cầu sẽ bền hơn chạy theo mọi cơ hội."
+      - "Sở trường của bạn là nhìn nhu cầu thực tế rồi tìm cách đáp ứng. Công việc dịch vụ hay kinh doanh thuận hơn khi bạn hiểu rõ người mình phục vụ."
   - id: "BT.TT.NG.TO_CHUC"
     loai: "cau_bo_sung"
     chuong: 3
@@ -1167,13 +1132,12 @@ muc_loi:
     viec_nen_lam: "Chọn tổ chức minh bạch tiêu chuẩn thăng tiến và chủ động nắm giữ một mảng phụ trách rõ ràng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn dễ gắn bó và thăng tiến từng bước trong cơ quan, doanh nghiệp có cơ cấu rõ ràng, chính sách đãi ngộ minh bạch và lộ trình quản lý cụ thể. Nhờ giữ tác phong chuẩn mực và biết lo liệu cho tập thể, bạn hay được cấp trên giao trọng trách."
-      - "Vai trò điều phối vận hành, quản lý quy trình hay phụ trách mảng chuyên môn trong tổ chức lớn khá hợp với nhịp làm việc của bạn. Giữ thêm kỹ năng giao tiếp mềm với đồng nghiệp giúp bạn tránh áp lực từ sự ghen tị nơi công sở."
-
+      - "Bạn dễ phát triển ở nơi có trách nhiệm rõ ràng, đối đãi công bằng và biết ghi nhận công sức. Sự nghiêm túc thường khiến bạn được giao việc lớn dần."
+      - "Môi trường ổn định và có phép tắc sẽ hợp với cách làm của bạn. Bạn không chỉ lo phần mình mà còn biết thu xếp để công việc chung được yên ổn."
   - id: "BT.TT.NG.GIANG_DAY"
     loai: "cau_bo_sung"
     chuong: 3
@@ -1190,13 +1154,12 @@ muc_loi:
     viec_nen_lam: "Đóng gói kiến thức thành tài liệu hoặc chương trình đào tạo dễ tiếp cận."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có duyên truyền đạt kiến thức, viết tài liệu hướng dẫn hoặc đảm nhận vai trò đào tạo, cố vấn chuyên môn cho người khác. Cách giải thích mạch lạc từ kinh nghiệm thật giúp người nghe nhanh nắm được điểm cốt lõi."
-      - "Những công việc kết hợp giữa nghiên cứu tài liệu và chia sẻ cho cộng đồng hay học viên mang lại cho bạn cảm giác có ý nghĩa lâu dài. Nếu biết hệ thống hóa bài giảng rõ ràng, mảng này có thể trở thành nguồn thu ổn định."
-
+      - "Bạn có duyên giải thích, hướng dẫn và chia sẻ kinh nghiệm. Điều đã tự trải qua thường trở thành những lời dễ hiểu, thiết thực với người đang học."
+      - "Việc dạy học, viết hướng dẫn hoặc tư vấn khá hợp sở trường của bạn. Không phải ai cũng hiểu ngay từ lần đầu. Lắng nghe chỗ người khác còn vướng sẽ khiến cách truyền đạt sáng rõ hơn."
   - id: "BT.TT.NG.KY_LUAT"
     loai: "cau_bo_sung"
     chuong: 3
@@ -1210,16 +1173,15 @@ muc_loi:
     nguon_can_cu:
       - "Manh Phái nghề nghiệp - Kỷ luật và kiểm soát quy chuẩn (NG-09, VT-02)"
     ly: "Có thế Quan Sát đi cùng Thực Thương hoặc Tỷ Kiếp, hợp công việc thanh tra, kiểm duyệt, pháp quy hoặc tự chủ."
-    viec_nen_lam: "Ưu tiên nơi có tiêu chuẩn nghiệm thu công bằng và tách rạch ròi vai trò kiểm soát."
+    viec_nen_lam: "Ưu tiên nơi có cách đánh giá kết quả công bằng và tách rạch ròi vai trò kiểm soát."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn làm việc sắc nét nhất ở những vị trí đòi hỏi tính kỷ luật cao, kiểm tra chất lượng, pháp quy hoặc gỡ rối sự cố khẩn cấp. Ngược lại, nơi giao việc chung chung và ai làm sai cũng xuê xoa sẽ làm bạn mất hứng rất nhanh."
-      - "Môi trường lý tưởng cho bạn cần một người duyệt việc công tâm hoặc một bộ tiêu chí đo kết quả minh bạch ngay từ đầu. Khi đứng ở vị trí bảo vệ chuẩn mực chung, bản lĩnh quyết đoán của bạn tạo ra giá trị rất lớn."
-
+      - "Bạn làm tốt những việc cần kiểm tra kỹ, giữ phép tắc hoặc xử lý sự cố. Nơi xuê xoa với sai sót và giao việc mơ hồ dễ khiến bạn mất hứng."
+      - "Công việc có yêu cầu rõ và trách nhiệm cụ thể thường hợp với bạn. Sự cẩn trọng có ích nhất khi được dùng để tìm cách sửa, thay vì chỉ bắt lỗi người khác."
   - id: "BT.TT.NG.TU_DO"
     loai: "cau_bo_sung"
     chuong: 3
@@ -1236,14 +1198,12 @@ muc_loi:
     viec_nen_lam: "Xây quỹ dự phòng chi phí cố định vì thu nhập dễ lên xuống theo từng đợt dự án."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn hợp với công việc tính theo sản phẩm từng đợt, nhận dự án tự do hoặc nghề dựa vào tay nghề thực hành trực tiếp thay vì ngồi bàn giấy gò bó. Làm tới đâu thấy ngay kết quả tới đó là điều giữ lửa tốt nhất cho bạn."
-      - "Do nguồn thu của hướng làm việc linh hoạt thường đến theo từng đợt nên bạn cần quản lý dòng tiền kỹ hơn người làm lương cố định. Tách một phần thu nhập ở đợt việc nhiều để bù cho những tháng yên ắng giúp bạn hoàn toàn chủ động."
-
-  # ==================== TÀI CHÍNH, THU NHẬP & TÍCH LŨY (Chương 4) ====================
+      - "Bạn hợp việc được tự thu xếp cách làm và nhìn thấy kết quả sau từng đợt. Tay nghề thực tế thường đem lại hứng thú hơn những ràng buộc hình thức."
+      - "Một nghề tự do hoặc công việc nhận làm theo từng phần có thể hợp với bạn. Sự chủ động vẫn cần đi cùng thói quen giữ hẹn để người khác yên tâm hợp tác."
   - id: "BT.TT.TI.THUC_SINH_TAI"
     loai: "cau_bo_sung"
     chuong: 4
@@ -1251,7 +1211,7 @@ muc_loi:
     chu_de: "tien_bac"
     cuc: "tot"
     muc: 3
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "TI-04"
     nguon_can_cu:
@@ -1260,13 +1220,12 @@ muc_loi:
     viec_nen_lam: "Đóng gói dịch vụ hoặc sản phẩm theo giá trị kết quả thay vì chỉ tính công theo giờ."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Nguồn thu chính của bạn đến một cách bền vững nhất từ chính tay nghề chuyên môn, sản phẩm hoàn chỉnh hoặc giải pháp thực tế bán được ra thị trường. Càng rèn sâu giá trị chất xám của mình, khả năng kiếm tiền của bạn càng tăng mà không cần bán sức quá nhiều giờ."
-      - "Bạn dễ kiếm được nguồn thu rõ ràng, bền vững nhờ nâng cấp sản phẩm hoặc làm dịch vụ trọn gói cho khách hàng. Khi giữ vững chất lượng tay nghề, uy tín sẵn có sẽ tự nhiên kéo theo nhiều cơ hội thu nhập mới."
-
+      - "Nguồn thu bền thường đến từ tay nghề, sản phẩm hoặc giải pháp bạn tự làm được. Rèn sâu chuyên môn là cách tăng giá trị công sức thay vì chỉ làm thêm giờ."
+      - "Khi người khác sẵn lòng trả tiền cho điều bạn làm tốt, thu nhập có cơ sở để tăng dần. Cần giữ chất lượng ấy ngay cả lúc công việc nhiều hơn."
   - id: "BT.TT.TI.TAI_QUAN"
     loai: "cau_bo_sung"
     chuong: 4
@@ -1283,13 +1242,12 @@ muc_loi:
     viec_nen_lam: "Ưu tiên kênh tích lũy hợp pháp, minh bạch và nâng cao thu nhập gắn liền với vị thế nghề."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Thu nhập của bạn thường đi lên song hành cùng uy tín nghề nghiệp, chức danh hoặc quy mô tổ chức bạn đang gắn bó. Tiền kiếm được qua con đường minh bạch, có kỷ luật kiểm soát giúp phần giữ lại ổn định theo năm tháng."
-      - "Bạn hợp cách quản lý tài chính quy củ, tách rõ tiền vận hành công việc với khoản tích sản dài hạn. Tránh nôn nóng chạy theo những khoản lời nhanh thiếu cơ sở pháp lý sẽ giúp tài sản của bạn giữ được rất chắc."
-
+      - "Thu nhập thường gắn với uy tín và trách nhiệm bạn đảm nhận. Làm việc minh bạch, giữ chữ tín và thu chi có chừng mực sẽ thuận cho việc dành dụm."
+      - "Khi được tin cậy giao thêm trách nhiệm, bạn thường có cơ hội cải thiện thu nhập. Phần tiền giữ được còn tùy cách chi tiêu, không chỉ nằm ở mức lương."
   - id: "BT.TT.TI.TY_KIEP_TRANH"
     loai: "cau_bo_sung"
     chuong: 4
@@ -1297,7 +1255,7 @@ muc_loi:
     chu_de: "tien_bac"
     cuc: "hai_mat"
     muc: 3
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "TI-13"
     nguon_can_cu:
@@ -1306,13 +1264,12 @@ muc_loi:
     viec_nen_lam: "Tách riêng tài khoản sinh hoạt với quỹ tiết kiệm dài hạn và ghi văn bản rõ mọi khoản hùn hạp."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Chênh lệch giữa số tiền bạn làm ra và số tiền thực sự giữ lại nằm ở khâu cả nể hoặc chia phần chung thiếu rạch ròi. Nếu tiền cứ để sẵn trong tài khoản thanh toán mở, bạn rất dễ rút ra chi tiêu cho người thân hay nhận lời góp vốn đột xuất."
-      - "Hễ nhận làm chung gói việc hay đầu tư với người quen mà chỉ hứa miệng tỷ lệ hưởng, tới ngày tất toán bạn rất dễ bị thiệt phần công sức. Cách giữ tiền tốt nhất là tự động trích thẳng khoản tích lũy dài hạn ngay ngày nhận thu nhập."
-
+      - "Tiền dễ hao ở những lần cả nể, giúp người hoặc góp chung mà chưa nói rõ phần mỗi bên. Bạn cần phân biệt khoản có thể cho với khoản phải dành cho mình."
+      - "Bạn có thể làm ra tiền nhưng khó giữ nếu nhận lời chi giúp quá nhanh. Dành riêng khoản cần thiết trước sẽ bớt phải tiếc nuối sau những lần hào phóng."
   - id: "BT.TT.TI.TAI_AN"
     loai: "cau_bo_sung"
     chuong: 4
@@ -1329,13 +1286,12 @@ muc_loi:
     viec_nen_lam: "Ưu tiên tích lũy âm thầm qua các kênh an toàn dài hạn thay vì phô trương quy mô vốn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Tài sản thật sự của bạn thường nằm ở những khoản tích lũy kín đáo hoặc giá trị bền vững theo năm tháng chứ ít khi phô bày ồn ào bên ngoài. Càng giữ kín kế hoạch tài chính và tránh khoe khoang thu nhập, bạn càng giữ được tiền chắc tay."
-      - "Những năm đầu đi làm mức tích góp có thể tăng chậm hơn kỳ vọng nhưng bù lại khá ít bị dòm ngó hay rủ rê chia phần. Kiên trì dồn từng khoản nhỏ vào tài sản đứng tên riêng giúp nền tài chính chặng trung niên rất vững."
-
+      - "Bạn thường chuộng khoản dành dụm kín đáo và giá trị bền hơn việc phô bày thu nhập. Kế hoạch tài chính có thể giữ riêng mà vẫn trao đổi rõ với người cùng gánh trách nhiệm."
+      - "Sự yên tâm của bạn thường đến từ những gì đã tích lũy chắc chắn. Ít chạy theo việc khoe của sẽ bớt những khoản chi chỉ để giữ thể diện."
   - id: "BT.TT.TI.TAI_PHA_AN_CHI"
     loai: "cau_bo_sung"
     chuong: 4
@@ -1352,13 +1308,12 @@ muc_loi:
     viec_nen_lam: "Từ chối những kèo kiếm nhanh làm gián đoạn việc chuẩn bị kỹ năng hoặc gây quá tải."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Nếu mải chạy theo quá nhiều đầu việc kiếm tiền gấp mà bỏ qua khâu kiểm tra chất lượng hay nghỉ ngơi, lợi nhuận thu về dễ phải bù lại cho chi phí sửa sai. Giữ vững uy tín tay nghề vẫn là cái gốc sinh tiền bền nhất của bạn."
-      - "Bạn có nhiều cơ hội mở rộng doanh thu nhưng cần kiểm soát chặt chi phí vận hành để tránh cảnh doanh số lớn mà lãi ròng mỏng. Thận trọng cân đối sức người và vốn lưu động trước khi ôm thêm việc mới luôn mang lại kết quả an toàn hơn."
-
+      - "Nếu nhận quá nhiều việc kiếm tiền trước mắt, bạn dễ bỏ sót chất lượng hoặc thời gian nghỉ. Khoản thu thêm có thể không bù được công sửa sai về sau."
+      - "Uy tín tay nghề vẫn là chỗ dựa quan trọng cho thu nhập của bạn. Trước khi nhận việc mới, cần xem mình còn đủ thời gian làm tốt những việc đã hứa hay không."
   - id: "BT.TT.TI.KHONG_TAI"
     loai: "cau_bo_sung"
     chuong: 4
@@ -1374,14 +1329,12 @@ muc_loi:
     viec_nen_lam: "Thiết lập bảng theo dõi chi tiêu định kỳ và tránh chạy theo các kênh đầu cơ biến động mạnh."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Thay vì trông vào các thương vụ đột biến hay may rủi đầu cơ, nguồn thu ổn định nhất của bạn đến từ lương cố định, uy tín chức vụ hoặc tay nghề chuyên môn đều đặn. Làm chắc chuyên môn trước thì thu nhập sẽ tự động cải thiện theo từng bậc."
-      - "Vì không đặt nặng tâm lý làm giàu chớp nhoáng nên bạn phù hợp hơn với kế hoạch tích lũy kỷ luật hằng tháng và chi tiêu tối giản. Hạn chế lướt sóng ngắn hạn vào lĩnh vực lạ sẽ bảo vệ thành quả lao động của bạn an toàn."
-
-  # ==================== NGUYÊN TẮC, GIẤY TỜ & TRÁCH NHIỆM (Chương 9: PL-01..PL-03) ====================
+      - "Nguồn thu đều từ công việc hoặc tay nghề thường hợp hơn việc trông chờ một lần may lớn. Bạn có thể đi từng bước mà không cần ép mình chạy theo đầu cơ."
+      - "Bạn nên gây dựng thu nhập từ điều mình hiểu và làm được. Sự ổn định không đến ngay. Dù vậy, cách này có cơ sở hơn việc đặt nhiều tiền vào cơ hội chưa rõ."
   - id: "BT.TT.NT.QUAN_AN_GIAY_TO"
     loai: "cau_bo_sung"
     chuong: 9
@@ -1389,7 +1342,7 @@ muc_loi:
     chu_de: "cong_viec"
     cuc: "tot"
     muc: 2
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "PL-03"
     nguon_can_cu:
@@ -1398,13 +1351,12 @@ muc_loi:
     viec_nen_lam: "Giữ quy trình kiểm tra văn bản kỹ lưỡng và lưu bản sao mọi hồ sơ quan trọng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có ưu thế rõ ở khả năng đọc hiểu quy định, lập quy trình làm việc bài bản và xử lý hồ sơ giấy tờ theo đúng trình tự. Nhờ tác phong cẩn trọng ngay từ khâu chuẩn bị văn bản, bạn ít khi tự đẩy mình vào các rắc rối thủ tục."
-      - "Trong tập thể, mọi người hay tin tưởng nhờ bạn rà lại điều khoản hợp đồng hoặc đứng ra chốt các đầu mục nghiệm thu cho gọn gàng. Tiếp tục giữ thói quen ghi nhận từng bước bằng văn bản sẽ bảo vệ uy tín của bạn rất chắc."
-
+      - "Bạn khá cẩn thận khi đọc quy định và chuẩn bị giấy tờ. Làm đúng trình tự từ đầu thường tránh được nhiều lần phải giải thích hoặc bổ sung về sau."
+      - "Với hồ sơ hay thủ tục, bạn có khả năng nắm yêu cầu và thu xếp từng bước rõ ràng. Đừng vì quen việc mà bỏ qua những điều khoản mới."
   - id: "BT.TT.NT.CANH_BAO_QUAN_SAT"
     loai: "cau_bo_sung"
     chuong: 9
@@ -1421,13 +1373,12 @@ muc_loi:
     viec_nen_lam: "Đọc kỹ các điều khoản phạt chậm tiến độ và giữ thái độ tôn trọng khi trao đổi với người quản lý."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn cần đặc biệt kỹ lưỡng trước những điều khoản phạt tiến độ, trách nhiệm liên đới hoặc cam kết pháp lý mang tính ràng buộc dài ngày. Khi thấy chữ nghĩa trong hợp đồng còn mơ hồ, hãy xin thêm một ngày hỏi kỹ trước khi ký."
-      - "Lúc làm việc với cấp trên hay cơ quan quản lý trong giai đoạn áp lực cao, giữ thái độ điềm tĩnh và đưa bằng chứng hồ sơ đầy đủ luôn có lợi hơn tranh cãi cảm tính. Tuyệt đối tránh ký tên bảo lãnh hộ giấy tờ cho người khác vì nể nang."
-
+      - "Những điều khoản về phạt, bồi thường hoặc cùng chịu trách nhiệm cần được đọc kỹ. Chỗ chưa hiểu rõ nên hỏi lại trước khi ký. Người quen giới thiệu cũng không thay được việc tự xem xét."
+      - "Đừng vội nhận một cam kết dài hạn khi chưa rõ phần trách nhiệm của mình. Dành thêm thời gian hỏi người am hiểu thường ít tốn kém hơn sửa một thỏa thuận đã ký."
   - id: "BT.TT.NT.THOA_THUAN_TIEN"
     loai: "cau_bo_sung"
     chuong: 9
@@ -1435,7 +1386,7 @@ muc_loi:
     chu_de: "tien_bac"
     cuc: "hai_mat"
     muc: 3
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "PL-02"
     nguon_can_cu:
@@ -1444,13 +1395,12 @@ muc_loi:
     viec_nen_lam: "Gửi tin nhắn hoặc biên bản xác nhận phạm vi việc, mức phí và tỷ lệ chia sau mỗi buổi trao đổi."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Với phần trách nhiệm cá nhân bạn làm việc rất nghiêm túc, nhưng nguyên tắc sống còn khi hợp tác là mọi thỏa thuận công việc và tiền bạc phải viết thành văn bản. Thói quen tin vào lời hứa miệng với người quen rất dễ dẫn tới cảnh mỗi bên nhớ một kiểu."
-      - "Trước khi bắt tay nhận chung gói việc hay góp vốn làm ăn, bạn nên đề xuất tách rõ phần đầu mục nghiệm thu và trách nhiệm chữ ký riêng của từng người. Sự rành mạch ngay từ ngày đầu giúp bạn giữ được cả quyền lợi lẫn tình bạn lâu dài."
-
+      - "Khi cùng làm hoặc góp tiền, bạn cần ghi rõ điều đôi bên đã thống nhất. Lòng tin vẫn đáng quý, nhưng trí nhớ mỗi người có thể khác nhau sau một thời gian."
+      - "Bạn thường nghiêm túc với phần mình đã nhận. Để tránh hiểu lầm, các khoản tiền và trách nhiệm chung nên được viết rõ ngay cả giữa những người thân quen."
   - id: "BT.TT.NT.THUC_THUONG_TRACH_NHIEM"
     loai: "cau_bo_sung"
     chuong: 9
@@ -1463,12 +1413,12 @@ muc_loi:
     nguon_can_cu:
       - "Nguyên tắc nghề nghiệp - Thực Thương và chữ tín cá nhân"
     ly: "Thực Thương nổi bật đề cao tinh thần trách nhiệm với chất lượng sản phẩm cuối cùng và tự do sáng tạo."
-    viec_nen_lam: "Chủ động thống nhất tiêu chí nghiệm thu sản phẩm trước khi bắt tay thực hiện."
+    viec_nen_lam: "Chủ động thống nhất yêu cầu chất lượng trước khi bắt tay thực hiện."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Thước đo danh dự lớn nhất của bạn nằm ở chất lượng sản phẩm thật sự trao tới tay khách hàng hoặc tập thể, hơn là chạy theo hình thức giấy tờ rườm rà. Khi đã nhận lời một đầu việc, bạn thường tự đặt tiêu chuẩn kiểm tra khá kỹ trước khi giao."
-      - "Tuy vậy, đừng vì quá tin vào sự hiểu ngầm giữa những người cùng nghề mà bỏ qua bản mô tả yêu cầu công việc. Chốt rõ số lần chỉnh sửa và thời hạn phản hồi giúp bạn giữ trọn tinh thần sáng tạo mà không bị kéo dài lê thê."
+      - "Bạn coi trọng chất lượng việc đã nhận hơn những lời giới thiệu đẹp đẽ. Trước khi giao cho người khác, bạn thường muốn tự kiểm tra tới nơi tới chốn."
+      - "Danh dự với bạn nằm ở chỗ làm đúng điều đã hứa. Kiểm tra kỹ kết quả là cần thiết, đồng thời nên nói sớm nếu có điều vượt ngoài khả năng."

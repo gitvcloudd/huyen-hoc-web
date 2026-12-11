@@ -1,0 +1,76 @@
+{
+  "goi": "R15.1",
+  "dat": 7,
+  "tong": 7,
+  "cong": [
+    {
+      "cong": 1,
+      "ten": "Thanh đo thực tế TypeScript",
+      "dat": true,
+      "so_do": "5/5 nấc; 50/50 ca đúng nhãn ngắn"
+    },
+    {
+      "cong": 2,
+      "ten": "Câu đọc và trục nghề",
+      "dat": true,
+      "so_do": "0 chuỗi cấm; trục đúng 50/50; 5 hướng môi trường"
+    },
+    {
+      "cong": 3,
+      "ten": "Phản Ngâm, Tam Hình và Thổ lệch",
+      "dat": true,
+      "so_do": "9/9 Phản Ngâm; đủ ca dương/âm Tam Hình; không gắn Thổ dày cho Thổ mỏng"
+    },
+    {
+      "cong": 4,
+      "ten": "Mùa sinh và hành điều hòa",
+      "dat": true,
+      "so_do": "16 ca mùa đông đúng; 8 ca biên .28/.34/.15 đúng"
+    },
+    {
+      "cong": 5,
+      "ten": "Chương 7 đồng bộ",
+      "dat": true,
+      "so_do": "13/13 mục; 0 rào đón lặp, 0 bù Thủy bằng nước"
+    },
+    {
+      "cong": 6,
+      "ten": "Tuổi giữa chặng và câu nối trẻ",
+      "dat": true,
+      "so_do": {
+        "tre": 65,
+        "truong_thanh": 210,
+        "cao": 225
+      }
+    },
+    {
+      "cong": 7,
+      "ten": "Chân dung, Thân chủ Nam phái và vùng bảo vệ",
+      "dat": true,
+      "so_do": "50/50; 12 tuổi đúng; 846 tệp nguyên vẹn; đúng hai ngoại lệ Tử Vi"
+    }
+  ],
+  "moi_truong_50_ca": {
+    "Nơi có phép tắc, phân rõ trách nhiệm và giữ đúng điều đã hẹn": 12,
+    "Nơi gần nhu cầu thực tế, nói rõ chuyện thu chi và cách chia lợi ích": 15,
+    "Nơi coi trọng tay nghề, lắng nghe ý tưởng và cho phép thử cách làm mới": 7,
+    "Nơi có điều kiện học sâu, người hướng dẫn và thời gian chuẩn bị thấu đáo": 8,
+    "Nơi cho phép tự chủ, trao đổi ngang hàng và ghi nhận đúng công sức": 8
+  },
+  "phan_ngam": [
+    "BT_GIA_01",
+    "BT_GIA_07",
+    "BT_GIA_13",
+    "BT_GIA_15",
+    "BT_GIA_16",
+    "BT_GIA_18",
+    "BT_GIA_27",
+    "BT_GIA_32",
+    "BT_GIA_49"
+  ],
+  "tuoi_giua_chang": {
+    "tre": 65,
+    "truong_thanh": 210,
+    "cao": 225
+  }
+}

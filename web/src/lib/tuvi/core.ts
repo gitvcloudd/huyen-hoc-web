@@ -35,20 +35,20 @@ export const CUNG: Record<string, string> = {
 
 export type ChinhTinh = { h: string; tinh: string; tot: string; xau: string };
 export const CHINH: Record<string, ChinhTinh> = {
-  "Tử Vi": { h: "Thổ", tinh: "đế tinh, chủ về uy và sự được nể", tot: "có tầm nhìn, đứng ra gánh vác, được người nể", xau: "hơi kiêu, thích được chiều, khó nghe góp ý" },
-  "Thiên Cơ": { h: "Mộc", tinh: "mưu tinh, chủ về trí óc và sự đổi thay", tot: "nhanh nhạy, khéo tính toán, giỏi việc cần kỹ thuật", xau: "hay lo xa, dễ đổi ý, tâm khó yên" },
-  "Thái Dương": { h: "Hỏa", tinh: "chủ về danh tiếng, sự rộng rãi và người nam trong nhà", tot: "thẳng thắn, hào phóng, dễ có tiếng", xau: "hao sức vì người khác, nóng, thích phô" },
-  "Vũ Khúc": { h: "Kim", tinh: "tài tinh, chủ về tiền bạc và sự quyết đoán", tot: "cương quyết, giỏi giữ tiền, làm thật", xau: "cứng nhắc, dễ cô độc, nặng chuyện tiền" },
-  "Thiên Đồng": { h: "Thủy", tinh: "phúc tinh, chủ về sự ôn hòa và biết hưởng", tot: "hiền, dễ hòa, biết sống vui", xau: "thiếu quyết, ngại khó, dễ ỷ lại" },
-  "Liêm Trinh": { h: "Hỏa", tinh: "chủ về nguyên tắc, kỷ luật và tình cảm mạnh", tot: "liêm chính, có kỷ luật, làm đến nơi", xau: "nóng, cố chấp, dễ vướng chuyện kiện tụng" },
-  "Thiên Phủ": { h: "Thổ", tinh: "kho tinh, chủ về sự giữ gìn và ổn định", tot: "vững vàng, biết giữ của, đáng tin", xau: "bảo thủ, chậm đổi, dễ an phận" },
-  "Thái Âm": { h: "Thủy", tinh: "chủ về tích lũy, nhà cửa và người nữ trong nhà", tot: "tinh tế, chu đáo, giỏi tích lũy", xau: "đa cảm, hay giữ trong lòng, dễ thất thường" },
-  "Tham Lang": { h: "Thủy", tinh: "chủ về ham muốn, đa tài và giao tiếp", tot: "đa năng, khéo giao thiệp, có sức hút", xau: "ham vui, dễ sa đà, thiếu bền" },
-  "Cự Môn": { h: "Thủy", tinh: "ám tinh, chủ về lời nói và sự hoài nghi", tot: "ăn nói sắc, phân tích kỹ, hợp nghề dùng lời", xau: "hay nghi, dễ dính thị phi miệng tiếng" },
-  "Thiên Tướng": { h: "Thủy", tinh: "ấn tinh, chủ về phò tá và sự công bằng", tot: "chính trực, biết giúp người, giữ thể diện", xau: "dễ bị người khác cuốn theo, ngại va chạm" },
-  "Thiên Lương": { h: "Mộc", tinh: "ấm tinh, chủ về che chở và nguyên tắc", tot: "nhân hậu, đứng đắn, hay giúp người", xau: "thích dạy người, dễ cô độc, gặp nạn rồi mới qua" },
-  "Thất Sát": { h: "Kim", tinh: "tướng tinh, chủ về xông pha và quyết liệt", tot: "dám làm, chịu khó, quyết nhanh", xau: "nóng vội, độc đoán, đời nhiều lên xuống" },
-  "Phá Quân": { h: "Thủy", tinh: "hao tinh, chủ về phá cũ lập mới", tot: "dám đổi, mở đường, không sợ khó", xau: "hao tán, bốc đồng, khó giữ lâu" },
+  "Tử Vi": { h: "Thổ", tinh: "đế tinh, thiên về uy và sự được nể", tot: "có tầm nhìn, đứng ra gánh vác, được người nể", xau: "hơi kiêu, thích được chiều, khó nghe góp ý" },
+  "Thiên Cơ": { h: "Mộc", tinh: "mưu tinh, thiên về trí óc và sự đổi thay", tot: "nhanh nhạy, khéo tính toán, giỏi việc cần kỹ thuật", xau: "hay lo xa, dễ đổi ý, tâm khó yên" },
+  "Thái Dương": { h: "Hỏa", tinh: "thiên về danh tiếng, sự rộng rãi và người nam trong nhà", tot: "thẳng thắn, hào phóng, dễ có tiếng", xau: "hao sức vì người khác, nóng, thích phô" },
+  "Vũ Khúc": { h: "Kim", tinh: "tài tinh, thiên về tiền bạc và sự quyết đoán", tot: "cương quyết, giỏi giữ tiền, làm thật", xau: "cứng nhắc, dễ cô độc, nặng chuyện tiền" },
+  "Thiên Đồng": { h: "Thủy", tinh: "phúc tinh, thiên về sự ôn hòa và biết hưởng", tot: "hiền, dễ hòa, biết sống vui", xau: "thiếu quyết, ngại khó, dễ ỷ lại" },
+  "Liêm Trinh": { h: "Hỏa", tinh: "thiên về nguyên tắc, kỷ luật và tình cảm mạnh", tot: "liêm chính, có kỷ luật, làm đến nơi", xau: "nóng, cố chấp, dễ vướng chuyện kiện tụng" },
+  "Thiên Phủ": { h: "Thổ", tinh: "kho tinh, thiên về sự giữ gìn và ổn định", tot: "vững vàng, biết giữ của, đáng tin", xau: "bảo thủ, chậm đổi, dễ an phận" },
+  "Thái Âm": { h: "Thủy", tinh: "thiên về tích lũy, nhà cửa và người nữ trong nhà", tot: "tinh tế, chu đáo, giỏi tích lũy", xau: "đa cảm, hay giữ trong lòng, dễ thất thường" },
+  "Tham Lang": { h: "Thủy", tinh: "thiên về ham muốn, đa tài và giao tiếp", tot: "đa năng, khéo giao thiệp, có sức hút", xau: "ham vui, dễ sa đà, thiếu bền" },
+  "Cự Môn": { h: "Thủy", tinh: "ám tinh, thiên về lời nói và sự hoài nghi", tot: "ăn nói sắc, phân tích kỹ, hợp nghề dùng lời", xau: "hay nghi, dễ dính thị phi miệng tiếng" },
+  "Thiên Tướng": { h: "Thủy", tinh: "ấn tinh, thiên về phò tá và sự công bằng", tot: "chính trực, biết giúp người, giữ thể diện", xau: "dễ bị người khác cuốn theo, ngại va chạm" },
+  "Thiên Lương": { h: "Mộc", tinh: "ấm tinh, thiên về che chở và nguyên tắc", tot: "nhân hậu, đứng đắn, hay giúp người", xau: "thích dạy người, dễ cô độc, gặp nạn rồi mới qua" },
+  "Thất Sát": { h: "Kim", tinh: "tướng tinh, thiên về xông pha và quyết liệt", tot: "dám làm, chịu khó, quyết nhanh", xau: "nóng vội, độc đoán, đời nhiều lên xuống" },
+  "Phá Quân": { h: "Thủy", tinh: "hao tinh, thiên về phá cũ lập mới", tot: "dám đổi, mở đường, không sợ khó", xau: "hao tán, bốc đồng, khó giữ lâu" },
 };
 export type PhuTinh = { h: string; y?: string; cat?: 1; sat?: 1 };
 export const PHU: Record<string, PhuTinh> = {
@@ -142,7 +142,7 @@ export function lap(inp: DauVao): LaSo {
   const hb = c.hour.index, hs = ((dsF % 5) * 2 + hb) % 10;
   m.tuTru = [c.yearPillar, `${CAN[ms]} ${CHI[mb]}`, `${CAN[dsF]} ${CHI[dbF]}`, `${CAN[hs]} ${CHI[hb]}`];
   const MENH_CHU = ["Tham Lang", "Cự Môn", "Lộc Tồn", "Văn Khúc", "Liêm Trinh", "Vũ Khúc", "Phá Quân", "Vũ Khúc", "Liêm Trinh", "Văn Khúc", "Lộc Tồn", "Cự Môn"];
-  const THAN_CHU = ["Hỏa Tinh", "Thiên Tướng", "Thiên Lương", "Thiên Đồng", "Văn Xương", "Thiên Cơ", "Hỏa Tinh", "Thiên Tướng", "Thiên Lương", "Thiên Đồng", "Văn Xương", "Thiên Cơ"];
+  const THAN_CHU = ["Linh Tinh", "Thiên Tướng", "Thiên Lương", "Thiên Đồng", "Văn Xương", "Thiên Cơ", "Hỏa Tinh", "Thiên Tướng", "Thiên Lương", "Thiên Đồng", "Văn Xương", "Thiên Cơ"];
   m.menhChu = MENH_CHU[m.life];
   m.thanChu = THAN_CHU[CHI.indexOf(c.yearPillar.split(" ")[1])];
   const hm = hanhIn(m.napAm), hc = hanhIn(m.cuc);

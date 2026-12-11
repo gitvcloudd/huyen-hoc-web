@@ -199,8 +199,14 @@ console.log("\n== Điện thoại 390");
   ok(/Chữ Canh ở trụ Ngày/.test(s.chon), "chạm chữ cập nhật thẻ chữ và cuộn tới luận", s.chon);
   await p.locator('[data-che="cancu"]').click(); await p.locator('[data-chuong="c4"]').click(); await cho(p, 800);
   const chipC4 = p.locator("#bt-sec-c4 .bt-le .bt-chip-c", { hasText: "Giáp xung Canh" }).first();
-  await chipC4.scrollIntoViewIfNeeded(); await cho(p, 150);
-  await chipC4.tap(); await cho(p, 400); s = await tt(p);
+  await chipC4.evaluate((el) => el.scrollIntoView({ block: "center", behavior: "instant" }));
+  await chipC4.tap();
+  // Đợi cuộn về bàn: trình duyệt có thể rê qua các căn cứ khác trong lúc cuộn.
+  await p.waitForFunction(() => {
+    const y = document.getElementById("ban")?.getBoundingClientRect().top;
+    return y !== undefined && y >= -1 && y < 160;
+  }, null, { timeout: 6000 });
+  s = await tt(p);
   ok(s.sang.includes("nam-can"), "chạm chip căn cứ sáng chữ trên bàn", s.sang);
   await p.locator('.bt-tv-nien [data-nam="2027"]').click(); await cho(p, 500); s = await tt(p);
   ok(s.tab === "van", "chạm lưu niên mở chương Vận trình");

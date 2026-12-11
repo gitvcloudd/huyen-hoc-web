@@ -28,6 +28,7 @@ export default function ThuocVan({ p, pl, chon, onDV, onNam, onThang }: Props) {
   const t5a = t5 ? Math.max(t5[0], dsNam[0]) : 0, t5b = t5 ? Math.min(t5[1], dsNam[dsNam.length - 1]) : 0;
   return (
     <section className="bt-thuoc" aria-label={C.thuocVan}>
+      <h3>{C.thuocVan}</h3>
       <div className="bt-tv bt-tv-dai">
         <p className="bt-tv-h"><b>{C.daiVan}</b>{C.daiVanGhi(p.khoi_van.ngay_khoi_van, p.khoi_van.chieu)}</p>
         <div className="bt-tv-r" role="group" aria-label={C.daiVan}>

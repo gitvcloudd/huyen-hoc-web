@@ -151,17 +151,23 @@ web/
 
 **Gói dữ liệu & bộ ghép Bát Tự nền (`WP8`):** nguồn ở `luan/goi/bat_tu/v1/` (`mo_ta.json`, `y_luan.json`, `loi.json`, `can_cu.json`), `chep_goi_luan.mjs` kiểm SHA-256 và chép sang `web/public/goi-luan/bat_tu/v1/`; bộ ghép TypeScript tại `web/src/lib/luan/bat-tu/*`.
 
+**R15, cập nhật R15.1:** Các bảng diễn đạt độ mạnh, Thập thần và quan hệ nằm ở `luan/bat_tu/ghep/ngon_ngu.py`, xuất qua `hang_so` của `loi.json`; TypeScript đọc cùng dữ liệu. `nc["thân"]` phải giữ nhãn ngắn từ `NHAN_THAN_NGAN` vì `nacThan()` còn đọc trường này để vẽ thanh đo; câu diễn giải dài chỉ nằm trong Tổng quan. Mười hai thẻ chân dung dùng `net_rieng`/`khong_phai`, không lấy `ly` làm lời đọc. Đại vận chọn theo **tuổi giữa chặng**: `.TRE` trước 18, thường 18–59, `.CAO` từ 60. Câu quan hệ Đại vận tách Lưu niên và có bộ riêng cho trẻ. `luan/bat_tu/kiem/r15/kiem_r15_1.py` kiểm bảy nhóm lỗi, gọi đúng `nacThan()` TypeScript cho 5 nấc/50 ca và thử cả các trường hợp biên. `scripts/kiem/chay_cong_r15.mjs` mặc định lưu vào `docs/thiet_ke/anh_mau_lam_ngoc/r15_1/` (đổi qua `KIEM_OUT`); `chup_r15_1.mjs` chụp 28 ảnh mới. Tử Vi chỉ thay bảng Thân chủ theo Nam phái và nhãn `(tuổi ...)`; kho luận Tử Vi giữ nguyên.
+
 ## Phần 5. Kiểm tra
 
 ### Kiểm nhánh Lam Ngọc
 
+**R13, 10/12/2026:** dùng `node scripts/kiem/chay_12_cong_r13.mjs` cho cổng 1–11 sau khi dựng/chạy production tại 3100. Xuất `xuat_standalone_alt.mjs`, chạy `kiem_standalone_alt.mjs` và `kiem_r13.mjs` trên Chromium/WebKit; thư mục ảnh mặc định `r13/`, WebKit truyền `r13/webkit/`. `chup_alt.mjs` gọi `chup_dai.mjs` để chụp/ghép viewport ở độ phân giải CSS, tránh trần texture 16.384 px; cần Python có Pillow (`PYTHON` trỏ tới Python cục bộ). `kiem_anh_dai.py` kiểm hai ảnh Bát Tự 390/1440 và lưu số đo dải trắng/chân trang. HTML giữ đủ ba mặt `tbDefaultFaces`, không còn nút dừng riêng. [Biên bản R13](../thiet_ke/KE_HOACH_REDESIGN_LAM_NGOC.md).
+
+**R12, 08/12/2026:** sau khi dựng production và chạy tại cổng 3100, dùng `node scripts/kiem/kiem_r12.mjs` để đo hình học, màu sao, tâm nút dừng, bốn vòng xoay, giảm chuyển động, in và cơ chế cuộn dự phòng trên web/HTML. Script mặc định lưu 18 ảnh Mục 7.3 vào `docs/thiet_ke/anh_mau_lam_ngoc/r12/`; với `TRINH_DUYET=webkit`, truyền thư mục `r12/webkit/`. Xuất HTML trước khi kiểm phần ngoại tuyến. `chay_12_cong_r12.mjs` lưu nhật ký cổng 1–11; production build và nhóm cổng 12 chạy riêng theo [biên bản R12](../thiet_ke/KE_HOACH_REDESIGN_LAM_NGOC.md). Nếu Python không ở PATH, đặt `PYTHON` và `BAT_TU_PYTHON` trỏ tới Python cục bộ; có thể đặt `PLAYWRIGHT_BROWSERS_PATH` tới thư mục trình duyệt đã cài. Cơ chế cuộn chung nằm trong `HieuUngCuon.tsx`, gắn một lần tại layout, nhận cả nội dung tải sau.
+
 Chạy `npx.cmd playwright install chromium webkit` một lần rồi dựng web cục bộ. Các lệnh kiểm dùng `BASE` nếu chạy ngoài cổng 3100. Đặt `TRINH_DUYET=webkit` để chạy hai bộ tương tác bằng WebKit. Xóa biến này trước khi kiểm PDF bằng Chromium.
 
-Bộ kiểm tương phản gồm 89 cặp tĩnh cho mỗi chế độ và các ca đo trên DOM thật. `node scripts/kiem/chup_alt.mjs <thư-mục-ảnh>` chụp ở bảy khổ. Có thể truyền danh sách khổ cách nhau bằng dấu phẩy ở đối số tiếp theo để chụp từng nhóm.
+Bộ kiểm tương phản gồm 89 cặp tĩnh cho mỗi chế độ và các ca đo trên DOM thật. `node scripts/kiem/chup_alt.mjs <thư-mục-ảnh>` chụp nhiều khổ. Có thể truyền danh sách khổ cách nhau bằng dấu phẩy ở đối số tiếp theo để chụp từng nhóm. `node scripts/kiem/kiem_r11.mjs [thư-mục-ảnh]` đo màn đầu, kiểm dừng xoay, đo màu trên ảnh kết xuất và so mục lục Đọc liền ở bảy mốc trên bản chạy và bản ngoại tuyến.
 
-Sử dụng `node scripts/xuat_standalone_alt.mjs` khi bản dựng đang chạy. Dùng `node scripts/kiem/kiem_standalone_alt.mjs [thư-mục-ảnh]` để kiểm khi ngắt mạng qua `file:///`. Bản HTML giữ các hồ sơ giả và trạng thái xem thử đã nhúng. [Kế hoạch và kết quả R8](../thiet_ke/KE_HOACH_REDESIGN_LAM_NGOC.md).
+Sử dụng `node scripts/xuat_standalone_alt.mjs` khi bản dựng đang chạy. Trình xuất giữ thứ tự các stylesheet lấy từ DOM Next.js rồi nhúng phông và tranh vào HTML. Dùng `node scripts/kiem/kiem_standalone_alt.mjs [thư-mục-ảnh]` để thử ngắt mạng qua `file:///`. Bản HTML có hai hồ sơ giả, xem từng chương, đọc liền và Thiên Bàn tương tác. [Kế hoạch và biên bản Lam Ngọc](../thiet_ke/KE_HOACH_REDESIGN_LAM_NGOC.md).
 
-Cần bản dựng chạy ở cổng 3100 (`npm run build`, rồi `npx next start -p 3100`). Hai bộ kiểm tương tác hỗ trợ WebKit. Bộ kiểm in PDF và kiểm tệp ngoại tuyến trên Windows dùng Chromium. Chạy lần lượt, không chạy song song với bộ ảnh: máy bận làm các phép so điểm ảnh và chờ dễ sai.
+Cần bản dựng chạy ở cổng 3100 (`npm run build`, rồi `npx next start -p 3100`). Hai bộ kiểm tương tác hỗ trợ WebKit. Khi mở `file:///` bằng WebKit trên Windows, bộ kiểm chặn HTTP(S) qua Playwright để trình duyệt vẫn đọc được tệp. Bộ kiểm in PDF dùng Chromium. Chạy bộ ảnh đa thiết bị sau khi các phép kiểm tương tác đã xong để tránh tranh tài nguyên.
 
 Lần chạy cuối: 28/11/2026, máy làm việc (Windows 11), bản dựng của nhánh `viec2b`. Cột "Việc 2" là số lần chạy cuối Việc 2 để so.
 
@@ -292,3 +298,14 @@ Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài
 ## Phần 11. Còn mở
 
 Xem "Cần người dùng quyết" ở cuối `docs/thiet_ke/VIEC2B_BAO_CAO.md` và `docs/thiet_ke/VIEC2_BAO_CAO.md`, cùng "Cần dự án Bát Tự làm" ở cả hai.
+
+### Cập nhật R14 · 10/12/2026
+
+- CSS đang chạy: alt-theme, alt-base, alt, alt-trang-chu, alt-tu-vi, bat-tu, in và ngu-hanh; site.css cùng bốn tệp pa4 đã bỏ khỏi mã web. Nguồn PA4 lưu trữ vẫn giữ nguyên.
+- Hook danh sách: src/lib/use-ho-so.ts; bỏ DaLap.tsx. Reveal dùng HieuUngCuon tại layout; mục lục dùng use-scroll-spy.ts. In hai môn dùng inAnToan trong lib/in.ts.
+- Bộ kiểm bổ sung: kiem_r14.mjs (10 tiêu chí + 28 ảnh), kiem_r14_bo_sung.mjs (phút lẻ, in, Hỏi AI, SVG), chay_12_cong_r14.mjs (17 phép kiểm); ảnh và nhật ký tại docs/thiet_ke/anh_mau_lam_ngoc/r14/.
+- Nhãn giao diện hiện hành: Xem ngay / Luận sâu, Hỷ, Đại vận & lưu niên. Bản R14 chờ Antigravity duyệt mỹ thuật; [biên bản](../thiet_ke/KE_HOACH_REDESIGN_LAM_NGOC.md).
+
+### Cập nhật R14.1 · 11/12/2026
+
+Token mặt đọc dùng Phương án A · Bạch Sứ & Ngân Thạch, giữ Màu chữ Cách 1 và cô lập Thiên Bàn R13A. kiem_r14.mjs có 14 tiêu chí, mặc định xuất vào r14_1/; kiem_r14_bo_sung.mjs nhận đường dẫn đầu ra. Điều phối 12 cổng bằng chay_12_cong_r14_1.mjs. R14 cũ giữ nguyên để đối chiếu. [Bộ ảnh và biên bản](../thiet_ke/anh_mau_lam_ngoc/r14_1/README.md).

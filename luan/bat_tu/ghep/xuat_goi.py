@@ -17,6 +17,7 @@ sys.path.insert(0, str(REPO_ROOT / "luan" / "bat_tu" / "ghep"))
 import bo_luan  # noqa: E402
 import khop  # noqa: E402
 import viet  # noqa: E402
+import ngon_ngu  # noqa: E402
 
 CHUYEN_DOI_PATH = REPO_ROOT / "luan" / "bat_tu" / "dac_trung" / "chuyen_doi.py"
 CO_SO_THE_PATH = REPO_ROOT / "engine" / "bat_tu" / "knowledge" / "co_so_the.json"
@@ -75,6 +76,8 @@ def main() -> int:
             rec["ly"] = str(m["ly"])
         if m.get("viec_nen_lam"):
             rec["viec_nen_lam"] = str(m["viec_nen_lam"])
+        for key in ("net_rieng", "khong_phai"):
+            if m.get(key): rec[key] = str(m[key])
         muc_y[mid] = rec
 
     # 2. loi.json
@@ -92,6 +95,9 @@ def main() -> int:
         "CONG_NOI_DOI_LAP": viet.CONG_NOI_DOI_LAP,
         "NHAC_QUAN_HE_NAM": viet.NHAC_QUAN_HE_NAM,
     }
+
+    for key in ("GIONG_DO_MANH", "GIONG_THAP_THAN", "GIONG_CACH", "GIONG_QUAN_HE", "SAN_PHAM_THAP_THAN", "KHONG_PHAI_DU_PHONG", "NHAC_QUAN_HE_DAI_VAN", "NHAN_THAN_NGAN", "NET_HANH_DU_PHONG", "CACH_LAM_THAP_THAN", "MOI_TRUONG_THEO_NHOM", "NHAC_QUAN_HE_DAI_VAN_TRE"):
+        hang_so[key] = getattr(ngon_ngu, key)
 
     # 3. can_cu.json (loại trừ tuyệt đối 5 thẻ TY-01..04, TY-09)
     co_so_raw = json.loads(CO_SO_THE_PATH.read_text(encoding="utf-8"))
@@ -142,7 +148,7 @@ def main() -> int:
         "mon": "bat_tu",
         "phien_ban": "v1",
         "hop_dong": "1.0",
-        "ngay_xuat": "2026-12-06",
+        "ngay_xuat": "2026-12-11",
         "so_y_luan": len(muc_y),
         "so_doan_loi": so_doan_loi,
         "so_cau_bo_sung": so_cau_bo_sung,

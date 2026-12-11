@@ -381,6 +381,21 @@ def lint_text(
     return {"chan": chan, "canh_bao": canh_bao, "so_cau": len(sents), "so_chu": len(all_words)}
 
 
+def canh_bao_khuon(items: list[dict], label: str) -> list[dict[str, str]]:
+    """Cảnh báo văn phong cấp kho; không nâng thành lỗi chặn từng câu."""
+    if len(items) < 10:
+        return []
+    texts = [str(t) for item in items for t in (item.get("loi") or [])]
+    if not texts:
+        return []
+    ban = sum(bool(re.match(r"^Bạn\b", t.strip())) for t in texts) / len(texts)
+    giup = sum(bool(re.search(r"\bgiúp\b", split_sentences(t)[-1], re.I)) for t in texts if split_sentences(t)) / len(texts)
+    return [{"loai": "lap_khuon_cap_tep", "vi_tri": label, "chi_tiet": msg}
+            for ok, msg in [(ban > .70, f"Mở đầu 'Bạn' {ban:.1%} (> 70%)"),
+                            (giup > .55, f"Câu kết chứa 'giúp' {giup:.1%} (> 55%)")]
+            if ok]
+
+
 def lint_yaml_file(path: Path, cho_phep_sao_cung: bool = False) -> dict[str, Any]:
     muc_thay, nhay_cam = load_tu_dien()
     t_chan = [m for m in muc_thay if m.get("muc", "chan") == "chan"]
@@ -393,6 +408,7 @@ def lint_yaml_file(path: Path, cho_phep_sao_cung: bool = False) -> dict[str, Any
 
     if "muc_loi" in data and isinstance(data["muc_loi"], list):
         items = data["muc_loi"]
+        all_cb.extend(canh_bao_khuon(items, path.name))
         for item in items:
             iid = str(item.get("id", "?"))
             soat = item.get("soat") or {}

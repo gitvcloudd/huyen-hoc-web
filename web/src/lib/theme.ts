@@ -24,7 +24,7 @@ export const THEME_SCRIPT = `(() => {
   theMau.content = mau[theme];
 })();`;
 export const KHOA_KHAI_MON = "hh-khai-mon";
-export const KHAI_MON_SCRIPT = `(function(){var d=document.documentElement;if(location.pathname==="/vao")return;if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;try{if(sessionStorage.getItem("${KHOA_KHAI_MON}")==="1")return;sessionStorage.setItem("${KHOA_KHAI_MON}","1");}catch(e){return;}d.dataset.khaiMon="dong";requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(function(){d.dataset.khaiMon="mo";},70);});});setTimeout(function(){delete d.dataset.khaiMon;},1920);})();`;
+export const KHAI_MON_SCRIPT = `(function(){var d=document.documentElement;if(location.pathname!=="/")return;if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;try{if(sessionStorage.getItem("${KHOA_KHAI_MON}")==="1")return;sessionStorage.setItem("${KHOA_KHAI_MON}","1");}catch(e){return;}d.dataset.khaiMon="dong";requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(function(){d.dataset.khaiMon="mo";},70);});});setTimeout(function(){delete d.dataset.khaiMon;},1920);})();`;
 
 export function layTheme(): Theme {
   const t = document.documentElement.dataset.theme as Theme;

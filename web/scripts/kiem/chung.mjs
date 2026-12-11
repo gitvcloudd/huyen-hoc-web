@@ -20,7 +20,7 @@ export const THEMES = ["sang", "toi"];
 /** Mở một trang mới ở khổ w, theme t; điện thoại dpr 3. */
 export async function moTrang(b, w, t, extra = {}) {
   const mob = w <= 760;
-  const ctx = await b.newContext({ viewport: { width: VP[w][0], height: VP[w][1] }, deviceScaleFactor: mob ? 3 : 1, isMobile: mob, hasTouch: mob, ...extra });
+  const ctx = await b.newContext({ reducedMotion: "reduce", viewport: { width: VP[w][0], height: VP[w][1] }, deviceScaleFactor: mob ? 3 : 1, isMobile: mob, hasTouch: mob, ...extra });
   await ctx.addInitScript((t) => { try { localStorage.setItem("hh-theme", t); } catch { /* trình duyệt chặn lưu */ } }, t);
   const p = await ctx.newPage();
   p._loi = []; p.on("pageerror", (e) => p._loi.push(e.message)); p.on("console", (m) => { if (m.type() === "error") p._loi.push("console: " + m.text()); });

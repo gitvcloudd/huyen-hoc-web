@@ -160,7 +160,7 @@ export default function PopoverSao({
   }, [info, onDong]);
 
   if (!info || typeof document === "undefined") return null;
-  const dt = moTaSao(info.ten);
+  const dt = moTaSao(info.ten) || (info.hoa ? { chinh: undefined, phu: undefined, goc: info.ten, laLuu: false, nhom: "Tứ Hóa", hanhTen: hanh(info.ten) || "Thổ", hanhSlug: HANH_SLUG[hanh(info.ten)] || "tho", tuHoa: { y: HOA_Y[info.hoa], hoa: info.hoa } } : null);
   if (!dt) return null;
 
   const brDayDu = info.br ? DO_SANG_DAY_DU[info.br] || `${info.br} (${BR[info.br] || info.br})` : "";

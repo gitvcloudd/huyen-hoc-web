@@ -1,5 +1,6 @@
 "use client";
 /* Trang Xem tuổi nhanh (Hướng 2 — Thanh chọn tuổi & 4 thẻ kết quả hiển thị trọn ngay trên màn hình 1). */
+import { MA_HANH } from "@/lib/bat-tu/phieu";
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import { TieuDeCongCu } from "@/components/khung/DauTrang";
@@ -11,7 +12,7 @@ import { xemTuoiNhanh } from "@/lib/lich/xem-tuoi";
 
 export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
   const { ngay: homNay } = useHomNay();
-  const [namSinh, setNamSinh] = useState(namDau && namDau >= 1930 && namDau <= 2025 ? namDau : 1990);
+  const [namSinh, setNamSinh] = useState(namDau && namDau >= 1920 && namDau <= Math.max(2026, homNay.duong.year) ? namDau : 1990);
   const [gt, setGt] = useState<"nam" | "nu">("nam");
   const [namXemChon, setNamXemChon] = useState<number | null>(null);
 
@@ -19,9 +20,9 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
 
   const dsNamSinh = useMemo(() => {
     const out: number[] = [];
-    for (let y = 2025; y >= 1930; y--) out.push(y);
+    for (let y = Math.max(2026, homNay.duong.year); y >= 1920; y--) out.push(y);
     return out;
-  }, []);
+  }, [homNay.duong.year]);
 
   const dsNamXem = useMemo(() => {
     const out: number[] = [];
@@ -32,14 +33,14 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
   const kq = useMemo(() => xemTuoiNhanh(namSinh, gt, namXem), [namSinh, gt, namXem]);
   const chiIdx = ((namSinh - 4) % 12 + 12) % 12;
 
+  const canhBaoNam = [kq.thaiTue.pham ? kq.thaiTue.loai : "", kq.tamTai.pham ? "Phạm Tam Tai" : ""].filter(Boolean).join(" · ") || "Không phạm Thái Tuế, Tam Tai";
+
   const huyHieuTuoi = (
-    <div className="alt-tc-zodiac-pill" aria-hidden="true">
-      <span className="alt-tc-z-icon"><LinhThuCoDai idx={chiIdx} /></span>
+    <div className="alt-tc-zodiac-pill">
       <div>
-        <strong>{kq.canChiSinh} ({namSinh})</strong>
-        <small>{kq.napAmSinh.ten} · {gt === "nam" ? "Nam" : "Nữ"}</small>
+        <strong>NĂM XEM {namXem} ({kq.canChiNamXem})</strong>
+        <small>{kq.tuoiMu} TUỔI MỤ · {canhBaoNam}</small>
       </div>
-      <span className="han alt-tc-z-han" lang="zh">{kq.hanSinh}</span>
     </div>
   );
 
@@ -102,10 +103,11 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
               </div>
               <dl className="alt-kv">
                 <div><dt>Nạp âm</dt><dd>{kq.napAmSinh.ten} (Hành {kq.napAmSinh.hanh})</dd></div>
-                <div><dt>Sinh trợ</dt><dd>{kq.napAmSinh.ten} sinh {kq.napAmSinh.sinh}</dd></div>
+                <div><dt>Sinh trợ</dt><dd>Hành {kq.napAmSinh.hanh} sinh {kq.napAmSinh.sinh}</dd></div>
                 <div><dt>Tương khắc</dt><dd>{kq.napAmSinh.hanh} khắc {kq.napAmSinh.khac}</dd></div>
                 <div><dt>Năm {kq.namXem}</dt><dd>{kq.canChiNamXem} · {kq.napAmNamXem.ten} ({kq.napAmNamXem.hanh})</dd></div>
               </dl>
+              <p className="alt-xt-lead">Bản mệnh hành {kq.napAmSinh.hanh}; năm xem hành {kq.napAmNamXem.hanh}. {kq.napAmSinh.hanh === kq.napAmNamXem.hanh ? "Hai hành đồng hành." : kq.napAmSinh.sinh === kq.napAmNamXem.hanh ? "Bản mệnh sinh hành năm xem." : kq.napAmSinh.khac === kq.napAmNamXem.hanh ? "Bản mệnh khắc hành năm xem." : "Xét thêm quan hệ sinh khắc cùng toàn lá số."}</p>
             </article>
 
             {/* 2. Sao hạn & Thái Tuế */}
@@ -152,8 +154,8 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
 
             {/* 3. Tuổi làm nhà */}
             <article className="alt-xt-card khung-kep">
-              <span className="alt-eyebrow">03 · KHỞI TẠO &amp; CƯ TRÚ</span>
-              <h2>{C.khoiLamNha}</h2>
+              <span className="alt-eyebrow">03 · LÀM NHÀ &amp; AN CƯ</span>
+              <h2>Tuổi làm nhà</h2><p className="alt-xt-lead">Tam Tai · Kim Lâu · Hoang Ốc</p>
               <div className="alt-xt-list">
                 <div className="alt-xt-row">
                   <div className="alt-xt-rh">
@@ -166,7 +168,7 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
                 </div>
                 <div className="alt-xt-row">
                   <div className="alt-xt-rh">
-                    <b>Kim Lâu: {kq.kimLau.loai}</b>
+                    <b>Kim Lâu: {kq.kimLau.pham ? `Phạm ${kq.kimLau.loai}` : "Không phạm"}</b>
                     <span className={`alt-badge is-${kq.kimLau.pham ? "luu-y" : "tot"}`}>
                       {kq.kimLau.pham ? "Kiêng dân gian" : "Không phạm"}
                     </span>
@@ -193,7 +195,7 @@ export default function TrangXemTuoi({ namDau }: { namDau?: number }) {
               <h2>{C.khoiXongDat}</h2>
               <div className="alt-xd-list">
                 {kq.xongDat.map((x) => (
-                  <div key={x.namSinh} className="alt-xd-item">
+                  <div key={x.namSinh} className="alt-xd-item" data-h={MA_HANH[x.hanh as keyof typeof MA_HANH]}>
                     <div className="alt-xd-top">
                       <b>{x.canChi} ({x.namSinh})</b>
                       <span className="han" lang="zh" aria-hidden="true">{x.han}</span>

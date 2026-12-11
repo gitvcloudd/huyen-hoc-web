@@ -30,7 +30,7 @@ TRU_TU = {"năm": "nam", "tháng": "thang", "ngày": "ngay", "giờ": "gio"}
 
 FORBIDDEN_TY_RE = re.compile(r"\bTY-0[12349]\b")
 FORBIDDEN_PHAM_VI_RE = re.compile(
-    r"(dụng thần|hỉ thần|kỵ thần|đại cát|đại hung|phát tài lớn|tai họa|xui xẻo|đại vận rất tốt|đại vận cực xấu)",
+    r"(dụng thần|hỉ thần|hỷ thần|kỵ thần|đại cát|đại hung|phát tài lớn|tai họa|xui xẻo|đại vận rất tốt|đại vận cực xấu)",
     re.IGNORECASE,
 )
 
@@ -357,7 +357,7 @@ def cham_50() -> dict[str, Any]:
                 if not item:
                     continue
                 cuc = item.get("cuc")
-                if cuc in ("tot", "xau") and "Ở chiều cân bằng" not in k["loi"] and "Dù vậy ở mặt ngược" not in k["loi"] and "Song song với nét" not in k["loi"]:
+                if cuc in ("tot", "xau") and not any(c.strip() in k["loi"] for c in viet.CONG_NOI_DOI_LAP):
                     theo_cd.setdefault(item.get("chu_de", ""), set()).add(cuc)
             for cucs in theo_cd.values():
                 if "tot" in cucs and "xau" in cucs:
@@ -368,6 +368,17 @@ def cham_50() -> dict[str, Any]:
         max_lap_4 = 0
         for ch_b in bai["chuong"]:
             txt = " ".join(d["text"] for d in ([k for k in (ch_b.get("khoi") or []) if k.get("kieu") == "doan"] + _gom_doan_bai(ch_b.get("muc") or [])))
+            if ch_b["so"] == 10:
+                # Ý chính của từng Đại vận cũng là lời đọc, phải tính cùng các đoạn năm.
+                def y_chinh_bang(mucs):
+                    out = []
+                    for m in mucs:
+                        for k in m.get("khoi") or []:
+                            if k.get("kieu") == "bang":
+                                out.extend(str(row[-1]) for row in k.get("hang") or [])
+                        out.extend(y_chinh_bang(m.get("con") or []))
+                    return out
+                txt += " " + " ".join(y_chinh_bang(ch_b.get("muc") or []))
             words = [w.lower() for w in re.findall(r"[^\W\d_]+", txt, flags=re.UNICODE)]
             grams = [tuple(words[i : i + 4]) for i in range(max(0, len(words) - 3))]
             if grams:

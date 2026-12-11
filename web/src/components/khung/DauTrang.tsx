@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import NetKhac from "@/components/khung/NetKhac";
 import { LinhThuCoDai } from "@/components/trang-chu/linh-thu-trien";
 
 export type LoaiDauTrang = "tu-vi" | "bat-tu";
@@ -108,7 +109,7 @@ function BieuMauDauTrang({ loai }: { loai: LoaiDauTrang }) {
         <HaloNenHero loai={loai} />
         <aside className="alt-hb-card" aria-hidden="true">
           <div className="alt-hb-cap">
-            <span className="han" lang="zh">紫微</span>
+            <span className="han"><NetKhac loai="sao" size={20} /></span>
             <b>LÁ MẪU · MƯỜI HAI CUNG</b>
           </div>
           <div className="alt-hb-tv">
@@ -119,7 +120,7 @@ function BieuMauDauTrang({ loai }: { loai: LoaiDauTrang }) {
                 className={`c${o.menh ? " is-menh" : o.th ? " is-chi" : o.xc ? " is-xc" : ""}`}
               >
                 <span className="c-top">
-                  <i className="han" lang="zh">{o.chi}</i>
+                  <i className="alt-chi-viet">{({"子":"Tý","丑":"Sửu","寅":"Dần","卯":"Mão","辰":"Thìn","巳":"Tỵ","午":"Ngọ","未":"Mùi","申":"Thân","酉":"Dậu","戌":"Tuất","亥":"Hợi"} as Record<string,string>)[o.chi]}</i>
                   <b>{o.ten}</b>
                 </span>
                 <em className="c-sao" data-h={o.h}>{o.sao}</em>
@@ -169,7 +170,7 @@ function BieuMauDauTrang({ loai }: { loai: LoaiDauTrang }) {
       <HaloNenHero loai={loai} />
       <aside className="alt-hb-card" aria-hidden="true">
         <div className="alt-hb-cap">
-          <span className="han" lang="zh">八字</span>
+          <span className="han"><NetKhac loai="sao" size={20} /></span>
           <b>LÁ MẪU · BỐN TRỤ</b>
         </div>
         <div className="alt-hb-bt">
@@ -189,9 +190,7 @@ function BieuMauDauTrang({ loai }: { loai: LoaiDauTrang }) {
                 <LinhThuCoDai idx={t.chiIdx} />
               </span>
               <div className="alt-hb-tang">
-                {t.tang.map((tc) => (
-                  <span key={tc}>{tc}</span>
-                ))}
+                {t.tang.join(" · ")}
               </div>
               <em className="alt-hb-na">{t.na}</em>
             </div>

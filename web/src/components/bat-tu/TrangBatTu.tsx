@@ -1,7 +1,7 @@
 "use client";
 /* Trang kết quả Bát Tự Vòng 2: Bố cục cuộn dọc rộng 1240px kiểu thư tịch (thoát hoàn toàn PA4 / Ouranic):
    - Tầng 1: 4 Trụ lớn dàn ngang + đường nối Hợp/Xung (BanTuTru).
-   - Tầng 2: Ấn tròn Nhật Chủ (vòng nét đứt xoay 60s + quầng thở 5s) + tóm tắt Cách cục / Dụng Hỉ Kỵ.
+   - Tầng 2: Ấn tròn Nhật Chủ (vòng nét đứt xoay 60s + quầng thở 5s) + tóm tắt Cách cục / Dụng Hỷ Kỵ.
    - Tầng 3: Khối Ngũ hành (vòng tương sinh chạy vòng + 5 thanh lực + thanh vượng/nhược).
    - Tầng 4: Trục Đại vận thoi 45° + 10 Lưu niên + Lưu nguyệt.
    - Tầng 5: Khung luận 6+5 chương (Đọc bài / Xem căn cứ + chip sáng chữ trên bàn) + ngăn Hỏi AI cuối khối. */
@@ -17,7 +17,8 @@ import HoiAI from "@/components/khung/HoiAI";
 import { DS, datHash, docHash, duongDan, duongDanSua, ngayHien, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
 import { homNayChuoi } from "@/lib/nam-xem";
 import { BO_TINH, DONG_PHIEN_BAN } from "@/lib/phien-ban";
-import { chuanBiIn, docAnTen, ghiAnTen, giuIn, sinhIn, tenIn } from "@/lib/in";
+import { useScrollSpy } from "@/lib/use-scroll-spy";
+import { chuanBiIn, docAnTen, ghiAnTen, giuIn, inAnToan, sinhIn, tenIn } from "@/lib/in";
 import { CHUONG_TAB, type BaiLuan, type PhieuLuan } from "@/lib/bat-tu/doi";
 import { MA_HANH, TEN_TRU, TRU, amDuong, hanChu, hanhCua, quanHeNguyenCuc, type Phieu, type PhieuMay, type QuanHe, type Tru } from "@/lib/bat-tu/phieu";
 import { MO_TA_NHAT_CHU } from "@/lib/bat-tu/tu-dien";
@@ -73,6 +74,7 @@ export default function TrangBatTu({
   const [van, setVan] = useState<ChonVan>(() => { const q = docHash(); return { dv: soTrongKhoang(q.get("dv"), 0, 20), nam: soTrongKhoang(q.get("ln"), 1900, 2200), thang: soTrongKhoang(q.get("lt"), 1, 12) }; });
   const [tang, setTang] = useState<Tang>(() => { const t = docHash().get("tg"); return t === "dai" || t === "nien" || t === "nguyet" ? t : "goc"; });
   const [taiMo, setTaiMo] = useState(false);
+  const [baoXuat, setBaoXuat] = useState("");
   const [xuat, setXuat] = useState<null | "png" | "in">(null);
   const [anTen, setAnTen] = useState(docAnTen);
   const [hep, setHep] = useState(false);
@@ -420,7 +422,7 @@ export default function TrangBatTu({
   const chonTang = (t: Tang) => {
     if (!la) return;
     if (t === "goc") { setTang("goc"); setVan({ dv: null, nam: null, thang: null }); return; }
-    const dv = van.dv ?? dvNow, nam = van.nam ?? namXem ?? la.p.luu_nien[0].nam;
+    const dv = van.dv ?? Math.max(0, dvNow), nam = van.nam ?? namXem ?? la.p.luu_nien[0].nam;
     if (t === "dai") moVan({ dv, nam: null, thang: null }, "dai", `dv-${dv}`);
     if (t === "nien") moVan({ dv, nam, thang: null }, "nien", `nam-${nam}`);
     if (t === "nguyet") {
@@ -471,6 +473,7 @@ export default function TrangBatTu({
     n.focus();
     onChuong(n.dataset.chuong!);
   };
+  useScrollSpy(kieuDoc === "lien", ".bt-sec-ch", setChuong, baiL);
   const nc = la ? { p: la.p, may: la.may, qh: la.qh, pl, che, ma: hs.ma, hep, onSang, onChuong, onChon } : null;
   const coNetRiengT1 = Boolean(pl?.chanDung.length);
 
@@ -501,7 +504,7 @@ export default function TrangBatTu({
           if (e.key === "ArrowUp") { e.preventDefault(); it[(k + it.length - 1) % it.length].focus(); }
         }}
       >
-        <button type="button" role="menuitem" data-tai="png" disabled={!la} onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhKhay}</button>
+        <button type="button" role="menuitem" data-tai="png" disabled={!la || xuat !== null} onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhKhay}</button>
         <button type="button" role="menuitem" data-tai="in" disabled={choIn} onClick={() => { setTaiMo(false); setXuat("in"); }}>{baiL ? Q.inBai : Q.inLaSo}</button>
         <button type="button" role="menuitem" data-tai="ai" disabled={!la} onClick={() => { setTaiMo(false); void xuLyChepAI(); }}>{daChepAI ? Q.daChepAI : Q.chepAIMenu}</button>
         {tenIn(hs, false) ? (
@@ -603,11 +606,12 @@ export default function TrangBatTu({
                 </p>
                 {nen ? (
                   <div className="bt-nc-chips">
-                    {nen.dung.length ? <span><b>Dụng:</b> {nen.dung.join(", ")}</span> : null}
-                    {nen.hi.length ? <span><b>Hỉ:</b> {nen.hi.join(", ")}</span> : null}
-                    {nen.ky.length ? <span><b>Kỵ:</b> {nen.ky.join(", ")}</span> : null}
+                    {nen.dung.length ? <span className="is-dung"><b>Dụng:</b> {nen.dung.join(", ")}</span> : null}
+                    {nen.hi.length ? <span className="is-hy"><b>Hỷ:</b> {nen.hi.join(", ")}</span> : null}
+                    {nen.ky.length ? <span className="is-ky"><b>Kỵ:</b> {nen.ky.join(", ")}</span> : null}
                   </div>
                 ) : null}
+              </div>
                 {pl?.chanDung.length ? (
                   <div className="bt-nc-net" aria-label="Nét riêng của lá số">
                     {pl.chanDung.map((c) => (
@@ -618,7 +622,6 @@ export default function TrangBatTu({
                     ))}
                   </div>
                 ) : null}
-              </div>
             </div>
           )}
         </div>
@@ -637,7 +640,7 @@ export default function TrangBatTu({
                 <span className="bt-sinh-tom">
                   {ngayHien(hs)}{hs.gio ? ` · ${hs.gio}` : ""} · {amDuong(la.p.tu_tru[0].can)} {hs.gt === "nu" ? "nữ" : "nam"}
                 </span>
-                <button type="button" id="taiM" className="tv-pill-btn" onClick={() => setXuat("png")}>
+                <button type="button" id="taiM" disabled={xuat !== null} className="tv-pill-btn" onClick={() => setXuat("png")}>
                   {ICO.tai}
                   {C.anhKhay}
                 </button>
@@ -651,7 +654,7 @@ export default function TrangBatTu({
             <BanTuTru id="ban" p={la.p} qh={la.qh} hienTang={hienTang} chon={chon} sang={sangHien?.o || null} sangQh={sangHien?.qh || null} onChon={onChon} />
             <div className="bt-ban-foot">
               <p className="bt-ban-dan">
-                Mỗi trụ gồm Thiên can ở trên và Địa chi ở dưới; dòng nhỏ trên cùng là mười thần so với Nhật chủ, các ô dưới chi là tàng can ẩn bên trong. Chạm vào từng chữ hoặc đường nối để xem giải nghĩa.
+                Mỗi trụ gồm Thiên can ở trên và Địa chi ở dưới; dòng nhỏ trên cùng là Thập thần so với Nhật chủ, các ô dưới chi là Tàng can (can ẩn trong địa chi). Chạm vào từng chữ hoặc đường nối để xem giải nghĩa.
               </p>
               <div className="bt-ban-tools">
                 <ChuGiai />
@@ -663,7 +666,8 @@ export default function TrangBatTu({
                 <TheChon chon={chon} onDong={() => setChon(null)} />
               </NCProvider>
             ) : null}
-            <p className="sr" role="status" aria-live="polite">{docSang}</p>
+            <p className="xuat-bao" role="alert">{baoXuat}</p>
+      <p className="sr" role="status" aria-live="polite">{docSang}</p>
 
             <KhoiNguHanh may={la.may} nhatChu={la.p.nhat_chu.can} nen={nen} thanBai={pl?.nc?.["thân"]} />
 
@@ -828,12 +832,13 @@ export default function TrangBatTu({
         hs={hs}
         mon="bat-tu"
         tangUI={tangUI("tl cc-tl", "tl-noi")}
+        onNhay={(id) => { if(id === "bt-sec-van") setChuong("van"); }}
         mucNhay={[
           { id: "nhap-lieu", nhan: "↑ Khung nhập ngày giờ sinh" },
           { id: "bt-chan-dung", nhan: "Chân dung Nhật chủ" },
           { id: "lcol", nhan: "Bàn Bốn Trụ & Ngũ hành" },
           { id: "rc", nhan: "Bài luận 11 chương" },
-          { id: "bt-sec-van", nhan: "Thước Đại vận & Lưu niên" },
+          { id: "bt-sec-van", nhan: "Đại vận & lưu niên" },
           { id: "hoi-ai", nhan: "Hỏi thêm AI" },
         ]}
         onSuaNgay={() => onSuaNgay?.(false)}
@@ -844,11 +849,11 @@ export default function TrangBatTu({
         coAnTen={!!tenIn(hs, false)}
         anTen={anTen}
         onDoiAnTen={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}
-        choAnh={!la}
-        choIn={choIn}
+        choAnh={!la || xuat !== null}
+        choIn={choIn || xuat !== null}
       />
       <p className="sr" role="status" aria-live="polite">{daChepAI ? Q.chepAIBao : ""}</p>
-      {xuat && la ? <Xuat kieu={xuat} la={la} bai={baiL} nen={nen} pl={pl} hs={hs} anTen={anTen} tenFile={tenFile} nguon={nguonHien} onXong={() => setXuat(null)} /> : null}
+      {xuat && la ? <Xuat onLoi={setBaoXuat} kieu={xuat} la={la} bai={baiL} nen={nen} pl={pl} hs={hs} anTen={anTen} tenFile={tenFile} nguon={nguonHien} onXong={() => setXuat(null)} /> : null}
     </div>
   );
 }
@@ -905,9 +910,10 @@ function xoaAiCucBo(ma: string) {
 }
 const dvCuaNam = (p: Phieu, y: number) => { const i = p.dai_van.findIndex((d) => { const [a, b] = namDV(d); return a <= y && y < b; }); return i >= 0 ? i : null; };
 
-function Xuat({ kieu, la, bai, nen, pl, hs, anTen, tenFile, nguon, onXong }: { kieu: "png" | "in"; la: LaSoBT; bai: BaiLuan | null; nen: ReturnType<typeof docNen>; pl: PhieuLuan | null; hs: HoSo; anTen: boolean; tenFile: string; nguon?: string; onXong: () => void }) {
+function Xuat({ kieu, la, bai, nen, pl, hs, anTen, tenFile, nguon, onLoi, onXong }: { kieu: "png" | "in"; la: LaSoBT; bai: BaiLuan | null; nen: ReturnType<typeof docNen>; pl: PhieuLuan | null; hs: HoSo; anTen: boolean; tenFile: string; nguon?: string; onLoi: (s: string) => void; onXong: () => void }) {
   const goc = useRef<HTMLDivElement>(null);
   useEffect(() => {
+    let huyIn: (() => void) | undefined;
     let huy = false;
     (async () => {
       await document.fonts.ready;
@@ -925,19 +931,15 @@ function Xuat({ kieu, la, bai, nen, pl, hs, anTen, tenFile, nguon, onXong }: { k
           document.body.appendChild(a);
           a.click();
           a.remove();
-        } finally { onXong(); }
+        } catch { onLoi("Chưa tải được ảnh. Bạn thử lại nhé."); } finally { onXong(); }
       } else {
         const don = chuanBiIn({ mon: "Bát Tự", sinh: sinhIn(hs, hs.gio ?? undefined), namXem: la.p.luu_nien[0]?.nam ?? "", phienBan: DONG_PHIEN_BAN });
         if (giuIn()) return;
-        let daDon = false;
-        const xong = () => { if (daDon) return; daDon = true; removeEventListener("afterprint", xong); don(); onXong(); };
-        addEventListener("afterprint", xong);
-        window.print();
-        setTimeout(xong, 800);
+        huyIn = inAnToan(don, onXong);
       }
     })();
-    return () => { huy = true; };
-  }, [kieu, onXong, tenFile, hs, la]);
+    return () => { huy = true; huyIn?.(); };
+  }, [kieu, onLoi, onXong, tenFile, hs, la]);
 
   const [y, mo, d] = hs.d.split("-");
   const dau = (
@@ -961,6 +963,7 @@ function Xuat({ kieu, la, bai, nen, pl, hs, anTen, tenFile, nguon, onXong }: { k
     <div id="in" ref={goc}>
       <div className="in-ls">{khay}</div>
       {bai ? <div className="in-luan bt-luan">{CHUONG_TAB.map(([k]) => <div key={k} className="bt-in-ch"><KhungLuan {...nc} chuong={k} bai={bai} van={{ dv: null, nam: null, thang: null }} chon={null} nguon={nguon} onBoChon={() => {}} /></div>)}</div> : null}
+      {bai ? <><KhoiDucKet bai={bai} pl={pl} nen={nen} namXem={la.p.luu_nien[0]?.nam} /><PhuLucLapTru p={la.p} hs={hs} /></> : null}
     </div>,
     document.body
   );

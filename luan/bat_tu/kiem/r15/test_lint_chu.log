@@ -1,0 +1,20 @@
+R15: 9 cụm chặn, 5 cụm giữ, 2 ngưỡng cảnh báo: PASS
+=== Kiểm tra các câu TRƯỚC (bắt buộc bị CHẶN) ===
+  [PASS] truoc_1: 4 lỗi chặn (['tu_cam', 'tu_cam', 'tu_cam', 'ten_sao_hv'])
+  [PASS] truoc_2: 5 lỗi chặn (['tu_cam', 'tu_cam', 'tu_cam', 'tu_cam', 'tu_cam'])
+  [PASS] truoc_3: 2 lỗi chặn (['tu_cam', 'tu_cam'])
+  [PASS] truoc_4: 2 lỗi chặn (['tu_cam', 'tu_cam'])
+  [PASS] truoc_5: 2 lỗi chặn (['ten_sao_hv', 'lap_tu_chuc_nang'])
+  [PASS] truoc_6: 1 lỗi chặn (['tu_cam'])
+=== Kiểm tra các câu SAU (bắt buộc QUA 0 lỗi chặn) ===
+  [PASS] sau_1: chan=0 cb=0 []
+  [PASS] sau_2: chan=0 cb=0 []
+  [PASS] sau_3: chan=0 cb=0 []
+  [PASS] sau_4: chan=0 cb=0 []
+  [PASS] sau_5: chan=0 cb=0 []
+=== Kiểm tra các lỗi chặn bổ sung ===
+  [PASS] tu_nhay_cam: ['tu_cam', 'nhay_cam', 'nhay_cam', 'nhay_cam', 'nhay_cam', 'nhay_cam']
+  [PASS] cau_41_chu: ['cau_qua_dai']
+  [PASS] chua_soat: ['chua_soat']
+=== Kiểm tra cau_noi.yaml ===
+  cau_noi.yaml: checked=36, chan=0, cb=0

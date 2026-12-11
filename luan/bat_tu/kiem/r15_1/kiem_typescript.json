@@ -1,0 +1,361 @@
+{
+  "nac_5_muc": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "bat_tu_50": [
+    {
+      "ma": "BT_GIA_01",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_02",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_03",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_04",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_05",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_06",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_07",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_08",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_09",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_10",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_11",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_12",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_13",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_14",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_15",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_16",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_17",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_18",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_19",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_20",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_21",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_22",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_23",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_24",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_25",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_26",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_27",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_28",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_29",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_30",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_31",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_32",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_33",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_34",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_35",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_36",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_37",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_38",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_39",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_40",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_41",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_42",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_43",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_44",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_45",
+      "nhan": "Thân nhược",
+      "nac": 1,
+      "mong_doi": 1
+    },
+    {
+      "ma": "BT_GIA_46",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    },
+    {
+      "ma": "BT_GIA_47",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_48",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_49",
+      "nhan": "Thân trung hòa",
+      "nac": 2,
+      "mong_doi": 2
+    },
+    {
+      "ma": "BT_GIA_50",
+      "nhan": "Thân cường",
+      "nac": 3,
+      "mong_doi": 3
+    }
+  ],
+  "than_chu_12_tuoi": [
+    {
+      "nam": "Bính Tý",
+      "than_chu": "Linh Tinh"
+    },
+    {
+      "nam": "Đinh Sửu",
+      "than_chu": "Thiên Tướng"
+    },
+    {
+      "nam": "Mậu Dần",
+      "than_chu": "Thiên Lương"
+    },
+    {
+      "nam": "Kỷ Mão",
+      "than_chu": "Thiên Đồng"
+    },
+    {
+      "nam": "Canh Thìn",
+      "than_chu": "Văn Xương"
+    },
+    {
+      "nam": "Tân Tỵ",
+      "than_chu": "Thiên Cơ"
+    },
+    {
+      "nam": "Nhâm Ngọ",
+      "than_chu": "Hỏa Tinh"
+    },
+    {
+      "nam": "Quý Mùi",
+      "than_chu": "Thiên Tướng"
+    },
+    {
+      "nam": "Giáp Thân",
+      "than_chu": "Thiên Lương"
+    },
+    {
+      "nam": "Ất Dậu",
+      "than_chu": "Thiên Đồng"
+    },
+    {
+      "nam": "Bính Tuất",
+      "than_chu": "Văn Xương"
+    },
+    {
+      "nam": "Đinh Hợi",
+      "than_chu": "Thiên Cơ"
+    }
+  ]
+}

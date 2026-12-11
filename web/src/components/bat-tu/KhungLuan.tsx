@@ -59,7 +59,7 @@ function gopKhoiDoan(ds: Khoi[], bo?: (s: string) => boolean, damMoDau = false):
     if (k.kieu === "doan" && bo?.(k.text)) continue;
     if (k.kieu === "doan" && out.length > 0) {
       const prev = out[out.length - 1];
-      if (prev.kieu === "doan" && prev.text.length < 280) {
+      if (prev.kieu === "doan" && prev.text.length < 280 && !(prev.maK?.length && k.maK?.length)) {
         const gopMaK = [...new Set([...(prev.maK || []), ...(k.maK || [])])];
         out[out.length - 1] = {
           kieu: "doan",
@@ -234,7 +234,7 @@ function TongQuan({ bai, nguon, onChayAi, nhanNutAi, dangBatAi, loiBatAi, anNetR
           {nen?.["kỵ"] ? <span>{L.ky} <b>{nen["kỵ"]}</b></span> : null}
           {dv ? <span>{L.daiVan} <b>{dv.can_chi}</b> {namDV(dv).join("–")}</span> : null}
         </p>
-        <h2 className="ttl">{cau}</h2>
+        {cau ? <h2 className="ttl">{cau}</h2> : null}
       </header>
       {nguon === "nen" ? (
         <div className="bt-nen-hang">

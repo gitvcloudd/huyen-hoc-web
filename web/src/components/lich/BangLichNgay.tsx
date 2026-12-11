@@ -1,6 +1,7 @@
 "use client";
 /* Khối Lịch ngày & 12 canh giờ + Cung Mặt Trời Bézier bậc 2 theo giờ thực UTC+7. */
 import Link from "next/link";
+import { MA_HANH } from "@/lib/bat-tu/phieu";
 import { LICH_UI } from "@/chu/vi";
 import { dinhDangNgayDuong, hanCanChi, type ThongTinNgay } from "@/lib/lich/lich";
 
@@ -99,11 +100,11 @@ export default function BangLichNgay({
             </div>
             <div>
               <dt>{LICH_UI.thongSo.sao}</dt>
-              <dd><b>Sao {sao.ten}</b> <small>({sao.dieu})</small></dd>
+              <dd><i className="alt-hanh-dot" data-h={MA_HANH[sao.dieu as keyof typeof MA_HANH]} aria-hidden="true" /><b>Sao {sao.ten}</b> <small>({sao.dieu})</small></dd>
             </div>
             <div>
               <dt>{LICH_UI.thongSo.napAm}</dt>
-              <dd><b>{napAmNgay.ten}</b> <small>({napAmNgay.hanh})</small></dd>
+              <dd><i className="alt-hanh-dot" data-h={MA_HANH[napAmNgay.hanh as keyof typeof MA_HANH]} aria-hidden="true" /><b>{napAmNgay.ten}</b> <small>({napAmNgay.hanh})</small></dd>
             </div>
             <div>
               <dt>{LICH_UI.thongSo.tuoiXung}</dt>
@@ -155,6 +156,7 @@ export default function BangLichNgay({
           <Link className="alt-link-line" href={`/tu-vi#ngay=${ddStr}`}>
             {LICH_UI.lapLaSoNgayNay}
           </Link>
+          <Link className="alt-link-line" href={`/bat-tu#ngay=${ddStr}`}>Lập Bát Tự cho ngày này →</Link>
         </div>
       ) : null}
     </div>

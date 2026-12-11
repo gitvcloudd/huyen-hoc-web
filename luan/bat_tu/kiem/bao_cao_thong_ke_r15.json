@@ -1,0 +1,1079 @@
+{
+  "goi": "R15.1",
+  "ngay_bien_tap": "2026-12-11",
+  "nguon": "Chỉ dùng kho lời và 50 lá số giả; không dùng ba ca người thật.",
+  "truoc": {
+    "do_manh.yaml": {
+      "so_muc": 28,
+      "so_phuong_an": 56,
+      "phan_bo_so_cau": {
+        "2": 56
+      },
+      "mo_ban_phan_tram": 50.0,
+      "ket_giup_phan_tram": 37.5,
+      "cau_tren_30_tu": 3,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 1,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "luc_than.yaml": {
+      "so_muc": 31,
+      "so_phuong_an": 62,
+      "phan_bo_so_cau": {
+        "2": 62
+      },
+      "mo_ban_phan_tram": 38.71,
+      "ket_giup_phan_tram": 29.03,
+      "cau_tren_30_tu": 10,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 1,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "nhat_chu_nguyet_lenh.yaml": {
+      "so_muc": 120,
+      "so_phuong_an": 120,
+      "phan_bo_so_cau": {
+        "4": 120
+      },
+      "mo_ban_phan_tram": 92.5,
+      "ket_giup_phan_tram": 84.17,
+      "cau_tren_30_tu": 0,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 1
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 1,
+        "đất ẩm cuối xuân": 1,
+        "nước đầu xuân tưới": 1,
+        "sinh vào giữa xuân ấm áp": 1,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "quan_he.yaml": {
+      "so_muc": 36,
+      "so_phuong_an": 72,
+      "phan_bo_so_cau": {
+        "2": 72
+      },
+      "mo_ban_phan_tram": 18.06,
+      "ket_giup_phan_tram": 37.5,
+      "cau_tren_30_tu": 6,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 1,
+        "nghiệm thu": 2,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 1
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "than_sat.yaml": {
+      "so_muc": 14,
+      "so_phuong_an": 28,
+      "phan_bo_so_cau": {
+        "2": 28
+      },
+      "mo_ban_phan_tram": 35.71,
+      "ket_giup_phan_tram": 32.14,
+      "cau_tren_30_tu": 7,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 1,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "thap_than.yaml": {
+      "so_muc": 65,
+      "so_phuong_an": 130,
+      "phan_bo_so_cau": {
+        "2": 130
+      },
+      "mo_ban_phan_tram": 40.0,
+      "ket_giup_phan_tram": 34.62,
+      "cau_tren_30_tu": 21,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 2,
+        "tính thanh khoản": 0,
+        "tích sản": 1,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 1
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "van_trinh.yaml": {
+      "so_muc": 20,
+      "so_phuong_an": 30,
+      "phan_bo_so_cau": {
+        "1": 30
+      },
+      "mo_ban_phan_tram": 40.0,
+      "ket_giup_phan_tram": 0.0,
+      "cau_tren_30_tu": 6,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 1,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 2
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    }
+  },
+  "sau": {
+    "do_manh.yaml": {
+      "so_muc": 28,
+      "so_phuong_an": 56,
+      "phan_bo_so_cau": {
+        "1": 7,
+        "2": 49
+      },
+      "mo_ban_phan_tram": 48.21,
+      "ket_giup_phan_tram": 0.0,
+      "cau_tren_30_tu": 1,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "luc_than.yaml": {
+      "so_muc": 31,
+      "so_phuong_an": 62,
+      "phan_bo_so_cau": {
+        "1": 1,
+        "2": 61
+      },
+      "mo_ban_phan_tram": 40.32,
+      "ket_giup_phan_tram": 3.23,
+      "cau_tren_30_tu": 1,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "nhat_chu_nguyet_lenh.yaml": {
+      "so_muc": 120,
+      "so_phuong_an": 120,
+      "phan_bo_so_cau": {
+        "2": 30,
+        "3": 88,
+        "4": 2
+      },
+      "mo_ban_phan_tram": 42.5,
+      "ket_giup_phan_tram": 0.0,
+      "cau_tren_30_tu": 0,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "quan_he.yaml": {
+      "so_muc": 36,
+      "so_phuong_an": 72,
+      "phan_bo_so_cau": {
+        "2": 72
+      },
+      "mo_ban_phan_tram": 15.28,
+      "ket_giup_phan_tram": 0.0,
+      "cau_tren_30_tu": 0,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "than_sat.yaml": {
+      "so_muc": 14,
+      "so_phuong_an": 28,
+      "phan_bo_so_cau": {
+        "1": 1,
+        "2": 27
+      },
+      "mo_ban_phan_tram": 46.43,
+      "ket_giup_phan_tram": 0.0,
+      "cau_tren_30_tu": 1,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "thap_than.yaml": {
+      "so_muc": 65,
+      "so_phuong_an": 130,
+      "phan_bo_so_cau": {
+        "2": 119,
+        "3": 11
+      },
+      "mo_ban_phan_tram": 33.08,
+      "ket_giup_phan_tram": 0.77,
+      "cau_tren_30_tu": 0,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "van_trinh.yaml": {
+      "so_muc": 40,
+      "so_phuong_an": 90,
+      "phan_bo_so_cau": {
+        "1": 1,
+        "2": 89
+      },
+      "mo_ban_phan_tram": 34.44,
+      "ket_giup_phan_tram": 3.33,
+      "cau_tren_30_tu": 1,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    }
+  },
+  "dai_van_50_ca": {
+    "so_ca": 50,
+    "so_hang_theo_tuoi": {
+      "tre": 65,
+      "truong_thanh": 210,
+      "cao": 225
+    },
+    "loi_khuyen_di_lam_o_tre_va_cao": [],
+    "max_lap_4gram_toan_chuong_10_ke_ca_bang": 2,
+    "mau": {
+      "tre": {
+        "ma": "BT_GIA_01",
+        "tuoi": "4-14",
+        "loi": "Chính Quan: Bạn cần được chỉ dẫn điều nên làm và hiểu lý do đằng sau các quy tắc. Khi mắc lỗi, lời giải thích bình tĩnh thường có ích hơn việc chỉ trách phạt. Các hoạt động chung có thể đem thêm niềm vui nếu phù hợp với sức và tuổi."
+      },
+      "truong_thanh": {
+        "ma": "BT_GIA_01",
+        "tuoi": "14-24",
+        "loi": "Thiên Tài: Cơ hội làm ăn và gặp gỡ bên ngoài có thể nhiều hơn. Bạn cần nhìn cả phần vốn, thời gian và công sức trước khi nhận thêm một việc mới. Những điều từng quen thuộc dần cần được sắp xếp lại cho phù hợp hoàn cảnh."
+      },
+      "cao": {
+        "ma": "BT_GIA_01",
+        "tuoi": "64-74",
+        "loi": "Kiếp Tài: Bạn vẫn dễ nhiệt tình với bạn bè, họ hàng và muốn đỡ đần con cháu. Khoản dành cho sinh hoạt, chăm sóc bản thân cần được giữ riêng trước. Mối gắn bó lâu năm cũng cần được điều chỉnh khi nhu cầu của mỗi người thay đổi."
+      }
+    }
+  },
+  "tep_bao_ve_khong_doi": 64,
+  "doi_chieu_20_cap": [
+    {
+      "noi": "nhat_chu_nguyet_lenh.yaml",
+      "id": "BT.LOI.CANH.TI",
+      "truoc": "Lò lửa đầu hè tôi rèn chất thép giúp bạn chín chắn sớm, có khát vọng vươn lên rõ ràng và khả năng chịu áp lực cực tốt. Bạn hợp với môi trường kỷ luật chặt chẽ, thưởng phạt rõ ràng và trọng năng lực làm thật. Khi gặp chuyện bất bình, tính khí bộc trực đôi lúc khiến bạn phản ứng hơi gay gắt với cấp trên hoặc người lớn tuổi. Học cách trình bày thẳng thắn nhưng chọn đúng thời điểm sẽ giúp tiếng nói của bạn thêm trọng lượng.",
+      "sau": "Bạn chín chắn sớm, có chí vươn lên và càng làm việc nặng càng bền bỉ, không dễ chùn bước. Bạn coi trọng kỷ luật và năng lực làm thật. Khi gặp điều bất bình, cần chọn cách trao đổi để sự thẳng thắn không trở thành gay gắt."
+    },
+    {
+      "noi": "nhat_chu_nguyet_lenh.yaml",
+      "id": "BT.LOI.KY.THIN",
+      "truoc": "Đất ẩm cuối xuân có đủ hơi ấm lẫn mạch nước ngầm giúp bạn vừa thực tế vừa giàu sức nuôi dưỡng ý tưởng dài hơi. Bạn giỏi gắn kết nhiều cá tính khác biệt lại với nhau và biết cách giữ hòa khí trong tập thể. Điểm cần chú ý là đôi khi bạn quá chiều lòng người quen nên khó quyết đoán khi cần cắt bỏ việc dư thừa. Sắp xếp thứ tự ưu tiên rõ ràng sẽ làm nổi bật khả năng tổ chức vững vàng của bạn.",
+      "sau": "Bạn thực tế nhưng vẫn có những dự định lâu dài và biết gắn kết người khác tính. Giữ hòa khí là điều bạn làm khá tốt. Đôi lúc, vì chiều lòng người quen, bạn khó dứt khoát bỏ bớt những việc không còn cần thiết."
+    },
+    {
+      "noi": "do_manh.yaml",
+      "id": "BT.MANH.KHUYET.HOA",
+      "truoc": "Bạn sống điềm đạm, ít phô bày cảm xúc ra mặt và thường chọn cách lắng nghe trước khi lên tiếng giữa đám đông. Vì vậy, người mới quen đôi lúc nhầm tưởng bạn lạnh nhạt dù bên trong bạn rất chu đáo.",
+      "sau": "Bạn ít phô bày cảm xúc và thường lắng nghe trước khi lên tiếng. Người mới quen có thể hiểu nhầm vẻ điềm đạm ấy thành lạnh nhạt."
+    },
+    {
+      "noi": "do_manh.yaml",
+      "id": "BT.MANH.THAN.0",
+      "truoc": "Bạn thường làm việc tốt nhất trong môi trường có người phân công rõ ràng và đồng đội cùng chia sẻ áp lực. Khi phải tự mình gánh mọi khâu quá lâu, bạn dễ hụt hơi hoặc phân vân trước quyết định lớn.",
+      "sau": "Bạn dễ làm tốt khi có người cùng chia sẻ và phần việc được phân công vừa sức; tự gánh mọi khâu quá lâu thường làm bạn mệt và khó quyết định."
+    },
+    {
+      "noi": "thap_than.yaml",
+      "id": "BT.TT.LO.THANG.THUC_THAN",
+      "truoc": "Giá trị công việc của bạn đến rõ nhất từ sản phẩm tay nghề, giải pháp chuyên môn hoặc khả năng truyền đạt dễ hiểu do tự mình làm ra. Bạn tạo dựng uy tín bền vững nhờ chất lượng công việc thật hơn là dựa vào chức danh hành chính.",
+      "sau": "Tay nghề và khả năng giải thích dễ hiểu là điều khiến người khác tìm đến bạn. Bạn gây dựng uy tín bằng những việc tự làm được, hơn là nhờ tên gọi chức vụ."
+    },
+    {
+      "noi": "thap_than.yaml",
+      "id": "BT.TT.THE.TT-02",
+      "truoc": "Khi hợp ý hoặc đang thấy thoải mái, bạn rất hào phóng và sẵn sàng giúp đỡ người khác không tính toán. Nhưng lúc bị chạm vào điểm nhạy cảm hay trái ý, bạn lại dễ so đo từng chi tiết nhỏ khiến người xung quanh khó đoán tâm trạng của bạn.",
+      "sau": "Khi vui, bạn rộng rãi và sẵn lòng giúp đỡ; khi bị tổn thương, bạn lại dễ để ý từng điều nhỏ. Người thân đôi lúc khó biết nên gần gũi bạn thế nào."
+    },
+    {
+      "noi": "quan_he.yaml",
+      "id": "BT.QH.CHI.HOP.THANG_GIO",
+      "truoc": "Công sức bỏ ra cho nghề nghiệp có độ giữ lại khá tốt thành tài sản tích lũy và thành quả lâu bền ở tuổi trung niên. Khi bạn bám đúng chuyên môn sở trường, nguồn thu có xu hướng nối tiếp đều qua nhiều giai đoạn.",
+      "sau": "Nếu đi đúng sở trường và giữ chi tiêu chừng mực, bạn dễ nhận được thành quả xứng đáng với công sức bỏ ra. Bước sang tuổi trung niên, đà tích lũy tốt hơn nên dễ có của ăn của để."
+    },
+    {
+      "noi": "quan_he.yaml",
+      "id": "BT.QH.CHI.HHP.THANG_GIO",
+      "truoc": "Những khâu chuyển giao công việc từ triển khai sang nghiệm thu cuối cùng dễ phát sinh chỉnh sửa lặt vặt ngoài dự kiến ban đầu. Chú ý chốt điều khoản thanh lý ngay từ lúc nhận đề bài giúp bạn đỡ tốn công tranh luận về sau.",
+      "sau": "Việc gần xong vẫn có thể phát sinh vài chỗ cần sửa hoặc khác với điều đã bàn. Nói rõ kết quả mong đợi từ đầu sẽ bớt công đôi bên phải giải thích lại."
+    },
+    {
+      "noi": "luc_than.yaml",
+      "id": "BT.LT.SAO.AN",
+      "truoc": "Bạn có xu hướng dồn nhiều tâm sức cho công việc và đời sống cá nhân nên tín hiệu tình cảm ít khi tự tìm đến ồ ạt. Khi gặp người hợp ý, bạn cần chủ động bày tỏ sự quan tâm rõ ràng hơn thay vì giữ kín trong lòng.",
+      "sau": "Bạn hay tập trung vào cuộc sống cá nhân nên chuyện tình duyên ít khi tự dưng gõ cửa; gặp người hợp ý, bạn cần chủ động bật đèn xanh rõ hơn."
+    },
+    {
+      "noi": "luc_than.yaml",
+      "id": "BT.LT.CC.QUAN_SAT",
+      "truoc": "Bạn đặt nhiều tâm huyết vào việc rèn nề nếp, kỷ luật và tinh thần trách nhiệm cho con cái hoặc học trò của mình. Tuy vậy, sự nghiêm khắc quá mức đôi lúc làm người trẻ thấy áp lực và ngại chia sẻ suy nghĩ thật với bạn.",
+      "sau": "Bạn mong con cái hoặc học trò có nề nếp và biết chịu trách nhiệm. Sự nghiêm khắc cần đi cùng lắng nghe, để người trẻ dám kể cả những lần chưa làm tốt."
+    },
+    {
+      "noi": "than_sat.yaml",
+      "id": "BT.TS.KV.KHONG",
+      "truoc": "Mối liên kết giữa công việc, gia đình và kết quả thực tế của bạn giữ được tính liền mạch tương đối rõ, ít bị cảm giác hẫng hụt khi chuyển giai đoạn. Khi bạn đầu tư công sức vào một nền tảng cụ thể, kết quả thu về thường bám sát kỳ vọng.",
+      "sau": "Mối liên kết giữa công việc, gia đình và kết quả thực tế của bạn có tính liền mạch nên ít bị hụt hẫng khi chuyển giao giữa các giai đoạn."
+    },
+    {
+      "noi": "than_sat.yaml",
+      "id": "BT.TS.KV.NGAY",
+      "truoc": "Dù rất quan tâm tới người thân, bạn vẫn luôn cần một khoảng không gian riêng để tự sắp xếp suy nghĩ mỗi ngày. Nếu bạn giữ im lặng quá lâu mà không giải thích, người gần gũi nhất có thể hiểu nhầm rằng bạn đang giữ khoảng cách.",
+      "sau": "Dù thương người thân, bạn vẫn cần lúc ở riêng để thu xếp suy nghĩ. Nói rõ nhu cầu ấy sẽ tránh việc im lặng bị hiểu nhầm thành xa cách."
+    },
+    {
+      "noi": "van_trinh.yaml",
+      "id": "BT.VAN.LN.THIEN_TAI",
+      "truoc": "Chủ đề chính của năm gắn với mở rộng quan hệ đối ngoại, giao dịch thương mại bên ngoài và nhiều lời mời hợp tác ngắn hạn.",
+      "sau": "Các cuộc gặp gỡ hoặc cơ hội làm thêm có thể nhiều hơn. Khoản tiền phải dùng ngay cần được giữ riêng trước khi tính chuyện bỏ vốn."
+    },
+    {
+      "noi": "chanDung.net",
+      "id": "BT.TT.THE.TT-01",
+      "truoc": "Các hành phân bố cân đối và luân chuyển thuận chiều, tạo nét tính cách chừng mực, ôn hòa.",
+      "sau": "Bạn cư xử chừng mực, biết dung hòa và khiến người khác yên tâm vì sự ổn định của mình."
+    },
+    {
+      "noi": "chanDung.net",
+      "id": "BT.TT.THE.TT-08",
+      "truoc": "Nhật chủ tiêu hao lực nhiều mà thiếu điểm bù đắp, dễ sinh tâm lý cân nhắc lâu và ngại chốt quyết định lớn.",
+      "sau": "Bạn cân nhắc nhiều mặt trước việc lớn, nhưng càng mệt mỏi càng dễ do dự hoặc đổi ý."
+    },
+    {
+      "noi": "Đại vận theo tuổi",
+      "id": "TRE",
+      "truoc": "Bạn chú tâm học tập nâng bằng cấp, củng cố hậu cần gia đình và đón nhận hỗ trợ từ người đi trước.",
+      "sau": "Sự chăm sóc từ gia đình và thầy cô là chỗ dựa quan trọng. Bạn cần được khích lệ học hành, đồng thời tập tự làm những việc phù hợp với tuổi mình."
+    },
+    {
+      "noi": "Đại vận theo tuổi",
+      "id": "CAO",
+      "truoc": "Bạn chú tâm học tập nâng bằng cấp, củng cố hậu cần gia đình và đón nhận hỗ trợ từ người đi trước.",
+      "sau": "Sự chăm sóc của người thân và cảm giác yên ổn có ý nghĩa hơn. Bạn có thể dành thời gian đọc, kể chuyện cũ hoặc trao lại điều mình đã hiểu cho con cháu."
+    },
+    {
+      "noi": "so_y",
+      "nguon_truoc": "Ví dụ lỗi trong đặc tả R15, mục 15A-2",
+      "truoc": "sức mạnh bản mệnh ở mức thân nhược",
+      "sau": "Sức tự gánh vác có phần hạn chế; làm vừa sức thường bền hơn cố nhận hết việc về mình."
+    },
+    {
+      "noi": "so_y",
+      "nguon_truoc": "Ví dụ lỗi trong đặc tả R15, mục 15A-2",
+      "truoc": "còn Thủy khá mỏng nên cần chú ý bồi đắp thêm qua sinh hoạt hằng ngày",
+      "sau": "Nhật chủ Ất, sinh tháng Mùi (cuối hạ). Sức tự gánh vác có phần hạn chế; làm vừa sức thường bền hơn cố nhận hết việc về mình. Hành Thổ nổi trội; Thủy có mặt ít hơn trong bốn trụ."
+    },
+    {
+      "noi": "tu-dien.ts:pha",
+      "truoc": "Làm gián đoạn hoặc xô lệch phần nào sự trọn vẹn của một mối quan hệ hay kế hoạch đang yên ổn.",
+      "sau": "Làm sứt mẻ hoặc trục trặc một việc hay mối quan hệ vốn đang yên ổn."
+    }
+  ],
+  "truoc_r15_1": {
+    "do_manh.yaml": {
+      "so_muc": 28,
+      "so_phuong_an": 56,
+      "phan_bo_so_cau": {
+        "1": 19,
+        "2": 37
+      },
+      "mo_ban_phan_tram": 33.93,
+      "ket_giup_phan_tram": 0.0,
+      "cau_tren_30_tu": 1,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "luc_than.yaml": {
+      "so_muc": 31,
+      "so_phuong_an": 62,
+      "phan_bo_so_cau": {
+        "1": 1,
+        "2": 61
+      },
+      "mo_ban_phan_tram": 40.32,
+      "ket_giup_phan_tram": 3.23,
+      "cau_tren_30_tu": 1,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "nhat_chu_nguyet_lenh.yaml": {
+      "so_muc": 120,
+      "so_phuong_an": 120,
+      "phan_bo_so_cau": {
+        "2": 30,
+        "3": 88,
+        "4": 2
+      },
+      "mo_ban_phan_tram": 42.5,
+      "ket_giup_phan_tram": 0.0,
+      "cau_tren_30_tu": 0,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "quan_he.yaml": {
+      "so_muc": 36,
+      "so_phuong_an": 72,
+      "phan_bo_so_cau": {
+        "1": 1,
+        "2": 71
+      },
+      "mo_ban_phan_tram": 16.67,
+      "ket_giup_phan_tram": 0.0,
+      "cau_tren_30_tu": 0,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "than_sat.yaml": {
+      "so_muc": 14,
+      "so_phuong_an": 28,
+      "phan_bo_so_cau": {
+        "1": 1,
+        "2": 27
+      },
+      "mo_ban_phan_tram": 42.86,
+      "ket_giup_phan_tram": 0.0,
+      "cau_tren_30_tu": 1,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "thap_than.yaml": {
+      "so_muc": 65,
+      "so_phuong_an": 130,
+      "phan_bo_so_cau": {
+        "2": 119,
+        "3": 11
+      },
+      "mo_ban_phan_tram": 33.08,
+      "ket_giup_phan_tram": 0.77,
+      "cau_tren_30_tu": 0,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    },
+    "van_trinh.yaml": {
+      "so_muc": 40,
+      "so_phuong_an": 90,
+      "phan_bo_so_cau": {
+        "1": 1,
+        "2": 89
+      },
+      "mo_ban_phan_tram": 34.44,
+      "ket_giup_phan_tram": 3.33,
+      "cau_tren_30_tu": 1,
+      "tu_cong_so": {
+        "bấm nút chốt việc": 0,
+        "có độ giữ lại": 0,
+        "nghiệm thu": 0,
+        "tính thanh khoản": 0,
+        "tích sản": 0,
+        "bản mô tả công việc": 0,
+        "tín hiệu tình cảm": 0,
+        "giữ ranh giới": 0
+      },
+      "an_du_thoi_tiet": {
+        "lò lửa đầu hè": 0,
+        "đất ẩm cuối xuân": 0,
+        "nước đầu xuân tưới": 0,
+        "sinh vào giữa xuân ấm áp": 0,
+        "hơi thở đầu xuân": 0,
+        "nắng rực giữa mùa hạ": 0,
+        "khí mát trong trẻo": 0
+      }
+    }
+  },
+  "doi_chieu_suc_khoe_r15_1": [
+    {
+      "id": "BT.SK.VUONG.MOC",
+      "truoc": {
+        "loi": [
+          "Theo cách liên hệ truyền thống, hành Mộc gắn với gân cơ và mắt. Bạn có thể dùng phần này để nhắc mình xen kẽ vận động nhẹ với lúc ngồi lâu.",
+          "Thay vì tự đoán một cơ quan đang yếu, hãy để ý giờ nghỉ mắt và việc thư giãn cổ vai trong sinh hoạt hằng ngày."
+        ],
+        "ly": "Mộc chiếm tỷ trọng lớn dễ gây căng ở hệ gan mật, gân cơ và làm người hay cáu bẳn khi thiếu nghỉ.",
+        "viec_nen_lam": "Duy trì vận động giãn cơ nhẹ hằng ngày và tránh thức khuya dồn áp lực kéo dài."
+      },
+      "sau": {
+        "loi": [
+          "Cổ vai và mắt thường dễ mỏi hơn sau những đợt tập trung lâu hoặc dồn nhiều bực bội. Xen kẽ vận động nhẹ sẽ dễ giữ sức hơn.",
+          "Bạn nên để ý cảm giác căng gân cơ khi ngồi lâu hoặc làm việc quá sức. Một quãng nghỉ mắt, vươn vai giữa buổi sẽ phù hợp hơn cố làm liền."
+        ],
+        "ly": "Mộc nổi trội được liên hệ với gân cơ, cổ vai gáy và mắt; cần để ý khi căng thẳng hoặc ngồi lâu.",
+        "viec_nen_lam": "Xen kẽ việc ngồi với vận động nhẹ, cho mắt nghỉ và thả lỏng vùng cổ vai."
+      }
+    },
+    {
+      "id": "BT.SK.VUONG.HOA",
+      "truoc": {
+        "loi": [
+          "Hành Hỏa được liên hệ với sự hưng phấn và nhịp ngủ nghỉ trong cách đọc truyền thống. Điều thiết thực là nhận ra lúc mình còn căng thẳng dù công việc đã kết thúc.",
+          "Những ngày nhiều kích thích hoặc tranh luận, bạn có thể cần một khoảng yên tĩnh trước giờ ngủ. Lá số không dùng để đánh giá tình trạng tim mạch."
+        ],
+        "ly": "Hỏa chiếm tỷ trọng lớn khiến hệ tim mạch, tuần hoàn, mắt và giấc ngủ dễ phản ứng sớm lúc quá tải.",
+        "viec_nen_lam": "Tắt thiết bị điện tử trước giờ ngủ một tiếng, uống đủ nước và giảm đồ cay nóng."
+      },
+      "sau": {
+        "loi": [
+          "Sau ngày bận rộn, bạn dễ còn tỉnh táo dù cơ thể đã cần nghỉ. Nên dành một khoảng yên tĩnh buổi tối để giấc ngủ bớt bị xáo trộn.",
+          "Những đợt căng thẳng hoặc nhiều tranh luận có thể khiến bạn khó thư giãn ngay. Giữ giờ nghỉ đều và giảm việc kích thích sát giờ ngủ sẽ dễ hồi sức hơn."
+        ],
+        "ly": "Hỏa nổi trội được liên hệ với sự hưng phấn, giấc ngủ và nhịp hồi sức sau căng thẳng.",
+        "viec_nen_lam": "Dành khoảng yên tĩnh trước giờ ngủ và tránh dồn nhiều việc căng thẳng sát cuối ngày."
+      }
+    },
+    {
+      "id": "BT.SK.VUONG.THO",
+      "truoc": {
+        "loi": [
+          "Liên hệ truyền thống của hành Thổ hướng sự chú ý tới ăn uống và tiêu hóa. Giờ ăn thất thường là điều có thể theo dõi bằng sinh hoạt thực tế.",
+          "Bữa ăn thong thả và giờ nghỉ đều đặn đáng được quan tâm hơn việc tự suy ra bệnh từ sự phân bố các hành."
+        ],
+        "ly": "Thổ chiếm tỷ trọng lớn dễ làm hệ tiêu hóa và nhịp trao đổi chất bị trì trệ nếu ngồi lâu một chỗ.",
+        "viec_nen_lam": "Ăn đúng bữa với khẩu phần vừa phải và đi bộ nhẹ mỗi ngày ít nhất ba mươi phút."
+      },
+      "sau": {
+        "loi": [
+          "Bạn thường cần để ý bữa ăn và cảm giác nặng nề sau những ngày ít vận động. Ăn thong thả, đúng giờ và đi lại nhẹ sẽ dễ duy trì sự thoải mái hơn.",
+          "Ngồi lâu và ăn vội dễ làm sinh hoạt của bạn thiếu nhẹ nhàng. Nên thu xếp bữa ăn đều, vừa sức và có lúc đứng dậy đi lại."
+        ],
+        "ly": "Thổ nổi trội được liên hệ với tiêu hóa và nếp ăn uống, dễ nặng nề hơn nếu ăn thất thường hoặc ngồi lâu.",
+        "viec_nen_lam": "Giữ giờ ăn đều, ăn thong thả và vận động nhẹ phù hợp với sức mình."
+      }
+    },
+    {
+      "id": "BT.SK.VUONG.KIM",
+      "truoc": {
+        "loi": [
+          "Hành Kim được gắn với hô hấp và làn da trong quan niệm truyền thống. Không gian sống sạch, thoáng và việc tránh khói bụi là những điều có thể chủ động chăm lo.",
+          "Khi lịch sinh hoạt bận rộn, nên nhớ dành thời gian nghỉ và quan sát cảm nhận thực tế của cơ thể, không kết luận từ lá số."
+        ],
+        "ly": "Kim chiếm tỷ trọng lớn làm đường hô hấp, cổ họng và làn da nhạy hơn khi giao mùa hanh khô.",
+        "viec_nen_lam": "Giữ ấm vùng cổ họng trong phòng điều hòa và giữ ẩm đều cho không gian sống."
+      },
+      "sau": {
+        "loi": [
+          "Khi trời hanh khô hoặc đổi mùa, cổ họng và làn da thường là những chỗ bạn cần chăm chút hơn. Không gian thoáng sạch sẽ dễ chịu hơn nơi nhiều khói bụi.",
+          "Bạn nên để ý đường thở và cảm giác khô rát khi sinh hoạt trong phòng bí hoặc quá lạnh. Giữ nơi nghỉ sạch, thoáng và hợp thời tiết là điều đáng quan tâm."
+        ],
+        "ly": "Kim nổi trội được liên hệ với cổ họng, đường thở và làn da, nhất là khi giao mùa hanh khô.",
+        "viec_nen_lam": "Giữ phòng thoáng sạch, tránh khói bụi và chú ý vùng cổ họng khi thời tiết đổi."
+      }
+    },
+    {
+      "id": "BT.SK.VUONG.THUY",
+      "truoc": {
+        "loi": [
+          "Theo cách liên hệ truyền thống, hành Thủy gợi sự chú ý tới sức bền và nghỉ ngơi. Bạn có thể nhìn lại những đợt thức khuya hoặc cố làm khi đã mệt.",
+          "Giờ ngủ đều, uống nước theo nhu cầu và vận động vừa sức là những việc thực tế; lá số không xác định chức năng thận."
+        ],
+        "ly": "Thủy chiếm tỷ trọng lớn đòi hỏi giữ ấm cơ thể, điều tiết sức bền thận tiết niệu và tránh nhiễm lạnh kéo dài.",
+        "viec_nen_lam": "Giữ ấm bàn chân khi thời tiết chuyển lạnh, ngủ đủ giấc và tập thể lực vừa sức."
+      },
+      "sau": {
+        "loi": [
+          "Bạn thường cần thêm thời gian hồi sức sau những đợt thức khuya hoặc gắng sức lâu. Giữ ấm lưng chân và ngủ đều sẽ hợp hơn cố làm tới kiệt sức.",
+          "Nhịp nghỉ ngơi đáng được giữ kỹ, nhất là khi trời lạnh và việc nhiều. Bạn nên lượng sức, tránh kéo dài những đêm phải thức muộn."
+        ],
+        "ly": "Thủy nổi trội được liên hệ với giữ ấm lưng chân, sức bền và khả năng hồi phục khi sinh hoạt quá sức.",
+        "viec_nen_lam": "Giữ ấm lưng chân khi trời lạnh, ngủ đều và tránh dồn sức về đêm."
+      }
+    },
+    {
+      "id": "BT.SK.YEU.MOC",
+      "truoc": {
+        "loi": [
+          "Phần liên hệ hành Mộc có thể nhắc bạn để ý việc ngồi lâu, nghỉ mắt và thả lỏng gân cơ. Không nên từ một hành ít mà suy ra cơ thể chắc chắn suy yếu.",
+          "Nếu sinh hoạt ít vận động, bạn có thể thử chia thời gian ngồi thành những quãng ngắn hơn, phù hợp với thể trạng thực tế."
+        ],
+        "ly": "Mộc yếu dưới 10% nhắc bạn quan tâm thêm tới độ dẻo dai của gân cơ, cổ vai gáy và thời gian nghỉ cho mắt.",
+        "viec_nen_lam": "Đứng dậy vươn vai mỗi giờ làm việc và tăng vận động ngoài trời."
+      },
+      "sau": {
+        "loi": [
+          "Gân cơ và vùng cổ vai thường dễ mỏi nếu bạn ít vận động hoặc giữ một tư thế quá lâu. Nên dành những quãng ngắn để vươn vai và nghỉ mắt.",
+          "Bạn cần chăm chút sự dẻo dai qua những hoạt động vừa sức và đều đặn. Tránh để việc tập trung lâu khiến mình quên đổi tư thế hoặc cho mắt nghỉ."
+        ],
+        "ly": "Mộc mỏng được liên hệ với độ dẻo dai của gân cơ, cổ vai gáy và nhu cầu nghỉ mắt.",
+        "viec_nen_lam": "Duy trì vận động nhẹ, thay đổi tư thế ngồi và cho mắt nghỉ sau lúc tập trung."
+      }
+    },
+    {
+      "id": "BT.SK.YEU.HOA",
+      "truoc": {
+        "loi": [
+          "Điều đáng theo dõi là bạn có nghỉ đủ và giữ được hứng thú trong sinh hoạt hằng ngày hay không. Hành Hỏa ít không phải bằng chứng về tình trạng tuần hoàn.",
+          "Nếp ngủ nghỉ và mức vận động nên được chọn theo tuổi, sức khỏe hiện tại và lời tư vấn chuyên môn khi cần."
+        ],
+        "ly": "Hỏa yếu dưới 10% gợi ý cần chú ý tuần hoàn máu, giữ ấm tay chân và ánh sáng sinh hoạt.",
+        "viec_nen_lam": "Tập thể dục nhịp nhẹ để tăng tuần hoàn và ưu tiên chỗ ở đủ ánh sáng tự nhiên."
+      },
+      "sau": {
+        "loi": [
+          "Bạn có thể thấy khó lấy lại sự hứng khởi khi nhiều ngày chỉ ngồi yên hoặc ngủ thất thường. Vận động nhẹ và nghỉ đều sẽ dễ duy trì sức sống hơn.",
+          "Sau những ngày căng thẳng, nên dành đủ thời gian để thư giãn và hồi sức. Một nếp ngủ nghỉ ổn định thường hợp hơn lúc cố quá sức, lúc nghỉ bù kéo dài."
+        ],
+        "ly": "Hỏa mỏng gợi lưu ý về nhịp ngủ nghỉ, cảm giác ấm áp và việc hồi sức sau ngày thiếu vận động.",
+        "viec_nen_lam": "Giữ giờ ngủ đều, vận động vừa sức và dành thời gian thư giãn buổi tối."
+      }
+    },
+    {
+      "id": "BT.SK.YEU.THO",
+      "truoc": {
+        "loi": [
+          "Bạn có thể dùng phần liên hệ hành Thổ để nhìn lại giờ ăn và cách ăn khi bận rộn. Đừng vì lá số mà tự quy một khó chịu tiêu hóa về hành thiếu.",
+          "Ăn uống đều đặn, phù hợp với cơ thể và quan sát những thay đổi thực tế là điều đáng chú ý ở đây."
+        ],
+        "ly": "Thổ yếu dưới 10% nhắc bạn giữ nếp ăn uống điều độ để bảo vệ dạ dày và khả năng hấp thu.",
+        "viec_nen_lam": "Không bỏ bữa sáng và hạn chế ăn vội đồ lạnh trong ngày bận rộn."
+      },
+      "sau": {
+        "loi": [
+          "Nếp ăn uống thường cần được giữ đều, nhất là những hôm bạn bận hoặc lo nghĩ nhiều. Bỏ bữa rồi ăn dồn dễ khiến cơ thể khó chịu hơn.",
+          "Bạn nên để ý cảm giác tiêu hóa khi giờ ăn thay đổi liên tục. Thu xếp những bữa vừa phải và ăn thong thả sẽ dễ giữ sự ổn định hơn."
+        ],
+        "ly": "Thổ mỏng được liên hệ với tiêu hóa và khả năng thích nghi với những thay đổi trong giờ ăn.",
+        "viec_nen_lam": "Ăn đều bữa, tránh ăn vội và chọn lượng thức ăn phù hợp với thể trạng."
+      }
+    },
+    {
+      "id": "BT.SK.YEU.KIM",
+      "truoc": {
+        "loi": [
+          "Theo cách đọc truyền thống, hành Kim gợi việc chăm lo không khí sinh hoạt và thời gian nghỉ. Một hành ít không cho phép kết luận sức đề kháng hay hô hấp kém.",
+          "Nếu thường xuyên ở nơi nhiều khói bụi, điều có ích là xem lại môi trường thực tế; không cần tìm cách bù hành bằng màu sắc hoặc đồ vật."
+        ],
+        "ly": "Kim yếu dưới 10% gợi ý chăm sóc thêm đường thở, làn da và khả năng phục hồi khi thời tiết đổi.",
+        "viec_nen_lam": "Tập hít thở sâu ngoài nơi thoáng khí và giữ vệ sinh môi trường phòng ngủ."
+      },
+      "sau": {
+        "loi": [
+          "Cổ họng, đường thở và làn da thường cần được để ý khi giao mùa. Bạn nên giữ nơi nghỉ thoáng sạch và tránh ở lâu trong không khí nhiều khói bụi.",
+          "Sau những ngày bận rộn hoặc thời tiết đổi nhanh, bạn có thể cần nghỉ kỹ hơn. Một không gian sạch, dễ thở sẽ phù hợp hơn nơi quá bí hoặc hanh khô."
+        ],
+        "ly": "Kim mỏng được liên hệ với cổ họng, đường thở, làn da và việc hồi sức khi thời tiết đổi.",
+        "viec_nen_lam": "Giữ phòng ngủ thoáng sạch, tránh khói bụi và chú ý cổ họng khi trở gió."
+      }
+    },
+    {
+      "id": "BT.SK.YEU.THUY",
+      "truoc": {
+        "loi": [
+          "Nội dung về hành Thủy chỉ gợi một lời nhắc về hồi sức và nếp sinh hoạt. Thức khuya kéo dài hoặc bỏ qua nhu cầu nghỉ là điều cần nhận biết từ đời sống.",
+          "Việc giữ tư thế thoải mái và nghỉ khi đã mệt cần dựa vào cơ thể của bạn, không dựa vào số lượng một hành."
+        ],
+        "ly": "Thủy yếu dưới 10% nhắc bạn bảo vệ giấc ngủ sâu, hệ bài tiết và bù đủ lượng nước hằng ngày.",
+        "viec_nen_lam": "Uống nước đều trong ngày và sắp xếp thời gian nghỉ ngơi phục hồi cuối tuần."
+      },
+      "sau": {
+        "loi": [
+          "Giấc ngủ sâu và thời gian hồi phục là những điều bạn nên giữ kỹ. Những đêm thức muộn liên tiếp dễ khiến sức bền giảm rõ hơn vào ngày sau.",
+          "Bạn thường cần tránh dồn sức quá lâu, nhất là khi đã thiếu ngủ. Giữ ấm lưng chân và nghỉ đủ giữa các đợt bận rộn sẽ dễ lấy lại sức hơn."
+        ],
+        "ly": "Thủy mỏng được liên hệ với giấc ngủ sâu, giữ ấm lưng chân và nhịp hồi sức sau khi gắng sức.",
+        "viec_nen_lam": "Giữ giờ ngủ ổn định, chú ý lưng chân khi trời lạnh và nghỉ đủ sau những đợt bận."
+      }
+    },
+    {
+      "id": "BT.SK.CAN_BANG",
+      "truoc": {
+        "loi": [
+          "Các hành tương đối đều không đồng nghĩa sức khỏe chắc chắn tốt. Bạn vẫn cần giữ nếp sinh hoạt phù hợp và quan tâm những thay đổi bất thường của cơ thể.",
+          "Lá số không thay việc theo dõi thể trạng; sự cân bằng ở đây chỉ mô tả cách phân bố năm hành."
+        ],
+        "ly": "Các ngũ hành phân bố tương đối đồng đều, không hành nào quá lệch tạo nền thể trạng căn bản ổn định.",
+        "viec_nen_lam": "Duy trì lịch sinh hoạt điều độ, vận động đều và khám sức khỏe định kỳ."
+      },
+      "sau": {
+        "loi": [
+          "Nền thể trạng của bạn nhìn chung khá ổn định và dễ hồi sức khi giữ nếp sinh hoạt đều. Điều đáng quý là tiếp tục chăm mình cả lúc đang thấy khỏe.",
+          "Bạn thường lấy lại sức khá thuận nếu được ăn ngủ và nghỉ ngơi đúng nếp. Sự ổn định ấy nên được gìn giữ bằng vận động vừa sức mỗi ngày."
+        ],
+        "ly": "Các hành tương đối cân đối gợi nền thể trạng ổn định, dễ hồi sức hơn khi duy trì sinh hoạt đều.",
+        "viec_nen_lam": "Giữ nếp ăn ngủ đều, vận động vừa sức và duy trì việc chăm sóc sức khỏe thường ngày."
+      }
+    },
+    {
+      "id": "BT.SK.CHIEN",
+      "truoc": {
+        "loi": [
+          "Những tương tác mạnh trong lá số có thể được dùng để suy ngẫm về cách bạn ứng xử khi căng thẳng. Không nên coi đó là bằng chứng về một tình trạng sức khỏe.",
+          "Khi nhiều việc cùng dồn lại, bạn có thể xem mình có đang bỏ qua giờ nghỉ và giữ bực bội quá lâu hay không."
+        ],
+        "ly": "Các trụ kề nhau thiên về khắc chế lẫn nhau, dễ kéo theo cảm giác mệt mỏi từng đợt lúc căng thẳng.",
+        "viec_nen_lam": "Chia ca nghỉ ngắn giữa ngày và tránh dồn nhiều lịch hẹn sát giờ nhau."
+      },
+      "sau": {
+        "loi": [
+          "Sức lực có thể lên xuống theo từng đợt căng thẳng, nhất là khi nhiều việc cùng dồn lại. Chừa khoảng nghỉ giữa các chặng bận sẽ dễ hồi phục hơn.",
+          "Bạn dễ thấy mệt sau những giai đoạn phải liên tục căng mình ứng phó. Nên thu xếp lúc nghỉ xen kẽ, thay vì đợi mọi việc xong hết mới chăm lại sức mình."
+        ],
+        "ly": "Hai hành đối ứng cùng mạnh gợi thể trạng dễ mệt theo từng đợt căng thẳng và cần khoảng nghỉ giữa các đợt bận.",
+        "viec_nen_lam": "Chừa khoảng nghỉ giữa các việc căng thẳng, không dồn nhiều lịch hẹn sát nhau."
+      }
+    },
+    {
+      "id": "BT.SK.THO_LECH",
+      "truoc": {
+        "loi": [
+          "Nhóm liên hệ hành Thổ nhắc tới nếp ăn uống, nghỉ ngơi và cảm giác ổn định trong sinh hoạt. Những khó chịu cụ thể cần được xem xét theo thực tế, không tự giải thích bằng tiết khí.",
+          "Bạn có thể bắt đầu từ việc ghi nhận giờ ăn, giờ ngủ và cảm nhận hằng ngày, thay vì tự đoán nguyên nhân từ lá số."
+        ],
+        "ly": "Thành phần Thổ dày kết hợp mùa sinh nóng khô hoặc lạnh ẩm khiến cơ thể nhạy khi thời tiết đổi đột ngột.",
+        "viec_nen_lam": "Giữ nếp ăn chín uống sạch và chọn thực đơn hợp thời tiết giao mùa."
+      },
+      "sau": {
+        "loi": [
+          "Khi trời chuyển ẩm nồm hoặc hanh nóng, cơ thể bạn thường nhạy hơn, nhất là ở đường tiêu hóa. Nên giữ bữa ăn đều và thu xếp sinh hoạt theo thời tiết.",
+          "Những thay đổi thời tiết đột ngột có thể khiến bạn thấy nặng nề hoặc ăn uống kém thoải mái. Giữ nếp ăn ngủ ổn định sẽ dễ thích nghi hơn."
+        ],
+        "ly": "Thổ dày gợi cơ thể nhạy với thời tiết ẩm nồm hoặc hanh nóng, trong đó tiêu hóa thường cần được chú ý.",
+        "viec_nen_lam": "Giữ bữa ăn điều độ, ăn chín uống sạch và điều chỉnh sinh hoạt khi trời đổi ẩm hoặc nóng khô."
+      }
+    }
+  ],
+  "cham_truoc": {
+    "tong_la_so": 50,
+    "dat_tat_ca_10_cong": 50,
+    "thong_ke_cong": {
+      "g10_do_dai_du_chuong": 50,
+      "g1_truy_nguyen": 50,
+      "g2_chip_sang_85": 50,
+      "g3_da_soat": 50,
+      "g4_mau_thuan_0": 50,
+      "g5_lap_4gram_2": 50,
+      "g6_tat_dinh": 50,
+      "g7_lint_chan_0": 50,
+      "g8_khuyen_cao_7": 50,
+      "g9_pham_vi_0": 50
+    },
+    "ti_le_chip_min": 96.61,
+    "ti_le_chip_tb": 99.17,
+    "ti_le_chip_max": 100.0,
+    "tong_tu_min": 1795,
+    "tong_tu_tb": 1964.6,
+    "tong_tu_max": 2162,
+    "ca_khong_dat": []
+  },
+  "cham_sau": {
+    "tong_la_so": 50,
+    "dat_tat_ca_10_cong": 50,
+    "thong_ke_cong": {
+      "g10_do_dai_du_chuong": 50,
+      "g1_truy_nguyen": 50,
+      "g2_chip_sang_85": 50,
+      "g3_da_soat": 50,
+      "g4_mau_thuan_0": 50,
+      "g5_lap_4gram_2": 50,
+      "g6_tat_dinh": 50,
+      "g7_lint_chan_0": 50,
+      "g8_khuyen_cao_7": 50,
+      "g9_pham_vi_0": 50
+    },
+    "ti_le_chip_min": 96.75,
+    "ti_le_chip_tb": 99.04,
+    "ti_le_chip_max": 100.0,
+    "tong_tu_min": 1310,
+    "tong_tu_tb": 1435.9,
+    "tong_tu_max": 1603,
+    "ca_khong_dat": []
+  }
+}

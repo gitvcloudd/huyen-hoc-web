@@ -15,7 +15,8 @@ import HoiAI from "@/components/khung/HoiAI";
 import { DS, datHash, docHash, duongDan, duongDanSua, ngayHien, soTrongKhoang, tieuDeHoSo, type HoSo } from "@/lib/ho-so";
 import { namXemTuVi } from "@/lib/nam-xem";
 import { DONG_PHIEN_BAN } from "@/lib/phien-ban";
-import { chuanBiIn, docAnTen, ghiAnTen, giuIn, sinhIn, tenIn } from "@/lib/in";
+import { useScrollSpy } from "@/lib/use-scroll-spy";
+import { chuanBiIn, docAnTen, ghiAnTen, giuIn, inAnToan, sinhIn, tenIn } from "@/lib/in";
 import { luanTuViNen, type BaiLuanNen } from "@/lib/luan/tu-vi";
 import { tuLaSoSangDacTrung } from "@/lib/luan/tu-vi/dac-trung";
 import { taiGoiTuVi, type GoiTuVi } from "@/lib/luan/tu-vi/tai-goi";
@@ -74,6 +75,7 @@ export default function TrangTuVi({
   const [taiMo, setTaiMo] = useState(false);
   const [anNgay, setAnNgay] = useState(false);
   const [aiMo, setAiMo] = useState(false);
+  const [baoXuat, setBaoXuat] = useState("");
   const [xuat, setXuat] = useState<null | "png" | "in">(null);
   const [anTen, setAnTen] = useState(docAnTen);
   const [hep, setHep] = useState(false);
@@ -172,6 +174,7 @@ export default function TrangTuVi({
     chepTimer.current = setTimeout(() => setDaChepAI(false), 2200);
   }, [m, van, vc, baiNen, anTen, anNgay]);
 
+  useScrollSpy(kieuDoc === "lien", ".tv-ch-sec", setTab, baiNen);
   const moSaoTuNut = useCallback((e: React.MouseEvent<HTMLElement>, info: Omit<ThongTinSaoMo, "rect">) => {
     e.stopPropagation();
     const el = e.currentTarget;
@@ -293,8 +296,8 @@ export default function TrangTuVi({
           if (e.key === "ArrowUp") { e.preventDefault(); it[(k + it.length - 1) % it.length].focus(); }
         }}
       >
-        <button type="button" role="menuitem" data-tai="png" onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhLaSo}</button>
-        <button type="button" role="menuitem" data-tai="in" onClick={() => { setTaiMo(false); setXuat("in"); }}>{Q.inBai}</button>
+        <button type="button" role="menuitem" data-tai="png" disabled={xuat !== null} onClick={() => { setTaiMo(false); setXuat("png"); }}>{C.anhLaSo}</button>
+        <button type="button" role="menuitem" data-tai="in" disabled={trangThaiLuan === "loi" || xuat !== null} onClick={() => { setTaiMo(false); setXuat("in"); }}>{Q.inBai}</button>
         <button type="button" role="menuitem" data-tai="ai" onClick={() => { setTaiMo(false); void xuLyChepAI(); }}>{daChepAI ? Q.daChepAI : Q.chepAIMenu}</button>
         {tenIn(hs, false) ? (
           <button type="button" role="menuitemcheckbox" aria-checked={anTen} data-tai="an" className="tai-an" onClick={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}>
@@ -335,7 +338,7 @@ export default function TrangTuVi({
               <span className="alt-eyebrow">BÀN LÁ SỐ MƯỜI HAI CUNG · NAM PHÁI</span>
               <h2 className="kq-h2">
                 Lá số Tử Vi{" "}
-                <em>{hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten : ngayHien(hs)}</em>
+                <em>{anNgay ? `Năm ${m.namCC} · ${m.amDuong}` : hs.ten && hs.ten !== "Lá số mẫu" ? hs.ten : ngayHien(hs)}</em>
               </h2>
             </div>
             <div className="kq-head-tools">
@@ -349,7 +352,7 @@ export default function TrangTuVi({
           </div>
 
           <div className={anNgay ? "an-ngay" : undefined}>
-            <LaSo
+            <LaSo anNgay={anNgay}
               m={m}
               van={van}
               sel={sel}
@@ -386,7 +389,7 @@ export default function TrangTuVi({
                   <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 3v10M3 8h10" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" /></svg>
                   Phóng to 2×
                 </button>
-                <button type="button" id="taiM" className="tv-pill-btn tv-pill-pri" onClick={() => setXuat("png")}>
+                <button type="button" id="taiM" disabled={xuat !== null} className="tv-pill-btn tv-pill-pri" onClick={() => setXuat("png")}>
                   {ICO.tai}
                   Tải ảnh lá số
                 </button>
@@ -412,8 +415,7 @@ export default function TrangTuVi({
             <span className="alt-eyebrow">{sel == null ? "CUNG MỆNH MẶC ĐỊNH" : "CUNG ĐANG CHỌN"}</span>
             <h2>
               Cung {cungXem.name}
-              {cungXem.life ? <span className="tv-xem-seal han" lang="zh" aria-hidden="true">命</span> : null}
-              {cungXem.body ? <span className="tv-xem-seal is-than han" lang="zh" aria-hidden="true">身</span> : null}
+              {cungXem.body ? <span className="tv-xem-seal is-than" aria-hidden="true">Thân</span> : null}
             </h2>
             <p className="tv-xem-mo">{C.cungNoiVe(cungXem.name, CUNG[cungXem.name])}</p>
             <dl className="tv-xem-kv">
@@ -588,7 +590,7 @@ export default function TrangTuVi({
                   className={`tv-th-box tv-sao-btn is-${HOA_CLS[loai]}`}
                   data-sao={tt ? tt.sao : label}
                   aria-expanded={saoXem?.ten === (tt ? tt.sao : label) && saoXem?.hoa === loai}
-                  onClick={(e) => moSaoTuNut(e, { ten: tt ? tt.sao : label, hoa: loai, cung: tt?.cung })}
+                  onClick={(e) => moSaoTuNut(e, { ten: tt ? tt.sao : label, hoa: loai, cung: tt?.cung, br: m.palaces.flatMap(p => [...p.major, ...p.good, ...p.bad, ...p.misc]).find(s => s.name === tt?.sao)?.br })}
                 >
                   <span className={`hoa hoa-${HOA_CLS[loai]}`}>{label}</span>
                   <b>{tt ? tt.sao : "—"}</b>
@@ -711,6 +713,8 @@ export default function TrangTuVi({
         coAnTen={!!tenIn(hs, false)}
         anTen={anTen}
         onDoiAnTen={() => { ghiAnTen(!anTen); setAnTen(!anTen); }}
+        choAnh={xuat !== null}
+        choIn={trangThaiLuan === "loi" || xuat !== null}
       />
       <PopoverSao
         info={saoXem}
@@ -721,8 +725,9 @@ export default function TrangTuVi({
         }}
       />
 
+      <p className="xuat-bao" role="alert">{baoXuat}</p>
       {zoom ? (
-        <LopPhong
+        <LopPhong anNgay={anNgay}
           m={m}
           van={van}
           sel={sel}
@@ -733,7 +738,7 @@ export default function TrangTuVi({
       ) : null}
       {xuat ? (
         <Xuat
-          kieu={xuat}
+          onLoi={setBaoXuat} anNgay={anNgay} kieu={xuat}
           m={m}
           van={van}
           hs={hs}
@@ -750,7 +755,7 @@ export default function TrangTuVi({
 }
 
 /** Lá số phóng to toàn màn (khởi tạo 2× theo nút "Phóng to 2×"). */
-function LopPhong({ m, van, sel, an, onSelect, onDong }: { m: TLaSo; van: ReturnType<typeof tinhVan>; sel: number | null; an: string; onSelect: (i: number | null) => void; onDong: () => void }) {
+function LopPhong({ anNgay, m, van, sel, an, onSelect, onDong }: { anNgay?: boolean; m: TLaSo; van: ReturnType<typeof tinhVan>; sel: number | null; an: string; onSelect: (i: number | null) => void; onDong: () => void }) {
   const [k, setK] = useState(2);
   const s = useRef<HTMLDivElement>(null), z = useRef<HTMLDivElement>(null), kRef = useRef(2);
   const datK = useCallback((nk: number, mx?: number, my?: number) => {
@@ -841,7 +846,7 @@ function LopPhong({ m, van, sel, an, onSelect, onDong }: { m: TLaSo; van: Return
         <button type="button" data-z="x" onClick={onDong}>{C.dong}</button>
       </div>
       <div className="zm-s" id="zms" ref={s}>
-        <LaSo m={m} van={van} sel={sel} an={an} onSelect={onSelect} id="chz" frId="frz" />
+        <LaSo anNgay={anNgay} m={m} van={van} sel={sel} an={an} onSelect={onSelect} id="chz" frId="frz" />
       </div>
     </div>,
     document.body
@@ -849,14 +854,15 @@ function LopPhong({ m, van, sel, an, onSelect, onDong }: { m: TLaSo; van: Return
 }
 
 function Xuat({
-  kieu, m, van, hs, anTen, tenFile, baiNen, trangThaiLuan, onThuLai, onXong,
+  anNgay, kieu, m, van, hs, anTen, tenFile, baiNen, trangThaiLuan, onThuLai, onLoi, onXong,
 }: {
-  kieu: "png" | "in"; m: TLaSo; van: ReturnType<typeof tinhVan>; hs: HoSo; anTen: boolean; tenFile: string;
-  baiNen: BaiLuanNen | null; trangThaiLuan: TrangThaiLuan; onThuLai: () => void; onXong: () => void;
+  anNgay: boolean; kieu: "png" | "in"; m: TLaSo; van: ReturnType<typeof tinhVan>; hs: HoSo; anTen: boolean; tenFile: string;
+  baiNen: BaiLuanNen | null; trangThaiLuan: TrangThaiLuan; onThuLai: () => void; onLoi: (s: string) => void; onXong: () => void;
 }) {
   const goc = useRef<HTMLDivElement>(null);
   useEffect(() => {
     let huy = false;
+    let huyIn: (() => void) | undefined;
     if (kieu === "in" && trangThaiLuan === "dang" && !baiNen) return;
     (async () => {
       await document.fonts.ready;
@@ -874,17 +880,15 @@ function Xuat({
           document.body.appendChild(a);
           a.click();
           a.remove();
-        } finally { onXong(); }
+        } catch { onLoi("Chưa tải được ảnh. Bạn thử lại nhé."); } finally { onXong(); }
       } else {
         const don = chuanBiIn({ mon: "Tử Vi", sinh: sinhIn(hs, m.inp.gio || "giờ " + m.gioChi), namXem: m.viewYear, phienBan: DONG_PHIEN_BAN });
         if (giuIn()) return;
-        const xong = () => { removeEventListener("afterprint", xong); don(); onXong(); };
-        addEventListener("afterprint", xong);
-        window.print();
+        huyIn = inAnToan(don, onXong);
       }
     })();
-    return () => { huy = true; };
-  }, [kieu, onXong, tenFile, hs, m, baiNen, trangThaiLuan]);
+    return () => { huy = true; huyIn?.(); };
+  }, [kieu, onLoi, onXong, tenFile, hs, m, baiNen, trangThaiLuan]);
 
   const [y, mo, d] = m.date.split("-");
   const mXuat = anTen ? { ...m, ten: "" } : m;
@@ -892,7 +896,7 @@ function Xuat({
     return createPortal(
       <div className="xuat" aria-hidden="true" ref={goc}>
         <div style={{ width: W0 }} className="tv-xk">
-          <LaSo m={mXuat} van={van} sel={null} />
+          <LaSo anNgay={anNgay} m={mXuat} van={van} sel={null} />
           <p className="pb">{TEN_TRANG} · {DONG_PHIEN_BAN} · năm xem {m.viewYear}</p>
         </div>
       </div>,
@@ -905,7 +909,7 @@ function Xuat({
         <b>{C.inTieuDe}<small>{TEN_TRANG}</small></b>
         <span>{tenIn(hs, anTen) ? tenIn(hs, anTen) + ", " : ""}{+d}/{+mo}/{y}, {m.inp.gio || "giờ " + m.gioChi}, {m.inp.gt === "nu" ? "nữ" : "nam"} · năm xem {m.viewYear}</span>
       </div>
-      <div className="in-ls"><div style={{ width: IN_W }}><LaSo m={mXuat} van={van} sel={null} /></div></div>
+      <div className="in-ls"><div style={{ width: IN_W }}><LaSo anNgay={anNgay} m={mXuat} van={van} sel={null} /></div></div>
       <div className="in-luan">
         {TABS.map(([k]) => (
           <div key={k} className="in-ch">

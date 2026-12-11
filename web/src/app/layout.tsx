@@ -9,6 +9,7 @@ import "@/styles/alt-tu-vi.css";
 import "@/styles/bat-tu.css";
 import "@/styles/in.css";
 import KhaiMon from "@/components/khung/KhaiMon";
+import HieuUngCuon from "@/components/khung/HieuUngCuon";
 import { KHAI_MON_SCRIPT, THEME_SCRIPT } from "@/lib/theme";
 import { MO_TA_TRANG, TEN_TRANG } from "@/chu/vi";
 
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <KhaiMon />
+        <HieuUngCuon />
         {children}
       </body>
     </html>

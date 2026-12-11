@@ -18,7 +18,7 @@ const TEN = "Kiểm Thử In";
 const coTen = (u) => u.replace(/&ten=[^&]*/, "") + "&ten=" + encodeURIComponent(TEN);
 const MON = [
   { k: "tu-vi", ten: "Tử Vi", url: TU_VI, sinh: "19/9/1990, 20:00, nam", cho: "#ch .cell", trang: [2, 40], han: [], cuoiLaSo: "Tứ Hóa" },
-  { k: "bat-tu", ten: "Bát Tự", url: BAT_TU, sinh: "12/8/1994, 07:20, nữ", cho: "#ban .bt-tru", trang: [2, 60], han: ["甲", "戌", "壬", "申", "庚", "午", "辰"], cuoiLaSo: "Thân vượng hay nhược" },
+  { k: "bat-tu", ten: "Bát Tự", url: BAT_TU, sinh: "12/8/1994, 07:20, nữ", cho: "#ban .bt-tru", trang: [2, 32], han: ["甲", "戌", "壬", "申", "庚", "午", "辰"], cuoiLaSo: "Thân vượng hay nhược" },
 ];
 const DAU_VIET = /[ăâđêôơưấầẩẫậắằẳẵặếềểễệốồổỗộớờởỡợứừửữựíìỉĩịúùủũụýỳỷỹỵáàảãạéèẻẽẹóòỏõọ]/giu;
 

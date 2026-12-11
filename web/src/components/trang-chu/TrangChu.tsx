@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
+import NetKhac from "@/components/khung/NetKhac";
 import { preload } from "react-dom";
 import Link from "next/link";
 import { kinhDoMatTroi, TIET_KHI_TABLE } from "@nhatnguyet/am-lich";
@@ -31,14 +32,14 @@ const TAI_TRANH = `(() => {
 
 const QUYEN = [
   {
-    mon: "tu-vi", href: "/tu-vi", nhan: "Quyển Giáp · Tinh đẩu", han: "紫微斗數",
+    mon: "tu-vi", href: "/tu-vi", nhan: "Quyển Giáp · Tinh đẩu", han: "12 cung · Tam hợp · Tứ hóa",
     ten: "Tử Vi Đẩu Số Nam Phái",
     moTa: "Lập mười hai cung theo Tam hợp và Tứ Hóa. Đọc mười ba chương luận giải, từ tính cách và sự nghiệp đến nhà đất, gia đình.",
     trich: "Bạn có dáng của người đứng đầu: tự trọng, quen tự quyết, không thích bị sai bảo.",
-    ghiChu: "Đối chiếu 4.128 luật từ 14 bộ sách gốc", nut: "Bước vào Quyển Tử Vi",
+    ghiChu: "Đối chiếu 4.127 luật từ 14 bộ sách gốc", nut: "Bước vào Quyển Tử Vi",
   },
   {
-    mon: "bat-tu", href: "/bat-tu", nhan: "Quyển Ất · Khí hậu", han: "八字命理",
+    mon: "bat-tu", href: "/bat-tu", nhan: "Quyển Ất · Khí hậu", han: "Tứ trụ · Tiết khí · Điều hậu",
     ten: "Bát Tự Tử Bình Điều Hậu",
     moTa: "Xem bốn trụ theo tiết khí, tra nghĩa từng chữ và theo dõi đại vận, lưu niên, lưu nguyệt.",
     trich: "Bạn có vẻ ngoài điềm tĩnh, sống sâu sắc và giữ nhiều dự định dài hơi từ sớm.",
@@ -47,12 +48,12 @@ const QUYEN = [
 ] as const;
 
 const TIEN_ICH = [
-  { han: "曆", ten: "Nhật lịch & 12 canh giờ", moTa: "Âm dương lịch Việt Nam UTC+7 và mốc tiết khí", href: "/lich-van-nien" },
-  { han: "吉", ten: "Chọn ngày tốt", moTa: "Lọc ngày theo việc, trực, sao và tuổi gia chủ", href: "/chon-ngay-tot" },
-  { han: "歲", ten: "Phong tục xem tuổi", moTa: "Nạp âm, Thái Tuế, Tam Tai và xông đất đầu năm", href: "/xem-tuoi" },
+  { han: "lich", ten: "Nhật lịch & 12 canh giờ", moTa: "Âm dương lịch Việt Nam UTC+7 và mốc tiết khí", href: "/lich-van-nien" },
+  { han: "cat", ten: "Chọn ngày tốt", moTa: "Lọc ngày theo việc, trực, sao và tuổi gia chủ", href: "/chon-ngay-tot" },
+  { han: "nien", ten: "Phong tục xem tuổi", moTa: "Nạp âm, Thái Tuế, Tam Tai và xông đất đầu năm", href: "/xem-tuoi" },
 ] as const;
 
-const SAO = [[62, 70], [105, 55], [147, 64], [185, 79], [216, 109], [258, 100], [281, 68]] as const;
+const SAO = [[78, 98], [118, 76], [158, 86], [194, 98], [222, 122], [262, 114], [284, 85]] as const;
 const TU_TRU = [
   { ten: "Năm", can: "戊", chi: "寅", hanh: "tho" },
   { ten: "Tháng", can: "壬", chi: "戌", hanh: "thuy" },
@@ -63,13 +64,14 @@ const TU_TRU = [
 function BiaSach({ tuVi }: { tuVi: boolean }) {
   return tuVi ? (
     <svg className="book-tinh-do" viewBox="0 0 620 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-      <path className="book-lop-gan" d="M0 146C126 94 190 124 286 137S431 152 518 112s96-11 102-3v51H0Z" />
-      <path className="book-lop-xa" d="M64 160c107-40 202-24 319-8 122 16 209-32 237-52v60Z" />
+      <g fill="#72A1B1"><path opacity=".25" d="M0 130C90 62 150 102 240 120S420 80 620 108V160H0Z"/><path opacity=".45" d="M0 148C130 106 180 160 300 132S470 114 620 138V160H0Z"/><path opacity=".70" d="M0 158C140 126 190 150 290 150S490 130 620 153V160H0Z"/></g>
+      <path d="M-30 150A260 260 0 0 1 490 150M-15 150A245 245 0 0 1 475 150" fill="none" stroke="#E5C175" opacity=".36"/>
+      <path d="M254 137c24-7 48-7 72 0m-56 9c20-5 42-5 62 0" fill="none" stroke="#FAFDFE" strokeWidth="1" opacity=".26"/>
       <g className="book-bac-dau">
         <polyline points={SAO.map(([x, y]) => x + "," + y).join(" ")} />
         {SAO.map(([x, y]) => <circle key={x} cx={x} cy={y} r="3.4" />)}
       </g>
-      <g className="book-tam-phuong" transform="translate(410 80)">
+      <g className="book-tam-phuong" transform="translate(454 84) scale(0.84)">
         <circle r="64" /><circle r="48" className="book-vong-dut" />
         <path d="M0-56 50 28-50 28Z" />
         <path className="book-net-xung" d="M0-56V64" />
@@ -79,10 +81,12 @@ function BiaSach({ tuVi }: { tuVi: boolean }) {
     </svg>
   ) : (
     <>
-      <svg className="book-son-thuy" viewBox="0 0 620 160" preserveAspectRatio="none" aria-hidden="true">
-        <path className="book-lop-gan" d="M0 146 74 76 151 121 231 54 316 103 401 61 486 115 620 78V160H0Z" />
-        <path className="book-lop-xa" d="M0 155 98 104 202 136 312 85 419 130 523 95 620 105V160H0Z" />
-        <path className="book-dinh-nui" d="m44 104 30-28 30 18m89-10 38-30 34 20" />
+      <svg className="book-son-thuy" viewBox="0 0 620 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><radialGradient id="bt-sun"><stop stopColor="#F4D996" stopOpacity=".6"/><stop offset="1" stopColor="#E5C175" stopOpacity="0"/></radialGradient></defs><circle cx="156" cy="64" r="26" fill="url(#bt-sun)"/>
+        <path fill="#669CA9" opacity=".4" d="M0 118C50 114 65 42 104 65S153 103 191 63 245 46 278 83 352 101 400 68 514 88 620 61V160H0Z"/>
+        <path fill="#39788E" opacity=".65" d="M0 138C65 136 96 70 138 88S198 133 243 96 313 86 359 111 483 80 620 100V160H0Z"/>
+        <path fill="#143C52" d="M0 154C73 131 100 145 146 129S221 112 269 140 400 115 470 142 560 125 620 144V160H0Z"/>
+        <path d="M19 113C57 97 78 57 104 65S153 103 191 63M8 150h78m-45 5h93m20-5h63" fill="none" stroke="#E5C175" strokeWidth=".8" opacity=".55"/>
       </svg>
       <div className="book-tu-tru" aria-hidden="true">
         {TU_TRU.map((tru) => (
@@ -114,7 +118,7 @@ function SongQuyen() {
                 <span className="book-nhan">{q.nhan}</span>
               </div>
               <div className="book-body">
-                <div className="book-title"><h3>{q.ten}</h3><span className="han" lang="zh-Hant" aria-hidden="true">{q.han}</span></div>
+                <div className="book-title"><h3>{q.ten}</h3><span className="book-phu">{q.han}</span></div>
                 <p>{q.moTa}</p>
                 <blockquote>“{q.trich}”</blockquote>
                 <div className="book-foot">
@@ -128,7 +132,7 @@ function SongQuyen() {
         <nav className="trio-grid" aria-label="Tiện ích lịch pháp">
           {TIEN_ICH.map((t) => (
             <Link key={t.href} href={t.href} className="trio-cell">
-              <span className="trio-an han" lang="zh-Hant" aria-hidden="true">{t.han}</span>
+              <span className="trio-an"><NetKhac loai={t.han} /></span>
               <span><strong>{t.ten}</strong><small>{t.moTa}</small></span>
             </Link>
           ))}
@@ -284,11 +288,13 @@ export default function TrangChu() {
               <h1 id="home-title">Ngước nhìn tinh đẩu, <em>cúi xét tứ thời</em></h1>
               <p className="home-hero-sub">Luận giải Tử Vi Đẩu Số và Bát Tự Tử Bình bằng tiếng Việt rõ ràng, có căn cứ từ sách xưa.</p>
             </div>
-            <ThienVienDiaPhuongSvg ngay={ngay} tiet={tiet.ten} />
+            <ThienVienDiaPhuongSvg ngay={ngay} tiet={tiet.ten} canhGioHienTai={canhGioHienTai} />
             <div className="home-hero-actions">
               <Link className="alt-btn-pri" href="/tu-vi">Khởi lập lá số Tử Vi <span aria-hidden="true">→</span></Link>
               <Link className="alt-btn-sec" href="/bat-tu">Khởi lập bàn Tứ Trụ Bát Tự <span aria-hidden="true">→</span></Link>
             </div>
+          </div>
+          <div className="alt-in">
             <DaiTietKhi kinhDo={kinhDo} index={tiet.index} />
           </div>
         </section>

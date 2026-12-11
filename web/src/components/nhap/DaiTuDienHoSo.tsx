@@ -1,7 +1,8 @@
 "use client";
 /* Dải mỏng tự điền từ Hồ sơ của tôi (rộng đủ 1240px, nằm ngay trên biểu mẫu nhập của /tu-vi và /bat-tu). */
 import Link from "next/link";
-import { useDanhSach } from "@/components/khung/DaLap";
+import NetKhac from "@/components/khung/NetKhac";
+import { useDanhSach } from "@/lib/use-ho-so";
 import { ngayHien, type HoSo } from "@/lib/ho-so";
 
 export default function DaiTuDienHoSo({
@@ -16,7 +17,7 @@ export default function DaiTuDienHoSo({
   return (
     <div className="hs-dai" role="region" aria-label="Tự điền từ Hồ sơ của tôi">
       <div className="hs-dai-l">
-        <span className="hs-dai-an han" lang="zh" aria-hidden="true">命</span>
+        <span className="hs-dai-an" aria-hidden="true"><NetKhac loai="sao" size={20} /></span>
         {ds.length ? (
           <div className="hs-dai-list-wrap">
             <span className="hs-dai-lbl">Điền nhanh từ Hồ sơ:</span>

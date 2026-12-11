@@ -1,8 +1,5 @@
-# Kho lời Bát Tự nền v1: Quan hệ Thiên can, Địa chi nguyên cục & Tổ hợp 3 trụ
-# Gắn trực tiếp với chuỗi quan_he_nguyen_cuc trên bàn Tứ Trụ qua khopQH().
-
+# R15.1: biên tập theo đặc tả; giữ điều kiện và nguồn căn cứ.
 muc_loi:
-  # ==================== THIÊN CAN HỢP & XUNG (6 cặp trụ) ====================
   - id: "BT.QH.CAN.HOP.NAM_THANG"
     loai: "cau_bo_sung"
     chuong: 2
@@ -18,13 +15,12 @@ muc_loi:
     viec_nen_lam: "Tận dụng sự đồng thuận sẵn có nhưng vẫn rà rõ giới hạn trách nhiệm riêng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Nếp sống gia đình thuở nhỏ và môi trường bạn học làm ăn lúc trưởng thành có sự liên kết khá thuận. Người lớn trong nhà và những người bạn sớm quen biết dễ tìm thấy tiếng nói chung khi hỗ trợ hướng đi của bạn."
-      - "Chặng chuyển từ sự chăm lo của gia đình sang bước tự lập nghề nghiệp diễn ra tương đối êm, ít bị đứt gãy đột ngột. Bạn dễ nhận được lời khuyên hoặc sự giới thiệu ban đầu từ mối quan hệ sẵn có của người thân."
-
+      - "Nếp nhà và môi trường học hành, làm việc thời trẻ thường có chỗ gần gũi. Người thân và những người bạn sớm quen dễ cùng ủng hộ hướng đi của bạn."
+      - "Những điều quen thuộc từ gia đình thường không quá xa với môi trường bạn bước vào thời trẻ. Sự ủng hộ của người lớn và bạn bè có thể cùng hướng về một lựa chọn."
   - id: "BT.QH.CAN.XUNG.NAM_THANG"
     loai: "cau_bo_sung"
     chuong: 2
@@ -40,13 +36,12 @@ muc_loi:
     viec_nen_lam: "Trao đổi thẳng thắn trên tinh thần tôn trọng và sớm chứng minh kết quả bằng hành động thực tế."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Kỳ vọng ban đầu của gia đình và lựa chọn môi trường làm việc thực tế của bạn dễ có điểm lệch nhau. Từ thời trẻ, bạn thường phải giải thích khá nhiều để người lớn hiểu rõ con đường mình đang theo đuổi."
-      - "Sự khác biệt góc nhìn giữa thế hệ trước và hoàn cảnh bên ngoài buộc bạn sớm hình thành tính tự quyết. Khi giữ thái độ bình tĩnh lắng nghe mà vẫn làm tới nơi tới chốn, mọi người sẽ dần tin vào lựa chọn của bạn."
-
+      - "Con đường bạn chọn có thể khác điều gia đình mong đợi. Từ thời trẻ, bạn đã phải giải thích khá nhiều để người lớn hiểu và yên tâm hơn."
+      - "Bạn có thể muốn một hướng đi khác với sự sắp đặt ban đầu của gia đình. Điều khó không chỉ là tự quyết, mà còn là nói sao để người thân hiểu mình."
   - id: "BT.QH.CAN.HOP.NAM_NGAY"
     loai: "cau_bo_sung"
     chuong: 2
@@ -62,13 +57,12 @@ muc_loi:
     viec_nen_lam: "Giữ sự gắn kết tình cảm với gia đình nhưng tách bạch quyền tự quyết cá nhân."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có sợi dây tình cảm gắn bó rõ với cha mẹ, người lớn tuổi hoặc những giá trị truyền thống từ thời thơ ấu. Trong nhiều lựa chọn quan trọng, bạn thường cân nhắc kỹ xem quyết định ấy có làm người thân yên lòng hay không."
-      - "Nhờ dễ tạo thiện cảm với người đi trước, bạn hay nhận được sự nâng đỡ về tinh thần hoặc kinh nghiệm sống từ gia đình. Chỉ cần chú ý giữ quyền tự chủ trước những quyết định lớn của đời mình."
-
+      - "Tình cảm với cha mẹ và những điều được dạy thuở nhỏ có ảnh hưởng sâu tới bạn. Trước việc lớn, bạn thường nghĩ cả tới sự yên lòng của người thân."
+      - "Ý kiến cha mẹ và những giá trị từ nếp nhà thường có sức nặng trong lòng bạn. Dù chọn cách riêng, bạn vẫn mong người lớn được yên tâm."
   - id: "BT.QH.CAN.XUNG.NAM_NGAY"
     loai: "cau_bo_sung"
     chuong: 4
@@ -76,7 +70,7 @@ muc_loi:
     chu_de: "tien_bac"
     cuc: "hai_mat"
     muc: 2
-    do_chac: "nói thẳng"
+    do_chac: "nói kèm điều kiện"
     xung_ho: "ban"
     ma_the: "PL-02"
     nguon_can_cu:
@@ -85,13 +79,12 @@ muc_loi:
     viec_nen_lam: "Mọi giao dịch hay cam kết tiền bạc liên quan tới nhiều bên đều nên xác nhận bằng văn bản."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn hay rơi vào thế phải tự bảo vệ quan điểm hoặc phần công sức của mình trước sự can thiệp từ bên ngoài. Trong chuyện tiền bạc và cơ hội tốt, nếu không quy định rạch ròi từ sớm thì rất dễ gặp cảnh người khác đòi chia phần."
-      - "Quan hệ giữa bạn với người lớn tuổi hoặc đối tác sớm quen biết đôi khi xảy ra bất đồng thẳng mặt về cách chi tiêu và giữ vốn. Tách riêng tài khoản cá nhân và viết rõ mọi thỏa thuận là cách tránh hao hụt hiệu quả nhất."
-
+      - "Bạn dễ phải lên tiếng bảo vệ lựa chọn hoặc công sức của mình trước sự can thiệp bên ngoài. Với tiền bạc và việc chung, nên nói rõ phần mỗi người từ đầu."
+      - "Đôi lúc người ngoài muốn góp ý sâu vào việc bạn đã tự gây dựng. Bạn cần nói rõ điều mình có thể chia sẻ và phần thuộc quyền quyết định riêng."
   - id: "BT.QH.CAN.HOP.NAM_GIO"
     loai: "cau_bo_sung"
     chuong: 6
@@ -107,13 +100,12 @@ muc_loi:
     viec_nen_lam: "Gìn giữ những giá trị tốt của gia đình để truyền lại nhẹ nhàng cho người trẻ."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Những nếp sống đẹp từ gia đình thuở nhỏ thường được bạn giữ gìn và chắt lọc truyền lại cho lớp trẻ về sau. Cuối chặng công việc, bạn dễ quay về gắn bó nhiều hơn với quê hương hoặc những giá trị quen thuộc."
-      - "Sự tiếp nối giữa các thế hệ trong nhà diễn ra tự nhiên, ít bị đứt đoạn về tình cảm dù mỗi người có lối sống riêng. Một vài thói quen tốt từ nhỏ tiếp tục giúp ích cho bạn ở tuổi nghỉ ngơi."
-
+      - "Những điều tốt đẹp từ nếp nhà cũ thường được bạn giữ lại cho thế hệ sau. Càng về sau, quê hương và các giá trị quen thuộc càng có ý nghĩa với bạn."
+      - "Ở chặng sau, bạn dễ muốn gìn giữ những điều quý từ gia đình cũ. Kể lại chuyện nhà hoặc truyền một nếp sống tốt cũng là cách nối các thế hệ."
   - id: "BT.QH.CAN.XUNG.NAM_GIO"
     loai: "cau_bo_sung"
     chuong: 9
@@ -129,13 +121,12 @@ muc_loi:
     viec_nen_lam: "Chốt dứt điểm các cam kết cũ trước khi mở kế hoạch mới."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Hướng đi ở tuổi trung niên và thành quả cuối cùng của bạn thường khác khá nhiều so với kế hoạch đặt ra lúc mới khởi đầu. Những chuyện cũ từng bỏ ngỏ có lúc quay lại đòi hỏi bạn phải đứng ra giải quyết dứt điểm."
-      - "Lúc làm việc chung với nhiều nhóm khác nhau, bạn dễ thấy xung đột lợi ích giữa cam kết ban đầu và thực tế bàn giao. Kiểm tra kỹ phụ lục giấy tờ và chốt rõ trách nhiệm giúp bạn tránh kéo dài rắc rối."
-
+      - "Thành quả ở chặng sau có thể khác khá nhiều dự định lúc mới vào đời. Một vài chuyện cũ chưa giải quyết cũng dễ trở lại, khiến bạn phải nhìn nhận dứt khoát hơn."
+      - "Đường đời có thể đưa bạn tới thành quả khác dự tính ban đầu. Những việc từ trước còn dang dở nên được thu xếp dần, tránh để thành mối bận tâm về sau."
   - id: "BT.QH.CAN.HOP.THANG_NGAY"
     loai: "cau_bo_sung"
     chuong: 3
@@ -151,13 +142,12 @@ muc_loi:
     viec_nen_lam: "Chọn tổ chức hợp gu và tận dụng sự ăn ý với đồng nghiệp để tiến sâu trong chuyên môn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn dễ hòa nhập với môi trường làm việc và nhanh chóng tạo được sự ăn ý cùng đồng nghiệp hay người quản lý trực tiếp. Khi làm đúng việc hợp sở trường, công sức bạn bỏ ra thường nhanh chóng nhận lại phản hồi tích cực."
-      - "Trong công việc hằng ngày, bạn có duyên làm việc chung hoặc nhận được sự hỗ trợ khá thuận lợi từ đội ngũ xung quanh. Tuy vậy, đừng vì hợp ý nhau quá mà bỏ qua bước ghi rõ điều khoản quyền lợi."
-
+      - "Bạn dễ tìm được tiếng nói chung với đồng nghiệp hoặc người trực tiếp hướng dẫn mình. Khi đúng việc hợp sức, công sức thường được nhìn nhận khá sớm."
+      - "Khi gặp đúng người cùng làm, bạn thường sớm thấy sự ăn ý. Công việc hợp khả năng dễ đem lại cảm giác được tin tưởng và ghi nhận công sức."
   - id: "BT.QH.CAN.XUNG.THANG_NGAY"
     loai: "cau_bo_sung"
     chuong: 3
@@ -173,13 +163,12 @@ muc_loi:
     viec_nen_lam: "Tập trung vào chất lượng sản phẩm có thể đo đếm và chọn môi trường đánh giá minh bạch."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn dễ gặp áp lực cạnh tranh hoặc bất đồng quan điểm ngay trong môi trường làm việc chính của mình. Ở những nơi phân công mập mờ hay dựa vào cảm tính cá nhân, bạn càng dễ thấy căng thẳng và muốn tách ra làm riêng."
-      - "Mối quan hệ với đồng nghiệp hoặc cấp trên đôi khi hơi gắt vì bạn quen nói thẳng đúng sai trước mắt mọi người. Khi giữ tiêu chí nghiệm thu minh bạch bằng kết quả, áp lực va chạm sẽ giảm đi rõ rệt."
-
+      - "Bất đồng hoặc cạnh tranh ở chỗ làm dễ khiến bạn căng thẳng. Nếu việc phân công không rõ, mong muốn tách ra làm riêng càng mạnh hơn."
+      - "Bạn dễ thấy mệt mỏi nếu nơi làm việc thường xuyên tranh phần hoặc giao trách nhiệm không rõ. Tách ra làm riêng có thể là mong muốn, nhưng cần tính cả điều kiện thực tế."
   - id: "BT.QH.CAN.HOP.THANG_GIO"
     loai: "cau_bo_sung"
     chuong: 3
@@ -195,13 +184,12 @@ muc_loi:
     viec_nen_lam: "Kiên trì tích lũy uy tín nghề nghiệp để gặt hái thành quả rõ ở chặng giữa."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Nỗ lực công việc ở giai đoạn trưởng thành có sự liên kết tốt với thành quả bạn giữ được về sau. Khi gắn bó đủ lâu với một mảng chuyên môn, bạn dễ thấy rõ tay nghề mình ngày càng sinh giá trị bền vững."
-      - "Sự phối hợp giữa công việc bên ngoài và kế hoạch tích lũy dài hạn của bạn khá liền mạch. Nếu biết giữ đều nhịp triển khai thay vì nhảy việc quá vội, hiệu quả công sức bỏ ra sẽ tăng rõ qua từng giai đoạn."
-
+      - "Công việc theo đuổi lúc trưởng thành thường để lại thành quả có ích về sau. Gắn bó đủ lâu với một nghề, bạn dễ thấy kinh nghiệm của mình ngày càng có giá trị."
+      - "Kinh nghiệm nghề nghiệp thường tiếp tục có ích qua nhiều chặng tuổi. Bạn dễ giữ được thành quả khi kiên trì với phần chuyên môn mình thực sự hiểu."
   - id: "BT.QH.CAN.XUNG.THANG_GIO"
     loai: "cau_bo_sung"
     chuong: 4
@@ -217,13 +205,12 @@ muc_loi:
     viec_nen_lam: "Kiểm soát chặt chi phí phát sinh và trích quỹ dự phòng trước khi tái đầu tư."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Giữa việc làm ra doanh thu và khoản giữ lại được cho riêng mình đôi lúc có sự giằng co, khiến bạn phải cân nhắc kỹ trước khi mở rộng quy mô. Khi nhận các dự án mới, bạn cần tính đủ chi phí phát sinh để tránh làm nhiều nhưng lãi mỏng."
-      - "Kế hoạch nghề nghiệp và mục tiêu tích lũy của bạn dễ có lúc chệch nhịp nếu đầu tư quá vội theo cảm hứng. Luôn khóa sẵn một phần thu nhập về quỹ an toàn giúp bạn vững tâm xoay xở hơn."
-
+      - "Làm ra tiền và giữ được tiền đôi khi là hai việc khác nhau với bạn. Trước khi mở rộng làm ăn, cần tính đủ chi phí để tránh bận rộn mà phần dư quá ít."
+      - "Có lúc công việc nhiều lên mà phần tiền giữ được chưa tương xứng. Điều cần nhìn lại là chi phí và công sức thực sự, trước khi tiếp tục nhận thêm."
   - id: "BT.QH.CAN.HOP.NGAY_GIO"
     loai: "cau_bo_sung"
     chuong: 6
@@ -239,13 +226,12 @@ muc_loi:
     viec_nen_lam: "Duy trì thói quen đồng hành nhẹ nhàng với lớp trẻ và giữ sự chủ động tài chính riêng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có mối liên hệ gần gũi, dễ đồng cảm với con cái hoặc lớp cộng sự trẻ làm việc trực tiếp cùng mình. Những gì bạn gây dựng bằng tay nghề và tâm huyết thường ở lại vững vàng bên cạnh bạn ở giai đoạn về sau."
-      - "Cách bạn bày tỏ sự quan tâm tới thế hệ sau thiên về đồng hành sát sao và truyền đạt kinh nghiệm thực tế. Sự gắn kết tự nhiên ấy giúp không khí gia đình vào tuổi trung niên trở đi thêm phần ấm áp."
-
+      - "Bạn dễ gần gũi và đồng cảm với con cái hoặc người trẻ cùng làm việc. Những gì tự tay gây dựng thường tiếp tục đem lại sự vững vàng ở chặng sau."
+      - "Sự gần gũi với người trẻ thường được hình thành qua những việc cùng chia sẻ. Công sức bạn bỏ vào tay nghề và gia đình dễ tiếp tục có giá trị về sau."
   - id: "BT.QH.CAN.XUNG.NGAY_GIO"
     loai: "cau_bo_sung"
     chuong: 6
@@ -261,14 +247,12 @@ muc_loi:
     viec_nen_lam: "Lắng nghe góc nhìn của người trẻ và tách bạch kế hoạch tài chính cho tuổi nghỉ ngơi."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong cách nghĩ giữa bạn và con cái hoặc nhân sự trẻ dưới quyền dễ xuất hiện khác biệt thẳng thắn về lối sống và cách làm việc. Nếu bạn giữ thái độ cởi mở nghe hết ý của họ trước khi góp ý, khoảng cách thế hệ sẽ thu hẹp nhanh."
-      - "Bạn có xu hướng tự lo liệu mọi việc cho tới lớn tuổi thay vì trông chờ ai phục vụ hay quyết thay mình. Chuẩn bị sớm tài sản độc lập và tôn trọng tự do của thế hệ sau giúp cả hai bên cùng thoải mái."
-
-  # ==================== ĐỊA CHI HỢP, XUNG, HÌNH-HẠI-PHÁ (6 cặp trụ) ====================
+      - "Khác biệt thế hệ dễ lộ rõ trong cách sống và làm việc. Nghe hết ý người trẻ trước khi góp ý sẽ khiến cuộc trò chuyện bớt thành tranh luận."
+      - "Bạn và lớp trẻ có thể nói thẳng những khác biệt về cách nghĩ. Không cần đồng ý mọi điều, nhưng nghe hết lý do của nhau sẽ bớt cảm giác bị phủ nhận."
   - id: "BT.QH.CHI.HOP.NAM_THANG"
     loai: "cau_bo_sung"
     chuong: 2
@@ -284,13 +268,12 @@ muc_loi:
     viec_nen_lam: "Duy trì sự quan tâm thăm hỏi gia đình dù công việc bận rộn."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Hoàn cảnh gia đình và mối liên hệ với anh chị em thời trẻ có sự gắn bó hỗ trợ nhau tương đối thuận. Bạn thường mang theo nhiều thói quen tốt từ nếp nhà cũ vào cách làm việc của bản thân sau này."
-      - "Sự ổn định ở chặng lớn lên giúp bạn có chỗ tựa tinh thần tương đối vững trước khi tự bước ra xã hội. Những dịp họp mặt gia đình vẫn là nơi giữ được nhiều sự sẻ chia thiết thực."
-
+      - "Nếp nhà và tình anh chị em thuở nhỏ thường có sự nâng đỡ lẫn nhau. Bạn dễ mang những thói quen tốt ấy vào cách sống khi trưởng thành."
+      - "Gia đình và anh chị em thời trẻ thường là chỗ nâng đỡ khá gần gũi. Những thói quen tốt học từ nhà dễ được bạn giữ lại trong công việc sau này."
   - id: "BT.QH.CHI.XUNG.NAM_THANG"
     loai: "cau_bo_sung"
     chuong: 2
@@ -306,13 +289,12 @@ muc_loi:
     viec_nen_lam: "Chủ động rèn tính tự lập từ sớm và giữ không khí trao đổi nhẹ nhàng với người thân."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Từ thuở thiếu niên đến đầu tuổi trưởng thành, hoàn cảnh sống hay môi trường học tập quanh gia đình dễ có đợt xáo trộn hoặc di chuyển đáng nhớ. Chính sự thay đổi ấy giúp bạn sớm trưởng thành và ít ỷ lại vào người thân."
-      - "Quan điểm sống giữa thế hệ trước và thế hệ trẻ trong nhà dễ va chạm nhau về cách sắp đặt tương lai. Khi bạn tự lập được công việc và chỗ ở riêng, sợi dây gia đình lại trở nên hòa nhã hơn."
-
+      - "Thời trẻ có thể có một lần đổi chỗ ở, trường học hoặc nếp sinh hoạt đáng nhớ. Qua thay đổi, bạn sớm học được cách thích nghi và tự lo liệu."
+      - "Một thay đổi đáng kể thời trẻ có thể khiến bạn rời điều quen thuộc sớm hơn mong muốn. Qua việc học cách xoay xở, sự độc lập của bạn dần rõ hơn."
   - id: "BT.QH.CHI.HHP.NAM_THANG"
     loai: "cau_bo_sung"
     chuong: 2
@@ -328,13 +310,12 @@ muc_loi:
     viec_nen_lam: "Tránh để hiểu lầm nhỏ kéo dài, ưu tiên nói chuyện nhẹ nhàng rõ ý."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong mối quan hệ gần gũi với anh chị em hoặc người thân thuở nhỏ đôi lúc có những bất đồng lặt vặt vì mỗi người một tính. Giữ ranh giới sinh hoạt rõ ràng và ít can thiệp vào lựa chọn cá nhân của nhau sẽ giữ được hòa khí."
-      - "Gia đình bên cha mẹ tuy quan tâm nhưng cách bộc lộ đôi lúc chưa thật khéo, dễ tạo cảm giác hơi áp lực cho bạn thời trẻ. Tự chủ sớm về lịch trình riêng giúp đôi bên bớt cọ xát."
-
+      - "Người thân cùng thế hệ đôi khi bất đồng vì khác tính, dù vẫn thương nhau. Tôn trọng giờ giấc và lựa chọn riêng sẽ bớt những va chạm nhỏ trong nhà."
+      - "Anh chị em hoặc người thân cùng lứa đôi khi khó chịu vì những điều rất nhỏ. Mỗi người có một nếp sống; bớt can thiệp sâu thường dễ giữ tình cảm hơn."
   - id: "BT.QH.CHI.HOP.NAM_NGAY"
     loai: "cau_bo_sung"
     chuong: 5
@@ -350,13 +331,12 @@ muc_loi:
     viec_nen_lam: "Cân bằng thời gian và tài chính giữa gia đình riêng và gia đình hai bên."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Chuyện hôn nhân hay đời sống riêng của bạn thường giữ được sự kết nối gần gũi với gia đình lớn và người thân hai bên. Tuy vậy, khi xử lý việc chung, bạn cần lắng nghe ý kiến bạn đời trước để đôi bên đều thấy được tôn trọng."
-      - "Sự nâng đỡ hoặc gắn kết giữa nếp nhà cũ và tổ ấm riêng giúp bạn đỡ đơn độc lúc cần người trông nom hỗ trợ. Cân đối hợp lý trách nhiệm hai phía sẽ giữ không khí gia đình hài hòa."
-
+      - "Gia đình riêng thường giữ sự gần gũi với cha mẹ và họ hàng hai bên. Khi bàn việc chung, bạn đời vẫn cần được lắng nghe trước để không thấy mình đứng ngoài."
+      - "Mái nhà riêng của bạn thường còn gắn bó với gia đình lớn. Sự gần gũi ấy thuận hơn khi các quyết định của vợ chồng vẫn được hai người cùng bàn trước."
   - id: "BT.QH.CHI.XUNG.NAM_NGAY"
     loai: "cau_bo_sung"
     chuong: 5
@@ -372,13 +352,12 @@ muc_loi:
     viec_nen_lam: "Giữ không gian riêng cho vợ chồng trẻ và chủ động làm cầu nối khéo với cha mẹ hai bên."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Cách sống của gia đình bạn lập nên dễ khác với thói quen truyền thống ở nhà cũ, nhất là chuyện chi tiêu hay giờ giấc sinh hoạt. Sống riêng hoặc giữ một khoảng độc lập hợp lý sẽ giúp cả nhà lớn lẫn vợ chồng trẻ đều dễ thở hơn."
-      - "Trong chuyện tình cảm lâu dài, bạn cần khéo léo đứng ở giữa điều hòa nếu gia đình hai bên có góc nhìn khác nhau. Nói rõ ranh giới ngay từ đầu giúp tránh kéo mâu thuẫn thế hệ vào chuyện vợ chồng."
-
+      - "Nếp sống bạn muốn xây dựng có thể khác thói quen ở nhà cũ. Một khoảng độc lập hợp lý thường khiến cả vợ chồng và người lớn dễ thông cảm cho nhau hơn."
+      - "Thói quen từ nhà cũ không phải điều nào cũng hợp với tổ ấm mới. Bạn có thể giữ tình cảm với cha mẹ mà vẫn cần khoảng riêng cho vợ chồng tự thu xếp."
   - id: "BT.QH.CHI.HHP.NAM_NGAY"
     loai: "cau_bo_sung"
     chuong: 2
@@ -394,13 +373,12 @@ muc_loi:
     viec_nen_lam: "Tôn trọng sự khác biệt thế hệ và chia sẻ chân thành khi cần thay đổi nếp sinh hoạt."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Giữa mong muốn sống theo cách riêng của bạn và thói quen của người lớn trong nhà đôi khi có những điểm khập khiễng nhỏ. Giữ thái độ lễ độ nhưng kiên định với lựa chọn phù hợp giúp giảm áp lực tâm lý đáng kể."
-      - "Khi bàn chuyện gia đình lớn, bạn thường thích giải quyết gọn bằng lý lẽ thực tế trong khi người thân lại nặng cảm tình. Dành chút kiên nhẫn lắng nghe nhau giúp gỡ dần nhiều hiểu lầm nhỏ."
-
+      - "Bạn đôi lúc thấy khó xử giữa mong muốn riêng và thói quen của người lớn. Có thể giữ lễ độ mà vẫn nói rõ điều phù hợp với cuộc sống của mình."
+      - "Những khác biệt với người lớn có thể không gay gắt nhưng khiến bạn khó xử âm thầm. Nói rõ mong muốn bằng thái độ kính trọng thường nhẹ hơn cứ nhịn cho qua."
   - id: "BT.QH.CHI.HOP.NAM_GIO"
     loai: "cau_bo_sung"
     chuong: 8
@@ -416,13 +394,12 @@ muc_loi:
     viec_nen_lam: "Cân nhắc giữ lại một chốn đi về quen thuộc hoặc gần gia tộc ở tuổi trung niên."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Dù thời trẻ có đi xa làm việc nhiều nơi, bạn vẫn dễ có xu hướng quay về gắn bó với gia đình bên cha mẹ hoặc chọn chỗ ở mang nét quen thuộc về sau. Sự kết nối giữa thế hệ trước và thế hệ sau quanh nếp nhà khá bền chặt."
-      - "Trong chuyện nhà cửa dài hạn, bạn coi trọng tính nối tiếp và cảm giác an toàn của một nơi ở lâu năm. Việc giữ gìn liên hệ tốt với họ hàng hai bên tạo thêm điểm tựa tinh thần cho chặng nghỉ ngơi."
-
+      - "Dù từng đi xa, bạn vẫn dễ tìm lại sự gắn bó với gia đình hoặc một nơi có cảm giác quen thuộc. Nếp nhà thường là sợi nối giữa các thế hệ."
+      - "Càng về sau, cảm giác thuộc về một gia đình hoặc một nơi quen càng đáng quý. Bạn thường muốn giữ cho con cháu một sợi nối với thế hệ trước."
   - id: "BT.QH.CHI.XUNG.NAM_GIO"
     loai: "cau_bo_sung"
     chuong: 8
@@ -438,13 +415,12 @@ muc_loi:
     viec_nen_lam: "Lên kế hoạch chuyển đổi chỗ ở linh hoạt theo chặng sự nghiệp và tách rõ giấy tờ tài sản."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Chỗ ở và nếp sinh hoạt của bạn hay xáo trộn hoặc thay đổi rõ rệt theo từng chặng chuyển vai trò công việc, ít khi giữ nguyên một địa chỉ suốt hàng chục năm. Rời xa môi trường gốc giúp bạn dễ mở ra không gian phát triển mới."
-      - "Giữa chặng đầu đời và giai đoạn về sau, bạn thường có bước ngoặt lớn về nơi ở hoặc việc sắp xếp lại nhà cửa. Giữ giấy tờ nhà đất rành mạch và chuẩn bị sẵn một khoản dự phòng chuyển chỗ giúp bạn luôn chủ động."
-
+      - "Chỗ ở và sinh hoạt có thể thay đổi theo những lần chuyển hướng cuộc sống. Bạn ít giữ nguyên mọi thứ suốt nhiều năm; môi trường mới thường đem thêm cơ hội trưởng thành."
+      - "Bạn có thể đổi nơi ở hoặc nếp sống qua các bước ngoặt đáng kể. Việc rời môi trường ban đầu đôi khi mở thêm chỗ cho những khả năng trước đây chưa được thử."
   - id: "BT.QH.CHI.HHP.NAM_GIO"
     loai: "cau_bo_sung"
     chuong: 8
@@ -460,13 +436,12 @@ muc_loi:
     viec_nen_lam: "Kiểm tra kỹ hiện trạng nhà ở và hợp đồng trước khi thuê mua lâu dài."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn dễ trải qua một vài lần sửa chữa, sắp đặt lại nhà cửa hoặc thay đổi không gian làm việc cho hợp nhu cầu từng thời kỳ. Khi tìm mua hay thuê nhà lâu dài, nên xem kỹ hạ tầng xung quanh và điều khoản hợp đồng."
-      - "Mối liên hệ giữa nơi sinh ra và chốn ở về sau có phần khác biệt nhau cả về nhịp sống lẫn thói quen sinh hoạt. Sự chuẩn bị kỹ trước khi thay đổi chỗ ở giúp bạn ổn định nhịp sống nhanh hơn."
-
+      - "Nhà cửa hoặc góc làm việc có thể cần sửa sang, sắp đặt lại qua từng thời kỳ. Khi chọn nơi ở lâu dài, cần xem kỹ điều kiện sinh hoạt và thỏa thuận thuê mua."
+      - "Không gian sống dễ cần điều chỉnh khi nhu cầu của bạn thay đổi. Một nơi ở hợp lâu dài cần được xem cả sự tiện lợi hằng ngày, không chỉ vẻ ngoài lúc mới tới."
   - id: "BT.QH.CHI.HOP.THANG_NGAY"
     loai: "cau_bo_sung"
     chuong: 3
@@ -482,13 +457,12 @@ muc_loi:
     viec_nen_lam: "Tận dụng khả năng gắn kết tập thể và duy trì các đối tác hợp tác lâu dài."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Công việc và đời sống riêng của bạn dễ nâng đỡ lẫn nhau khá thuận. Khi chuyện gia đình yên ấm, bạn làm việc cũng tập trung và đạt kết quả tốt hơn rõ rệt."
-      - "Bạn dễ tìm thấy điểm chung với đồng nghiệp hoặc nhóm cộng sự gần mình nhất, tạo thành đội ngũ làm việc ăn ý lâu năm. Hãy chú ý cân đối giờ làm và giờ nhà để không bỏ quên nhu cầu nghỉ ngơi."
-
+      - "Công việc và gia đình thường có thể nâng đỡ nhau. Sự yên ấm trong nhà khiến bạn tập trung hơn; những thành quả bên ngoài cũng dễ được người thân cùng chia sẻ."
+      - "Gia đình yên ấm thường là chỗ để bạn hồi sức và làm việc tập trung hơn. Ngược lại, sự ổn định trong nghề cũng có thể khiến người nhà thêm yên tâm."
   - id: "BT.QH.CHI.XUNG.THANG_NGAY"
     loai: "cau_bo_sung"
     chuong: 3
@@ -504,13 +478,12 @@ muc_loi:
     viec_nen_lam: "Tách bạch giờ tan tầm, tránh mang căng thẳng từ chỗ làm về trút lên người thân."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Giữa nhịp công việc bên ngoài và sự yên tĩnh ở gia đình riêng dễ có lúc va chạm, khiến bạn hay phải chọn đổi môi trường làm việc vài lần để tìm thế cân bằng. Lúc việc cơ quan căng thẳng, tâm trạng ở nhà cũng dễ bị ảnh hưởng theo."
-      - "Bạn ít chịu ngồi mãi một chỗ nếu thấy môi trường làm việc đi ngược với nguyên tắc cá nhân của mình. Biết khóa lịch làm việc đúng giờ tan tầm giúp công việc và gia đình không đè lên nhau."
-
+      - "Công việc và đời sống riêng dễ có lúc đòi hỏi bạn theo hai hướng khác nhau. Khi căng thẳng ở ngoài ảnh hưởng tới gia đình, cần thu xếp lại thời gian và cách chia sẻ."
+      - "Có lúc bạn khó đáp ứng đồng thời việc bên ngoài và nhu cầu ở nhà. Điều cần thu xếp có thể là cách phân chia thời gian, thay vì chỉ cố gắng thêm sức."
   - id: "BT.QH.CHI.HHP.THANG_NGAY"
     loai: "cau_bo_sung"
     chuong: 3
@@ -526,13 +499,12 @@ muc_loi:
     viec_nen_lam: "Nói rõ mong muốn phân công công việc sớm để không ôm bức xúc âm thầm."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Ở chỗ làm việc hoặc trong quan hệ với người ngang hàng, đôi lúc bạn thấy khó chịu ngầm vì cách phối hợp chưa gọn gàng dù bề ngoài vẫn giữ hòa khí. Thay vì nhịn lâu rồi bực, bạn nên chủ động đề xuất quy trình sửa sớm."
-      - "Nhịp thay đổi ở môi trường nghề nghiệp khiến sinh hoạt hằng ngày có lúc bị xáo trộn nhẹ. Giữ thói quen ghi nhận thẳng tiêu chí công việc giúp bạn đỡ tốn sức xử lý hiểu lầm."
-
+      - "Có những điều khó chịu trong cách phối hợp mà bạn chưa tiện nói ngay. Trao đổi sớm về một việc cụ thể sẽ dễ giải quyết hơn nhẫn nhịn rồi bực bội kéo dài."
+      - "Bề ngoài vẫn hòa thuận nhưng cách cùng làm có thể để lại vài điều chưa hài lòng. Một cuộc trao đổi ngắn, đúng việc sẽ dễ bắt đầu hơn khi bực bội đã tích tụ."
   - id: "BT.QH.CHI.HOP.THANG_GIO"
     loai: "cau_bo_sung"
     chuong: 4
@@ -548,13 +520,12 @@ muc_loi:
     viec_nen_lam: "Đầu tư vào tài sản bền vững hoặc phát triển tiếp công việc tay nghề lâu năm."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Công sức bỏ ra cho nghề nghiệp có độ giữ lại khá tốt thành tài sản tích lũy và thành quả lâu bền ở tuổi trung niên. Khi bạn bám đúng chuyên môn sở trường, nguồn thu có xu hướng nối tiếp đều qua nhiều giai đoạn."
-      - "Khả năng biến cơ hội việc làm thành kết quả cụ thể tương đối rõ nét, nhất là từ giữa chặng nghề nghiệp trở đi. Duy trì quỹ tiết kiệm định kỳ sẽ giúp tài sản tích tụ dày lên một cách chắc chắn."
-
+      - "Nếu đi đúng sở trường và giữ chi tiêu chừng mực, bạn dễ nhận được thành quả xứng đáng với công sức bỏ ra. Bước sang tuổi trung niên, đà tích lũy tốt hơn nên dễ có của ăn của để."
+      - "Công sức dành đúng sở trường có thể để lại thành quả lâu bền. Nếu biết thu vén và giữ chi tiêu chừng mực, bạn dễ tích lũy tốt hơn từ tuổi trung niên."
   - id: "BT.QH.CHI.XUNG.THANG_GIO"
     loai: "cau_bo_sung"
     chuong: 4
@@ -567,16 +538,15 @@ muc_loi:
     nguon_can_cu:
       - "Địa chi lục xung giữa trụ Tháng và trụ Giờ"
     ly: "Chi Tháng xung chi Giờ làm thành quả và vốn xoay vòng dễ dịch chuyển mạnh qua các chặng nghề nghiệp."
-    viec_nen_lam: "Giữ tỷ lệ tiền mặt thanh khoản hợp lý và tránh dồn hết vốn vào một kênh cố định."
+    viec_nen_lam: "Giữ tỷ lệ tiền có thể dùng ngay hợp lý và tránh dồn hết vốn vào một kênh cố định."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Thành quả công việc và kế hoạch tích lũy lâu dài dễ có giai đoạn biến động, buộc bạn phải sắp xếp lại hướng làm ăn ở chặng giữa. Khi quyết định đầu tư lớn, giữ sẵn khoản dự phòng tiền mặt giúp bạn xoay chuyển an toàn hơn."
-      - "Mỗi lần thay đổi hướng nghề nghiệp đều kéo theo sự dịch chuyển về nguồn thu và cách giữ tài sản. Kiểm soát kỹ chi phí vận hành và hạn chế vay mượn vòng vo là nguyên tắc giữ tiền thiết thực cho bạn."
-
+      - "Kế hoạch làm ăn và dành dụm có thể trải qua một lần điều chỉnh đáng kể. Khoản dự phòng sẽ cho bạn thêm thời gian cân nhắc khi hướng cũ không còn phù hợp."
+      - "Thành quả và khoản dành dụm có thể biến động khi hướng làm ăn đổi khác. Bạn cần giữ phần dự phòng đủ để chọn lại cách đi mà không quá vội vàng."
   - id: "BT.QH.CHI.HHP.THANG_GIO"
     loai: "cau_bo_sung"
     chuong: 9
@@ -588,17 +558,16 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Địa chi hình, hại hoặc phá giữa trụ Tháng và trụ Giờ"
-    ly: "Chi Tháng và chi Giờ có hình, hại hoặc phá nhắc nhở cẩn trọng ở khâu nghiệm thu và thanh lý hợp đồng."
-    viec_nen_lam: "Kiểm tra kỹ biên bản nghiệm thu và các phụ lục phát sinh khi kết thúc dự án."
+    ly: "Chi Tháng và chi Giờ có hình, hại hoặc phá nhắc nhở cẩn trọng ở bước kiểm tra và chốt kết quả cuối cùng."
+    viec_nen_lam: "Kiểm tra kỹ kết quả đã thống nhất và các phụ lục phát sinh khi kết thúc dự án."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15.1"
+      ngay: "2026-12-11"
     loi:
-      - "Những khâu chuyển giao công việc từ triển khai sang nghiệm thu cuối cùng dễ phát sinh chỉnh sửa lặt vặt ngoài dự kiến ban đầu. Chú ý chốt điều khoản thanh lý ngay từ lúc nhận đề bài giúp bạn đỡ tốn công tranh luận về sau."
-      - "Trong quá trình cộng tác kéo dài, kỳ vọng lúc bắt đầu và kết quả cuối cùng đôi lúc chênh nhau chút ít. Ghi nhận tiến độ bằng văn bản ngắn sau mỗi chặng là thói quen bảo vệ quyền lợi rất hiệu quả."
-
+      - "Việc gần xong vẫn có thể phát sinh vài chỗ cần sửa hoặc khác với điều đã bàn. Nói rõ kết quả mong đợi từ đầu sẽ bớt công đôi bên phải giải thích lại."
+      - "Lúc kết thúc một việc, đôi bên có thể nhớ khác nhau về điều đã hứa. Nên làm rõ yêu cầu và phần còn cần sửa để công sức không mất vào tranh luận."
   - id: "BT.QH.CHI.HOP.NGAY_GIO"
     loai: "cau_bo_sung"
     chuong: 5
@@ -614,13 +583,12 @@ muc_loi:
     viec_nen_lam: "Dành thời gian chăm lo tổ ấm và thống nhất mục tiêu chung cho tương lai gia đình."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Gia đình riêng của bạn có nền tảng gắn kết gần gũi, vợ chồng dễ chia sẻ cùng nhau chuyện nuôi dạy con cái và kế hoạch tương lai. Về chặng sau, không khí trong nhà thiên về sự quây quần, đầm ấm và có sự chăm lo chu đáo."
-      - "Bạn dễ tìm thấy niềm vui bình dị từ việc chăm chút tổ ấm và đồng hành cùng người thân trong những việc nhỏ hằng ngày. Tuy vậy, đừng vì quá thương người thân mà tự ôm hết phần vất vả về mình."
-
+      - "Vợ chồng dễ cùng chia sẻ chuyện con cái và dự định về sau. Sự gắn bó thường nằm trong những việc chăm lo hằng ngày hơn là lời nói lớn lao."
+      - "Tổ ấm thường có sự đồng lòng trong chuyện chăm con và chuẩn bị cho tương lai. Càng về sau, những lần quây quần và chăm sóc nhau càng trở thành điều đáng quý."
   - id: "BT.QH.CHI.XUNG.NGAY_GIO"
     loai: "cau_bo_sung"
     chuong: 5
@@ -636,13 +604,12 @@ muc_loi:
     viec_nen_lam: "Giữ thói quen trò chuyện thẳng thắn, tôn trọng khoảng riêng và lịch sinh hoạt của từng thành viên."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Giữa thói quen sinh hoạt của bạn đời với kỳ vọng công việc hoặc nếp sống con cái sau này dễ có điểm cần dung hòa. Đôi khi lịch làm việc bận rộn hoặc khác biệt giờ giấc khiến hai bên ít có thời gian ngồi nói chuyện sâu."
-      - "Đời sống gia đình về sau đòi hỏi sự linh hoạt và lắng nghe cao hơn để tránh chuyện nhỏ thành căng thẳng kéo dài. Giữ thái độ bình tĩnh trao đổi thay vì áp đặt thói quen cá nhân giúp không khí ở nhà êm hơn rất nhiều."
-
+      - "Lịch sinh hoạt hoặc cách nghĩ của bạn đời và con cái đôi khi khó khớp nhau. Gia đình cần có những lúc cùng ngồi lại, thay vì chỉ gặp nhau khi ai cũng đang bận."
+      - "Khác biệt giờ giấc và kỳ vọng có thể làm vợ chồng, con cái ít hiểu nhau dù vẫn quan tâm. Cần dành riêng thời gian trò chuyện, không chỉ nhắc nhau những việc phải làm."
   - id: "BT.QH.CHI.HHP.NGAY_GIO"
     loai: "cau_bo_sung"
     chuong: 6
@@ -658,14 +625,12 @@ muc_loi:
     viec_nen_lam: "Tránh nhắc lại chuyện cũ không vui lúc đang bực và giữ nếp góp ý mang tính xây dựng."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong cách giao tiếp thân tình với bạn đời và người trẻ trong nhà, sự kỹ tính quá mức đôi lúc làm mọi người thấy hơi căng thẳng. Giảm bớt lời phê bình chuyện nhỏ nhặt giúp bầu không khí gia đình nhẹ nhàng hơn nhiều."
-      - "Việc nuôi dạy hay phối hợp chuyện chung trong nhà dễ phát sinh những bất đồng vặt do khác thói quen. Kiên nhẫn lắng nghe nhau và thống nhất quy tắc đơn giản giúp mọi việc trôi chảy hơn."
-
-  # ==================== TỔ HỢP ĐẶC BIỆT (PHẢN NGÂM, PHỤC NGÂM, TAM HỢP, TAM HÌNH, TỰ HÌNH, AN TĨNH) ====================
+      - "Trong nhà, sự kỹ tính đôi lúc khiến một lời nhắc nhỏ trở thành áp lực. Bớt phê bình những chuyện không quá quan trọng sẽ để lại nhiều chỗ hơn cho sự gần gũi."
+      - "Người thân có thể thấy áp lực nếu chuyện nhỏ nào cũng được nhắc tới. Chọn điều thực sự cần góp ý sẽ giữ được cả sự chu đáo lẫn không khí dễ chịu trong nhà."
   - id: "BT.QH.PHAN_NGAM"
     loai: "cau_bo_sung"
     chuong: 8
@@ -681,13 +646,12 @@ muc_loi:
     viec_nen_lam: "Chuẩn bị sẵn phương án dự phòng tài chính và linh hoạt thích nghi với thay đổi môi trường."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Cuộc sống của bạn thường ít đứng yên một chỗ quá lâu mà hay có những đợt xoay chuyển mạnh về chỗ ở, vai trò công việc hoặc vòng quan hệ. Sau mỗi lần thay đổi như vậy, bạn lại sắp xếp được một vị trí phù hợp hơn trước."
-      - "Những việc từng bỏ dở trong quá khứ thỉnh thoảng có xu hướng lặp lại để buộc bạn phải giải quyết dứt khoát từ gốc. Giữ tâm thế chủ động và quỹ dự phòng linh hoạt giúp bạn bước qua mọi đợt chuyển đổi nhẹ nhàng."
-
+      - "Cuộc sống thường có những lần đổi hướng rõ về chỗ ở, công việc hoặc các mối quen biết. Mỗi lần như vậy, bạn phải sắp xếp lại điều mình muốn gắn bó lâu dài."
+      - "Những bước ngoặt về nơi sống, việc làm hoặc quan hệ có thể xuất hiện nhiều lần. Bạn thường phải nhìn lại lựa chọn cũ để tìm cách sống phù hợp hơn với mình."
   - id: "BT.QH.PHUC_NGAM"
     loai: "cau_bo_sung"
     chuong: 1
@@ -703,13 +667,12 @@ muc_loi:
     viec_nen_lam: "Nhận diện sớm khi mình đang nghĩ quẩn một chuyện và chủ động đổi góc nhìn mới."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn là người bền bỉ với những lựa chọn quen thuộc nhưng đôi lúc hay tự lặp lại cùng một lối suy nghĩ khi gặp bế tắc. Nhờ tập trung sâu vào một việc, bạn làm chuyên môn rất chắc tay nếu tránh được sự do dự kéo dài."
-      - "Trong đời sống hằng ngày, bạn thường mất thời gian khá lâu để rũ bỏ một thói quen cũ hay một băn khoăn trong lòng. Chủ động ghi chép lại các bước xử lý và hỏi ý kiến người tin cậy giúp bạn thoát khỏi vòng lặp rất nhanh."
-
+      - "Sự bền bỉ khiến bạn theo sâu được một nghề hoặc một lựa chọn. Khi bế tắc, điều cần đổi có thể là cách nhìn, thay vì tiếp tục cân nhắc theo đúng lối cũ."
+      - "Bạn có thể gắn bó rất lâu với điều quen thuộc và nhờ vậy làm nghề chắc tay. Khi một việc cứ bế tắc, nên thử hỏi thêm góc nhìn khác thay vì suy nghĩ mãi một vòng."
   - id: "BT.QH.TAM_HOP"
     loai: "cau_bo_sung"
     chuong: 3
@@ -725,13 +688,12 @@ muc_loi:
     viec_nen_lam: "Tận dụng lợi thế liên kết đội nhóm nhưng chú ý kiểm soát độ thiên lệch của một phía."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Bạn có khả năng tập hợp lực lượng rất rõ, dễ tạo được sự cộng hưởng mạnh khi theo đuổi một hướng chuyên môn mũi nhọn. Làm việc trong tập thể đồng lòng hoặc nhóm dự án ăn ý sẽ giúp sức mạnh của bạn nhân lên đáng kể."
-      - "Bạn có xu hướng dồn phần lớn tâm trí và nguồn lực về một lĩnh vực chủ lực thay vì làm dàn trải quá nhiều thứ. Chính sự tập trung cao độ ấy tạo dấu ấn riêng rõ nét nhưng cũng cần chú ý cân bằng lại sinh hoạt cá nhân."
-
+      - "Bạn có khả năng quy tụ những người cùng chí hướng. Khi mọi người thực sự đồng lòng, việc chung thường tiến xa hơn khả năng của mỗi người làm riêng."
+      - "Công việc chung dễ có sức tiến khi bạn tìm được người cùng mục tiêu. Khả năng quy tụ đáng quý nhất khi mỗi người đều hiểu phần mình đóng góp."
   - id: "BT.QH.TAM_HINH"
     loai: "cau_bo_sung"
     chuong: 9
@@ -747,13 +709,12 @@ muc_loi:
     viec_nen_lam: "Đọc kỹ văn bản pháp lý, tuân thủ quy định chung và tránh phản ứng vội khi bực bội."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Trong công việc và quan hệ cộng tác, bạn cần chú ý kỹ tới khâu giấy tờ, điều khoản phạt và ranh giới trách nhiệm pháp lý. Đôi lúc chỉ một chi tiết bỏ sót nhỏ cũng có thể kéo theo những phiền toái tranh cãi mất thời gian tháo gỡ."
-      - "Áp lực từ quy định cứng nhắc hoặc sự thiếu ăn ý trong nhóm dễ khiến bạn tự tạo căng thẳng cho chính mình. Giữ tác phong minh bạch, đúng hạn và hạn chế tranh luận theo cảm tính giúp bạn tránh được phần lớn rắc rối."
-
+      - "Giấy tờ và các cam kết chung cần được xem kỹ, nhất là phần trách nhiệm khi có sai sót. Một điều chưa rõ nên hỏi ngay để tránh tranh cãi về sau."
+      - "Một điều khoản nhỏ bỏ sót có thể khiến việc chung phải giải thích nhiều lần. Trước khi cam kết, bạn cần hiểu phần trách nhiệm của mình và điều xảy ra nếu có sai sót."
   - id: "BT.QH.TU_HINH"
     loai: "cau_bo_sung"
     chuong: 1
@@ -769,13 +730,12 @@ muc_loi:
     viec_nen_lam: "Chia sẻ bớt suy nghĩ với người tin cậy và đặt mục tiêu thực tế vừa sức."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Khi mọi việc chưa đạt đúng kỳ vọng, bạn thường là người tự trách mình đầu tiên và hay suy nghĩ lặp đi lặp lại trong im lặng. Nhu cầu tự hoàn thiện rất đáng quý, nhưng đòi hỏi quá gắt dễ khiến bạn tự làm mình mệt mỏi."
-      - "Đôi lúc chính sự do dự hay tự mâu thuẫn bên trong lại cản bước bạn nhiều hơn cả trở ngại từ người khác. Học cách cho phép mình sửa dần từ bản nháp đầu tiên sẽ giúp bạn nhẹ đầu và quyết nhanh hơn."
-
+      - "Khi chưa đạt điều mong muốn, bạn thường tự trách trước khi trách hoàn cảnh. Muốn làm tốt hơn là đáng quý, nhưng không cần lấy một lần chưa trọn vẹn để phủ nhận cả mình."
+      - "Bạn thường khó bỏ qua lỗi của chính mình hơn lỗi của người khác. Cần phân biệt điều có thể sửa với phần đã qua, để mong muốn hoàn thiện không trở thành tự dằn vặt."
   - id: "BT.QH.AN_TINH"
     loai: "cau_bo_sung"
     chuong: 9
@@ -791,9 +751,9 @@ muc_loi:
     viec_nen_lam: "Duy trì phong độ đều đặn và chủ động tạo động lực đổi mới định kỳ."
     soat:
       trung_thanh: "dat"
-      tu_nhien: 5
-      nguoi_soat: "antigravity-wp8.2"
-      ngay: "2026-12-06"
+      tu_nhien: 4
+      nguoi_soat: "codex-r15"
+      ngay: "2026-12-11"
     loi:
-      - "Tổng thể các mối liên kết trong cuộc sống của bạn khá yên ả, ít xảy ra những cú va chạm bất ngờ làm đảo lộn toàn bộ kế hoạch. Bạn phù hợp với chiến lược tích lũy đều đặn từng năm hơn là đánh cược theo những bước ngoặt mạo hiểm."
-      - "Sự ổn định ở nền tảng bên trong giúp bạn giữ được cái đầu tỉnh táo khi giải quyết thủ tục, giấy tờ và hợp tác dài hạn. Tuy vậy, chính vì mọi thứ êm ái nên đôi lúc bạn cần chủ động tìm thử thách mới để không tự trì trệ."
+      - "Các mối liên hệ nhìn chung khá yên ổn, ít va chạm bất ngờ tới mức đảo lộn mọi dự định. Bạn thường hợp với việc vun đắp đều đặn hơn là đánh cược vào một bước ngoặt."
+      - "Cuộc sống nhìn chung ít những va chạm mạnh làm mọi việc phải bắt đầu lại. Điều đã gây dựng thường hợp được chăm chút từng bước, không cần luôn tìm một thay đổi lớn."

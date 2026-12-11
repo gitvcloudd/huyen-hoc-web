@@ -1,0 +1,469 @@
+{
+  "files": {
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\bat_tu\\loi\\do_manh.yaml": {
+      "checked": 56,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 32 chữ (30–40): Bạn dễ làm tốt khi có người cùng chia sẻ và phần việc được phân công vừa sức; tự",
+          "vi_tri": "do_manh.yaml:BT.MANH.THAN.0[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\bat_tu\\loi\\luc_than.yaml": {
+      "checked": 62,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 32 chữ (30–40): Bạn hay tập trung vào cuộc sống cá nhân nên chuyện tình duyên ít khi tự dưng gõ ",
+          "vi_tri": "luc_than.yaml:BT.LT.SAO.AN[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\bat_tu\\loi\\nhat_chu_nguyet_lenh.yaml": {
+      "checked": 120,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Con số hoặc việc chuyên môn sâu thường tạo hứng thú; nhưng tự đòi hỏi quá cao có",
+          "vi_tri": "nhat_chu_nguyet_lenh.yaml:BT.LOI.DINH.THAN[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\bat_tu\\loi\\quan_he.yaml": {
+      "checked": 72,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\bat_tu\\loi\\than_sat.yaml": {
+      "checked": 28,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 31 chữ (30–40): Mối liên kết giữa công việc, gia đình và kết quả thực tế của bạn có tính liền mạ",
+          "vi_tri": "than_sat.yaml:BT.TS.KV.KHONG[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\bat_tu\\loi\\thap_than.yaml": {
+      "checked": 130,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\bat_tu\\loi\\van_trinh.yaml": {
+      "checked": 90,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 33 chữ (30–40): Chủ đề nổi bật trong năm xoay quanh tính tự chủ công việc, sự cạnh tranh ngang h",
+          "vi_tri": "van_trinh.yaml:BT.VAN.LN.TY_KIEN[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\dien_trach.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 31 chữ (30–40): Chuyện nhà cửa và đất đai của bạn giai đoạn đầu không dễ giữ bền, thường phải lì",
+          "vi_tri": "dien_trach.yaml:TV.DIEN_TRACH.LOI.THAM_LANG.THIN[0]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Chuyện nhà cửa và đất đai của bạn khởi đầu khá mỏng, giai đoạn trước thường chưa",
+          "vi_tri": "dien_trach.yaml:TV.DIEN_TRACH.LOI.LIEM_TRINH_THIEN_TUONG.NGO[0]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Dù vẫn có cơ hội tiếp nhận phần cơ ngơi của gia đình nhất định, bạn cũng dễ gặp ",
+          "vi_tri": "dien_trach.yaml:TV.DIEN_TRACH.LOI.THAT_SAT.NGO[0]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Bạn không được thừa hưởng cơ ngơi của gia đình, thậm chí phần tài sản nhà đất cũ",
+          "vi_tri": "dien_trach.yaml:TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.TY_RAN.MUON_LIEM_TRINH_THAM_LANG[0]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Bạn không được thừa hưởng cơ ngơi của gia đình, thậm chí phần tài sản nhà đất cũ",
+          "vi_tri": "dien_trach.yaml:TV.DIEN_TRACH.LOI.VO_CHINH_DIEU.HOI.MUON_LIEM_TRINH_THAM_LANG[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\huynh_de.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\menh.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "lap_khuon_cap_tep",
+          "vi_tri": "menh.yaml",
+          "chi_tiet": "Mở đầu 'Bạn' 78.5% (> 70%)"
+        },
+        {
+          "loai": "lap_khuon_cap_tep",
+          "vi_tri": "menh.yaml",
+          "chi_tiet": "Câu kết chứa 'giúp' 79.9% (> 55%)"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'hậu vận' -> về sau",
+          "vi_tri": "menh.yaml:TV.MENH.LOI.VU_KHUC_THAM_LANG.SUU[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'hậu vận' -> về sau",
+          "vi_tri": "menh.yaml:TV.MENH.LOI.VU_KHUC_THAM_LANG.MUI[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'tuổi thọ' -> sức khỏe nền (tránh nói tuổi thọ ở bài nền)",
+          "vi_tri": "menh.yaml:TV.MENH.LOI.THAI_DUONG_THIEN_LUONG.DAU[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'kỹ nghệ' -> nghề chuyên môn",
+          "vi_tri": "menh.yaml:TV.MENH.LOI.TU_VI_THAM_LANG.DAU[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'sống buông thả' -> thiếu điểm dừng trong quan hệ",
+          "vi_tri": "menh.yaml:TV.MENH.LOI.LIEM_TRINH_THAM_LANG.HOI[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'tuổi thọ' -> sức khỏe nền (tránh nói tuổi thọ ở bài nền)",
+          "vi_tri": "menh.yaml:TV.MENH.LOI.THIEN_LUONG.HOI[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'sống lâu' -> đời sống êm ấm (tránh nói tuổi thọ ở bài nền)",
+          "vi_tri": "menh.yaml:TV.MENH.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'vinh hiển' -> có vị thế",
+          "vi_tri": "menh.yaml:TV.MENH.LOI.VO_CHINH_DIEU.MUI.MUON_VU_KHUC_THAM_LANG[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\no_boc.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\phu_mau.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "lap_mo_dau",
+          "chi_tiet": "Hai câu liền nhau cùng cụm mở đầu 'cha mẹ'",
+          "vi_tri": "phu_mau.yaml:TV.PHU_MAU.LOI.THAI_DUONG.THIN[0]"
+        },
+        {
+          "loai": "lap_mo_dau",
+          "chi_tiet": "Hai câu liền nhau cùng cụm mở đầu 'cha mẹ'",
+          "vi_tri": "phu_mau.yaml:TV.PHU_MAU.LOI.THAI_DUONG.TY_RAN[0]"
+        },
+        {
+          "loai": "lap_mo_dau",
+          "chi_tiet": "Hai câu liền nhau cùng cụm mở đầu 'cha mẹ'",
+          "vi_tri": "phu_mau.yaml:TV.PHU_MAU.LOI.THIEN_TUONG.TY_RAN[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\phu_the.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\phuc_duc.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'tài lộc' -> tiền bạc (dùng vừa phải, tránh lặp)",
+          "vi_tri": "phuc_duc.yaml:TV.PHUC_DUC.LOI.CU_MON.TY[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'khá dày' -> nhiều, vững",
+          "vi_tri": "phuc_duc.yaml:TV.PHUC_DUC.LOI.VO_CHINH_DIEU.MAO.MUON_THIEN_CO_CU_MON[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\quan_loc.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 31 chữ (30–40): Năng khiếu của bạn đặc biệt nổi trội trong các lĩnh vực như chính trị, sư phạm, ",
+          "vi_tri": "quan_loc.yaml:TV.QUAN_LOC.LOI.THIEN_CO.SUU[0]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Dù bạn là người có chí khí cao và nhiều hoài bão lớn nhưng con đường sự nghiệp l",
+          "vi_tri": "quan_loc.yaml:TV.QUAN_LOC.LOI.THAI_AM.TY_RAN[0]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Nếu theo đuổi con đường nghệ thuật hoặc y khoa bạn cũng dễ gặt hái thành công nh",
+          "vi_tri": "quan_loc.yaml:TV.QUAN_LOC.LOI.THIEN_CO.MUI[0]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 31 chữ (30–40): Tuy nhiên bạn cần lưu ý giữ gìn các giấy tờ và ấn tín quan trọng để tránh những ",
+          "vi_tri": "quan_loc.yaml:TV.QUAN_LOC.LOI.THIEN_TUONG.MUI[0]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 31 chữ (30–40): Đây là dấu hiệu của một lộ trình sự nghiệp rạng rỡ nơi bạn có thể dùng được tối ",
+          "vi_tri": "quan_loc.yaml:TV.QUAN_LOC.LOI.THAI_AM.HOI[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\tai_bach.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Khi gắn bó với lĩnh vực nghề chuyên môn hoặc thương mại và chấp nhận đi lại nhiề",
+          "vi_tri": "tai_bach.yaml:TV.TAI_BACH.LOI.VU_KHUC_PHA_QUAN.TY_RAN[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\tat_ach.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Lối sống thiện lành giúp bạn tiết chế bớt cường độ bất ổn, nên tai nạn lớn ít xả",
+          "vi_tri": "tat_ach.yaml:TV.TAT_ACH.LOI.VO_CHINH_DIEU.MAO.MUON_TU_VI_THAM_LANG[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\thien_di.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 30 chữ (30–40): Ở nhà bạn ít được trọng vọng và hay mang điều tiếng, còn khi đi xa tuy gặp người",
+          "vi_tri": "thien_di.yaml:TV.THIEN_DI.LOI.VO_CHINH_DIEU.DAN.MUON_THIEN_CO_THAI_AM[0]"
+        },
+        {
+          "loai": "lap_mo_dau",
+          "chi_tiet": "Hai câu liền nhau cùng cụm mở đầu 'khi bước'",
+          "vi_tri": "thien_di.yaml:TV.THIEN_DI.LOI.VO_CHINH_DIEU.MUI.MUON_THIEN_DONG_CU_MON[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\doan_loi\\tu_tuc.yaml": {
+      "checked": 144,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\dien_trach.yaml": {
+      "checked": 238,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'tài lộc' -> tiền bạc (dùng vừa phải, tránh lặp)",
+          "vi_tri": "dien_trach.yaml:TV.DIEN_TRACH.THAI_DUONG.TIEN_BAC.01[1]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'tài lộc' -> tiền bạc (dùng vừa phải, tránh lặp)",
+          "vi_tri": "dien_trach.yaml:TV.DIEN_TRACH.THAI_AM.NHA_CUA.17[0]"
+        },
+        {
+          "loai": "han_viet_cao",
+          "chi_tiet": "Tỉ lệ chữ Hán Việt mẫu cao (8/22 = 36%)",
+          "vi_tri": "dien_trach.yaml:TV.DIEN_TRACH.LOC_TON.NHA_CUA.08[1]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'tài lộc' -> tiền bạc (dùng vừa phải, tránh lặp)",
+          "vi_tri": "dien_trach.yaml:TV.DIEN_TRACH.THIEN_MA.TIEN_BAC.01[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\huynh_de.yaml": {
+      "checked": 232,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\menh.yaml": {
+      "checked": 386,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'sống lâu' -> đời sống êm ấm (tránh nói tuổi thọ ở bài nền)",
+          "vi_tri": "menh.yaml:TV.MENH.CHIEU.PHUC_DUC.01[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'sống buông thả' -> thiếu điểm dừng trong quan hệ",
+          "vi_tri": "menh.yaml:TV.MENH.THIEN_LUONG.TINH_CACH.09[0]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 31 chữ (30–40): Dù bản thân cần nỗ lực tự thân nhiều hơn, nhưng nhờ biết tận dụng thời thế và sự",
+          "vi_tri": "menh.yaml:TV.MENH.CHI.PHUC_DUC.04[1]"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 32 chữ (30–40): Nhờ sự kết hợp giữa tư duy nhạy bén và sự hỗ trợ đắc lực từ những người xung qua",
+          "vi_tri": "menh.yaml:TV.MENH.CHIEU.CONG_VIEC.09[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'quý nhân' -> người tốt giúp đỡ",
+          "vi_tri": "menh.yaml:TV.MENH.CHIEU.TINH_CACH.14[1]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'khá dày' -> nhiều, vững",
+          "vi_tri": "menh.yaml:TV.MENH.VU_KHUC.PHUC_DUC.01[0]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'nét này' -> (gọi thẳng nội dung thay vì ẩn sao mơ hồ)",
+          "vi_tri": "menh.yaml:TV.MENH.GIOI.TINH_CAM.05[1]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'tuổi thọ' -> sức khỏe nền (tránh nói tuổi thọ ở bài nền)",
+          "vi_tri": "menh.yaml:TV.MENH.CHIEU.PHUC_DUC.04[1]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'yếu tố may mắn' -> sự thuận lợi, nâng đỡ",
+          "vi_tri": "menh.yaml:TV.MENH.THIEN_DONG.SUC_KHOE.02[1]"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'tuổi thọ' -> sức khỏe nền (tránh nói tuổi thọ ở bài nền)",
+          "vi_tri": "menh.yaml:TV.MENH.THIEN_DONG.SUC_KHOE.03[1]"
+        },
+        {
+          "loai": "han_viet_cao",
+          "chi_tiet": "Tỉ lệ chữ Hán Việt mẫu cao (7/24 = 29%)",
+          "vi_tri": "menh.yaml:TV.MENH.LIEM_TRINH.CONG_VIEC.13[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\no_boc.yaml": {
+      "checked": 238,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\phu_mau.yaml": {
+      "checked": 238,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\phu_the.yaml": {
+      "checked": 236,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\phuc_duc.yaml": {
+      "checked": 222,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 32 chữ (30–40): Sự xâm lấn của các yếu tố bất ổn làm giảm sút nền tảng đời sống êm ấm và tiền bạ",
+          "vi_tri": "phuc_duc.yaml:TV.PHUC_DUC.CHI.PHUC_DUC.03[1]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\quan_loc.yaml": {
+      "checked": 240,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\tai_bach.yaml": {
+      "checked": 240,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\tat_ach.yaml": {
+      "checked": 240,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "han_viet_cao",
+          "chi_tiet": "Tỉ lệ chữ Hán Việt mẫu cao (6/23 = 26%)",
+          "vi_tri": "tat_ach.yaml:TV.TAT_ACH.VAN_XUONG.SUC_KHOE.04[1]"
+        },
+        {
+          "loai": "han_viet_cao",
+          "chi_tiet": "Tỉ lệ chữ Hán Việt mẫu cao (6/21 = 29%)",
+          "vi_tri": "tat_ach.yaml:TV.TAT_ACH.DIA_KHONG.SUC_KHOE.03[0]"
+        }
+      ]
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\thien_di.yaml": {
+      "checked": 240,
+      "chan": [],
+      "canh_bao": []
+    },
+    "D:\\AI AGENTS\\Antigravity\\Huyen hoc cao cap\\luan\\tu_vi\\loi\\cau_bo_sung\\tu_tuc.yaml": {
+      "checked": 238,
+      "chan": [],
+      "canh_bao": []
+    },
+    "web\\src\\lib\\bat-tu\\tu-dien.ts": {
+      "checked": 108,
+      "chan": [],
+      "canh_bao": []
+    },
+    "web\\src\\chu\\vi.ts": {
+      "checked": 631,
+      "chan": [],
+      "canh_bao": [
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'tài lộc' -> tiền bạc (dùng vừa phải, tránh lặp)",
+          "vi_tri": "vi.ts#250"
+        },
+        {
+          "loai": "cach_truoc_dau_cau",
+          "chi_tiet": "Có khoảng trắng trước dấu câu",
+          "vi_tri": "vi.ts#420"
+        },
+        {
+          "loai": "cau_hoi_dai",
+          "chi_tiet": "Câu dài 34 chữ (30–40): Đây là bản luận nền tự tổng hợp từ cấu trúc bốn trụ và cổ thư đã số hóa, trình b",
+          "vi_tri": "vi.ts#458"
+        },
+        {
+          "loai": "tu_can_nhac",
+          "chi_tiet": "Cân nhắc thay 'hậu vận' -> về sau",
+          "vi_tri": "vi.ts#467"
+        }
+      ]
+    }
+  },
+  "tong_chan": 0,
+  "tong_canh_bao": 56
+}

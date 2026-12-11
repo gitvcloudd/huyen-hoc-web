@@ -214,6 +214,8 @@ if (lam("a5")) {
   await p.locator(".ds-bao button").click(); await cho(p);
   ok(await dem() === 25, "Hoàn tác: trở lại 25");
   await p.locator(".alt-hs-tools button", { hasText: "Xóa danh sách" }).click(); await cho(p);
+  ok(await dem() === 25, "Xóa danh sách: chạm đầu chỉ yêu cầu xác nhận");
+  await p.locator(".alt-hs-tools button", { hasText: "Xác nhận xóa hết?" }).click(); await cho(p);
   ok(await dem() === 0 && /Đã xóa danh sách/.test(await p.locator(".ds-bao").innerText()), "Xóa danh sách: trống, có dòng Đã xóa · Hoàn tác");
   await p.locator(".ds-bao button").click(); await cho(p);
   ok(await dem() === 25, "Hoàn tác sau khi xóa cả danh sách: trở lại đủ 25");
@@ -307,11 +309,15 @@ if (lam("b4")) {
   await den(p, "/"); await den(p, url); await p.waitForSelector("#ban .bt-tru", { timeout: 30000 }); await cho(p, 600);
   ok(n === 1, "mở lại trong cùng phiên: không gọi bộ tính lần hai", String(n));
   const xuong = await moTrang(b, 1440, "sang");
-  await xuong.ctx.route("**/api/bat-tu", async (r) => { await new Promise((ok2) => setTimeout(ok2, 1500)); await r.continue(); });
-  await xuong.p.goto(BASE + "/ho-so/kiemkhungxuong/bat-tu#l=duong&d=1988-03-04&g=nam&gio=09:10");
-  await xuong.p.waitForSelector(".bt-xuong", { timeout: 5000 }).catch(() => {});
+  let moBoTinh;
+  const choBoTinh = new Promise((resolve) => { moBoTinh = resolve; });
+  await xuong.ctx.route("**/api/bat-tu", async (r) => { await choBoTinh; await r.continue(); });
+  await xuong.p.goto(BASE + "/ho-so/kiemkhungxuong/bat-tu#l=duong&d=1988-03-04&g=nam&gio=09:10", { waitUntil: "domcontentloaded" });
+  await xuong.p.waitForSelector(".bt-xuong", { state: "attached", timeout: 10000 });
   const x = await xuong.p.evaluate(() => ({ co: document.querySelectorAll(".bt-xuong .bt-tru").length, nhan: document.querySelector(".bt-xuong")?.getAttribute("aria-label") }));
   ok(x.co === 4 && x.nhan === "Đang lập lá số", "trong lúc chờ: khung xương bốn thẻ trụ", JSON.stringify(x));
+  moBoTinh();
+  await xuong.p.waitForSelector("#ban .bt-tru", { state: "attached", timeout: 30000 });
   await xuong.ctx.close(); await ctx.close();
 }
 

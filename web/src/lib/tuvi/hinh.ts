@@ -128,9 +128,30 @@ export function ttTrong(wrap: HTMLElement, m: LaSo) {
     nhom.set(key, cur);
   }
 
+  // Lượt 1: gắn hết lớp đệm tt-dt / tt-db trước khi đo tọa độ để nhãn bám đúng ranh giới sau bố cục cuối.
+  for (const item of nhom.values()) {
+    const { a, b } = item;
+    const [r1] = GRID[a], [r2] = GRID[b];
+    const ca = cell(a), cb = cell(b);
+    if (!ca || !cb) continue;
+    if (a !== b && r1 !== r2) {
+      const tren = r1 < r2 ? a : b;
+      const duoi = tren === a ? b : a;
+      cell(tren)?.classList.add("tt-db");
+      cell(duoi)?.classList.add("tt-dt");
+    } else if (a !== b && r1 === r2) {
+      const cls = r1 === 1 ? "tt-db" : "tt-dt";
+      ca.classList.add(cls);
+      cb.classList.add(cls);
+    } else {
+      ca.classList.add(r1 === 1 ? "tt-db" : "tt-dt");
+    }
+  }
+
   const g = grid.getBoundingClientRect(), w = wrap.getBoundingClientRect();
   const bw = vien(wrap), ox = g.left - w.left - bw[0], oy = g.top - w.top - bw[1], u = donVi(wrap);
 
+  // Lượt 2: đo tọa độ thực sau khi các ô đã chừa khoảng đệm và đặt nhãn Tuần/Triệt đúng đường giáp ranh.
   for (const item of nhom.values()) {
     const { a, b, loai } = item;
     const [r1, c1] = GRID[a], [r2] = GRID[b];
@@ -145,8 +166,6 @@ export function ttTrong(wrap: HTMLElement, m: LaSo) {
       const tren = r1 < r2 ? a : b;
       const duoi = tren === a ? b : a;
       const A = ra(tren), B = ra(duoi);
-      cell(tren)?.classList.add("tt-db");
-      cell(duoi)?.classList.add("tt-dt");
       x = A.x + A.w / 2;
       y = (A.y + A.h + B.y) / 2;
       posCls = "tt-edge-h";
@@ -157,14 +176,10 @@ export function ttTrong(wrap: HTMLElement, m: LaSo) {
       const inset = Math.max(1, Math.round(1.5 * u));
       if (r1 === 1) {
         // Sát mép trên Thiên Bàn (đáy hàng 1)
-        ca.classList.add("tt-db");
-        cb.classList.add("tt-db");
         y = Math.min(A.y + A.h, B.y + B.h) - inset;
         posCls = "tt-edge-vt";
       } else {
         // Sát mép dưới Thiên Bàn (đỉnh hàng 4)
-        ca.classList.add("tt-dt");
-        cb.classList.add("tt-dt");
         y = Math.max(A.y, B.y) + inset;
         posCls = "tt-edge-vb";
       }
@@ -172,12 +187,10 @@ export function ttTrong(wrap: HTMLElement, m: LaSo) {
       // Trường hợp đặc biệt chỉ đóng 1 cung
       const A = ra(a);
       if (r1 === 1 || r1 === 4) {
-        ca.classList.add(r1 === 1 ? "tt-db" : "tt-dt");
         x = A.x + A.w / 2;
         y = r1 === 1 ? A.y + A.h - 13 * u : A.y + 13 * u;
         posCls = r1 === 1 ? "tt-edge-vt" : "tt-edge-vb";
       } else {
-        ca.classList.add("tt-dt");
         x = c1 === 1 ? A.x + A.w - 28 * u : A.x + 28 * u;
         y = A.y + 13 * u;
         posCls = "tt-edge-h";

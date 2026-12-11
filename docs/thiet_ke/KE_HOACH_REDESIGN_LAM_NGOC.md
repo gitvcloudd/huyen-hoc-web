@@ -91,7 +91,11 @@ flowchart LR
 | **R5** | Đồng bộ trọn luồng Trang Tử Vi `/tu-vi` & mọi lớp nổi | `R2`, `R3` | `src/components/tuvi/*`, `alt-tu-vi.css` | `XONG` | Codex · 22:39 07/12 (+07:00) *(Antigravity đã duyệt)* | `e7ef4e9` |
 | **R6** | Đồng bộ trọn luồng Trang Bát Tự `/bat-tu` & 4 trạng thái dữ liệu | `R2`, `R3` | `src/components/bat-tu/*`, `bat-tu.css` | `XONG` | Codex · 22:39 07/12 (+07:00) *(Antigravity đã duyệt)* | `5669c11` |
 | **R7** | 5 Trang tiện ích, Trang lỗi/404/Sắp có, Ngăn công cụ nổi, WebView, In A4 & PNG | `R2` | `src/components/lich/*`, `TrangHoSo.tsx`, `phuong-phap/page.tsx`, `SapCo.tsx`, `DauTrang.tsx`, `FormMonRieng.tsx`, `DaiTuDienHoSo.tsx`, `ThanhCongCuNoi.tsx`, `ChiaSe.tsx`, `DaLap.tsx`, `HoiAI.tsx`, `GhiChuUngDung.tsx`, `KetQua.tsx`, `lap-la-so/page.tsx`, `error.tsx`, `global-error.tsx`, `not-found.tsx`, `in.css`, `in.ts`, `alt.css` (L614–1932) | `XONG` | Codex · 22:55 07/12 (+07:00) *(Antigravity đã duyệt)* | `ac53042` |
-| **R8** | Đồng bộ bộ kiểm Playwright, chạy 12 cổng, xuất HTML độc lập & tài liệu | `R4–R7` | `web/scripts/kiem/*`, `web/scripts/xuat_standalone_alt.mjs`, `alt_thien_ban_standalone.html`, `PLAN.md`, `BAN_GIAO.md`, `03`, `07` | `CHỜ RÀ SOÁT` | Codex · 23:29 07/12 (+07:00) | `5be756a` |
+| **R8** | Đồng bộ bộ kiểm Playwright, chạy 12 cổng, xuất HTML độc lập & tài liệu | `R4–R7` | `web/scripts/kiem/*`, `web/scripts/xuat_standalone_alt.mjs`, `alt_thien_ban_standalone.html`, `PLAN.md`, `BAN_GIAO.md`, `03`, `07` | `CẦN CHỈNH` | Codex · 23:29 07/12 (+07:00) *(Người dùng kiểm mắt chưa đạt cách đổ màu & chiều sâu — chuyển sang nghiên cứu độc lập R9/R10 rồi thi công R11)* | `5be756a` |
+| **R9** | **Nghiên cứu độc lập (Antigravity):** Cách đổ màu, chiều sâu bề mặt, tiểu tiết & bộ ảnh phương án toàn trang *(chưa sửa mã `web/`)* | `R8` | `docs/thiet_ke/nghien_cuu_r9_antigravity.md` + `docs/thiet_ke/anh_mau_lam_ngoc/r9_antigravity/*` | `XONG` | Antigravity · 17:33 08/12 (+07:00) | *(chưa commit)* |
+| **R10** | **Nghiên cứu độc lập (Codex / ChatGPT):** Cách đổ màu, chiều sâu bề mặt, tiểu tiết & bộ ảnh phương án toàn trang *(độc lập, không chép R9, chưa sửa mã `web/`)* | `R8` | `docs/thiet_ke/nghien_cuu_r10_codex.md` + `docs/thiet_ke/anh_mau_lam_ngoc/r10_codex/*` | `XONG` | Codex · 17:30 08/12 (+07:00) *(Antigravity đã xem)* | `0c7bc58` |
+| **R11** | **Thi công tổng hợp (Hợp nhất R9 + R10 + Hero Thiên Bàn 4 lớp full-viewport + Nhịp Sáng–Trầm)** + chạy đủ 12 cổng kiểm & xuất `alt_thien_ban_standalone.html` | `R9`, `R10` | `ThienVienDiaPhuongSvg.tsx` (hoặc khôi phục `ThienBanSvg` nâng cấp), `TrangChu.tsx`, `alt-trang-chu.css`, `alt-tu-vi.css`, `bat-tu.css`, `alt-base.css`, `alt.css`, `alt-theme.css`, `web/scripts/xuat_standalone_alt.mjs`, `web/scripts/kiem/*`, `alt_thien_ban_standalone.html`, `PLAN.md`, `BAN_GIAO.md` | `CẦN CHỈNH` | Codex · 19:08 08/12 (+07:00) *(Người dùng kiểm mắt chỉ ra 9 lỗi sắc độ/tỷ lệ/lá số + Antigravity audit thêm 6 điểm → chuyển sang Gói R12)* | *(chưa commit)* |
+| **R12** | **Tái thiết Sắc độ Minh–Ám, Thiên Bàn 3D Vàng Kim, Song Quyển Hội Họa, Hiệu ứng cuộn, Lá số `1060px` 5 màu sao, Mệnh Điệp & Dọn chữ Hán trang trí** ([KE_HOACH_R12_THI_CONG.md](KE_HOACH_R12_THI_CONG.md)) | `R11` | `alt-theme.css`, `ngu-hanh.css`, `alt.css`, `alt-base.css`, `alt-trang-chu.css`, `alt-tu-vi.css`, `bat-tu.css`, `ThienVienDiaPhuongSvg.tsx`, `TrangChu.tsx`, `HieuUngCuon.tsx`, `LaSo.tsx`, `ThanhCongCuNoi.tsx`, `FormMonRieng.tsx`, `TrangChonNgayTot.tsx`, `TrangLichVanNien.tsx`, `DaiTuDienHoSo.tsx`, `DauTrang.tsx`, `layout.tsx`, `xuat_standalone_alt.mjs`, `kiem_r12.mjs`, `alt_thien_ban_standalone.html` | `CHỜ LÀM` | Codex *(sẵn sàng thi công — Antigravity duyệt & chỉnh cuối)* | — |
 
 *(Các giá trị cột Trạng thái hợp lệ: `CHỜ LÀM` → `ĐANG LÀM` → `CHỜ RÀ SOÁT` → `XONG` / `CẦN CHỈNH`.)*
 
@@ -637,3 +641,560 @@ node scripts\kiem\kiem_standalone_alt.mjs
 - **Ảnh chụp bằng chứng:** [Trang chủ Sáng 390 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/anh/alt_390_sang_trang_chu.png>), [Trang chủ Tối 1.440 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/anh/alt_1440_toi_trang_chu.png>), [Tử Vi Tối 1.440 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/anh/alt_1440_toi_tu_vi_full.png>), [Bát Tự Sáng 1.440 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/anh/alt_1440_sang_bat_tu_full.png>), [HTML ngoại tuyến Tối 390 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/offline/ngoai-tuyen-390-toi.png>) và [HTML ngoại tuyến Sáng 1.440 px](<C:/Users/admin/.codex/visualizations/2026/12/07/01a2502b-b940-7862-8ecd-68ae38bab994/r8/offline/ngoai-tuyen-1440-sang.png>). Xem [bản HTML](phuong_an/alt_thien_ban_standalone.html).
 - **Điểm lưu ý / Đề xuất điều chỉnh gửi Điều phối viên:** Dải đủ 24 tiết theo lịch và hiển thị 7 tiết lân cận theo thiết kế R4 đã duyệt. WebKit trên Windows báo lỗi nội bộ khi thử mở `file:///`. Hai bộ kiểm tương tác trên bản dựng HTTP vẫn đạt bằng WebKit. WebView được mô phỏng qua chuỗi nhận diện. Hộp lỗi của trang kết quả và 404 đã được kích hoạt thật, lỗi ở bố cục gốc được rà mã và dựng. Mã màu cũ chỉ còn trong chú thích tại `TrangBatTu.tsx` ngoài ranh giới R8. Bản HTML chứa dữ liệu giả và các trạng thái xem thử đã nhúng. Nhánh đang chờ Điều phối duyệt hợp nhất.
 - **Commit Git:** `5be756a` trên `redesign-lam-ngoc`.
+
+### [Rà soát Điều phối] — Nghiệm thu Gói R8 (Toàn dự án 9/9 gói `XONG`) · `XONG`
+- **AI thực hiện & Thời gian:** `Antigravity Coordinator (d6299ace-7dd8-47ef-b296-187e5fe61092)` · `2026-12-08 16:44 +07:00`.
+- **Kết quả kiểm độc lập:** Kho làm việc sạch trên `redesign-lam-ngoc` (`5be756a`, nhật ký `72defbe`). Xác nhận đã dọn sạch 2 vết màu cũ trong `web/src/styles/alt.css` (`0` khớp `#2D2213`/`#F3E2C0`/`#FBF8F2`/`#9A2A1E`). Chạy độc lập 7/7 kiểm tra cốt lõi đều **ĐẠT**:
+  - `lint_chu.py src/chu/vi.ts`: `chan=0`, `canh_bao=4` (đã xóa sạch 5 lỗi chặn từ Vòng 7).
+  - `kiem_tuong_phan.mjs`: **178/178** (`89/89` Sáng + `89/89` Tối).
+  - `tsc --noEmit` và `eslint .`: **0 lỗi**.
+  - `tu-vi/kiem_khop_luan.mjs`: **50/50** vector khớp từng byte (SHA-256 `15/15`, `3.809` căn cứ `thiếu=0`).
+  - `bat-tu/kiem_khop_luan.mjs`: **50/50** vector khớp từng byte (`chipMin=96.61%`, TB `4.98 ms`).
+  - `alt_thien_ban_standalone.html`: `4.041.438 B`, SHA-256 `d61a7966fcb881c20794e791defe7de2611dbc77296331b3eb37c0df002ccb55` khớp tuyệt đối.
+- **Kết luận tổng dự án:** Toàn bộ **9/9 gói (`R0 → R8`) đã hoàn tất và qua nghiệm thu độc lập**. Nhánh `redesign-lam-ngoc` đã sẵn sàng chờ Vương Nguyễn mở kiểm thử bản HTML độc lập (hoặc xem trực tiếp) và xác nhận hợp nhất về `main` / đẩy lên Vercel.
+
+### [Phản hồi Người dùng & Đổi hướng sang Nghiên cứu Độc lập R9 & R10] · `ĐÃ CẬP NHẬT KẾ HOẠCH`
+- **Thời gian:** `2026-12-08 17:27 +07:00` (theo yêu cầu trực tiếp của Vương Nguyễn).
+- **Bối cảnh cốt lõi:** Vương Nguyễn **ưng hệ màu Lam Ngọc Yên Vũ (Sáng) & Huyền Dạ Tinh Hà (Tối v2)**, nhưng **chưa hài lòng với cách đang đổ màu, phân tầng chiều sâu, xử lý khoảng trống hai biên và độ chỉn chu tiểu tiết trên tổng thể toàn trang web** (đặc biệt lộ rõ qua 3 ảnh chụp thực tế: nền ngoài Hero mục 1 bị xanh trơn phẳng thiếu chiều sâu; mục lục chương chế độ Đọc liền `/tu-vi` bị vỡ lưới 42 cột trong hộp `196px`; ô lọc & huy hiệu ở `/chon-ngay-tot` và `/xem-tuoi` bị phủ nền vàng nhờ nhờ; cùng nhiều chi tiết khác rải rác trên 17 tuyến).
+- **Quyết định quy trình mới (Chưa sửa mã `web/` ở bước này):**
+  - **Gói R9 (Antigravity thực hiện độc lập)** và **Gói R10 (Codex / ChatGPT thực hiện độc lập)** cùng nghiên cứu rộng rãi, khách quan về **cách đổ màu, nghệ thuật tạo chiều sâu, bố cục tiểu tiết và thẩm mỹ tổng thể toàn trang**, xuất báo cáo đầy đủ kèm **bộ ảnh dựng trực quan mang tính thuyết phục cao** để Vương Nguyễn đối chiếu trực tiếp và chọn phương án (hoặc kết hợp ưu điểm cả hai) trước khi bước vào **Gói R11 (Thi công)**.
+
+#### Khung Nghiên cứu Độc lập Bắt buộc (Áp dụng chung cho cả R9 & R10)
+
+1. **Nguyên tắc Độc lập & Ranh giới tuyệt đối:**
+   - **Không sửa mã nguồn sản phẩm trong `web/src/`** trong quá trình làm R9 và R10 (mọi mẫu thử dựng tách biệt trong thư mục tạm hoặc script chụp ảnh).
+   - **Độc lập thực chất (Blind Research):** R10 (Codex) **không đọc để chép lại hay phụ thuộc vào kết luận của R9** (và ngược lại), nhằm bảo đảm Vương Nguyễn nhận được 2 góc nhìn thẩm mỹ độc lập, sâu sắc và khách quan nhất.
+   - **Đầu ra riêng biệt:**
+     - **R9 (Antigravity):** Báo cáo tại `docs/thiet_ke/nghien_cuu_r9_antigravity.md` + bộ ảnh minh họa tại `docs/thiet_ke/anh_mau_lam_ngoc/r9_antigravity/`.
+     - **R10 (Codex):** Báo cáo tại `docs/thiet_ke/nghien_cuu_r10_codex.md` + bộ ảnh minh họa tại `docs/thiet_ke/anh_mau_lam_ngoc/r10_codex/`.
+
+2. **6 Trụ cột Bắt buộc trong Báo cáo Nghiên cứu:**
+   - **Trụ cột 1 — Kiểm toán toàn diện "Cách đổ màu & Tiểu tiết" trên đủ 7 nhóm màn hình hiện hành:**
+     (1) Trang chủ (cả 4 khối), (2) `/tu-vi` (Lá mẫu, Bàn 12 cung, 13 tab & Đọc liền — lưu ý lỗi vỡ lưới 42 cột ở `.tv-sach-grid.co-lien`, Popover & Phóng to), (3) `/bat-tu` (Lá mẫu, 4 trụ, Ngũ hành, Thước vận, Bài luận & 4 trạng thái AI), (4) `/lich-van-nien`, (5) `/chon-ngay-tot` & `/xem-tuoi` (lưu ý nền vàng nhờ ở `.alt-so-panel` / `.alt-viec-pills` / `.bt-phieu`), (6) `/ho-so` & `/phuong-phap`, (7) `/vao`, `404`/`error`, Ngăn công cụ nổi & Chân trang. Chỉ rõ từng điểm phẳng, đơn điệu, lạc tông, thiếu điểm nhấn hoặc lỗi bố cục.
+   - **Trụ cột 2 — Tham chiếu Thẩm mỹ Khách quan (External Benchmarking):**
+     Phân tích ít nhất **4–6 hệ thẩm mỹ / sản phẩm tham chiếu bên ngoài** (tranh thủy mặc Lam Ngọc / Thanh Lục đương đại, thư tịch cổ bản khắc, cổng triển lãm số của các bảo tàng Á Đông như Cố Cung/Bảo tàng Mỹ thuật, giao diện biên tập web hiện đại có chiều sâu bề mặt & ánh sáng — tuyệt đối không chép `tuvivansu`) để rút ra quy luật thực chứng về tỷ lệ đổ màu **60–30–10**, nhịp sáng–tối, chất liệu giấy/lụa/đá/gốm và kỹ thuật xử lý khoảng trống (*Lưu Bạch* / 留白).
+   - **Trụ cột 3 — Kiến trúc Chiều sâu Không gian, Chất liệu Nền & Xử lý 2 Khoảng biên Màn rộng:**
+     Đề xuất lời giải trọn vẹn cho việc xóa cảm giác "xanh trơn phẳng" trên toàn bộ trang (ngoài Hero mục 1), cách tạo chiều sâu khí quyển và nhịp phân tầng giữa các Section, cách xử lý **2 khoảng biên trái/phải ở khổ `1440px–1920px`** tinh tế theo đúng chủ đề Tử Vi / Bát Tự / Sơn Thủy mà không gây rối mắt hay nặng tải, và giữ nguyên sự thanh thoát trên điện thoại `390px` & bản in A4.
+   - **Trụ cột 4 — Ngữ pháp "Đổ màu theo Vai trò" (Color Application Grammar):**
+     Giữ đúng bảng màu Lam Ngọc Yên Vũ (Sáng) & Huyền Dạ Tinh Hà (Tối v2) người dùng đã ưng, nhưng quy định chặt chẽ **cách đổ màu từng tầng**: mặt nền, dải mục luân phiên, thẻ/khung sớ, nút chính/phụ, trạng thái active/hover/focus, huy hiệu/nhãn/chip, bảng biểu, đường viền kim `#C08E40` (chỉ dùng như chỉ kim loại mảnh/điểm sáng, **cấm pha loãng thành nền vàng nhờ**), và điểm nhấn Chu Sa `#A62B20` (đắt giá, tiết chế).
+   - **Trụ cột 5 — Danh mục Sửa Tiểu tiết Micro-UI & Bố cục Toàn trang:**
+     Liệt kê cụ thể mọi tiểu tiết cần chuẩn hóa lại (mục lục Đọc liền `/tu-vi`, hộp lọc & nút chọn `/chon-ngay-tot` + `/xem-tuoi`, thẻ mẫu 12 cung & 4 trụ, ô nhập/select/checkbox, dấu phân mục, chân trang, độ rõ nhãn nhỏ ở chế độ Tối...).
+   - **Trụ cột 6 — Bộ Ảnh Dựng Trực quan Thuyết phục (Bắt buộc có hình ảnh đối chứng):**
+     Mỗi gói (R9 và R10) bắt buộc xuất tối thiểu **6 ảnh dựng độ phân giải cao (`1600px+` thấy rõ cả 2 khoảng biên trái/phải, đủ cả Sáng & Tối)** bao phủ tối thiểu 3 nhóm màn hình trọng yếu (ví dụ: Trang chủ phần dưới Section 2–4, `/chon-ngay-tot` hoặc `/xem-tuoi`, `/tu-vi` gồm bàn lá số + chế độ Đọc liền, hoặc `/bat-tu`), kèm **so sánh trực diện Hiện trạng vs. Đề xuất** và giữ nguyên chuẩn tương phản WCAG AA (`>= 4,5:1` cho chữ, `>= 3:1` cho thành phần UI).
+
+3. **Bước tiếp theo sau khi R9 & R10 hoàn tất:**
+   - Vương Nguyễn đối chiếu song song báo cáo và bộ ảnh của **R9 (Antigravity)** và **R10 (Codex)**, chốt phương án chọn (hoặc yêu cầu gộp điểm mạnh từng phần) → mở **Gói R11** để thi công trên `web/`, chạy lại đủ 12 cổng kiểm + xuất lại `alt_thien_ban_standalone.html` rồi mới hợp nhất vào `main`.
+
+### [Gói R9] — Hoàn tất Nghiên cứu Độc lập (Antigravity) · `XONG`
+- **AI thực hiện & Thời gian:** `Antigravity (d6299ace-7dd8-47ef-b296-187e5fe61092)` · `2026-12-08 17:33 +07:00`.
+- **Tệp đã tạo (tuyệt đối không sửa `web/src/`):** Báo cáo đầy đủ 6 trụ cột tại `docs/thiet_ke/nghien_cuu_r9_antigravity.md` và bộ **6 ảnh dựng `1640px` (1,5× Retina, phông thật của dự án)** tại `docs/thiet_ke/anh_mau_lam_ngoc/r9_antigravity/` (`01`→`06`).
+- **Phát hiện cốt lõi nổi bật:**
+  1. Phát hiện thêm lỗi đặc hiệu CSS tương tự `/tu-vi` ở chế độ **Đọc liền của `/bat-tu`** (`.bt-sach-grid.co-lien .tabs-bt` trong `bat-tu.css` L400–406 bị `alt-base.css` L307–309 đè).
+  2. Truy ra đủ **35 vị trí** đang pha nền vàng nhờ (`var(--gold-s)` `#F2E7CF`, `color-mix(gold)`, `rgba(gold,.08–.14)`) trên 5 tệp CSS.
+  3. Đề xuất **Hệ nền Sơn Thủy 4 lớp** (thủy ấn Tường Vân & lưới tinh đồ + họa tiết 2 khoảng biên trái/phải cho màn rộng `>= 1280px` + nối tranh sơn thủy phai sương lên đầu trang con + dải nền luân phiên & độ nổi thẻ 3 tầng) cùng **Ngữ pháp Đổ màu 60–30–10** giữ nguyên bảng màu Lam Ngọc Yên Vũ & Huyền Dạ Tinh Hà.
+- **Trạng thái chờ:** Chờ Codex thực hiện độc lập **Gói R10** (`docs/thiet_ke/nghien_cuu_r10_codex.md` + `docs/thiet_ke/anh_mau_lam_ngoc/r10_codex/*`) để Vương Nguyễn đối chiếu trực tiếp hai phương án trước khi mở **Gói R11**.
+
+### [Gói R10] — Nghiên cứu độc lập chiều sâu và cách đổ màu · `CHỜ RÀ SOÁT`
+- **AI thực hiện & Thời gian:** Codex · `2026-12-08 17:30–17:40 +07:00`.
+- **Tệp đã tạo / sửa:** [Báo cáo R10](nghien_cuu_r10_codex.md), 18 ảnh trong `anh_mau_lam_ngoc/r10_codex/` và Bảng 2.3, Mục 7 của kế hoạch. Bản thử dùng CSS nạp trong phiên Chromium.
+- **Kết quả chạy kiểm & Số đo:** Kiểm toán 50 cảnh hiện trạng thuộc bảy nhóm màn hình và đối chiếu sáu tham chiếu bên ngoài. Bản dựng Next.js cục bộ đạt. Kiểm 16/16 cảnh đề xuất không tràn ngang, 18/18 cặp màu đại diện đạt ngưỡng chữ hoặc viền điều khiển. HTML ngoại tuyến tại 1.120–1.920 px tái hiện lưới 42 cột. Ở 1.920 px, vùng mục lục 194 px chứa 272 px nội dung, nút hẹp nhất 30 px. Bản thử cho cột trong 240 px, nội dung 240 px, nút hẹp nhất 224 px, đạt 8/8 tổ hợp tại 1.060, 1.120, 1.440 và 1.920 px ở hai chế độ.
+- **Ảnh chụp bằng chứng:** [Kiểm toán Tối](anh_mau_lam_ngoc/r10_codex/00-kiem-toan-toi-1920.jpg), [Song Quyển Sáng](anh_mau_lam_ngoc/r10_codex/01-song-quyen-sang-1920.png), [mục lục ngoại tuyến Tối](anh_mau_lam_ngoc/r10_codex/04-tu-vi-doc-lien-toi-1920.png), [bộ lọc Sáng ở 390 px](anh_mau_lam_ngoc/r10_codex/06-chon-ngay-sang-390.png). Danh mục đủ 18 ảnh nằm ở Mục 6 của báo cáo R10.
+- **Điểm lưu ý / Đề xuất điều chỉnh gửi Điều phối viên:** Ưu tiên khóa CSS mục lục Đọc liền và sửa thứ tự gom CSS trong HTML, sau đó chốt mặt lọc lam và mức vân hai biên. Mẫu dùng hồ sơ giả, không thay đổi `web/`. Các kiểm tra WebKit, in và tương phản động trên bản thi công thuộc R11. Đã giữ nguyên nội dung Điều phối cùng tệp đang làm của R9 trong vùng làm việc.
+- **Commit Git:** `0c7bc58` trên `redesign-lam-ngoc` chứa báo cáo riêng và bộ ảnh. Dòng trạng thái và biên bản lưu cùng bản kế hoạch Điều phối đang cập nhật.
+
+### [Chốt đặc tả Hợp nhất Gói R11] — Phương án tổng hợp R9 + R10 + Nâng cấp Hero Thiên Bàn · `SẴN SÀNG THI CÔNG`
+- **Tài liệu thi công chi tiết (đọc bắt buộc trước khi làm R11):** [KE_HOACH_R11_THI_CONG.md](KE_HOACH_R11_THI_CONG.md) (gồm đủ 5 giai đoạn `11A → 11E`, ranh giới tệp, thông số CSS/DOM cụ thể và danh sách ảnh kiểm mắt bắt buộc).
+- **Thời gian:** `2026-12-08 19:03 +07:00` (chốt theo phản hồi trực tiếp của Vương Nguyễn: chưa dùng `shadcn/ui`; kết hợp họa tiết 2 biên của R9 + kỷ luật nút/điện thoại của R10 + 2 mảnh ghép chiều sâu + đại tu Hero Section 1).
+- **6 hạng mục bắt buộc trong Gói R11 (Codex thi công, Antigravity kiểm định cuối):**
+  1. **Đại tu Hero Section 1 — Full-Viewport & Khôi phục Bàn Xoay Thiên Bàn 4 lớp hoành tráng (`TrangChu.tsx`, `ThienVienDiaPhuongSvg.tsx` / `ThienBanSvg`, `alt-trang-chu.css`):**
+     - Khóa khung màn đầu desktop (`>= 1024px`) chiếm trọn viewport (`min-height: calc(100svh - 74px)`, flex/grid căn dọc cân đối) với dải **Hoàng Đạo 24 Tiết Khí** neo sát mép đáy — **tuyệt đối không để Section 2 lòi lên màn hình đầu tiên**.
+     - Nâng kích thước bàn xoay lên uy nghi (`clamp(420px, 50vh, 520px)` trên desktop, co mượt trên laptop `768px` và mobile `390px`) và **khôi phục trọn vẹn 4 lớp vòng đồng tâm đối xoay** từ mốc `d11041e` (`tb-q3` 96 vạch chia độ thuận, `tb-q2` 12 chữ Triện Địa Chi ngược, `tb-q1` 10 chữ Triện Thiên Can thuận, `tb-q4` điểm sao chu du) kết hợp **tia Tam giác Tam hợp + đường Xung chiếu + kim chỉ** phát sáng khi rê/chọn cung.
+     - Nâng màu sắc & tiện dụng cho bàn xoay theo hệ Lam Ngọc / Huyền Dạ Tinh Hà: vành ngoài ánh lam bán trong mờ viền chỉ kim kép, 12 huy hiệu con giáp sứ băng ngọc nổi khối (rê chuột/chọn tự tạm dừng xoay để dễ bấm; ghim cung giữ đứng yên; nhấn `Escape` hoặc bấm lại để mở xoay; tôn trọng `prefers-reduced-motion`), tâm giữa chuyển mượt giữa **Nhật Ấn Hôm Nay** và **thông tin con giáp + Nạp âm + lối tắt `/xem-tuoi`**.
+  2. **Hệ nền Sơn Thủy 4 lớp & Họa tiết 2 biên trái/phải (từ R9):**
+     - Thủy ấn Tường Vân & lưới tinh đồ chìm toàn nền (`opacity ~4–6%`).
+     - Họa tiết 2 khoảng biên trái/phải cho màn rộng `>= 1280px` (biên trái: bán cung Tinh Bàn 24 vạch + Tường Vân + hồi văn; biên phải: chòm Bắc Đẩu + bán cung + đường chỉ dọc), hiển thị tinh tế ở **cả Sáng lẫn Tối**, tự ẩn ở `< 1280px` và `@media print`.
+     - Nối tranh sơn thủy `nen-lam-ngoc-{sang,toi}.webp` phai sương mềm lên đầu mọi trang con (`.alt-sub-hero`, `.alt-hb-hero`, `.alt-util-hero`) và thêm **bóng núi mờ phai sương ở Chân trang** để khép vòng sơn thủy từ đầu đến cuối trang.
+  3. **Nhịp đối trọng Sáng–Trầm & Thẻ sứ trong mờ nhẹ (theo 2 mảnh ghép người dùng chọn):**
+     - Ở Chế độ Sáng, bổ sung **nhịp dải Mực Lam Khổng Tước trầm (`#0F3145` → `#16425A` điểm ánh sao kim mảnh)** cho dải *Chân trang Thư Các* và/hoặc dải *Nhật lịch & Cung Mặt Trời* trên Trang chủ để phá thế toàn màu nhạt, làm các dải Băng Ngọc xung quanh nổi bật như men sứ.
+     - Các thẻ chính mang chất liệu **sứ băng ngọc trong mờ nhẹ** (`backdrop-filter: blur(8px)`, bóng đổ 2 tầng, viền sáng mép trên `inset 0 1px 0`), phân rõ 3 cao độ bề mặt (`nền` → `mặt thẻ` → `mặt nâng #FFFFFF / #1A2938`).
+  4. **Kỷ luật Nút, Trạng thái, Điện thoại `390px` & Khử vàng nhờ/đỏ thừa (gộp R9 + R10):**
+     - Dọn sạch toàn bộ `35` vị trí pha nền vàng nhờ (`--gold-s` `#F2E7CF`, `color-mix(gold)`, `rgba(gold,.08–.14)`) trên 5 tệp CSS; chuyển hộp lọc `/chon-ngay-tot` và `/xem-tuoi` sang mặt gốm sáng sắc nét + nút chọn Lam Ngọc.
+     - Trên `/xem-tuoi`: chuyển tiêu đề `Canh Ngọ` và linh thú thẻ `01` từ đỏ Chu Sa sang màu mực/Lam Ngọc (giữ Chu Sa cho cảnh báo/kiêng kỵ).
+     - Giữ chặt chuẩn R10 cho điện thoại `390px` (bo góc `6px` đồng nhất trong biểu mẫu, vùng chạm `>= 44px`, ô nhập `>= 16px`, vòng focus `2px` lệch `2px`, nhãn nhỏ Tối đủ tương phản).
+  5. **Sửa dứt điểm lỗi vỡ Mục lục Đọc liền trên CẢ `/tu-vi` và `/bat-tu` + Thứ tự CSS trong HTML ngoại tuyến:**
+     - Khóa cứng quy tắc 1 cột dọc (`display: flex; flex-direction: column; grid-template-columns: none`) và reset `grid-column: auto` cho cả `.tv-sach-grid.co-lien .tabs.tabs-2h.tabs-tv` (`alt-tu-vi.css`) và `.bt-sach-grid.co-lien .tabs.tabs-2h.tabs-bt` (`bat-tu.css`).
+     - Sửa `web/scripts/xuat_standalone_alt.mjs` để gom CSS theo đúng thứ tự tải thực tế của Next.js thay vì xếp theo tên tệp băm, kiểm chứng tại `1059, 1060, 1119, 1120, 1440, 1920px`.
+  6. **Chạy lại đủ 12 cổng kiểm (Chromium + WebKit), xuất lại `alt_thien_ban_standalone.html` & bộ ảnh kiểm mắt sau R11** (bắt buộc có ảnh Hero `1440×900` & `1920×1080` chứng minh không lòi Section 2, ảnh Trang chủ phần dưới có nhịp Sáng–Trầm, `/chon-ngay-tot` & `/xem-tuoi`, `/tu-vi` & `/bat-tu` Đọc liền ở cả Next.js lẫn HTML ngoại tuyến).
+
+### [Gói R11] — Thiên Bàn bốn vòng, bề mặt Lam Ngọc và bản HTML ngoại tuyến · `CHỜ RÀ SOÁT`
+
+- **AI thực hiện & Thời gian:** Codex · `2026-12-08 19:08–20:01 +07:00`.
+- **Tệp đã tạo / sửa:** `ThienVienDiaPhuongSvg.tsx`, `TrangChu.tsx`, `alt-trang-chu.css`, `alt-theme.css`, `alt.css`, `alt-base.css`, `alt-tu-vi.css`, `bat-tu.css`, `xuat_standalone_alt.mjs`, các bộ kiểm `kiem_r11`, `kiem_standalone_alt`, `kiem_tuong_phan`, `kiem_tuong_tac_tu_vi`, `kiem_tuong_tac_bat_tu`, bản HTML, bộ ảnh R11, `PLAN.md`, `BAN_GIAO.md`, tài liệu chuyển giao 03 và 07, Bảng 2.3 và Mục 7.
+- **Kết quả chạy kiểm & Số đo:** Đạt **12/12 cổng** theo Mục 6.2. Các phép kiểm trang chạy trên bản production cục bộ ở cổng `3100`.
+
+  | Cổng | Lệnh kiểm | Kết quả |
+  |---|---|---|
+  | 1 | `lint_chu.py src/chu/vi.ts` | 0 lỗi chặn, 4 cảnh báo |
+  | 2 | `tsc --noEmit`, `eslint .`, `npm.cmd run build` | Đạt cả ba |
+  | 3 | Hai `kiem_khop_luan.mjs` và `bat-tu/kiem_khop.mjs` | Tử Vi 50/50, Bát Tự 50/50 và bộ tính Bát Tự 4/4 ca giả, khớp từng byte |
+  | 4 | `kiem_tuong_phan.mjs dong`, phép đo ảnh của `kiem_r11.mjs` | 178/178 cặp tĩnh, 64/64 ca động. Chữ đầu trang tiện ích đạt trên 10:1, chữ dải Nhật lịch và liên kết chân trang đạt trên 7:1, viền nút việc được chọn đạt trên 3:1 |
+  | 5 | `kiem_tuong_tac_tu_vi.mjs` · Chromium | 46/46 |
+  | 6 | `kiem_tuong_tac_tu_vi.mjs` · WebKit | 46/46 |
+  | 7 | `kiem_tuong_tac_bat_tu.mjs` · Chromium | 79/79 |
+  | 8 | `kiem_tuong_tac_bat_tu.mjs` · WebKit | 79/79 |
+  | 9 | `kiem_cong_cu_muc3.mjs` | 22/22 |
+  | 10 | `kiem_la_so_tu_vi.mjs`, `kiem_duong_noi.mjs`, `kiem_tro_nang.mjs` | Tử Vi 70 ca ô cung và 10 lượt nối cung/Tuần Triệt đạt. Bát Tự 70/70. Trợ năng 0 lỗi ở 390 px và khi phóng 200% |
+  | 11 | `kiem_hau_truong.mjs`, `kiem_in.mjs` | Hậu trường 111/111, phông Hán 21.236 byte. PDF nền trắng, Tử Vi 29 trang, Bát Tự 26 trang, Bài nền 17 trang. Họa tiết biên ẩn khi in |
+  | 12 | `chup_alt.mjs`, `xuat_standalone_alt.mjs`, `kiem_standalone_alt.mjs`, `kiem_r11.mjs` | 240 ảnh theo lô ở tám khổ từ 320 đến 2.048 px, 0 lỗi và 0 tràn ngang. 36 ảnh kiểm mắt. Chromium và WebKit mỗi trình duyệt đạt 4/4 lượt mở HTML với 0 yêu cầu mạng. [HTML ngoại tuyến](phuong_an/alt_thien_ban_standalone.html) có 4.068.391 byte, SHA-256 `0964247912331568fd204e0fc3d12a4d64f5da1cb54829b4f1ad786a6705c9bb` |
+
+  Hero chạm đáy đúng 900, 900 và 1.080 px ở ba khổ quy định trong hai chế độ màu và hai trình duyệt. Mục lục Đọc liền đạt 112/112 tổ hợp ở các mốc 1.059, 1.060, 1.119, 1.120, 1.440, 1.680 và 1.920 px trên Next.js và HTML ngoại tuyến. Nút hẹp nhất 214 px, 0 thanh cuộn ngang và 0 đè chữ. Trình xuất nhúng ba stylesheet theo đúng thứ tự DOM của tám trang.
+- **Ảnh chụp bằng chứng:** [Danh mục đủ 36 ảnh](anh_mau_lam_ngoc/r11/README.md). [Hero Tối 1.920 px khi chọn Ngọ](anh_mau_lam_ngoc/r11/02-hero-chon-ngo-1920-toi.jpg), [nhịp Sáng ở phần dưới](anh_mau_lam_ngoc/r11/03-trang-chu-phan-duoi-1680-sang.jpg), [Chọn ngày tốt ở 390 px](anh_mau_lam_ngoc/r11/04-chon-ngay-tot-390-sang.jpg), [mục lục Bát Tự Tối ngoại tuyến](anh_mau_lam_ngoc/r11/05-muc-luc-bat-tu-ngoai-tuyen-1920-toi.jpg).
+- **Điểm lưu ý / Đề xuất điều chỉnh gửi Điều phối viên:** Dùng mốc 1.059 px để đáp ứng cả mốc nghiệm thu nhỏ nhất của mục lục. Ở Windows, Chromium kiểm với chế độ ngoại tuyến, WebKit mở `file:///` trong khi Playwright chặn toàn bộ HTTP(S). Khi chấm thao tác chạm chip căn cứ Bát Tự, bộ kiểm đợi cuộn về lá số để đo vùng đã ghim. Kiểm lại nút dừng xoay ở 390, 480, 519 và 520 px trên cả hai trình duyệt sau khi sửa mốc. Chỉ dùng hai hồ sơ giả trong HTML và ảnh, soát dấu của dữ liệu ca riêng trong HTML và tệp dựng. Gói chờ Antigravity nghiệm thu cuối trên `redesign-lam-ngoc`.
+- **Commit Git:** chưa commit.
+
+### [Rà soát Điều phối] — Nghiệm thu Gói R11 · `XONG (Chờ người dùng duyệt mắt cuối)`
+- **AI thực hiện & Thời gian:** `Antigravity Coordinator (d6299ace-7dd8-47ef-b296-187e5fe61092)` · `2026-12-08 20:14 +07:00`.
+- **Kết quả kiểm độc lập:**
+  - **Mã nguồn & CSS:** `0` vết `var(--gold-s)` hay `color-mix(in srgb, var(--gold))` trên toàn bộ `web/src/styles/`; đã xác nhận nút `Dừng xoay / Xoay tiếp` (`tb-dung`) có mặt trong `ThienVienDiaPhuongSvg.tsx` L152.
+  - **7/7 phép kiểm chạy độc lập ĐẠT:** `lint_chu.py` (`chan=0, canh_bao=4`), `kiem_tuong_phan.mjs` (`178/178` đạt), `tsc --noEmit` (`0` lỗi), `eslint .` (`0` lỗi), `tu-vi/kiem_khop_luan.mjs` (`50/50`), `bat-tu/kiem_khop_luan.mjs` (`50/50`), SHA-256 `alt_thien_ban_standalone.html` (`09642479…c9bb`, `4.068.391 B`) khớp tuyệt đối.
+  - **Kiểm mắt 10 ảnh trọng yếu trong `anh_mau_lam_ngoc/r11/`:** Đạt đủ **6/6 tiêu chí R11** (Hero phủ 100% viewport ở `1440×900` & `1920×1080` không lòi Section 2; Thiên Bàn 4 lớp viền vàng kim sang trọng, rõ tia Tam Hợp & Xung Chiếu khi chọn Ngọ; họa tiết 2 biên tinh tế ở cả Sáng & Tối; nhịp Sáng–Trầm rõ ràng với dải Nhật lịch & Chân trang Lam Khổng Tước trầm có bóng núi mờ; `/chon-ngay-tot` & `/xem-tuoi` sạch 100% vàng nhờ và hết đỏ lỗi ở `Canh Ngọ`; mục lục Đọc liền Tử Vi & Bát Tự trên HTML ngoại tuyến xếp 1 cột dọc gọn sạch).
+- **2 tiểu tiết nhỏ ghi nhận (không chặn nghiệm thu):** Ở `1440×900` dòng `Ngày Bính Thìn · Tháng Kỷ Hợi` trong tâm `#tb-tam` hơi sát mép cung tròn khi rớt chữ; thẻ `03` và `04` trên `/xem-tuoi` chênh chiều cao nội dung nhẹ.
+- **Bước kế tiếp:** Chờ Vương Nguyễn tự mở kiểm mắt [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html) (hoặc xem trực tiếp) rồi xác nhận để commit sạch R9+R11 và hợp nhất `redesign-lam-ngoc` vào `main`.
+
+### [Mở Gói R12 — Đặc tả Tái thiết Chi tiết cho Codex] · `CHỜ RÀ SOÁT`
+- **Thời gian:** `2026-12-08 21:57 +07:00` (Vương Nguyễn đã duyệt kế hoạch tái thiết toàn diện và chỉ định Codex thi công trước theo đặc tả chi tiết, Antigravity duyệt và tinh chỉnh sau).
+- **Tài liệu thi công bắt buộc đọc từng mục (không tự lược bớt):** [KE_HOACH_R12_THI_CONG.md](KE_HOACH_R12_THI_CONG.md) — khóa cứng thông số cho đủ **7 hạng mục (`12A → 12G`)**: hệ sắc độ Minh–Ám & trục lưới `1260px` thống nhất, Thiên Bàn 3D vành Mực Lam Khổng Tước thẫm khảm Vàng Kim sáng + nút dừng kim khí tròn `28×28px` + Ấn Triện Việt Điền Thể, cả 2 bìa Song Quyển hội họa đậm sắc độ, hiệu ứng cuộn `animation-timeline: view()`, bàn Tử Vi `1060px` tô đủ 5 màu Ngũ hành cho mọi sao + Thiên Bàn giữa kiểu Mệnh Điệp 3 tầng, dọn chữ Hán trang trí trên nút UI sang icon nét khắc SVG, kèm cổng kiểm hình học/màu sao `kiem_r12.mjs` và bộ ảnh nghiệm thu `anh_mau_lam_ngoc/r12/`.
+
+### [Biên bản thi công R12 · Codex bàn giao Antigravity] · `CẦN CHỈNH (CHUYỂN SANG R13)`
+
+- **AI thực hiện:** Codex, chốt biên bản lúc `08/12/2026 22:38 +07:00`, trên nhánh `redesign-lam-ngoc`.
+- **Phạm vi:** Thi công đủ `12A–12G` theo [đặc tả R12](KE_HOACH_R12_THI_CONG.md). Giữ các thay đổi R11 có sẵn trong thư mục làm việc. Chưa tạo commit hay gộp vào `main`; Antigravity duyệt mắt và tinh chỉnh cuối trên bản bàn giao này.
+
+#### Kết quả và số đo
+
+Đã dựng lại bản production tại cổng `3100`, xuất lại [HTML ngoại tuyến](phuong_an/alt_thien_ban_standalone.html), chụp đủ bộ ảnh Mục 7.3 và chạy toàn bộ danh sách kiểm của 12 cổng Mục 6.2. Các ca tính số, ảnh và bài in đều dùng hồ sơ giả của dự án.
+
+| Phép đo trên cả Sáng và Tối | 1440×900 | 1600×900 | 1920×1080 |
+|---|---:|---:|---:|
+| Đường kính Thiên Bàn | 486 px | 486 px | 560 px |
+| Mép trên Song Quyển | 900 px | 900 px | 1080 px |
+| Đường kính tâm, `38,5%` của bàn | 187,11 px | 187,11 px | 215,59 px |
+| Chiều cao dòng Can Chi | 14,22 px | 14,30 px | 14,30 px |
+| Khoảng hở nhỏ nhất từ góc hộp chữ tới biên trong chữ Triện vòng `q1` | 7,57 px | 7,54 px | 15,11 px |
+| Lệch tâm ngang của nút dừng | 0 px | 0 px | 0 px |
+
+- Toàn bộ bảy khối `.alt-in` của trang chủ cùng rộng `1260px`; các trang con giữ cùng trục. Lá số Tử Vi ở màn 1920 px rộng `1060px`, khay Bát Tự rộng `1080px`. Không áp giới hạn này vào vùng in hay bản sao xuất PNG.
+- Nút dừng có mặt tròn `28×28px`, vùng chạm `44×44px` nhờ `::after`; nhãn trợ năng giữ cố định. Đã gỡ phép dịch chuyển cũ gây lệch `8,68px`, đo lại sau production build đạt `0px` trên cả hai trình duyệt.
+- Vành đĩa là một hình khuyên tô gradient lam đặc, bán kính trong `128`, ngoài `294`, có bóng đổ. Chữ Triện Địa Chi là `rgb(232,196,118)` (`#E8C476`), Thiên Can là `rgb(212,174,98)` (`#D4AE62`) ở cả hai chế độ.
+- Bốn vòng giữ thời gian `110s / 150s / 240s / 20s`; kiểm dừng, tiếp tục, chọn bằng bàn phím, giảm chuyển động và bản in. Đã kiểm riêng cơ chế `IntersectionObserver` bằng cách giả lập trình duyệt không hỗ trợ `animation-timeline`, trên cả web và HTML ngoại tuyến.
+- Phụ tinh có **8 màu kết xuất khác nhau** trong mỗi chế độ, gồm các sắc pha nhẹ của tạp diệu. Năm màu hành gốc trên mặt thẻ đạt tối thiểu **6,88:1 ở Sáng** và **6,39:1 ở Tối**, cao hơn ngưỡng `4,5:1`.
+- `.tvls-giua-vong` và `.cell-chi-bg` đều có số lượng `0` trong DOM. Mệnh Điệp có ba tầng, bốn ke góc, Tứ Trụ kẻ chỉ và lưới lịch hai cột.
+- Đầu khung nhập nằm ở `780,45px` trên `/tu-vi`, `760,67px` trên `/bat-tu` tại `1440×900`, đã hiện trong màn đầu.
+
+Số liệu chi tiết: [Chromium](anh_mau_lam_ngoc/r12/so_do_chromium.json), [WebKit](anh_mau_lam_ngoc/r12/webkit/so_do_webkit.json).
+
+**Cách xử lý thông số không thống nhất trong bản đặc tả:** lấy mục chi tiết 2.1–2.2 làm chuẩn (`clamp(460px,54svh,560px)`, `q1 r=148`, tâm `38,5%`). Dòng tóm tắt ghi `470px / r=154 / đệm 36px` khác mục chi tiết. Đường SVG minh họa dùng lỗ `r=172` cũng khác bán kính trong `128` được ghi bằng lời và đường chỉ `r=128`; mã thi công dùng hình khuyên đúng `128–294`. Phép nghiệm thu khoảng hở thực hiện theo Mục 7.1: hộp chữ không chồng vòng. Không ghi nhận sai thành “đệm 36px”.
+
+#### Đã đổi gì
+
+| Hạng mục | Thi công |
+|---|---|
+| 12A | Sắc nền sương và mặt sứ, màu Kim đậm/sáng, trục `1260px`, họa tiết biên rộng và màn đầu hai môn gọn hơn trong `alt-theme.css`, `ngu-hanh.css`, `alt.css`. |
+| 12B | Vành lam đặc, năm đường chỉ kim, 96 vạch, chữ Triện vàng, tia Tam Hợp/Xung Chiếu, huy hiệu giờ hiện tại, tâm sứ, ấn Việt `VT` và nút kim khí trong `ThienVienDiaPhuongSvg.tsx`, `alt-trang-chu.css`. |
+| 12C | Cả hai bìa có nền đậm, tinh đồ, mây cuộn/tán tùng hoặc ba lớp núi/trúc và bốn thẻ trụ trầm; Tam Điệp dùng SVG; dải Nhật lịch có chỉ kim và bóng nội vi; chân thẻ con giáp dùng đường đứt mảnh. |
+| 12D | `HieuUngCuon.tsx` gắn một lần ở layout, tự nhận cả khối tải sau; CSS timeline và cơ chế dự phòng trong `use-reveal.ts`. Trình xuất HTML giữ cùng cơ chế và điều kiện bật. Bản in/giảm chuyển động luôn thấy nội dung. |
+| 12E | Sao lưu có `data-h`, sao phụ và sao lưu lấy đủ năm hành; Mệnh Điệp ba tầng thay vòng xoay giữa; khổ Tử Vi/Bát Tự được giới hạn riêng cho màn hình. |
+| 12F | `NetKhac.tsx` dùng chung cho công cụ, lịch, việc cần chọn, hồ sơ và thẻ mẫu; bước nhập là `01/02/03`, huy hiệu Mệnh/Thân là `M/T`, Địa Chi trên lá mẫu Tử Vi viết tiếng Việt. Giữ biểu trưng gốc `AnTrien`, đối chiếu Can Chi học thuật và trích sách. |
+| 12G | Viết `kiem_r12.mjs`, thêm bộ điều phối kiểm và lưu nhật ký; cập nhật kiểm vùng chạm để đo cả phần mở rộng bằng pseudo-element; cố định phản hồi giả cho phép thử giao diện Hỏi AI, giữ API thật ở bộ kiểm hậu trường. |
+
+#### Đủ 12 cổng kiểm
+
+| Cổng | Lệnh/nhóm kiểm | Kết quả |
+|---|---|---|
+| 1 | `lint_chu.py src/chu/vi.ts` | 0 lỗi chặn, 4 cảnh báo có sẵn. |
+| 2 | `tsc --noEmit`, `eslint .`, `npm.cmd run build` | Đạt cả ba; bản dựng 26/26 tuyến. |
+| 3 | Hai `kiem_khop_luan.mjs`, `bat-tu/kiem_khop.mjs` | Tử Vi 50/50, Bát Tự 50/50, bộ tính 4/4 ca giả; khớp từng byte. |
+| 4 | `kiem_tuong_phan.mjs dong` | 178/178 cặp tĩnh và 64/64 ca động đạt. Kiểm thêm 5 màu sao trực tiếp trên mặt thẻ bằng R12. |
+| 5 | Tương tác Tử Vi · Chromium | 46/46; ảnh PNG `1662px` (`2×831`). |
+| 6 | Tương tác Tử Vi · WebKit | 46/46; ảnh PNG `1662px`. |
+| 7 | Tương tác Bát Tự · Chromium | 79/79. |
+| 8 | Tương tác Bát Tự · WebKit | 79/79. |
+| 9 | `kiem_cong_cu_muc3.mjs` | 22/22. |
+| 10 | Lá số Tử Vi, đường nối Bát Tự, trợ năng | 70 ca ô cung và 10 lượt nối/Tuần Triệt đạt; đường nối 70/70; trợ năng 0 lỗi ở 390 px và khi phóng 200%. |
+| 11 | Hậu trường và in PDF | 111/111; PDF Tử Vi 29 trang, Bát Tự 26 trang, bài nền 17 trang; nền trắng, nhúng phông, không trang trắng. |
+| 12 | R12, ảnh đa khổ, xuất HTML và kiểm ngoại tuyến | R12 đạt trên Chromium/WebKit; 240 ảnh ở tám khổ, 0 tràn ngang, 0 lỗi trang. Mỗi trình duyệt đạt 4/4 lượt HTML ngoại tuyến, 0 yêu cầu mạng. |
+
+Nhật ký đầy đủ ở [thư mục kiểm](anh_mau_lam_ngoc/r12/kiem/), bảng kết quả máy ở [ket_qua.json](anh_mau_lam_ngoc/r12/kiem/ket_qua.json), bản xác minh cuối ở [nghiem_thu.json](anh_mau_lam_ngoc/r12/kiem/nghiem_thu.json). [Build](anh_mau_lam_ngoc/r12/kiem/build.log), [R12 Chromium](anh_mau_lam_ngoc/r12/kiem/r12_chromium.log), [R12 WebKit](anh_mau_lam_ngoc/r12/kiem/r12_webkit.log), [ngoại tuyến Chromium](anh_mau_lam_ngoc/r12/kiem/ngoai_tuyen_chromium.log), [ngoại tuyến WebKit](anh_mau_lam_ngoc/r12/kiem/ngoai_tuyen_webkit.log).
+
+Lượt cuối chỉ gỡ thuộc tính dịch chuyển cũ của nút dừng. Sau lượt đó đã dựng lại production, chạy lại kiểu/lint/trợ năng, đo lại R12 ở hai trình duyệt và xuất/kiểm lại HTML. Các cổng còn lại đã đạt toàn bộ trước lượt sửa vị trí này. Phép kiểm khung xương Bát Tự giữ API chờ bằng một tín hiệu chủ động thay cho chờ cố định 1,5 giây, tránh mất trạng thái cần đo. Máy chủ kiểm bỏ khóa Gemini trong môi trường tiến trình để kiểm được nhánh chưa bật AI, không dùng hạn mức dịch vụ ngoài.
+
+#### Bộ ảnh Mục 7.3 và ví dụ đầu ra
+
+18 ảnh chính trong `anh_mau_lam_ngoc/r12/`, gồm đủ tên yêu cầu và ba ảnh bổ sung để thấy rõ từng trang. Bản cùng bộ bằng WebKit nằm trong [webkit/](anh_mau_lam_ngoc/r12/webkit/). 240 ảnh rộng `320,390,540,768,1024,1280,1440,2048px` nằm trong [da_kho/](anh_mau_lam_ngoc/r12/da_kho/).
+
+| Ảnh | Sáng | Tối |
+|---|---|---|
+| 01 · Thiên Bàn 1440 | [Ảnh](anh_mau_lam_ngoc/r12/01-hero-1440-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r12/01-hero-1440-toi.jpg) |
+| 01 · Thiên Bàn 1920 | [Ảnh](anh_mau_lam_ngoc/r12/01-hero-1920-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r12/01-hero-1920-toi.jpg) |
+| 02 · Chọn Ngọ, tia Tam Hợp và Xung Chiếu | [Ảnh](anh_mau_lam_ngoc/r12/02-hero-chon-ngo-1920-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r12/02-hero-chon-ngo-1920-toi.jpg) |
+| 03 · Song Quyển, Nhật lịch, đủ 12 thẻ con giáp | [Ảnh](anh_mau_lam_ngoc/r12/03-song-quyen-va-duoi-1680-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r12/03-song-quyen-va-duoi-1680-toi.jpg) |
+| 04 · Toàn bộ lá số 1060 px trong khổ ảnh 1440 | [Ảnh](anh_mau_lam_ngoc/r12/04-la-so-tu-vi-1440-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r12/04-la-so-tu-vi-1440-toi.jpg) |
+| 04 · Mệnh Điệp ở giữa | [Ảnh](anh_mau_lam_ngoc/r12/04-menh-diep-giua-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r12/04-menh-diep-giua-toi.jpg) |
+| 05 · Chọn ngày, sáu icon việc | [Ảnh](anh_mau_lam_ngoc/r12/05-chon-ngay-xem-tuoi-1680-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r12/05-chon-ngay-xem-tuoi-1680-toi.jpg) |
+| 05b · Trang Xem tuổi, cặp thẻ 03–04 | [Ảnh](anh_mau_lam_ngoc/r12/05b-xem-tuoi-1680-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r12/05b-xem-tuoi-1680-toi.jpg) |
+| 06 · Màn đầu Tử Vi gọn, hiện khung nhập | [Ảnh](anh_mau_lam_ngoc/r12/06-tu-vi-bat-tu-hero-gon-1440-sang.jpg) | Theo yêu cầu chỉ chụp Sáng |
+| 06b · Màn đầu Bát Tự gọn, hiện khung nhập | [Ảnh](anh_mau_lam_ngoc/r12/06b-bat-tu-hero-gon-1440-sang.jpg) | Ảnh bổ sung |
+
+Ảnh 01–05 dùng chế độ chuyển động bình thường để nút dừng vẫn hiện; chỉ cố định vòng xoay và hiệu ứng xuất hiện trong lúc chụp ảnh tĩnh. Không lược hiệu ứng trong ứng dụng hay HTML. Ảnh lá số lấy toàn bộ chiều cao khay; riêng lúc chụp cận khay, ẩn thanh đầu cố định và nút nổi để không che hàng cung đầu. Hai trang Chọn ngày và Xem tuổi được lưu riêng để giữ nguyên bố cục thật, không ghép giả thành một trang.
+
+**Bản HTML:** `4.091.352 byte`; SHA-256 `cbe289abeb9fc143a9fdc3c8e0772f69f309751ac9ee698613198f49fb9be2f4`.
+
+#### Chưa xong và bước duyệt cuối
+
+Antigravity cần duyệt mắt sắc độ và nét khắc, đặc biệt hai bìa Song Quyển, ấn Việt nhỏ và mật độ chữ Mệnh Điệp, rồi tinh chỉnh cuối theo vai trò đã chốt. Không còn lỗi chặn trong các cổng kiểm đã chạy. Bốn cảnh báo chữ giao diện có sẵn được giữ nguyên, có ghi trong `kiem/chu.log`.
+
+Không cần người dùng thao tác kỹ thuật hay quyết định thêm để nhận bản bàn giao này. Chưa đưa các thay đổi lên nhánh chính.
+
+---
+
+### [Biên bản Kiểm định Thị giác R12 & Mở gói R13 · Antigravity giao Codex] · `SẴN SÀNG THI CÔNG R13`
+
+- **Thời gian:** `2026-12-10 01:42 +07:00` (Antigravity hoàn tất kiểm định khắt khe R12 trên cả Desktop & Mobile `390px`, nghiên cứu 3 kiến trúc + 3 phổ sắc độ Thiên Bàn bằng ảnh thật và Vương Nguyễn đã chốt **Sắc độ 1 — Lam Băng Tinh Hà**).
+- **Kết luận kiểm định R12 (`CẦN CHỈNH`):** Đạt nền tảng trục `1260px`/`1060px`/`1080px`, màu sao Ngũ hành Tử Vi, chế độ Tối và 12 cổng kiểm kỹ thuật; **chưa đạt thẩm mỹ** ở Thiên Bàn (hộp vuông đâm 4 góc cắt chữ Triện trên `<= 640px`, vành lam đặc + 12 nút trắng chói gắt, dấu `[VT]` chữ Latin, nút dừng dính đáy Ngọ) cùng **8 lỗi thị giác toàn trang** (cắt chữ `...` trên 2 thẻ Lá Mẫu Hero `/tu-vi` & `/bat-tu`; tranh bìa SVG Song Quyển vẽ tam giác cây thông & núi răng cưa; bộ icon `NetKhac.tsx` quá sơ sài; trùng ký hiệu `Mệnh [M]` với `M` Miếu địa & sai màu Ngũ hành Địa Chi trong Tứ Trụ Mệnh Điệp; rớt chữ Địa Chi mồ côi trên 30/31 thẻ `/chon-ngay-tot`; hở mảng trống ~700px cột trái `/xem-tuoi`; lưới `4+2` hở góc thẻ tính cách Nhật chủ `/bat-tu`; hụt ô lưới tiết khí Mobile `390px` & rách trắng cuối ảnh chụp full-page Bát Tự).
+- **Tài liệu thi công bắt buộc đọc từng mục (không tự lược bớt):** [KE_HOACH_R13_THI_CONG.md](KE_HOACH_R13_THI_CONG.md) — khóa cứng tọa độ SVG, mã màu gradient `Lam Băng Tinh Hà` 2 tầng, hiệu ứng chữ Triện vàng glow kép, hiệu ứng nút Đỏ Chu Sa hội tụ vệt sáng vàng từ viền, Tâm Nhật Ấn tròn 100% cả PC & Mobile lật 3 mặt thông tin (bỏ hẳn `.tb-dung`), kèm đặc tả sửa dứt điểm đủ 8 hạng mục mỹ thuật toàn trang (`13A → 13I`) và cổng kiểm `kiem_r13.mjs`.
+
+### [Biên bản thi công R13 · Codex bàn giao Antigravity] · `CHỜ RÀ SOÁT`
+
+**Chốt biên bản:** 10/12/2026 12:54 (+07:00), nhánh `redesign-lam-ngoc`. Thi công trực tiếp trên nền R11–R12 có sẵn; chưa commit hoặc gộp vào `main`.
+
+#### Kết quả thi công 13A–13I
+
+- **13A:** Thiên Bàn hai tầng men kính dùng bốn gradient Sáng/Tối và các stop/opacity theo Mục 1.2; vòng lớn `294/282/214/152/141`, 96 vạch, 12 đường phân cung. Chữ Triện ở `r=183`, glow kép `1,15/3,1`, quay cùng 12 nút tại `r=248` trong `220s` thuận; vạch chia quay `140s` ngược. Bỏ vòng Thiên Can, góc vuông, nút dừng rời và dấu Latin VT. Tâm tròn 45%/46,5% chuyển ba mặt lịch thật; chọn Ngọ có nền Chu Sa, hai cung sáng và năm tia hội tụ. Tự dừng khi rê/chọn/focus, giữ nguyên nhãn trợ năng của linh thú. Giảm chuyển động tắt đầy đủ các vòng.
+- **13B:** Lá mẫu Tử Vi rộng 384 px trong sân khấu tối đa 468 px; Địa Chi và tên cung tách dòng, không dấu ba chấm. Tàng Can Bát Tự là chuỗi chấm giữa, dùng phông cô đọng để giữ một dòng; điện thoại chia bốn thẻ mẫu thành 2×2 để chữ vẫn nguyên vẹn. Các nhãn hàng nhập Bát Tự được căn bằng chiều cao thực của công tắc lịch, không còn lệch 6 px.
+- **13C:** Thay toàn bộ cây tam giác và núi răng cưa bằng các lớp đồi/núi Bézier; chuyển chòm Bắc Đẩu xuống `y=74..122`, đồ hình sang `(455,82)`, mây cuộn ở góc dưới phải. Bìa Bát Tự có vầng sáng, viền sương và gợn nước, dùng `xMidYMid slice`; hai nhãn sách là kính trầm viền kim.
+- **13D:** Vẽ lại đủ 13 icon `NetKhac`: lịch thẻ tre nhật nguyệt, tiền cổ lỗ vuông, cuộn thư, sách đóng chỉ, vòng ngọc, bài phường, nền phương trạch, mái nhà, la kinh, ấn chương, nhật/nguyệt/tinh.
+- **13E:** Bỏ huy hiệu M thừa; huy hiệu cư Thân viết đầy đủ “Thân”. Tách bảng hành Can/Chi cho từng span, nên Ất và Dậu, Đinh và Hợi nhận màu riêng. Mệnh Điệp gom về tâm với khoảng cách 9u, giảm đường ngang và làm dịu chú giải Tứ Hóa.
+- **13F:** Cụm Ngày Can Chi không ngắt dòng; cột ngày trái 128 px, chữ tiêu đề 17,5–19,5 px, thứ có chỉ ngăn mảnh.
+- **13G:** Xem tuổi có ba thẻ đầu cùng hàng, thẻ 04 chiếm trọn hàng dưới và danh sách xông đất hai cột. Huy hiệu đầu trang chuyển sang năm xem/tuổi mụ, bỏ lặp bản mệnh nạp âm.
+- **13H:** Sáu nét Nhật chủ xếp 3×2, 2 cột ở khổ trung gian và 1 cột ở điện thoại; tiết khí mobile giữ bảy li trong DOM nhưng chỉ hiện năm mục cân giữa; chấm giờ hiện tại 5 px. Nút nổi mobile cao 40 px có vùng chạm mở rộng; chân trang dùng hình thoi 7 px, căn ấn thương hiệu theo đầu dòng.
+- **13I:** Thêm `kiem_r13.mjs`, bộ điều phối `chay_12_cong_r13.mjs`, kiểm ba mặt lịch ngoại tuyến và `kiem_anh_dai.py`. Trình xuất lưu `tbDefaultFaces[0..2]`, bỏ mọi tham chiếu tới nút dừng. Bộ chụp dùng `chup_dai.mjs` để ghép các ảnh viewport theo `scrollY` thực, không phụ thuộc texture toàn trang.
+
+#### Số đo trên bản production cổng 3100
+
+| Phép kiểm | Kết quả |
+|---|---|
+| Tâm Thiên Bàn ở 1440 px và 390 px, Sáng/Tối | `border-radius:50%`; không nút `.tb-dung`, không chữ Địa Chi lặp trong huy hiệu |
+| Nút linh thú | Cả 12 nút có nhãn đầy đủ, vùng chạm từ 44×44 px |
+| Đồng bộ vòng chữ/vòng nút | Cùng `220s`, cùng chiều `normal`; kiểm focus dừng thực trước khi cố định chuyển động để chụp |
+| Ba mặt Nhật Ấn | Chuyển Nhật ấn → Trực/Tú/Thần sát → Canh giờ → Nhật ấn trên web và file ngoại tuyến |
+| Hàng nhập Bát Tự 1440×900 | Ba cao độ đều `823,140625px`; chênh lệch `0px` |
+| Hai lá mẫu Hero | 0 phần tử chữ bị tràn/cắt; đầu khung nhập ở cả hai môn dưới 840 px |
+| Mệnh Điệp | Không `.an-menh`; `.an-than` là “Thân”; Ất/Dậu lần lượt Mộc/Kim, hai màu khác nhau ở cả Sáng/Tối |
+| Ngày Can Chi 1680 px | Mọi cụm cao `21px`, một dòng, không chữ Địa Chi mồ côi |
+| Xem tuổi 1440 px | Ba thẻ trên cao `448,453125px`, chênh `0px`; thẻ 04 rộng `1187,984375px` |
+| Sáu nét Nhật chủ 1440 px | Ba thẻ đầu cùng top `761,015625px`, ba thẻ sau cùng top `922,703125px` |
+| Ảnh Bát Tự dài 390/1440 | `390×40464` và `1440×22715` điểm ảnh CSS; 0 dải trắng rỗng, có vùng chân trang màu mực ở đáy |
+
+Số liệu máy: [Chromium](anh_mau_lam_ngoc/r13/so_do.json), [WebKit](anh_mau_lam_ngoc/r13/webkit/so_do.json), [kiểm ảnh dài](anh_mau_lam_ngoc/r13/kiem/anh_dai.json).
+
+#### 12 cổng kiểm
+
+| Cổng | Kết quả |
+|---|---|
+| 1 · Chuẩn chữ | 0 lỗi chặn; 4 cảnh báo có sẵn |
+| 2 · TypeScript, ESLint, production build | Đạt; dựng 26/26 tuyến |
+| 3 · Khớp bộ luận và bộ tính | Tử Vi 50/50, Bát Tự 50/50; bộ tính 4/4 ca giả, khớp từng byte |
+| 4 · Tương phản | 178/178 cặp tĩnh và 64/64 ca động đạt |
+| 5–6 · Tương tác Tử Vi | Chromium 46/46, WebKit 46/46; PNG giữ 1662 px |
+| 7–8 · Tương tác Bát Tự | Chromium 79/79, WebKit 79/79 |
+| 9 · Công cụ Mức 3 | 22/22 |
+| 10 · Hình học và trợ năng | 70 ca ô cung + 10 lượt Tuần/Triệt/Tam hợp đạt; đường nối Bát Tự 70/70; trợ năng 0 lỗi ở 390 px và phóng 200% |
+| 11 · Hậu trường và PDF | 111/111; Tử Vi 29 trang, Bát Tự 26 trang, bài nền 17 trang; không trang trắng, phông nhúng, nền in trắng |
+| 12 · R13, ngoại tuyến, ảnh | R13 đạt Chromium/WebKit; mỗi trình duyệt kiểm file ngoại tuyến 4/4 khổ/chế độ với 0 yêu cầu mạng; ảnh đa khổ và ảnh dài có nhật ký riêng |
+
+[Kết quả máy cổng 1–11](anh_mau_lam_ngoc/r13/kiem/ket_qua.json), [toàn bộ nhật ký](anh_mau_lam_ngoc/r13/kiem/), [R13 Chromium](anh_mau_lam_ngoc/r13/kiem/r13_chromium.log), [R13 WebKit](anh_mau_lam_ngoc/r13/kiem/r13_webkit.log), [ngoại tuyến Chromium](anh_mau_lam_ngoc/r13/kiem/ngoai_chromium.log), [ngoại tuyến WebKit](anh_mau_lam_ngoc/r13/kiem/ngoai_webkit.log).
+
+Các bộ kiểm chức năng dùng giảm chuyển động để không đợi mục tiêu đang quay; riêng Khai Môn và R13 kiểm chuyển động bình thường. Đã cập nhật bộ kiểm tìm Ngọ bằng tên trợ năng thay vì chữ dưới icon mà R13 yêu cầu bỏ. Lượt cuối căn lại Tàng Can lá mẫu và dọn quy tắc tròn ở CSS gốc; đã dựng lại, chạy lại kiểu/lint/tương phản/trợ năng/tương tác Tử Vi và R13, xuất lại HTML. Các kiểm còn lại đã đạt trước lượt này. Không sửa bộ tính, dữ liệu luận hoặc khóa môi trường User.
+
+#### Bộ ảnh bắt buộc và bản ngoại tuyến
+
+| Nhóm ảnh | Sáng | Tối |
+|---|---|---|
+| 01 · Hero mặc định | [1440](anh_mau_lam_ngoc/r13/01-hero-mac-dinh-1440-sang.jpg) | [1440](anh_mau_lam_ngoc/r13/01-hero-mac-dinh-1440-toi.jpg) |
+| 01b · Hero mobile | [390](anh_mau_lam_ngoc/r13/01b-hero-mobile-390-sang.jpg) | [390](anh_mau_lam_ngoc/r13/01b-hero-mobile-390-toi.jpg) |
+| 02 · Chọn Ngọ | [Ảnh](anh_mau_lam_ngoc/r13/02-hero-chon-ngo-1440-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r13/02-hero-chon-ngo-1440-toi.jpg) |
+| 02b · Tâm mặt 2 | [Ảnh](anh_mau_lam_ngoc/r13/02b-tam-nhat-an-mat2-1440-sang.jpg) | Theo yêu cầu chỉ chụp Sáng |
+| 03 · Song Quyển và nét khắc | [Ảnh](anh_mau_lam_ngoc/r13/03-song-quyen-net-khac-1680-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r13/03-song-quyen-net-khac-1680-toi.jpg) |
+| 04 · Lá số và Mệnh Điệp | [Ảnh](anh_mau_lam_ngoc/r13/04-la-so-menh-diep-1440-sang.jpg) | [Ảnh](anh_mau_lam_ngoc/r13/04-la-so-menh-diep-1440-toi.jpg) |
+| 04b · Mệnh Điệp cận cảnh | [Ảnh](anh_mau_lam_ngoc/r13/04b-menh-diep-can-canh-sang.jpg) | Theo yêu cầu chỉ chụp Sáng |
+| 05 · Chọn ngày | [Ảnh](anh_mau_lam_ngoc/r13/05-chon-ngay-khong-rot-chu-1680-sang.jpg) | Theo yêu cầu chỉ chụp Sáng |
+| 05b · Xem tuổi | [Ảnh](anh_mau_lam_ngoc/r13/05b-xem-tuoi-can-cot-1680-sang.jpg) | Theo yêu cầu chỉ chụp Sáng |
+| 06 · Hero Tử Vi | [Ảnh](anh_mau_lam_ngoc/r13/06-hero-la-mau-khong-cat-chu-tuvi-1440-sang.jpg) | Theo yêu cầu chỉ chụp Sáng |
+| 06b · Hero Bát Tự | [Ảnh](anh_mau_lam_ngoc/r13/06b-hero-la-mau-khong-cat-chu-battu-1440-sang.jpg) | Theo yêu cầu chỉ chụp Sáng |
+| 07 · Sáu thẻ Bát Tự | [Ảnh](anh_mau_lam_ngoc/r13/07-bat-tu-luoi-3x2-1440-sang.jpg) | Theo yêu cầu chỉ chụp Sáng |
+
+17 ảnh chính, [bản cùng bộ WebKit](anh_mau_lam_ngoc/r13/webkit/) và [240 ảnh đa khổ](anh_mau_lam_ngoc/r13/da_kho/) đều dùng hồ sơ giả. Ảnh kiểm mắt cố định vòng xoay sau khi đã kiểm dừng/chạy thực, không bỏ hiệu ứng trong mã ứng dụng. Ảnh cận lá số ẩn lớp thanh đầu/nút nổi trong lúc chụp để không che hàng cung trên.
+
+[HTML độc lập mới](phuong_an/alt_thien_ban_standalone.html): **4.078.853 byte**, SHA-256 **`09aa8b053d9c126ef0f9e20f2b14a8ddc4eb33011d8f6f9d6a609eb12a62ce61`**.
+
+#### Chờ duyệt và tinh chỉnh cuối
+
+Antigravity duyệt mắt cả Sáng/Tối trên máy tính và điện thoại, đặc biệt độ sâu men kính, độ sáng chữ Triện, nét khắc bộ icon và mây/núi Song Quyển. Chưa gộp nhánh; giữ nguyên quyền duyệt mỹ thuật cuối của Antigravity. Không còn yêu cầu người dùng thao tác kỹ thuật để nhận bản bàn giao.
+
+### [Biên bản Nghiệm thu & Tinh chỉnh cuối R13 · Antigravity] · `ĐẠT`
+
+- **Thời gian:** `2026-12-10 21:32 +07:00` (nhánh `redesign-lam-ngoc`).
+- **Kết luận:** **ĐẠT** toàn diện 13A–13I sau đợt tinh chỉnh cuối 12 tệp của Antigravity và kiểm mắt độc lập 17/17 ảnh tại [r13_chot/](anh_mau_lam_ngoc/r13_chot/).
+- **12 điểm tinh chỉnh cuối Antigravity đã hoàn thiện trực tiếp:**
+  1. `ThienVienDiaPhuongSvg.tsx` & `alt-trang-chu.css`: thay `linearGradient` `objectBoundingBox` sang `radialGradient` `userSpaceOnUse` theo tâm `(chonPos)` để tia vàng hội tụ hiện sắc nét ở cả trục dọc 6h/12h (`Ngọ`/`Tý`); khắc phục lỗi 3 nút Tam Hợp/Xung Chiếu biến thành lỗ đen ở Chế độ Tối (khôi phục nền sứ trắng + viền vàng kim `#E5BF6A`); ẩn chấm đỏ `is-namnay` khi đang chọn Chu Sa; tách gạch chân `.tb-tam-link-txt` không đâm xuyên `→`; đổi nhãn tâm sang **`Lịch hôm nay`** theo chốt của Vương Nguyễn; sửa gãy dòng Mặt 2 (`Trực ...` / `Sao ...`), tiêu đề Mặt 3 (`Giờ ...`), khôi phục chữ `" nhuận"`, cân 6 giờ Hoàng đạo `3+3`; vá tràn tâm ở `320px` và vá lỗi specificity `[data-theme="toi"] .tb-nut-in` phình nút `42px` trên Mobile Tối `390px` (về chuẩn `34px`).
+  2. `TrangChu.tsx`: dịch chòm sao & thu gọn Tam Phương Quyển Giáp (`scale(0.84)`) hết cắt mép, thay mây rối đáy tam giác bằng 2 nét sương mảnh; cân khung Tứ Trụ Quyển Ất.
+  3. `TrangTuVi.tsx`, `alt-tu-vi.css` & `alt.css`: đồng bộ bỏ `[M]` và đổi `[T]` → `Thân` trong Hộp Xem nhanh `#tv-xem`; khôi phục đủ 4 màu Tứ Hóa trên `.cn-lg` và đồng bộ màu `Quyền` tím trên 4 thẻ Tứ Hóa nhỏ ở Hero Tử Vi; xóa khoảng trống đầu Mệnh Điệp ở `<= 720px`.
+  4. `HieuUngCuon.tsx`, `TrangChonNgayTot.tsx`, `TrangXemTuoi.tsx`, `ThanhCongCuNoi.tsx`, `bat-tu.css`, `alt.css`: gỡ `.alt-ngay-item` khỏi reveal để 31/31 thẻ ngày hiển thị tức thì; tách dòng âm lịch/Can Chi không rớt chữ `Tuất`; sửa `Mùng 11..30` → `Ngày 11..30`; biến metadata thành pill gọn (bỏ dấu `·` mồ côi); đổi huy hiệu `/xem-tuoi` đọc trạng thái Thái Tuế/Tam Tai thật và bỏ `aria-hidden`; chuyển lưới 12 canh giờ `<= 560px` sang `3×4` thoáng chữ; thu icon nút nổi mobile về `14px`; căn trái `.bt-nc-dinhgiong` trên mobile.
+- **Bằng chứng kiểm định sau tinh chỉnh cuối (12/12 cổng đạt):** `tsc --noEmit` (`0`), `eslint` (`0`), `npm run build` (`26/26` tuyến), `lint_chu.py` (`0` lỗi chặn), `kiem_khop_luan` Tử Vi `50/50` & Bát Tự `50/50`, `kiem_tuong_phan dong` (`178/178` tĩnh + `64/64` động), `kiem_cong_cu_muc3` (`22/22`), `kiem_la_so_tu_vi` (`100%`), `kiem_duong_noi` (`70/70`), `kiem_tro_nang` (`0` lỗi), `kiem_tuong_tac_tu_vi` (`46/46`, cập nhật assert canh giờ `3×4` mobile), `kiem_tuong_tac_bat_tu` (`79/79`), `kiem_hau_truong` (`111/111`), `kiem_in` (`29/26/17` trang), `kiem_r13` (`17/17` ảnh tại [r13_chot/](anh_mau_lam_ngoc/r13_chot/)), `kiem_standalone_alt` (`4/4` Chromium + `4/4` WebKit, `0` yêu cầu mạng).
+- **HTML ngoại tuyến mới:** [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html) — **4.090.599 byte**, SHA-256 **`7e8ea3b8f39ef4a7bca353916ecf68bff114c31bf6a0844f0596445e03cdd716`**.
+- **Bước tiếp theo:** Triển khai gói **`R14`** (hoàn thiện 3 lỗi P0, 14 mục P1, chuẩn hóa thuật ngữ, dọn CSS chết, và **Hệ thống Phối màu 60–30–10 + tái cân đối hình học 7 trang con** như tờ lịch vuông số lớn ở `/chon-ngay-tot`) và gói **`R15`** (đại tu tiếng Việt Bát Tự xem ngay theo 7 mẫu chuẩn của Vương Nguyễn).
+
+### [Mở gói R14 · Antigravity giao Codex] · `SẴN SÀNG THI CÔNG R14`
+
+- **Thời gian:** `2026-12-10 22:55 +07:00` (Vương Nguyễn đã duyệt triển khai gói `R14` trên nền `R13 ĐẠT`, nhánh `redesign-lam-ngoc`).
+- **Tài liệu thi công bắt buộc đọc trọn vẹn (không tự lược bớt):** [KE_HOACH_R14_THI_CONG.md](KE_HOACH_R14_THI_CONG.md) — gồm đủ 5 hạng mục `14A` (hệ token `60–30–10` thoát xanh toàn tập + tái cân đối hình học 7 trang con, trọng tâm là tờ lịch vuông số ngày lớn `42–46px` ở `/chon-ngay-tot` và bung lưới `6` thẻ Nhật Chủ `/bat-tu`), `14B` (chặn 3 lỗi `P0`), `14C` (14 mục `P1`), `14D` (chuẩn hóa thuật ngữ **`Hỷ`/`Hỷ thần`**, **`Xem ngay`/`Luận sâu`**, **`Đại vận & lưu niên`**, **`Thập thần`**, nâng cao `P2`, dọn 5 tệp CSS chết + `DaLap.tsx` + code cũ `tuvi/luan.ts`), và `14E` (viết `kiem_r14.mjs`, chạy đủ 12 cổng + `kiem_r13`, xuất lại HTML ngoại tuyến và chụp bộ ảnh `docs/thiet_ke/anh_mau_lam_ngoc/r14/`).
+- **Ranh giới cứng:** Không đụng Thiên Bàn `13A` trên `/`, không sửa `engine/`, `goi_bat_tu/`, `luan/bat_tu/` (dành riêng cho gói `R15` do Antigravity biên tập tiếng Việt); chưa commit/gộp nhánh trước khi Antigravity duyệt mắt cuối.
+
+### [Bàn giao R14 · Codex] · `CHỜ RÀ SOÁT`
+
+- **Thời gian:** 2026-12-10 23:42 +07:00; nhánh `redesign-lam-ngoc`. Đã thi công 14A–14E theo [đặc tả R14](KE_HOACH_R14_THI_CONG.md). Antigravity duyệt mỹ thuật và tinh chỉnh cuối; chưa commit hoặc gộp nhánh.
+- **14A:** Gộp token thành một khối cho mỗi chế độ, áp dụng mặt sứ ấm và hộc giấy ngà cho bảy trang con. Tờ lịch desktop cao **136,59 px**, số ngày **44 px**, màu theo ba mức Cát/Hung; mobile chuyển ngang **28 px**. Lưới nét Nhật chủ rộng **94,11%** thẻ, ba nền Dụng/Hỷ/Kỵ khác nhau. Sửa giờ Hoàng đạo, lịch tháng, ba tab mobile, màu hành xông đất, cụm chọn giới tính/lịch, hành động hồ sơ và hai hàng công cụ Tử Vi mobile.
+- **14B:** Ngày/giới tính/lịch mới tạo mã mới và giữ hồ sơ cũ; sửa tường minh trong Hồ sơ giữ mã. Có Lập người mới đặt trắng mà không tự điền lại. Dùng chung `nhanNgayAm()`. Hai môn dùng `inAnToan()`, giữ trang in tới khi đóng hộp thoại; lọc cả hai tên mẫu, khóa xuất kép và báo lỗi PNG trong trang.
+- **14C:** Giữ đủ 60 phút và phút lẻ khi sửa; Ẩn ngày sinh che tên/ngày có chọn lọc trong lá số, phóng to và PNG; Tứ Hóa tra độ sáng và có giải thích dự phòng; SVG dùng `useId()`; sửa nhảy vận và đại vận trước khởi vận; đưa đúc kết/phụ lục vào cuối PDF; bỏ chip/định giọng lặp; số liệu Hero 4.127/145. Năm sinh từ 1920 tới năm hiện tại; lịch đổi ngày mặc định hôm nay, có liên kết hai môn và cuộn chi tiết mobile; xóa hết xác nhận hai chạm, hoàn tác 10 giây. Đầu trang /vao tối giản, menu mobile có trạng thái hiện tại và một lối Hồ sơ. Phương pháp/chân trang nêu đúng luồng dữ liệu. Hỏi AI có phiên theo khóa hồ sơ, hủy yêu cầu cũ, khóa gửi kép, đậm/danh sách React và xóa lịch sử. Khai Môn chỉ chạy ở /; giờ chưa rõ ghi đầy đủ.
+- **14D:** Chuẩn hóa Hỷ, Xem ngay/Luận sâu, Đại vận & lưu niên, Thập thần, Tàng can và các nhãn trong bảng đặc tả; giữ tương thích khóa JSON cũ. Chú giải chạm/ngoài/Esc, vùng chạm tối thiểu 44 px; ScrollSpy theo cuộn thực của người đọc, giữ lựa chọn thủ công và chỗ đọc khi tải lại. Tách `useDanhSach` sang `lib/use-ho-so.ts`, xóa `DaLap.tsx`, giữ năm export đang dùng của `tuvi/luan.ts`, dùng một observer reveal ở layout. Xóa năm tệp CSS không còn import và **98 quy tắc / 182 dòng CSS chết**, có [danh sách đối chiếu](anh_mau_lam_ngoc/r14/css_da_don.json).
+- **Ranh giới:** Trong lượt R14 không sửa `ThienVienDiaPhuongSvg.tsx`, `alt-trang-chu.css`, `engine/`, `goi_bat_tu/` hoặc kho lời `luan/`. Giữ màu cục bộ Thiên Bàn R13A khi đổi token chung; bộ kiểm R13 đạt. Mọi ca và ảnh dùng hồ sơ giả chuẩn dự án.
+
+| Cổng | Kết quả |
+|---|---|
+| Chữ | 0 lỗi chặn |
+| TypeScript, ESLint, production | 0 lỗi/cảnh báo; 26/26 tuyến |
+| Khớp bộ luận/bộ tính | Tử Vi 50/50; Bát Tự 50/50; bộ tính 4/4 |
+| Tương phản | 178/178 cặp tĩnh, 64/64 ca động |
+| Tử Vi Chromium / WebKit | 46/46 mỗi trình duyệt |
+| Bát Tự Chromium / WebKit | 79/79 mỗi trình duyệt |
+| Công cụ Mức 3 | 22/22 |
+| Lá số / đường nối / trợ năng | 70 tổ hợp lá số + 10 ca Tuần/Triệt; đường nối 70/70; trợ năng 0 lỗi |
+| Hậu trường | 112/112 (thêm ca chạm đầu chưa xóa) |
+| PDF | Tử Vi 29; Bát Tự Luận sâu 26; Xem ngay 17 trang; Bát Tự dưới 32 trang |
+| R13 / R14 / kiểm bổ sung | Không hồi quy R13; R14 10/10; bổ sung 4/4 |
+| HTML ngoại tuyến | Chromium 4/4; WebKit 4/4; 0 yêu cầu mạng |
+
+**Kiểm bổ sung:** Sửa hồ sơ vẫn giữ 07:17; mã hồ sơ giữ khi sửa tường minh. Trang in tồn tại sau 1,1 giây, dọn sau `afterprint` và trả lại chế độ Tối; PDF có đúc kết/phụ lục. Hỏi AI gửi kép chỉ tạo một yêu cầu và xóa được lịch sử; marker SVG không trùng khi có bản in.
+
+**Bộ ảnh:** [28 ảnh chất lượng 90, đủ tên Mục 5.3](anh_mau_lam_ngoc/r14/README.md), kèm [ảnh hồi quy R13](anh_mau_lam_ngoc/r14/kiem_r13/), [số đo R14](anh_mau_lam_ngoc/r14/kiem_r14.json), [17 nhật ký cổng kiểm](anh_mau_lam_ngoc/r14/kiem/ket_qua.json). Đã rà ảnh Sáng/Tối và mobile; Antigravity giữ quyền duyệt thẩm mỹ cuối.
+
+**HTML ngoại tuyến:** [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html), **4.095.617 byte**, SHA-256 **`811e0d4d42acbc419eeb2d5ad48f64e6f8e596def064f93e5241276f723593f6`**.
+
+**Bàn giao:** Cổng **3100 đã dừng**, kiểm lại không có tiến trình lắng nghe. Không còn cổng kỹ thuật trượt. Chờ Antigravity duyệt ảnh và tinh chỉnh cuối; nội dung luận Bát Tự R15 giữ nguyên phạm vi riêng.
+
+### [Mở gói R14.1 · Antigravity duyệt mắt R14 & giao Codex] · `SẴN SÀNG THI CÔNG R14.1`
+
+- **Thời gian:** `2026-12-11 00:50 +07:00` (sau khi Antigravity duyệt mắt đủ 28 ảnh `r14/` và Vương Nguyễn chốt **Phương án A · Bạch Sứ & Ngân Thạch** + **Màu chữ Cách 1**).
+- **Kết luận nghiệm thu R14:** Chưa chốt `ĐẠT` vì hai nhóm vấn đề:
+  1. **Xung đột bảng màu:** Tông ngà vàng / giấy manila (`#F5F1E8`, `#F6ECD8`, `#EAE5DA`, `#FCFBF8`, `#F5EFE2`) và nâu bùn (`#252017`, `#272218`) chọi nhiệt độ màu với khung Lam Băng Ngọc (`#DCEAF1` / `#0D141C`). Đổi toàn bộ sang **Phương án A · Bạch Sứ & Ngân Thạch** (`#FFFFFF` / `#F5F7F9` / `#ECEFF3` + viền Vàng Kim; Tối `#121B25` / `#192430` / `#1C2B3B`, giữ nguyên Màu chữ Cách 1).
+  2. **8 lỗi duyệt mắt & chính tả cần vá dứt điểm:** (1) 5 lỗi chính tả `"Chỷ"`/`"chỷ"` trong `vi.ts`; (2) tiêu đề `<h2>` `/tu-vi` vẫn lộ ngày sinh `19/9/1990` khi bật `Ẩn ngày sinh`; (3) chấm xanh Hoàng đạo đè lên chữ số ngày âm ở Lịch tháng `/lich-van-nien`; (4) lặp đôi thẻ `.alt-cal-legend` ở `TrangLichVanNien.tsx:210–211`; (5) hai liên kết cuối thẻ Lịch ngày `.alt-lich-foot` dính sát `0 px`; (6) rớt dòng pill trạng thái trên mobile `/chon-ngay-tot` và Thẻ 03 `/xem-tuoi`; (7) cắt chữ `<select>` `Năm xem vận hạn` trên `/tu-vi` + xóa hardcode `bat-tu.css:679` & block rỗng `alt-tu-vi.css:645`; (8) đồng bộ mô tả `TrangMonBatTu.tsx:104` thành `"Đại vận & lưu niên và 10 chương luận giải."`.
+- **Tài liệu thi công bắt buộc đọc trọn vẹn:** [KE_HOACH_R14_1_THI_CONG.md](KE_HOACH_R14_1_THI_CONG.md) (`14.1A`–`14.1C`, mở rộng `kiem_r14.mjs` lên `14/14`, xuất 28 ảnh mới vào `docs/thiet_ke/anh_mau_lam_ngoc/r14_1/`, giữ nguyên `r14/` cũ làm đối chứng).
+- **Ranh giới cứng:** Không đụng Thiên Bàn `13A` trên `/` (giữ 2 dòng `.tb-ban` tại `alt.css:1698–1699`), không sửa `engine/`, `goi_bat_tu/`, `luan/`; chưa commit hoặc gộp nhánh trước khi Antigravity duyệt mắt `r14_1/`.
+
+### [Bàn giao R14.1 · Codex] · `CHỜ RÀ SOÁT`
+
+- **Thời gian:** 2026-12-11 01:11 +07:00, nhánh `redesign-lam-ngoc`. Thi công đủ 14.1A–14.1C theo [đặc tả](KE_HOACH_R14_1_THI_CONG.md). Chưa commit/gộp nhánh; Antigravity duyệt mắt và tinh chỉnh cuối.
+- **14.1A:** Áp Phương án A · Bạch Sứ & Ngân Thạch, giữ Màu chữ Cách 1. Mặt thẻ Sáng `#FFFFFF`, hộc `#F5F7F9`; Tối `#121B25` / `#192430` / `#1C2B3B`. Dùng viền vàng mảnh cho lựa chọn và giờ Hoàng đạo; chip Hỷ xám sứ có viền kim. Bàn Bốn Trụ và Hero dùng chung biến gradient, đã xóa hai dòng hardcode lặp. Quét CSS: **0 mã màu cũ** trong danh sách cấm.
+- **14.1B:** Đã sửa đủ tám nhóm lỗi: năm chữ Chỉ/chỉ; tiêu đề Tử Vi che tên/ngày sinh theo cờ Ẩn ngày sinh; chấm Hoàng đạo vào luồng flex cạnh số âm; một dòng chú thích có đủ Hôm nay/Đang chọn; tách hai liên kết lịch; giữ pill mobile và badge Thẻ 03 cùng hàng; nhãn chọn năm ngắn gọn, cột rộng hơn và bỏ CSS rỗng; mô tả Bát Tự thống nhất 10 chương với Đại vận & lưu niên.
+- **14.1C:** `kiem_r14.mjs` giữ 10 kiểm cũ, mở rộng kiểm riêng tư ở tiêu đề và thêm 4 kiểm mới. Kiểm thêm tên giả riêng, badge Thẻ 03 và đo độ rộng chữ trong select. `kiem_r14_bo_sung.mjs` nhận thư mục đầu ra để giữ nguyên toàn bộ bằng chứng R14 cũ. Bộ điều phối riêng: `chay_12_cong_r14_1.mjs`.
+
+| Cổng | Kết quả |
+|---|---|
+| Chữ / TypeScript / ESLint / production | 0 lỗi chặn; 0 lỗi kiểu; 0 lỗi/cảnh báo; 26/26 tuyến |
+| Khớp bộ luận và bộ tính | Tử Vi 50/50; Bát Tự 50/50; bộ tính 4/4 |
+| Tương phản | 178/178 cặp tĩnh; 64/64 ca động |
+| Tử Vi Chromium / WebKit | 46/46 mỗi trình duyệt |
+| Bát Tự Chromium / WebKit | 79/79 mỗi trình duyệt |
+| Công cụ Mức 3 | 22/22 |
+| Lá số / đường nối / trợ năng | 70 tổ hợp lá số + 10 ca Tuần/Triệt; đường nối 70/70; trợ năng 0 lỗi |
+| Hậu trường | 112/112 |
+| PDF | Tử Vi 29; Bát Tự Luận sâu 26; Xem ngay 17 trang |
+| R13 / R14.1 / kiểm bổ sung | Không hồi quy; 14/14; 4/4 |
+| HTML ngoại tuyến | Chromium 4/4; WebKit 4/4; 0 yêu cầu mạng |
+
+| Điểm duyệt mắt | R14 trước sửa | R14.1 sau sửa |
+|---|---|---|
+| Thẻ ngày / hộc lịch Sáng | Ngà vàng | Trắng đặc / rgb(245,247,249) |
+| Tiêu đề khi Ẩn ngày sinh | Còn ngày sinh | Năm Canh Ngọ · Dương Nam; không tên/ngày sinh |
+| Chấm Hoàng đạo / ngày âm | Có thể đè nhau | Không giao nhau: 17 ô ở 1440px; 17 ô ở 390px |
+| Chú thích lịch tháng | 2 dòng | 1 dòng |
+| Hai liên kết cuối lịch | Sát nhau | Cách 22px |
+| Pill mobile và badge tuổi làm nhà | Có thể rớt hàng | Giữ góc phải cùng hàng tiêu đề |
+| Năm xem | Tự động theo hôm nay (khuyên dùng) | Tự động (năm hiện tại), đo đủ bề ngang |
+| Chính tả / số chương mô tả | Chỷ/chỷ; 11 chương | Chỉ/chỉ; 10 chương |
+
+**Ảnh:** [28 ảnh mới chất lượng 90](anh_mau_lam_ngoc/r14_1/README.md), đúng tên bộ R14, giữ nguyên [r14/](anh_mau_lam_ngoc/r14/). Có [14 tiêu chí và số đo](anh_mau_lam_ngoc/r14_1/kiem_r14.json), [4 kiểm bổ sung](anh_mau_lam_ngoc/r14_1/kiem_bo_sung.json), [nhật ký 17 phép kiểm](anh_mau_lam_ngoc/r14_1/kiem/ket_qua.json) và [kiểm bảo toàn nền](anh_mau_lam_ngoc/r14_1/bao_toan_nen.json). Đã rà trực quan bộ ảnh mới; Antigravity giữ quyền duyệt mỹ thuật cuối.
+
+**HTML ngoại tuyến:** [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html), **4.098.271 byte**, SHA-256 **`87d4bc8f85d76502a7cd0a72bd9bdd33dc02c3ab7868db321337623677f1866e`**.
+
+**Ranh giới và bàn giao:** 92 tệp đối chứng giữ nguyên mã băm, gồm toàn bộ `r14/`, SVG Thiên Bàn, `alt-trang-chu.css` và `ngu-hanh.css`; hai dòng cô lập `.tb-ban` nguyên văn. Không sửa `engine/`, `goi_bat_tu/` hoặc `luan/`. Cổng **3100 đã dừng**, không có tiến trình lắng nghe. Không còn cổng kiểm trượt; **CHỜ RÀ SOÁT** trước khi Antigravity chốt ĐẠT và chuyển R15.
+
+### [Nghiệm thu R14.1 · Antigravity] · `ĐẠT`
+
+- **Thời gian:** `2026-12-11 01:28 +07:00`, nhánh `redesign-lam-ngoc`.
+- **Kết quả kiểm tra độc lập:**
+  - Chạy lại trực tiếp `tsc --noEmit` (`0` lỗi), `kiem_tuong_phan.mjs` (`178/178` cặp tĩnh đạt), `lint_chu.py src/chu/vi.ts` (`chan=0`), xác nhận cổng `3100` đã tắt, `web\.next` và `web\bo-tinh` đủ quyền ghi bình thường; đối chiếu SHA-256 tệp `alt_thien_ban_standalone.html` khớp chính xác (`87d4bc8f85d76502a7cd0a72bd9bdd33dc02c3ab7868db321337623677f1866e`, `4.098.271` byte).
+  - Quét toàn bộ `web/src/styles/` còn **0** mã màu vàng be / nâu bùn cũ; quét toàn bộ `web/src/` còn **0** chữ `"Chỷ"`/`"chỷ"`.
+  - Kiểm tra đủ **28/28 ảnh** trong `docs/thiet_ke/anh_mau_lam_ngoc/r14_1/` cùng ảnh đối chiếu `kiem_r13/`: **Phương án A (Bạch Sứ & Ngân Thạch)** kết hợp **Màu chữ Cách 1** hiển thị trong trẻo, đồng tông với khung Lam Băng Ngọc ở cả hai chế độ Sáng và Tối; toàn bộ **8 lỗi của R14** đã được khắc phục sạch và khóa bằng `14/14` bài kiểm tự động trong `kiem_r14.mjs`; **0 lỗi phát sinh mới**, Thiên Bàn `R13A` giữ nguyên trạng.
+- **Lưu ý nhỏ để dành (có sẵn từ trước R14.1):** Trên màn hình điện thoại `390 px` của bảng lá số Tử Vi (`06d-tu-vi-390-sang.jpg`), nhãn nhỏ `Thân` trong cung `Tài Bạch` hơi bị xén mép phải do ô tiêu đề cung đặt `overflow: hidden`.
+- **Bước tiếp theo:** Gửi người dùng xem bản `R14.1` (có thể mở thử [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html)); nếu đồng ý thì chuyển sang **`R15` (viết lại văn xuôi tiếng Việt cho phần xem ngay của Bát Tự)** theo `audit_va_ke_hoach_hoan_thien_r14_ngon_ngu.md`.
+
+### [Mở gói R15 · Antigravity lập kế hoạch & giao Codex / ChatGPT] · `SẴN SÀNG THI CÔNG R15`
+
+- **Thời gian:** `2026-12-11 02:30 +07:00` (Vương Nguyễn chốt triển khai `R15` trước trên nền `R14.1 ĐẠT`, nhánh `redesign-lam-ngoc`).
+- **Tài liệu thi công bắt buộc đọc trọn vẹn:** [KE_HOACH_R15_THI_CONG.md](KE_HOACH_R15_THI_CONG.md) — gồm `15A` (chữa 5 lỗi tầng ghép `khop`/`viet` Python ↔ TypeScript, tách `net_rieng`/`khong_phai` cho 12 thẻ `BT.TT.THE.*`, viết lại `so_y` bỏ mâu thuẫn bù hành và lỗi *"ở mức thân nhược"*, cải tổ Chương 10 với `NHAC_QUAN_HE_DAI_VAN` riêng và 3 tầng lứa tuổi `< 18 / 18–59 / >= 60`, sửa `gopKhoiDoan` ở `KhungLuan.tsx`, tinh chỉnh `tu-dien.ts` và lưu 7 mẫu chuẩn vào `vi_du_nguoi_dung.yaml`), `15B` (biên tập lại, phá khuôn và mở rộng lớp nghĩa tiếng Việt cho cả 7 kho YAML `314 → 334` mục), `15C` (nâng `lint_chu.py` & `tu_dien_thay.yaml` an toàn với Tử Vi), `15D` (đạt `cham.py` `50/50` × `10/10`, khớp từng byte `50/50` Python ↔ TypeScript, xuất 5 bài mẫu HTML mới + báo cáo số đo trước/sau, kiểm đủ bộ web và cập nhật HTML ngoại tuyến).
+- **Không gian mở:** Cho phép Codex / ChatGPT tự tra cứu nguồn gốc sẵn có (`engine/bat_tu/knowledge/co_so_the.json`, `goi_bat_tu/2_co_so_tri_thuc/`, chỉ đọc) và cách diễn đạt tiếng Việt chuẩn mực để làm sâu thêm các tầng nghĩa đời sống, tuân thủ nghiêm 7 mẫu hiệu chuẩn của Vương Nguyễn và giới hạn phạm vi bài Xem ngay.
+- **Ranh giới cứng:** Không sửa `engine/`, `goi_bat_tu/`, `luan/tu_vi/`, `web/src/styles/`; chưa commit/gộp nhánh trước khi Antigravity kiểm định độc lập.
+
+### [Bàn giao R15 · Codex] · `CHỜ RÀ SOÁT`
+
+**Kết quả:** Hoàn tất 15A–15D trên `redesign-lam-ngoc`, giờ bàn giao `03:26 +07:00`. Các cổng kỹ thuật đạt; Antigravity cần duyệt độc lập lớp nghĩa và giọng văn. Chưa commit/gộp nhánh. Cổng **3100 đã dừng**, có [kết quả xác nhận](anh_mau_lam_ngoc/r15/kiem/cong_3100.json).
+
+**15A:** Tách `net_rieng` và `khong_phai` cho 12 thẻ tính cách, bỏ ba câu đối chứng xoay vòng và đường lấy `ly` làm lời đọc. Bảng diễn đạt độ mạnh, Thập thần và quan hệ ở `ngon_ngu.py` được xuất dùng chung qua `hang_so`. Tổng quan hết câu gãy, nhãn máy cộc và lời khuyên tự bù hành; 100 đoạn Tổng quan trên 50 ca có câu dài nhất **22 chữ**, dưới giới hạn 28. Chương 10 có 30 mục Đại vận theo ba nhóm tuổi, tách 18 câu quan hệ Đại vận khỏi Lưu niên, dùng cùng bộ đếm lặp cho bảng và các năm. Giữ đoạn kết luận độc lập trong `KhungLuan.tsx`, giữ in đậm và chạm căn cứ. Làm mượt từ điển chạm, lưu đúng bảy mẫu người dùng; sửa thêm câu diễn giải cơ quan cơ thể còn sót ở Tổng quan thành liên hệ truyền thống, không dùng để đánh giá cơ quan.
+
+**15B–15C:** Rà lại toàn bộ bảy kho lời, giữ điều kiện và căn cứ; bổ sung 20 mục Đại vận trẻ/cao niên, tăng phương án diễn đạt. Tự soát `tu_nhien: 4`, không coi là điểm duyệt độc lập. Thêm chín cụm chặn và năm cụm cảnh báo vào từ điển; cảnh báo lặp khuôn cấp tệp không làm thay đổi điều kiện chặn. Giữ nguyên năm cụm tiếng Việt người dùng yêu cầu bảo vệ.
+
+| Số đo | Trước R15 | Sau R15 |
+|---|---:|---:|
+| Mục / phương án câu | 314 / 498 | **334 / 558** |
+| Câu nền 120 mục | 120 phương án đều 4 câu | **30 × 2 câu; 88 × 3 câu; 2 × 4 câu** |
+| Câu nền mở bằng “Bạn” | 92,50% | **42,50%** |
+| Câu nền kết chứa “giúp” | 84,17% | **0%** |
+| Bốn ẩn dụ khí hậu còn sót | 4 | **0** |
+| Mục Đại vận | 10 | **30**, đủ ba lứa tuổi |
+| Số chữ bài, nhỏ nhất / trung bình / lớn nhất | 1.795 / 1.964,6 / 2.162 | **1.314 / 1.436,6 / 1.568** |
+| Chip căn cứ nhỏ nhất | 96,61% | **96,61%** |
+
+**15D · Kiểm và chứng cứ:**
+
+| Nhóm kiểm | Kết quả |
+|---|---|
+| `cham.py` | **50/50**, cả 10 tiêu chí; 0 lỗi chặn, mâu thuẫn và phạm vi |
+| Khớp Bát Tự Python ↔ TypeScript | **50/50 từng byte**, TB 3,75 ms, tối đa 10,48 ms, dưới 50 ms |
+| Tử Vi / bộ tính Bát Tự | **50/50** / **4/4**, không hồi quy |
+| Kiểm R15 bổ sung | **500 hàng**: 92 trẻ, 207 trưởng thành, 201 cao niên; 0 câu đi làm sai lứa tuổi; kiểm ranh giới 18/60 |
+| Lặp bốn chữ toàn Chương 10, gồm bảng | Tối đa **2** |
+| Chữ / kiểu / ESLint / production | Lint 33 tệp **0 lỗi chặn**, test lint đạt; TypeScript 0 lỗi; ESLint 0 lỗi/cảnh báo; **26/26 tuyến** |
+| Tương tác Chromium & WebKit | Tử Vi **46/46**, Bát Tự **79/79** trên mỗi trình duyệt |
+| Tương phản / trợ năng | **178/178** tĩnh + **64/64** động; trợ năng 0 lỗi |
+| Công cụ / lá số / đường nối / hậu trường | **22/22**; mọi tổ hợp lá số đạt; đường nối **70/70**; hậu trường **112/112** |
+| PDF | Tử Vi **29**, Bát Tự Luận sâu **26**, Xem ngay **17** trang, dưới giới hạn 32 |
+| R13 / R14 / bổ sung | Không hồi quy / **14/14** / **4/4** |
+| HTML ngoại tuyến | Chromium **4/4**, WebKit **4/4**, **0 yêu cầu mạng** |
+
+**Tài liệu để duyệt:** [báo cáo trước/sau và 20 cặp câu](../../luan/bat_tu/kiem/bao_cao_thong_ke_r15.json), [50 câu phân tầng](../../luan/bat_tu/kiem/mau_50_cau_soat.json), năm bài đầy đủ [01](../../luan/bat_tu/kiem/mau_day_du/01_BT_GIA_01.html), [02](../../luan/bat_tu/kiem/mau_day_du/02_BT_GIA_02.html), [04](../../luan/bat_tu/kiem/mau_day_du/03_BT_GIA_04.html), [07](../../luan/bat_tu/kiem/mau_day_du/04_BT_GIA_07.html), [08](../../luan/bat_tu/kiem/mau_day_du/05_BT_GIA_08.html). [16 ảnh Sáng/Tối desktop/mobile và nhật ký kiểm](anh_mau_lam_ngoc/r15/README.md). Đã đọc lại 50 câu xuất và xem ảnh đọc bài, Tổng quan, căn cứ, vận trình; lượt chốt nghĩa thuộc Antigravity.
+
+**SHA-256:**
+
+- `luan/goi/bat_tu/v1/mo_ta.json`: `f1aa3e8a9a3060c88572c3e382ad8f9d79bffabd66df44dff4af91d45ab9c925`.
+- [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html): **4.089.802 byte**, `06df9bc1e9a82f06cfccd98f0fdae92e3931b2e4b307ac537321554ac51adc04`.
+
+**Bảo toàn và giới hạn:** 64 tệp CSS và mã/kho lời Tử Vi giữ nguyên mã băm so với đầu R15; không sửa `engine/`, `goi_bat_tu/`, không dùng ba ca thật. Giữ nguyên bộ ảnh R14/R14.1. 58 cảnh báo lint không chặn được lưu nguyên để người duyệt đối chiếu, gồm câu chuẩn dài người dùng yêu cầu giữ và cảnh báo sẵn có ở Tử Vi/giao diện. Không còn việc kỹ thuật bắt buộc đang treo; **CHỜ RÀ SOÁT** về văn phong, không tự chốt nghiệm thu độc lập.
+
+### [Kiểm định R15 & Mở gói R15.1 · Antigravity] · `SẴN SÀNG THI CÔNG R15.1`
+
+- **Thời gian:** `2026-12-11 04:35 +07:00` (Antigravity hoàn tất kiểm định độc lập 3 lớp cho `R15`; Vương Nguyễn chốt giao Codex thực thi gói vá `R15.1`, cho phép mềm hóa có điều kiện câu mẫu #2 `BT.QH.CHI.HOP.THANG_GIO` và sửa bảng `Thân chủ` Tử Vi theo chuẩn Nam phái).
+- **Kết quả kiểm định độc lập R15:**
+  - **Đạt:** `cham.py` `50/50` × `10`, Python ↔ TypeScript `50/50` từng byte cho cả Bát Tự và Tử Vi, `lint_chu.py` 33 tệp `chan = 0`, `tsc` `0` lỗi; 120 cặp Nhật chủ × Nguyệt lệnh, 12 thẻ `BT.TT.THE.*` và 30 mục Đại vận 3 tầng tuổi đúng lý pháp và thoát khuôn rõ rệt; chấm độc lập 25 câu trích từ 5 bài HTML mẫu đạt `4,08 / 5,00` (phần đã biên tập kỹ đạt `~4,6/5`).
+  - **Chưa chốt `ĐẠT` — chuyển sang `R15.1` để vá 12 lỗi phát hiện:**
+    1. `viet.py:528` gán cả câu `GIONG_DO_MANH` vào `nc["thân"]` làm hỏng thanh đo 5 nấc `KhoiNguHanh` cho 4/5 mức (`nacThan()` kéo về `trung hòa`) và nhồi câu 20 chữ vào thẻ đầu Tab 0.
+    2. `khop.py:669` ghi sai `"thuộc tiết đầu thu / cuối hạ / cuối đông"` (nhầm mùa với tiết khí).
+    3. Nhánh dự phòng `chanDung` (`ngon_ngu.py:40–46`, `viet.py:534–542`, `KhoiKet.tsx:49`) thiếu dấu chấm, gãy ngữ pháp và trùng `dinhGiong` làm ẩn tiêu đề Tab 0.
+    4. `d3["trục"]` ghép sai Thập Thần Can tháng vào Chi tháng (48/50 ca), `d3` chứa lỗi ghép từ `"phân công ranh giới"` và lặp `"từng khâu bàn giao"`, `coChe.doiThuong` còn `"Trục khí"` / `"hai trụ"`.
+    5. `tu-dien.ts:67` sai dấu `Thìn` (`"Thổ ấm"` → `"Thổ ẩm"`); dòng `113` (`Mộ`) còn chữ `"tuổi thọ"`.
+    6. `khop.py:558–564` gán `BT.TS.MT.NONG` (*"Sinh vào giai đoạn nắng nóng"*) cho 7/50 lá số mùa đông/xuân.
+    7. `BT.QH.PHAN_NGAM` bị nuốt thành mã chết (0/9 ca), `BT.QH.TAM_HINH` bật sớm khi mới có 2/3 chi, `BT.SK.THO_LECH` bật cả khi Thổ `<= 7%`.
+    8. Chương 7 (`BT.SK.*`, `do_manh.yaml:318–603`) phòng thủ quá đà lặp 4 câu rào đón, tự chọi với cột `ly`, còn hiểu cơ học *"Thủy yếu = uống nước"* và `BT.SK.YEU.THUY[1]` lạc đề.
+    9. Mềm hóa có điều kiện câu mẫu #2 (`BT.QH.CHI.HOP.THANG_GIO` trong `quan_he.yaml:527`), dọn 3 cụm công sở sót trong `ly`/`viec_nen_lam`, đồng bộ `do_chac` cho 10 thẻ chưa kiểm ngoài mẫu.
+    10. `NHAC_QUAN_HE_NAM` (`viet.py:51–76`) và `viec_nen_lam` Lưu niên (`van_trinh.yaml:214–403`) bị bỏ sót giọng công sở và lệch tuổi người cao niên; tách câu nối Đại vận trẻ (`< 18`) và cắt tuổi Đại vận theo tuổi giữa chặng.
+    11. Tử Vi Nam phái (`web/src/lib/tuvi/core.ts:145`, `LaSo.tsx:268`): sửa `THAN_CHU[0]` năm Tý từ `"Hỏa Tinh"` → `"Linh Tinh"` (giữ Ngọ → `"Hỏa Tinh"`), đổi hiển thị `Thân chủ` từ chi cung Thân sang chi năm sinh `(tuổi ...)`.
+- **Tài liệu thi công bắt buộc:** [KE_HOACH_R15_1_THI_CONG.md](KE_HOACH_R15_1_THI_CONG.md) (`15.1A`–`15.1D`). Chưa commit/gộp nhánh trước khi Antigravity kiểm định lại `R15.1`.
+
+### [Bàn giao R15.1 · Codex] · `CHỜ RÀ SOÁT`
+
+**Kết quả:** Đã thi công đủ 15.1A–15.1D trên `redesign-lam-ngoc`, giờ bàn giao `05:24 +07:00`. Đạt các cổng kỹ thuật, chờ Antigravity duyệt nghĩa và hình ảnh độc lập. Chưa commit/gộp. Cổng **3100 đã dừng**; [xác nhận](anh_mau_lam_ngoc/r15_1/kiem/cong_3100.json), [quyền `.next`](anh_mau_lam_ngoc/r15_1/kiem/icacls_next.log).
+
+**15.1A · Chức năng và hiển thị:** `nc["thân"]` trở lại năm nhãn ngắn dùng chung qua `NHAN_THAN_NGAN`; câu dài chỉ ở Tổng quan. Đổi câu mở thành `sinh tháng … (mùa)`. Dự phòng chân dung lấy câu thứ hai, đủ dấu chấm và khác định giọng; Đúc kết có lời dẫn “Tránh hiểu nhầm thành…”. Sửa thêm điều kiện tại `KhungLuan.tsx`: mã thực tế ẩn tiêu đề mỗi khi có nét riêng, nên chỉ thay câu dự phòng chưa đủ; nay tiêu đề hiện khi có nội dung. D3 ghi rõ cả Can–Chi tháng và Thập thần của Can tháng; phân môi trường theo nhóm Thập thần lộ, không dùng dư khí để mặc định một kiểu. Bốn câu Điểm cốt lõi sạch các cụm bị chỉ ra.
+
+**15.1B · Khớp và lý pháp:** Thìn đổi thành “Thổ ẩm chứa Mộc Thủy”, Mộ bỏ “tuổi thọ”. Môi trường xét mùa hạ/đông trước cùng ngưỡng điều hòa, xuân/thu dùng ngưỡng riêng và căn cứ toàn bốn trụ. Phản Ngâm được xét trước nhánh xung; Tam Hình chỉ nhận đủ ba chi hoặc Tý–Mão; Thổ lệch chỉ bật từ 34%. Viết lại đủ 13 mục Sức khỏe gồm `loi`, `ly`, `viec_nen_lam`, giữ một khuyến cáo cuối chương, bỏ bù Thủy bằng nước. Mẫu #2 đã thêm điều kiện đúng sở trường và chi tiêu chừng mực, giữ “có của ăn của để”; ghi lại sự cho phép của người dùng trong kho mẫu. Đủ 10 mục được đổi sang `nói kèm điều kiện` theo `THE_R12.md`.
+
+**15.1C · Vận trình và Tử Vi:** Viết lại 18 câu nối năm, dài nhất 20 chữ; sửa 10 gợi ý năm sang lời đời sống. Đại vận dùng tuổi giữa chặng, có 12 câu nối riêng cho trẻ, giữ 18 câu trung tính cho người lớn/cao niên. Tử Vi chỉ sửa đúng hai điểm được duyệt: bảng Thân chủ Tý → Linh Tinh, giữ Ngọ → Hỏa Tinh; dòng hiển thị dùng `(tuổi …)` thay cho chi cung Thân.
+
+| Điểm kiểm | Trước R15.1 | Sau R15.1 |
+|---|---|---|
+| Nhãn/thanh độ mạnh | 4/5 nấc bị diễn giải sai | **5/5 đúng**, kiểm bằng `nacThan()` thật; **50/50 ca** |
+| D3 trục / môi trường | Ghép nhầm Can vào Chi; hầu hết cùng một câu | **50/50 trục đúng**, **5 hướng môi trường** |
+| Phản Ngâm | 0/9 ca bật | **9/9** bật, đúng danh sách ca |
+| Tam Hình / Thổ lệch | Bật sớm hai chi / bật cả Thổ mỏng | Đủ ba chi hoặc Tý–Mão; không gắn Thổ dày cho Thổ ≤ 7% |
+| Môi trường mùa đông | Có thể bị gắn nóng do Hỏa điều hòa | **0/16 ca** bị gắn nóng; thêm **8 ca biên** tổng hợp đạt |
+| Sức khỏe | Lời đọc và lý giải thiếu nhất quán, lặp rào đón | **13/13 mục** đồng bộ, 0 cụm rào đón chỉ định, 0 bù Thủy bằng nước |
+| Phân tuổi 500 hàng | 92 trẻ / 207 trưởng thành / 201 cao niên, theo tuổi đầu | **65 / 210 / 225**, theo tuổi giữa chặng |
+| Thân chủ | Tý và Ngọ cùng Hỏa Tinh | Tý Linh Tinh / Ngọ Hỏa Tinh; **12 tuổi** đúng bảng |
+
+**15.1D · Kết quả kiểm:**
+
+| Nhóm | Kết quả |
+|---|---|
+| `kiem_r15_1.py` | **7/7 nhóm**, cả 50 ca và ca biên dương/âm; kiểm thêm phạm vi sửa Tử Vi |
+| `cham.py` | **50/50 × 10 tiêu chí**; 0 lỗi chặn, mâu thuẫn và phạm vi; lặp bốn chữ tối đa 2 |
+| Python ↔ TypeScript Bát Tự | **50/50 từng byte**; TB **3,57 ms**, tối đa **9,94 ms**; chip thấp nhất **96,75%** |
+| Tử Vi / bộ tính Bát Tự | **50/50** / **4/4**, không hồi quy |
+| Lint chữ / kiểu / ESLint / production | **33 tệp 0 lỗi chặn**; từ điển chạm **0 cảnh báo**; test lint đạt; 0 lỗi kiểu/ESLint, **26/26 tuyến** |
+| Tương tác Chromium & WebKit | Tử Vi **46/46**, Bát Tự **79/79** trên mỗi trình duyệt |
+| Tương phản / trợ năng | **178/178** tĩnh + **64/64** động; trợ năng 0 lỗi |
+| Công cụ / lá số / đường nối / hậu trường | **22/22**; toàn bộ tổ hợp lá số đạt; đường nối **70/70**; hậu trường **112/112** |
+| R13 / R14 / bổ sung | Không hồi quy / **14/14** / **4/4** |
+| PDF | Tử Vi **29**, Bát Tự sâu **26**, Xem ngay **17** trang |
+| HTML ngoại tuyến | Chromium **4/4**, WebKit **4/4**, **0 yêu cầu mạng** |
+
+**Chứng cứ:** [28 ảnh mới và chỉ mục](anh_mau_lam_ngoc/r15_1/README.md), [19 lượt kiểm](anh_mau_lam_ngoc/r15_1/kiem/ket_qua.json), [7 nhóm kiểm R15.1](../../luan/bat_tu/kiem/r15_1/ket_qua_r15_1.json), [thống kê cập nhật và đối chiếu 13 mục Sức khỏe](../../luan/bat_tu/kiem/bao_cao_thong_ke_r15.json), [50 câu](../../luan/bat_tu/kiem/mau_50_cau_soat.json), [5 bài mẫu HTML](../../luan/bat_tu/kiem/mau_day_du/index.html). Thống kê trước R15.1 lưu riêng tại `luan/bat_tu/kiem/r15_1/thong_ke_truoc.json`. Đã xem liên ảnh, rà các khối Tổng quan, thanh đo, Sức khỏe, Đúc kết và Thân chủ; trục D3 chụp trong Xem căn cứ, giữ đúng luồng hiện hành. Ảnh cắt riêng khối nên tạm ẩn thanh điều hướng/nút nổi lúc chụp; không sửa CSS sản phẩm.
+
+**SHA-256:**
+
+- `luan/goi/bat_tu/v1/mo_ta.json`: `8051e9e9242ec1c56140de8c2d76c34630bd75731105494a8e10eb4e0fd50924`.
+- [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html): **4.089.346 byte**, `b2c47200bef00660109d504a132cbc0e4dd69169f0c1e9f1cf171daea4fe6707`.
+
+**Bảo toàn và việc còn lại:** Đối chiếu 848 tệp đầu gói: **846 tệp nguyên mã băm**, hai tệp Tử Vi khớp chính xác hai thay đổi được duyệt. Không sửa `engine/`, `goi_bat_tu/`, `luan/tu_vi/`, `web/src/styles/` hay các bộ ảnh cũ; không dùng ba ca thật. Giữ 120 câu nền và 12 thẻ tính cách đã được duyệt nghĩa ở R15. Không còn kiểm kỹ thuật trượt; **CHỜ RÀ SOÁT**, chưa thay thế lượt kiểm định độc lập của Antigravity và chưa chốt R15 ĐẠT.
+
+### [Nghiệm thu độc lập R15 + R15.1 · Antigravity] · `ĐẠT` (`2026-12-11 05:40 +07:00`)
+
+- **Kết quả:** **ĐẠT** trọn vẹn cả `R15` và gói vá `R15.1` (12/12 hạng mục đã được xử lý đúng yêu cầu, đúng lý pháp gốc Bát Tự & Tử Vi Nam Phái và đạt chuẩn tiếng Việt). Chưa commit/gộp nhánh, chờ Vương Nguyễn chốt bước tiếp theo.
+- **Kiểm chứng độc lập do Antigravity tự chạy lại:**
+  - `python -X utf8 luan/chung/test_lint_chu.py`: **Đạt**; `lint_chu.py` đủ 33 tệp: **`chan=0`**, riêng `web/src/lib/bat-tu/tu-dien.ts` về **`0` lỗi chặn, `0` cảnh báo**.
+  - `python -X utf8 luan/bat_tu/kiem/cham.py`: **50/50 × 10 tiêu chí** (`chipMin=96,75%`, TB `99,04%`, `max=100%`; độ dài bài `1.310–1.603` chữ, TB `1.435,9`).
+  - `python -X utf8 luan/bat_tu/kiem/r15/kiem_r15_1.py`: **7/7 nhóm kiểm đạt** (đã đọc kiểm trực tiếp mã nguồn bộ kiểm: chạy `nacThan()` thật của TypeScript trên 5 nấc và 50 lá số, 0 chuỗi cấm, `d3["trục"]` đúng 50/50 và 5 hướng môi trường, Phản Ngâm `9/9`, đủ ca dương/âm Tam Hình & Tý–Mão, `0/16` mùa đông bị gắn nóng + 8 ca biên `.28/.34/.15`, đồng bộ `13/13` mục Chương 7, phân tuổi giữa chặng `65/210/225` + 12 câu nối trẻ, `50/50` `chanDung[0].net != dinhGiong`, 12 tuổi `THAN_CHU`, giữ nguyên 846/846 tệp bảo vệ và khớp từng dòng 2 sửa đổi Tử Vi).
+  - Khớp từng byte Python ↔ TypeScript: Bát Tự **50/50** (TB `4,10 ms`, tối đa `11,04 ms`), Tử Vi **50/50** (`0` hồi quy); `npx.cmd tsc --noEmit` `0` lỗi; `19/19` lượt kiểm web trong `r15_1/kiem/ket_qua.json` đều thoát `0`.
+  - Môi trường & mã băm đối khớp: cổng **3100 trống**, quyền `web\.next` sạch; `luan/goi/bat_tu/v1/mo_ta.json` SHA-256 `8051e9e9242ec1c56140de8c2d76c34630bd75731105494a8e10eb4e0fd50924`; `docs/thiet_ke/phuong_an/alt_thien_ban_standalone.html` `4.089.346` byte, SHA-256 `b2c47200bef00660109d504a132cbc0e4dd69169f0c1e9f1cf171daea4fe6707`.
+- **Đọc trực tiếp mã, 5 bài HTML mẫu và 50 câu xuất ra:**
+  - Các vùng từng kéo điểm ở R15 (`Tab 0`, `Tab 3 d3`, `Tab 7 Sức khỏe`, `Tab 10 Đại vận trẻ & Lưu niên`, `KhoiKet`, `tu-dien.ts`) đều đã mượt, ấm áp, đúng lý pháp Ngũ Hành và không còn giọng công sở hay câu rào đón lặp; điểm tự nhiên ước lượng tăng từ **`4,08/5` (R15)** lên **`~4,65/5` (R15.1)**.
+  - Bảng `THAN_CHU` (`web/src/lib/tuvi/core.ts:145`) và nhãn `Thân chủ` (`web/src/components/tuvi/LaSo.tsx:268`) khớp chuẩn *Tử Vi Đẩu Số Tân Biên* (`Tý → Linh Tinh`, `Ngọ → Hỏa Tinh`, hiển thị `(tuổi ...)` gọn 1 dòng).
+- **Kiểm tra độc lập 28/28 ảnh tại `r15_1/`:**
+  - **28/28 ảnh đạt trọn vẹn về chữ, số đo, thanh độ mạnh 5 nấc (`cường`), Sức khỏe, Đúc kết và ô Thiên Bàn Tử Vi (`Hỏa Tinh (tuổi Ngọ)` / `Linh Tinh (tuổi Tý)`).**
+- **Ghi nhận nhỏ để cân nhắc sửa gọn trước khi gộp nhánh (không chặn chốt `R15 + R15.1 ĐẠT`):**
+  1. **Lặp chip căn cứ `chi tháng` ở Chương 8 (chỉ lộ trong chế độ Xem căn cứ):** `khop.py:567,570` và `khop.ts:464,467` ghép `f"{chi_thang} tháng; {cc_tu_tru}"` trong khi `cc_tu_tru` đã sẵn có `chi tháng`, khiến mục `BT.TS.MT.*` của lá số mùa hạ/đông hiện chip tháng hai lần (chỉ cần đổi về `cc_tu_tru`).
+  2. **4 lỗi CSS có sẵn trên màn hình điện thoại `390 px` (tồn từ trước vì R15/R15.1 không chạm `web/src/styles/`):**
+     - `web/src/styles/bat-tu.css` (thấy trên `chuong-10-van-trinh-390-{sang,toi}.png`): lưới 5 cột Lưu niên quá chật làm tràn chữ Can Chi (`Đinh Mùi`, `Canh Tuất`); chấm đỏ `.bt-dot` ở Lưu nguyệt đè chữ cuối tên tiết khí; nửa trên mốc thoi `.bt-dv-thoi` ở Đại vận bị khung `overflow-x: auto` cắt ngang.
+     - `web/src/styles/alt-tu-vi.css` (thấy trên `tu-vi-{canh-ngo,binh-ty}-390-sang.png`): nhãn đỏ `Thân` trong ô cung bị ép cắt (thành `Th` hoặc mất chữ); thẻ `Triệt`/`Tuần` đè chữ `Tiểu hạn Mùi`/`Tiểu hạn Tuất`.
+
+### [Hoàn thiện tiền gộp nhánh & Gộp vào `main` · Antigravity] · `ĐẠT 8/8` (`2026-12-11 07:53 +07:00`)
+
+- **Phạm vi vá gọn theo chỉ định của Vương Nguyễn:**
+  1. **Hết lặp chip căn cứ `chi tháng` ở Chương 8 (`BT.TS.MT.*`):** `luan/bat_tu/ghep/khop.py` và `web/src/lib/luan/bat-tu/khop.ts` truyền trực tiếp `cc_tu_tru`; kiểm trên đủ **50/50 lá số** (`MT_DUP_50_CASES = 0`) và 5 bài mẫu HTML.
+  2. **3 lỗi `390 px` & khoảng thở hàng 2 Đại vận `1440 px` (`web/src/styles/bat-tu.css`):** Lưu niên xếp Can–Chi 2 dòng căn giữa trong lưới 5 cột (`0` tràn); Lưu nguyệt giữ lưới 4 cột với `padding-top: 13px` và chấm `.bt-dot` góc `4px/5px` (`0` đè tiết khí); Đại vận mobile vẽ đường trục ở `y = 12px` trong vùng đệm `26px` (`0` cắt đỉnh thoi); Đại vận 2 hàng `560–959px` tăng `row-gap: 34px` và kẻ thêm đường trục ngang xuyên tâm 5 hình thoi hàng 2.
+  3. **2 lỗi `390 px` lá số Tử Vi (`web/src/styles/alt-tu-vi.css`, `web/src/lib/tuvi/hinh.ts`, `web/scripts/kiem/kiem_la_so_tu_vi.mjs`):** Đưa tên cung + nhãn `Thân` lên trọn hàng 1, Can–Chi cung + tuổi Đại hạn xuống hàng 2 (`0` cắt chữ `Thân`); tách `ttTrong` thành 2 lượt (gắn đệm `tt-db`/`tt-dt` trước, đo tọa độ sau) + đệm `19px` trên mobile và bổ sung `.pf .th-badge` vào kiểm thử tự động `kiem_la_so_tu_vi.mjs`.
+- **Kiểm chứng sau vá:**
+  - `cham.py` **50/50 × 10** (`chipMin=96,72%`, TB `99,03%`), `test_lint_chu.py` đạt, Python ↔ TypeScript Bát Tự **50/50 từng byte** (`3,22 ms` TB), Tử Vi **50/50**, bộ tính Bát Tự **4/4**, `tsc --noEmit` `0`, `eslint` `0`, `npm run build` **26/26 tuyến**.
+  - **13/13** lượt Playwright (`tu_vi` & `bat_tu` Chromium/WebKit `46/46` & `79/79`, `la_so` 6 cặp Tuần/Triệt × 5 khổ × 2 chế độ kèm `.pf .th-badge`, `duong_noi`, `tuong_phan`, `tro_nang`, `cong_cu`, `hau_truong`, `r13`, `r14`, `r14_bo_sung`) đều thoát `0`.
+  - HTML ngoại tuyến [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html): **4.092.346 byte**, SHA-256 `ad323fc0cb7163dc499a1da2b1242a8774e8d2df91a4c3b5350b00b609433015`, kiểm Chromium **4/4** + WebKit **4/4** (`0` yêu cầu mạng).
+  - Gói Bát Tự `luan/goi/bat_tu/v1/mo_ta.json`: SHA-256 `e2b0d30c937451179a8691b0834d37df75a31a4c85fe2f0faf9be5185bb64aa6`.
+  - Kiểm tra trực tiếp **8/8 ảnh** (`r15_2/` cục bộ) đạt trọn vẹn; cổng **3100 trống**. Đã đưa các thư mục ảnh/PDF QA nặng cục bộ vào `.gitignore` để giữ kho Git gọn sạch, tiến hành commit trên `redesign-lam-ngoc` và gộp vào `main`.

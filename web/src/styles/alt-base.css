@@ -71,42 +71,20 @@ p.pb{margin:4px 0 0}
 }
 .dl-b:has(.dl-n){padding:6px 10px 6px 14px}
 .dl-b:hover{color:var(--ink);border-color:var(--gold);background:var(--soft)}
-.dl-n{
-  display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;
-  background:var(--soft);font-size:12px;font-weight:700;line-height:1;
-  color:var(--ink);border:1px solid var(--rule);
-}
 .dl-m{
   position:absolute;right:0;top:calc(100% + 8px);z-index:80;
   width:min(360px,calc(100vw - 24px));max-height:70vh;overflow:auto;
   padding:12px 14px;border:1px solid var(--rule);border-radius:16px;
   background:var(--paper);box-shadow:0 14px 36px var(--shadow-2);
 }
-.dl-h{margin:2px 2px 8px;font-size:12.5px;color:var(--ink3)}
 .dl-m ul{list-style:none;margin:0;padding:0}
 .dl-m li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;align-items:center;padding:8px 2px;border-bottom:1px solid var(--rule)}
 .dl-m li b{font-size:14.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .dl-m li small{grid-column:1;font-size:12.5px;color:var(--ink2)}
-.dl-l{grid-row:1/3;grid-column:2;display:flex;gap:4px}
-.dl-l a{display:inline-flex;align-items:center;min-height:36px;padding:4px 10px;border:1px solid var(--rule);border-radius:999px;font-size:13px;color:var(--ink)}
-.dl-l a:hover{border-color:var(--gold);background:var(--soft)}
-.dl-trong{margin:6px 2px 10px;font-size:14px;color:var(--ink2)}
-.dl-c{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
-.dl-c a{display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--son)}
-.dl-c button{min-height:44px;border:0;background:transparent;font-size:13px;color:var(--ink2)}
 
 /* ---------- Danh sách hồ sơ dùng chung (.ds-*) ---------- */
-.ds-l{list-style:none;margin:8px 0 0;padding:0}
-.ds-l li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 2px;border-bottom:1px solid var(--rule)}
-.ds-t{min-width:0;display:grid}
-.ds-t b{font-size:14.5px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.ds-t small{font-size:12.5px;color:var(--ink2)}
-.ds-mo{flex:none;display:flex;align-items:center;gap:6px}
-.ds-mo a{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border:1px solid var(--rule);border-radius:999px;font-size:13px;color:var(--ink);background:var(--paper)}
-.ds-mo a:hover{border-color:var(--gold);background:var(--soft)}
 .ds-x{width:44px;height:44px;border:0;border-radius:999px;background:transparent;font-size:20px;line-height:1;color:var(--ink2)}
 .ds-x:hover{background:var(--soft);color:var(--ink)}
-.ds-trong{margin:6px 2px 10px;font-size:14px;color:var(--ink2)}
 .ds-chan{margin:6px 2px;font-size:12.5px;line-height:1.5;color:var(--ink2)}
 .ds-bao{min-height:1.5em;margin:8px 2px 0;font-size:13px;color:var(--ink)}
 .ds-bao button{min-height:36px;border:0;background:transparent;font-size:13px;font-weight:700;color:var(--son);text-decoration:underline}
@@ -146,20 +124,6 @@ p.pb{margin:4px 0 0}
 .tai-an span{display:inline-block;width:1em;font-weight:700}
 
 /* ---------- Công tắc môn (.mon-sw) & tầng thời gian (.tl) ---------- */
-.mon-sw{
-  display:inline-flex;padding:3px;gap:2px;
-  background:var(--c-seg-track);box-shadow:inset 0 0 0 1px var(--c-seg-edge);
-  border-radius:999px;
-}
-.mon-sw a{
-  display:inline-flex;align-items:center;justify-content:center;
-  min-height:38px;padding:6px 16px;border-radius:999px;
-  font-size:13.5px;color:var(--ink2);white-space:nowrap;
-}
-.mon-sw a[aria-current="page"]{
-  background:var(--c-seg-on);color:var(--c-seg-on-fg);font-weight:700;
-  box-shadow:0 2px 6px var(--shadow-2);
-}
 
 .tl{
   display:inline-flex;flex-wrap:wrap;gap:4px;align-items:center;
@@ -184,7 +148,6 @@ p.pb{margin:4px 0 0}
 }
 .gio-ty a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--son);text-decoration:underline;text-underline-offset:3px}
 .ud-note{margin:8px 0;font-size:13px;line-height:1.5;color:var(--ink2);padding:8px 12px;border-left:2px solid var(--gold);background:var(--soft);border-radius:0 8px 8px 0}
-.an-ngay .center,.an-ngay .tvls-giua{filter:blur(6px)}
 
 /* ---------- Tấm menu điện thoại (#menuS) ---------- */
 .hm-sheet{
@@ -279,7 +242,7 @@ p.pb{margin:4px 0 0}
   background:var(--soft);color:var(--ink);font-size:13.5px;font-weight:600;
   transition:border-color .18s var(--ease-ui),background-color .18s var(--ease-ui);
 }
-.ai-copy-btn:hover{border-color:var(--son);background:var(--gold-s)}
+.ai-copy-btn:hover{border-color:var(--jade);background:var(--soft)}
 .ai-goi{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:8px}
 .ai-goi button{min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);font-size:13.5px;color:var(--ink)}
 .ai-goi button:hover{border-color:var(--gold);background:var(--soft)}
@@ -349,10 +312,20 @@ p.pb{margin:4px 0 0}
   .ai-o{flex-wrap:wrap}
   .ai-o input{flex:1 1 180px;width:100%;font-size:16px}
   .ai-o button{flex:1 0 auto}
-  .mon-sw a{min-height:44px;padding:6px 12px}
   .tabs.tabs-2h{display:flex!important;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px;padding:0 18px 8px 0;-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 18px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 18px),transparent)}
   .tabs.tabs-2h button{flex:none;text-align:center;min-height:44px;padding:8px 14px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
+}
+
+/* R12: mở quyển theo vị trí cuộn, không ẩn nội dung khi in hoặc giảm chuyển động. */
+@media screen and (prefers-reduced-motion:no-preference){
+  @supports ((animation-timeline:view()) and (animation-range:entry)){
+    @keyframes vtc-mo-quyen{from{opacity:.01;translate:0 16px}to{opacity:1;translate:0 0}}
+    .vtc-reveal{animation:vtc-mo-quyen auto cubic-bezier(.22,1,.36,1) both;animation-timeline:view();animation-range:entry 0% entry 24%}
+  }
+}
+@media print{
+  .vtc-reveal,.vtc-reveal[data-reveal="wait"]{opacity:1!important;transform:none!important;translate:none!important;animation:none!important}
 }

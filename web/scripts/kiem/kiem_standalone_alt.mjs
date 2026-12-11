@@ -12,8 +12,10 @@ if (thuMucAnh) fs.mkdirSync(thuMucAnh, { recursive: true });
 const b = await chromium.launch();
 try {
   for (const w of [390, 1440]) for (const t of THEMES) {
-    const { ctx, p } = await moTrang(b, w, t, { offline: true, reducedMotion: "reduce" });
+    // WebKit Windows chặn cả file:/// ở chế độ offline. Chặn mọi yêu cầu mạng qua tuyến Playwright.
+    const { ctx, p } = await moTrang(b, w, t, { offline: b.browserType().name() !== "webkit", reducedMotion: "reduce" });
     try {
+      await ctx.route(/^https?:/, (route) => route.abort());
       const tranh = fs.readFileSync(path.join(goc, `web/public/tranh/nen-lam-ngoc-${t}.webp`)).toString("base64");
       const ngoai = [];
       p.on("request", (r) => { if (/^https?:/.test(r.url())) ngoai.push(r.url()); });
@@ -22,7 +24,13 @@ try {
       assert.equal(await p.locator("html").getAttribute("data-theme"), t);
       assert.equal(await trang.locator(".book-card").count(), 2);
       assert.equal(await trang.locator(".ecliptic-bar li").count(), 7);
-      assert.equal(await trang.locator(".tb-vach").count(), 72);
+      assert.equal(await trang.locator(".tb-vach").count(), 96);
+      assert.equal(await trang.locator(".tb-dung").count(), 0);
+      await trang.locator('.tb-tam-btn').click();
+      assert.match(await trang.locator('#tb-tam').innerText(), /TRỰC/i);
+      await trang.locator('.tb-tam-btn').click();
+      assert.match(await trang.locator('#tb-tam').innerText(), /Canh giờ hiện tại/i);
+      await trang.locator('.tb-tam-btn').click();
       const manDau = trang.locator(".alt-hero");
       const nen = await manDau.evaluate(async (el) => {
         const url = getComputedStyle(el).getPropertyValue("--home-tranh").trim().match(/data:image\/webp;base64,[^"'\s)]+/)?.[0];
@@ -41,15 +49,26 @@ try {
       assert((await manDau.evaluate((el) => getComputedStyle(el).getPropertyValue("--home-tranh"))).includes("data:image/webp;base64," + tranhDoi));
       await trang.getByRole("button", { name: /Tuổi Ngọ/ }).click();
       assert.match(await trang.locator(".tb-tam").innerText(), /Tuổi Ngọ/);
+      assert.equal(await trang.locator(".tb-tia-tamhop,.tb-tia-xung,.tb-tia-kim").count(), 3);
       await p.keyboard.press("Escape");
       assert(await trang.locator(".tb-tam-ngay").isVisible());
       await trang.locator('.book-card a[href="/tu-vi"]').click();
       await p.locator("#scr-tu-vi").waitFor();
       assert.equal(await p.locator("#scr-tu-vi #ch .cell").count(), 12);
+      await p.locator('#scr-tu-vi [data-kieu="mot"]').click();
+      assert.equal(await p.locator("#scr-tu-vi .tv-ch-sec:visible").count(), 1);
+      await p.locator('#scr-tu-vi [data-kieu="lien"]').click();
+      assert.equal(await p.locator("#scr-tu-vi .tv-ch-sec:visible").count(), 13);
       await p.locator("#scr-tu-vi .alt-hdr a[href='/']").first().click();
       await trang.locator('.book-card a[href="/bat-tu"]').click();
       await p.locator("#scr-bat-tu").waitFor();
       assert.equal(await p.locator("#scr-bat-tu #ban .bt-tru").count(), 4);
+      const soChuong = await p.locator("#scr-bat-tu .bt-sec-ch:visible").count();
+      assert(soChuong >= 10);
+      await p.locator('#scr-bat-tu [data-kieu="mot"]').click();
+      assert.equal(await p.locator("#scr-bat-tu .bt-sec-ch:visible").count(), 1);
+      await p.locator('#scr-bat-tu [data-kieu="lien"]').click();
+      assert.equal(await p.locator("#scr-bat-tu .bt-sec-ch:visible").count(), soChuong);
       assert.deepEqual(ngoai, []);
       assert.deepEqual(p._loi, []);
       console.log(`Đạt · ${w}px · ${t} · tranh, đồ hình, hai lá số, 0 yêu cầu mạng`);

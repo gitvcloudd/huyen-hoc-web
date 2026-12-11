@@ -8,6 +8,7 @@ from collections import Counter
 from typing import Any
 
 import khop
+from ngon_ngu import NHAC_QUAN_HE_DAI_VAN, NHAC_QUAN_HE_DAI_VAN_TRE, NHAN_THAN_NGAN, GIONG_THAP_THAN, SAN_PHAM_THAP_THAN
 
 KHUYEN_CAO_7 = (
     "Phần này nói về xu hướng thể trạng theo lá số, "
@@ -41,35 +42,36 @@ CAM_MO_DAU_NOI = [
 ]
 
 CONG_NOI_DOI_LAP = [
-    "Ở chiều cân bằng lại, ",
-    "Dù vậy ở mặt ngược lại, ",
-    "Song song với nét đó, ",
+    "Có điều, ",
+    "Mặt khác, ",
+    "Ở chiều ngược lại, ",
+    "Tuy vậy, ",
 ]
 
 NHAC_QUAN_HE_NAM = {
     "xung": [
-        "Trong năm dễ có chuyển dịch lịch trình hoặc đổi chỗ, nên chuẩn bị sẵn phương án dự phòng.",
-        "Áp lực va chạm quan điểm có thể xuất hiện bất ngờ, phù hợp xử lý từng bước chậm rãi.",
-        "Hoàn cảnh bên ngoài biến động mạnh hơn bình thường, nên giữ mức chi tiêu an toàn.",
-        "Bạn nên sắp xếp gọn việc tồn đọng sớm trước khi nhận thêm cam kết dài hạn.",
-        "Những đổi thay đột ngột đòi hỏi bạn giữ sự bình tĩnh khi trao đổi việc chung.",
-        "Lịch di chuyển hoặc môi trường cộng tác có nhiều dịch chuyển rõ rệt hơn năm trước.",
+        "Lịch sinh hoạt có thể thay đổi, nên chừa chỗ cho những việc chưa tính trước.",
+        "Khác biệt quan điểm dễ rõ hơn; bình tĩnh nghe nhau sẽ bớt lời nói gây tổn thương.",
+        "Nếu nơi ở hoặc việc thường ngày đổi khác, bạn nên thu xếp từng bước vừa sức.",
+        "Điều đang dang dở cần được lo gọn trước khi bạn nhận thêm một việc lâu dài.",
+        "Một thay đổi bất ngờ có thể khiến bạn phải chọn lại cách thu xếp việc chung.",
+        "Bạn có thể muốn đổi hướng một dự định; nên tính cả cách xoay xở nếu chưa như ý.",
     ],
     "hop": [
-        "Không khí giao tiếp khá mở rộng, thuận cho việc tìm bạn đồng hành và bàn chuyện hợp tác.",
-        "Sự phối hợp với đồng nghiệp hoặc người thân dễ bắt nhịp, chia sẻ bớt gánh nặng chung.",
-        "Mạng lưới quen biết mang lại nhiều thông tin thiết thực cho các dự định đã ấp ủ.",
-        "Những cuộc gặp gỡ trao đổi công việc diễn ra xuôi chèo, dễ thống nhất cách làm.",
-        "Bạn dễ gặp người hỗ trợ đúng khâu chuyên môn mà mình đang cần bổ sung.",
-        "Các mối liên kết cũ có dịp kết nối lại để triển khai chung một kế hoạch thực tế.",
+        "Những cuộc gặp gỡ có thể mở ra việc cùng làm; điều kiện đôi bên vẫn cần được xem kỹ.",
+        "Người quen có thể muốn gần gũi hơn, nhưng bạn không cần nhận lời chỉ vì cả nể.",
+        "Một mối thân tình có dịp được vun đắp nếu đôi bên thực sự muốn dành thời gian.",
+        "Bạn có thể gặp người cùng quan tâm một việc; nên tìm hiểu đủ trước khi đặt lòng tin.",
+        "Việc chung dễ đưa mọi người tới gần nhau, đồng thời cần nói rõ điều mỗi bên mong đợi.",
+        "Quan hệ cũ có thể được nối lại; cách gắn bó lần này còn tùy hoàn cảnh và lựa chọn.",
     ],
     "khac": [
-        "Những vướng mắc vụn vặt về giấy tờ hoặc quy trình đòi hỏi bạn rà soát cẩn thận từ đầu.",
-        "Khác biệt kỳ vọng nhỏ có thể làm chậm tiến độ chung nếu bạn thiếu thỏa thuận bằng văn bản.",
-        "Việc trao đổi thẳng thắn ngay lúc nhận việc giúp hạn chế hiểu lầm phát sinh về sau.",
-        "Bạn nên chừa thêm thời gian đệm cho các thủ tục hành chính và khâu kiểm tra chéo.",
-        "Bạn nên giữ lời ăn tiếng nói chừng mực khi bàn chuyện quyền lợi hay phân chia trách nhiệm.",
-        "Bạn cần chú ý giữ kỹ giấy tờ quan trọng và kiểm tra lại mốc hẹn trước mỗi lần bàn giao.",
+        "Một chuyện nhỏ chưa nói rõ có thể thành hiểu lầm; nên hỏi lại ngay khi còn băn khoăn.",
+        "Giấy tờ cần được cất kỹ và đọc đầy đủ trước khi bạn nhận trách nhiệm liên quan.",
+        "Chuyện cũ có thể trở lại; nói thẳng điều còn vướng thường nhẹ hơn tiếp tục giữ trong lòng.",
+        "Nếu phải làm giấy tờ, nên dành đủ thời gian và hỏi rõ điều mình chưa hiểu.",
+        "Những điều đôi bên trông đợi cần được nói sớm, tránh để mỗi người tự hiểu một cách.",
+        "Khi bàn quyền lợi hoặc trách nhiệm chung, lời nói chừng mực sẽ giữ được sự tôn trọng.",
     ],
 }
 
@@ -90,6 +92,39 @@ def _mo_ta_quan_he_nam(
             return ""
         return " " + picked
     return " " + ds[stable_index(seed_key, len(ds))]
+
+
+def _mo_ta_quan_he_dai_van(
+    raw_qhs: list[str],
+    seed_key: str,
+    dem_4gram: Counter[tuple[str, str, str, str]] | None = None,
+    tre: bool = False,
+) -> str:
+    if not raw_qhs:
+        return ""
+    blob = " ".join(str(x).lower() for x in raw_qhs)
+    nhom = "xung" if "xung" in blob else ("khac" if ("hình" in blob or "hại" in blob or "phá" in blob) else "hop")
+    ds = (NHAC_QUAN_HE_DAI_VAN_TRE if tre else NHAC_QUAN_HE_DAI_VAN)[nhom]
+    if dem_4gram is not None:
+        picked = _chon_phuong_an_khong_lap(ds, seed_key, dem_4gram)
+        if any(dem_4gram[g] >= 2 for g in _trich_4gram(picked)):
+            return ""
+        return " " + picked
+    return " " + ds[stable_index(seed_key, len(ds))]
+
+
+def _tuoi_giua_chang(tuoi: str) -> float:
+    match = re.match(r"^(\d+)(?:\D+(\d+))?", str(tuoi))
+    if not match:
+        return 0
+    return (int(match[1]) + int(match[2])) / 2 if match[2] else float(match[1])
+
+
+def _id_dai_van(slug: str, tuoi: str, dl: Any) -> str:
+    tuoi_giua = _tuoi_giua_chang(tuoi)
+    duoi = ".TRE" if tuoi_giua < 18 else ".CAO" if tuoi_giua >= 60 else ""
+    mid = f"BT.VAN.DV.{slug}{duoi}"
+    return mid if mid in dl.kho else f"BT.VAN.DV.TY_KIEN{duoi}"
 
 
 def stable_index(seed_key: str, n: int) -> int:
@@ -312,16 +347,15 @@ def viet_bai_va_phieu(
     dv_tuoi = str(dv_hien.get("tuoi") or (ds_dv[0]["tuoi"] if ds_dv else ""))
     dv_tt = str(dv_hien.get("thap_than_can") or (ds_dv[0].get("thap_than_can") if ds_dv else "Tỷ Kiên"))
     tt_slug_dv = khop.TT_SLUG.get(dv_tt, "TY_KIEN")
-    dv_item_id = f"BT.VAN.DV.{tt_slug_dv}"
+    dv_item_id = _id_dai_van(tt_slug_dv, dv_tuoi, dl)
     dv_item = dl.kho.get(dv_item_id) or dl.kho["BT.VAN.DV.TY_KIEN"]
 
     dem_k_10 += 1
     mk_dv_mo = f"K10.{dem_k_10}"
-    dv_loi_goc = str(dv_item["loi"][0]).strip()
-    dv_loi_noi = dv_loi_goc[0].lower() + dv_loi_goc[1:] if len(dv_loi_goc) > 1 and not dv_loi_goc[:2].isupper() else dv_loi_goc
+    dv_loi_goc = _chon_phuong_an_khong_lap(dv_item["loi"], f"{bam_id}|mo-dai-van", dem_4gram_10)
     mo_10_text = (
-        f"Phần này phác họa nhịp thay đổi qua từng giai đoạn lớn, chưa ấn định tốt hay xấu ở mức chi tiết. "
-        f"Trong chặng {dv_tuoi} tuổi hiện tại, {dv_loi_noi}"
+        "Bản xem ngay nêu những điều đáng lưu tâm, chưa kết luận vận nào thuận hay khó. "
+        f"Ở chặng {dv_tuoi} tuổi, {dv_loi_goc[0].lower() + dv_loi_goc[1:]}"
     )
     _gan_them_4gram(dem_4gram_10, mo_10_text)
     k_c10.append({
@@ -343,10 +377,13 @@ def viet_bai_va_phieu(
     for dv in ds_dv:
         tt_dv_row = str(dv.get("thap_than_can") or "")
         slug_row = khop.TT_SLUG.get(tt_dv_row, "TY_KIEN")
-        item_row = dl.kho.get(f"BT.VAN.DV.{slug_row}") or dl.kho["BT.VAN.DV.TY_KIEN"]
-        tom_dv = str(item_row.get("ly") or item_row["loi"][0]).strip()
+        row_id = _id_dai_van(slug_row, str(dv.get("tuoi", "")), dl)
+        item_row = dl.kho[row_id]
+        tom_dv = _chon_phuong_an_khong_lap(item_row["loi"], f"{bam_id}|{row_id}|{dv.get('thu_tu', 0)}", dem_4gram_10)
+        _gan_them_4gram(dem_4gram_10, tom_dv)
         qhs = [str(s) for s in (dv.get("quan_he_voi_nguyen_cuc") or [])]
-        qh_ngan = _mo_ta_quan_he_nam(qhs, f"{bam_id}|dv|{dv.get('thu_tu', 0)}") if qhs else ""
+        qh_ngan = _mo_ta_quan_he_dai_van(qhs, f"{bam_id}|dv|{dv.get('thu_tu', 0)}", dem_4gram_10, tre=row_id.endswith(".TRE")) if qhs else ""
+        _gan_them_4gram(dem_4gram_10, qh_ngan)
         hang_dv.append([
             str(dv.get("can_chi", "")),
             f"{dv.get('tuoi', '')} tuổi",
@@ -432,11 +469,11 @@ def viet_bai_va_phieu(
     # Tổng kết Chương 10
     dem_k_10 += 1
     mk_tk = f"K10.{dem_k_10}"
-    tk_text = (
-        f"Nhìn chung qua các năm từ {ds_ln[0]['nam'] if ds_ln else dac_trung.get('nam_xem', 2026)} trở đi, "
-        f"mỗi lưu niên thay đổi trọng tâm giữa công việc, tích lũy và gia đình theo thiên can đại vận {dv_cc}. "
-        f"Chủ động đối chiếu kế hoạch thực tế của cá nhân với nhịp từng năm giúp phân bổ sức lực hợp lý hơn."
-    )
+    tk_text = [
+        "Mỗi chặng tuổi đặt ra những mối quan tâm khác nhau. Hãy đọc các năm trong hoàn cảnh sống của mình, tránh quyết định việc lớn chỉ từ một vài lời luận.",
+        "Những điều nêu ở đây là gợi ý để suy ngẫm về các bước chuyển trong đời. Khi lựa chọn, hoàn cảnh thực tế và điều bạn coi trọng vẫn cần được đặt lên trước.",
+        "Không có một lời khuyên chung phù hợp với mọi lứa tuổi. Bạn có thể đối chiếu từng chặng với việc đã trải qua để nhận ra điều cần chuẩn bị cho mình.",
+    ][stable_index(f"{bam_id}|tong-ket", 3)]
     k_c10.append({
         "ma": mk_tk,
         "chuong": 10,
@@ -495,10 +532,10 @@ def viet_bai_va_phieu(
     tt_thang = (dac_trung.get("thap_than_lo") or {}).get("thang") or str(cach_uv.get("cach") or "cân bằng")
     nc_phieu = {
         "nhật chủ": f"{nc['can']} ({nc['hanh']} {nc['am_duong']})",
-        "thân": str(nh.get("nhan_than_may") or "trung bình"),
-        "hướng sinh hóa": f"Trội {nh.get('hanh_troi', nc['hanh'])}, trục tháng {nl['chi']} nghiêng về {tt_thang}",
-        "biểu hiện": str(cach_uv.get("cach") or tt_thang),
-        "điểm vướng": f"Thiếu nhẹ {', '.join(nh.get('hanh_yeu_khuyet') or [])}" if nh.get("hanh_yeu_khuyet") else "Các hành tương đối đều",
+        "thân": NHAN_THAN_NGAN.get(str(nh.get("nac_than", 2)), NHAN_THAN_NGAN["2"]),
+        "hướng sinh hóa": GIONG_THAP_THAN.get(tt_thang, "Cách sống được định hình thêm qua học hỏi và trải nghiệm"),
+        "biểu hiện": SAN_PHAM_THAP_THAN.get(tt_thang, "Thành quả từ việc học hỏi và thực hành đều đặn"),
+        "điểm vướng": f"{', '.join(nh.get('hanh_yeu_khuyet') or [])} có mặt ít hơn" if nh.get("hanh_yeu_khuyet") else "Các hành tương đối đều",
         "điều hậu": f"Sinh tháng {nl['chi']} ({nl['mua']})",
     }
     dinh_giong = (

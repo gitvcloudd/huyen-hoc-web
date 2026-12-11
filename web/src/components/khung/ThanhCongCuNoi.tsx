@@ -4,6 +4,7 @@
    - Màn gọn / điện thoại (< 1340px): Nút nổi [冊 Công cụ] + nút tròn ↑ góc dưới phải (vùng chạm >= 44px).
    - Bấm mở ngăn kéo trượt bên phải chứa đủ: Hồ sơ đang xem, Đổi môn, Tầng vận hạn, Nhảy mục, Chia sẻ, Tải ảnh / In PDF / Ẩn tên. */
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import NetKhac from "@/components/khung/NetKhac";
 import Link from "next/link";
 import ChiaSe from "@/components/khung/ChiaSe";
 import GhiChuUngDung from "@/components/khung/GhiChuUngDung";
@@ -17,6 +18,7 @@ export default function ThanhCongCuNoi({
   mon,
   tangUI,
   mucNhay,
+  onNhay,
   onSuaNgay,
   onTaiAnh,
   onInBai,
@@ -32,6 +34,7 @@ export default function ThanhCongCuNoi({
   mon: Mon;
   tangUI?: ReactNode;
   mucNhay: MucNhay[];
+  onNhay?: (id: string) => void;
   onSuaNgay: () => void;
   onTaiAnh: () => void;
   onInBai: () => void;
@@ -87,6 +90,7 @@ export default function ThanhCongCuNoi({
 
   const cuon = (id: string) => {
     setMo(false);
+    onNhay?.(id);
     requestAnimationFrame(() => {
       document.getElementById(id)?.scrollIntoView({
         behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
@@ -109,7 +113,7 @@ export default function ThanhCongCuNoi({
           aria-label="Mở ngăn công cụ lá số"
           onClick={(e) => { nutMoRef.current = e.currentTarget; setMo(true); }}
         >
-          <span className="cc-pill-an han" lang="zh" aria-hidden="true">冊</span>
+          <span className="cc-pill-an" aria-hidden="true"><NetKhac loai="sach" size={20} /></span>
           <i className="cc-pill-cham" aria-hidden="true" />
           <span className="cc-pill-chu">CÔNG CỤ</span>
         </button>
@@ -124,7 +128,7 @@ export default function ThanhCongCuNoi({
           aria-expanded={mo}
           onClick={(e) => { nutMoRef.current = e.currentTarget; setMo(true); }}
         >
-          <span className="han" lang="zh" aria-hidden="true">冊</span>
+          <span className="han" aria-hidden="true"><NetKhac loai="sach" size={14} /></span>
           <span>Công cụ</span>
         </button>
         <button
@@ -167,7 +171,7 @@ export default function ThanhCongCuNoi({
             <div>
               <span className="cc-ngan-kicker">{mon === "tu-vi" ? "LÁ SỐ TỬ VI" : "BẢN MỆNH BÁT TỰ"}</span>
               <strong>{hs.ten || ngayHien(hs)}</strong>
-              <small>{ngayHien(hs, true)} · {hs.gt === "nu" ? "Nữ" : "Nam"}{hs.gio ? ` · ${hs.gio}` : " · Giờ Tý"}</small>
+              <small>{ngayHien(hs, true)} · {hs.gt === "nu" ? "Nữ" : "Nam"}{hs.gio ? ` · ${hs.gio}` : " · Chưa rõ giờ (tạm giờ Tý)"}</small>
             </div>
             <button type="button" className="hm-x" aria-label="Đóng ngăn công cụ" onClick={dong}>×</button>
           </div>

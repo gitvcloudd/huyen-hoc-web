@@ -127,7 +127,7 @@ export function doiPhieuLuan(txt: string, bai?: BaiLuan): PhieuLuan {
     : !!out.boMay;
   if (!coMaK) out.thieu.push("Phiếu chưa ghi đoạn nào của bài viết từ kết luận nào (giao diện để ô căn cứ ở cuối mỗi chương).");
   if (!out.boMay) out.thieu.push('Chưa có khối "Cấu trúc lá số" (Nền, Quan hệ thiên can, Quan hệ địa chi); giao diện dùng dòng NỀN và các dòng C.');
-  if (!out.nen) out.thieu.push("Thiếu dòng NEN (Dụng, Hỉ, Kỵ): không vẽ vòng ngoài của vòng ngũ hành.");
+  if (!out.nen) out.thieu.push("Thiếu dòng NEN (Dụng, Hỷ, Kỵ): không vẽ vòng ngoài của vòng ngũ hành.");
   return out;
 }
 

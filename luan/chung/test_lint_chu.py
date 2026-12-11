@@ -34,6 +34,17 @@ CAU_CHAN_BO_SUNG = [
 
 def main() -> int:
     ok = True
+    # R15: chặn đúng lỗi đã duyệt, giữ các cụm chuẩn và chỉ cảnh báo lặp khuôn.
+    for text in ["bấm nút chốt việc", "có độ giữ lại", "ở mức thân nhược", "ở mức thân vượng",
+                 "cách máy ứng viên", "chỉ chỉ", "lò lửa đầu hè", "đất ẩm cuối xuân", "nước đầu xuân tưới"]:
+        assert lint_chu.lint_text(text)["chan"], text
+    for text in ["tính liền mạch", "chuyển giao giữa các giai đoạn", "tính tự chủ công việc",
+                 "sự cạnh tranh ngang hàng", "nhu cầu kết nối lại"]:
+        assert not lint_chu.lint_text(text)["chan"], text
+    sample = [{"loi": ["Bạn làm việc rõ ràng. Cách này giúp mọi người yên tâm."]}] * 10
+    assert len(lint_chu.canh_bao_khuon(sample, "mau")) == 2
+    assert lint_chu.canh_bao_khuon(sample[:9], "mau") == []
+    print("R15: 9 cụm chặn, 5 cụm giữ, 2 ngưỡng cảnh báo: PASS")
     print("=== Kiểm tra các câu TRƯỚC (bắt buộc bị CHẶN) ===")
     for i, c in enumerate(CAU_TRUOC_05_MUC_5_3, 1):
         res = lint_chu.lint_text(c, context_label=f"truoc_{i}")

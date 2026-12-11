@@ -73,7 +73,7 @@ for (const t of THEMES) for (const w of wsT.split(",").map(Number)) {
         if (tags.length !== (dongVi ? 2 : 1)) { out.push(`${a}-${b} (dv=${dongVi}): có ${tags.length} thẻ`); continue; }
         const tt = anchors[0].getBoundingClientRect();
         if (tt.left < g.left - 1 || tt.right > g.right + 1 || tt.top < g.top - 1 || tt.bottom > g.bottom + 1) out.push(`${a}-${b}: nhãn ra ngoài khung`);
-        const chu = [...document.querySelectorAll("#ch .cell .maj-n, #ch .cell .vcd, #ch .cell .o-sao .s, #ch .cell .c-head .tag, #ch .cell .c-head .mcc, #ch .cell .pf .rings span")].filter((e) => e.getClientRects().length);
+        const chu = [...document.querySelectorAll("#ch .cell .maj-n, #ch .cell .vcd, #ch .cell .o-sao .s, #ch .cell .c-head .tag, #ch .cell .c-head .mcc, #ch .cell .pf .rings span, #ch .cell .pf .th-badge")].filter((e) => e.getClientRects().length);
         const de = chu.filter((e) => { const r2 = e.getBoundingClientRect(); return r2.width && r2.right > tt.left + 1 && r2.left < tt.right - 1 && r2.bottom > tt.top + 1 && r2.top < tt.bottom - 1; });
         if (de.length) out.push(`${a}-${b} (dv=${dongVi}): đè lên "${de.map((e) => e.textContent.trim()).join('", "')}"`);
       }
