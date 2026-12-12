@@ -1,8 +1,7 @@
-import { nhanNgayAm } from "./lich";
 /* Bộ lọc Chọn ngày tốt theo 6 loại việc phổ thông + năm sinh gia chủ.
    Mọi ngày đều hiển thị lý do minh bạch (Hoàng đạo/Hắc đạo, Trực, Sao, ngày kỵ dân gian, xung tuổi), không chấm điểm mơ hồ. */
 import { CAN_NGU_HANH, chiSoCan, chiSoChi, mod, yearCanChi } from "@nhatnguyet/am-lich";
-import { thongTinNgay, type CanhGioNgay, type ThongTinNgay } from "./lich.ts";
+import { nhanNgayAm, thongTinNgay, type CanhGioNgay, type ThongTinNgay } from "./lich.ts";
 
 export type LoaiViec =
   | "cuoi-hoi"
@@ -30,6 +29,12 @@ export const VIEC_CHON_NGAY: readonly MoTaViec[] = [
 ];
 
 export type MucThuan = "rat-thuan" | "can-nhac" | "nen-tranh";
+
+const THU_TU_MUC: Readonly<Record<MucThuan, number>> = {
+  "rat-thuan": 0,
+  "can-nhac": 1,
+  "nen-tranh": 2,
+};
 
 export interface KetQuaNgayTot {
   ngay: ThongTinNgay;
@@ -141,5 +146,6 @@ export function locNgayTot({
   for (let d = 1; d <= soNgay; d++) {
     out.push(danhGiaNgay(thongTinNgay(d, thang, nam), viec, namSinhGiaChu));
   }
+  out.sort((a, b) => THU_TU_MUC[a.muc] - THU_TU_MUC[b.muc] || a.ngay.duong.day - b.ngay.duong.day);
   return out;
 }

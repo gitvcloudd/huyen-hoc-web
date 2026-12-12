@@ -83,6 +83,20 @@ try {
       assert.equal(await p.locator("#scr-bat-tu .bt-sec-ch:visible").count(), 1);
       await p.locator('#scr-bat-tu [data-kieu="lien"]').click();
       assert.equal(await p.locator("#scr-bat-tu .bt-sec-ch:visible").count(), soChuong);
+      await p.locator("#scr-bat-tu .alt-hdr a[href='/']").first().click();
+      await trang.locator('a.trio-cell[href="/chon-ngay-tot"]').click();
+      await p.locator("#scr-chon-ngay-tot").waitFor();
+      const cntThuTu = await p.locator("#scr-chon-ngay-tot .alt-ngay-item").evaluateAll((es) =>
+        es.map((e) => ({
+          muc: e.querySelector(".alt-muc-pill")?.textContent?.trim() || "",
+          ngay: Number(e.querySelector(".alt-ngay-so")?.textContent?.trim() || 0),
+        })),
+      );
+      const bacCnt = { "Rất thuận": 0, "Cân nhắc": 1, "Nên tránh": 2 };
+      assert(cntThuTu.length >= 28 && cntThuTu.every((x, i) => i === 0 || bacCnt[cntThuTu[i - 1].muc] < bacCnt[x.muc] || (bacCnt[cntThuTu[i - 1].muc] === bacCnt[x.muc] && cntThuTu[i - 1].ngay < x.ngay)), "Bản ngoại tuyến Chọn ngày tốt phải xếp Rất thuận -> Cân nhắc -> Nên tránh");
+      await p.locator("#scr-chon-ngay-tot .ck input[type='checkbox']").check();
+      const cntLoc = await p.locator("#scr-chon-ngay-tot .alt-ngay-item:visible .alt-muc-pill").allInnerTexts();
+      assert(cntLoc.length > 0 && cntLoc.every((x) => x.trim() === "Rất thuận"), "Bản ngoại tuyến lọc Chỉ hiện ngày Rất thuận phải hoạt động");
       assert.deepEqual(ngoai, []);
       assert.deepEqual(p._loi, []);
       console.log(`Đạt · ${w}px · ${t} · tranh, đồ hình, hai lá số, 0 yêu cầu mạng`);

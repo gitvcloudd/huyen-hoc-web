@@ -59,12 +59,21 @@ console.log("\n== 2. Chọn ngày tốt");
 kt("lọc tháng 12/2026 đủ 31 ngày, đủ 3 nhóm và không xung tuổi ở nhóm Rất thuận", () => {
   const ds = locNgayTot({ thang: 12, nam: 2026, viec: "khai-truong", namSinhGiaChu: 1990 });
   assert.equal(ds.length, 31);
-  for (const x of ds) {
+  const bac = { "rat-thuan": 0, "can-nhac": 1, "nen-tranh": 2 };
+  for (let i = 0; i < ds.length; i++) {
+    const x = ds[i];
     assert.equal(x.gioTot.length, 6);
     if (x.muc === "rat-thuan") {
       assert.equal(x.xungTuoi, false);
       assert.equal(x.ngay.hoangDao, true);
       assert.equal(x.ngay.nguyetKy, false);
+    }
+    if (i > 0) {
+      const truoc = ds[i - 1];
+      assert.ok(bac[truoc.muc] <= bac[x.muc], `phải xếp Rất thuận -> Cân nhắc -> Nên tránh (${truoc.muc} trước ${x.muc})`);
+      if (truoc.muc === x.muc) {
+        assert.ok(truoc.ngay.duong.day < x.ngay.duong.day, "trong cùng mức phải xếp tăng dần theo ngày");
+      }
     }
   }
 });

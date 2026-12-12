@@ -37,6 +37,23 @@ for (const w of [1440, 390]) {
   // 2. /chon-ngay-tot
   await den(p, "/chon-ngay-tot");
   await p.locator(".alt-viec-pills button", { hasText: "Cưới hỏi" }).click();
+  await p.waitForTimeout(150);
+  const thuTu = await p.locator(".alt-ngay-item").evaluateAll((es) =>
+    es.map((e) => ({
+      muc: e.querySelector(".alt-muc-pill")?.textContent?.trim() || "",
+      ngay: Number(e.querySelector(".alt-ngay-so")?.textContent?.trim() || 0),
+    })),
+  );
+  const bacMuc = { "Rất thuận": 0, "Cân nhắc": 1, "Nên tránh": 2 };
+  const dungThuTu =
+    thuTu.length >= 28 &&
+    thuTu.every((x, i) => {
+      if (!(x.muc in bacMuc)) return false;
+      if (i === 0) return true;
+      const t = thuTu[i - 1];
+      return bacMuc[t.muc] < bacMuc[x.muc] || (bacMuc[t.muc] === bacMuc[x.muc] && t.ngay < x.ngay);
+    });
+  ok(dungThuTu, "Chọn ngày tốt: xếp Rất thuận lên đầu, tiếp Cân nhắc rồi Nên tránh (cùng nhóm tăng theo ngày)");
   await p.locator(".alt-filter-box .ck input").check();
   await p.waitForTimeout(150);
   const pills = await p.locator(".alt-muc-pill").allInnerTexts();

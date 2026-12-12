@@ -1208,3 +1208,13 @@ Antigravity duyệt mắt cả Sáng/Tối trên máy tính và điện thoại,
   3. `web/scripts/kiem/kiem_tuong_tac_tu_vi.mjs` & `web/scripts/kiem/kiem_standalone_alt.mjs`: Khóa kiểm chứng `Math.abs(ySau - yTruoc) < 5`, `data-co === "1"` và `4` tia `.ln` sau khi bấm cung trên cả máy tính lẫn điện thoại `390 px`.
 - **Kiểm chứng:** `tsc --noEmit` (`0`), `eslint` (`0`), `npm run build` (**26/26 tuyến**), `kiem_tuong_tac_tu_vi` (**46/46** Chromium & **46/46** WebKit), `kiem_standalone_alt` (**4/4** Chromium & **4/4** WebKit, `0` yêu cầu mạng); cổng **3100 trống**.
 - **HTML ngoại tuyến mới:** [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html) — **4.094.553 byte**, SHA-256 `343a27500bf5475ef250a9865026f4d4bc37ad239d4cc9dd8fe7e07105b5ef79`.
+
+### [Sắp xếp lại danh sách trang Chọn ngày tốt · Antigravity] · `ĐẠT` (`2026-12-12 22:56 +07:00`)
+
+- **Yêu cầu từ Vương Nguyễn:** Trong tab **Chọn ngày tốt**, đẩy các ngày gắn nhãn **Rất thuận** lên đầu, tiếp đến **Cân nhắc** rồi mới đến **Nên tránh**, thay vì xếp theo thứ tự ngày đầu tháng đến cuối tháng.
+- **Thay đổi đã thực hiện trên `main`:**
+  1. `web/src/lib/lich/chon-ngay.ts`: Thêm bảng ưu tiên `THU_TU_MUC` (`rat-thuan` → `can-nhac` → `nen-tranh`) và sắp xếp đầu ra của `locNgayTot()` theo mức thuận trước, rồi tăng dần theo ngày dương trong cùng mức; đồng thời gộp dòng import trùng `./lich` sang `./lich.ts` để kiểm đơn vị chạy thẳng trên Node.
+  2. `web/scripts/xuat_standalone_alt.mjs`: Xuất lại toàn bộ 6 nhóm việc của `/chon-ngay-tot` theo thứ tự mới và bổ sung xử lý ô chọn *"Chỉ hiện ngày Rất thuận"* (`display: none` + `hidden`) để lọc được ngay trên bản ngoại tuyến.
+  3. `web/scripts/lich/kiem_lich.mjs`, `web/scripts/kiem/kiem_cong_cu_muc3.mjs`, `web/scripts/kiem/kiem_standalone_alt.mjs`: Bổ sung kiểm thử tự động khóa chặt thứ tự `Rất thuận` → `Cân nhắc` → `Nên tránh` (cùng nhóm tăng theo ngày) trên cả bộ tính, web thực (`1440 px` & `390 px`) và bản ngoại tuyến.
+- **Kiểm chứng:** `kiem_lich` (`5/5`), `tsc --noEmit` (`0`), `eslint` (`0`), `npm run build` (**26/26 tuyến**), `kiem_cong_cu_muc3` (**24/24**), `kiem_r14` (**14/14**), `kiem_standalone_alt` (**4/4** Chromium & **4/4** WebKit, `0` yêu cầu mạng); cổng **3100 trống**.
+- **HTML ngoại tuyến mới:** [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html) — **4.094.994 byte**, SHA-256 `c8ffc0b12a994fbc1afffa137a224cbb8ada82af80d1646f40b68cb95075cc83`.

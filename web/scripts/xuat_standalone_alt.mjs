@@ -1352,6 +1352,17 @@ const clientJs = `
   });
 
   document.addEventListener("change", function (e) {
+    if (curScreen === "chon-ngay-tot") {
+      var locRt = e.target.closest("#scr-chon-ngay-tot .ck input[type='checkbox']");
+      if (locRt) {
+        var chiRt = locRt.checked;
+        document.querySelectorAll("#scr-chon-ngay-tot .alt-ngay-item").forEach(function (it) {
+          var an = chiRt && !it.classList.contains("muc-rat-thuan");
+          it.hidden = an;
+          it.style.display = an ? "none" : "";
+        });
+      }
+    }
     if (curScreen === "bat-tu") {
       var sw = e.target.closest("#scr-bat-tu .bt-sw input[type='checkbox']");
       if (sw) {
