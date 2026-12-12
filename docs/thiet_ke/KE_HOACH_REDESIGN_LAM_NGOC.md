@@ -1198,3 +1198,13 @@ Antigravity duyệt mắt cả Sáng/Tối trên máy tính và điện thoại,
   - HTML ngoại tuyến [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html): **4.092.346 byte**, SHA-256 `ad323fc0cb7163dc499a1da2b1242a8774e8d2df91a4c3b5350b00b609433015`, kiểm Chromium **4/4** + WebKit **4/4** (`0` yêu cầu mạng).
   - Gói Bát Tự `luan/goi/bat_tu/v1/mo_ta.json`: SHA-256 `e2b0d30c937451179a8691b0834d37df75a31a4c85fe2f0faf9be5185bb64aa6`.
   - Kiểm tra trực tiếp **8/8 ảnh** (`r15_2/` cục bộ) đạt trọn vẹn; cổng **3100 trống**. Đã đưa các thư mục ảnh/PDF QA nặng cục bộ vào `.gitignore` để giữ kho Git gọn sạch, tiến hành commit trên `redesign-lam-ngoc` và gộp vào `main`.
+
+### [Điều chỉnh tương tác bấm cung lá số Tử Vi · Antigravity] · `ĐẠT` (`2026-12-12 22:27 +07:00`)
+
+- **Yêu cầu từ Vương Nguyễn:** Khi bấm/chạm vào từng cung trên lá số 4×4 để xem 4 đường nối Tam hợp / Xung chiếu, trang không được tự nhảy xuống cung hay bài luận bên dưới.
+- **Thay đổi đã thực hiện trên `main`:**
+  1. `web/src/components/tuvi/TrangTuVi.tsx`: Gỡ cuộn tự động xuống `#tv-xem` trên mobile trong `select()` (dọn luôn `laMobile`, `xemRef`, tham số `tuZoom`). Bấm cung chỉ vẽ 4 tia, nổi Tam phương tứ chính, cập nhật Hộp xem nhanh và đồng bộ sẵn tab chương; cuộn trang chỉ xảy ra khi người dùng chủ động bấm *"Đọc bài luận cung này ↓"*, thanh tab chương hoặc *"↑ Về lá số"*.
+  2. `web/scripts/xuat_standalone_alt.mjs`: Thêm cờ `cuon` cho `chonTabTuVi(k, cuon)` để `chonCungTuVi(idx)` truyền `false` (hết tự cuộn xuống chương luận khi bấm cung ở cả desktop lẫn mobile của bản ngoại tuyến), giữ cuộn khi bấm tab chương và *"Đọc bài luận cung này ↓"*. Đồng bộ thêm 3 điểm còn thiếu giữa bản ngoại tuyến với `LaSo.tsx`: lưu và phục hồi `data-co`/`data-rel`/`aria-pressed` để nổi cung Tam phương tứ chính khi bấm cung, bấm ô giữa Thiên Bàn để bỏ chọn, và không để tên sao trong ô chặn việc chọn cung/vẽ 4 tia (nhất là trên mobile).
+  3. `web/scripts/kiem/kiem_tuong_tac_tu_vi.mjs` & `web/scripts/kiem/kiem_standalone_alt.mjs`: Khóa kiểm chứng `Math.abs(ySau - yTruoc) < 5`, `data-co === "1"` và `4` tia `.ln` sau khi bấm cung trên cả máy tính lẫn điện thoại `390 px`.
+- **Kiểm chứng:** `tsc --noEmit` (`0`), `eslint` (`0`), `npm run build` (**26/26 tuyến**), `kiem_tuong_tac_tu_vi` (**46/46** Chromium & **46/46** WebKit), `kiem_standalone_alt` (**4/4** Chromium & **4/4** WebKit, `0` yêu cầu mạng); cổng **3100 trống**.
+- **HTML ngoại tuyến mới:** [alt_thien_ban_standalone.html](phuong_an/alt_thien_ban_standalone.html) — **4.094.553 byte**, SHA-256 `343a27500bf5475ef250a9865026f4d4bc37ad239d4cc9dd8fe7e07105b5ef79`.

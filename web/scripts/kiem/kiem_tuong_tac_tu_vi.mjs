@@ -25,10 +25,12 @@ console.log("== Máy tính 1536 (Tử Vi cuộn dọc 1240px)");
   ok(s.co === "1" && s.goc === "11" && s.ln === 4 && s.tab === "tong" && /Mệnh/.test(s.xem), "bấm cung Mệnh thì chọn Mệnh, vẽ 4 tia, cập nhật Tầng 2", JSON.stringify(s));
   await p.locator('[data-tab="nghiep"]').click(); await p.waitForTimeout(150);
   s = await tt(p); ok(s.goc === "11" && s.ln === 4 && s.tab === "nghiep", "bấm thẻ Sự nghiệp giữ nguyên lá số");
+  await p.locator('#ch .cell[data-i="3"]').scrollIntoViewIfNeeded(); await p.waitForTimeout(100);
+  const yQuanTruoc = await p.evaluate(() => window.scrollY);
   await p.locator('#ch .cell[data-i="3"]').click(); await p.waitForTimeout(250);
   s = await tt(p);
-  const mo = await p.evaluate(() => document.querySelector("details.fold").open);
-  ok(s.goc === "3" && s.tab === "nghiep" && mo && /Quan Lộc/.test(s.xem), "bấm Quan Lộc -> nhảy tab Sự nghiệp, cập nhật Hộp xem nhanh, mở Tam phương");
+  const { mo, yQuanSau } = await p.evaluate(() => ({ mo: document.querySelector("details.fold").open, yQuanSau: window.scrollY }));
+  ok(s.goc === "3" && s.tab === "nghiep" && mo && /Quan Lộc/.test(s.xem) && Math.abs(yQuanSau - yQuanTruoc) < 5, "bấm Quan Lộc -> cập nhật tab Sự nghiệp, Hộp xem nhanh, mở Tam phương và giữ nguyên vị trí lá số", JSON.stringify({ yQuanTruoc, yQuanSau }));
   await p.locator('#ch .cell[data-i="3"]').click(); await p.waitForTimeout(200);
   s = await tt(p); ok(s.co === "" && s.ln === 0, "bấm lại cung đang chọn thì bỏ chọn");
   await p.locator("#ch .cell.is-life").click(); await p.keyboard.press("Escape"); await p.waitForTimeout(150);
@@ -193,7 +195,7 @@ console.log("\n== Trang chủ Lam Ngọc và Trang nhập 3 bước (1440)");
   await ctx.close();
 }
 
-console.log("\n== Điện thoại 390 × 844 (4×4 HTML cqw, chạm cuộn xuống & 3×4 canh giờ)");
+console.log("\n== Điện thoại 390 × 844 (4×4 HTML cqw, chạm giữ nguyên lá số & 3×4 canh giờ)");
 {
   const { ctx, p } = await moTrang(b, 390, "sang");
   await den(p, "/");
@@ -219,10 +221,18 @@ console.log("\n== Điện thoại 390 × 844 (4×4 HTML cqw, chạm cuộn xuố
   });
   ok(mobChart.count === 12 && mobChart.minW >= 44 && mobChart.minH >= 44 && mobChart.pngStatic === 0, "mobile Tử Vi: giữ 4×4 HTML (<button> >= 44×44px), không ảnh tĩnh", JSON.stringify(mobChart));
 
-  await p.locator("#ch .cell.is-life").click();
-  await p.waitForFunction(() => document.querySelector("#tv-xem").getBoundingClientRect().top < 500, null, { timeout: 3000 }).catch(() => {});
-  const scrolled = await p.evaluate(() => document.querySelector("#tv-xem").getBoundingClientRect().top);
-  ok(scrolled < 500, "chạm cung trên mobile tự cuộn xuống Hộp xem nhanh", String(Math.round(scrolled)));
+  const oMenh = p.locator("#ch .cell.is-life");
+  await oMenh.scrollIntoViewIfNeeded();
+  await p.waitForTimeout(100);
+  const yTruoc = await p.evaluate(() => window.scrollY);
+  await oMenh.click();
+  await p.waitForTimeout(350);
+  const mobSau = await p.evaluate(() => ({
+    y: window.scrollY,
+    co: document.getElementById("ch")?.dataset.co || "",
+    ln: document.querySelectorAll("#ch svg.lines .ln").length,
+  }));
+  ok(Math.abs(mobSau.y - yTruoc) < 5 && mobSau.co === "1" && mobSau.ln === 4, "chạm cung trên mobile vẽ 4 tia và giữ nguyên vị trí lá số (không tự nhảy xuống)", JSON.stringify({ yTruoc, ...mobSau }));
 
   await p.locator("#zoomB").click(); await p.waitForTimeout(300);
   const z0 = await p.evaluate(() => ({ k: document.querySelector(".zm-k")?.textContent, w: document.querySelector("#chz").getBoundingClientRect().width, m: document.querySelector("#ch").getBoundingClientRect().width }));

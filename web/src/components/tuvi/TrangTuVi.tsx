@@ -47,7 +47,6 @@ const HOA_LIST: { loai: Hoa; label: string }[] = [
 const ICO = {
   tai: <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 2.5v8M4.5 7.5L8 11l3.5-3.5M3 13.5h10" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" /></svg>,
 };
-const laMobile = () => typeof window !== "undefined" && matchMedia("(max-width:767px)").matches;
 const reduce = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 export default function TrangTuVi({
@@ -122,7 +121,7 @@ export default function TrangTuVi({
       `12 cung:\n${cungStr}`,
     ].filter(Boolean).join("\n");
   }, [m]);
-  const rc = useRef<HTMLElement>(null), lcol = useRef<HTMLElement>(null), xemRef = useRef<HTMLDivElement>(null), taiB = useRef<HTMLButtonElement>(null);
+  const rc = useRef<HTMLElement>(null), lcol = useRef<HTMLElement>(null), taiB = useRef<HTMLButtonElement>(null);
 
   useEffect(() => { DS.them(hs); }, [hs]);
   useEffect(() => {
@@ -155,16 +154,11 @@ export default function TrangTuVi({
     }
   }, [kieuDoc, cuonSmooth]);
 
-  const select = useCallback((i: number | null, tuZoom = false) => {
+  const select = useCallback((i: number | null) => {
     setSel(i);
     if (i == null) setSaoXem(null);
-    if (i != null) {
-      setTab(tabOf(m.palaces[i].name));
-      if (!tuZoom && laMobile() && !document.getElementById("zoom")) {
-        requestAnimationFrame(() => requestAnimationFrame(() => cuonSmooth(xemRef.current)));
-      }
-    }
-  }, [m, cuonSmooth]);
+    if (i != null) setTab(tabOf(m.palaces[i].name));
+  }, [m]);
 
   const xuLyChepAI = useCallback(async () => {
     const text = taoVanBanAITuVi({ m, van, vc, baiNen, anTen, anNgay });
@@ -193,7 +187,7 @@ export default function TrangTuVi({
     w.__hhTuVi = {
       m,
       sel,
-      select: (i: number | null) => select(i, true),
+      select: (i: number | null) => select(i),
       veLai: () => {
         const fr = document.getElementById("fr"), ch = document.getElementById("ch");
         if (fr && ch) veLaiHinh(fr, ch, m, sel, true);
@@ -358,7 +352,7 @@ export default function TrangTuVi({
               sel={sel}
               an={[...an].join(" ")}
               saoDangMo={saoXem?.ten || null}
-              onSelect={(i) => select(i, false)}
+              onSelect={(i) => select(i)}
               onChonSao={(info) => { nutSaoRef.current = null; setSaoXem(info); }}
               id="ch"
               frId="fr"
@@ -410,7 +404,7 @@ export default function TrangTuVi({
       {/* SECTION 2 (1240px · Chuyển vùng kem ấm): XEM NHANH CUNG & ĐẠI HẠN, TỨ HÓA */}
       <section className="kq-sec kq-sec-alt vtc-reveal" aria-label="Cung đang chọn và vận hạn">
         <div className="alt-in tv-sec-in">
-          <div className="tv-xem khung-kep" id="tv-xem" ref={xemRef} aria-live="polite" aria-label="Xem nhanh cung đang chọn">
+          <div className="tv-xem khung-kep" id="tv-xem" aria-live="polite" aria-label="Xem nhanh cung đang chọn">
           <div className="tv-xem-l">
             <span className="alt-eyebrow">{sel == null ? "CUNG MỆNH MẶC ĐỊNH" : "CUNG ĐANG CHỌN"}</span>
             <h2>
@@ -513,13 +507,13 @@ export default function TrangTuVi({
 
             <div className="tv-xem-nhay">
               <span>Tam phương tứ chính:</span>
-              <button type="button" onClick={() => select(qhXem.xung, true)}>
+              <button type="button" onClick={() => select(qhXem.xung)}>
                 Xung chiếu: {m.palaces[qhXem.xung].name}
               </button>
-              <button type="button" onClick={() => select(qhXem.tamHop[0], true)}>
+              <button type="button" onClick={() => select(qhXem.tamHop[0])}>
                 Tam hợp: {m.palaces[qhXem.tamHop[0]].name}
               </button>
-              <button type="button" onClick={() => select(qhXem.tamHop[1], true)}>
+              <button type="button" onClick={() => select(qhXem.tamHop[1])}>
                 Tam hợp: {m.palaces[qhXem.tamHop[1]].name}
               </button>
             </div>
@@ -732,7 +726,7 @@ export default function TrangTuVi({
           van={van}
           sel={sel}
           an={[...an].join(" ")}
-          onSelect={(i) => select(i, true)}
+          onSelect={(i) => select(i)}
           onDong={dongZoom}
         />
       ) : null}

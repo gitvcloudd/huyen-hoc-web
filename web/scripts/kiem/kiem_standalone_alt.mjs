@@ -55,6 +55,20 @@ try {
       await trang.locator('.book-card a[href="/tu-vi"]').click();
       await p.locator("#scr-tu-vi").waitFor();
       assert.equal(await p.locator("#scr-tu-vi #ch .cell").count(), 12);
+      const oCung = p.locator("#scr-tu-vi #ch .cell").nth(3);
+      await oCung.scrollIntoViewIfNeeded();
+      await p.waitForTimeout(100);
+      const tvY0 = await p.evaluate(() => window.scrollY);
+      await oCung.click();
+      await p.waitForTimeout(250);
+      const tvSau = await p.evaluate(() => ({
+        y: window.scrollY,
+        co: document.querySelector("#scr-tu-vi #ch")?.getAttribute("data-co") || "",
+        ln: document.querySelectorAll("#scr-tu-vi #fr svg.lines .ln").length,
+      }));
+      assert(Math.abs(tvSau.y - tvY0) < 5, `Bấm cung ở bản ngoại tuyến không được tự cuộn (${tvY0} -> ${tvSau.y})`);
+      assert.equal(tvSau.co, "1");
+      assert.equal(tvSau.ln, 4);
       await p.locator('#scr-tu-vi [data-kieu="mot"]').click();
       assert.equal(await p.locator("#scr-tu-vi .tv-ch-sec:visible").count(), 1);
       await p.locator('#scr-tu-vi [data-kieu="lien"]').click();

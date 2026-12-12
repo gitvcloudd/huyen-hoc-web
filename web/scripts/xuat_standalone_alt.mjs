@@ -235,7 +235,9 @@ for (let i = 0; i < 12; i++) {
   tvCung.push(
     await p.evaluate(() => ({
       xem: document.getElementById("tv-xem")?.innerHTML || "",
+      co: document.getElementById("ch")?.getAttribute("data-co") || "",
       cellClasses: [...document.querySelectorAll("#ch .cell")].map((c) => c.className),
+      cellRels: [...document.querySelectorAll("#ch .cell")].map((c) => c.getAttribute("data-rel") || ""),
       linesSvg: document.querySelector("#fr svg.lines")?.innerHTML || "",
       tab: document.querySelector('[role="tab"][data-tab][aria-selected="true"]')?.getAttribute("data-tab") || "tong",
     }))
@@ -247,7 +249,9 @@ await p.locator('[role="tab"][data-tab="tong"]').click();
 await p.waitForTimeout(60);
 const tvDefault = await p.evaluate(() => ({
   xem: document.getElementById("tv-xem")?.innerHTML || "",
+  co: document.getElementById("ch")?.getAttribute("data-co") || "",
   cellClasses: [...document.querySelectorAll("#ch .cell")].map((c) => c.className),
+  cellRels: [...document.querySelectorAll("#ch .cell")].map((c) => c.getAttribute("data-rel") || ""),
   linesSvg: document.querySelector("#fr svg.lines")?.innerHTML || "",
 }));
 
@@ -811,7 +815,7 @@ const clientJs = `
     });
   }
 
-  function chonTabTuVi(k) {
+  function chonTabTuVi(k, cuon) {
     tvTab = k;
     var scr = document.getElementById("scr-tu-vi");
     if (!scr) return;
@@ -820,7 +824,7 @@ const clientJs = `
     });
     capNhatKieuDoc("tu-vi");
     var sec = scr.querySelector("#tv-sec-" + k);
-    if (sec && docLien["tu-vi"]) sec.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (cuon && sec && docLien["tu-vi"]) sec.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 
   function chonCungTuVi(idx) {
@@ -831,14 +835,25 @@ const clientJs = `
     var st = idx !== null && DATA.tvCung[idx] ? DATA.tvCung[idx] : DATA.tvDefault;
     var xem = scr.querySelector("#tv-xem");
     if (xem && st.xem) xem.innerHTML = st.xem;
+    var ch = scr.querySelector("#ch");
+    if (ch) {
+      if (st.co) ch.setAttribute("data-co", st.co);
+      else ch.removeAttribute("data-co");
+    }
     var cells = scr.querySelectorAll("#ch .cell");
     if (st.cellClasses && cells.length === st.cellClasses.length) {
-      cells.forEach(function (c, i) { c.className = st.cellClasses[i]; });
+      cells.forEach(function (c, i) {
+        c.className = st.cellClasses[i];
+        var rel = st.cellRels ? st.cellRels[i] : "";
+        if (rel) c.setAttribute("data-rel", rel);
+        else c.removeAttribute("data-rel");
+        c.setAttribute("aria-pressed", idx === i ? "true" : "false");
+      });
     }
     var lines = scr.querySelector("#fr svg.lines");
     if (lines && st.linesSvg !== undefined) lines.innerHTML = st.linesSvg;
     requestAnimationFrame(dinhViLaSoTuVi);
-    if (idx !== null && st.tab) chonTabTuVi(st.tab);
+    if (idx !== null && st.tab) chonTabTuVi(st.tab, false);
   }
 
   function moSaoPopover(targetEl) {
@@ -1168,18 +1183,37 @@ const clientJs = `
     }
 
     if (curScreen === "tu-vi") {
-      // Bấm sao có nghĩa trước khi nổi bọt lên .cell
-      var saoEl = t.closest('#scr-tu-vi [data-co-nghia="1"][data-sao], #scr-tu-vi .tv-sao-btn[data-sao]');
-      if (saoEl) {
+      // Nút sao ngoài ô cung (Hộp xem nhanh, Tứ Hóa)
+      var saoBtnNgoai = t.closest("#scr-tu-vi .tv-sao-btn[data-sao]");
+      if (saoBtnNgoai) {
         e.stopPropagation();
-        moSaoPopover(saoEl);
+        moSaoPopover(saoBtnNgoai);
         return;
       }
       var cellEl = t.closest("#scr-tu-vi #ch .cell");
       if (cellEl) {
         var dsCell = Array.prototype.slice.call(document.querySelectorAll("#scr-tu-vi #ch .cell"));
         var cIdx = dsCell.indexOf(cellEl);
-        chonCungTuVi(tvSel === cIdx ? null : cIdx);
+        var laMob = window.matchMedia("(max-width:767px)").matches;
+        var saoTrongO = !laMob ? t.closest('[data-co-nghia="1"][data-sao]') : null;
+        if (tvSel !== cIdx) {
+          chonCungTuVi(cIdx);
+          if (saoTrongO) moSaoPopover(saoTrongO);
+        } else if (saoTrongO) {
+          var popCu = document.getElementById("tv-sao-pop");
+          var tenS = saoTrongO.getAttribute("data-sao") || "";
+          if (!popCu || (popCu.getAttribute("data-key") || "").indexOf(tenS + "|") !== 0) {
+            moSaoPopover(saoTrongO);
+          } else {
+            chonCungTuVi(null);
+          }
+        } else {
+          chonCungTuVi(null);
+        }
+        return;
+      }
+      if (t.closest("#scr-tu-vi #ch .tvls-giua") && !t.closest("button,a,input,select")) {
+        if (tvSel !== null) chonCungTuVi(null);
         return;
       }
       var nhayBtn = t.closest("#scr-tu-vi .tv-xem-nhay button");
@@ -1198,7 +1232,8 @@ const clientJs = `
       }
       var docCungBtn = t.closest("#scr-tu-vi .tv-xem-foot .alt-btn-pri");
       if (docCungBtn) {
-        var rc = document.querySelector("#scr-tu-vi #rc");
+        var secDoc = docLien["tu-vi"] ? document.querySelector("#scr-tu-vi #tv-sec-" + tvTab) : null;
+        var rc = secDoc || document.querySelector("#scr-tu-vi #rc");
         if (rc) rc.scrollIntoView({ behavior: "smooth", block: "start" });
         return;
       }
@@ -1210,7 +1245,7 @@ const clientJs = `
       }
       var tabBtn = t.closest('#scr-tu-vi [role="tab"][data-tab]');
       if (tabBtn) {
-        chonTabTuVi(tabBtn.getAttribute("data-tab"));
+        chonTabTuVi(tabBtn.getAttribute("data-tab"), true);
         return;
       }
       if (t.closest("#scr-tu-vi #zoomB")) {
