@@ -413,7 +413,7 @@ const extraCss = `
   position: fixed;
   left: 16px;
   bottom: 16px;
-  z-index: 88;
+  z-index: 55;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -524,6 +524,7 @@ const extraCss = `
 @media print {
   .vtc-demo-bar, .vtc-toast, #khai-mon { display: none !important; }
 }
+html.zm-on .vtc-demo-bar { display: none !important; }
 `;
 
 const clientJs = `

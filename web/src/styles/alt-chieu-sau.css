@@ -45,7 +45,7 @@
   border-bottom: 0;
   box-shadow: none;
 }
-.alt-util-res.kq-sec {
+:is(.alt-util-res.kq-sec, .alt-util-stage + .kq-sec) {
   padding-top: 8px;
 }
 .alt-util-stage {
@@ -112,7 +112,7 @@
 }
 
 /* Tầng 1: Khung công cụ & điều hướng phụ bằng kính sứ mờ trong hơn */
-[data-theme="sang"] :is(.alt-filter-box, .alt-tc-stat, .trio-grid, .ecliptic-bar) {
+[data-theme="sang"] :is(.alt-filter-box, .alt-tc-stat, .alt-tc-zodiac-pill, .trio-grid, .ecliptic-bar, .alt-subtabs, .hs-dai) {
   background-color: rgba(255, 255, 255, .76);
   background-image: linear-gradient(180deg, rgba(255, 255, 255, .36) 0%, rgba(235, 245, 251, .12) 100%);
   -webkit-backdrop-filter: blur(18px) saturate(140%);
@@ -124,18 +124,26 @@
     0 10px 28px -12px rgba(10, 33, 48, .15),
     0 26px 52px -26px rgba(10, 33, 48, .18);
 }
+[data-theme="sang"] .alt-day-bar :is(button, select) {
+  background-color: rgba(255, 255, 255, .78);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
 
-/* Tầng 2: Thẻ nội dung chính — Kính Bạch Sứ nổi khối đa tầng (giữ background-color thực cho kiểm tương phản) */
+/* Tầng 2: Thẻ nội dung chính — Kính Bạch Sứ nổi khối đa tầng (loại trừ .tv-sao-pop và tách riêng .home-calendar để không đẩy độ ưu tiên :is() đè .cg-card.is-namnay) */
 [data-theme="sang"] :is(
-  .khung-kep,
+  .khung-kep:not(.tv-sao-pop),
   .book-card,
   .alt-lich-card,
-  .home-calendar .alt-lich-card,
   .cg-truoc,
   .tv-van-card,
+  .tv-th-box,
   .vc-dai,
   .bt-nh,
   .bt-tv,
+  .bt-phieu,
+  .tv-phieu,
+  .alt-hb-card,
   .alt-xt-card,
   .alt-hs-box,
   .alt-pp-card
@@ -152,6 +160,21 @@
     0 0 0 1px rgba(15, 49, 69, .11),
     0 12px 28px -12px rgba(10, 33, 48, .16),
     0 28px 54px -26px rgba(10, 33, 48, .20);
+}
+[data-theme="sang"] .home-calendar .alt-lich-card {
+  background-color: rgba(255, 255, 255, .88);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 0 0 1px rgba(15, 49, 69, .11),
+    0 12px 28px -12px rgba(10, 33, 48, .16),
+    0 28px 54px -26px rgba(10, 33, 48, .20);
+}
+[data-theme="sang"] .cg-card.is-namnay .cg-truoc {
+  border-color: var(--son);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 1),
+    0 0 0 1px rgba(166, 43, 32, .35),
+    0 12px 28px -12px rgba(166, 43, 32, .18);
 }
 
 [data-theme="sang"] :is(.alt-page, .vtc-screen) .alt-ngay-item.khung-kep {
@@ -172,8 +195,8 @@
   border-left: 4px solid var(--son);
 }
 
-/* Tầng hộc lún bên trong thẻ (giữ phân biệt rõ giờ Hoàng đạo vs Hắc đạo) */
-[data-theme="sang"] :is(.alt-ngay-date, .alt-gio-o:not(.is-now):not(.is-hd), .book-body blockquote, .tv-th-box, .alt-xd-item, .alt-hs-item) {
+/* Tầng hộc lún bên trong thẻ (chỉ áp dụng cho ô nằm trong thẻ cha; .tv-th-box đứng độc lập đã đưa lên tầng kính nổi) */
+[data-theme="sang"] :is(.alt-ngay-date, .alt-gio-o:not(.is-now):not(.is-hd), .book-body blockquote, .alt-xd-item, .alt-hs-item) {
   background-color: rgba(232, 241, 247, .76);
   background-image: linear-gradient(180deg, rgba(212, 228, 238, .28) 0%, rgba(255, 255, 255, .22) 100%);
   box-shadow:
@@ -226,16 +249,19 @@
     0 0 0 1px rgba(166, 43, 32, .22),
     0 20px 40px -16px rgba(166, 43, 32, .24);
 }
-[data-theme="sang"] .bt-ban-foot {
+[data-theme="sang"] :is(.bt-ban-foot, .bt-cb, .alt-cal-legend) {
   margin-top: 8px;
-  padding: 12px 18px;
+  padding: 10px 16px;
   border-top: 0;
   border-radius: 12px;
-  background-color: rgba(255, 255, 255, .76);
+  background-color: rgba(255, 255, 255, .78);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   border: 1px solid rgba(255, 255, 255, .86);
   box-shadow: 0 0 0 1px rgba(15, 49, 69, .08), 0 8px 22px -12px rgba(10, 33, 48, .12);
+}
+[data-theme="sang"] .bt-cb {
+  border-left: 3px solid var(--gold);
 }
 [data-theme="sang"] .kq-head-tools :is(.tl, .tv-kieu, .alt-cta-vien, .tai-b, .alt-btn-sec) {
   background-color: rgba(255, 255, 255, .76);
@@ -283,7 +309,7 @@
   box-shadow: 0 8px 28px -12px rgba(0, 0, 0, .55);
 }
 
-[data-theme="toi"] :is(.alt-filter-box, .alt-tc-stat, .trio-grid, .ecliptic-bar) {
+[data-theme="toi"] :is(.alt-filter-box, .alt-tc-stat, .alt-tc-zodiac-pill, .trio-grid, .ecliptic-bar, .alt-subtabs, .hs-dai) {
   background-color: rgba(15, 34, 50, .74);
   background-image: linear-gradient(180deg, rgba(28, 60, 86, .28) 0%, rgba(10, 24, 36, .18) 100%);
   -webkit-backdrop-filter: blur(18px) saturate(140%);
@@ -294,16 +320,25 @@
     0 14px 36px -14px rgba(0, 0, 0, .65),
     0 28px 56px -22px rgba(0, 0, 0, .75);
 }
+[data-theme="toi"] .alt-day-bar :is(button, select) {
+  background-color: rgba(15, 34, 50, .76);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
 
 [data-theme="toi"] :is(
-  .khung-kep,
+  .khung-kep:not(.tv-sao-pop),
   .book-card,
   .alt-lich-card,
   .cg-truoc,
   .tv-van-card,
+  .tv-th-box,
   .vc-dai,
   .bt-nh,
   .bt-tv,
+  .bt-phieu,
+  .tv-phieu,
+  .alt-hb-card,
   .alt-xt-card,
   .alt-hs-box,
   .alt-pp-card
@@ -320,6 +355,9 @@
     inset 0 -1px 0 rgba(0, 0, 0, .35),
     0 14px 34px -14px rgba(0, 0, 0, .64),
     0 28px 58px -22px rgba(0, 0, 0, .76);
+}
+[data-theme="toi"] .cg-card.is-namnay .cg-truoc {
+  border-color: var(--son);
 }
 
 [data-theme="toi"] :is(.alt-page, .vtc-screen) .alt-ngay-item.khung-kep {
@@ -341,7 +379,7 @@
   border-left: 4px solid var(--son);
 }
 
-[data-theme="toi"] :is(.alt-ngay-date, .alt-gio-o:not(.is-now):not(.is-hd), .book-body blockquote, .tv-th-box, .alt-xd-item, .alt-hs-item) {
+[data-theme="toi"] :is(.alt-ngay-date, .alt-gio-o:not(.is-now):not(.is-hd), .book-body blockquote, .alt-xd-item, .alt-hs-item) {
   background-color: rgba(8, 19, 30, .66);
   background-image: linear-gradient(180deg, rgba(4, 11, 18, .35) 0%, rgba(14, 30, 44, .18) 100%);
   border-color: rgba(164, 204, 224, .14);
@@ -410,16 +448,19 @@
     inset 0 1px 0 rgba(236, 132, 120, .20),
     0 22px 46px -16px rgba(0, 0, 0, .82);
 }
-[data-theme="toi"] .bt-ban-foot {
+[data-theme="toi"] :is(.bt-ban-foot, .bt-cb, .alt-cal-legend) {
   margin-top: 8px;
-  padding: 12px 18px;
+  padding: 10px 16px;
   border-top: 0;
   border-radius: 12px;
-  background-color: rgba(13, 30, 45, .72);
+  background-color: rgba(13, 30, 45, .74);
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   border: 1px solid rgba(164, 204, 224, .18);
   box-shadow: 0 12px 28px -12px rgba(0, 0, 0, .55);
+}
+[data-theme="toi"] .bt-cb {
+  border-left: 3px solid var(--gold);
 }
 [data-theme="toi"] .alt-ft {
   background-color: rgba(6, 15, 24, .78);
@@ -428,15 +469,31 @@
   backdrop-filter: blur(14px);
 }
 
+/* Popover giải nghĩa sao giữ nền đục sắc nét và viền vàng kim (không để lọt chữ/bóng phía sau) */
+.tv-sao-pop {
+  background-color: var(--paper);
+  background-image: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border: 1.5px solid var(--gold);
+}
+/* Nhãn tiết khí trên Lịch tháng có đệm ngang gọn mắt */
+.alt-cal-tk {
+  padding-inline: 5px;
+}
+
 /* ---------- Chỉ ánh kim đỉnh khối & phản hồi tương tác Mức 2 ---------- */
-:is(.alt-filter-box, .tv-xem, .alt-lich-card, .alt-xt-card, .vc-dai, .bt-nh, .bt-tv)::before {
+:is(.alt-filter-box, .tv-xem, .alt-lich-card, .alt-doi-card, .alt-xt-card, .alt-hs-box, .alt-pp-card, .vc-dai, .bt-nh, .bt-tv, .bt-phieu) {
+  position: relative;
+}
+:is(.alt-filter-box, .tv-xem, .alt-lich-card, .alt-doi-card, .alt-xt-card, .alt-hs-box, .alt-pp-card, .vc-dai, .bt-nh, .bt-tv, .bt-phieu)::before {
   content: "";
   position: absolute;
   left: 18px;
   right: 18px;
   top: 0;
   height: 1.5px;
-  background: linear-gradient(90deg, transparent, rgba(192, 142, 64, .55) 20%, rgba(234, 208, 150, .92) 50%, rgba(192, 142, 64, .55) 80%, transparent);
+  background: linear-gradient(90deg, transparent, rgba(181, 130, 46, .72) 20%, rgba(226, 184, 100, .96) 50%, rgba(181, 130, 46, .72) 80%, transparent);
   pointer-events: none;
   z-index: 2;
 }
