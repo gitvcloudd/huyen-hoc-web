@@ -1403,12 +1403,44 @@ const clientJs = `
     }
   });
 
-  // Khởi tạo theme + reveal cuộn + hiệu ứng Khai Môn mở cổng lần đầu
+  // Khởi tạo theme + reveal cuộn + hiệu ứng Mức 2 R16 + Khai Môn mở cổng lần đầu
   var savedTheme = "sang";
   try { savedTheme = localStorage.getItem("hh-theme") || "sang"; } catch (e) {}
   datTheme(savedTheme);
   khoiTaoReveal();
   capNhatCongCuNoi();
+
+  // R16: Vệt sáng theo con trỏ & độ sâu cuộn nhẹ cho hậu cảnh sơn thủy
+  var noReduceR16 = window.matchMedia("(prefers-reduced-motion: no-preference)").matches;
+  var SPOT_R16 = ".book-card,.alt-ngay-item,.cg-truoc,.alt-xt-card,.tv-van-card,.tv-xem,.alt-filter-box,.alt-lich-card,.bt-tru";
+  if (noReduceR16 && window.matchMedia("(hover: hover)").matches) {
+    var sRafR16 = 0, lastEvR16 = null;
+    document.addEventListener("pointermove", function (e) {
+      lastEvR16 = e;
+      if (sRafR16) return;
+      sRafR16 = requestAnimationFrame(function () {
+        sRafR16 = 0;
+        var card = lastEvR16 && lastEvR16.target && lastEvR16.target.closest ? lastEvR16.target.closest(SPOT_R16) : null;
+        if (!card) return;
+        var r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", Math.round(lastEvR16.clientX - r.left) + "px");
+        card.style.setProperty("--my", Math.round(lastEvR16.clientY - r.top) + "px");
+      });
+    }, { passive: true });
+  }
+  if (noReduceR16) {
+    var pRafR16 = 0;
+    window.addEventListener("scroll", function () {
+      if (pRafR16) return;
+      pRafR16 = requestAnimationFrame(function () {
+        pRafR16 = 0;
+        var y = window.scrollY || 0;
+        document.documentElement.style.setProperty("--vtc-par", Math.round((y % 900) * -0.1) + "px");
+        document.documentElement.style.setProperty("--vtc-par-bg", Math.max(-36, Math.round(y * -0.025)) + "px");
+      });
+    }, { passive: true });
+  }
+
   if (location.search.indexOf("khaimon=0") === -1) {
     phatKhaiMon(false);
   }
@@ -1422,10 +1454,16 @@ const htmlOut = `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#E4EFF4" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>Vấn Thiên Các · Bản xem thử Lam Ngọc R11</title>
+  <title>Vấn Thiên Các · Bản xem thử Lam Ngọc R16</title>
   <style>${cssInline}\n${extraCss}</style>
 </head>
 <body>
+  <div id="vtc-world" aria-hidden="true">
+    <div class="vtc-w-img"></div>
+    <div class="vtc-w-veil"></div>
+    <div class="vtc-w-glow"></div>
+    <div class="vtc-w-stars"></div>
+  </div>
   ${khaiMonHtml}
 
   <nav class="vtc-demo-bar is-thu-gon" id="vtc-demo-bar" aria-label="Thanh chuyển nhanh bản thử nghiệm">

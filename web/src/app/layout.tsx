@@ -7,6 +7,7 @@ import "@/styles/alt.css";
 import "@/styles/alt-trang-chu.css";
 import "@/styles/alt-tu-vi.css";
 import "@/styles/bat-tu.css";
+import "@/styles/alt-chieu-sau.css";
 import "@/styles/in.css";
 import KhaiMon from "@/components/khung/KhaiMon";
 import HieuUngCuon from "@/components/khung/HieuUngCuon";
@@ -33,6 +34,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT + KHAI_MON_SCRIPT }} />
       </head>
       <body>
+        <div id="vtc-world" aria-hidden="true">
+          <div className="vtc-w-img" />
+          <div className="vtc-w-veil" />
+          <div className="vtc-w-glow" />
+          <div className="vtc-w-stars" />
+        </div>
         <KhaiMon />
         <HieuUngCuon />
         {children}
