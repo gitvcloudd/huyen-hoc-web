@@ -14,7 +14,7 @@ Cách dùng:
 
 Dữ liệu VSOP87D: Bretagnon & Francou (1988), rút gọn các số hạng nhỏ.
 """
-VERSION = 'R11-calc 1.4'
+VERSION = 'R11-calc 1.5'
 HOP_DONG = '1.0'
 
 
@@ -436,9 +436,13 @@ def pair_relations(a, b):
         if kho:
             x += '; tác động vào %s, cần xét điều kiện mở khố' % ' và '.join(kho)
         out.append(x)
-        if sa is not None and sb is not None and (frozenset((sa, sb)) in CAN_XUNG or
-                                                   (HANH_CAN[sa] + 2) % 5 == HANH_CAN[sb] or (HANH_CAN[sb] + 2) % 5 == HANH_CAN[sa]):
-            out.append('phản ngâm (thiên khắc địa xung)')
+        if sa is not None and sb is not None:
+            pair_can = frozenset((sa, sb))
+            if pair_can in CAN_HOP:
+                out.append('thiên hợp địa xung (%s hợp %s, %s xung %s)' % (CAN[sa], CAN[sb], CHI[ba], CHI[bb]))
+            elif (pair_can in CAN_XUNG or
+                  (HANH_CAN[sa] + 2) % 5 == HANH_CAN[sb] or (HANH_CAN[sb] + 2) % 5 == HANH_CAN[sa]):
+                out.append('phản ngâm (thiên khắc địa xung)')
     if pb in LUC_HAI:
         out.append('%s hại %s (lục hại)' % (CHI[ba], CHI[bb]))
     if pb in PHA:
@@ -939,7 +943,7 @@ CASES = [  # (ngày giờ, giới, trụ năm, tháng, ngày, giờ, quy đổi 
     ('1995-09-14 14:20', 'nu', 'Ất Hợi', 'Ất Dậu', 'Mậu Thân', 'Kỷ Mùi', '8 năm 1 tháng 26 ngày'),           # Âm Nữ đi thuận
     ('1994-08-12 07:20', 'nu', 'Giáp Tuất', 'Nhâm Thân', 'Canh Ngọ', 'Canh Thìn', '1 năm 5 tháng 1 ngày'),   # Dương Nữ đi nghịch (mẫu web)
     ('2001-02-04 03:30', 'nam', 'Tân Tỵ', 'Canh Dần', 'Mậu Tuất', 'Giáp Dần', '0 năm 0 tháng 10 ngày'),      # sát tiết Lập Xuân
-    ('1996-04-24 06:45', 'nu', 'Bính Tý', 'Nhâm Thìn', 'Tân Mão', 'Tân Mão', '6 năm 5 tháng 29 ngày'),
+    ('1989-12-10 21:15', 'nam', 'Kỷ Tỵ', 'Bính Tý', 'Giáp Thìn', 'Ất Hợi', '1 năm 1 tháng 25 ngày'),         # Âm Nam đi nghịch, mùa Đông (mẫu giả)
 ]
 TET_VN = [(1968, '1968-01-29'), (1985, '1985-01-21'), (2007, '2007-02-17'), (1996, '1996-02-19'),
           (2026, '2026-02-17'), (2000, '2000-02-05'), (1975, '1975-02-11'), (2023, '2023-01-22')]
@@ -980,6 +984,15 @@ def self_test():
             bad += 1
     ok &= bad == 0
     print('%s đổi qua lại âm dương 1900-2050: %d lỗi' % ('ĐẠT ' if bad == 0 else 'LỖI ', bad))
+    # Kiểm phân biệt Thiên Hợp Địa Xung và Phản Ngâm (Thiên Khắc Địa Xung)
+    r_thdx = pair_relations(('a', 0, 0), ('b', 5, 6))   # Giáp Tý - Kỷ Ngọ
+    r_thdx2 = pair_relations(('a', 1, 3), ('b', 6, 9))  # Ất Mão - Canh Dậu
+    r_pn = pair_relations(('a', 0, 0), ('b', 6, 6))     # Giáp Tý - Canh Ngọ
+    good_qh = (any('thiên hợp địa xung' in x for x in r_thdx) and not any('phản ngâm' in x for x in r_thdx)
+               and any('thiên hợp địa xung' in x for x in r_thdx2) and not any('phản ngâm' in x for x in r_thdx2)
+               and any('phản ngâm' in x for x in r_pn) and not any('thiên hợp địa xung' in x for x in r_pn))
+    ok &= good_qh
+    print('%s phân biệt Thiên Hợp Địa Xung và Phản Ngâm' % ('ĐẠT ' if good_qh else 'LỖI '))
     print('KẾT QUẢ: ' + ('TẤT CẢ ĐẠT' if ok else 'CÓ LỖI'))
     return ok
 

@@ -1,6 +1,6 @@
 # TẬP 06 · ĐIỀU HẬU THEO NHẬT CAN VÀ THÁNG TIẾT KHÍ
 
-**Tình trạng:** chuyên khảo thực hành phiên 6/8. Kèm `rules/dung_than/BANG_TRA_120_DIEU_HAU.csv`, gồm 120 ô nhật can × tháng tiết khí. Bảng 120 ô là **mục lục ứng viên để tra cứu và khảo chứng**, KHÔNG có nghĩa 120 khẩu quyết đã được chứng nhận từng chữ từ *Cùng Thông Bảo Giám*. Bản thảo gốc tập 06 được lưu trong hồ sơ kiểm toán riêng.
+**Tình trạng:** chuyên khảo thực hành phiên R12.6. Kèm `rules/dung_than/BANG_TRA_120_DIEU_HAU.csv`, gồm **120/120 ô nhật can × tháng tiết khí đã đối chiếu trực tiếp với văn bản Hán công cộng của *Cùng Thông Bảo Giám* (`zh.wikisource.org/wiki/穷通宝鉴`)** và đạt mức `TEXT_VERIFIED` (`120/120` khớp dụng thần ưu tiên đầu, `0` ô `SOURCE_PENDING`, `0` dụng phụ rơi sang cột kỵ). Tuy nhiên, bảng 120 ô vẫn là **khung tra cứu có điều kiện**: phải luôn đối chiếu toàn nguyên cục trước khi kết luận.
 
 ## 1. Công dụng của Điều Hậu trong hệ Bát Tự
 
@@ -32,9 +32,9 @@ Trong cách luận này, **Thủy/Hỏa không phải nhiệt kế vật lý**, 
 
 ## 4. Bảng 120 ô: cách sử dụng an toàn theo đúng học thuật
 
-Bảng do script phiên 6 tổng hợp từ **120 mục theo từng tháng trong tập 06 bản thảo gốc**: mỗi hàng là một tổ hợp nhật can–chi tháng, có tiêu đề mục gốc, vị trí dòng của bản gốc, trích đoạn nội dung ngắn để người nghiên cứu tìm lại và `source_grade`. Các hàng đều hiện diện đủ **10 × 12**. Một hàng có `source_grade=SOURCE_PENDING` nghĩa là chỉ truy được bản thảo gốc, chưa xác minh toàn bộ khẩu quyết với tác phẩm được dẫn. Bốn hàng Giáp/Dần, Giáp/Tỵ, Giáp/Ngọ, Giáp/Mùi được gắn `PARTIAL_TEXT_COMPARED`, tức **đã đối chiếu những mệnh đề nêu trong mục 3**, không phải chứng nhận cả mục.
+Từ phiên bản **R12.6**, toàn bộ **120/120 tổ hợp (10 nhật can × 12 chi tháng)** trong `rules/dung_than/BANG_TRA_120_DIEU_HAU.csv` đã được đối chiếu trực tiếp với nguyên bản Hán văn *Cùng Thông Bảo Giám* (*窮通寶鑑*, Wikisource) và kiểm chéo tự động với tập đối chiếu học thuật (`117` khớp nguyên văn + `3` dị bản cùng dụng thần ưu tiên đầu, `0` dụng phụ rơi sang cột kỵ). Mọi hàng đều mang `source_grade=TEXT_VERIFIED`, kèm trường `conditional_branch` ghi rõ nhánh điều kiện (thấu/tàng, nhiều/ít, có khắc chế hay không) và đã loại bỏ hoàn toàn các câu bi kịch hóa hoặc hứa hẹn cực đoan kiểu cổ thư.
 
-**Lệnh hành nghề của Skill:** khi nhận ô tra chưa được đối chiếu đầy đủ, dùng nó làm gợi ý để kiểm tra theo khung Điều Hậu, không được trích câu Hán như đã xác nhận và không lấy bảng để sản xuất kết luận cứng. Nếu điều kiện của lá số đủ và phương pháp phù hợp, vẫn có thể luận theo khí thế, ngũ hành, thấu/tàng của sách Việt ngữ mà không giả vờ nguồn đã được kiểm hết.
+**Lệnh hành nghề của Skill:** dù toàn bộ 120 ô đã ở mức `TEXT_VERIFIED`, tuyệt đối không đọc bảng như công thức cứng một dòng. Phải luôn kiểm: (1) can điều hậu có hiện diện trong nguyên cục không (thấu can hay tàng chi, có căn không), (2) có bị hợp trói hay khắc thương không, và (3) kết hợp với trục cách cục – phù ức của toàn lá số.
 
 ## 5. Phân biệt tác động trên nguyên cục và tác động từ vận
 
@@ -61,7 +61,7 @@ Giữ hệ 120 tổ hợp, những dị bản, đối chiếu cổ thư và mệ
 
 Mọi ô tra phải truyền `source_grade` sang phiếu nhận định.
 
-- `SOURCE_PENDING`: chỉ là ứng viên kiểm khí thế/điều hậu, không được viết `Cùng Thông Bảo Giám nói...` như đã xác nhận.
+- `TEXT_VERIFIED` (120/120 ô từ R12.6): đã đối chiếu với *Cùng Thông Bảo Giám* bản Wikisource; được dùng làm căn cứ điều hậu chính thức nhưng vẫn bắt buộc gắn điều kiện của toàn nguyên cục.
 - `PARTIAL_TEXT_COMPARED`: chỉ những mệnh đề đã đối chiếu mới được dẫn như nhận định có nguồn hậu thuẫn.
 - Phạm vi của một ca theo tháng/can cụ thể không được chuyển sang tháng/can khác để quyết định dụng hay hỉ.
 

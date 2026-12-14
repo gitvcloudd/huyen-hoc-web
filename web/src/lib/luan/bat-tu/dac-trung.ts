@@ -132,7 +132,30 @@ export function trichDacTrung(
   const amLich = phieu.am_lich || { chuoi: "" };
 
   const ln0 = lnDs.find((y) => y.nam === namHienHanh) ?? lnDs[0] ?? null;
+  const tuoiHienTai = ln0 ? Number(ln0.tuoi_duong_lich || 30) : 30;
+  const nhomTuoi: "tre" | "trung_nien" | "cao_tuoi" = tuoiHienTai < 25 ? "tre" : tuoiHienTai < 60 ? "trung_nien" : "cao_tuoi";
   const scriptInfo = phieu.script;
+
+  const daiVanDiem: Record<string, { phu_uc: number; bang: Record<string, number> }> = {};
+  for (const dmRow of phieuMay.dai_van || []) {
+    const ccDv = String(dmRow.can_chi || "");
+    if (!ccDv) continue;
+    const bangClean: Record<string, number> = {};
+    for (const [kB, vB] of Object.entries(dmRow.bang || {})) {
+      if (vB && typeof vB === "object" && vB.diem !== undefined) bangClean[String(kB)] = Number(vB.diem);
+    }
+    daiVanDiem[ccDv] = { phu_uc: Number(dmRow.phu_uc || 0), bang: bangClean };
+  }
+
+  const luuNienMay: Record<string, { cham_sao: string[]; cham_cung: string[] }> = {};
+  for (const lmRow of phieuMay.luu_nien || []) {
+    const namS = String(lmRow.nam || "");
+    if (!namS) continue;
+    luuNienMay[namS] = {
+      cham_sao: (lmRow.cham_sao || []).map(String),
+      cham_cung: (lmRow.cham_cung || []).map(String),
+    };
+  }
 
   return {
     ma: opts?.ma || bamId,
@@ -140,6 +163,8 @@ export function trichDacTrung(
     hop_dong: typeof scriptInfo === "object" && scriptInfo?.hop_dong ? scriptInfo.hop_dong : "1.0",
     gioi_tinh: gioi,
     nam_xem: Number(namHienHanh),
+    tuoi_hien_tai: tuoiHienTai,
+    nhom_tuoi: nhomTuoi,
     nhat_chu: { can: nc.can, hanh: nc.hanh, am_duong: nc.am_duong },
     nguyet_lenh: {
       chi: nl.chi,
@@ -164,13 +189,17 @@ export function trichDacTrung(
       cach: String(cachMay?.cach || ""),
       chu: String(cachMay?.chu || ""),
       cach_lay: String(cachMay?.cach_lay || ""),
+      ma_van: (cachMay?.ma_van || []).map(String),
     },
     thap_than_lo: {
       nam: tuTru[0].thap_than_can,
       thang: tuTru[1].thap_than_can,
       gio: tuTru[3].thap_than_can,
     },
-    thong_can: (phieu.thong_can || []).map((x) => ({ can: x.can, so_goc: (x.goc || []).length })),
+    thong_can: (phieu.thong_can || []).map((x) => ({
+      can: x.can,
+      so_goc: (x.goc || []).filter((g) => !String(g).toLowerCase().includes("không có gốc")).length,
+    })),
     quan_he_nguyen_cuc: (phieu.quan_he_nguyen_cuc || []).map((q) => ({ giua: q.giua, chi_tiet: [...(q.quan_he || [])] })),
     to_hop_ba_chu: [...(phieu.to_hop_ba_chu || [])],
     luc_than: {
@@ -233,6 +262,8 @@ export function trichDacTrung(
         ghi_chu: (m.ghi_chu || []).map(String),
       })),
     })),
+    dai_van_diem: daiVanDiem,
+    luu_nien_may: luuNienMay,
     du_kien_khoa: {
       gio_dia_phuong: String(dv.gio_dia_phuong || ""),
       mui_gio: String(dv.mui_gio || ""),

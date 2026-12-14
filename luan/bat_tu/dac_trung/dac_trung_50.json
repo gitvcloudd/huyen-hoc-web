@@ -8,6 +8,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 67,
+      "nhom_tuoi": "cao_tuoi",
       "nhat_chu": {
         "can": "Ất",
         "hanh": "Mộc",
@@ -149,7 +151,10 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Kỷ",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "TA-11"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Tài",
@@ -1555,6 +1560,109 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Canh Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-11": -1
+          }
+        },
+        "Kỷ Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-11": -2
+          }
+        },
+        "Mậu Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-11": -2
+          }
+        },
+        "Đinh Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-11": 0
+          }
+        },
+        "Bính Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-11": 0
+          }
+        },
+        "Ất Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-11": 0
+          }
+        },
+        "Giáp Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-11": 2
+          }
+        },
+        "Quý Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-11": 2
+          }
+        },
+        "Nhâm Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-11": 0
+          }
+        },
+        "Tân Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-11": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm lục hợp Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình,phá,lục hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá,lục hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm bán hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình,phá Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "22/07/1959 09:25",
         "mui_gio": "UTC+7",
@@ -1576,6 +1684,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 66,
+      "nhom_tuoi": "cao_tuoi",
       "nhat_chu": {
         "can": "Kỷ",
         "hanh": "Thổ",
@@ -1699,7 +1809,10 @@
       "cach_may_ung_vien": {
         "cach": "Lộc Kiếp",
         "chu": "Kỷ",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "LK-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thương Quan",
@@ -1709,7 +1822,7 @@
       "thong_can": [
         {
           "can": "Canh trụ Năm",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Quý trụ Tháng",
@@ -3089,6 +3202,98 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Nhâm Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-3": 0
+          }
+        },
+        "Tân Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-3": 0
+          }
+        },
+        "Canh Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-3": 0
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-3": -1
+          }
+        },
+        "Mậu Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-3": -2
+          }
+        },
+        "Đinh Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-3": -2
+          }
+        },
+        "Bính Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-3": 0
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-3": 1
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-3": -2
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-3": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm lục hợp Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm củng hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "năm hình,phá Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "10/07/1960 23:25",
         "mui_gio": "UTC+8",
@@ -3110,6 +3315,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 56,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Ất",
         "hanh": "Mộc",
@@ -3248,7 +3455,10 @@
       "cach_may_ung_vien": {
         "cach": "Thực Thần",
         "chu": "Đinh",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "TH-4"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Quan",
@@ -3266,7 +3476,7 @@
         },
         {
           "can": "Ất trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Đinh trụ Giờ",
@@ -4678,6 +4888,124 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Đinh Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": 2,
+            "TA-1": 1
+          }
+        },
+        "Mậu Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": 1
+          }
+        },
+        "Kỷ Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-4": -2,
+            "TA-1": 0
+          }
+        },
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": 1
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": 0
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": 1
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": 2,
+            "TA-1": 0
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": 1,
+            "TA-1": 1
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": -1,
+            "TA-1": 1
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-4": 1,
+            "TA-1": -1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm bán hợp Tuất (năm) nơi chứa sao",
+            "năm bán hợp Tuất (tháng) nơi chứa sao",
+            "năm hại Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình,phá Tuất (năm) nơi chứa sao",
+            "năm hình,phá Tuất (tháng) nơi chứa sao",
+            "năm xung,hình Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hại Tuất (năm) nơi chứa sao",
+            "năm hại Tuất (tháng) nơi chứa sao",
+            "năm bán hợp Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm tự hình cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung",
+            "can năm hợp nhật chủ"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "01/11/1970 02:55",
         "mui_gio": "UTC+8",
@@ -4699,6 +5027,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 59,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Nhâm",
         "hanh": "Thủy",
@@ -4835,7 +5165,11 @@
       "cach_may_ung_vien": {
         "cach": "Ấn",
         "chu": "Tân",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "AN-3",
+          "AN-4"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Tài",
@@ -6258,6 +6592,129 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Canh Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-3": -1,
+            "AN-4": 2,
+            "CQ-1": 2
+          }
+        },
+        "Kỷ Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 2,
+            "CQ-1": 1
+          }
+        },
+        "Mậu Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 2,
+            "CQ-1": -2
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 0,
+            "CQ-1": 1
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 0,
+            "CQ-1": 1
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 1,
+            "CQ-1": -1
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "AN-3": 1,
+            "AN-4": -1,
+            "CQ-1": -1
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 1,
+            "AN-4": 0,
+            "CQ-1": 1
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 2,
+            "CQ-1": 0
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": -1,
+            "AN-4": 1,
+            "CQ-1": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm hại Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm lục hợp Ngọ (năm) nơi chứa sao",
+            "năm xung,hình Sửu (tháng) nơi chứa sao",
+            "năm lục hợp Ngọ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm bán hợp Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm bán hợp Ngọ (năm) nơi chứa sao",
+            "năm hình Sửu (tháng) nơi chứa sao",
+            "năm bán hợp Ngọ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "08/01/1967 12:10",
         "mui_gio": "UTC+8",
@@ -6279,6 +6736,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 18,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Mậu",
         "hanh": "Thổ",
@@ -6407,7 +6866,12 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Nhâm",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "TA-1",
+          "TA-2",
+          "TA-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Tỷ Kiên",
@@ -7862,6 +8326,128 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Giáp Tý": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": -1,
+            "TA-2": 1,
+            "TA-3": 0
+          }
+        },
+        "Ất Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-2": 0,
+            "TA-3": 1
+          }
+        },
+        "Bính Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 2,
+            "TA-3": 1
+          }
+        },
+        "Đinh Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-2": 1,
+            "TA-3": 1
+          }
+        },
+        "Mậu Thìn": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": 2,
+            "TA-2": 0,
+            "TA-3": 2
+          }
+        },
+        "Kỷ Tỵ": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": 2,
+            "TA-2": 1,
+            "TA-3": 2
+          }
+        },
+        "Canh Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-2": 1,
+            "TA-3": 1
+          }
+        },
+        "Tân Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 0,
+            "TA-3": 1
+          }
+        },
+        "Nhâm Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 0,
+            "TA-3": 0
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": -1,
+            "TA-2": 0,
+            "TA-3": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm xung Tý (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm tự hình cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "can năm hợp sao Nhâm (giờ)",
+            "năm hại Tý (năm) nơi chứa sao",
+            "năm củng hợp Hợi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm hợp sao Quý (tháng)",
+            "năm bán hợp Tý (năm) nơi chứa sao",
+            "năm hại Hợi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "năm phá Tý (năm) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "14/11/2008 19:10",
         "mui_gio": "UTC+7",
@@ -7883,6 +8469,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 29,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Ất",
         "hanh": "Mộc",
@@ -8030,7 +8618,10 @@
       "cach_may_ung_vien": {
         "cach": "Thực Thần",
         "chu": "Đinh",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "TH-4"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thực Thần",
@@ -9486,6 +10077,124 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Tân Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": 1,
+            "TA-1": 0
+          }
+        },
+        "Nhâm Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-4": 2,
+            "TA-1": 2
+          }
+        },
+        "Quý Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": 1
+          }
+        },
+        "Giáp Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": 2
+          }
+        },
+        "Ất Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": 2
+          }
+        },
+        "Bính Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": -1
+          }
+        },
+        "Đinh Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-4": 2,
+            "TA-1": -1
+          }
+        },
+        "Mậu Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": 0
+          }
+        },
+        "Kỷ Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-4": -2,
+            "TA-1": 0
+          }
+        },
+        "Canh Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-4": 0,
+            "TA-1": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm hại Sửu (năm) nơi chứa sao",
+            "năm bán hợp Tuất (tháng) nơi chứa sao",
+            "năm hại Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm xung,hình Sửu (năm) nơi chứa sao",
+            "năm hình,phá Tuất (tháng) nơi chứa sao",
+            "năm xung,hình Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm bán hợp Sửu (năm) nơi chứa sao",
+            "năm hại Tuất (tháng) nơi chứa sao",
+            "năm bán hợp Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình Sửu (năm) nơi chứa sao",
+            "năm hình Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá cung",
+            "can năm hợp nhật chủ"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "20/10/1997 01:25",
         "mui_gio": "UTC+7",
@@ -9507,6 +10216,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 30,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Canh",
         "hanh": "Kim",
@@ -9636,7 +10347,12 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Ất",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "TA-1",
+          "TA-2",
+          "TA-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thất Sát",
@@ -9654,11 +10370,11 @@
         },
         {
           "can": "Canh trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Canh trụ Giờ",
-          "so_goc": 1
+          "so_goc": 0
         }
       ],
       "quan_he_nguyen_cuc": [
@@ -11076,6 +11792,136 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Bính Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 1,
+            "TA-3": 1,
+            "AN-1": 0
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-2": 0,
+            "TA-3": 1,
+            "AN-1": 0
+          }
+        },
+        "Mậu Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": 2,
+            "TA-2": 2,
+            "TA-3": 2,
+            "AN-1": 0
+          }
+        },
+        "Kỷ Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-2": 1,
+            "TA-3": 1,
+            "AN-1": 1
+          }
+        },
+        "Canh Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 0,
+            "TA-3": 1,
+            "AN-1": 1
+          }
+        },
+        "Tân Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": 2,
+            "TA-2": 1,
+            "TA-3": 2,
+            "AN-1": 0
+          }
+        },
+        "Nhâm Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 0,
+            "TA-3": 0,
+            "AN-1": 2
+          }
+        },
+        "Quý Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": -1,
+            "TA-2": 0,
+            "TA-3": 0,
+            "AN-1": 2
+          }
+        },
+        "Giáp Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-2": 1,
+            "TA-3": 1,
+            "AN-1": 1
+          }
+        },
+        "Ất Tỵ": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": -1,
+            "TA-2": 1,
+            "TA-3": 0,
+            "AN-1": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm lục hợp Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm tự hình cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "năm củng hợp Thìn (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "năm lục hợp Thìn (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm hợp sao Ất (tháng)",
+            "năm hình,phá Mùi (tháng) nơi chứa sao",
+            "năm xung Thìn (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "01/08/1996 07:55",
         "mui_gio": "UTC+7",
@@ -11097,6 +11943,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 23,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Bính",
         "hanh": "Hỏa",
@@ -11217,7 +12065,10 @@
       "cach_may_ung_vien": {
         "cach": "Lộc Kiếp",
         "chu": "Đinh",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "LK-1"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Quan",
@@ -12630,6 +13481,107 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Kỷ Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Canh Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": 2
+          }
+        },
+        "Tân Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": 2
+          }
+        },
+        "Nhâm Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": -1
+          }
+        },
+        "Quý Hợi": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": -1
+          }
+        },
+        "Giáp Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Ất Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Bính Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Đinh Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Mậu Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm xung Tý (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm hại Tý (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm hợp sao Quý (năm)",
+            "năm bán hợp Tý (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "năm phá Tý (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm phá cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "02/07/2003 00:55",
         "mui_gio": "UTC+7",
@@ -12651,6 +13603,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 36,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Bính",
         "hanh": "Hỏa",
@@ -12797,7 +13751,12 @@
       "cach_may_ung_vien": {
         "cach": "Thương Quan",
         "chu": "Kỷ",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "TG-1",
+          "TG-2",
+          "TG-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thương Quan",
@@ -14217,6 +15176,124 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Bính Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 0,
+            "TG-3": 1
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 0,
+            "TG-3": 2
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 1,
+            "TG-3": 1
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "TG-1": 0,
+            "TG-2": 1,
+            "TG-3": 0
+          }
+        },
+        "Nhâm Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "TG-1": 0,
+            "TG-2": 1,
+            "TG-3": 0
+          }
+        },
+        "Tân Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "TG-1": 0,
+            "TG-2": 2,
+            "TG-3": -1
+          }
+        },
+        "Canh Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 1,
+            "TG-3": -1
+          }
+        },
+        "Kỷ Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 1,
+            "TG-3": 0
+          }
+        },
+        "Mậu Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TG-1": 0,
+            "TG-2": 2,
+            "TG-3": 0
+          }
+        },
+        "Đinh Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "TG-1": 2,
+            "TG-2": 0,
+            "TG-3": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm hại Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "năm xung,hình Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình,phá,lục hợp Tỵ (năm) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm bán hợp Tỵ (năm) nơi chứa sao",
+            "năm bán hợp Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "31/01/1990 15:40",
         "mui_gio": "UTC+7",
@@ -14238,6 +15315,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 32,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Bính",
         "hanh": "Hỏa",
@@ -14357,7 +15436,11 @@
       "cach_may_ung_vien": {
         "cach": "Chính Quan",
         "chu": "Quý",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "CQ-1",
+          "CQ-2"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Quan",
@@ -15790,6 +16873,126 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Bính Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "CQ-1": 2,
+            "CQ-2": 0,
+            "TG-1": 2
+          }
+        },
+        "Đinh Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "CQ-1": 2,
+            "CQ-2": 0,
+            "TG-1": 2
+          }
+        },
+        "Mậu Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "CQ-1": -2,
+            "CQ-2": -2,
+            "TG-1": 0
+          }
+        },
+        "Kỷ Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "CQ-1": 0,
+            "CQ-2": -1,
+            "TG-1": 1
+          }
+        },
+        "Canh Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "CQ-1": 1,
+            "CQ-2": 1,
+            "TG-1": 1
+          }
+        },
+        "Tân Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "CQ-1": -1,
+            "CQ-2": 0,
+            "TG-1": 0
+          }
+        },
+        "Nhâm Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "CQ-1": -1,
+            "CQ-2": 0,
+            "TG-1": 0
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "CQ-1": 0,
+            "CQ-2": 1,
+            "TG-1": 0
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "CQ-1": 0,
+            "CQ-2": -1,
+            "TG-1": 1
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "CQ-1": 0,
+            "CQ-2": -1,
+            "TG-1": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm hại Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm tự hình cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm xung,hình Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm hợp sao Quý (năm)"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "năm bán hợp Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "năm hình Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "20/01/1994 06:10",
         "mui_gio": "UTC+7",
@@ -15811,6 +17014,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 22,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Bính",
         "hanh": "Hỏa",
@@ -15953,7 +17158,11 @@
       "cach_may_ung_vien": {
         "cach": "Lộc Kiếp",
         "chu": "Đinh",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "LK-2",
+          "LK-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Ấn",
@@ -17346,6 +18555,112 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Tân Mùi": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 2
+          }
+        },
+        "Nhâm Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 1
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-2": -1,
+            "LK-3": 0
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 1,
+            "LK-3": 0
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 1,
+            "LK-3": -1
+          }
+        },
+        "Bính Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": -1,
+            "LK-3": -2
+          }
+        },
+        "Đinh Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        },
+        "Mậu Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 1,
+            "LK-3": 0
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 1,
+            "LK-3": 0
+          }
+        },
+        "Canh Thìn": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm xung,hình cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "năm củng hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "16/06/2004 13:25",
         "mui_gio": "UTC+7",
@@ -17367,6 +18682,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 30,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Nhâm",
         "hanh": "Thủy",
@@ -17485,7 +18802,11 @@
       "cach_may_ung_vien": {
         "cach": "Ấn",
         "chu": "Tân",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "AN-3",
+          "AN-4"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Tài",
@@ -17495,11 +18816,11 @@
       "thong_can": [
         {
           "can": "Bính trụ Năm",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Đinh trụ Tháng",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Nhâm trụ Ngày",
@@ -18884,6 +20205,107 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Bính Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 0
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 1
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-3": 1,
+            "AN-4": -1
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 1,
+            "AN-4": 0
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 2
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": -1,
+            "AN-4": 1
+          }
+        },
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": -1,
+            "AN-4": 1
+          }
+        },
+        "Kỷ Sửu": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 2
+          }
+        },
+        "Mậu Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 2
+          }
+        },
+        "Đinh Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 1,
+            "AN-4": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "02/10/1996 00:25",
         "mui_gio": "UTC+7",
@@ -18905,6 +20327,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 20,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Tân",
         "hanh": "Kim",
@@ -19039,7 +20463,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Đinh",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Quan",
@@ -20488,6 +21915,114 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Bính Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": -1,
+            "AN-1": 0
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "AN-1": 0
+          }
+        },
+        "Mậu Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": -2,
+            "AN-1": 0
+          }
+        },
+        "Kỷ Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "AN-1": 1
+          }
+        },
+        "Canh Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "AN-1": 1
+          }
+        },
+        "Tân Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": -2,
+            "AN-1": 0
+          }
+        },
+        "Nhâm Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 2,
+            "AN-1": 2
+          }
+        },
+        "Quý Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 2,
+            "AN-1": 2
+          }
+        },
+        "Giáp Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "AN-1": 1
+          }
+        },
+        "Ất Tỵ": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 1,
+            "AN-1": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm lục hợp Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm xung,hình cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm hợp sao Ất (tháng)",
+            "năm hình,phá Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "11/07/2006 18:10",
         "mui_gio": "UTC+7",
@@ -20509,6 +22044,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 21,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Kỷ",
         "hanh": "Thổ",
@@ -20636,7 +22173,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Ất",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thất Sát",
@@ -22032,6 +23572,114 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Giáp Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 1,
+            "LK-1": 0
+          }
+        },
+        "Ất Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 2,
+            "LK-1": -1
+          }
+        },
+        "Bính Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": -2,
+            "LK-1": 0
+          }
+        },
+        "Đinh Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "LK-1": 1
+          }
+        },
+        "Mậu Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "LK-1": 1
+          }
+        },
+        "Kỷ Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": -2,
+            "LK-1": 0
+          }
+        },
+        "Canh Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 1,
+            "LK-1": 0
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 2,
+            "LK-1": -1
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "LK-1": 1
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "LK-1": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm lục hợp Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "năm củng hợp Thìn (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "năm lục hợp Thìn (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm tự hình cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm hợp sao Ất (năm)",
+            "năm hình,phá Mùi (tháng) nơi chứa sao",
+            "năm xung Thìn (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "24/07/2005 08:40",
         "mui_gio": "UTC+7",
@@ -22053,6 +23701,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 51,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Tân",
         "hanh": "Kim",
@@ -22177,7 +23827,11 @@
       "cach_may_ung_vien": {
         "cach": "Thương Quan",
         "chu": "Nhâm",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TG-3",
+          "TG-6"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Tài",
@@ -23600,6 +25254,120 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Bính Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-3": 2,
+            "TG-6": 1
+          }
+        },
+        "Ất Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-3": -1,
+            "TG-6": 1
+          }
+        },
+        "Giáp Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-3": -1,
+            "TG-6": 1
+          }
+        },
+        "Quý Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-3": 1,
+            "TG-6": 0
+          }
+        },
+        "Nhâm Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "TG-3": 1,
+            "TG-6": -1
+          }
+        },
+        "Tân Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-3": 1,
+            "TG-6": 0
+          }
+        },
+        "Canh Thìn": {
+          "phu_uc": 2,
+          "bang": {
+            "TG-3": 1,
+            "TG-6": 1
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-3": 0,
+            "TG-6": 2
+          }
+        },
+        "Mậu Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-3": 0,
+            "TG-6": 2
+          }
+        },
+        "Đinh Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-3": 2,
+            "TG-6": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm phá Mão (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm bán hợp Mão (năm) nơi chứa sao",
+            "năm củng hợp Hợi (tháng) nơi chứa sao",
+            "năm củng hợp Hợi (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "năm hại Hợi (tháng) nơi chứa sao",
+            "năm hại Hợi (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá,lục hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "năm xung Mão (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm hợp sao Ất (năm)",
+            "năm lục hợp Mão (năm) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "01/12/1975 21:10",
         "mui_gio": "UTC+7",
@@ -23621,6 +25389,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 51,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Tân",
         "hanh": "Kim",
@@ -23728,7 +25498,12 @@
       "cach_may_ung_vien": {
         "cach": "Thực Thần",
         "chu": "Quý",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TH-1",
+          "TH-2",
+          "TH-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Tài",
@@ -23742,7 +25517,7 @@
         },
         {
           "can": "Mậu trụ Tháng",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Tân trụ Ngày",
@@ -23750,7 +25525,7 @@
         },
         {
           "can": "Đinh trụ Giờ",
-          "so_goc": 1
+          "so_goc": 0
         }
       ],
       "quan_he_nguyen_cuc": [
@@ -25133,6 +26908,124 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Kỷ Sửu": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": 0,
+            "TH-3": 2
+          }
+        },
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1,
+            "TH-3": -1
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1,
+            "TH-3": -1
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 2
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": -1,
+            "TH-3": 2
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": -1,
+            "TH-3": 0
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 0
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": 0,
+            "TH-3": 1
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": 0,
+            "TH-3": 1
+          }
+        },
+        "Mậu Tuất": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": 0,
+            "TH-3": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm phá cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "11/12/1975 18:25",
         "mui_gio": "UTC+7",
@@ -25154,6 +27047,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 55,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Quý",
         "hanh": "Thủy",
@@ -25291,7 +27186,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Kỷ",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Ấn",
@@ -26735,6 +28633,112 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": -1
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Mậu Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Kỷ Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao",
+            "năm bán hợp Tuất (năm) nơi chứa sao",
+            "năm lục hợp Mùi (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm phá cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình,phá Tuất (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "năm hại Tuất (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "năm hình,phá Mùi (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "18/01/1971 14:40",
         "mui_gio": "UTC+8",
@@ -26756,6 +28760,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 37,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Quý",
         "hanh": "Thủy",
@@ -26870,7 +28876,12 @@
       "cach_may_ung_vien": {
         "cach": "Thực Thần",
         "chu": "Ất",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "TH-1",
+          "TH-2",
+          "TH-4"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thất Sát",
@@ -26888,7 +28899,7 @@
         },
         {
           "can": "Quý trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Ất trụ Giờ",
@@ -28274,6 +30285,126 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Mậu Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": -2,
+            "TH-2": -2,
+            "TH-4": 0
+          }
+        },
+        "Kỷ Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": -1,
+            "TH-4": -1
+          }
+        },
+        "Canh Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-4": 0
+          }
+        },
+        "Tân Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": -1,
+            "TH-4": 1
+          }
+        },
+        "Nhâm Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": 1,
+            "TH-4": 1
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": 1,
+            "TH-4": 1
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": -1,
+            "TH-4": 1
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1,
+            "TH-4": 1
+          }
+        },
+        "Bính Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1,
+            "TH-4": -1
+          }
+        },
+        "Đinh Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": -1,
+            "TH-4": -1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình,phá,lục hợp Tỵ (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm bán hợp Tỵ (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm tự hình cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "14/03/1989 06:55",
         "mui_gio": "UTC+7",
@@ -28295,6 +30426,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 54,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Tân",
         "hanh": "Kim",
@@ -28427,7 +30560,12 @@
       "cach_may_ung_vien": {
         "cach": "Ấn",
         "chu": "Mậu",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "AN-3",
+          "AN-4",
+          "AN-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thương Quan",
@@ -28445,7 +30583,7 @@
         },
         {
           "can": "Tân trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Kỷ trụ Giờ",
@@ -29842,6 +31980,125 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Ất Tỵ": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-3": 1,
+            "AN-4": 0,
+            "AN-5": 1
+          }
+        },
+        "Bính Ngọ": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 2,
+            "AN-5": 0
+          }
+        },
+        "Đinh Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": -1,
+            "AN-4": 2,
+            "AN-5": -1
+          }
+        },
+        "Mậu Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "AN-3": -1,
+            "AN-4": 2,
+            "AN-5": -1
+          }
+        },
+        "Kỷ Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "AN-3": -1,
+            "AN-4": 2,
+            "AN-5": -1
+          }
+        },
+        "Canh Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "AN-3": -1,
+            "AN-4": 2,
+            "AN-5": -1
+          }
+        },
+        "Tân Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 1,
+            "AN-5": 1
+          }
+        },
+        "Nhâm Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-3": 0,
+            "AN-4": 0,
+            "AN-5": 2
+          }
+        },
+        "Quý Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-3": -1,
+            "AN-4": 1,
+            "AN-5": 0
+          }
+        },
+        "Giáp Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-3": 2,
+            "AN-4": -2,
+            "AN-5": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm lục hợp cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm củng hợp Hợi (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "năm củng hợp Thìn (tháng) nơi chứa sao",
+            "năm hại Hợi (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm hợp sao Giáp (tháng)",
+            "năm lục hợp Thìn (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "năm xung Thìn (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "10/04/1972 21:10",
         "mui_gio": "UTC+8",
@@ -29863,6 +32120,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 42,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Đinh",
         "hanh": "Hỏa",
@@ -29980,7 +32239,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Quý",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Ấn",
@@ -29994,11 +32256,11 @@
         },
         {
           "can": "Bính trụ Tháng",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Đinh trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Quý trụ Giờ",
@@ -31401,6 +33663,106 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Ất Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": -1
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Nhâm Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 1
+          }
+        },
+        "Tân Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Canh Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Kỷ Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Mậu Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Đinh Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": -2
+          }
+        },
+        "Bính Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": -2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm xung,hình cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hình cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "09/12/1984 06:10",
         "mui_gio": "UTC+7",
@@ -31422,6 +33784,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 57,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Đinh",
         "hanh": "Hỏa",
@@ -31541,7 +33905,12 @@
       "cach_may_ung_vien": {
         "cach": "Thực Thần",
         "chu": "Kỷ",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "TH-1",
+          "TH-2",
+          "TH-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thực Thần",
@@ -32962,6 +35331,135 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Kỷ Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1,
+            "TH-3": 1,
+            "LK-1": 0
+          }
+        },
+        "Mậu Thìn": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 2,
+            "TH-2": 0,
+            "TH-3": 2,
+            "LK-1": 0
+          }
+        },
+        "Đinh Mão": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": 1,
+            "TH-3": 1,
+            "LK-1": 0
+          }
+        },
+        "Bính Dần": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": 1,
+            "TH-3": 1,
+            "LK-1": 0
+          }
+        },
+        "Ất Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 2,
+            "LK-1": 0
+          }
+        },
+        "Giáp Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": -1,
+            "TH-3": 2,
+            "LK-1": -1
+          }
+        },
+        "Quý Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": -2,
+            "TH-2": -2,
+            "TH-3": 2,
+            "LK-1": -1
+          }
+        },
+        "Nhâm Tuất": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": -1,
+            "TH-3": 2,
+            "LK-1": 0
+          }
+        },
+        "Tân Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 2,
+            "TH-2": 0,
+            "TH-3": -2,
+            "LK-1": 2
+          }
+        },
+        "Canh Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 2,
+            "TH-2": 0,
+            "TH-3": -2,
+            "LK-1": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm phá cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hại Dậu (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "21/06/1969 07:25",
         "mui_gio": "UTC+8",
@@ -32983,6 +35481,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 36,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Mậu",
         "hanh": "Thổ",
@@ -33118,7 +35618,12 @@
       "cach_may_ung_vien": {
         "cach": "Lộc Kiếp",
         "chu": "Kỷ",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "LK-1",
+          "LK-2",
+          "LK-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Kiếp Tài",
@@ -34520,6 +37025,126 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Mậu Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": -1,
+            "LK-2": 0,
+            "LK-3": -1
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": -1,
+            "LK-3": -2
+          }
+        },
+        "Canh Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        },
+        "Tân Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": 1,
+            "LK-3": 0
+          }
+        },
+        "Nhâm Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 1,
+            "LK-2": 1,
+            "LK-3": 0
+          }
+        },
+        "Quý Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 1,
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        },
+        "Giáp Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": -1,
+            "LK-2": 0,
+            "LK-3": 1
+          }
+        },
+        "Ất Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": -1,
+            "LK-3": 0
+          }
+        },
+        "Bính Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": 1,
+            "LK-3": -2
+          }
+        },
+        "Đinh Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 1,
+            "LK-2": 1,
+            "LK-3": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm hại Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm xung,hình Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "năm bán hợp Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm phá cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "năm hình Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "23/01/1990 14:40",
         "mui_gio": "UTC+7",
@@ -34541,6 +37166,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 33,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Giáp",
         "hanh": "Mộc",
@@ -34678,7 +37305,12 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Mậu",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TA-5",
+          "TA-6",
+          "TA-11"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Ấn",
@@ -34688,15 +37320,15 @@
       "thong_can": [
         {
           "can": "Quý trụ Năm",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Nhâm trụ Tháng",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Giáp trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Kỷ trụ Giờ",
@@ -36113,6 +38745,131 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Tân Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 2,
+            "TA-6": 0,
+            "TA-11": 0
+          }
+        },
+        "Canh Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": 0
+          }
+        },
+        "Kỷ Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -2
+          }
+        },
+        "Mậu Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -2
+          }
+        },
+        "Đinh Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -2
+          }
+        },
+        "Bính Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -2
+          }
+        },
+        "Ất Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": 2
+          }
+        },
+        "Giáp Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": 2
+          }
+        },
+        "Quý Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 1,
+            "TA-11": 0
+          }
+        },
+        "Nhâm Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 2,
+            "TA-11": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm bán hợp Tuất (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình,phá Tuất (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình,phá,lục hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hại Tuất (tháng) nơi chứa sao",
+            "năm bán hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "20/10/1993 10:25",
         "mui_gio": "UTC+7",
@@ -36134,6 +38891,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 50,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Quý",
         "hanh": "Thủy",
@@ -36266,7 +39025,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Kỷ",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thực Thần",
@@ -37661,6 +40423,108 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": -1
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Mậu Tuất": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Kỷ Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm hại Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm xung,hình Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm củng hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "năm hại cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm bán hợp Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "12/01/1976 15:55",
         "mui_gio": "UTC+7",
@@ -37682,6 +40546,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 36,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Tân",
         "hanh": "Kim",
@@ -37800,7 +40666,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Đinh",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Kiếp Tài",
@@ -37814,7 +40683,7 @@
         },
         {
           "can": "Nhâm trụ Tháng",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Tân trụ Ngày",
@@ -39204,6 +42073,104 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Quý Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Giáp Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Ất Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Bính Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": -1
+          }
+        },
+        "Đinh Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Mậu Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Kỷ Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": -2
+          }
+        },
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm phá Mão (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm bán hợp Mão (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "năm xung Mão (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm tự hình cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "năm lục hợp Mão (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "25/06/1990 05:25",
         "mui_gio": "UTC+7",
@@ -39225,6 +42192,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 27,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Quý",
         "hanh": "Thủy",
@@ -39341,7 +42310,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Kỷ",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thất Sát",
@@ -39355,7 +42327,7 @@
         },
         {
           "can": "Canh trụ Tháng",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Quý trụ Ngày",
@@ -40731,6 +43703,120 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Tân Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "TA-1": 0
+          }
+        },
+        "Nhâm Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": -2,
+            "TA-1": 2
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": -2,
+            "TA-1": 2
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 1,
+            "TA-1": -1
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "TA-1": 1
+          }
+        },
+        "Bính Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0,
+            "TA-1": 1
+          }
+        },
+        "Đinh Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2,
+            "TA-1": -1
+          }
+        },
+        "Mậu Dần": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 1,
+            "TA-1": -1
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2,
+            "TA-1": -1
+          }
+        },
+        "Canh Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": -1,
+            "TA-1": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm phá cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm lục hợp Ngọ (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm bán hợp Ngọ (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "20/06/1999 21:55",
         "mui_gio": "UTC+7",
@@ -40752,6 +43838,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 49,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Mậu",
         "hanh": "Thổ",
@@ -40869,7 +43957,12 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Nhâm",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TA-1",
+          "TA-3",
+          "TA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Ấn",
@@ -42276,6 +45369,122 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Canh Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-3": 1,
+            "TA-5": 0
+          }
+        },
+        "Kỷ Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-3": 1,
+            "TA-5": 0
+          }
+        },
+        "Mậu Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-3": 1,
+            "TA-5": 0
+          }
+        },
+        "Đinh Mùi": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": 2,
+            "TA-3": 2,
+            "TA-5": 0
+          }
+        },
+        "Bính Ngọ": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": 2,
+            "TA-3": 2,
+            "TA-5": 0
+          }
+        },
+        "Ất Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-3": 1,
+            "TA-5": 1
+          }
+        },
+        "Giáp Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-3": 1,
+            "TA-5": 0
+          }
+        },
+        "Quý Mão": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": 0,
+            "TA-3": 0,
+            "TA-5": 1
+          }
+        },
+        "Nhâm Dần": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": -1,
+            "TA-3": 0,
+            "TA-5": 0
+          }
+        },
+        "Tân Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-3": 1,
+            "TA-5": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm củng hợp Hợi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "năm hại Hợi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm phá cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "27/11/1977 05:25",
         "mui_gio": "UTC+7",
@@ -42297,6 +45506,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 51,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Giáp",
         "hanh": "Mộc",
@@ -42419,7 +45630,11 @@
       "cach_may_ung_vien": {
         "cach": "Ấn",
         "chu": "Nhâm",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "AN-1",
+          "AN-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Kiếp Tài",
@@ -43848,6 +47063,113 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Mậu Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 1,
+            "AN-5": 0
+          }
+        },
+        "Kỷ Sửu": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-1": 2,
+            "AN-5": 2
+          }
+        },
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 0,
+            "AN-5": 0
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 0,
+            "AN-5": 0
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 1,
+            "AN-5": 0
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 1,
+            "AN-5": 0
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 1,
+            "AN-5": 1
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 1,
+            "AN-5": 1
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-1": 1,
+            "AN-5": 1
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-1": 1,
+            "AN-5": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm hình,phá cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hại cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "24/11/1975 12:25",
         "mui_gio": "UTC+7",
@@ -43869,6 +47191,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 41,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Giáp",
         "hanh": "Mộc",
@@ -44011,7 +47335,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Canh",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Kiếp Tài",
@@ -45414,6 +48741,108 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Quý Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Nhâm Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Tân Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 1
+          }
+        },
+        "Canh Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Mậu Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Đinh Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Bính Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": -2
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm hại Sửu (năm) nơi chứa sao",
+            "năm bán hợp Dần (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm xung,hình Sửu (năm) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm xung,hình Dần (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm bán hợp Sửu (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình Sửu (năm) nơi chứa sao",
+            "năm củng hợp Dần (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "13/08/1985 03:25",
         "mui_gio": "UTC+7",
@@ -45435,6 +48864,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 19,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Tân",
         "hanh": "Kim",
@@ -45557,7 +48988,11 @@
       "cach_may_ung_vien": {
         "cach": "Thực Thần",
         "chu": "Quý",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TH-3",
+          "TH-4"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thất Sát",
@@ -45567,7 +49002,7 @@
       "thong_can": [
         {
           "can": "Đinh trụ Năm",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Nhâm trụ Tháng",
@@ -46988,6 +50423,113 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Quý Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-3": 2,
+            "TH-4": 2
+          }
+        },
+        "Giáp Dần": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-3": -2,
+            "TH-4": -2
+          }
+        },
+        "Ất Mão": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-3": -2,
+            "TH-4": -2
+          }
+        },
+        "Bính Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-3": 2,
+            "TH-4": 1
+          }
+        },
+        "Đinh Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-3": 2,
+            "TH-4": 0
+          }
+        },
+        "Mậu Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-3": 2,
+            "TH-4": 1
+          }
+        },
+        "Kỷ Mùi": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-3": 2,
+            "TH-4": 2
+          }
+        },
+        "Canh Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-3": 0,
+            "TH-4": 0
+          }
+        },
+        "Tân Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-3": 0,
+            "TH-4": 0
+          }
+        },
+        "Nhâm Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-3": 2,
+            "TH-4": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm phá cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm củng hợp Hợi (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "năm hại Hợi (năm) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "23/12/2007 01:40",
         "mui_gio": "UTC+7",
@@ -47009,6 +50551,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 27,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Quý",
         "hanh": "Thủy",
@@ -47143,7 +50687,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Kỷ",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thất Sát",
@@ -47161,7 +50708,7 @@
         },
         {
           "can": "Quý trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Đinh trụ Giờ",
@@ -48539,6 +52086,108 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Canh Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Kỷ Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Mậu Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Đinh Mão": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Bính Dần": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Ất Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Giáp Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Quý Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": -2
+          }
+        },
+        "Nhâm Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": -1
+          }
+        },
+        "Tân Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": -2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao",
+            "năm lục hợp Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "năm hình,phá,lục hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "năm bán hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "năm hình,phá Mùi (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "30/07/1999 09:55",
         "mui_gio": "UTC+7",
@@ -48560,6 +52209,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 31,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Ất",
         "hanh": "Mộc",
@@ -48694,7 +52345,11 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Mậu",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TA-1",
+          "TA-4"
+        ]
       },
       "thap_than_lo": {
         "nam": "Tỷ Kiên",
@@ -50088,6 +53743,117 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Đinh Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-4": 0
+          }
+        },
+        "Mậu Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-4": 0
+          }
+        },
+        "Kỷ Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": 0,
+            "TA-4": 2
+          }
+        },
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-4": -1
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-4": 0
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-4": 0
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-4": 0
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-4": 1
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-4": 1
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": -1,
+            "TA-4": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm bán hợp Tuất (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "năm hình,phá Tuất (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm củng hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hại Tuất (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "11/10/1995 08:40",
         "mui_gio": "UTC+7",
@@ -50109,6 +53875,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 32,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Giáp",
         "hanh": "Mộc",
@@ -50256,7 +54024,11 @@
       "cach_may_ung_vien": {
         "cach": "Thực Thần",
         "chu": "Bính",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TH-1",
+          "TH-2"
+        ]
       },
       "thap_than_lo": {
         "nam": "Tỷ Kiên",
@@ -51688,6 +55460,124 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Canh Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": -1
+          }
+        },
+        "Tân Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": -1
+          }
+        },
+        "Nhâm Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": -1
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": -1
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": 1
+          }
+        },
+        "Bính Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0
+          }
+        },
+        "Đinh Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 2,
+            "TH-2": 0
+          }
+        },
+        "Mậu Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm bán hợp Tuất (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình,phá Tuất (năm) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình,phá,lục hợp Tỵ (tháng) nơi chứa sao",
+            "năm hình,phá,lục hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm xung,hình cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hại Tuất (năm) nơi chứa sao",
+            "năm bán hợp Tỵ (tháng) nơi chứa sao",
+            "năm bán hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm củng hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "28/05/1994 09:40",
         "mui_gio": "UTC+7",
@@ -51709,6 +55599,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 40,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Giáp",
         "hanh": "Mộc",
@@ -51846,7 +55738,12 @@
       "cach_may_ung_vien": {
         "cach": "Thực Thần",
         "chu": "Bính",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "TH-1",
+          "TH-2",
+          "TH-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thực Thần",
@@ -53250,6 +57147,135 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 0
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": 0,
+            "TH-3": 1
+          }
+        },
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": 0,
+            "TH-3": 1
+          }
+        },
+        "Kỷ Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 2,
+            "TH-2": 0,
+            "TH-3": -2
+          }
+        },
+        "Mậu Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 0
+          }
+        },
+        "Đinh Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 2
+          }
+        },
+        "Bính Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 2,
+            "TH-2": 0,
+            "TH-3": 0
+          }
+        },
+        "Ất Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": 0,
+            "TH-3": 1
+          }
+        },
+        "Giáp Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": 0,
+            "TH-3": 1
+          }
+        },
+        "Quý Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm bán hợp Dần (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm xung,hình Dần (năm) nơi chứa sao",
+            "năm hình,phá,lục hợp Tỵ (tháng) nơi chứa sao",
+            "năm hình,phá,lục hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm bán hợp Tỵ (tháng) nơi chứa sao",
+            "năm bán hợp Tỵ (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm phá cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm củng hợp Dần (năm) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "20/05/1986 10:55",
         "mui_gio": "UTC+7",
@@ -53271,6 +57297,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 22,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Đinh",
         "hanh": "Hỏa",
@@ -53398,7 +57426,12 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Tân",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TA-5",
+          "TA-6",
+          "TA-11"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Ấn",
@@ -53408,7 +57441,7 @@
       "thong_can": [
         {
           "can": "Giáp trụ Năm",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Quý trụ Tháng",
@@ -54816,6 +58849,121 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Giáp Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 1,
+            "TA-11": 0
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 1,
+            "TA-6": 1,
+            "TA-11": 1
+          }
+        },
+        "Bính Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": 1
+          }
+        },
+        "Đinh Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": 0
+          }
+        },
+        "Mậu Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 1,
+            "TA-11": 0
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 1,
+            "TA-11": 0
+          }
+        },
+        "Canh Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -2
+          }
+        },
+        "Tân Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": 0
+          }
+        },
+        "Nhâm Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 1,
+            "TA-6": 0,
+            "TA-11": 1
+          }
+        },
+        "Quý Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá,lục hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hại Dậu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "05/10/2004 00:10",
         "mui_gio": "UTC+7",
@@ -54837,6 +58985,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 19,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Mậu",
         "hanh": "Thổ",
@@ -54979,7 +59129,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Giáp",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Ấn",
@@ -56396,6 +60549,107 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Quý Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 1
+          }
+        },
+        "Giáp Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Ất Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": -1
+          }
+        },
+        "Bính Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": -2
+          }
+        },
+        "Đinh Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": -2
+          }
+        },
+        "Mậu Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Kỷ Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Canh Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Tân Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Nhâm Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm bán hợp Dần (tháng) nơi chứa sao",
+            "năm lục hợp Mùi (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm củng hợp Hợi (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "năm hại Hợi (năm) nơi chứa sao",
+            "năm xung,hình Dần (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "năm củng hợp Dần (tháng) nơi chứa sao",
+            "năm hình,phá Mùi (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "05/03/2007 14:40",
         "mui_gio": "UTC+7",
@@ -56417,6 +60671,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 39,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Đinh",
         "hanh": "Hỏa",
@@ -56541,7 +60797,10 @@
       "cach_may_ung_vien": {
         "cach": "Ấn",
         "chu": "Ất",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "AN-1"
+        ]
       },
       "thap_than_lo": {
         "nam": "Tỷ Kiên",
@@ -57947,6 +62206,100 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Nhâm Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 0
+          }
+        },
+        "Tân Sửu": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-1": 2
+          }
+        },
+        "Canh Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-1": 1
+          }
+        },
+        "Kỷ Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-1": 1
+          }
+        },
+        "Mậu Tuất": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-1": 2
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 1
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 1
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 1
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "AN-1": 0
+          }
+        },
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-1": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá,lục hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "09/03/1987 08:55",
         "mui_gio": "UTC+7",
@@ -57968,6 +62321,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 60,
+      "nhom_tuoi": "cao_tuoi",
       "nhat_chu": {
         "can": "Giáp",
         "hanh": "Mộc",
@@ -58106,7 +62461,12 @@
       "cach_may_ung_vien": {
         "cach": "Thương Quan",
         "chu": "Đinh",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TG-1",
+          "TG-2",
+          "TG-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thực Thần",
@@ -59527,6 +63887,133 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Quý Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 1,
+            "TG-3": 1
+          }
+        },
+        "Nhâm Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 1,
+            "TG-3": 0
+          }
+        },
+        "Tân Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 0,
+            "TG-3": 1
+          }
+        },
+        "Canh Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 0,
+            "TG-3": 1
+          }
+        },
+        "Kỷ Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "TG-1": 0,
+            "TG-2": 2,
+            "TG-3": -2
+          }
+        },
+        "Mậu Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 1,
+            "TG-3": 0
+          }
+        },
+        "Đinh Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 1,
+            "TG-3": 1
+          }
+        },
+        "Bính Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "TG-1": 0,
+            "TG-2": 2,
+            "TG-3": -1
+          }
+        },
+        "Ất Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 0,
+            "TG-3": 1
+          }
+        },
+        "Giáp Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "TG-1": 1,
+            "TG-2": 0,
+            "TG-3": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm bán hợp Tuất (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm lục hợp Ngọ (năm) nơi chứa sao",
+            "năm lục hợp Ngọ (tháng) nơi chứa sao",
+            "năm hình,phá Tuất (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "năm củng hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hại Tuất (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm bán hợp Ngọ (năm) nơi chứa sao",
+            "năm bán hợp Ngọ (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "14/06/1966 19:55",
         "mui_gio": "UTC+8",
@@ -59548,6 +64035,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 42,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Nhâm",
         "hanh": "Thủy",
@@ -59686,7 +64175,10 @@
       "cach_may_ung_vien": {
         "cach": "Ấn",
         "chu": "Canh",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "AN-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thực Thần",
@@ -61132,6 +65624,107 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Quý Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "AN-5": -1
+          }
+        },
+        "Giáp Tuất": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-5": 1
+          }
+        },
+        "Ất Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-5": 1
+          }
+        },
+        "Bính Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-5": 1
+          }
+        },
+        "Đinh Sửu": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-5": 1
+          }
+        },
+        "Mậu Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-5": 1
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "AN-5": 1
+          }
+        },
+        "Canh Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-5": -1
+          }
+        },
+        "Tân Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-5": 0
+          }
+        },
+        "Nhâm Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "AN-5": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao",
+            "năm bán hợp Tuất (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình,phá Tuất (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm củng hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "năm hại Tuất (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "26/08/1984 19:55",
         "mui_gio": "UTC+7",
@@ -61153,6 +65746,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 57,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Ất",
         "hanh": "Mộc",
@@ -61300,7 +65895,11 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Kỷ",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TA-3",
+          "TA-11"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Tài",
@@ -61314,11 +65913,11 @@
         },
         {
           "can": "Ất trụ Tháng",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Ất trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Bính trụ Giờ",
@@ -62722,6 +67321,121 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Giáp Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-3": 2,
+            "TA-11": 2
+          }
+        },
+        "Quý Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-3": 2,
+            "TA-11": 2
+          }
+        },
+        "Nhâm Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-3": 1,
+            "TA-11": 0
+          }
+        },
+        "Tân Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-3": 0,
+            "TA-11": 0
+          }
+        },
+        "Canh Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-3": 0,
+            "TA-11": 0
+          }
+        },
+        "Kỷ Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-3": 0,
+            "TA-11": -2
+          }
+        },
+        "Mậu Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-3": 0,
+            "TA-11": -2
+          }
+        },
+        "Đinh Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-3": 0,
+            "TA-11": -2
+          }
+        },
+        "Bính Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-3": 0,
+            "TA-11": -2
+          }
+        },
+        "Ất Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-3": 2,
+            "TA-11": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm hại Sửu (tháng) nơi chứa sao",
+            "năm bán hợp Tuất (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "năm xung,hình Sửu (tháng) nơi chứa sao",
+            "năm hình,phá Tuất (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá,lục hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm bán hợp Sửu (tháng) nơi chứa sao",
+            "năm hại Tuất (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình Sửu (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "30/01/1969 19:25",
         "mui_gio": "UTC+8",
@@ -62743,6 +67457,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 19,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Giáp",
         "hanh": "Mộc",
@@ -62874,7 +67590,10 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Mậu",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TA-4"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thương Quan",
@@ -64303,6 +69022,108 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Quý Mão": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-4": -1
+          }
+        },
+        "Nhâm Dần": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-4": -1
+          }
+        },
+        "Tân Sửu": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-4": 0
+          }
+        },
+        "Canh Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-4": -1
+          }
+        },
+        "Kỷ Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-4": 0
+          }
+        },
+        "Mậu Tuất": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-4": 2
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-4": 0
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-4": 1
+          }
+        },
+        "Ất Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-4": 1
+          }
+        },
+        "Giáp Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-4": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm củng hợp Thìn (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm lục hợp Thìn (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm xung Thìn (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "10/04/2007 00:55",
         "mui_gio": "UTC+7",
@@ -64324,6 +69145,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 54,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Ất",
         "hanh": "Mộc",
@@ -64448,7 +69271,10 @@
       "cach_may_ung_vien": {
         "cach": "Thất Sát",
         "chu": "Tân",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "SA-5"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Ấn",
@@ -64466,11 +69292,11 @@
         },
         {
           "can": "Ất trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Giáp trụ Giờ",
-          "so_goc": 1
+          "so_goc": 0
         }
       ],
       "quan_he_nguyen_cuc": [
@@ -65875,6 +70701,104 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Mậu Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 1
+          }
+        },
+        "Đinh Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Bính Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Ất Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Giáp Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        },
+        "Quý Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": -2
+          }
+        },
+        "Nhâm Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "SA-5": -2
+          }
+        },
+        "Tân Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "SA-5": 2
+          }
+        },
+        "Canh Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": -1
+          }
+        },
+        "Kỷ Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "SA-5": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "năm xung,hình cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm hình cung",
+            "can năm hợp nhật chủ"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "01/10/1972 15:55",
         "mui_gio": "UTC+8",
@@ -65896,6 +70820,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 22,
+      "nhom_tuoi": "tre",
       "nhat_chu": {
         "can": "Tân",
         "hanh": "Kim",
@@ -66032,7 +70958,12 @@
       "cach_may_ung_vien": {
         "cach": "Thực Thần",
         "chu": "Quý",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TH-1",
+          "TH-2",
+          "TH-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Chính Tài",
@@ -66042,7 +70973,7 @@
       "thong_can": [
         {
           "can": "Giáp trụ Năm",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Bính trụ Tháng",
@@ -67446,6 +72377,118 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Đinh Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": -1,
+            "TH-3": 2
+          }
+        },
+        "Mậu Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 0
+          }
+        },
+        "Kỷ Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 0
+          }
+        },
+        "Canh Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": 1,
+            "TH-3": 1
+          }
+        },
+        "Tân Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": 0,
+            "TH-3": 1
+          }
+        },
+        "Nhâm Ngọ": {
+          "phu_uc": 2,
+          "bang": {
+            "TH-1": 0,
+            "TH-2": -1,
+            "TH-3": 2
+          }
+        },
+        "Quý Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 0,
+            "TH-3": 2
+          }
+        },
+        "Giáp Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1,
+            "TH-3": -1
+          }
+        },
+        "Ất Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": 1,
+            "TH-2": 1,
+            "TH-3": -1
+          }
+        },
+        "Bính Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TH-1": -1,
+            "TH-2": -1,
+            "TH-3": 2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2027": {
+          "cham_sao": [],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm hình,phá,lục hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm hợp sao Giáp (năm)"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "28/12/2004 20:55",
         "mui_gio": "UTC+7",
@@ -67467,6 +72510,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 32,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Canh",
         "hanh": "Kim",
@@ -67579,7 +72624,12 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Ất",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TA-1",
+          "TA-5",
+          "TA-6"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Tài",
@@ -68998,6 +74048,127 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Bính Dần": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": -1,
+            "TA-5": 0,
+            "TA-6": 0
+          }
+        },
+        "Ất Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-5": 0,
+            "TA-6": 1
+          }
+        },
+        "Giáp Tý": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": -1,
+            "TA-5": 0,
+            "TA-6": 0
+          }
+        },
+        "Quý Hợi": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": -1,
+            "TA-5": 0,
+            "TA-6": 0
+          }
+        },
+        "Nhâm Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-5": 0,
+            "TA-6": 1
+          }
+        },
+        "Tân Dậu": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": 2,
+            "TA-5": 0,
+            "TA-6": 0
+          }
+        },
+        "Canh Thân": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": 2,
+            "TA-5": 0,
+            "TA-6": 0
+          }
+        },
+        "Kỷ Mùi": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": 2,
+            "TA-5": 0,
+            "TA-6": 2
+          }
+        },
+        "Mậu Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-5": 1,
+            "TA-6": 1
+          }
+        },
+        "Đinh Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": -1,
+            "TA-5": 1,
+            "TA-6": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao",
+            "năm bán hợp Tuất (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hình,phá Tuất (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "năm hại Tuất (năm) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm phá cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "15/03/1994 23:10",
         "mui_gio": "UTC+7",
@@ -69019,6 +74190,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 44,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Giáp",
         "hanh": "Mộc",
@@ -69166,7 +74339,12 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Mậu",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TA-5",
+          "TA-6",
+          "TA-11"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Ấn",
@@ -69184,11 +74362,11 @@
         },
         {
           "can": "Giáp trụ Ngày",
-          "so_goc": 1
+          "so_goc": 0
         },
         {
           "can": "Ất trụ Giờ",
-          "so_goc": 1
+          "so_goc": 0
         }
       ],
       "quan_he_nguyen_cuc": [
@@ -70592,6 +75770,136 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Tân Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 1,
+            "TA-6": 1,
+            "TA-11": 1
+          }
+        },
+        "Nhâm Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 2,
+            "TA-11": 2
+          }
+        },
+        "Quý Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 1,
+            "TA-11": 0
+          }
+        },
+        "Giáp Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": 2
+          }
+        },
+        "Ất Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": 2
+          }
+        },
+        "Bính Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -2
+          }
+        },
+        "Đinh Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -2
+          }
+        },
+        "Mậu Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -2
+          }
+        },
+        "Kỷ Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": -2
+          }
+        },
+        "Canh Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-5": 0,
+            "TA-6": 0,
+            "TA-11": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm bán hợp Tuất (năm) nơi chứa sao",
+            "năm bán hợp Tuất (tháng) nơi chứa sao",
+            "năm hại Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình,phá Tuất (năm) nơi chứa sao",
+            "năm hình,phá Tuất (tháng) nơi chứa sao",
+            "năm xung,hình Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "năm hại Tuất (năm) nơi chứa sao",
+            "năm hại Tuất (tháng) nơi chứa sao",
+            "năm bán hợp Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hình Sửu (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "18/10/1982 01:40",
         "mui_gio": "UTC+7",
@@ -70613,6 +75921,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 39,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Kỷ",
         "hanh": "Thổ",
@@ -70740,7 +76050,10 @@
       "cach_may_ung_vien": {
         "cach": "Lộc Kiếp",
         "chu": "Mậu",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "LK-1"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Ấn",
@@ -72179,6 +77492,110 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Ất Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": -1
+          }
+        },
+        "Bính Ngọ": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Đinh Mùi": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Mậu Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Kỷ Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Canh Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0
+          }
+        },
+        "Tân Hợi": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 1
+          }
+        },
+        "Nhâm Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 2
+          }
+        },
+        "Quý Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 1
+          }
+        },
+        "Giáp Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm phá Mão (năm) nơi chứa sao",
+            "năm bán hợp Dần (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2027": {
+          "cham_sao": [
+            "năm bán hợp Mão (năm) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "năm củng hợp Thìn (tháng) nơi chứa sao",
+            "năm xung,hình Dần (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm hợp sao Giáp (tháng)",
+            "năm xung Mão (năm) nơi chứa sao",
+            "năm lục hợp Thìn (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm tự hình cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "năm lục hợp Mão (năm) nơi chứa sao",
+            "năm xung Thìn (tháng) nơi chứa sao",
+            "năm củng hợp Dần (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hại cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "30/04/1987 03:40",
         "mui_gio": "UTC+7",
@@ -72200,6 +77617,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 54,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Mậu",
         "hanh": "Thổ",
@@ -72327,7 +77746,11 @@
       "cach_may_ung_vien": {
         "cach": "Lộc Kiếp",
         "chu": "Mậu",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "LK-2",
+          "LK-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Thiên Tài",
@@ -73757,6 +79180,124 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Ất Tỵ": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": -2
+          }
+        },
+        "Bính Ngọ": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-2": 2,
+            "LK-3": -2
+          }
+        },
+        "Đinh Mùi": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-2": 1,
+            "LK-3": -2
+          }
+        },
+        "Mậu Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        },
+        "Kỷ Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        },
+        "Canh Tuất": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        },
+        "Tân Hợi": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 2
+          }
+        },
+        "Nhâm Tý": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 2
+          }
+        },
+        "Quý Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        },
+        "Giáp Dần": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm xung Tý (năm) nơi chứa sao",
+            "năm xung Tý (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "can năm hợp sao Nhâm (năm)",
+            "can năm hợp sao Nhâm (giờ)",
+            "năm hại Tý (năm) nơi chứa sao",
+            "năm hại Tý (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "năm bán hợp Tý (năm) nơi chứa sao",
+            "năm củng hợp Thìn (tháng) nơi chứa sao",
+            "năm bán hợp Tý (giờ) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm xung,hình cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "năm phá Tý (năm) nơi chứa sao",
+            "năm lục hợp Thìn (tháng) nơi chứa sao",
+            "năm phá Tý (giờ) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "năm xung Thìn (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm củng hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "17/04/1972 00:25",
         "mui_gio": "UTC+8",
@@ -73778,6 +79319,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 34,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Quý",
         "hanh": "Thủy",
@@ -73916,7 +79459,12 @@
       "cach_may_ung_vien": {
         "cach": "Tài",
         "chu": "Đinh",
-        "cach_lay": "bản khí"
+        "cach_lay": "bản khí",
+        "ma_van": [
+          "TA-1",
+          "TA-2",
+          "TA-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Kiếp Tài",
@@ -75335,6 +80883,126 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Ất Tỵ": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 0,
+            "TA-3": 0
+          }
+        },
+        "Giáp Thìn": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": -1,
+            "TA-2": 0,
+            "TA-3": 0
+          }
+        },
+        "Quý Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-2": 0,
+            "TA-3": 1
+          }
+        },
+        "Nhâm Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 0,
+            "TA-3": 1
+          }
+        },
+        "Tân Sửu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 2,
+            "TA-3": 1
+          }
+        },
+        "Canh Tý": {
+          "phu_uc": 2,
+          "bang": {
+            "TA-1": 2,
+            "TA-2": 1,
+            "TA-3": 2
+          }
+        },
+        "Kỷ Hợi": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 1,
+            "TA-3": 1
+          }
+        },
+        "Mậu Tuất": {
+          "phu_uc": -2,
+          "bang": {
+            "TA-1": 0,
+            "TA-2": 0,
+            "TA-3": 0
+          }
+        },
+        "Đinh Dậu": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-2": 1,
+            "TA-3": 1
+          }
+        },
+        "Bính Thân": {
+          "phu_uc": 0,
+          "bang": {
+            "TA-1": 1,
+            "TA-2": 1,
+            "TA-3": 1
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm lục hợp Ngọ (tháng) nơi chứa sao"
+          ],
+          "cham_cung": []
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2030": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm bán hợp Ngọ (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm hình,phá cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "06/07/1992 22:55",
         "mui_gio": "UTC+7",
@@ -75356,6 +81024,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nam",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 59,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Đinh",
         "hanh": "Hỏa",
@@ -75490,7 +81160,11 @@
       "cach_may_ung_vien": {
         "cach": "Lộc Kiếp",
         "chu": "Đinh",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "LK-2",
+          "LK-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Tỷ Kiên",
@@ -76905,6 +82579,129 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Kỷ Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 2,
+            "TG-1": 0
+          }
+        },
+        "Mậu Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 2,
+            "TG-1": 0
+          }
+        },
+        "Đinh Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 0,
+            "TG-1": 1
+          }
+        },
+        "Bính Ngọ": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": -2,
+            "TG-1": 2
+          }
+        },
+        "Ất Tỵ": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-2": 1,
+            "LK-3": -2,
+            "TG-1": 2
+          }
+        },
+        "Giáp Thìn": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 1,
+            "LK-3": 0,
+            "TG-1": 1
+          }
+        },
+        "Quý Mão": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 1,
+            "LK-3": -1,
+            "TG-1": 1
+          }
+        },
+        "Nhâm Dần": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": -2,
+            "TG-1": 1
+          }
+        },
+        "Tân Sửu": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 2,
+            "TG-1": 0
+          }
+        },
+        "Canh Tý": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-2": 0,
+            "LK-3": 1,
+            "TG-1": 0
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [
+            "năm bán hợp Tuất (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm phá cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "năm hình,phá Tuất (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        },
+        "2029": {
+          "cham_sao": [
+            "chi năm là sao",
+            "năm hại Tuất (tháng) nơi chứa sao"
+          ],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao"
+          ],
+          "cham_cung": [
+            "năm lục hợp cung"
+          ]
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "30/10/1967 07:55",
         "mui_gio": "UTC+8",
@@ -76926,6 +82723,8 @@
       "hop_dong": "1.0",
       "gioi_tinh": "nu",
       "nam_xem": 2026,
+      "tuoi_hien_tai": 43,
+      "nhom_tuoi": "trung_nien",
       "nhat_chu": {
         "can": "Nhâm",
         "hanh": "Thủy",
@@ -77045,7 +82844,12 @@
       "cach_may_ung_vien": {
         "cach": "Lộc Kiếp",
         "chu": "Nhâm",
-        "cach_lay": "thấu"
+        "cach_lay": "thấu",
+        "ma_van": [
+          "LK-1",
+          "LK-2",
+          "LK-3"
+        ]
       },
       "thap_than_lo": {
         "nam": "Kiếp Tài",
@@ -78438,6 +84242,130 @@
           ]
         }
       ],
+      "dai_van_diem": {
+        "Giáp Tý": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        },
+        "Ất Sửu": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": -1,
+            "LK-3": 0
+          }
+        },
+        "Bính Dần": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 1,
+            "LK-2": 0,
+            "LK-3": 2
+          }
+        },
+        "Đinh Mão": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 1,
+            "LK-2": 0,
+            "LK-3": 2
+          }
+        },
+        "Mậu Thìn": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": -2,
+            "LK-2": 0,
+            "LK-3": 0
+          }
+        },
+        "Kỷ Tỵ": {
+          "phu_uc": 2,
+          "bang": {
+            "LK-1": 1,
+            "LK-2": -1,
+            "LK-3": 0
+          }
+        },
+        "Canh Ngọ": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 1,
+            "LK-2": 1,
+            "LK-3": 0
+          }
+        },
+        "Tân Mùi": {
+          "phu_uc": 0,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": 0,
+            "LK-3": -2
+          }
+        },
+        "Nhâm Thân": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": 1,
+            "LK-3": -2
+          }
+        },
+        "Quý Dậu": {
+          "phu_uc": -2,
+          "bang": {
+            "LK-1": 0,
+            "LK-2": 1,
+            "LK-3": -2
+          }
+        }
+      },
+      "luu_nien_may": {
+        "2026": {
+          "cham_sao": [],
+          "cham_cung": [
+            "năm xung cung"
+          ]
+        },
+        "2027": {
+          "cham_sao": [
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm hại cung",
+            "can năm hợp nhật chủ"
+          ]
+        },
+        "2028": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm bán hợp cung"
+          ]
+        },
+        "2029": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao"
+          ],
+          "cham_cung": [
+            "năm phá cung"
+          ]
+        },
+        "2030": {
+          "cham_sao": [
+            "can năm là sao",
+            "chi năm là sao"
+          ],
+          "cham_cung": []
+        }
+      },
       "du_kien_khoa": {
         "gio_dia_phuong": "20/11/1983 23:10",
         "mui_gio": "UTC+7",

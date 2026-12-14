@@ -147,11 +147,11 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Bạn dễ tìm được tiếng nói chung với đồng nghiệp hoặc người trực tiếp hướng dẫn mình. Khi đúng việc hợp sức, công sức thường được nhìn nhận khá sớm."
-      - "Khi gặp đúng người cùng làm, bạn thường sớm thấy sự ăn ý. Công việc hợp khả năng dễ đem lại cảm giác được tin tưởng và ghi nhận công sức."
+      - "Khi gặp đúng đồng nghiệp và cộng sự ăn ý, bạn thường sớm thấy sự ăn khớp trong công việc. Môi trường hợp khả năng dễ đem lại cảm giác được tin tưởng và ghi nhận công sức."
   - id: "BT.QH.CAN.XUNG.THANG_NGAY"
     loai: "cau_bo_sung"
     chuong: 3
-    muc_ten: "Môi trường làm việc và những điểm vướng"
+    muc_ten: "Môi trường làm việc và những khó khăn thường gặp"
     chu_de: "cong_viec"
     cuc: "hai_mat"
     muc: 2
@@ -167,7 +167,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Bất đồng hoặc cạnh tranh ở chỗ làm dễ khiến bạn căng thẳng. Nếu việc phân công không rõ, mong muốn tách ra làm riêng càng mạnh hơn."
+      - "Bất đồng hoặc cạnh tranh ở chỗ làm dễ khiến bạn căng thẳng. Nếu việc phân công không rõ, bạn càng muốn chủ động sắp xếp phần việc của mình một cách độc lập hơn."
       - "Bạn dễ thấy mệt mỏi nếu nơi làm việc thường xuyên tranh phần hoặc giao trách nhiệm không rõ. Tách ra làm riêng có thể là mong muốn, nhưng cần tính cả điều kiện thực tế."
   - id: "BT.QH.CAN.HOP.THANG_GIO"
     loai: "cau_bo_sung"
@@ -327,7 +327,7 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Địa chi hợp giữa trụ Năm và trụ Ngày"
-    ly: "Chi Ngày hợp với chi Năm gợi ra mối liên hệ gắn kết giữa đời sống riêng của bạn với gia đình bên cha mẹ."
+    ly: "Chi Ngày hợp với chi Năm gắn với mối liên hệ gắn kết giữa đời sống riêng của bạn với gia đình bên cha mẹ."
     viec_nen_lam: "Cân bằng thời gian và tài chính giữa gia đình riêng và gia đình hai bên."
     soat:
       trung_thanh: "dat"
@@ -336,7 +336,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Gia đình riêng thường giữ sự gần gũi với cha mẹ và họ hàng hai bên. Khi bàn việc chung, bạn đời vẫn cần được lắng nghe trước để không thấy mình đứng ngoài."
-      - "Mái nhà riêng của bạn thường còn gắn bó với gia đình lớn. Sự gần gũi ấy thuận hơn khi các quyết định của vợ chồng vẫn được hai người cùng bàn trước."
+      - "Mái nhà riêng của bạn thường còn gắn bó với gia đình lớn. Sự gần gũi ấy thuận hơn khi các quyết định riêng tư vẫn được hai người cùng bàn trước."
   - id: "BT.QH.CHI.XUNG.NAM_NGAY"
     loai: "cau_bo_sung"
     chuong: 5
@@ -349,15 +349,15 @@ muc_loi:
     nguon_can_cu:
       - "Địa chi lục xung giữa trụ Năm và trụ Ngày"
     ly: "Chi Năm xung chi Ngày tạo ra sự khác biệt rõ giữa nếp sinh hoạt gia đình cũ và tổ ấm riêng bạn chọn."
-    viec_nen_lam: "Giữ không gian riêng cho vợ chồng trẻ và chủ động làm cầu nối khéo với cha mẹ hai bên."
+    viec_nen_lam: "Giữ không gian riêng hợp lý cho tổ ấm và chủ động làm cầu nối khéo léo với gia đình hai bên."
     soat:
       trung_thanh: "dat"
       tu_nhien: 4
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Nếp sống bạn muốn xây dựng có thể khác thói quen ở nhà cũ. Một khoảng độc lập hợp lý thường khiến cả vợ chồng và người lớn dễ thông cảm cho nhau hơn."
-      - "Thói quen từ nhà cũ không phải điều nào cũng hợp với tổ ấm mới. Bạn có thể giữ tình cảm với cha mẹ mà vẫn cần khoảng riêng cho vợ chồng tự thu xếp."
+      - "Cách sống bạn hướng tới có thể khác ít nhiều với thói quen chung của đại gia đình. Một khoảng không gian độc lập hợp lý thường giúp các thế hệ trong nhà dễ tôn trọng và thông cảm cho nhau hơn."
+      - "Thói quen truyền thống của gia đình không phải điều nào cũng khớp với nhịp sống riêng bạn chọn. Bạn vẫn giữ trọn tình cảm với người thân mà có thêm khoảng chủ động để tự thu xếp sinh hoạt."
   - id: "BT.QH.CHI.HHP.NAM_NGAY"
     loai: "cau_bo_sung"
     chuong: 2
@@ -466,7 +466,7 @@ muc_loi:
   - id: "BT.QH.CHI.XUNG.THANG_NGAY"
     loai: "cau_bo_sung"
     chuong: 3
-    muc_ten: "Môi trường làm việc và những điểm vướng"
+    muc_ten: "Môi trường làm việc và những khó khăn thường gặp"
     chu_de: "cong_viec"
     cuc: "hai_mat"
     muc: 2
@@ -487,7 +487,7 @@ muc_loi:
   - id: "BT.QH.CHI.HHP.THANG_NGAY"
     loai: "cau_bo_sung"
     chuong: 3
-    muc_ten: "Môi trường làm việc và những điểm vướng"
+    muc_ten: "Môi trường làm việc và những khó khăn thường gặp"
     chu_de: "cong_viec"
     cuc: "hai_mat"
     muc: 1
@@ -579,7 +579,7 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Địa chi hợp giữa trụ Ngày và trụ Giờ"
-    ly: "Chi Ngày hợp chi Giờ tạo sự gắn kết êm ấm giữa vợ chồng, con cái và đời sống gia đình riêng."
+    ly: "Chi Ngày hợp chi Giờ tạo sự gắn kết êm ấm giữa tình cảm lứa đôi, con cái và đời sống gia đình riêng."
     viec_nen_lam: "Dành thời gian chăm lo tổ ấm và thống nhất mục tiêu chung cho tương lai gia đình."
     soat:
       trung_thanh: "dat"
@@ -587,7 +587,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Vợ chồng dễ cùng chia sẻ chuyện con cái và dự định về sau. Sự gắn bó thường nằm trong những việc chăm lo hằng ngày hơn là lời nói lớn lao."
+      - "Hai người dễ cùng chia sẻ chuyện gia đình và dự định về sau. Sự gắn bó thường nằm trong những việc chăm lo hằng ngày hơn là lời nói lớn lao."
       - "Tổ ấm thường có sự đồng lòng trong chuyện chăm con và chuẩn bị cho tương lai. Càng về sau, những lần quây quần và chăm sóc nhau càng trở thành điều đáng quý."
   - id: "BT.QH.CHI.XUNG.NGAY_GIO"
     loai: "cau_bo_sung"
@@ -600,7 +600,7 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Địa chi lục xung giữa trụ Ngày và trụ Giờ"
-    ly: "Chi Ngày xung chi Giờ dễ tạo khác biệt nhịp sinh hoạt giữa đời sống vợ chồng và công việc bên ngoài hay lớp trẻ."
+    ly: "Chi Ngày xung chi Giờ dễ tạo khác biệt nhịp sinh hoạt giữa đời sống tình cảm riêng tư với công việc bên ngoài hay lớp trẻ."
     viec_nen_lam: "Giữ thói quen trò chuyện thẳng thắn, tôn trọng khoảng riêng và lịch sinh hoạt của từng thành viên."
     soat:
       trung_thanh: "dat"
@@ -609,7 +609,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Lịch sinh hoạt hoặc cách nghĩ của bạn đời và con cái đôi khi khó khớp nhau. Gia đình cần có những lúc cùng ngồi lại, thay vì chỉ gặp nhau khi ai cũng đang bận."
-      - "Khác biệt giờ giấc và kỳ vọng có thể làm vợ chồng, con cái ít hiểu nhau dù vẫn quan tâm. Cần dành riêng thời gian trò chuyện, không chỉ nhắc nhau những việc phải làm."
+      - "Khác biệt giờ giấc và kỳ vọng có thể làm những người thân trong nhà ít hiểu nhau dù vẫn quan tâm. Cần dành riêng thời gian trò chuyện, không chỉ nhắc nhau những việc phải làm."
   - id: "BT.QH.CHI.HHP.NGAY_GIO"
     loai: "cau_bo_sung"
     chuong: 6
@@ -663,7 +663,7 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Thế phục ngâm trùng trụ trong nguyên cục"
-    ly: "Hai trụ lặp y nguyên cả can lẫn chi gợi lên thói quen suy nghĩ lặp lại sâu hoặc sự kiên trì bám một nếp cũ."
+    ly: "Hai trụ lặp y nguyên cả can lẫn chi gắn với thói quen suy nghĩ lặp lại sâu hoặc sự kiên trì bám một thói quen cũ."
     viec_nen_lam: "Nhận diện sớm khi mình đang nghĩ quẩn một chuyện và chủ động đổi góc nhìn mới."
     soat:
       trung_thanh: "dat"

@@ -34,7 +34,7 @@ try:
 except Exception:
     pass
 
-VERSION = "R12-api 1.0"
+VERSION = "R12-api 1.1"
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
 PROMPTS = ROOT / "prompts"
@@ -236,7 +236,13 @@ def an_danh_phieu(P: dict) -> str:
     L.append(f"- Dịch Mã: theo năm {dm['theo_chi_nam']}, theo ngày {dm['theo_chi_ngay']} -> có tại: {', '.join(dm['co_trong_nguyen_cuc']) or 'không'}")
     dh = P.get("dieu_hau")
     if dh:
-        L.append(f"- Điều Hậu ({dh.get('id','')}): {dh.get('candidate_primary','')} {dh.get('candidate_secondary','')} | {dh.get('candidate_role_note','')}")
+        dh_parts = [
+            f"chính: {dh.get('candidate_main', '')}",
+            f"phụ: {dh.get('candidate_favorable', '')}",
+            f"cần dè chừng: {dh.get('candidate_unfavorable', '')}",
+            f"mức nguồn: {dh.get('source_grade', '')}",
+        ]
+        L.append(f"- Điều Hậu ({dh.get('id', '')}): " + " | ".join(p for p in dh_parts if p.split(": ", 1)[1]))
 
     L.append("\n## Đại vận (10 chặng)")
     for d in P["dai_van"]:
@@ -474,6 +480,41 @@ def _chuan_hoa_phieu_k(txt: str, pl_dau_txt: str) -> str:
     return "\n".join(out_lines)
 
 
+def _chuan_hoa_bai_chuong(txt: str) -> str:
+    """Chuẩn hóa nhẹ gạch nối trong bảng Markdown và dấu gạch dài trong văn xuôi để tránh viết lại cả chương vì lỗi nhỏ."""
+    out = []
+    for line in txt.splitlines():
+        s = line.strip()
+        if s.startswith("|") and not re.fullmatch(r"\|\s*[-:|\s]+\|", s):
+            line = re.sub(r"(\d{1,2}/\d{4}|\d{4}|\d{1,3})\s*[-–—]\s*(\d{1,2}/\d{4}|\d{4}|\d{1,3})", r"\1 đến \2", line)
+            line = line.replace("—", ",").replace("–", " đến ")
+        elif not s.startswith("#"):
+            line = re.sub(r"\s*[—–]\s*", ", ", line)
+        out.append(line)
+    return "\n".join(out)
+
+
+def _tom_tat_chuong_truoc(buoc_dir: Path, s: int) -> str:
+    """Rút 1 câu mở đầu gọn của các chương đã viết trước (1..s-1) để giữ mạch liền và tránh lặp ý/cảnh."""
+    lines = []
+    for i in range(1, s):
+        p = buoc_dir / f"c{i:02d}.md"
+        if not p.exists():
+            continue
+        raw = p.read_text(encoding="utf-8")
+        paras = [
+            re.sub(r"\s*<!--.*?-->", "", ln).strip()
+            for ln in raw.splitlines()
+            if ln.strip() and not ln.startswith("#") and not ln.strip().startswith("|")
+        ]
+        if paras:
+            first_sent = re.split(r"(?<=[.!?])\s+", paras[0])[0][:180]
+            lines.append(f"- Ch.{i}: {first_sent}")
+    if not lines:
+        return ""
+    return "## MẠCH CÁC CHƯƠNG ĐÃ VIẾT TRƯỚC (GIỮ LIỀN MẠCH, KHÔNG LẶP CẢNH VÀ KHUNG CÂU)\n" + "\n".join(lines)
+
+
 def _goi_y_rieng_chuong(pl_c: str, s: int, P: dict) -> str:
     """Tạo nhắc việc cụ thể cho từng chương c01..c10 từ phiếu luận và phiếu lá số."""
     if 1 <= s <= 9:
@@ -514,8 +555,9 @@ def _goi_y_rieng_chuong(pl_c: str, s: int, P: dict) -> str:
     return (
         "## RÀNG BUỘC CỨNG CHƯƠNG 10\n"
         f"- `## Bảng tóm tắt các đại vận` dùng bảng Markdown chép ĐÚNG từng chữ 3 cột đầu sau (tuyệt đối không viết gạch nối `-` hay `–` trong bất kỳ ô bảng nào):\n{dv_rows}\n"
-        f"- `## Diễn giải từng năm` phải dùng đúng 5 tiêu đề nguyên văn sau:\n{nam_headers}\n"
-        "- Mỗi năm viết 240–420 từ (tối thiểu >= 200 từ), nêu đúng mốc `ngày d tháng m` hoặc `ngày d tháng m đến ngày d2 tháng m2` lấy từ bảng Lưu Nguyệt.\n"
+        "- `## Diễn giải từng năm` phải dùng đúng 5 tiêu đề nguyên văn sau:\n"
+        f"{nam_headers}\n"
+        "- Mỗi năm viết sắc gọn khoảng 100–170 từ (tối thiểu >= 100 từ), tập trung vào tương tác Can–Chi năm với trụ thật trong nguyên cục; chỉ nêu mốc Lưu Nguyệt khi thật sự nổi bật (nếu nêu ngày tháng thì chép đúng bảng Lưu Nguyệt).\n"
         "- `## Tổng kết` bắt buộc đánh số từ `1.` đến `5.` đủ 5 nguyên tắc hành động."
     )
 
@@ -523,7 +565,7 @@ def _goi_y_rieng_chuong(pl_c: str, s: int, P: dict) -> str:
 def _kiem_tam_b1b(b1b_txt: str, pl_dau_txt: str, P: dict) -> str | None:
     """Kiểm đầy đủ Chương 1-5 của b1b tại chỗ theo đúng chuẩn kiem_phieu.py."""
     sys.path.insert(0, str(SCRIPTS))
-    from kiem_phieu import la_chip_a5, words, giong, fields, DAI_TRA, CAN, CHI, QH, DO_CHAC_HOP_LE
+    from kiem_phieu import la_chip_a5, words, giong, fields, tim_dai_tra, CAN, CHI, QH, DO_CHAC_HOP_LE, SO_K
 
     DB = json.loads((ROOT / "knowledge" / "co_so_the.json").read_text(encoding="utf-8"))
     do_chac = {c["ma"]: c["do_chac"] for c in DB["the"]}
@@ -567,8 +609,8 @@ def _kiem_tam_b1b(b1b_txt: str, pl_dau_txt: str, P: dict) -> str | None:
             errs.append(f"Thiếu '## Chương {k}'.")
             continue
         k_lines = [l for l in dong if re.match(rf"^K{k}\.\d+\s*\|", l)]
-        if len(k_lines) < 6:
-            errs.append(f"Chương {k} mới có {len(k_lines)} kết luận, cần tối thiểu 6.")
+        if len(k_lines) < SO_K.get(k, 4):
+            errs.append(f"Chương {k} mới có {len(k_lines)} kết luận, cần tối thiểu {SO_K.get(k, 4)}.")
         rieng = 0
         the_chuong = []
         for idx, l in enumerate(k_lines):
@@ -595,11 +637,8 @@ def _kiem_tam_b1b(b1b_txt: str, pl_dau_txt: str, P: dict) -> str | None:
             loi_ = f.get("lời", "")
             if loi_ and len(words(loi_)) < 10:
                 errs.append(f"{ma}: lời kết luận quá ngắn ({len(words(loi_))} từ).")
-            for g in DAI_TRA:
-                pos = loi_.lower().find(g)
-                if pos >= 0:
-                    doan = loi_[max(0, pos - 12) : pos + len(g) + 12].strip()
-                    errs.append(f"{ma}: lời có chuỗi cấm '{g}' (trong đoạn '...{doan}...') — hãy đổi từ khác hẳn, ví dụ 'hoàn thành công việc' -> 'làm xong việc'.")
+            for g in tim_dai_tra(loi_):
+                errs.append(f"{ma}: lời có cụm đại trà '{g}' — hãy diễn đạt cụ thể theo hành vi của lá số.")
             canh = f.get("cảnh", "")
             if canh and len(words(canh)) < 12:
                 errs.append(f"{ma}: cảnh quá ngắn ({len(words(canh))} từ, cần >= 12 từ).")
@@ -904,25 +943,29 @@ def chay_ho_so(
             pl_c = _loc_phieu_cho_chuong(pl_txt, s)
             tm_str = "\n".join(f"- `## {t}`" for t in tieu_muc) if tieu_muc else "(Không có tiểu mục ##, viết văn xuôi liền mạch)"
             goi_y_c = _goi_y_rieng_chuong(pl_c, s, P)
+            mach_truoc = _tom_tat_chuong_truoc(buoc_dir, s)
             fb = ""
-            for att in range(1, 5):
+            for att in range(1, 4):
                 if s <= 9:
                     uin = (
                         f"## NHIỆM VỤ\nViết trọn vẹn **# Chương {s}. {ten}**.\n"
                         f"Các tiểu mục bắt buộc:\n{tm_str}\n\n"
                         f"{goi_y_c}\n\n"
-                        f"## PHIẾU LUẬN LIÊN QUAN\n{pl_c}"
+                        + (f"{mach_truoc}\n\n" if mach_truoc else "")
+                        + f"## PHIẾU LUẬN LIÊN QUAN\n{pl_c}"
                     )
                 else:
                     uin = (
                         f"## NHIỆM VỤ\nViết trọn vẹn **# Chương 10. {ten}**.\n\n"
                         f"{goi_y_c}\n\n"
-                        f"## PHIẾU LUẬN (MỤC NỀN & THỜI VẬN)\n{pl_c}\n\n"
+                        + (f"{mach_truoc}\n\n" if mach_truoc else "")
+                        + f"## PHIẾU LUẬN (MỤC NỀN & THỜI VẬN)\n{pl_c}\n\n"
                         f"## PHIẾU LÁ SỐ (ẨN DANH)\n{phieu_ai}"
                     )
                 if fb:
                     uin += f"\n\n## BẢN NHÁP TRƯỚC\n{c_path.read_text(encoding='utf-8') if c_path.exists() else ''}\n\n## LỖI CẦN SỬA NGAY THEO SCRIPT\n{fb}\nTrả về trọn vẹn lại toàn bộ # Chương {s}. {ten} đã sửa sạch lỗi."
                 txt, meta = goi_gemini(pool, sys_p, uin, cam_list, cfg["thinking_level"], cfg["max_output_tokens"])
+                txt = _chuan_hoa_bai_chuong(txt)
                 c_path.write_text(txt.strip() + "\n", encoding="utf-8")
                 rc, kout = _run_py([sys.executable, str(SCRIPTS / "kiem_bai.py"), str(c_path), "--phieu", str(phieu_json_path), "--phieu-luan", str(pl_path), "--chuong", str(s)])
                 ghi_log({"buoc": bid, "attempt": att, "pass_cong": rc == 0, "kiem_b4": True, **meta})
@@ -933,7 +976,7 @@ def chay_ho_so(
                     break
                 fb = kout
             else:
-                raise RuntimeError(f"{bid} không qua kiem_bai --chuong {s} sau 4 lượt:\n{fb}")
+                raise RuntimeError(f"{bid} không qua kiem_bai --chuong {s} sau 3 lượt:\n{fb}")
 
         # Bước b3: Tóm tắt tổng quan
         b3_path = buoc_dir / "b3_tom_tat.md"
@@ -943,13 +986,15 @@ def chay_ho_so(
             cfg = manifest["buoc"]["b3"]
             sys_p = sys_chung + "\n\n" + (PROMPTS / cfg["prompt"]).read_text(encoding="utf-8") + "\n\n## TRI THỨC BƯỚC 3\n" + doc_tri_thuc("b3")
             pl_tong = _loc_phieu_cho_chuong(pl_txt, 10)
+            mach_10 = _tom_tat_chuong_truoc(buoc_dir, 11)
             fb = ""
-            for att in range(1, 5):
-                uin = f"## PHIẾU LUẬN (NỀN, CƠ CHẾ, CHÂN DUNG, THỜI VẬN)\n{pl_tong}"
+            for att in range(1, 4):
+                uin = f"## PHIẾU LUẬN (NỀN, CƠ CHẾ, CHÂN DUNG, THỜI VẬN)\n{pl_tong}" + (f"\n\n{mach_10}" if mach_10 else "")
                 if fb:
                     prev_b3 = b3_path.read_text(encoding="utf-8") if b3_path.exists() else ""
                     uin += f"\n\n## BẢN NHÁP TRƯỚC\n{prev_b3}\n\n## LỖI CẦN SỬA NGAY\n{fb}\nTrả về trọn vẹn lại ## Tóm tắt tổng quan đã sửa."
                 txt, meta = goi_gemini(pool, sys_p, uin, cam_list, cfg["thinking_level"], cfg["max_output_tokens"])
+                txt = _chuan_hoa_bai_chuong(txt)
                 b3_path.write_text(txt.strip() + "\n", encoding="utf-8")
                 rc, kout = _run_py([sys.executable, str(SCRIPTS / "kiem_bai.py"), str(b3_path), "--chuong", "tom-tat"])
                 ghi_log({"buoc": "b3", "attempt": att, "pass_cong": rc == 0, "kiem_b4": True, **meta})
@@ -958,7 +1003,7 @@ def chay_ho_so(
                     break
                 fb = kout
             else:
-                raise RuntimeError(f"b3 không qua kiem_bai --chuong tom-tat sau 4 lượt:\n{fb}")
+                raise RuntimeError(f"b3 không qua kiem_bai --chuong tom-tat sau 3 lượt:\n{fb}")
 
         # Ghép thành bài hoàn chỉnh khi đủ cả 10 chương + Tóm tắt (tự sửa tối đa 2 vòng nếu kiểm toàn bài phát hiện lỗi chéo)
         if buoc_chi_dinh == "all":
@@ -1011,6 +1056,7 @@ def chay_ho_so(
                         else (f"## NHIỆM VỤ\nSửa # Chương 10. {ten}.\n\n## PHIẾU LUẬN\n{pl_c}\n\n## PHIẾU LÁ SỐ (ẨN DANH)\n{phieu_ai}")
                     ) + f"\n\n## BẢN HIỆN TẠI\n{c_path.read_text(encoding='utf-8')}\n\n## LỖI CẦN SỬA\n{kout}\nTrả về trọn vẹn lại # Chương {s}. {ten} đã sửa sạch lỗi."
                     txt, meta = goi_gemini(pool, sys_p, uin, cam_list, cfg["thinking_level"], cfg["max_output_tokens"])
+                    txt = _chuan_hoa_bai_chuong(txt)
                     c_path.write_text(txt.strip() + "\n", encoding="utf-8")
                     ghi_log({"buoc": f"{bid}_globalfix", "attempt": fix_round + 1, "pass_cong": True, "kiem_b4": True, **meta})
             ghi_tien_do("xong", "xong")

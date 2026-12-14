@@ -5,9 +5,9 @@ description: Luận Bát Tự (Tứ Trụ) bằng tiếng Việt từ ngày gi�
 
 # Luận Bát Tự R12
 
-Phiên bản gói: `R12.5`. Các script đi kèm in `R11-calc 1.4`, `R12-may 1.3`, `R12-phieu 2.3`, `R12-kiem 2.3`, `R12-api 1.0`, `R11-docx 1.0`; hợp đồng phiếu `1.0` (`HOP_DONG_PHIEU.md`).
+Phiên bản gói: `R12.6`. Các script đi kèm in `R11-calc 1.5`, `R12-may 1.4`, `R12-phieu 2.4`, `R12-kiem 2.4`, `R12-api 1.1`, `R11-docx 1.0`; hợp đồng phiếu `1.0` (`HOP_DONG_PHIEU.md`).
 
-R12.5 bổ sung đường luận tách bước cho Gemini Interactions API (`prompts/` với 15 bước `b1a → may_b2 → b1b → b1c → c01..c10 → b3` và `hoi_dap`, cổng kiểm riêng từng bước `--buoc nen` / `--chuong k`, cùng bộ điều phối ẩn danh B4 `scripts/chay_tach_buoc.py`), giữ nguyên 100% logic lịch pháp, định cục, 150 thẻ tri thức, 48 mẫu vận và hợp đồng JSON `1.0` của `R12.4`.
+R12.6 hoàn thiện đồng bộ cả tri thức mệnh lý lẫn chuẩn giọng văn tiếng Việt: (1) khóa đủ `120/120 TEXT_VERIFIED` bảng tra Điều Hậu theo *Cùng Thông Bảo Giám* (`rules/dung_than/BANG_TRA_120_DIEU_HAU.csv`, `0` dòng `SOURCE_PENDING`); (2) vá 7 lỗi tính toán trọng yếu (`thiên hợp địa xung` vs `phản ngâm`, `Dương Nhận` & 39 mã vận, `TY-05`/`TY-08`/`HN-07`, `hữu tình`/`f14`, `T4`/`K1`/`SK-04`, `Giải Không`, `phu_uc` 3 trạng thái, bỏ ca thật khỏi self-test); (3) nâng cấp toàn bộ hệ prompt tách bước và cổng kiểm (`thinking_level` cao hơn ở các bước cốt lõi, truyền mạch chương trước, sửa lỗi khớp chuỗi thô ở `DAI_TRA`, khôi phục từ vựng tiếng Việt đời thường, Ch.10 sắc gọn 100–170 từ/năm, nâng sàn Ch.7–9 và tự chuẩn hóa gạch nối bảng). Giữ nguyên 100% hợp đồng JSON `1.0` của `R12.4`/`R12.5`.
 
 **Trên Windows:** nếu `python3` không chạy (Windows hay trỏ `python3` vào cửa hàng ứng dụng) thì dùng `python`. Không dùng dấu `>` để ghi tệp vì PowerShell ghi sai bảng mã; mọi script đã có tham số ghi tệp riêng (`--luu`, `--ra`). Script tự in tiếng Việt bằng UTF-8.
 
@@ -67,11 +67,11 @@ Tài liệu phương pháp trong `references/` chỉ mở khi cần kiểm một
 Mọi script chỉ cần Python 3, không cần cài thư viện.
 
 - **Nền tảng có thư mục skill** (Claude, Antigravity, Gemini Web khi skill được cài qua phần cài đặt skill): chạy trực tiếp `python3 <thư mục skill>/scripts/<tên script>.py`. Không cần đoạn mã dưới đây.
-- **Khi skill chỉ có dưới dạng tệp ZIP tải vào cuộc trò chuyện:** lần đầu trong mỗi cuộc trò chuyện, chạy đoạn sau trong công cụ Python. Đoạn này tìm đúng gói `R12.5`, giải nén vào `./r12/` và chạy tự kiểm. Từ đó gọi script bằng `python3 r12/scripts/<tên script>.py`.
+- **Khi skill chỉ có dưới dạng tệp ZIP tải vào cuộc trò chuyện:** lần đầu trong mỗi cuộc trò chuyện, chạy đoạn sau trong công cụ Python. Đoạn này tìm đúng gói `R12.6`, giải nén vào `./r12/` và chạy tự kiểm. Từ đó gọi script bằng `python3 r12/scripts/<tên script>.py`.
 
 ```python
 import glob, os, zipfile, hashlib, subprocess, sys
-CAN = 'R12.5'
+CAN = 'R12.6'
 def dung_goi(z):
     try:
         with zipfile.ZipFile(z) as f:

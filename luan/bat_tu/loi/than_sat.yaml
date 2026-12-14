@@ -109,7 +109,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Bạn vẫn có những đợt đi lại ngắn ngày, dù không thường xuyên đổi chỗ ở. Sau mỗi chuyến đi, nơi quen thuộc lại là chỗ bạn muốn trở về nghỉ ngơi."
-      - "Bạn có thể đi vì việc chung hoặc chuyện gia đình rồi lại muốn trở về chỗ quen. Những chuyến ngắn thường hợp hơn cảm giác phải thay đổi nơi sống liên tục."
+      - "Bạn có thể đi vì việc chung hoặc chuyện gia đình rồi lại muốn trở về chỗ quen. Những chuyến ngắn thường hợp hơn việc phải thay đổi nơi sống liên tục."
   - id: "BT.TS.DM.AN_TINH"
     loai: "cau_bo_sung"
     chuong: 8
@@ -166,7 +166,7 @@ muc_loi:
     nguon_can_cu:
       - "Môi trường sống theo điều hòa mùa sinh (MT-02, MT-03 - mùa lạnh)"
     ly: "Mùa sinh hoặc cục thế thiên mát lạnh, hợp căn nhà đón nắng sớm, khô ráo và ấm áp."
-    viec_nen_lam: "Chọn phòng có cửa sổ đón nắng, tránh khu vực ẩm thấp thiếu ánh sáng mặt trời."
+    viec_nen_lam: "Chọn phòng thông thoáng đón nắng, tránh khu vực ẩm thấp thiếu ánh sáng mặt trời."
     soat:
       trung_thanh: "dat"
       tu_nhien: 4

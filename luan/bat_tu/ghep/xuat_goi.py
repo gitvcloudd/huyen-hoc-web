@@ -96,8 +96,20 @@ def main() -> int:
         "NHAC_QUAN_HE_NAM": viet.NHAC_QUAN_HE_NAM,
     }
 
-    for key in ("GIONG_DO_MANH", "GIONG_THAP_THAN", "GIONG_CACH", "GIONG_QUAN_HE", "SAN_PHAM_THAP_THAN", "KHONG_PHAI_DU_PHONG", "NHAC_QUAN_HE_DAI_VAN", "NHAN_THAN_NGAN", "NET_HANH_DU_PHONG", "CACH_LAM_THAP_THAN", "MOI_TRUONG_THEO_NHOM", "NHAC_QUAN_HE_DAI_VAN_TRE"):
+    for key in (
+        "GIONG_DO_MANH", "GIONG_THAP_THAN", "GIONG_CACH", "GIONG_QUAN_HE",
+        "SAN_PHAM_THAP_THAN", "KHONG_PHAI_DU_PHONG", "NHAC_QUAN_HE_DAI_VAN",
+        "NHAN_THAN_NGAN", "NET_HANH_DU_PHONG", "CACH_LAM_THAP_THAN",
+        "MOI_TRUONG_THEO_NHOM", "NHAC_QUAN_HE_DAI_VAN_TRE",
+        "DIEU_HAU_TOM_TAT", "DIEU_HAU_NHAN_NGAN", "DV_POLARITY_BANKS",
+        "DV_POLARITY_BANKS_TRE", "DV_POLARITY_BANKS_CAO",
+        "DV_CAO_TUOI_SUFFIX", "LN_TT_CAO_TUOI", "LN_TT_TRE",
+        "LN_POLARITY_NOTES", "LN_POLARITY_NOTES_TRE", "LN_POLARITY_NOTES_CAO",
+        "LN_DICH_MA_NOTES", "LN_KHONG_VONG_NOTES",
+        "LN_MO_KHO_NOTES", "LN_MO_KHO_NOTES_TRE", "LN_MO_KHO_NOTES_CAO",
+    ):
         hang_so[key] = getattr(ngon_ngu, key)
+    hang_so["DIEU_HAU_120"] = bo.dl.dieu_hau_120
 
     # 3. can_cu.json (loại trừ tuyệt đối 5 thẻ TY-01..04, TY-09)
     co_so_raw = json.loads(CO_SO_THE_PATH.read_text(encoding="utf-8"))
@@ -148,7 +160,7 @@ def main() -> int:
         "mon": "bat_tu",
         "phien_ban": "v1",
         "hop_dong": "1.0",
-        "ngay_xuat": "2026-12-11",
+        "ngay_xuat": "2026-12-14",
         "so_y_luan": len(muc_y),
         "so_doan_loi": so_doan_loi,
         "so_cau_bo_sung": so_cau_bo_sung,

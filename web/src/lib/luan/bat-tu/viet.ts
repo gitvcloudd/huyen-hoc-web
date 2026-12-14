@@ -1,6 +1,6 @@
-import type { BaiLuan, ChuongBai, ChuongPL, KetLuan, Khoi, MucBai, NamVan, PhieuLuan } from "../../bat-tu/doi.ts";
+import type { BaiLuan, ChuongBai, ChuongPL, KetLuan, Khoi, MucBai, PhieuLuan } from "../../bat-tu/doi.ts";
 import { stableIndex } from "../tu-vi/sha256.ts";
-import { TT_SLUG } from "./khop.ts";
+import { vietChuong10Dong } from "./to-hop.ts";
 import type { DacTrungBatTu, GoiBatTu, KetQuaBatTuNen, KetQuaKhopBatTu, UngVienBatTu } from "./types.ts";
 
 function trich4Gram(text: string): string[] {
@@ -63,59 +63,6 @@ function boSungMauDoiLap(textChinh: string, itemPhu: UngVienBatTu, seedKey: stri
   return `${textChinh} ${noi}${chuDau}`;
 }
 
-function moTaQuanHeNam(
-  rawQhs: string[],
-  seedKey: string,
-  goi: GoiBatTu,
-  dem4Gram?: Map<string, number>,
-): string {
-  if (!rawQhs.length) return "";
-  const blob = rawQhs.map((x) => x.toLowerCase()).join(" ");
-  const nhom: "xung" | "khac" | "hop" = blob.includes("xung")
-    ? "xung"
-    : (blob.includes("hình") || blob.includes("hại") || blob.includes("phá"))
-      ? "khac"
-      : "hop";
-  const ds = goi.hangSo.NHAC_QUAN_HE_NAM[nhom];
-  if (dem4Gram) {
-    const picked = chonPhuongAnKhongLap(ds, seedKey, dem4Gram);
-    if (trich4Gram(picked).some((g) => (dem4Gram.get(g) ?? 0) >= 2)) return "";
-    return " " + picked;
-  }
-  return " " + ds[stableIndex(seedKey, ds.length)];
-}
-
-function moTaQuanHeDaiVan(
-  rawQhs: string[],
-  seedKey: string,
-  goi: GoiBatTu,
-  dem4Gram?: Map<string, number>,
-  tre = false,
-): string {
-  if (!rawQhs.length) return "";
-  const blob = rawQhs.map((x) => x.toLowerCase()).join(" ");
-  const nhom: "xung" | "khac" | "hop" = blob.includes("xung")
-    ? "xung"
-    : (blob.includes("hình") || blob.includes("hại") || blob.includes("phá"))
-      ? "khac"
-      : "hop";
-  const ds = (tre ? goi.hangSo.NHAC_QUAN_HE_DAI_VAN_TRE : goi.hangSo.NHAC_QUAN_HE_DAI_VAN)[nhom];
-  if (dem4Gram) {
-    const picked = chonPhuongAnKhongLap(ds, seedKey, dem4Gram);
-    if (trich4Gram(picked).some((g) => (dem4Gram.get(g) ?? 0) >= 2)) return "";
-    return " " + picked;
-  }
-  return " " + ds[stableIndex(seedKey, ds.length)];
-}
-
-function idDaiVan(slug: string, tuoi: string, goi: GoiBatTu): string {
-  const match = String(tuoi).match(/^(\d+)(?:\D+(\d+))?/);
-  const tuoiGiua = match?.[2] ? (Number(match[1]) + Number(match[2])) / 2 : Number(match?.[1] || 0);
-  const duoi = tuoiGiua < 18 ? ".TRE" : tuoiGiua >= 60 ? ".CAO" : "";
-  const mid = `BT.VAN.DV.${slug}${duoi}`;
-  return goi.yLuan[mid] ? mid : `BT.VAN.DV.TY_KIEN${duoi}`;
-}
-
 function taoMucGioiThieu(dt: DacTrungBatTu, soY: string[]): MucBai[] {
   const nc = dt.nhat_chu;
   const nl = dt.nguyet_lenh;
@@ -154,7 +101,6 @@ export function vietBaiVaPhieu(
   goi: GoiBatTu,
 ): KetQuaBatTuNen {
   const bamId = dt.bam_id || dt.ma || "bt";
-  const tuTru = dt.tu_tru;
   const nc = dt.nhat_chu;
   const nl = dt.nguyet_lenh;
   const nh = dt.ngu_hanh;
@@ -250,161 +196,20 @@ export function vietBaiVaPhieu(
     });
   }
 
-  // Chương 10
-  const kC10: KetLuan[] = [];
-  let demK10 = 0;
-  const dem4Gram10 = new Map<string, number>();
-  const dsDv = dt.ds_dai_van || [];
-  const dsLn = dt.ds_luu_nien || [];
-  const dvHien = dt.dai_van_hien_tai;
-
-  const dvCc = dvHien?.can_chi || dsDv[0]?.can_chi || "";
-  const dvTuoi = dvHien?.tuoi || dsDv[0]?.tuoi || "";
-  const dvTt = dvHien?.thap_than_can || dsDv[0]?.thap_than_can || "Tỷ Kiên";
-  const ttSlugDv = TT_SLUG[dvTt] || "TY_KIEN";
-  const dvItemId = idDaiVan(ttSlugDv, dvTuoi, goi);
-  const dvY = goi.yLuan[dvItemId];
-  const dvLoiArr = goi.loi[dvItemId] || [];
-
-  demK10 += 1;
-  const mkDvMo = `K10.${demK10}`;
-  const dvLoiGoc = chonPhuongAnKhongLap(dvLoiArr, `${bamId}|mo-dai-van`, dem4Gram10);
-  const mo10Text = "Bản xem ngay nêu những điều đáng lưu tâm, chưa kết luận vận nào thuận hay khó. " +
-    `Ở chặng ${dvTuoi} tuổi, ${dvLoiGoc[0].toLowerCase() + dvLoiGoc.slice(1)}`;
-  ganThem4Gram(dem4Gram10, mo10Text);
-
-  const kDvMo: KetLuan = {
-    ma: mkDvMo,
-    chuong: 10,
-    muc: "Tổng quan nhịp chuyển vận",
-    loi: mo10Text,
-    canCu: `đại vận ${dvCc}; ${nc.can} ngày; ${nl.chi} tháng`,
-    canh: hs.CANH_THEO_CHUONG["10"],
-    dieuKien: `Đại vận hiện tại ${dvCc} mang thiên can ${dvTt}`,
-    doChac: "xu hướng",
-    truong: { y_luan_id: dvItemId, nguon: (dvY.nguon_can_cu || []).join("; "), soat: "dat" },
-    viecNenLam: String(dvY.viec_nen_lam || ""),
-    ly: String(dvY.ly || ""),
-  };
-  kC10.push(kDvMo);
-
-  const hangDv: string[][] = [];
-  for (const dv of dsDv) {
-    const ttDvRow = dv.thap_than_can || "";
-    const slugRow = TT_SLUG[ttDvRow] || "TY_KIEN";
-    const rowId = idDaiVan(slugRow, dv.tuoi || "", goi);
-    const tomDv = chonPhuongAnKhongLap(goi.loi[rowId] || [], `${bamId}|${rowId}|${dv.thu_tu ?? 0}`, dem4Gram10);
-    ganThem4Gram(dem4Gram10, tomDv);
-    const qhs = dv.quan_he_voi_nguyen_cuc || [];
-    const qhNgan = qhs.length ? moTaQuanHeDaiVan(qhs, `${bamId}|dv|${dv.thu_tu ?? 0}`, goi, dem4Gram10, rowId.endsWith(".TRE")) : "";
-    ganThem4Gram(dem4Gram10, qhNgan);
-    hangDv.push([dv.can_chi || "", `${dv.tuoi || ""} tuổi`, `${dv.tu || ""} - ${dv.den || ""}`, `${ttDvRow}: ${tomDv}${qhNgan}`]);
-  }
-
-  const conTungNam: MucBai[] = [];
-  const namVanList: NamVan[] = [];
-  for (const ln of dsLn) {
-    const namSo = ln.nam;
-    const canChiLn = ln.can_chi || "";
-    const ttLn = ln.thap_than_can || "Tỷ Kiên";
-    const lnId = goi.yLuan[`BT.VAN.LN.${TT_SLUG[ttLn] || "TY_KIEN"}`]
-      ? `BT.VAN.LN.${TT_SLUG[ttLn] || "TY_KIEN"}`
-      : "BT.VAN.LN.TY_KIEN";
-    const lnY = goi.yLuan[lnId];
-    const cacPaLn = (goi.loi[lnId] || []).map(String).filter((s) => s.trim().length > 0);
-    const loiLn = chonPhuongAnKhongLap(cacPaLn, `${bamId}|${lnId}|${namSo}`, dem4Gram10);
-
-    const giaoVan = ln.giao_van_trong_nam || [];
-    const ghiChuGv = giaoVan.length ? ` Trong năm có mốc chuyển sang chặng mới (${giaoVan[0]}).` : "";
-    const theoDv = ln.theo_dai_van || [];
-    const rawQhLn = theoDv[0]?.quan_he || [];
-    const qhNamTxt = moTaQuanHeNam(rawQhLn, `${bamId}|qh|${namSo}`, goi, dem4Gram10);
-
-    const doanNam = `${loiLn.trim()}${ghiChuGv}${qhNamTxt}`;
-    ganThem4Gram(dem4Gram10, doanNam);
-
-    demK10 += 1;
-    const mkLn = `K10.${demK10}`;
-    kC10.push({
-      ma: mkLn,
-      chuong: 10,
-      muc: "Điểm nhấn từng năm",
-      loi: doanNam,
-      canCu: `lưu niên ${canChiLn} (${namSo}); ${nc.can} ngày; ${tuTru[2].chi} ngày`,
-      canh: hs.CANH_THEO_CHUONG["10"],
-      dieuKien: `Lưu niên ${namSo} (${canChiLn}) mang thiên can ${ttLn}`,
-      doChac: "xu hướng",
-      truong: { y_luan_id: lnId, nguon: (lnY.nguon_can_cu || []).join("; "), soat: "dat" },
-      moc: String(namSo),
-      viecNenLam: String(lnY.viec_nen_lam || ""),
-      ly: String(lnY.ly || ""),
-    });
-
-    conTungNam.push({
-      ten: `Năm ${namSo} (${canChiLn})`,
-      khoi: [{ kieu: "doan", text: doanNam, maK: [mkLn] }],
-      con: [],
-    });
-
-    const cuaSoLn: { tu: string; den: string; y: string }[] = [];
-    for (const lm of ln.luu_nguyet || []) {
-      const qhLm = lm.quan_he || [];
-      const ghiLm = lm.ghi_chu || [];
-      if (qhLm.length || ghiLm.length) {
-        let yCs = `Tháng ${lm.thang} (${lm.tiet}, ${lm.can_chi} - ${lm.thap_than_can})`;
-        if (qhLm.length) yCs += `: ${qhLm[0].split(";")[0]}`;
-        cuaSoLn.push({ tu: (lm.tu || "").slice(0, 5), den: (lm.den || "").slice(0, 5), y: yCs });
-      }
-      if (cuaSoLn.length >= 3) break;
-    }
-    if (!cuaSoLn.length && (ln.luu_nguyet || []).length) {
-      const lm0 = ln.luu_nguyet[0];
-      cuaSoLn.push({
-        tu: (lm0.tu || "").slice(0, 5),
-        den: (lm0.den || "").slice(0, 5),
-        y: `Tháng ${lm0.thang} (${lm0.tiet}, ${lm0.can_chi} - ${lm0.thap_than_can})`,
-      });
-    }
-
-    namVanList.push({
-      nam: namSo,
-      chuDe: `${canChiLn} (${ttLn}): ${String(lnY.ly || loiLn)}`,
-      cuaSo: cuaSoLn,
-      viecNenLam: String(lnY.viec_nen_lam || ""),
-    });
-  }
-
-  demK10 += 1;
-  const mkTk = `K10.${demK10}`;
-  const tkText = [
-    "Mỗi chặng tuổi đặt ra những mối quan tâm khác nhau. Hãy đọc các năm trong hoàn cảnh sống của mình, tránh quyết định việc lớn chỉ từ một vài lời luận.",
-    "Những điều nêu ở đây là gợi ý để suy ngẫm về các bước chuyển trong đời. Khi lựa chọn, hoàn cảnh thực tế và điều bạn coi trọng vẫn cần được đặt lên trước.",
-    "Không có một lời khuyên chung phù hợp với mọi lứa tuổi. Bạn có thể đối chiếu từng chặng với việc đã trải qua để nhận ra điều cần chuẩn bị cho mình.",
-  ][stableIndex(`${bamId}|tong-ket`, 3)];
-  kC10.push({
-    ma: mkTk,
-    chuong: 10,
-    muc: "Tổng kết",
-    loi: tkText,
-    canCu: `đại vận ${dvCc}; ${nc.can} ngày; ${nl.chi} tháng`,
-    canh: hs.CANH_THEO_CHUONG["10"],
-    dieuKien: `Tổng hợp nhịp lưu niên trên nền đại vận ${dvCc}`,
-    doChac: "xu hướng",
-    truong: { y_luan_id: dvItemId, nguon: (dvY.nguon_can_cu || []).join("; "), soat: "dat" },
-  });
-
-  chuongPhieu.push({ so: 10, k: kC10, khongDu: [...(hs.KHONG_DU_MAC_DINH["10"] || [])] });
-  chuongBai.push({
-    so: 10,
-    ten: hs.TEN_CHUONG_BT["10"],
-    khoi: [],
-    muc: [
-      { ten: "Tổng quan nhịp chuyển vận", khoi: [{ kieu: "doan", text: mo10Text, maK: [mkDvMo] }], con: [] },
-      { ten: "Bảng đại vận", khoi: [{ kieu: "bang", dau: ["Đại vận", "Tuổi", "Thời gian", "Ý chính"], hang: hangDv }], con: [] },
-      { ten: "Điểm nhấn từng năm", khoi: [], con: conTungNam },
-      { ten: "Tổng kết", khoi: [{ kieu: "doan", text: tkText, maK: [mkTk] }], con: [] },
-    ],
-  });
+  // Chương 10 (Signal Bag đa cạnh + Polarity Override + Age Gate)
+  const c10 = vietChuong10Dong(
+    dt,
+    goi,
+    bamId,
+    hs.CANH_THEO_CHUONG["10"],
+    hs.KHONG_DU_MAC_DINH["10"] || [],
+    hs.TEN_CHUONG_BT["10"],
+  );
+  const dvCc = c10.dv_cc;
+  const dvTuoi = c10.dv_tuoi;
+  const namVanList = c10.nam_van_list;
+  chuongPhieu.push(c10.chuong_phieu_10);
+  chuongBai.push(c10.chuong_bai_10);
 
   const k1Loi = chuongPhieu[0]?.k[0]?.loi || "";
   const loiMoCh1 = k1Loi.trim().split(/(?<=[.!?])\s+/)[0]?.trim() || "";
@@ -416,7 +221,7 @@ export function vietBaiVaPhieu(
     "hướng sinh hóa": hs.GIONG_THAP_THAN[ttThang] || "Cách sống được định hình thêm qua học hỏi và trải nghiệm",
     "biểu hiện": hs.SAN_PHAM_THAP_THAN[ttThang] || "Thành quả từ việc học hỏi và thực hành đều đặn",
     "điểm vướng": nh.hanh_yeu_khuyet.length ? `${nh.hanh_yeu_khuyet.join(", ")} có mặt ít hơn` : "Các hành tương đối đều",
-    "điều hậu": `Sinh tháng ${nl.chi} (${nl.mua})`,
+    "điều hậu": khopRes.nc_dieu_hau || `Sinh tháng ${nl.chi} (${nl.mua})`,
   };
   const dinhGiong = (loiMoCh1 && loiMoCh1 !== netChinh)
     ? loiMoCh1
@@ -436,7 +241,7 @@ export function vietBaiVaPhieu(
   };
 
   const bai: BaiLuan = {
-    tieuDe: `Bài luận nền Bát Tự — Nhật chủ ${nc.can}, tháng ${nl.chi}`,
+    tieuDe: `Bài luận nền Bát Tự · Nhật chủ ${nc.can}, tháng ${nl.chi}`,
     mo: taoMucGioiThieu(dt, khopRes.so_y),
     chuong: chuongBai,
   };

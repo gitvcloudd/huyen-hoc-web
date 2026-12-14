@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chấm 10 cổng chất lượng cho bộ luận Bát Tự nền trên toàn bộ 50 lá số giả (WP8.2b)."""
+"""Chấm 12 cổng chất lượng cho bộ luận Bát Tự nền trên toàn bộ 50 lá số giả (Pha 3A)."""
 from __future__ import annotations
 
 import hashlib
@@ -17,6 +17,7 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(REPO_ROOT / "luan" / "bat_tu" / "ghep"))
 
 import bo_luan  # noqa: E402
+import to_hop  # noqa: E402
 import viet  # noqa: E402
 
 DAC_TRUNG_50 = REPO_ROOT / "luan" / "bat_tu" / "dac_trung" / "dac_trung_50.json"
@@ -33,6 +34,32 @@ FORBIDDEN_PHAM_VI_RE = re.compile(
     r"(dụng thần|hỉ thần|hỷ thần|kỵ thần|đại cát|đại hung|phát tài lớn|tai họa|xui xẻo|đại vận rất tốt|đại vận cực xấu)",
     re.IGNORECASE,
 )
+ROSY_FORBIDDEN_RE = re.compile(
+    r"\b(?:êm xuôi|nhẹ nhõm hơn hẳn|rất thuận lợi|nhẹ nhàng hơn|ít đột phá|đều đều|thuận lợi nhất|hoàn cảnh thuận lợi)\b",
+    re.IGNORECASE,
+)
+SENIOR_FORBIDDEN_RE = re.compile(
+    r"(?:làm việc trong một tổ chức|xoay vòng vốn|tìm việc|nhảy việc|thăng tiến|lời mời góp vốn|sống quá sát với gia đình cha mẹ|Sức ép công việc|Tốc độ phát triển có phần chững lại)",
+    re.IGNORECASE,
+)
+BT_EXTRA_BAD_RE = re.compile(
+    r"(?<![A-Za-zÀ-ỹĐđ])(?:nếp cũ|người gần gũi|đầu óc thực tế|tư duy thực tế|điểm vướng|sức khỏe nền|khám định kỳ|chặng này|chặng đời|Đây là chặng|mối gắn bó|Lá số (?:của bạn |này )?(?:có nội lực|chịu nhiều áp lực|không hề thiếu))(?![A-Za-zÀ-ỹĐđ])",
+    re.IGNORECASE,
+)
+
+
+def _words_lower(text: str) -> list[str]:
+    return re.findall(r"[0-9A-Za-zÀ-ỹĐđ]+", (text or "").lower())
+
+
+def _mo_dau_2(text: str) -> str:
+    ws = _words_lower(text)
+    return " ".join(ws[:2]) if len(ws) >= 2 else (ws[0] if ws else "")
+
+
+def _trigram_set(text: str) -> set[tuple[str, str, str]]:
+    ws = _words_lower(text)
+    return {(ws[i], ws[i + 1], ws[i + 2]) for i in range(max(0, len(ws) - 2))}
 
 
 def _load_lint():
@@ -309,6 +336,7 @@ def cham_50() -> dict[str, Any]:
     cong_dem = Counter()
     tong_tu_ds: list[int] = []
     ti_le_chip_ds: list[float] = []
+    swap_profiles: list[dict[str, Any]] = []
 
     for dt in ds:
         res1 = bo.luan_mot_la_so(dt)
@@ -437,6 +465,94 @@ def cham_50() -> dict[str, Any]:
         bang_dv = bai["chuong"][9]["muc"][1]["khoi"][0]["hang"]
         g10 = ch_ok and len(bang_dv) == len(dt.get("ds_dai_van") or []) and len(pl["nam"]) == len(dt.get("ds_luu_nien") or []) and 1200 <= tong_tu <= 5000
 
+        # 11. Tham gia Tổ hợp động Pattern-First (>= 2 BT.TH.* + có DH- trong coChe) & gom mẫu cho Swap Test
+        so_to_hop_dong = sum(
+            1
+            for cp in pl["chuong"][:9]
+            for k in cp["k"]
+            if str((k.get("truong") or {}).get("y_luan_id") or "").startswith("BT.TH.")
+        )
+        co_dh_coche = any("DH-" in str(cc.get("kyThuat") or "") for cc in (pl.get("coChe") or []))
+        g11 = so_to_hop_dong >= 2 and co_dh_coche
+
+        # Gom văn xuôi trọng tâm (Tổng quan + Ch.1, 3, 4, 5, 7) để chấm Swap Test chéo
+        txt_trong_tam = " ".join(
+            list(pl.get("soY") or [])
+            + [
+                k["text"]
+                for ch_idx in (0, 2, 3, 4, 6)
+                for k in _gom_doan_bai(bai["chuong"][ch_idx].get("muc") or [])
+                if k["text"].strip() != viet.KHUYEN_CAO_7
+            ]
+        )
+        swap_profiles.append({
+            "ma": dt["ma"],
+            "nac_than": int(dt["ngu_hanh"].get("nac_than", 2)),
+            "hanh_troi": dt["ngu_hanh"].get("hanh_troi", ""),
+            "grams3": _trigram_set(txt_trong_tam),
+        })
+
+        # 12. Chống ảo giác (Polarity Override, Dịch Mã, Age Gate) & Tự nhiên tiếng Việt (mở đầu, dấu câu)
+        g12_errs: list[str] = []
+        bag_van = to_hop.xay_signal_bag_van(dt)
+        dv_bag_map = {b["can_chi"]: b for b in bag_van["dai_van"]}
+        prev_dv_op = ""
+        for row in bang_dv:
+            cc_r = str(row[0])
+            body_r = str(row[3]).split(": ", 1)[1] if ": " in str(row[3]) else str(row[3])
+            op_r = _mo_dau_2(body_r)
+            if prev_dv_op and op_r and op_r == prev_dv_op:
+                g12_errs.append(f"Lặp mở đầu Đại vận liền kề '{op_r}' ({cc_r})")
+            prev_dv_op = op_r
+            b_dv = dv_bag_map.get(cc_r)
+            if b_dv:
+                if b_dv["polarity"] in ("NGHICH_BIEN_DONG_MANH", "NGHICH_AP_LUC", "HAI_MAT_BIEN_DONG") or b_dv["phu_uc"] <= -2:
+                    m_rosy = ROSY_FORBIDDEN_RE.search(body_r)
+                    if m_rosy:
+                        g12_errs.append(f"Tô hồng ĐV {cc_r} ({b_dv['polarity']}): '{m_rosy.group(0)}'")
+                if b_dv["nhom_tuoi"] == "cao_tuoi":
+                    m_sen = SENIOR_FORBIDDEN_RE.search(body_r)
+                    if m_sen:
+                        g12_errs.append(f"Lệch tuổi ĐV {cc_r}: '{m_sen.group(0)}'")
+
+        ln_bag_map = {str(b["nam"]): b for b in bag_van["luu_nien"]}
+        prev_ln_op = ""
+        for k_ln in pl["chuong"][9]["k"]:
+            moc = str(k_ln.get("moc") or "")
+            if not moc:
+                continue
+            body_ln = str(k_ln.get("loi") or "")
+            op_ln = _mo_dau_2(body_ln)
+            if prev_ln_op and op_ln and op_ln == prev_ln_op:
+                g12_errs.append(f"Lặp mở đầu Lưu niên liền kề '{op_ln}' ({moc})")
+            prev_ln_op = op_ln
+            b_ln = ln_bag_map.get(moc)
+            if b_ln:
+                if b_ln["polarity"] == "BIEN_DONG_MANH_CAN_PHONG_BI":
+                    m_rosy = ROSY_FORBIDDEN_RE.search(body_ln)
+                    if m_rosy:
+                        g12_errs.append(f"Tô hồng LN {moc}: '{m_rosy.group(0)}'")
+                if b_ln["co_dich_ma"] and not re.search(r"đi lại|di chuyển|dịch chuyển|công tác|thay đổi", body_ln, re.I):
+                    g12_errs.append(f"Thiếu nhắc Dịch Mã LN {moc}")
+                if b_ln["nhom_tuoi"] == "cao_tuoi":
+                    m_sen = SENIOR_FORBIDDEN_RE.search(body_ln)
+                    if m_sen:
+                        g12_errs.append(f"Lệch tuổi LN {moc} ({b_ln['tuoi']}t): '{m_sen.group(0)}'")
+
+        prose_all = " ".join(bai_lines + [str(row[3]) for row in bang_dv])
+        # Kiểm tra không bắn BT.TH.CV.THONG_CAN_VUNG trên Thân nhược (nac_than <= 1)
+        if int(dt["ngu_hanh"].get("nac_than", 2)) <= 1:
+            if any(str((k.get("truong") or {}).get("y_luan_id") or "") == "BT.TH.CV.THONG_CAN_VUNG" for cp in pl["chuong"][:9] for k in cp["k"]):
+                g12_errs.append("Thân nhược nhưng bật BT.TH.CV.THONG_CAN_VUNG")
+        if "—" in prose_all:
+            g12_errs.append("Có dấu gạch dài '—' trong văn xuôi")
+        if re.search(r"\([^)]+\)", prose_all):
+            g12_errs.append(f"Có ngoặc đơn trong văn xuôi: {re.findall(r'\([^)]+\)', prose_all)[:3]}")
+        m_extra = BT_EXTRA_BAD_RE.search(prose_all)
+        if m_extra:
+            g12_errs.append(f"Cụm cần tránh Bát Tự: '{m_extra.group(0)}'")
+        g12 = len(g12_errs) == 0
+
         gates = {
             "g1_truy_nguyen": g1,
             "g2_chip_sang_85": g2,
@@ -448,6 +564,8 @@ def cham_50() -> dict[str, Any]:
             "g8_khuyen_cao_7": g8,
             "g9_pham_vi_0": g9,
             "g10_do_dai_du_chuong": g10,
+            "g11_to_hop_dong": g11,
+            "g12_chong_ao_giac_tu_nhien": g12,
         }
         for k_g, ok in gates.items():
             if ok:
@@ -460,14 +578,32 @@ def cham_50() -> dict[str, Any]:
             "ti_le_chip": tl_chip,
             "max_lap_4": max_lap_4,
             "tong_tu": tong_tu,
+            "so_to_hop_dong": so_to_hop_dong,
             "chan_msgs": chan_msgs[:5],
             "pv_hits": pv_hits[:5],
+            "g12_errs": g12_errs[:5],
         })
+
+    # Tính Swap Test trên các cặp lá số đối nghịch (khác độ mạnh thân <=1 vs >=3 và khác hành trội)
+    swap_scores: list[float] = []
+    for i in range(len(swap_profiles)):
+        for j in range(i + 1, len(swap_profiles)):
+            a, b = swap_profiles[i], swap_profiles[j]
+            if (
+                ((a["nac_than"] <= 1 and b["nac_than"] >= 3) or (a["nac_than"] >= 3 and b["nac_than"] <= 1))
+                and a["hanh_troi"] != b["hanh_troi"]
+            ):
+                ga, gb = a["grams3"], b["grams3"]
+                ov = 100.0 * len(ga & gb) / max(1, min(len(ga), len(gb)))
+                swap_scores.append(ov)
+    swap_tb = round(sum(swap_scores) / max(1, len(swap_scores)), 2)
+    swap_max = round(max(swap_scores) if swap_scores else 0.0, 2)
+    swap_ok = swap_tb <= 18.0
 
     n = len(ds)
     ket_qua = {
         "tong_la_so": n,
-        "dat_tat_ca_10_cong": sum(1 for x in chi_tiet if x["dat_tat_ca"]),
+        "dat_tat_ca_12_cong": sum(1 for x in chi_tiet if x["dat_tat_ca"]),
         "thong_ke_cong": {k: cong_dem[k] for k in sorted(chi_tiet[0]["gates"].keys())},
         "ti_le_chip_min": min(ti_le_chip_ds),
         "ti_le_chip_tb": round(sum(ti_le_chip_ds) / n, 2),
@@ -475,6 +611,10 @@ def cham_50() -> dict[str, Any]:
         "tong_tu_min": min(tong_tu_ds),
         "tong_tu_tb": round(sum(tong_tu_ds) / n, 1),
         "tong_tu_max": max(tong_tu_ds),
+        "swap_cap_doi_nghich": len(swap_scores),
+        "swap_3gram_tb": swap_tb,
+        "swap_3gram_max": swap_max,
+        "swap_dat_18": swap_ok,
         "ca_khong_dat": [x for x in chi_tiet if not x["dat_tat_ca"]][:10],
     }
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
@@ -484,11 +624,11 @@ def cham_50() -> dict[str, Any]:
 
 if __name__ == "__main__":
     kq = cham_50()
-    print(f"DAT_10_CONG: {kq['dat_tat_ca_10_cong']}/{kq['tong_la_so']}")
+    print(f"DAT_12_CONG: {kq['dat_tat_ca_12_cong']}/{kq['tong_la_so']} | SWAP_OK={kq['swap_dat_18']} (tb={kq['swap_3gram_tb']}%, max={kq['swap_3gram_max']}%, {kq['swap_cap_doi_nghich']} cap)")
     for k, v in kq["thong_ke_cong"].items():
         print(f"  {k}: {v}/{kq['tong_la_so']}")
     print(f"Chip sang (%): min={kq['ti_le_chip_min']}, tb={kq['ti_le_chip_tb']}, max={kq['ti_le_chip_max']}")
     print(f"Do dai (tu): min={kq['tong_tu_min']}, tb={kq['tong_tu_tb']}, max={kq['tong_tu_max']}")
     if kq["ca_khong_dat"]:
         print("LOI MAU:", json.dumps(kq["ca_khong_dat"][:3], ensure_ascii=False, indent=2))
-    sys.exit(0 if kq["dat_tat_ca_10_cong"] == kq["tong_la_so"] else 1)
+    sys.exit(0 if (kq["dat_tat_ca_12_cong"] == kq["tong_la_so"] and kq["swap_dat_18"]) else 1)

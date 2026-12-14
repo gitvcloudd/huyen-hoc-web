@@ -65,12 +65,16 @@ def khop(tru):
     if max(tl.values()) < 0.36 and not f['xung'] and max(khoi.values()) < 0.6:
         r.append('TT-01')
     # Hỏa liệt
+    f['ghi_chu_the'] = []
     if (tl['Hỏa'] >= 0.40 and (mua_ha or tl['Hỏa'] >= 0.45)) or (tl['Hỏa'] >= 0.33 and khoi['Hỏa'] >= 0.52 and mua_ha):
         if f['thap']:
             r.append('TT-03')
         else:
             kich = thau(tru, 'Thủy') + chi_co(tru, ['Tý', 'Hợi']) + thau(tru, 'Kim') + chi_co(tru, ['Thân', 'Dậu'])
-            r.append('TT-04' if kich else 'TT-04?')
+            if kich:
+                r.append('TT-04')
+            else:
+                f['ghi_chu_the'].append('Hỏa vượng không thấp thổ thu, chưa thấy Kim/Thủy kích (chưa đủ điều kiện TT-04)')
     # Thủy bôn
     if tl['Thủy'] >= 0.35 and khoi['Thủy'] >= 0.6:
         kich = thau(tru, 'Thổ') + chi_co(tru, ['Mùi', 'Tuất']) + thau(tru, 'Hỏa') + chi_co(tru, ['Ngọ', 'Tỵ'])

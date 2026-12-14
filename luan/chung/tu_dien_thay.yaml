@@ -81,9 +81,9 @@ muc_thay:
     nguon: "05_muc_3"
     muc: chan
   - tranh: "phát huy"
-    dung: "dùng được, có đất"
-    nguon: "05_muc_3"
-    muc: chan
+    dung: "dùng được, có đất (từ đời thường được phép dùng khi tự nhiên)"
+    nguon: "05_muc_3_bat_tu_v3"
+    muc: canh_bao
   - tranh: "giữ nhịp"
     dung: "làm từng bước, không vội"
     nguon: "05_muc_3"
@@ -855,6 +855,156 @@ muc_thay:
   - tranh: "tín hiệu tình cảm"
     dung: "sự quan tâm, lời bày tỏ"
     muc: canh_bao
+
+  # Pha 3 Bát Tự (CHUAN_GIONG_VAN_BAT_TU.md): chặn cụm máy móc, văn công sở và dịch thô.
+  - tranh: "người giao việc"
+    dung: "cấp trên, người quản lý"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "người phụ trách"
+    dung: "người quản lý, cấp trên"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "người cùng làm"
+    dung: "đồng nghiệp, cộng sự"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "buổi trao đổi"
+    dung: "cuộc họp, lúc bàn việc"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "cấu trúc lá số"
+    dung: "lá số, thế cục"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "dòng khí"
+    dung: "(nói thẳng xu hướng và hành vi)"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "đầu ra"
+    dung: "thành quả, sản phẩm, kết quả"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "cửa sổ"
+    dung: "giai đoạn, khoảng thời gian"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "đặt lên bàn"
+    dung: "đưa ra bàn thẳng, trao đổi rõ ràng"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "chạm chuyện"
+    dung: "gặp chuyện, phát sinh việc"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "điểm vướng"
+    dung: "khó khăn, chỗ trở ngại"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "mạch điều hòa"
+    dung: "yếu tố điều hòa, sự cân bằng"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "mạch cân bằng"
+    dung: "sự cân bằng"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "mạch giải nhiệt"
+    dung: "sự điều hòa khí nóng"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "đường chuyển hóa"
+    dung: "hướng phát triển, cách tạo ra kết quả"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "bệ đỡ"
+    dung: "chỗ dựa vững chắc"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "mũi nhọn"
+    dung: "thế mạnh nổi bật"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "điểm thử lửa"
+    dung: "giai đoạn thử thách"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "vùng thể trạng"
+    dung: "sức khỏe, các cơ quan dễ mệt"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "cú xáo trộn"
+    dung: "sự xáo trộn, thay đổi bất ngờ"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "hụt năng lượng"
+    dung: "mệt mỏi, thiếu sức sống"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "kỹ năng lõi"
+    dung: "kỹ năng chuyên môn chính"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "tài sản phòng thủ"
+    dung: "tài sản an toàn, ít rủi ro"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "sức ép mục tiêu"
+    dung: "áp lực công việc"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "phong thái kiểm soát"
+    dung: "thói quen áp đặt, kiểm soát"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "lặp khuôn"
+    dung: "lặp lại cách làm cũ"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "gợi ra"
+    dung: "cho thấy một cách tự nhiên, mở ra"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "thiếu ranh giới"
+    dung: "thiếu sự rạch ròi, phân chia rõ ràng"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "đồng hành sâu sắc"
+    dung: "gắn bó, đi đường dài cùng nhau"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "quản trị rủi ro"
+    dung: "phòng tránh rủi ro, giữ khoản dự phòng"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "lợi nhuận thực nhận"
+    dung: "khoản tiền thực sự giữ lại được"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "xoay vòng vốn"
+    dung: "xoay xở tiền bạc, chi tiêu"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "chịu tải"
+    dung: "gánh vác, chịu áp lực"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "nhìn sắc mặt hoàn cảnh"
+    dung: "quan sát hoàn cảnh"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "va chạm âm ỉ"
+    dung: "bất đồng âm ỉ"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "gia đình va đập"
+    dung: "gia đình căng thẳng"
+    nguon: "bat_tu_pha3"
+    muc: chan
+  - tranh: "chạm tới tiền bạc"
+    dung: "có cơ hội kiếm tiền"
+    nguon: "bat_tu_pha3"
+    muc: chan
 
 # Danh sách từ nhạy cảm theo 05_CHUAN_TIENG_VIET_VA_AUDIT.md mục 6 (D1).
 # Không đưa vào bài nền (chặn tuyệt đối), chỉ giữ ở tab căn cứ.

@@ -40,8 +40,8 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Khéo phối hợp và ít muốn đẩy căng thẳng lên cao, bạn thường làm chắc khi có kế hoạch rõ. Lúc việc dồn bất ngờ, bạn có thể cần người cùng cân nhắc điều nên làm trước."
-      - "Bạn biết lắng nghe và thích nghi, nhưng không nhất thiết phải chiều mọi yêu cầu. Nhận vừa sức sẽ bền hơn cố làm thâu đêm để không phụ lòng người khác."
+      - "Sức tự gánh của bạn có giới hạn khá rõ, nên bạn phát huy tốt nhất khi có kế hoạch mạch lạc và sự phân công hợp lý. Lúc việc dồn bất ngờ, có thêm người đáng tin cùng chia sẻ từng khâu sẽ giúp bạn giữ được phong độ ổn định."
+      - "Bạn biết lắng nghe và thích nghi theo hoàn cảnh, nhưng không nên tự ôm mọi yêu cầu vào mình. Nhận phần việc vừa sức sẽ bền bỉ hơn nhiều so với cố gượng làm quá sức rồi hụt hơi."
   - id: "BT.MANH.THAN.2"
     loai: "cau_bo_sung"
     chuong: 1
@@ -83,7 +83,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Bạn chủ động và bền bỉ, thường muốn tự giải quyết phần khó trước khi nhờ người khác. Điều cần giữ là đừng xem mọi góp ý khác mình như sự cản trở."
-      - "Bạn quen tự gánh trách nhiệm chính và giữ lập trường khá vững trước lời bàn ra tán vào. Để các hợp tác lâu dài thuận lợi, ít tranh chấp thì nên hỏi thêm ý kiến cộng sự trước khi chốt công việc."
+      - "Bạn quen tự gánh trách nhiệm chính và giữ lập trường khá vững vàng trước lời bàn ra tán vào. Để các hợp tác lâu dài thuận lợi, ít tranh chấp thì nên hỏi thêm ý kiến cộng sự trước khi chốt công việc."
   - id: "BT.MANH.THAN.4"
     loai: "cau_bo_sung"
     chuong: 1
@@ -159,7 +159,7 @@ muc_loi:
     nguon_can_cu:
       - "Ngũ hành nổi trội - Thổ"
     ly: "Tỷ lệ Thổ chiếm ưu thế trong lá số, gắn với tính chắc chắn, trọng chữ tín và nhịp đi từng bước."
-    viec_nen_lam: "Chủ động thử nghiệm thay đổi nhỏ định kỳ để tránh giữ nếp cũ quá lâu."
+    viec_nen_lam: "Chủ động thử nghiệm thay đổi nhỏ định kỳ để tránh giữ thói quen cũ quá lâu."
     soat:
       trung_thanh: "dat"
       tu_nhien: 4
@@ -383,7 +383,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Bạn thường cần để ý bữa ăn và cảm giác nặng nề sau những ngày ít vận động. Ăn thong thả, đúng giờ và đi lại nhẹ sẽ dễ duy trì sự thoải mái hơn."
-      - "Ngồi lâu và ăn vội dễ làm sinh hoạt của bạn thiếu nhẹ nhàng. Nên thu xếp bữa ăn đều, vừa sức và có lúc đứng dậy đi lại."
+      - "Ngồi lâu và ăn vội dễ gây cảm giác nặng nề, đầy bụng. Nên thu xếp bữa ăn đều, vừa sức và có lúc đứng dậy đi lại."
   - id: "BT.SK.VUONG.KIM"
     loai: "cau_bo_sung"
     chuong: 7
@@ -555,7 +555,7 @@ muc_loi:
       nguoi_soat: "codex-r15.1"
       ngay: "2026-12-11"
     loi:
-      - "Nền thể trạng của bạn nhìn chung khá ổn định và dễ hồi sức khi giữ nếp sinh hoạt đều. Điều đáng quý là tiếp tục chăm mình cả lúc đang thấy khỏe."
+      - "Nền tảng thể trạng của bạn nhìn chung khá ổn định và dễ hồi sức khi giữ nếp sinh hoạt đều. Điều đáng quý là tiếp tục chăm mình cả lúc đang thấy khỏe."
       - "Bạn thường lấy lại sức khá thuận nếu được ăn ngủ và nghỉ ngơi đúng nếp. Sự ổn định ấy nên được gìn giữ bằng vận động vừa sức mỗi ngày."
   - id: "BT.SK.CHIEN"
     loai: "cau_bo_sung"

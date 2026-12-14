@@ -4,17 +4,21 @@ from __future__ import annotations
 
 from ngon_ngu import (GIONG_DO_MANH, GIONG_THAP_THAN, GIONG_CACH, SAN_PHAM_THAP_THAN,
                       KHONG_PHAI_DU_PHONG, NET_HANH_DU_PHONG, CACH_LAM_THAP_THAN, MOI_TRUONG_THEO_NHOM)
+import json
 import re
 import importlib.util
 from pathlib import Path
 from typing import Any
+import to_hop as to_hop_mod
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 LINT_PATH = REPO_ROOT / "luan" / "chung" / "lint_chu.py"
 LOI_DIR = REPO_ROOT / "luan" / "bat_tu" / "loi"
+DIEU_HAU_PATH = Path(__file__).resolve().parent / "dieu_hau_120.json"
 
 YAML_FILES = [
     "nhat_chu_nguyet_lenh.yaml",
+    "to_hop.yaml",
     "do_manh.yaml",
     "thap_than.yaml",
     "quan_he.yaml",
@@ -72,7 +76,7 @@ CANH_THEO_CHUONG = {
     3: "Công việc và cách tạo giá trị",
     4: "Tiền bạc và tích lũy",
     5: "Tình cảm và đời sống gia đình riêng",
-    6: "Con cái và chặng tuổi về sau",
+    6: "Con cái và tuổi về sau",
     7: "Sức khỏe và nhịp sinh hoạt",
     8: "Chỗ ở, di chuyển và môi trường sống",
     9: "Giấy tờ, cam kết và trách nhiệm",
@@ -121,6 +125,7 @@ class DuLieuBatTu:
         self.lint_mod = _load_lint()
         self.kho: dict[str, dict[str, Any]] = {}
         self.nguon_tep: dict[str, str] = {}
+        self.dieu_hau_120: dict[str, Any] = json.loads(DIEU_HAU_PATH.read_text(encoding="utf-8"))
         for fn in YAML_FILES:
             path = LOI_DIR / fn
             parsed = self.lint_mod.parse_simple_yaml(path.read_text(encoding="utf-8"))
@@ -352,8 +357,18 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         )
 
     # 4. 12 mã thẻ tính cách máy (TT-01..TT-11, TT-04?)
+    thuc_tt = to_hop_mod._dem_thuc_luc_tt(dac_trung)
+    nh_m = thuc_tt["nhom"]
+    ct_m = thuc_tt["ct"]
+    nl_tt = str((tu_tru[1].get("tang_can") or [{}])[0].get("thap_than") or "")
+    hanh_an_map = {"Mộc": "Thủy", "Hỏa": "Mộc", "Thổ": "Hỏa", "Kim": "Thổ", "Thủy": "Kim"}
+    luc_an = float(luc.get(hanh_an_map.get(nc["hanh"], ""), 0.0))
+    co_thuong_quan_troi = ct_m["THUONG_QUAN"] >= 1 and (lo["thuc_thuong"] >= 1 or nl_tt == "Thương Quan")
+
     for ma_raw in nh.get("the_tinh_cach_may") or []:
         if ma_raw in THE_BI_LOAI:
+            continue
+        if ma_raw == "TT-01" and co_thuong_quan_troi:
             continue
         ma_id = "BT.TT.THE.TT-04Q" if ma_raw == "TT-04?" else f"BT.TT.THE.{ma_raw}"
         nhan_hien_thi = "TT-04" if ma_raw == "TT-04?" else ma_raw
@@ -367,15 +382,16 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         )
 
     # 5. Tổ hợp Học tập (Ch 1), Nghề nghiệp (Ch 3), Tài chính (Ch 4), Nguyên tắc (Ch 9)
-    if tong["quan_sat"] >= 1 and tong["an"] >= 1:
-        them("BT.TT.HV.QUAN_AN", _can_cu_nhom(dac_trung, {"quan_sat", "an"}), "Có Quan Sát và Ấn trong nguyên cục (HV-01)", diem=14.0)
-    if tong["thuc_thuong"] >= 2 or lo["thuc_thuong"] >= 1:
+    # Chỉ kích hoạt trên Thập Thần có thực lực (lộ can hoặc bản khí địa chi) để tránh trùng lặp trên dư khí mờ!
+    if nh_m["quan_sat"] >= 1 and nh_m["an"] >= 1 and luc_an >= 0.12:
+        them("BT.TT.HV.QUAN_AN", _can_cu_nhom(dac_trung, {"quan_sat", "an"}), "Có Quan Sát và Ấn lộ hoặc đắc bản khí (HV-01)", diem=14.0)
+    if nh_m["thuc_thuong"] >= 2 or lo["thuc_thuong"] >= 1:
         them("BT.TT.HV.THUC_THUONG", _can_cu_nhom(dac_trung, {"thuc_thuong"}), "Thực Thương hiện rõ trong cục (HV-07)", diem=13.5)
-    if tong["an"] >= 1 and tong["thuc_thuong"] >= 1:
+    if nh_m["an"] >= 1 and nh_m["thuc_thuong"] >= 1 and (lo["thuc_thuong"] >= 1 or lo["an"] >= 1) and luc_an >= 0.12:
         them("BT.TT.HV.AN_THUONG", _can_cu_nhom(dac_trung, {"an", "thuc_thuong"}), "Ấn và Thực Thương cùng có lực (HV-06)", diem=13.0)
     if lo["tai"] >= 1 and lo["an"] >= 1:
         them("BT.TT.HV.TAI_PHA_AN", _can_cu_nhom(dac_trung, {"tai", "an"}), "Tài và Ấn cùng lộ trên thiên can (HV-08)", diem=12.5)
-    if tong["ty_kiep"] >= 3:
+    if nh_m["ty_kiep"] >= 2:
         them("BT.TT.HV.TY_KIEP", _can_cu_nhom(dac_trung, {"ty_kiep"}), "Tỷ Kiếp nhiều trong nguyên cục (HV-09)", diem=12.0)
     if float(luc.get("Kim", 0)) + float(luc.get("Thủy", 0)) >= 0.48:
         them("BT.TT.HV.LY_KY", cc_tu_tru, "Tỷ trọng Kim Thủy cao trong cục (HV-10)", diem=11.0)
@@ -383,42 +399,42 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         them("BT.TT.HV.VAN_NGON", cc_tu_tru, "Tỷ trọng Mộc Hỏa cao trong cục (HV-10)", diem=11.0)
 
     # Nghề nghiệp (Ch 3)
-    if tong["thuc_thuong"] >= 2:
+    if nh_m["thuc_thuong"] >= 2:
         them("BT.TT.NG.CHUYEN_MON", _can_cu_nhom(dac_trung, {"thuc_thuong"}), "Thực Thương có lực tạo hướng chuyên môn (NG-05)", diem=18.0)
-    if tong["tai"] >= 1 and (tong["thuc_thuong"] >= 1 or tong["an"] >= 1):
-        them("BT.TT.NG.KINH_DOANH", _can_cu_nhom(dac_trung, {"tai", "thuc_thuong"}), "Tài phối Thực Thương hoặc Ấn (NG-02)", diem=17.0)
-    if tong["quan_sat"] >= 1 and tong["an"] >= 1:
+    if nh_m["tai"] >= 1 and (nh_m["thuc_thuong"] >= 1 or lo["tai"] >= 1):
+        them("BT.TT.NG.KINH_DOANH", _can_cu_nhom(dac_trung, {"tai", "thuc_thuong"}), "Tài lộ hoặc phối Thực Thương (NG-02)", diem=17.0)
+    if nh_m["quan_sat"] >= 1 and nh_m["an"] >= 1:
         them("BT.TT.NG.TO_CHUC", _can_cu_nhom(dac_trung, {"quan_sat", "an"}), "Quan Sát kết hợp Ấn (NG-07)", diem=17.5)
-    if ct["THUC_THAN"] >= 1 and tong["an"] >= 1:
+    if ct["THUC_THAN"] >= 1 and nh_m["an"] >= 1 and nh_m["thuc_thuong"] >= 1:
         them("BT.TT.NG.GIANG_DAY", _can_cu_nhom(dac_trung, {"thuc_thuong", "an"}), "Thực Thần phối Ấn (NG-10)", diem=15.0)
-    if tong["quan_sat"] >= 2 and (tong["thuc_thuong"] >= 1 or tong["ty_kiep"] >= 2):
+    if nh_m["quan_sat"] >= 2 and (nh_m["thuc_thuong"] >= 1 or nh_m["ty_kiep"] >= 2):
         them("BT.TT.NG.KY_LUAT", _can_cu_nhom(dac_trung, {"quan_sat", "ty_kiep"}), "Quan Sát đi cùng chế hóa hoặc Tỷ Kiếp (NG-09)", diem=15.5)
-    if tong["ty_kiep"] >= 3:
+    if nh_m["ty_kiep"] >= 2:
         them("BT.TT.NG.TU_DO", _can_cu_nhom(dac_trung, {"ty_kiep"}), "Tỷ Kiếp nhiều chuộng tự chủ (NG-04)", diem=14.5)
 
     # Tài chính (Ch 4)
     if tong["tai"] == 0:
         them("BT.TT.TI.KHONG_TAI", cc_tu_tru, "Nguyên cục không có Tài lộ rõ hay tàng rõ", diem=21.0, bat_buoc=True)
     else:
-        if tong["thuc_thuong"] >= 1:
+        if nh_m["thuc_thuong"] >= 1 and nh_m["tai"] >= 1 and nac_than == 2:
             them("BT.TT.TI.THUC_SINH_TAI", _can_cu_nhom(dac_trung, {"thuc_thuong", "tai"}), "Thực Thương và Tài cùng hiện diện (TI-04)", diem=19.0)
-        if tong["quan_sat"] >= 1:
-            them("BT.TT.TI.TAI_QUAN", _can_cu_nhom(dac_trung, {"tai", "quan_sat"}), "Tài và Quan Sát cùng có trong cục (TI-01)", diem=18.5)
+        if nh_m["tai"] >= 1 and nh_m["quan_sat"] >= 1:
+            them("BT.TT.TI.TAI_QUAN", _can_cu_nhom(dac_trung, {"tai", "quan_sat"}), "Tài và Quan Sát cùng hiện rõ trong cục (TI-01)", diem=18.5)
         if lo["tai"] == 0 and tong["tai"] >= 1:
             them("BT.TT.TI.TAI_AN", _can_cu_nhom(dac_trung, {"tai"}), "Tài tàng trong địa chi, không lộ thiên can (TI-06)", diem=19.5)
-        if tong["ty_kiep"] >= 2:
+        if nh_m["ty_kiep"] >= 2 and tong["tai"] >= 1:
             them("BT.TT.TI.TY_KIEP_TRANH", _can_cu_nhom(dac_trung, {"ty_kiep", "tai"}), "Tỷ Kiếp nhiều cùng gặp Tài (TI-13)", diem=17.5)
-        if tong["tai"] >= 2 and tong["an"] >= 1:
+        if nh_m["tai"] >= 2 and nh_m["an"] >= 1:
             them("BT.TT.TI.TAI_PHA_AN_CHI", _can_cu_nhom(dac_trung, {"tai", "an"}), "Tài nhiều gặp Ấn (TI-15)", diem=16.5)
 
     # Nguyên tắc (Ch 9)
-    if tong["quan_sat"] >= 1 and (tong["an"] >= 1 or tong["thuc_thuong"] >= 1):
+    if nh_m["quan_sat"] >= 1 and (nh_m["an"] >= 1 or nh_m["thuc_thuong"] >= 1):
         them("BT.TT.NT.QUAN_AN_GIAY_TO", _can_cu_nhom(dac_trung, {"quan_sat", "an"}), "Quan Sát có Ấn hoặc Thực kèm theo (PL-03)", diem=16.0)
-    if tong["quan_sat"] >= 3 or (tong["quan_sat"] >= 1 and tong["an"] == 0):
+    if nh_m["quan_sat"] >= 2 or (nh_m["quan_sat"] >= 1 and nh_m["an"] == 0):
         them("BT.TT.NT.CANH_BAO_QUAN_SAT", _can_cu_nhom(dac_trung, {"quan_sat"}), "Quan Sát mạnh hoặc thiếu lớp Ấn đệm (PL-01)", diem=15.0)
-    if tong["ty_kiep"] >= 2 and tong["tai"] >= 1:
+    if nh_m["ty_kiep"] >= 2 and tong["tai"] >= 1:
         them("BT.TT.NT.THOA_THUAN_TIEN", _can_cu_nhom(dac_trung, {"ty_kiep", "tai"}), "Tỷ Kiếp đối diện Tài (PL-02)", diem=15.5)
-    if tong["thuc_thuong"] >= 2:
+    if nh_m["thuc_thuong"] >= 2:
         them("BT.TT.NT.THUC_THUONG_TRACH_NHIEM", _can_cu_nhom(dac_trung, {"thuc_thuong"}), "Thực Thương nổi bật đề cao chất lượng tay nghề", diem=13.5)
 
     # 6. Quan hệ nguyên cục
@@ -505,7 +521,7 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
             them("BT.LT.SAO.LO_GIO", f"{tu_tru[3]['can']} giờ", "Sao phối ngẫu tập trung ở trụ Giờ (TY-10)", diem=17.0)
 
     for ma_hn in lt.get("goi_y_ma") or []:
-        if ma_hn in THE_BI_LOAI:
+        if ma_hn in THE_BI_LOAI or ma_hn in ("HN-01", "HN-07"):
             continue
         them(
             f"BT.LT.THE.{ma_hn}",
@@ -584,7 +600,20 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
     else:
         them("BT.TS.KV.KHONG", cc_tu_tru, "Bốn trụ không rơi Không Vong", diem=14.0)
 
-    # 9. Phân tích cơ cấu bộ máy & cơ chế nền cho Phiếu luận
+    # 8b. Tầng Tổ hợp động Pattern-First (40 tổ hợp trên 5 nhóm, điểm ưu tiên 28..34)
+    dh_info = to_hop_mod.phan_tich_dieu_hau(dac_trung, dl.dieu_hau_120)
+    th_specs = to_hop_mod.khop_to_hop_dong(dac_trung, dem, qh_noi_bat, dh_info)
+    for sp in th_specs:
+        them(sp["id"], sp["can_cu"], sp["dieu_kien"], diem=sp["diem"], bat_buoc=sp["bat_buoc"])
+
+    # Bảo đảm không chương nào bị rỗng trên các lá số biên ngoài tập 50 ca
+    if not any(u["chuong"] == 4 for u in ung_vien):
+        fb4 = "BT.TT.TI.THUC_SINH_TAI" if tong["thuc_thuong"] >= 1 else ("BT.TT.TI.TAI_QUAN" if tong["quan_sat"] >= 1 else "BT.TT.TI.TAI_AN")
+        them(fb4, _can_cu_nhom(dac_trung, {"tai"}), "Dấu hiệu quản lý tài chính trong nguyên cục", diem=10.0)
+    if not any(u["chuong"] == 9 for u in ung_vien):
+        them("BT.TT.NT.THUC_THUONG_TRACH_NHIEM", cc_tu_tru, "Nguyên tắc giữ chữ tín và trách nhiệm công việc", diem=10.0)
+
+    # 9. Phân tích cơ cấu bộ máy & Tổng quan động (coChe, chanDung, soY bám tổ hợp thật)
     can_str = " ".join(f"{t['can']} ({t['thap_than_can']})" for t in tu_tru)
     chi_str = " ".join(f"{t['chi']} ({t['hanh_chi']})" for t in tu_tru)
     cach_uv = dac_trung.get("cach_may_ung_vien") or {}
@@ -603,81 +632,10 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         },
     }
 
-    co_che: list[dict[str, Any]] = []
-    if cach_uv.get("cach"):
-        co_che.append({
-            "ma": "C1",
-            "kyThuat": f"{cc_co_ban} · Định hướng cách cục sơ bộ: {cach_uv['cach']} ({cach_uv.get('cach_lay', 'chờ xét')})",
-            "doiThuong": "Nền khí tháng sinh gợi ra cách làm việc và hướng tạo giá trị phù hợp nhất với bạn",
-            "chuongChu": 3,
-            "bieuHien": "Học đúng hướng sở trường, tránh ôm đồm việc trái tính",
-        })
-    co_che.append({
-        "ma": "C2",
-        "kyThuat": f"{cc_tu_tru} · Ngũ hành trội {hanh_troi} ({round(float(luc.get(hanh_troi, 0)) * 100)}%)"
-        + (f", ít {', '.join(yeu_khuyet)}" if yeu_khuyet else ""),
-        "doiThuong": "Sự phân bố năm hành gợi những lưu ý về nếp ăn ngủ và cách giữ sức bền hằng ngày",
-        "chuongChu": 7,
-        "bieuHien": "Điều chỉnh nhịp nghỉ ngơi và thói quen ăn uống để giữ sức bền",
-    })
-    if qh_noi_bat:
-        cap_lbl, dt_str, cc_qh = qh_noi_bat[0]
-        co_che.append({
-            "ma": "C3",
-            "kyThuat": f"Tương tác {cap_lbl}: {cc_qh}",
-            "doiThuong": "Các mối liên hệ trong lá số gợi những bước chuyển về hoàn cảnh sống và quan hệ gần gũi",
-            "chuongChu": 5 if "Ngày" in cap_lbl else 2,
-            "bieuHien": "Cần thỏa thuận rõ ràng và giữ khoảng đệm bình tĩnh khi xảy ra bất đồng",
-        })
-    if dm_tb:
-        dm_chips = "; ".join(
-            f"{tu_tru[tru_idx_map[t][0]]['chi']} {tru_idx_map[t][1]}"
-            for t in dm_tb if t in tru_idx_map
-        ) or cc_tu_tru
-        co_che.append({
-            "ma": "C4",
-            "kyThuat": f"{dm_chips} · Dịch Mã tại trụ {', '.join(dm_tb)}",
-            "doiThuong": "Công việc hoặc chỗ ở thường gắn với việc đi lại, công tác xa hoặc thay đổi môi trường",
-            "chuongChu": 8,
-            "bieuHien": "Chủ động chuẩn bị sức khỏe và lịch trình cho những đợt thay đổi nơi làm việc",
-        })
-
-    # Chân dung từ thẻ tính cách đã khớp (gán chuỗi chip A5 trong truong 'tu', mỗi thẻ một câu đối chứng riêng)
-    chan_dung: list[dict[str, Any]] = []
-    for uv in ung_vien:
-        if uv["id"].startswith("BT.TT.THE.") and len(chan_dung) < 3:
-            item = uv["item"]
-            cd_str = str(item.get("net_rieng") or item["loi"][0].split(". ")[0]).strip()
-            idx_cd = len(chan_dung)
-            chan_dung.append({
-                "ma": f"CD{idx_cd + 1}",
-                "net": cd_str,
-                "khongPhai": str(item.get("khong_phai") or KHONG_PHAI_DU_PHONG.get(nc["hanh"], "không có chính kiến riêng")),
-                "tu": uv["can_cu"],
-            })
-    if not chan_dung:
-        cau_loi = re.split(r"(?<=[.!?])\s+", str(dl.kho[core_id]["loi"][0]).strip())
-        net_du_phong = cau_loi[1] if len(cau_loi) > 1 else f"{cau_loi[0]} {NET_HANH_DU_PHONG[nc['hanh']]}"
-        chan_dung.append({
-            "ma": "CD1",
-            "net": net_du_phong,
-            "khongPhai": KHONG_PHAI_DU_PHONG.get(nc["hanh"], "không có chính kiến riêng"),
-            "tu": cc_co_ban,
-        })
-
-    # Tóm tắt 2 đoạn đầy đặn cho mở bài Tổng quan (mỗi câu <= 25 chữ qua cổng lint_chu, không lộ thuật ngữ máy)
-    cach_txt = cach_uv.get("cach") or ""
-    do_manh = GIONG_DO_MANH.get(str(nh.get("nac_than", 2)), GIONG_DO_MANH["2"])
-    giong_viec = GIONG_THAP_THAN.get(tt_lo.get("thang")) or GIONG_CACH.get(cach_txt) or "Bạn cần thử sức thực tế để nhận ra cách làm phù hợp với mình."
-    phan_yeu = f"Hành {hanh_troi} nổi trội; {', '.join(yeu_khuyet)} có mặt ít hơn trong bốn trụ." if yeu_khuyet else f"Hành {hanh_troi} nổi trội, các hành còn lại không quá chênh lệch."
-    from ngon_ngu import GIONG_QUAN_HE
-    qh_dau = qh_noi_bat[0][1].lower() if qh_noi_bat else ""
-    nhom_qh_tom_tat = "it" if not qh_dau else "xung" if "xung" in qh_dau else "khac" if any(s in qh_dau for s in ("hình", "hại", "phá")) else "hop"
-    phan_qh = GIONG_QUAN_HE[nhom_qh_tom_tat]
-    so_y = [
-        f"Nhật chủ {nc['can']}, sinh tháng {nl['chi']} ({nl['mua']}). {do_manh} {phan_yeu}",
-        f"{giong_viec} {phan_qh}",
-    ]
+    tq_dong = to_hop_mod.xay_tong_quan_dong(dac_trung, dl.kho, dh_info, th_specs, ung_vien, qh_noi_bat)
+    co_che = tq_dong["co_che"]
+    chan_dung = tq_dong["chan_dung"]
+    so_y = tq_dong["so_y"]
 
     # d3 & h7 đúng khóa KhungLuan.tsx
     yeu_chinh = hanh_troi
@@ -706,6 +664,7 @@ def khop_la_so(dac_trung: dict[str, Any], dl: DuLieuBatTu) -> dict[str, Any]:
         "co_che": co_che,
         "chan_dung": chan_dung,
         "so_y": so_y,
+        "nc_dieu_hau": tq_dong["nc_dieu_hau"],
         "d3": d3,
         "h7": h7,
         "qh_noi_bat": qh_noi_bat,

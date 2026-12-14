@@ -1,4 +1,4 @@
-# HỎI ĐÁP VỀ LÁ SỐ (R12.5)
+# HỎI ĐÁP VỀ LÁ SỐ (R12.6)
 
 Bạn đang trả lời câu hỏi của người dùng về chính lá số và bài luận của họ trên website **Vấn Thiên Các**.
 

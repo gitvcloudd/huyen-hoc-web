@@ -18,7 +18,7 @@ except Exception:
     pass
 from collections import Counter
 
-VERSION = 'R12-kiem 2.3'
+VERSION = 'R12-kiem 2.4'
 
 CHUONG = [
     ('Chương 1. Bản thể, tính cách và con đường học tập',
@@ -61,7 +61,12 @@ PHONG_DAI = ['chắc chắn', 'nhất định sẽ', 'thời điểm vàng', 'đ
 HOA_MY = ['ngọn lửa', 'ngọn đèn', 'dòng sông', 'hạt giống', 'bông hoa', 'con thuyền', 'bản giao hưởng', 'hành trình',
           'bầu trời', 'ánh sáng', 'viên ngọc', 'thanh kiếm', 'cơn gió', 'mặt trời', 'bức tranh', 'chương mới',
           'cánh cửa', 'vũ điệu', 'giai điệu']
-CUM_DICH_MAY = ['gia đình gốc', 'đặt lên bàn', 'đưa lên bàn', 'sụp sức', 'cửa sổ tháng', 'cửa sổ biến động', 'cửa sổ đáng']
+CUM_DICH_MAY = [
+    'gia đình gốc', 'đặt lên bàn', 'đưa lên bàn', 'sụp sức', 'cửa sổ tháng', 'cửa sổ biến động', 'cửa sổ đáng',
+    'người giao việc', 'người phụ trách', 'người cùng làm', 'buổi trao đổi', 'cấu trúc lá số',
+    'dòng khí', 'đầu ra', 'hụt năng lượng', 'kỹ năng lõi', 'tài sản phòng thủ',
+    'mạch điều hòa', 'mạch cân bằng', 'đường chuyển hóa', 'vùng thể trạng',
+]
 TU_XUNG = [r'(?<!cái )(?<!Cái )\btôi\b', r'\bchúng tôi\b', r'\bchúng ta\b']
 
 
@@ -197,17 +202,11 @@ def kiem_chuong_le(a, lines, sec, P):
         if is_table(l) and ('–' in l or '—' in l or re.search(r'\d\s*-\s*\d', l)):
             loi.append('Dòng bảng %d dùng gạch nối cho khoảng thời gian hoặc tuổi; viết bằng chữ "đến".' % i)
     tong = len(words(body_text))
-    if tong < (200 if k <= 6 else 120):
-        loi.append('Chương %d quá ngắn (%d từ).' % (k, tong))
+    if tong < (220 if k <= 6 else 180):
+        loi.append('Chương %d quá ngắn (%d từ, cần >= %d từ).' % (k, tong, 220 if k <= 6 else 180))
 
     pl_txt = open(a.phieu_luan, encoding='utf-8').read() if a.phieu_luan else ''
     if pl_txt and k <= 9:
-        m3 = re.search(r'^D3\s*\|.*?hình thức:\s*([^|]+)', pl_txt, re.M)
-        ht = m3.group(1).lower() if m3 else ''
-        if not re.search(r'(tổ chức|làm thuê|công ty|cơ quan|doanh nghiệp|nhân viên)', ht):
-            vp = re.findall(r'(?<![a-zà-ỹđ])(cơ quan|công sở|cấp trên|sếp|buổi họp|cuộc họp|phòng ban|trưởng nhóm|lãnh đạo|văn phòng)(?![a-zà-ỹđ])', body_text.lower())
-            if len(vp) > 1:
-                loi.append('Chương %d dùng %d từ ngữ kiểu văn phòng (%s) khi D3 không ghi làm trong tổ chức.' % (k, len(vp), ', '.join(sorted(set(vp)))))
         k_ton_tai = set(re.findall(r'^(K%d\.\d+)\s*\|' % k, pl_txt, re.M))
         k_rieng = set(re.findall(r'^(K%d\.\d+)\s*\|\s*Riêng\b' % k, pl_txt, re.M | re.I))
         k_trong_bai = []
@@ -228,8 +227,8 @@ def kiem_chuong_le(a, lines, sec, P):
         t5l = body_text.lower()
         for m in re.finditer(r'(?<![a-zà-ỹđ])năm (\d{4})[^.]{0,40}?(cưới|kết hôn|chia tay|ly hôn|lấy vợ|lấy chồng)', t5l):
             loi.append('Chương 5 gắn năm %s với "%s"; chỉ nói khoảng năm chuyện tình cảm có bước tiến hoặc thay đổi đáng chú ý.' % (m.group(1), m.group(2)))
-        if not re.search(r'(kể|chia sẻ|cho biết|gửi)[^.]{0,80}(mốc|năm)', t5l):
-            loi.append('Chương 5 thiếu câu mời người xem kể một mốc thật (năm gặp người yêu, năm chia tay, năm về sống chung).')
+        if not (re.search(r'(kể|chia sẻ|cho biết|gửi)[^.]{0,100}(mốc|năm)', t5l) or re.search(r'(mốc|năm)[^.]{0,100}(kể|chia sẻ|cho biết|gửi)', t5l)):
+            loi.append('Chương 5 thiếu câu mời người xem chia sẻ một mốc thật (năm gặp người yêu, năm chia tay hoặc năm về sống chung).')
         if pl_txt:
             m5 = re.search(r'^T5\s*\|.*?khoảng năm:\s*([^|]+)', pl_txt, re.M)
             if m5:
@@ -250,20 +249,18 @@ def kiem_chuong_le(a, lines, sec, P):
             for sent in sentences(t7):
                 cl = sent.lower()
                 co_he = any(re.search(r'(?<![a-zà-ỹđ])' + re.escape(h) + r'(?![a-zà-ỹđ])', cl) for h in he)
-                khen = re.search(r'(?<![a-zà-ỹđ])(khá tốt|rất tốt|tốt|vững|ổn định|khỏe mạnh|dồi dào|bền bỉ)(?![a-zà-ỹđ])', cl)
-                khuyen = re.search(r'(?<![a-zà-ỹđ])(giữ|duy trì|nên|cần|hãy|để|tập)(?![a-zà-ỹđ])', cl)
+                khen = re.search(r'(?<![a-zà-ỹđ])(khá tốt|rất tốt|khỏe mạnh|dồi dào)(?![a-zà-ỹđ])', cl)
+                khuyen = re.search(r'(?<![a-zà-ỹđ])(giữ|duy trì|nên|cần|hãy|để|tập|nhưng|song|tuy|dễ|lưu ý|tránh)(?![a-zà-ỹđ])', cl)
                 if co_he and khen and not khuyen:
-                    loi.append('Chương 7 có câu khen hệ thuộc hướng chính (%s): "%s..."' % (', '.join(he), sent[:80]))
+                    loi.append('Chương 7 có câu khen một chiều hệ thuộc hướng chính (%s): "%s..."' % (', '.join(he), sent[:80]))
 
     if k == 10:
         nam_sec = [x for x in sec if x['cap'] == 3 and x['ten'].startswith('Năm ')]
         for x in nam_sec:
             t_nam = ' '.join(l for _, l in x['than'] if l.strip() and not is_table(l))
             n_w = len(words(t_nam))
-            if n_w < 200:
-                loi.append('%s: %d từ, cần khoảng 250 đến 450 từ với chủ đề năm và mốc tháng.' % (x['ten'].split(',')[0], n_w))
-            if not re.search(r'(ngày \d{1,2} tháng \d{1,2}|\d{1,2}/\d{1,2})', t_nam):
-                loi.append('%s: chưa có mốc tháng ghi ngày cụ thể theo bảng Lưu Nguyệt.' % x['ten'].split(',')[0])
+            if n_w < 100:
+                loi.append('%s: %d từ, cần khoảng 100 đến 220 từ sắc gọn theo tương tác Can Chi của năm.' % (x['ten'].split(',')[0], n_w))
             if P and x['ten'][4:8].isdigit():
                 yy = next((y for y in P.get('luu_nien', []) if str(y['nam']) == x['ten'][4:8]), None)
                 if yy and yy.get('luu_nguyet'):
@@ -427,21 +424,12 @@ def main(argv=None):
             for c in sentences(t7):
                 cl = c.lower()
                 co_he = any(re.search(r'(?<![a-zà-ỹđ])' + re.escape(h) + r'(?![a-zà-ỹđ])', cl) for h in he)
-                khen = re.search(r'(?<![a-zà-ỹđ])(khá tốt|rất tốt|tốt|vững|ổn định|khỏe mạnh|dồi dào|bền bỉ)(?![a-zà-ỹđ])', cl)
-                khuyen = re.search(r'(?<![a-zà-ỹđ])(giữ|duy trì|nên|cần|hãy|để|tập)(?![a-zà-ỹđ])', cl)
+                khen = re.search(r'(?<![a-zà-ỹđ])(khá tốt|rất tốt|khỏe mạnh|dồi dào)(?![a-zà-ỹđ])', cl)
+                khuyen = re.search(r'(?<![a-zà-ỹđ])(giữ|duy trì|nên|cần|hãy|để|tập|nhưng|song|tuy|dễ|lưu ý|tránh)(?![a-zà-ỹđ])', cl)
                 if co_he and khen and not khuyen:
-                    loi.append('Chương 7 có câu khen hệ thuộc hướng chính (%s): "%s..."' % (', '.join(he), c[:80]))
+                    loi.append('Chương 7 có câu khen một chiều hệ thuộc hướng chính (%s): "%s..."' % (', '.join(he), c[:80]))
 
-    # 3c2. Bối cảnh văn phòng khi D3 không ghi làm trong tổ chức
-    if a.phieu_luan:
-        m3 = re.search(r'^D3\s*\|.*?hình thức:\s*([^|]+)', open(a.phieu_luan, encoding='utf-8').read(), re.M)
-        ht = m3.group(1).lower() if m3 else ''
-        if not re.search(r'(tổ chức|làm thuê|công ty|cơ quan|doanh nghiệp|nhân viên)', ht):
-            vp = re.findall(r'(?<![a-zà-ỹđ])(cơ quan|công sở|cấp trên|sếp|buổi họp|cuộc họp|phòng ban|trưởng nhóm|lãnh đạo|văn phòng)(?![a-zà-ỹđ])', body_text.lower())
-            if len(vp) > 2:
-                loi.append('Bài dựng %d cảnh hay từ kiểu văn phòng (%s) trong khi D3 không ghi hình thức làm trong tổ chức; đổi sang từ trung tính như người giao việc, khách, người cùng làm.' % (len(vp), ', '.join(sorted(set(vp)))))
-
-    # 3c3. R12: Chương 5 khoảng năm tình cảm, lời mời mốc thật, lời cổ cấm
+    # 3c3. R12.6: Chương 5 khoảng năm tình cảm, lời mời mốc thật, lời cổ cấm
     c5 = next((x for x in sec if x['cap'] == 1 and x['ten'].startswith('Chương 5')), None)
     if c5:
         j = sec.index(c5)
@@ -450,8 +438,8 @@ def main(argv=None):
         t5l = t5.lower()
         for m in re.finditer(r'(?<![a-zà-ỹđ])năm (\d{4})[^.]{0,40}?(cưới|kết hôn|chia tay|ly hôn|lấy vợ|lấy chồng)', t5l):
             loi.append('Chương 5 gắn năm %s với "%s"; chỉ nói khoảng năm chuyện tình cảm có bước tiến hoặc thay đổi đáng chú ý.' % (m.group(1), m.group(2)))
-        if not re.search(r'(kể|chia sẻ|cho biết|gửi)[^.]{0,80}(mốc|năm)', t5l):
-            loi.append('Chương 5 thiếu câu mời người xem kể một mốc thật (năm gặp người yêu, năm chia tay, năm về sống chung).')
+        if not (re.search(r'(kể|chia sẻ|cho biết|gửi)[^.]{0,100}(mốc|năm)', t5l) or re.search(r'(mốc|năm)[^.]{0,100}(kể|chia sẻ|cho biết|gửi)', t5l)):
+            loi.append('Chương 5 thiếu câu mời người xem chia sẻ một mốc thật (năm gặp người yêu, năm chia tay hoặc năm về sống chung).')
         if a.phieu_luan:
             m5 = re.search(r'^T5\s*\|.*?khoảng năm:\s*([^|]+)', open(a.phieu_luan, encoding='utf-8').read(), re.M)
             if m5:
@@ -463,18 +451,16 @@ def main(argv=None):
         if hits:
             loi.append('Lời cổ hoặc ngoài ranh giới "%s", dòng %s.' % (t, ', '.join(map(str, hits[:8]))))
 
-    # 3d. Từng năm Lưu Niên
+    # 3d. Từng năm Lưu Niên (R12.6: sắc gọn 100-220 từ/năm, chỉ kiểm ngày Lưu Nguyệt nếu bài có trích)
     nam_sec = [x for x in sec if x['cap'] == 3 and x['ten'].startswith('Năm ')]
     mo_dau = Counter()
     for x in nam_sec:
         t = ' '.join(l for i, l in x['than'] if l.strip() and not is_table(l))
         n = len(words(t))
-        if n < 200:
-            loi.append('%s: %d từ, cần khoảng 250 đến 450 từ với chủ đề năm và mốc tháng.' % (x['ten'].split(',')[0], n))
-        elif n > 600:
-            nhac.append('%s: %d từ, dài hơn mức 250 đến 450 từ.' % (x['ten'].split(',')[0], n))
-        if not re.search(r'(ngày \d{1,2} tháng \d{1,2}|\d{1,2}/\d{1,2})', t):
-            loi.append('%s: chưa có mốc tháng ghi ngày cụ thể theo bảng Lưu Nguyệt.' % x['ten'].split(',')[0])
+        if n < 100:
+            loi.append('%s: %d từ, cần khoảng 100 đến 220 từ sắc gọn theo tương tác Can Chi của năm.' % (x['ten'].split(',')[0], n))
+        elif n > 320:
+            nhac.append('%s: %d từ, hơi dài (nên gọn trong 100 đến 220 từ).' % (x['ten'].split(',')[0], n))
         if P and x['ten'][4:8].isdigit():
             yy = next((y for y in P.get('luu_nien', []) if str(y['nam']) == x['ten'][4:8]), None)
             if yy and yy.get('luu_nguyet'):

@@ -74,7 +74,7 @@ muc_loi:
     xung_ho: "trung_tinh"
     nguon_can_cu:
       - "Thương Quan lộ can trụ Năm"
-    ly: "Thương Quan lộ ở trụ Năm khiến cá tính bộc lộ sớm từ nhỏ và đôi lúc hay phản biện với nếp cũ gia đình."
+    ly: "Thương Quan lộ ở trụ Năm khiến cá tính bộc lộ sớm từ nhỏ và đôi lúc hay phản biện với thói quen cũ trong gia đình."
     viec_nen_lam: "Chọn cách trao đổi nhẹ nhàng, kiên nhẫn giải thích cho người lớn hiểu ý tưởng mới của mình."
     soat:
       trung_thanh: "dat"
@@ -230,7 +230,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Trong công việc, bạn thích được trao đổi ngang hàng và tự chịu trách nhiệm về chuyên môn. Cạnh tranh dễ trở thành động lực khi mỗi người được ghi nhận đúng năng lực."
-      - "Bạn có chính kiến và khó làm tốt nếu chỉ được yêu cầu nghe lời. Một nghề thật vững cùng cách phân chia công việc rõ ràng sẽ khiến hợp tác bớt va chạm."
+      - "Bạn có chính kiến và khó làm tốt nếu chỉ được yêu cầu nghe lời. Một nghề thật vững vàng cùng cách phân chia công việc rõ ràng sẽ khiến hợp tác bớt va chạm."
   - id: "BT.TT.LO.THANG.KIEP_TAI"
     loai: "cau_bo_sung"
     chuong: 3
@@ -285,14 +285,14 @@ muc_loi:
     nguon_can_cu:
       - "Thương Quan lộ can trụ Tháng"
     ly: "Thương Quan lộ trụ Tháng tạo sắc bén về ý tưởng đổi mới và kỹ thuật cao, nhưng dễ cọ xát với quy chế cứng."
-    viec_nen_lam: "Chọn vai trò sáng tạo chuyên sâu hoặc tự chủ sản phẩm và chú ý cách góp ý chừng mực với người cùng làm."
+    viec_nen_lam: "Chọn vai trò sáng tạo chuyên sâu hoặc tự chủ sản phẩm và chú ý cách góp ý chừng mực với đồng nghiệp."
     soat:
       trung_thanh: "dat"
       tu_nhien: 4
       nguoi_soat: "codex-r15.1"
       ngay: "2026-12-11"
     loi:
-      - "Bạn nhanh nhận ra chỗ bất hợp lý và thường muốn thử cách làm khác. Nơi biết lắng nghe ý kiến sẽ hợp hơn môi trường chỉ coi trọng việc tuân theo nếp cũ."
+      - "Bạn nhanh nhận ra chỗ bất hợp lý và thường muốn thử cách làm khác. Nơi biết lắng nghe ý kiến sẽ hợp hơn môi trường chỉ coi trọng việc tuân theo thói quen cũ."
       - "Ý tưởng mới là thế mạnh của bạn, nhất là khi một việc đã làm lâu mà chưa hiệu quả. Góp ý thẳng nhưng có căn cứ sẽ dễ được đón nhận hơn lời phê bình gay gắt."
   - id: "BT.TT.LO.THANG.THIEN_TAI"
     loai: "cau_bo_sung"
@@ -306,7 +306,7 @@ muc_loi:
     nguon_can_cu:
       - "Thiên Tài lộ can trụ Tháng"
     ly: "Sao Tài linh hoạt lộ trụ Tháng gắn với đầu óc thị trường nhanh nhạy, giỏi kết nối nguồn lực và giao dịch."
-    viec_nen_lam: "Gắn sự linh hoạt thương mại với quy trình quản trị rủi ro rõ ràng trước khi mở rộng quy mô."
+    viec_nen_lam: "Gắn sự linh hoạt thương mại với nguyên tắc phòng tránh rủi ro rõ ràng trước khi mở rộng quy mô."
     soat:
       trung_thanh: "dat"
       tu_nhien: 4
@@ -377,7 +377,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Bạn hợp nơi có phép tắc rõ ràng và đánh giá công sức công bằng. Cách làm nghiêm túc khiến người khác yên tâm giao cho bạn những việc cần trách nhiệm."
-      - "Chữ tín và sự ngay ngắn là nền tảng nghề nghiệp của bạn. Khi đã có nguyên tắc vững, linh hoạt với hoàn cảnh cụ thể sẽ khiến việc điều hành bớt cứng nhắc."
+      - "Chữ tín và sự ngay ngắn là nền tảng nghề nghiệp của bạn. Khi đã có nguyên tắc vững vàng, linh hoạt với hoàn cảnh cụ thể sẽ khiến việc điều hành bớt cứng nhắc."
   - id: "BT.TT.LO.THANG.THIEN_AN"
     loai: "cau_bo_sung"
     chuong: 3
@@ -423,7 +423,7 @@ muc_loi:
   - id: "BT.TT.LO.GIO.TY_KIEN"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "hai_mat"
     muc: 2
@@ -444,7 +444,7 @@ muc_loi:
   - id: "BT.TT.LO.GIO.KIEP_TAI"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "hai_mat"
     muc: 2
@@ -460,12 +460,12 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Ở chặng sau, bạn vẫn nhiệt tình và hay đứng ra lo giúp người khác. Cần dành riêng phần dự phòng của mình trước khi góp tiền hoặc nhận gánh hộ ai."
+      - "Ở tuổi về sau, bạn vẫn nhiệt tình và hay đứng ra lo giúp người khác. Cần dành riêng phần dự phòng của mình trước khi góp tiền hoặc nhận gánh hộ ai."
       - "Sự hào sảng thường không giảm đi theo tuổi tác. Khi có người quen cần giúp, bạn nên cân nhắc cả khả năng của mình để lòng tốt không thành nỗi lo về sau."
   - id: "BT.TT.LO.GIO.THUC_THAN"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "tot"
     muc: 2
@@ -486,7 +486,7 @@ muc_loi:
   - id: "BT.TT.LO.GIO.THUONG_QUAN"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "hai_mat"
     muc: 2
@@ -494,7 +494,7 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Thương Quan lộ can trụ Giờ"
-    ly: "Thương Quan lộ trụ Giờ duy trì sự sắc sảo, sáng tạo nhưng nhắc cần giữ thái độ ôn hòa với người gần gũi."
+    ly: "Thương Quan lộ trụ Giờ duy trì sự sắc sảo, sáng tạo nhưng nhắc cần giữ thái độ ôn hòa với người thân thiết."
     viec_nen_lam: "Dành năng lượng sáng tạo cho sản phẩm chuyên môn thay vì tranh thắng thua câu chữ trong nhà."
     soat:
       trung_thanh: "dat"
@@ -507,7 +507,7 @@ muc_loi:
   - id: "BT.TT.LO.GIO.THIEN_TAI"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "tot"
     muc: 2
@@ -524,11 +524,11 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Kinh nghiệm khiến bạn ngày càng biết tính toán và nhìn ra cơ hội thực tế. Trong những dự định dài hạn, phần an toàn cho gia đình vẫn cần được đặt trước."
-      - "Càng từng trải, bạn càng hiểu giá trị của các mối quen biết và cách thu xếp tiền bạc. Sự linh hoạt chỉ bền khi đi cùng việc cân nhắc rủi ro vừa sức."
+      - "Càng từng trải, bạn càng hiểu giá trị của các mối quen biết và cách thu xếp tiền bạc. Sự linh hoạt chỉ bền vững khi đi cùng việc cân nhắc rủi ro vừa sức."
   - id: "BT.TT.LO.GIO.CHINH_TAI"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "tot"
     muc: 2
@@ -545,11 +545,11 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Điều bạn muốn giữ lâu dài là một mái nhà yên ổn và khoản dành dụm đủ dùng. Bạn ít muốn đánh đổi sự chắc chắn để theo một cơ hội lớn."
-      - "Thói quen thu vén từng chút khiến sự vững vàng thường rõ hơn ở chặng sau. Nhưng cuộc sống không chỉ có tiết kiệm. Bạn cũng nên dành một phần hợp lý cho nghỉ ngơi."
+      - "Thói quen thu vén từng chút khiến sự vững vàng thường rõ hơn ở tuổi trung niên và về sau. Nhưng cuộc sống không chỉ có tiết kiệm. Bạn cũng nên dành một phần hợp lý cho nghỉ ngơi."
   - id: "BT.TT.LO.GIO.THAT_SAT"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "hai_mat"
     muc: 2
@@ -570,7 +570,7 @@ muc_loi:
   - id: "BT.TT.LO.GIO.CHINH_QUAN"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "tot"
     muc: 2
@@ -586,12 +586,12 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Chữ tín và cách sống có trách nhiệm là điều bạn muốn giữ suốt đời. Càng trưởng thành, bạn càng coi trọng việc làm gương cho người gần gũi."
-      - "Bạn thường được tìm đến khi người khác cần lời khuyên chín chắn. Giữ nguyên tắc mà vẫn bao dung với thiếu sót của người trẻ sẽ làm uy tín ấy thêm bền."
+      - "Chữ tín và cách sống có trách nhiệm là điều bạn muốn giữ suốt đời. Càng trưởng thành, bạn càng coi trọng việc làm gương cho người thân trong nhà."
+      - "Bạn thường được tìm đến khi người khác cần lời khuyên chín chắn. Giữ nguyên tắc mà vẫn bao dung với thiếu sót của người trẻ sẽ làm uy tín ấy thêm bền vững."
   - id: "BT.TT.LO.GIO.THIEN_AN"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "hai_mat"
     muc: 2
@@ -612,7 +612,7 @@ muc_loi:
   - id: "BT.TT.LO.GIO.CHINH_AN"
     loai: "cau_bo_sung"
     chuong: 1
-    muc_ten: "Động lực riêng và xu hướng chặng sau"
+    muc_ten: "Động lực riêng và xu hướng về sau"
     chu_de: "tinh_cach"
     cuc: "tot"
     muc: 2
@@ -628,7 +628,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Bạn giữ niềm vui học hỏi và thường tìm sự yên ổn bên gia đình, sách vở. Chia sẻ kinh nghiệm vừa sức cũng là cách để chặng sau có thêm ý nghĩa."
+      - "Bạn giữ niềm vui học hỏi và thường tìm sự yên ổn bên gia đình, sách vở. Chia sẻ kinh nghiệm vừa sức cũng là cách để tuổi về sau thêm ý nghĩa."
       - "Cách nhìn chín chắn khiến bạn ít bị cuốn vào quyết định hấp tấp. Bạn dễ thấy thanh thản khi được quan tâm người thân mà vẫn có thời gian học điều mình yêu thích."
   - id: "BT.TT.THE.TT-01"
     loai: "cau_bo_sung"
@@ -762,7 +762,7 @@ muc_loi:
     ma_the: "TT-05"
     nguon_can_cu:
       - "Trích Thiên Tủy ch.24 Tính tình - Đã kiểm ngoài mẫu (TT-05)"
-    ly: "Thế mạnh tập trung nhưng có đường chuyển hóa thông suốt, tạo sự mềm mỏng bề ngoài và kiên định bên trong."
+    ly: "Thế mạnh tập trung và có hướng phát triển thông suốt, tạo sự mềm mỏng bề ngoài và kiên định bên trong."
     viec_nen_lam: "Tận dụng khả năng xoay xở nhiều đầu việc nhưng vẫn chốt kỹ giới hạn để tránh quá tải."
     soat:
       trung_thanh: "dat"
@@ -819,7 +819,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Bạn biết giữ phép lịch sự và nhường nhịn mà không dễ bỏ điều mình tin là đúng. Sự ôn tồn thường khiến người khác sẵn lòng nghe bạn hơn."
-      - "Cách cư xử mềm mỏng đi cùng một lập trường khá bền. Khi cần từ chối, bạn có thể nói rõ giới hạn mà vẫn giữ được sự tôn trọng đôi bên."
+      - "Cách cư xử mềm mỏng đi cùng một lập trường khá bền vững. Khi cần từ chối, bạn có thể nói rõ giới hạn mà vẫn giữ được sự tôn trọng đôi bên."
     net_rieng: "Bạn lịch thiệp, biết nhường nhịn mà vẫn giữ được điều mình tin là đúng trong những việc quan trọng."
     khong_phai: "không có lập trường riêng chỉ vì biết nhường nhịn."
   - id: "BT.TT.THE.TT-08"
@@ -939,7 +939,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Bạn học tốt khi có người hướng dẫn. Tài liệu bài bản và từng bước rõ ràng cũng rất có ích. Thói quen ôn đều thường hợp hơn việc dồn sức ngay trước kỳ thi."
-      - "Một chương trình học có đầu có cuối thường hợp với bạn. Bạn dễ theo đuổi bằng cấp hoặc chứng chỉ khi hiểu rõ yêu cầu và giữ được nề nếp học tập."
+      - "Một chương trình học có đầu có cuối thường hợp với bạn. Bạn dễ đào sâu một lĩnh vực hoặc chuyên đề mới khi hiểu rõ mục tiêu và giữ được nề nếp tìm hiểu đều đặn."
   - id: "BT.TT.HV.THUC_THUONG"
     loai: "cau_bo_sung"
     chuong: 1
@@ -960,7 +960,7 @@ muc_loi:
       nguoi_soat: "codex-r15.1"
       ngay: "2026-12-11"
     loi:
-      - "Tự tay làm thử thường khiến bạn hiểu và nhớ nhanh hơn chỉ nghe giảng. Sau mỗi lần thực hành, ghi lại cách làm bằng lời của mình sẽ giữ được điều đã học."
+      - "Tự tay làm thử thường khiến bạn hiểu và nhớ nhanh hơn chỉ đọc qua lý thuyết. Sau mỗi lần thực hành, ghi lại cách làm bằng lời của mình sẽ giữ được điều đã học."
       - "Bạn học qua trải nghiệm khá nhanh, nhất là khi thấy ngay kết quả của cách mình thử. Lý thuyết sẽ dễ tiếp thu hơn nếu đi cùng một việc cụ thể."
   - id: "BT.TT.HV.AN_THUONG"
     loai: "cau_bo_sung"
@@ -1247,7 +1247,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Thu nhập thường gắn với uy tín và trách nhiệm bạn đảm nhận. Làm việc minh bạch, giữ chữ tín và thu chi có chừng mực sẽ thuận cho việc dành dụm."
-      - "Khi được tin cậy giao thêm trách nhiệm, bạn thường có cơ hội cải thiện thu nhập. Phần tiền giữ được còn tùy cách chi tiêu, không chỉ nằm ở mức lương."
+      - "Khi giữ được uy tín và sự tin cậy trong công việc lẫn cách cư xử hằng ngày, tài chính của bạn thường có nền tảng khá vững. Phần tiền giữ được còn tùy thói quen chi tiêu, không chỉ nằm ở nguồn thu đều đặn."
   - id: "BT.TT.TI.TY_KIEP_TRANH"
     loai: "cau_bo_sung"
     chuong: 4
@@ -1282,7 +1282,7 @@ muc_loi:
     ma_the: "TI-06"
     nguon_can_cu:
       - "Trích Thiên Tủy Hà Tri - Tài tàng kín trong địa chi (TI-06)"
-    ly: "Tài không lộ rõ trên thiên can mà ẩn sâu trong địa chi gợi ra dòng tích lũy kín đáo, bền hơn về sau."
+    ly: "Tài không lộ rõ trên thiên can mà ẩn sâu trong địa chi gắn với dòng tích lũy kín đáo, bền vững hơn về sau."
     viec_nen_lam: "Ưu tiên tích lũy âm thầm qua các kênh an toàn dài hạn thay vì phô trương quy mô vốn."
     soat:
       trung_thanh: "dat"
@@ -1312,7 +1312,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Nếu nhận quá nhiều việc kiếm tiền trước mắt, bạn dễ bỏ sót chất lượng hoặc thời gian nghỉ. Khoản thu thêm có thể không bù được công sửa sai về sau."
+      - "Nếu nhận quá nhiều việc kiếm tiền trước mắt, bạn dễ làm giảm chất lượng hoặc thời gian nghỉ. Khoản thu thêm có thể không bù được công sửa sai về sau."
       - "Uy tín tay nghề vẫn là chỗ dựa quan trọng cho thu nhập của bạn. Trước khi nhận việc mới, cần xem mình còn đủ thời gian làm tốt những việc đã hứa hay không."
   - id: "BT.TT.TI.KHONG_TAI"
     loai: "cau_bo_sung"
@@ -1392,7 +1392,7 @@ muc_loi:
     nguon_can_cu:
       - "Manh Phái & Hà Tri - Tỷ Kiếp tranh Tài cần văn bản phân định (PL-02)"
     ly: "Sự hiện diện của Tỷ Kiếp đối diện Tài đòi hỏi mọi cam kết quyền lợi phải thành văn bản để tránh nhớ khác lời."
-    viec_nen_lam: "Gửi tin nhắn hoặc biên bản xác nhận phạm vi việc, mức phí và tỷ lệ chia sau mỗi buổi trao đổi."
+    viec_nen_lam: "Gửi tin nhắn hoặc biên bản xác nhận phạm vi việc, mức phí và tỷ lệ chia sau mỗi lần bàn bạc."
     soat:
       trung_thanh: "dat"
       tu_nhien: 4

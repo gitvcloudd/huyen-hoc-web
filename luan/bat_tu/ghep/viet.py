@@ -8,7 +8,8 @@ from collections import Counter
 from typing import Any
 
 import khop
-from ngon_ngu import NHAC_QUAN_HE_DAI_VAN, NHAC_QUAN_HE_DAI_VAN_TRE, NHAN_THAN_NGAN, GIONG_THAP_THAN, SAN_PHAM_THAP_THAN
+import to_hop
+from ngon_ngu import NHAN_THAN_NGAN, GIONG_THAP_THAN, SAN_PHAM_THAP_THAN
 
 KHUYEN_CAO_7 = (
     "Phần này nói về xu hướng thể trạng theo lá số, "
@@ -74,57 +75,6 @@ NHAC_QUAN_HE_NAM = {
         "Khi bàn quyền lợi hoặc trách nhiệm chung, lời nói chừng mực sẽ giữ được sự tôn trọng.",
     ],
 }
-
-
-def _mo_ta_quan_he_nam(
-    raw_qhs: list[str],
-    seed_key: str,
-    dem_4gram: Counter[tuple[str, str, str, str]] | None = None,
-) -> str:
-    if not raw_qhs:
-        return ""
-    blob = " ".join(str(x).lower() for x in raw_qhs)
-    nhom = "xung" if "xung" in blob else ("khac" if ("hình" in blob or "hại" in blob or "phá" in blob) else "hop")
-    ds = NHAC_QUAN_HE_NAM[nhom]
-    if dem_4gram is not None:
-        picked = _chon_phuong_an_khong_lap(ds, seed_key, dem_4gram)
-        if any(dem_4gram[g] >= 2 for g in _trich_4gram(picked)):
-            return ""
-        return " " + picked
-    return " " + ds[stable_index(seed_key, len(ds))]
-
-
-def _mo_ta_quan_he_dai_van(
-    raw_qhs: list[str],
-    seed_key: str,
-    dem_4gram: Counter[tuple[str, str, str, str]] | None = None,
-    tre: bool = False,
-) -> str:
-    if not raw_qhs:
-        return ""
-    blob = " ".join(str(x).lower() for x in raw_qhs)
-    nhom = "xung" if "xung" in blob else ("khac" if ("hình" in blob or "hại" in blob or "phá" in blob) else "hop")
-    ds = (NHAC_QUAN_HE_DAI_VAN_TRE if tre else NHAC_QUAN_HE_DAI_VAN)[nhom]
-    if dem_4gram is not None:
-        picked = _chon_phuong_an_khong_lap(ds, seed_key, dem_4gram)
-        if any(dem_4gram[g] >= 2 for g in _trich_4gram(picked)):
-            return ""
-        return " " + picked
-    return " " + ds[stable_index(seed_key, len(ds))]
-
-
-def _tuoi_giua_chang(tuoi: str) -> float:
-    match = re.match(r"^(\d+)(?:\D+(\d+))?", str(tuoi))
-    if not match:
-        return 0
-    return (int(match[1]) + int(match[2])) / 2 if match[2] else float(match[1])
-
-
-def _id_dai_van(slug: str, tuoi: str, dl: Any) -> str:
-    tuoi_giua = _tuoi_giua_chang(tuoi)
-    duoi = ".TRE" if tuoi_giua < 18 else ".CAO" if tuoi_giua >= 60 else ""
-    mid = f"BT.VAN.DV.{slug}{duoi}"
-    return mid if mid in dl.kho else f"BT.VAN.DV.TY_KIEN{duoi}"
 
 
 def stable_index(seed_key: str, n: int) -> int:
@@ -238,7 +188,6 @@ def viet_bai_va_phieu(
 ) -> dict[str, Any]:
     """Tạo đối tượng hoàn chỉnh {phieu_luan, bai} khớp trực tiếp schema TypeScript doi.ts."""
     bam_id = str(dac_trung.get("bam_id") or dac_trung.get("ma") or "bt")
-    tu_tru = dac_trung["tu_tru"]
     nc = dac_trung["nhat_chu"]
     nl = dac_trung["nguyet_lenh"]
     nh = dac_trung["ngu_hanh"]
@@ -334,196 +283,20 @@ def viet_bai_va_phieu(
             "muc": cac_muc_con,
         })
 
-    # Chương 10: Đại vận & 10 năm tới
-    k_c10: list[dict[str, Any]] = []
-    dem_k_10 = 0
-    dem_4gram_10: Counter[tuple[str, str, str, str]] = Counter()
-    ds_dv = dac_trung.get("ds_dai_van") or []
-    ds_ln = dac_trung.get("ds_luu_nien") or []
-    dv_hien = dac_trung.get("dai_van_hien_tai") or {}
-
-    # Đoạn mở Tổng quan vận trình
-    dv_cc = str(dv_hien.get("can_chi") or (ds_dv[0]["can_chi"] if ds_dv else ""))
-    dv_tuoi = str(dv_hien.get("tuoi") or (ds_dv[0]["tuoi"] if ds_dv else ""))
-    dv_tt = str(dv_hien.get("thap_than_can") or (ds_dv[0].get("thap_than_can") if ds_dv else "Tỷ Kiên"))
-    tt_slug_dv = khop.TT_SLUG.get(dv_tt, "TY_KIEN")
-    dv_item_id = _id_dai_van(tt_slug_dv, dv_tuoi, dl)
-    dv_item = dl.kho.get(dv_item_id) or dl.kho["BT.VAN.DV.TY_KIEN"]
-
-    dem_k_10 += 1
-    mk_dv_mo = f"K10.{dem_k_10}"
-    dv_loi_goc = _chon_phuong_an_khong_lap(dv_item["loi"], f"{bam_id}|mo-dai-van", dem_4gram_10)
-    mo_10_text = (
-        "Bản xem ngay nêu những điều đáng lưu tâm, chưa kết luận vận nào thuận hay khó. "
-        f"Ở chặng {dv_tuoi} tuổi, {dv_loi_goc[0].lower() + dv_loi_goc[1:]}"
+    # Chương 10: Đại vận & 10 năm tới (Signal Bag đa cạnh + Polarity Override + Age Gate)
+    c10 = to_hop.viet_chuong_10_dong(
+        dac_trung,
+        dl.kho,
+        bam_id,
+        khop.CANH_THEO_CHUONG[10],
+        KHONG_DU_MAC_DINH[10],
+        TEN_CHUONG_BT[10],
     )
-    _gan_them_4gram(dem_4gram_10, mo_10_text)
-    k_c10.append({
-        "ma": mk_dv_mo,
-        "chuong": 10,
-        "muc": "Tổng quan nhịp chuyển vận",
-        "loi": mo_10_text,
-        "canCu": f"đại vận {dv_cc}; {nc['can']} ngày; {nl['chi']} tháng",
-        "canh": khop.CANH_THEO_CHUONG[10],
-        "dieuKien": f"Đại vận hiện tại {dv_cc} mang thiên can {dv_tt}",
-        "truong": {"y_luan_id": dv_item_id, "nguon": "; ".join(dv_item.get("nguon_can_cu") or []), "soat": "dat"},
-        "viecNenLam": str(dv_item.get("viec_nen_lam") or ""),
-        "ly": str(dv_item.get("ly") or ""),
-        "doChac": "xu hướng",
-    })
-
-    # Bảng đại vận (cột 0 = chính xác can_chi để KhungLuan.tsx yChinh() tra khớp)
-    hang_dv: list[list[str]] = []
-    for dv in ds_dv:
-        tt_dv_row = str(dv.get("thap_than_can") or "")
-        slug_row = khop.TT_SLUG.get(tt_dv_row, "TY_KIEN")
-        row_id = _id_dai_van(slug_row, str(dv.get("tuoi", "")), dl)
-        item_row = dl.kho[row_id]
-        tom_dv = _chon_phuong_an_khong_lap(item_row["loi"], f"{bam_id}|{row_id}|{dv.get('thu_tu', 0)}", dem_4gram_10)
-        _gan_them_4gram(dem_4gram_10, tom_dv)
-        qhs = [str(s) for s in (dv.get("quan_he_voi_nguyen_cuc") or [])]
-        qh_ngan = _mo_ta_quan_he_dai_van(qhs, f"{bam_id}|dv|{dv.get('thu_tu', 0)}", dem_4gram_10, tre=row_id.endswith(".TRE")) if qhs else ""
-        _gan_them_4gram(dem_4gram_10, qh_ngan)
-        hang_dv.append([
-            str(dv.get("can_chi", "")),
-            f"{dv.get('tuoi', '')} tuổi",
-            f"{dv.get('tu', '')} - {dv.get('den', '')}",
-            f"{tt_dv_row}: {tom_dv}{qh_ngan}",
-        ])
-
-    # Điểm nhấn từng năm (mục con Năm YYYY cho KhungLuan.tsx)
-    con_tung_nam: list[dict[str, Any]] = []
-    nam_van_list: list[dict[str, Any]] = []
-    for ln in ds_ln:
-        nam_so = int(ln["nam"])
-        can_chi_ln = str(ln.get("can_chi") or "")
-        tuoi_ln = int(ln.get("tuoi_duong_lich") or 0)
-        tt_ln = str(ln.get("thap_than_can") or "Tỷ Kiên")
-        ln_id = f"BT.VAN.LN.{khop.TT_SLUG.get(tt_ln, 'TY_KIEN')}"
-        ln_item = dl.kho.get(ln_id) or dl.kho["BT.VAN.LN.TY_KIEN"]
-        cac_pa_ln = [str(s) for s in (ln_item.get("loi") or []) if str(s).strip()]
-        loi_ln = _chon_phuong_an_khong_lap(cac_pa_ln, f"{bam_id}|{ln_id}|{nam_so}", dem_4gram_10)
-
-        giao_van = [str(x) for x in (ln.get("giao_van_trong_nam") or [])]
-        ghi_chu_gv = f" Trong năm có mốc chuyển sang chặng mới ({giao_van[0]})." if giao_van else ""
-        theo_dv = ln.get("theo_dai_van") or []
-        raw_qh_ln = list(theo_dv[0].get("quan_he") or []) if theo_dv else []
-        qh_nam_txt = _mo_ta_quan_he_nam(raw_qh_ln, f"{bam_id}|qh|{nam_so}", dem_4gram_10)
-
-        doan_nam = f"{loi_ln.strip()}{ghi_chu_gv}{qh_nam_txt}"
-        _gan_them_4gram(dem_4gram_10, doan_nam)
-
-        dem_k_10 += 1
-        mk_ln = f"K10.{dem_k_10}"
-        k_c10.append({
-            "ma": mk_ln,
-            "chuong": 10,
-            "muc": "Điểm nhấn từng năm",
-            "loi": doan_nam,
-            "canCu": f"lưu niên {can_chi_ln} ({nam_so}); {nc['can']} ngày; {tu_tru[2]['chi']} ngày",
-            "canh": khop.CANH_THEO_CHUONG[10],
-            "dieuKien": f"Lưu niên {nam_so} ({can_chi_ln}) mang thiên can {tt_ln}",
-            "truong": {"y_luan_id": ln_id, "nguon": "; ".join(ln_item.get("nguon_can_cu") or []), "soat": "dat"},
-            "moc": str(nam_so),
-            "viecNenLam": str(ln_item.get("viec_nen_lam") or ""),
-            "ly": str(ln_item.get("ly") or ""),
-            "doChac": "xu hướng",
-        })
-        con_tung_nam.append({
-            "ten": f"Năm {nam_so} ({can_chi_ln})",
-            "khoi": [{"kieu": "doan", "text": doan_nam, "maK": [mk_ln]}],
-            "con": [],
-        })
-
-        # Rút 2-3 cửa sổ lưu nguyệt nổi bật cho NamVan (tu/den cắt 5 ký tự DD/MM)
-        cua_so_ln: list[dict[str, str]] = []
-        for lm in (ln.get("luu_nguyet") or []):
-            qh_lm = lm.get("quan_he") or []
-            ghi_lm = lm.get("ghi_chu") or []
-            if qh_lm or ghi_lm:
-                y_cs = f"Tháng {lm['thang']} ({lm['tiet']}, {lm['can_chi']} - {lm['thap_than_can']})"
-                if qh_lm:
-                    y_cs += f": {qh_lm[0].split(';')[0]}"
-                cua_so_ln.append({
-                    "tu": str(lm.get("tu") or "")[:5],
-                    "den": str(lm.get("den") or "")[:5],
-                    "y": y_cs,
-                })
-            if len(cua_so_ln) >= 3:
-                break
-        if not cua_so_ln and (ln.get("luu_nguyet") or []):
-            lm0 = ln["luu_nguyet"][0]
-            cua_so_ln.append({
-                "tu": str(lm0.get("tu") or "")[:5],
-                "den": str(lm0.get("den") or "")[:5],
-                "y": f"Tháng {lm0['thang']} ({lm0['tiet']}, {lm0['can_chi']} - {lm0['thap_than_can']})",
-            })
-
-        nam_van_list.append({
-            "nam": nam_so,
-            "chuDe": f"{can_chi_ln} ({tt_ln}): {str(ln_item.get('ly') or loi_ln)}",
-            "cuaSo": cua_so_ln,
-            "viecNenLam": str(ln_item.get("viec_nen_lam") or ""),
-        })
-
-    # Tổng kết Chương 10
-    dem_k_10 += 1
-    mk_tk = f"K10.{dem_k_10}"
-    tk_text = [
-        "Mỗi chặng tuổi đặt ra những mối quan tâm khác nhau. Hãy đọc các năm trong hoàn cảnh sống của mình, tránh quyết định việc lớn chỉ từ một vài lời luận.",
-        "Những điều nêu ở đây là gợi ý để suy ngẫm về các bước chuyển trong đời. Khi lựa chọn, hoàn cảnh thực tế và điều bạn coi trọng vẫn cần được đặt lên trước.",
-        "Không có một lời khuyên chung phù hợp với mọi lứa tuổi. Bạn có thể đối chiếu từng chặng với việc đã trải qua để nhận ra điều cần chuẩn bị cho mình.",
-    ][stable_index(f"{bam_id}|tong-ket", 3)]
-    k_c10.append({
-        "ma": mk_tk,
-        "chuong": 10,
-        "muc": "Tổng kết",
-        "loi": tk_text,
-        "canCu": f"đại vận {dv_cc}; {nc['can']} ngày; {nl['chi']} tháng",
-        "canh": khop.CANH_THEO_CHUONG[10],
-        "dieuKien": f"Tổng hợp nhịp lưu niên trên nền đại vận {dv_cc}",
-        "truong": {"y_luan_id": dv_item_id, "nguon": "; ".join(dv_item.get("nguon_can_cu") or []), "soat": "dat"},
-        "doChac": "xu hướng",
-    })
-
-    chuong_phieu.append({
-        "so": 10,
-        "k": k_c10,
-        "khongDu": list(KHONG_DU_MAC_DINH[10]),
-    })
-    chuong_bai.append({
-        "so": 10,
-        "ten": TEN_CHUONG_BT[10],
-        "khoi": [],
-        "muc": [
-            {
-                "ten": "Tổng quan nhịp chuyển vận",
-                "khoi": [{"kieu": "doan", "text": mo_10_text, "maK": [mk_dv_mo]}],
-                "con": [],
-            },
-            {
-                "ten": "Bảng đại vận",
-                "khoi": [
-                    {
-                        "kieu": "bang",
-                        "dau": ["Đại vận", "Tuổi", "Thời gian", "Ý chính"],
-                        "hang": hang_dv,
-                    }
-                ],
-                "con": [],
-            },
-            {
-                "ten": "Điểm nhấn từng năm",
-                "khoi": [],
-                "con": con_tung_nam,
-            },
-            {
-                "ten": "Tổng kết",
-                "khoi": [{"kieu": "doan", "text": tk_text, "maK": [mk_tk]}],
-                "con": [],
-            },
-        ],
-    })
+    dv_cc = c10["dv_cc"]
+    dv_tuoi = c10["dv_tuoi"]
+    nam_van_list = c10["nam_van_list"]
+    chuong_phieu.append(c10["chuong_phieu_10"])
+    chuong_bai.append(c10["chuong_bai_10"])
 
     loi_mo_ch1 = ""
     if chuong_phieu and chuong_phieu[0].get("k"):
@@ -536,7 +309,7 @@ def viet_bai_va_phieu(
         "hướng sinh hóa": GIONG_THAP_THAN.get(tt_thang, "Cách sống được định hình thêm qua học hỏi và trải nghiệm"),
         "biểu hiện": SAN_PHAM_THAP_THAN.get(tt_thang, "Thành quả từ việc học hỏi và thực hành đều đặn"),
         "điểm vướng": f"{', '.join(nh.get('hanh_yeu_khuyet') or [])} có mặt ít hơn" if nh.get("hanh_yeu_khuyet") else "Các hành tương đối đều",
-        "điều hậu": f"Sinh tháng {nl['chi']} ({nl['mua']})",
+        "điều hậu": str(khop_res.get("nc_dieu_hau") or f"Sinh tháng {nl['chi']} ({nl['mua']})"),
     }
     dinh_giong = (
         loi_mo_ch1
@@ -562,7 +335,7 @@ def viet_bai_va_phieu(
     }
 
     bai = {
-        "tieuDe": f"Bài luận nền Bát Tự — Nhật chủ {nc['can']}, tháng {nl['chi']}",
+        "tieuDe": f"Bài luận nền Bát Tự · Nhật chủ {nc['can']}, tháng {nl['chi']}",
         "mo": _tao_muc_gioi_thieu(dac_trung, khop_res["so_y"]),
         "chuong": chuong_bai,
     }

@@ -57,9 +57,9 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Tay nghề và những việc tự làm được là chỗ dựa của chặng này. Bạn cũng quan tâm hơn tới việc chia sẻ kinh nghiệm và duy trì sinh hoạt điều độ."
-      - "Niềm vui thường đến từ việc làm ra thứ hữu ích, hướng dẫn người khác hoặc chăm chút đời sống. Thành quả bền cần cả sự chuyên tâm lẫn thời gian nghỉ ngơi."
-    ly: "Tay nghề và những việc tự làm được là chỗ dựa của chặng này."
+      - "Tay nghề và những việc tự làm được là chỗ dựa lớn của giai đoạn này. Bạn cũng quan tâm hơn tới việc chia sẻ kinh nghiệm và duy trì sinh hoạt điều độ."
+      - "Niềm vui thường đến từ việc làm ra thứ hữu ích, hướng dẫn người khác hoặc chăm chút đời sống. Thành quả bền vững cần cả sự chuyên tâm lẫn thời gian nghỉ ngơi."
+    ly: "Tay nghề và những việc tự làm được là chỗ dựa lớn của giai đoạn này."
   - id: "BT.VAN.DV.THUONG_QUAN"
     loai: "van_trinh"
     chuong: 10
@@ -138,7 +138,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Trách nhiệm lớn hoặc việc khó có thể đòi hỏi bạn quyết đoán hơn. Sắp thứ tự cần làm và nhờ người cùng gánh sẽ bớt phải chịu sức ép một mình."
-      - "Đây là chặng dễ có những việc buộc bạn phải đứng ra xử lý. Bản lĩnh cần đi cùng cách lượng sức, không phải nhận mọi thử thách chỉ để chứng tỏ mình."
+      - "Đây là giai đoạn dễ có những việc buộc bạn phải đứng ra xử lý. Bản lĩnh cần đi cùng cách lượng sức, không phải nhận mọi thử thách chỉ để chứng tỏ mình."
     ly: "Trách nhiệm lớn hoặc việc khó có thể đòi hỏi bạn quyết đoán hơn."
   - id: "BT.VAN.DV.CHINH_QUAN"
     loai: "van_trinh"
@@ -177,7 +177,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Bạn muốn đào sâu một chuyên môn và suy xét lại hướng đi lâu dài. Cần giữ sinh hoạt đều, tránh để những điều đang nghĩ khiến mình xa dần người gần gũi."
+      - "Bạn muốn đào sâu một chuyên môn và suy xét lại hướng đi lâu dài. Cần giữ sinh hoạt đều, tránh để những điều đang nghĩ khiến mình xa dần người thân thiết."
       - "Thời gian tự học và tìm hiểu điều riêng có ý nghĩa hơn với bạn. Những suy nghĩ sâu sẽ hữu ích khi được thử bằng việc làm và trao đổi với người đáng tin."
     ly: "Bạn muốn đào sâu một chuyên môn và suy xét lại hướng đi lâu dài."
   - id: "BT.VAN.DV.CHINH_AN"
@@ -345,7 +345,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Việc khó hoặc thời hạn gấp có thể tạo sức ép rõ hơn. Bạn cần chọn điều quan trọng để làm trước và giữ thời gian nghỉ sau những đợt bận."
-      - "Có lúc bạn phải quyết nhanh hoặc đứng ra xử lý sự cố. Đừng vì trách nhiệm mà nhận cả những phần có thể nhờ người cùng làm."
+      - "Có lúc bạn phải quyết nhanh hoặc đứng ra xử lý sự cố. Đừng vì trách nhiệm mà nhận cả những phần có thể nhờ đồng nghiệp và cộng sự."
       - "Sức chịu đựng dễ được thử thách qua những yêu cầu mới. Chia nhỏ từng việc và nói sớm khi quá tải sẽ bớt căng thẳng kéo dài."
   - id: "BT.VAN.LN.CHINH_QUAN"
     loai: "van_trinh"
@@ -367,7 +367,7 @@ muc_loi:
     loi:
       - "Trách nhiệm đảm nhận, đánh giá từ nơi làm việc và giấy tờ cần được chú ý. Điều đã cam kết nên kiểm tra kỹ để tránh thiếu sót không đáng có."
       - "Bạn quan tâm hơn tới uy tín và việc làm đúng quy định. Những thủ tục chưa rõ cần hỏi lại thay vì đoán theo kinh nghiệm cũ."
-      - "Vai trò của bạn trong việc chung có thể được nhìn nhận rõ hơn. Sự nghiêm túc cần đi cùng cách trao đổi công bằng với người cùng làm."
+      - "Vai trò của bạn trong việc chung có thể được nhìn nhận rõ hơn. Sự nghiêm túc cần đi cùng cách trao đổi công bằng với đồng nghiệp và cộng sự."
   - id: "BT.VAN.LN.THIEN_AN"
     loai: "van_trinh"
     chuong: 10

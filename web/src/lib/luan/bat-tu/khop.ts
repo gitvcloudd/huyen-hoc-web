@@ -1,4 +1,5 @@
 import { pyRound, THE_KHONG_UNG_HO } from "./dac-trung.ts";
+import { demThucLucTt, khopToHopDong, phanTichDieuHau, xayTongQuanDong } from "./to-hop.ts";
 import type { DacTrungBatTu, GoiBatTu, KetQuaKhopBatTu, UngVienBatTu } from "./types.ts";
 
 export const TT_SLUG: Record<string, string> = {
@@ -223,8 +224,17 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
   }
 
   // 4. 12 mã thẻ tính cách máy
+  const thucTt = demThucLucTt(dt);
+  const nhM = thucTt.nhom;
+  const ctM = thucTt.ct;
+  const nlTt = String(tuTru[1].tang_can?.[0]?.thap_than || "");
+  const hanhAnMap: Record<string, string> = { "Mộc": "Thủy", "Hỏa": "Mộc", "Thổ": "Hỏa", "Kim": "Thổ", "Thủy": "Kim" };
+  const lucAn = Number(luc[hanhAnMap[nc.hanh] || ""] || 0);
+  const coThuongQuanTroi = ctM.THUONG_QUAN >= 1 && (lo.thuc_thuong >= 1 || nlTt === "Thương Quan");
+
   for (const maRaw of nh.the_tinh_cach_may || []) {
     if (THE_KHONG_UNG_HO.has(maRaw)) continue;
+    if (maRaw === "TT-01" && coThuongQuanTroi) continue;
     const maId = maRaw === "TT-04?" ? "BT.TT.THE.TT-04Q" : `BT.TT.THE.${maRaw}`;
     const nhanHienThi = maRaw === "TT-04?" ? "TT-04" : maRaw;
     them(maId, `${nc.can} ngày; ${tuTru[1].can} tháng (${nhanHienThi})`, `Tổ hợp tính cách ${maRaw}`, {
@@ -235,19 +245,20 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
   }
 
   // 5. Học tập (Ch 1), Nghề nghiệp (Ch 3), Tài chính (Ch 4), Nguyên tắc (Ch 9)
-  if (tong.quan_sat >= 1 && tong.an >= 1) {
-    them("BT.TT.HV.QUAN_AN", canCuNhom(dt, new Set(["quan_sat", "an"])), "Có Quan Sát và Ấn trong nguyên cục (HV-01)", { diem: 14.0 });
+  const nacThan = nh.nac_than ?? 2;
+  if (nhM.quan_sat >= 1 && nhM.an >= 1 && lucAn >= 0.12) {
+    them("BT.TT.HV.QUAN_AN", canCuNhom(dt, new Set(["quan_sat", "an"])), "Có Quan Sát và Ấn lộ hoặc đắc bản khí (HV-01)", { diem: 14.0 });
   }
-  if (tong.thuc_thuong >= 2 || lo.thuc_thuong >= 1) {
+  if (nhM.thuc_thuong >= 2 || lo.thuc_thuong >= 1) {
     them("BT.TT.HV.THUC_THUONG", canCuNhom(dt, new Set(["thuc_thuong"])), "Thực Thương hiện rõ trong cục (HV-07)", { diem: 13.5 });
   }
-  if (tong.an >= 1 && tong.thuc_thuong >= 1) {
+  if (nhM.an >= 1 && nhM.thuc_thuong >= 1 && (lo.thuc_thuong >= 1 || lo.an >= 1) && lucAn >= 0.12) {
     them("BT.TT.HV.AN_THUONG", canCuNhom(dt, new Set(["an", "thuc_thuong"])), "Ấn và Thực Thương cùng có lực (HV-06)", { diem: 13.0 });
   }
   if (lo.tai >= 1 && lo.an >= 1) {
     them("BT.TT.HV.TAI_PHA_AN", canCuNhom(dt, new Set(["tai", "an"])), "Tài và Ấn cùng lộ trên thiên can (HV-08)", { diem: 12.5 });
   }
-  if (tong.ty_kiep >= 3) {
+  if (nhM.ty_kiep >= 2) {
     them("BT.TT.HV.TY_KIEP", canCuNhom(dt, new Set(["ty_kiep"])), "Tỷ Kiếp nhiều trong nguyên cục (HV-09)", { diem: 12.0 });
   }
   if (Number(luc["Kim"] || 0) + Number(luc["Thủy"] || 0) >= 0.48) {
@@ -256,55 +267,55 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     them("BT.TT.HV.VAN_NGON", ccTuTru, "Tỷ trọng Mộc Hỏa cao trong cục (HV-10)", { diem: 11.0 });
   }
 
-  if (tong.thuc_thuong >= 2) {
+  if (nhM.thuc_thuong >= 2) {
     them("BT.TT.NG.CHUYEN_MON", canCuNhom(dt, new Set(["thuc_thuong"])), "Thực Thương có lực tạo hướng chuyên môn (NG-05)", { diem: 18.0 });
   }
-  if (tong.tai >= 1 && (tong.thuc_thuong >= 1 || tong.an >= 1)) {
-    them("BT.TT.NG.KINH_DOANH", canCuNhom(dt, new Set(["tai", "thuc_thuong"])), "Tài phối Thực Thương hoặc Ấn (NG-02)", { diem: 17.0 });
+  if (nhM.tai >= 1 && (nhM.thuc_thuong >= 1 || lo.tai >= 1)) {
+    them("BT.TT.NG.KINH_DOANH", canCuNhom(dt, new Set(["tai", "thuc_thuong"])), "Tài lộ hoặc phối Thực Thương (NG-02)", { diem: 17.0 });
   }
-  if (tong.quan_sat >= 1 && tong.an >= 1) {
+  if (nhM.quan_sat >= 1 && nhM.an >= 1) {
     them("BT.TT.NG.TO_CHUC", canCuNhom(dt, new Set(["quan_sat", "an"])), "Quan Sát kết hợp Ấn (NG-07)", { diem: 17.5 });
   }
-  if (ct.THUC_THAN >= 1 && tong.an >= 1) {
+  if (ct.THUC_THAN >= 1 && nhM.an >= 1 && nhM.thuc_thuong >= 1) {
     them("BT.TT.NG.GIANG_DAY", canCuNhom(dt, new Set(["thuc_thuong", "an"])), "Thực Thần phối Ấn (NG-10)", { diem: 15.0 });
   }
-  if (tong.quan_sat >= 2 && (tong.thuc_thuong >= 1 || tong.ty_kiep >= 2)) {
+  if (nhM.quan_sat >= 2 && (nhM.thuc_thuong >= 1 || nhM.ty_kiep >= 2)) {
     them("BT.TT.NG.KY_LUAT", canCuNhom(dt, new Set(["quan_sat", "ty_kiep"])), "Quan Sát đi cùng chế hóa hoặc Tỷ Kiếp (NG-09)", { diem: 15.5 });
   }
-  if (tong.ty_kiep >= 3) {
+  if (nhM.ty_kiep >= 2) {
     them("BT.TT.NG.TU_DO", canCuNhom(dt, new Set(["ty_kiep"])), "Tỷ Kiếp nhiều chuộng tự chủ (NG-04)", { diem: 14.5 });
   }
 
   if (tong.tai === 0) {
     them("BT.TT.TI.KHONG_TAI", ccTuTru, "Nguyên cục không có Tài lộ rõ hay tàng rõ", { diem: 21.0, batBuoc: true });
   } else {
-    if (tong.thuc_thuong >= 1) {
+    if (nhM.thuc_thuong >= 1 && nhM.tai >= 1 && nacThan === 2) {
       them("BT.TT.TI.THUC_SINH_TAI", canCuNhom(dt, new Set(["thuc_thuong", "tai"])), "Thực Thương và Tài cùng hiện diện (TI-04)", { diem: 19.0 });
     }
-    if (tong.quan_sat >= 1) {
-      them("BT.TT.TI.TAI_QUAN", canCuNhom(dt, new Set(["tai", "quan_sat"])), "Tài và Quan Sát cùng có trong cục (TI-01)", { diem: 18.5 });
+    if (nhM.tai >= 1 && nhM.quan_sat >= 1) {
+      them("BT.TT.TI.TAI_QUAN", canCuNhom(dt, new Set(["tai", "quan_sat"])), "Tài và Quan Sát cùng hiện rõ trong cục (TI-01)", { diem: 18.5 });
     }
     if (lo.tai === 0 && tong.tai >= 1) {
       them("BT.TT.TI.TAI_AN", canCuNhom(dt, new Set(["tai"])), "Tài tàng trong địa chi, không lộ thiên can (TI-06)", { diem: 19.5 });
     }
-    if (tong.ty_kiep >= 2) {
+    if (nhM.ty_kiep >= 2 && tong.tai >= 1) {
       them("BT.TT.TI.TY_KIEP_TRANH", canCuNhom(dt, new Set(["ty_kiep", "tai"])), "Tỷ Kiếp nhiều cùng gặp Tài (TI-13)", { diem: 17.5 });
     }
-    if (tong.tai >= 2 && tong.an >= 1) {
+    if (nhM.tai >= 2 && nhM.an >= 1) {
       them("BT.TT.TI.TAI_PHA_AN_CHI", canCuNhom(dt, new Set(["tai", "an"])), "Tài nhiều gặp Ấn (TI-15)", { diem: 16.5 });
     }
   }
 
-  if (tong.quan_sat >= 1 && (tong.an >= 1 || tong.thuc_thuong >= 1)) {
+  if (nhM.quan_sat >= 1 && (nhM.an >= 1 || nhM.thuc_thuong >= 1)) {
     them("BT.TT.NT.QUAN_AN_GIAY_TO", canCuNhom(dt, new Set(["quan_sat", "an"])), "Quan Sát có Ấn hoặc Thực kèm theo (PL-03)", { diem: 16.0 });
   }
-  if (tong.quan_sat >= 3 || (tong.quan_sat >= 1 && tong.an === 0)) {
+  if (nhM.quan_sat >= 2 || (nhM.quan_sat >= 1 && nhM.an === 0)) {
     them("BT.TT.NT.CANH_BAO_QUAN_SAT", canCuNhom(dt, new Set(["quan_sat"])), "Quan Sát mạnh hoặc thiếu lớp Ấn đệm (PL-01)", { diem: 15.0 });
   }
-  if (tong.ty_kiep >= 2 && tong.tai >= 1) {
+  if (nhM.ty_kiep >= 2 && tong.tai >= 1) {
     them("BT.TT.NT.THOA_THUAN_TIEN", canCuNhom(dt, new Set(["ty_kiep", "tai"])), "Tỷ Kiếp đối diện Tài (PL-02)", { diem: 15.5 });
   }
-  if (tong.thuc_thuong >= 2) {
+  if (nhM.thuc_thuong >= 2) {
     them("BT.TT.NT.THUC_THUONG_TRACH_NHIEM", canCuNhom(dt, new Set(["thuc_thuong"])), "Thực Thương nổi bật đề cao chất lượng tay nghề", { diem: 13.5 });
   }
 
@@ -395,7 +406,7 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
   }
 
   for (const maHn of lt.goi_y_ma || []) {
-    if (THE_KHONG_UNG_HO.has(maHn)) continue;
+    if (THE_KHONG_UNG_HO.has(maHn) || maHn === "HN-01" || maHn === "HN-07") continue;
     them(`BT.LT.THE.${maHn}`, `${ngayChi} ngày; ${ccCoBan} (${maHn})`, `Tổ hợp quan hệ phối ngẫu ${maHn}`, {
       diem: 20.0,
       maThe: maHn,
@@ -484,10 +495,24 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     them("BT.TS.KV.KHONG", ccTuTru, "Bốn trụ không rơi Không Vong", { diem: 14.0 });
   }
 
-  // 9. Cấu trúc bộ máy, cơ chế, chân dung, d3, h7
+  // 8b. Tầng Tổ hợp động Pattern-First (40 tổ hợp trên 5 nhóm)
+  const dhInfo = phanTichDieuHau(dt, goi);
+  const thSpecs = khopToHopDong(dt, { lo, tong, ct }, qhNoiBat, dhInfo);
+  for (const sp of thSpecs) {
+    them(sp.id, sp.can_cu, sp.dieu_kien, { diem: sp.diem, batBuoc: sp.bat_buoc });
+  }
+
+  if (!ungVien.some((u) => u.chuong === 4)) {
+    const fb4 = tong.thuc_thuong >= 1 ? "BT.TT.TI.THUC_SINH_TAI" : tong.quan_sat >= 1 ? "BT.TT.TI.TAI_QUAN" : "BT.TT.TI.TAI_AN";
+    them(fb4, canCuNhom(dt, new Set(["tai"])), "Dấu hiệu quản lý tài chính trong nguyên cục", { diem: 10.0 });
+  }
+  if (!ungVien.some((u) => u.chuong === 9)) {
+    them("BT.TT.NT.THUC_THUONG_TRACH_NHIEM", ccTuTru, "Nguyên tắc giữ chữ tín và trách nhiệm công việc", { diem: 10.0 });
+  }
+
+  // 9. Cấu trúc bộ máy & Tổng quan động (coChe, chanDung, soY)
   const canStr = tuTru.map((t) => `${t.can} (${t.thap_than_can})`).join(" ");
   const chiStr = tuTru.map((t) => `${t.chi} (${t.hanh_chi})`).join(" ");
-  const cachUv = dt.cach_may_ung_vien;
   const boMay = {
     nen: {
       loi: `Nhật chủ ${nc.can} (${nc.hanh}) sinh tháng ${nl.chi} (${nl.mua}); ${nh.nhan_than_may || "cân bằng trung bình"}.`,
@@ -503,85 +528,10 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     },
   };
 
-  const coChe: KetQuaKhopBatTu["co_che"] = [];
-  if (cachUv.cach) {
-    coChe.push({
-      ma: "C1",
-      kyThuat: `${ccCoBan} · Định hướng cách cục sơ bộ: ${cachUv.cach} (${cachUv.cach_lay || "chờ xét"})`,
-      doiThuong: "Nền khí tháng sinh gợi ra cách làm việc và hướng tạo giá trị phù hợp nhất với bạn",
-      chuongChu: 3,
-      bieuHien: "Học đúng hướng sở trường, tránh ôm đồm việc trái tính",
-    });
-  }
-  coChe.push({
-    ma: "C2",
-    kyThuat:
-      `${ccTuTru} · Ngũ hành trội ${hanhTroi} (${pyRound((luc[hanhTroi] || 0) * 100)}%)` +
-      (yeuKhuyet.length ? `, ít ${yeuKhuyet.join(", ")}` : ""),
-    doiThuong: "Sự phân bố năm hành gợi những lưu ý về nếp ăn ngủ và cách giữ sức bền hằng ngày",
-    chuongChu: 7,
-    bieuHien: "Điều chỉnh nhịp nghỉ ngơi và thói quen ăn uống để giữ sức bền",
-  });
-  if (qhNoiBat.length) {
-    const [capLbl, , ccQh] = qhNoiBat[0];
-    coChe.push({
-      ma: "C3",
-      kyThuat: `Tương tác ${capLbl}: ${ccQh}`,
-      doiThuong: "Các mối liên hệ trong lá số gợi những bước chuyển về hoàn cảnh sống và quan hệ gần gũi",
-      chuongChu: capLbl.includes("Ngày") ? 5 : 2,
-      bieuHien: "Cần thỏa thuận rõ ràng và giữ khoảng đệm bình tĩnh khi xảy ra bất đồng",
-    });
-  }
-  if (dmTb.length) {
-    const dmChips = dmTb
-      .filter((t) => Boolean(truIdxMap[t]))
-      .map((t) => `${tuTru[truIdxMap[t][0]].chi} ${truIdxMap[t][1]}`)
-      .join("; ") || ccTuTru;
-    coChe.push({
-      ma: "C4",
-      kyThuat: `${dmChips} · Dịch Mã tại trụ ${dmTb.join(", ")}`,
-      doiThuong: "Công việc hoặc chỗ ở thường gắn với việc đi lại, công tác xa hoặc thay đổi môi trường",
-      chuongChu: 8,
-      bieuHien: "Chủ động chuẩn bị sức khỏe và lịch trình cho những đợt thay đổi nơi làm việc",
-    });
-  }
-
-  const chanDung: KetQuaKhopBatTu["chan_dung"] = [];
-  for (const uv of ungVien) {
-    if (uv.id.startsWith("BT.TT.THE.") && chanDung.length < 3) {
-      const loiList = goi.loi[uv.id] || [];
-      const cdStr = String(uv.y.net_rieng || (loiList[0] || "").split(". ")[0]).trim();
-      const idxCd = chanDung.length;
-      chanDung.push({
-        ma: `CD${idxCd + 1}`,
-        net: cdStr,
-        khongPhai: uv.y.khong_phai || goi.hangSo.KHONG_PHAI_DU_PHONG[nc.hanh] || "không có chính kiến riêng",
-        tu: uv.can_cu,
-      });
-    }
-  }
-  if (!chanDung.length) {
-    const cauLoi = (goi.loi[dt.ma_nhom_loi][0] || "").trim().split(/(?<=[.!?])\s+/);
-    const netDuPhong = cauLoi.length > 1 ? cauLoi[1] : `${cauLoi[0]} ${goi.hangSo.NET_HANH_DU_PHONG[nc.hanh]}`;
-    chanDung.push({
-      ma: "CD1",
-      net: netDuPhong,
-      khongPhai: goi.hangSo.KHONG_PHAI_DU_PHONG[nc.hanh] || "không có chính kiến riêng",
-      tu: ccCoBan,
-    });
-  }
-
-  const cachTxt = cachUv.cach || "";
-  const doManh = goi.hangSo.GIONG_DO_MANH[String(nh.nac_than ?? 2)] || goi.hangSo.GIONG_DO_MANH["2"];
-  const giongViec = goi.hangSo.GIONG_THAP_THAN[ttLo.thang || ""] || goi.hangSo.GIONG_CACH[cachTxt] || "Bạn cần thử sức thực tế để nhận ra cách làm phù hợp với mình.";
-  const phanYeu = yeuKhuyet.length ? `Hành ${hanhTroi} nổi trội; ${yeuKhuyet.join(", ")} có mặt ít hơn trong bốn trụ.` : `Hành ${hanhTroi} nổi trội, các hành còn lại không quá chênh lệch.`;
-  const qhDau = qhNoiBat[0]?.[1].toLowerCase() || "";
-  const nhomQhTomTat = !qhDau ? "it" : qhDau.includes("xung") ? "xung" : ["hình", "hại", "phá"].some(s => qhDau.includes(s)) ? "khac" : "hop";
-  const phanQh = goi.hangSo.GIONG_QUAN_HE[nhomQhTomTat];
-  const soY = [
-    `Nhật chủ ${nc.can}, sinh tháng ${nl.chi} (${nl.mua}). ${doManh} ${phanYeu}`,
-    `${giongViec} ${phanQh}`,
-  ];
+  const tqDong = xayTongQuanDong(dt, goi, dhInfo, thSpecs, ungVien, qhNoiBat);
+  const coChe = tqDong.co_che;
+  const chanDung = tqDong.chan_dung;
+  const soY = tqDong.so_y;
 
   const yeuChinh = hanhTroi;
   const nhomThang = NHOM_SAO_CHUC_MANG[ttLo.thang || ""];
@@ -608,6 +558,7 @@ export function khopLaSo(dt: DacTrungBatTu, goi: GoiBatTu): KetQuaKhopBatTu {
     co_che: coChe,
     chan_dung: chanDung,
     so_y: soY,
+    nc_dieu_hau: tqDong.nc_dieu_hau,
     d3,
     h7,
     qh_noi_bat: qhNoiBat,

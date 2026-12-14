@@ -144,7 +144,33 @@ def trich_dac_trung(phieu: dict[str, Any], phieu_may: dict[str, Any], ma: str = 
     am_lich = phieu.get("am_lich") or {}
 
     ln0 = next((y for y in ln_ds if y.get("nam") == nam_hien_hanh), ln_ds[0] if ln_ds else None)
+    tuoi_hien_tai = int(ln0.get("tuoi_duong_lich") or 30) if ln0 else 30
+    nhom_tuoi = "tre" if tuoi_hien_tai < 25 else ("trung_nien" if tuoi_hien_tai < 60 else "cao_tuoi")
     script_info = phieu.get("script") or {}
+
+    dai_van_diem: dict[str, dict[str, Any]] = {}
+    for dm_row in (phieu_may.get("dai_van") or []):
+        cc_dv = str(dm_row.get("can_chi") or "")
+        if not cc_dv:
+            continue
+        bang_clean: dict[str, int] = {}
+        for k_b, v_b in (dm_row.get("bang") or {}).items():
+            if isinstance(v_b, dict) and "diem" in v_b:
+                bang_clean[str(k_b)] = int(v_b["diem"])
+        dai_van_diem[cc_dv] = {
+            "phu_uc": int(dm_row.get("phu_uc") or 0),
+            "bang": bang_clean,
+        }
+
+    luu_nien_may: dict[str, dict[str, list[str]]] = {}
+    for lm_row in (phieu_may.get("luu_nien") or []):
+        nam_s = str(lm_row.get("nam") or "")
+        if not nam_s:
+            continue
+        luu_nien_may[nam_s] = {
+            "cham_sao": [str(x) for x in (lm_row.get("cham_sao") or [])],
+            "cham_cung": [str(x) for x in (lm_row.get("cham_cung") or [])],
+        }
 
     ds_dai_van = [
         {
@@ -201,6 +227,8 @@ def trich_dac_trung(phieu: dict[str, Any], phieu_may: dict[str, Any], ma: str = 
         "hop_dong": script_info.get("hop_dong", "1.0") if isinstance(script_info, dict) else "1.0",
         "gioi_tinh": gioi,
         "nam_xem": int(nam_hien_hanh),
+        "tuoi_hien_tai": tuoi_hien_tai,
+        "nhom_tuoi": nhom_tuoi,
         "nhat_chu": {"can": nc["can"], "hanh": nc["hanh"], "am_duong": nc["am_duong"]},
         "nguyet_lenh": {"chi": nl["chi"], "mua": nl["mua"], "ban_khi": nl["ban_khi"], "hanh_ban_khi": nl["hanh_ban_khi"]},
         "ma_nhom_loi": ma_loi_nhat_chu_nguyet_lenh(nc["can"], nl["chi"]),
@@ -220,13 +248,20 @@ def trich_dac_trung(phieu: dict[str, Any], phieu_may: dict[str, Any], ma: str = 
             "cach": str(cach_may.get("cach") or ""),
             "chu": str(cach_may.get("chu") or ""),
             "cach_lay": str(cach_may.get("cach_lay") or ""),
+            "ma_van": [str(x) for x in (cach_may.get("ma_van") or [])],
         },
         "thap_than_lo": {
             "nam": tu_tru[0]["thap_than_can"],
             "thang": tu_tru[1]["thap_than_can"],
             "gio": tu_tru[3]["thap_than_can"],
         },
-        "thong_can": [{"can": x["can"], "so_goc": len(x.get("goc") or [])} for x in (phieu.get("thong_can") or [])],
+        "thong_can": [
+            {
+                "can": x["can"],
+                "so_goc": sum(1 for g in (x.get("goc") or []) if "không có gốc" not in str(g).lower()),
+            }
+            for x in (phieu.get("thong_can") or [])
+        ],
         "quan_he_nguyen_cuc": [{"giua": q["giua"], "chi_tiet": list(q.get("quan_he") or [])} for q in (phieu.get("quan_he_nguyen_cuc") or [])],
         "to_hop_ba_chu": list(phieu.get("to_hop_ba_chu") or []),
         "luc_than": {
@@ -260,6 +295,8 @@ def trich_dac_trung(phieu: dict[str, Any], phieu_may: dict[str, Any], ma: str = 
         } if ln0 else None,
         "ds_dai_van": ds_dai_van,
         "ds_luu_nien": ds_luu_nien,
+        "dai_van_diem": dai_van_diem,
+        "luu_nien_may": luu_nien_may,
         "du_kien_khoa": {
             "gio_dia_phuong": str(dv.get("gio_dia_phuong") or ""),
             "mui_gio": str(dv.get("mui_gio") or ""),

@@ -2,7 +2,7 @@ import { cmpLex } from "./dac-trung.ts";
 import type { UngVienBatTu } from "./types.ts";
 
 const GIOI_HAN_CHUONG: Record<number, number> = {
-  1: 8, 2: 5, 3: 5, 4: 5, 5: 6, 6: 3, 7: 3, 8: 4, 9: 4,
+  1: 6, 2: 4, 3: 4, 4: 4, 5: 4, 6: 3, 7: 3, 8: 4, 9: 4,
 };
 
 const ORDER_CUC: Record<string, number> = { tot: 0, hai_mat: 1, trung: 2, xau: 3 };
@@ -67,13 +67,13 @@ export function chonTheoChuong(ungVien: UngVienBatTu[]): Record<number, UngVienB
     }
 
     sauGhep.sort((a, b) => {
-      const ra = a.id.startsWith("BT.LOI.") ? 0 : (a.bat_buoc ? 1 : 2);
-      const rb = b.id.startsWith("BT.LOI.") ? 0 : (b.bat_buoc ? 1 : 2);
+      const ra = a.id.startsWith("BT.LOI.") ? 0 : a.id.startsWith("BT.TH.") ? 1 : a.bat_buoc ? 2 : 3;
+      const rb = b.id.startsWith("BT.LOI.") ? 0 : b.id.startsWith("BT.TH.") ? 1 : b.bat_buoc ? 2 : 3;
       if (ra !== rb) return ra - rb;
+      if (a.diem !== b.diem) return b.diem - a.diem;
       const ca = ORDER_CUC[a.cuc] ?? 2;
       const cb = ORDER_CUC[b.cuc] ?? 2;
       if (ca !== cb) return ca - cb;
-      if (a.diem !== b.diem) return b.diem - a.diem;
       return cmpLex(a.id, b.id);
     });
 
@@ -81,9 +81,10 @@ export function chonTheoChuong(ungVien: UngVienBatTu[]): Record<number, UngVienB
     const daChon: UngVienBatTu[] = [];
     const demCd = new Map<string, number>();
     for (const x of sauGhep) {
-      if (daChon.length >= gioiHan && !x.bat_buoc) continue;
+      const isCore = x.id.startsWith("BT.LOI.") || x.id.startsWith("BT.TH.DH.");
+      if (daChon.length >= gioiHan && !isCore) continue;
       const curCd = demCd.get(x.chu_de) ?? 0;
-      if (!x.bat_buoc && curCd >= 3) continue;
+      if (!isCore && curCd >= 3) continue;
       daChon.push(x);
       demCd.set(x.chu_de, curCd + 1);
     }

@@ -51,6 +51,8 @@ export type PhieuMay = {
   the_tinh_cach_may?: string[];
   luc_than?: { sao?: string[]; cung?: string; cung_thap_than?: string; sao_vi_tri?: [string, string, string][]; goi_y?: string[] };
   dich_ma_manh_phai?: { vi_tri: string }[];
+  dai_van?: { can_chi?: string; phu_uc?: number; bang?: Record<string, { diem?: number }> }[];
+  luu_nien?: { nam?: number; cham_sao?: string[]; cham_cung?: string[] }[];
   nen: unknown; script?: string | { phien_ban: string; hop_dong?: string };
 };
 

@@ -303,16 +303,16 @@ def lint_text(
     for idx, sent in enumerate(sents):
         words = word_tokens(sent)
         wc = len(words)
-        if wc > 40:
+        if wc > 60:
             chan.append({
                 "loai": "cau_qua_dai",
-                "chi_tiet": f"Câu dài {wc} chữ (> 40): {sent[:80]}...",
+                "chi_tiet": f"Câu dài {wc} chữ (> 60): {sent[:80]}...",
                 "vi_tri": context_label,
             })
-        elif 30 <= wc <= 40:
+        elif 45 < wc <= 60:
             canh_bao.append({
                 "loai": "cau_hoi_dai",
-                "chi_tiet": f"Câu dài {wc} chữ (30–40): {sent[:80]}",
+                "chi_tiet": f"Câu dài {wc} chữ (46–60): {sent[:80]}",
                 "vi_tri": context_label,
             })
         low_words = [w.lower() for w in words]

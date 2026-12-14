@@ -7,11 +7,11 @@ from typing import Any
 
 
 GIOI_HAN_CHUONG = {
-    1: 8,
-    2: 5,
-    3: 5,
-    4: 5,
-    5: 6,
+    1: 6,
+    2: 4,
+    3: 4,
+    4: 4,
+    5: 4,
     6: 3,
     7: 3,
     8: 4,
@@ -74,25 +74,26 @@ def chon_theo_chuong(ung_vien: list[dict[str, Any]]) -> dict[int, list[dict[str,
             else:
                 sau_ghep.extend(group)
 
-        # Sắp xếp giữ cố định: Mệnh cục & Nhật chủ -> Sức bền -> Tính cách -> Động lực -> Học tập (Ch 1), hoặc theo điểm
+        # Sắp xếp ưu tiên: BT.LOI -> BT.TH (tổ hợp động) -> bat_buoc khác -> điểm cao
         order_cuc = {"tot": 0, "hai_mat": 1, "trung": 2, "xau": 3}
         sau_ghep.sort(
             key=lambda x: (
-                0 if x["id"].startswith("BT.LOI.") else (1 if x.get("bat_buoc") else 2),
-                order_cuc.get(x["cuc"], 2),
+                0 if x["id"].startswith("BT.LOI.") else (1 if x["id"].startswith("BT.TH.") else (2 if x.get("bat_buoc") else 3)),
                 -float(x["diem"]),
+                order_cuc.get(x["cuc"], 2),
                 x["id"],
             )
         )
 
-        # Giới hạn số lượng mỗi chương và mỗi mục con
+        # Giới hạn số lượng mỗi chương (luôn giữ BT.LOI và BT.TH.DH ưu tiên hàng đầu, khống chế tổng số đoạn)
         gioi_han = GIOI_HAN_CHUONG.get(c, 5)
         da_chon: list[dict[str, Any]] = []
         dem_cd = Counter()
         for x in sau_ghep:
-            if len(da_chon) >= gioi_han and not x.get("bat_buoc"):
+            is_core = x["id"].startswith("BT.LOI.") or x["id"].startswith("BT.TH.DH.")
+            if len(da_chon) >= gioi_han and not is_core:
                 continue
-            if not x.get("bat_buoc") and dem_cd[x["chu_de"]] >= 3:
+            if not is_core and dem_cd[x["chu_de"]] >= 3:
                 continue
             da_chon.append(x)
             dem_cd[x["chu_de"]] += 1

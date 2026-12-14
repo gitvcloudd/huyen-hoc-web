@@ -1,8 +1,10 @@
 {
   "tong_la_so": 50,
-  "dat_tat_ca_10_cong": 50,
+  "dat_tat_ca_12_cong": 50,
   "thong_ke_cong": {
     "g10_do_dai_du_chuong": 50,
+    "g11_to_hop_dong": 50,
+    "g12_chong_ao_giac_tu_nhien": 50,
     "g1_truy_nguyen": 50,
     "g2_chip_sang_85": 50,
     "g3_da_soat": 50,
@@ -13,11 +15,15 @@
     "g8_khuyen_cao_7": 50,
     "g9_pham_vi_0": 50
   },
-  "ti_le_chip_min": 96.72,
-  "ti_le_chip_tb": 99.03,
+  "ti_le_chip_min": 94.48,
+  "ti_le_chip_tb": 98.76,
   "ti_le_chip_max": 100.0,
-  "tong_tu_min": 1310,
-  "tong_tu_tb": 1435.9,
-  "tong_tu_max": 1603,
+  "tong_tu_min": 1818,
+  "tong_tu_tb": 2177.6,
+  "tong_tu_max": 2589,
+  "swap_cap_doi_nghich": 272,
+  "swap_3gram_tb": 14.09,
+  "swap_3gram_max": 46.92,
+  "swap_dat_18": true,
   "ca_khong_dat": []
 }

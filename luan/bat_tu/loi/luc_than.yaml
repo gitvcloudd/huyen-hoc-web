@@ -158,7 +158,7 @@ muc_loi:
     xung_ho: "ban"
     nguon_can_cu:
       - "Lục thân cung phối ngẫu - Chính Quan"
-    ly: "Bản khí cung ngày là Chính Quan gợi ra việc bạn đề cao sự đứng đắn, trách nhiệm và chữ tín trong hôn nhân."
+    ly: "Bản khí cung ngày là Chính Quan gắn với việc bạn đề cao sự đứng đắn, trách nhiệm và chữ tín trong hôn nhân."
     viec_nen_lam: "Giữ thái độ tôn trọng thẳng thắn nhưng vẫn chừa nét mềm mại trong đời sống riêng."
     soat:
       trung_thanh: "dat"
@@ -209,7 +209,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Bạn mong một mối quan hệ có sự tin cậy và chăm sóc chân thành. Người phù hợp thường biết nhường nhịn, để ý sức khỏe và khiến bạn được yên lòng khi trở về nhà."
-      - "Điều bạn mong là được bình yên bên một người có tình nghĩa. Sự chăm sóc hằng ngày và cách nhường nhịn đúng lúc thường khiến mối gắn bó thêm vững."
+      - "Điều bạn mong là được bình yên bên một người có tình nghĩa. Sự chăm sóc hằng ngày và cách nhường nhịn đúng lúc thường khiến tình cảm lứa đôi thêm vững vàng."
   - id: "BT.LT.SAO.TRONG_CUNG"
     loai: "cau_bo_sung"
     chuong: 5
@@ -243,7 +243,7 @@ muc_loi:
     ma_the: "TY-10"
     nguon_can_cu:
       - "Vị trí sao phối ngẫu ở trụ Năm hoặc trụ Tháng (TY-10)"
-    ly: "Dấu hiệu phối ngẫu hiện diện ở trụ Năm hoặc Tháng gợi ra khả năng nhân duyên nảy nở qua học tập, công việc hoặc môi trường quen biết."
+    ly: "Dấu hiệu phối ngẫu hiện diện ở trụ Năm hoặc Tháng gắn với khả năng nhân duyên nảy nở qua học tập, công việc hoặc môi trường quen biết."
     viec_nen_lam: "Mở lòng kết nối qua các hoạt động nghề nghiệp, hội nhóm chuyên môn hoặc người thân giới thiệu."
     soat:
       trung_thanh: "dat"
@@ -251,8 +251,8 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Duyên gặp gỡ thường đến từ trường học, công việc hoặc lời giới thiệu của người quen. Có chung bối cảnh sống khiến hai người dễ hiểu nhau hơn ngay từ đầu."
-      - "Những người đã có chung trường lớp, công việc hoặc mối quen biết thường dễ tạo sự tin cậy với bạn. Sự thấu hiểu có cơ hội lớn lên từ những điều cả hai đã cùng biết."
+      - "Duyên gặp gỡ thường nảy nở từ môi trường quen biết, học hỏi hoặc lời giới thiệu của người thân. Có chung bối cảnh sống khiến hai người dễ hiểu nhau hơn ngay từ đầu."
+      - "Những người có chung nền tảng sinh hoạt, công việc hoặc mối quen biết thường dễ tạo sự tin cậy với bạn. Sự thấu hiểu có cơ hội lớn lên từ những điều cả hai đã cùng sẻ chia."
   - id: "BT.LT.SAO.LO_GIO"
     loai: "cau_bo_sung"
     chuong: 5
@@ -265,7 +265,7 @@ muc_loi:
     ma_the: "TY-10"
     nguon_can_cu:
       - "Vị trí sao phối ngẫu tập trung ở trụ Giờ (TY-10)"
-    ly: "Dấu hiệu sao phối ngẫu nghiêng về trụ Giờ gợi ra xu hướng chín chắn chậm rãi trước khi cam kết lâu dài."
+    ly: "Dấu hiệu sao phối ngẫu nghiêng về trụ Giờ gắn với xu hướng chín chắn chậm rãi trước khi cam kết lâu dài."
     viec_nen_lam: "Giữ tiêu chuẩn rõ ràng nhưng cho đôi bên cơ hội tìm hiểu thực tế qua thời gian."
     soat:
       trung_thanh: "dat"
@@ -273,8 +273,8 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Bạn thường cần thời gian để biết mình thực sự muốn gắn bó với ai. Khi công việc và cách nhìn cuộc sống đã vững hơn, lựa chọn tình cảm cũng rõ ràng hơn."
-      - "Bạn ít muốn quyết vội chuyện gắn bó lâu dài. Khi đã hiểu mình và có cuộc sống vững hơn, bạn thường chọn người đồng hành bằng cả tình cảm lẫn sự cân nhắc thực tế."
+      - "Bạn thường cần thời gian để biết mình thực sự muốn gắn bó với ai. Khi công việc và cách nhìn cuộc sống đã vững vàng hơn, lựa chọn tình cảm cũng rõ ràng hơn."
+      - "Bạn ít muốn quyết vội chuyện gắn bó lâu dài. Khi đã hiểu mình và có cuộc sống vững vàng hơn, bạn thường chọn người đồng hành bằng cả tình cảm lẫn sự cân nhắc thực tế."
   - id: "BT.LT.SAO.AN"
     loai: "cau_bo_sung"
     chuong: 5
@@ -352,7 +352,7 @@ muc_loi:
     ma_the: "HN-07"
     nguon_can_cu:
       - "Manh Phái kém hôn nhân 3 - Tỷ Kiếp tranh sao phối ngẫu (HN-07)"
-    ly: "Trong lá số có thế Tỷ Kiếp đứng kề hoặc hợp với dấu hiệu phối ngẫu, dễ phát sinh cạnh tranh hoặc thiếu ranh giới."
+    ly: "Trong lá số có thế Tỷ Kiếp đứng kề hoặc hợp với dấu hiệu phối ngẫu, dễ phát sinh cạnh tranh hoặc thiếu sự rạch ròi."
     viec_nen_lam: "Giữ ranh giới rõ ràng trong quan hệ bạn bè khác giới và minh bạch thời gian cho gia đình."
     soat:
       trung_thanh: "dat"
@@ -427,7 +427,7 @@ muc_loi:
       ngay: "2026-12-11"
     loi:
       - "Tình cảm có thể gần gũi đã lâu mà chưa rõ bước tiếp theo. Một cuộc nói chuyện chân thành về mong muốn của mỗi người sẽ có ích hơn tiếp tục chờ đợi."
-      - "Hai người có thể ở gần nhau lâu mà chưa nói rõ mong muốn gắn bó. Chỉ khi cùng hiểu điều mỗi bên đang chờ, tình cảm mới có cơ hội bước sang một chặng rõ ràng hơn."
+      - "Hai người có thể ở gần nhau lâu mà chưa nói rõ mong muốn gắn bó. Chỉ khi cùng hiểu điều mỗi bên đang chờ, tình cảm mới có cơ hội bước sang một giai đoạn rõ ràng hơn."
   - id: "BT.LT.THE.TY-06"
     loai: "cau_bo_sung"
     chuong: 5
@@ -594,7 +594,7 @@ muc_loi:
     ma_the: "CC2-02"
     nguon_can_cu:
       - "Trích Thiên Tủy - Con cái & Quan Sát tại trụ Giờ (CC2-02)"
-    ly: "Trụ Giờ mang Quan Sát gợi ra kỳ vọng nề nếp cao dành cho thế hệ sau, dễ nghiêm khắc khi hướng dẫn."
+    ly: "Trụ Giờ mang Quan Sát gắn với kỳ vọng nề nếp cao dành cho thế hệ sau, dễ nghiêm khắc khi hướng dẫn."
     viec_nen_lam: "Ghi nhận nỗ lực nhỏ của trẻ trước khi góp ý chỉnh sửa lỗi sai."
     soat:
       trung_thanh: "dat"
@@ -638,7 +638,7 @@ muc_loi:
     ma_the: "CC2-01"
     nguon_can_cu:
       - "Trích Thiên Tủy - Tài tại trụ Giờ (CC2-01)"
-    ly: "Trụ Giờ mang Tài gợi ý ý thức chuẩn bị nền tảng vật chất thực tế và sự độc lập tài chính cho chặng sau."
+    ly: "Trụ Giờ mang Tài gợi ý ý thức chuẩn bị nền tảng vật chất thực tế và sự độc lập tài chính cho tuổi về sau."
     viec_nen_lam: "Dạy thế hệ sau thói quen quản lý chi tiêu sớm và giữ quỹ an toàn đứng tên riêng."
     soat:
       trung_thanh: "dat"
@@ -646,8 +646,8 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Bạn muốn lo trước điều kiện sống cho gia đình và dạy người trẻ biết quý công sức lao động. Thói quen thu vén cũng cho bạn thêm sự chủ động ở chặng sau."
-      - "Bạn muốn người trẻ hiểu giá trị lao động và có điều kiện sống vững vàng. Khả năng thu xếp tiền bạc cũng khiến bạn bớt lệ thuộc hơn khi bước vào chặng sau."
+      - "Bạn muốn lo trước điều kiện sống cho gia đình và dạy người trẻ biết quý công sức lao động. Thói quen thu vén cũng cho bạn thêm sự chủ động khi về già."
+      - "Bạn muốn người trẻ hiểu giá trị lao động và có điều kiện sống vững vàng. Khả năng thu xếp tiền bạc cũng giúp bạn sống tự chủ hơn ở tuổi về sau."
   - id: "BT.LT.CC.TY_KIEP"
     loai: "cau_bo_sung"
     chuong: 6

@@ -19,6 +19,16 @@ export type MucYBatTu = {
   soat: { trung_thanh?: string; tu_nhien?: number; nguoi_soat?: string; ngay?: string };
 };
 
+export type DieuHau120Entry = {
+  id: string;
+  can_chinh: string;
+  can_phu: string[];
+  can_dong_hang: string[];
+  can_ky: string[];
+  khi_hau: string;
+  co_nhanh_dieu_kien: boolean;
+};
+
 export type HangSoBatTu = {
   NHAN_THAN_NGAN: Record<string, string>;
   NET_HANH_DU_PHONG: Record<string, string>;
@@ -40,6 +50,23 @@ export type HangSoBatTu = {
   GIONG_CACH: Record<string, string>;
   SAN_PHAM_THAP_THAN: Record<string, string>;
   KHONG_PHAI_DU_PHONG: Record<string, string>;
+  DIEU_HAU_TOM_TAT: Record<string, string>;
+  DIEU_HAU_NHAN_NGAN: Record<string, string>;
+  DV_POLARITY_BANKS: Record<string, string[]>;
+  DV_POLARITY_BANKS_TRE: Record<string, string[]>;
+  DV_POLARITY_BANKS_CAO: Record<string, string[]>;
+  DV_CAO_TUOI_SUFFIX: string[];
+  LN_TT_CAO_TUOI: Record<string, string[]>;
+  LN_TT_TRE: Record<string, string[]>;
+  LN_POLARITY_NOTES: Record<string, string[]>;
+  LN_POLARITY_NOTES_TRE: Record<string, string[]>;
+  LN_POLARITY_NOTES_CAO: Record<string, string[]>;
+  LN_DICH_MA_NOTES: string[];
+  LN_KHONG_VONG_NOTES: string[];
+  LN_MO_KHO_NOTES: string[];
+  LN_MO_KHO_NOTES_TRE: string[];
+  LN_MO_KHO_NOTES_CAO: string[];
+  DIEU_HAU_120: Record<string, DieuHau120Entry>;
 };
 
 export type GoiBatTu = {
@@ -68,6 +95,8 @@ export type DacTrungBatTu = {
   hop_dong: string;
   gioi_tinh: "nam" | "nu";
   nam_xem: number;
+  tuoi_hien_tai: number;
+  nhom_tuoi: "tre" | "trung_nien" | "cao_tuoi";
   nhat_chu: { can: string; hanh: string; am_duong: string };
   nguyet_lenh: { chi: string; mua: string; ban_khi: string; hanh_ban_khi: string };
   ma_nhom_loi: string;
@@ -83,7 +112,7 @@ export type DacTrungBatTu = {
     f14: number | null;
     the_tinh_cach_may: string[];
   };
-  cach_may_ung_vien: { cach: string; chu: string; cach_lay: string };
+  cach_may_ung_vien: { cach: string; chu: string; cach_lay: string; ma_van: string[] };
   thap_than_lo: { nam: string; thang: string; gio: string };
   thong_can: { can: string; so_goc: number }[];
   quan_he_nguyen_cuc: { giua: string; chi_tiet: string[] }[];
@@ -134,6 +163,8 @@ export type DacTrungBatTu = {
       ghi_chu: string[];
     }[];
   }[];
+  dai_van_diem: Record<string, { phu_uc: number; bang: Record<string, number> }>;
+  luu_nien_may: Record<string, { cham_sao: string[]; cham_cung: string[] }>;
   du_kien_khoa: {
     gio_dia_phuong: string;
     mui_gio: string;
@@ -177,6 +208,7 @@ export type KetQuaKhopBatTu = {
   co_che: { ma: string; kyThuat: string; doiThuong: string; chuongChu: number | null; bieuHien: string }[];
   chan_dung: { ma: string; net: string; khongPhai: string; tu: string }[];
   so_y: string[];
+  nc_dieu_hau: string;
   d3: Record<string, string>;
   h7: Record<string, string>;
   qh_noi_bat: [string, string, string][];

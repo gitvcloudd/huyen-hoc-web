@@ -146,7 +146,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Sự hào sảng và cách làm quyết liệt khiến bạn dễ được chú ý trong tập thể. Đã nhận lời, bạn thường muốn làm cho tới nơi. Lúc nóng giận, lời nói quá thẳng có thể làm người gần gũi chạnh lòng."
+      - "Sự hào sảng và cách làm quyết liệt khiến bạn dễ được chú ý trong tập thể. Đã nhận lời, bạn thường muốn làm cho tới nơi. Lúc nóng giận, lời nói quá thẳng có thể làm người thân thiết chạnh lòng."
   - id: "BT.LOI.GIAP.MUI"
     loai: "doan_loi"
     nhat_chu: "Giáp"
@@ -335,7 +335,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Sự nhã nhặn đi cùng khả năng xoay xở linh hoạt và ý chí khá bền. Bạn nhạy với cái đẹp, nhưng cũng khó bị ép làm điều trái ý. Khi nhiều sở thích cùng lôi cuốn, bạn dễ phân tán công sức."
+      - "Sự nhã nhặn đi cùng khả năng xoay xở linh hoạt và ý chí khá bền bỉ. Bạn nhạy với cái đẹp, nhưng cũng khó bị ép làm điều trái ý. Khi nhiều sở thích cùng lôi cuốn, bạn dễ phân tán công sức."
   - id: "BT.LOI.AT.THIN"
     loai: "doan_loi"
     nhat_chu: "Ất"
@@ -671,7 +671,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Nhiệt tình chăm lo cho mọi người đi cùng đầu óc thực tế trong việc làm ăn. Bạn muốn ý tưởng có thể thành việc làm cụ thể, có kết quả rõ ràng. Khi bực bội bị nén lâu, bạn dễ bứt rứt và khó nghỉ ngơi cho trọn vẹn."
+      - "Nhiệt tình chăm lo cho mọi người đi cùng cách nhìn thực tế trong việc làm ăn. Bạn muốn ý tưởng có thể thành việc làm cụ thể, có kết quả rõ ràng. Khi bực bội bị nén lâu, bạn dễ bứt rứt và khó nghỉ ngơi cho trọn vẹn."
   - id: "BT.LOI.BINH.THAN"
     loai: "doan_loi"
     nhat_chu: "Bính"
@@ -1028,7 +1028,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Vẻ điềm tĩnh đi cùng đầu óc thực tế và khả năng tính toán tiền bạc nhạy bén. Bạn giữ chữ tín, thường chuẩn bị vài cách xoay xở trước khi nhận việc. Nếu lo xa quá mức, sự vững chãi bên ngoài có thể che một tâm trạng khá chông chênh."
+      - "Vẻ điềm tĩnh đi cùng cách nhìn thực tế và khả năng tính toán tiền bạc nhạy bén. Bạn giữ chữ tín, thường chuẩn bị vài cách xoay xở trước khi nhận việc. Nếu lo xa quá mức, sự vững chãi bên ngoài có thể che một tâm trạng khá chông chênh."
   - id: "BT.LOI.MAU.SUU"
     loai: "doan_loi"
     nhat_chu: "Mậu"
@@ -1259,7 +1259,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Bạn có đầu óc thực tế, tính toán nguồn lực linh hoạt và nhạy bén nắm bắt các cơ hội làm ăn mới. Bên ngoài điềm đạm, bạn vẫn cân nhắc thu chi rất kỹ. Khi hoàn cảnh đổi nhanh, nỗi lo về sự ổn định lâu dài có thể khiến bạn khó yên tâm."
+      - "Bạn có cách nghĩ thực tế, tính toán nguồn lực linh hoạt và nhạy bén nắm bắt các cơ hội làm ăn mới. Bên ngoài điềm đạm, bạn vẫn cân nhắc thu chi rất kỹ. Khi hoàn cảnh đổi nhanh, nỗi lo về sự ổn định lâu dài có thể khiến bạn khó yên tâm."
   - id: "BT.LOI.KY.TY"
     loai: "doan_loi"
     nhat_chu: "Kỷ"
@@ -1427,7 +1427,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Nghĩa tình và nề nếp gia đình có vị trí khá bền trong cách sống của bạn. Bạn ít bỏ dở trách nhiệm đã nhận. Nếu phải gánh nhiều việc lâu ngày mà không nói ra nỗi niềm, bạn dễ thấy bí bách ngay trong những điều mình muốn gìn giữ."
+      - "Nghĩa tình và nề nếp gia đình có vị trí khá bền vững trong cách sống của bạn. Bạn ít bỏ dở trách nhiệm đã nhận. Nếu phải gánh nhiều việc lâu ngày mà không nói ra nỗi niềm, bạn dễ thấy bí bách ngay trong những điều mình muốn gìn giữ."
   - id: "BT.LOI.KY.THAN"
     loai: "doan_loi"
     nhat_chu: "Kỷ"
@@ -1742,7 +1742,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Niềm tin vào điều đã lựa chọn thường khá bền, ít bị cái lợi trước mắt làm lung lay. Bạn tính xa cho gia đình và công việc. Khi mệt, vẻ ít lời lại càng khiến người gần gũi khó biết bạn đang cần điều gì."
+      - "Niềm tin vào điều đã lựa chọn thường khá bền vững, ít bị cái lợi trước mắt làm lung lay. Bạn tính xa cho gia đình và công việc. Khi mệt, vẻ ít lời lại càng khiến người thân thiết khó biết bạn đang cần điều gì."
   - id: "BT.LOI.CANH.HOI"
     loai: "doan_loi"
     nhat_chu: "Canh"
@@ -2288,7 +2288,7 @@ muc_loi:
       nguoi_soat: "codex-r15"
       ngay: "2026-12-11"
     loi:
-      - "Đằng sau vẻ trầm lắng là đầu óc sắc bén và sự kiên định khá bền. Bạn thích tự làm theo cách riêng, ít bị cuốn vào ồn ào. Nếu không có người đồng điệu để chia sẻ, những điều giữ kín có thể khiến bạn nghĩ ngợi theo chiều nặng nề."
+      - "Đằng sau vẻ trầm lắng là đầu óc sắc bén và sự kiên định khá bền bỉ. Bạn thích tự làm theo cách riêng, ít bị cuốn vào ồn ào. Nếu không có người đồng điệu để chia sẻ, những điều giữ kín có thể khiến bạn nghĩ ngợi theo chiều nặng nề."
   - id: "BT.LOI.QUY.SUU"
     loai: "doan_loi"
     nhat_chu: "Quý"

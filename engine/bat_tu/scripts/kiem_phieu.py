@@ -21,21 +21,32 @@ try:  # Windows: in tiếng Việt không lỗi
 except Exception:
     pass
 
-VERSION = 'R12-phieu 2.3'
+VERSION = 'R12-phieu 2.4'
 CAN = ['Giáp', 'Ất', 'Bính', 'Đinh', 'Mậu', 'Kỷ', 'Canh', 'Tân', 'Nhâm', 'Quý']
 CHI = ['Tý', 'Sửu', 'Dần', 'Mão', 'Thìn', 'Tỵ', 'Ngọ', 'Mùi', 'Thân', 'Dậu', 'Tuất', 'Hợi']
 QH = ['xung', 'hợp', 'hại', 'phá', 'hình']
 DO_CHAC_HOP_LE = ('nói thẳng', 'nói kèm điều kiện', 'xu hướng')
 DAI_TRA = ['ý chí vững vàng', 'tư duy thực tế', 'đầu óc thực tế', 'tinh thần tự chủ',
            'bản lĩnh vững vàng', 'đứng mũi chịu sào', 'chính kiến rõ ràng', 'coi trọng gia đình',
-           'có trách nhiệm', 'sống tình cảm', 'cân bằng công việc', 'cân bằng giữa công việc', 'khám sức khỏe định kỳ',
+           'sống tình cảm', 'cân bằng công việc', 'cân bằng giữa công việc', 'khám sức khỏe định kỳ',
            'khám định kỳ', 'nghỉ ngơi hợp lý', 'chi tiêu hợp lý', 'quản lý tài chính tốt', 'nỗ lực không ngừng',
-           'cần cố gắng', 'thành công', 'may mắn', 'quý nhân giúp đỡ', 'cơ hội và thách thức', 'vừa có thuận lợi vừa có khó khăn']
+           'cần cố gắng', 'thành công rực rỡ', 'gặt hái nhiều thành công', 'may mắn bất ngờ', 'quý nhân giúp đỡ',
+           'cơ hội và thách thức', 'vừa có thuận lợi vừa có khó khăn']
 TRUONG_K = ['lời', 'căn cứ', 'cảnh', 'điều kiện', 'độ chắc']
 HANH_HE = {'Mộc': ['gan', 'mật', 'gân'], 'Hỏa': ['tim', 'tuần hoàn', 'mắt', 'giấc ngủ', 'huyết'],
            'Thổ': ['tiêu hóa', 'cơ bắp', 'dạ dày'], 'Kim': ['hô hấp', 'phổi', 'da', 'đại tràng'],
            'Thủy': ['thận', 'tiết niệu', 'xương', 'tai', 'nội tiết']}
-SO_K = {1: 6, 2: 6, 3: 6, 4: 6, 5: 6, 6: 5, 7: 3, 8: 3, 9: 3}
+SO_K = {1: 4, 2: 4, 3: 4, 4: 4, 5: 4, 6: 3, 7: 3, 8: 3, 9: 3}
+
+
+def tim_dai_tra(text):
+    """Khớp cụm đại trà theo ranh giới từ (tránh chặn nhầm kiểu 'hoàn thành công việc')."""
+    hits = []
+    for g in DAI_TRA:
+        pat = r'(?<![0-9A-Za-zÀ-ỹĐđ])' + re.escape(g) + r'(?![0-9A-Za-zÀ-ỹĐđ])'
+        if re.search(pat, text or '', re.I):
+            hits.append(g)
+    return hits
 
 
 def la_chip_a5(nhan, kho_qh):
@@ -146,9 +157,8 @@ def kiem_buoc_nen(a, P, txt, sec, lay, chu, kho_qh, loi, nhac):
         cau_dg = fdg.get('câu', '')
         if len(words(cau_dg)) < 10:
             loi.append('DG: câu định giọng quá ngắn (%d từ, cần ít nhất 10 từ).' % len(words(cau_dg)))
-        for g in DAI_TRA:
-            if g in cau_dg.lower():
-                loi.append('DG: câu định giọng chứa cụm đại trà "%s".' % g)
+        for g in tim_dai_tra(cau_dg):
+            loi.append('DG: câu định giọng chứa cụm đại trà "%s".' % g)
 
     cd = [l for l in (lay('Chân dung riêng') or []) if re.match(r'^P\d+\s*\|', l)]
     if not 5 <= len(cd) <= 7:
@@ -165,9 +175,8 @@ def kiem_buoc_nen(a, P, txt, sec, lay, chu, kho_qh, loi, nhac):
     if cd and co_nc < 2:
         loi.append('Cần ít nhất hai nét chân dung trỏ tới NC (đọc từ hướng sinh hóa và biểu hiện), hiện có %d.' % co_nc)
     for l in cd:
-        for g in DAI_TRA:
-            if g in l.lower():
-                loi.append('Nét chân dung có cụm đại trà "%s": "%s...".' % (g, l[:60]))
+        for g in tim_dai_tra(l):
+            loi.append('Nét chân dung có cụm đại trà "%s": "%s...".' % (g, l[:60]))
 
     DB = json.load(open(os.path.join(H, '..', 'knowledge', 'co_so_the.json'), encoding='utf-8'))
     ma_van = {v['ma'] for v in DB['van']}
@@ -313,9 +322,8 @@ def main(argv=None):
         cau_dg = fdg.get('câu', '')
         if len(words(cau_dg)) < 10:
             loi.append('DG: câu định giọng quá ngắn (%d từ, cần ít nhất 10 từ).' % len(words(cau_dg)))
-        for g in DAI_TRA:
-            if g in cau_dg.lower():
-                loi.append('DG: câu định giọng chứa cụm đại trà "%s".' % g)
+        for g in tim_dai_tra(cau_dg):
+            loi.append('DG: câu định giọng chứa cụm đại trà "%s".' % g)
 
     # Chân dung
     cd = [l for l in (lay('Chân dung riêng') or []) if re.match(r'^P\d+\s*\|', l)]
@@ -333,9 +341,8 @@ def main(argv=None):
     if cd and co_nc < 2:
         loi.append('Cần ít nhất hai nét chân dung trỏ tới NC (đọc từ hướng sinh hóa và biểu hiện), hiện có %d.' % co_nc)
     for l in cd:
-        for g in DAI_TRA:
-            if g in l.lower():
-                loi.append('Nét chân dung có cụm đại trà "%s": "%s...".' % (g, l[:60]))
+        for g in tim_dai_tra(l):
+            loi.append('Nét chân dung có cụm đại trà "%s": "%s...".' % (g, l[:60]))
 
     # Kết luận theo chương
     tat_ca = []
@@ -373,9 +380,8 @@ def main(argv=None):
             loi_ = f.get('lời', '')
             if loi_ and len(words(loi_)) < 10:
                 loi.append('%s: lời kết luận quá ngắn (%d từ), viết đủ ý như sẽ xuất hiện trong bài.' % (ma, len(words(loi_))))
-            for g in DAI_TRA:
-                if g in loi_.lower():
-                    loi.append('%s: cụm đại trà "%s" trong lời kết luận.' % (ma, g))
+            for g in tim_dai_tra(loi_):
+                loi.append('%s: cụm đại trà "%s" trong lời kết luận.' % (ma, g))
             canh = f.get('cảnh', '')
             if canh and len(words(canh)) < 12:
                 loi.append('%s: cảnh quá sơ sài (%d từ); tả một tình huống cụ thể: ở đâu, với ai, bạn làm gì.' % (ma, len(words(canh))))
@@ -464,8 +470,8 @@ def main(argv=None):
         bat_dau = {t['tu'][:5] for t in y.get('luu_nguyet', [])}
         ket_thuc = {t['den'][:5] for t in y.get('luu_nguyet', [])}
         cap = re.findall(r'(\d{1,2})/(\d{1,2})(?:/\d{4})?\s*đến\s*(\d{1,2})/(\d{1,2})', cs)
-        if not 2 <= len(cap) <= 4:
-            loi.append('N%d: cần 2 đến 4 mốc tháng dạng "dd/mm đến dd/mm: ...", hiện có %d.' % (nam, len(cap)))
+        if len(cap) > 4:
+            nhac.append('N%d: nhiều mốc tháng (%d), nên giữ gọn 1 đến 3 mốc nổi bật.' % (nam, len(cap)))
         for d1, m1, d2, m2 in cap:
             s1, s2 = '%02d/%02d' % (int(d1), int(m1)), '%02d/%02d' % (int(d2), int(m2))
             if bat_dau and s1 not in bat_dau:

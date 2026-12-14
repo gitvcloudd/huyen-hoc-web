@@ -1,0 +1,959 @@
+# Kho 40 tổ hợp động Bát Tự (Pha 3A - Pattern-First).
+# Chuẩn giọng văn: docs/chuyen_giao/CHUAN_GIONG_VAN_BAT_TU.md
+# Ranh giới Xem ngay: tuyệt đối không dùng chữ Dụng thần / Hỷ thần / Kỵ thần / phán cát hung / tên bệnh.
+muc_loi:
+  # =========================================================================
+  # NHÓM A: ĐIỀU HẬU VÀ KHÍ HẬU THEO MÙA (8 tổ hợp)
+  # =========================================================================
+  - id: "BT.TH.DH.THAU_DU"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Điều hòa khí mùa và sắc thái nổi bật"
+    chu_de: "dieu_hau"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+    ly: "Khí mùa sinh đã có yếu tố điều hòa hiện rõ ngay bên ngoài nên bạn giữ được phong độ ổn định."
+    viec_nen_lam: "Tận dụng thế cân bằng sẵn có để theo đuổi mục tiêu dài hạn thay vì thay đổi hướng đi quá sớm."
+    net_rieng: "Bạn dễ thích nghi với hoàn cảnh mới và giữ được sự tỉnh táo ngay cả khi công việc nhiều áp lực."
+    khong_phai: "người phụ thuộc hoàn toàn vào may rủi hay phải chờ người khác mở đường mới dám bước tới."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Khí hậu mùa sinh của bạn đã có sẵn yếu tố cân bằng lộ rõ, nên nhịp sống và tinh thần ít khi rơi vào thái cực quá nóng vội hay quá lạnh lẽo. Khi bước vào môi trường mới, bạn thường nhanh bắt nhịp và biết cách thu xếp để mọi thứ đi vào trật tự. Tuy nhiên, chính vì xoay xở khá trôi chảy nên đôi lúc bạn dễ chủ quan với những chi tiết nhỏ. Giữ đều sự chỉn chu ở khâu kiểm tra cuối sẽ giúp thành quả bền vững hơn nhiều."
+      - "Bạn có lợi thế lớn về sự cân bằng tự nhiên theo mùa sinh, nhờ vậy cách xử lý việc đời thường vừa có độ dứt khoát vừa giữ được sự điềm đạm. Lúc xung quanh rối ren, bạn thường là người bình tĩnh nhìn ra đầu mối và sắp xếp lại trình tự công việc. Điều đáng lưu ý là đừng vì thấy mình gánh được mà nhận thêm quá nhiều việc không thuộc chuyên môn chính. Chọn đúng vài trọng tâm và làm tới nơi tới chốn luôn mang lại kết quả rõ rệt hơn."
+      - "Nhịp điệu khí hậu theo mùa sinh trong bốn trụ khá điều hòa, tạo cho bạn phong thái chững chạc và sức thích nghi tốt trước đổi thay. Bạn dễ tìm được điểm cân bằng giữa lý trí và tình cảm nên ít khi phản ứng quá cực đoan. Khi giữ đều thói quen nghỉ ngơi và không dàn trải sức lực cho quá nhiều mục tiêu cùng lúc, thành quả của bạn thường tích lũy bền bỉ theo năm tháng."
+
+  - id: "BT.TH.DH.TANG_CHI"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Điều hòa khí mùa và sắc thái nổi bật"
+    chu_de: "dieu_hau"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+    ly: "Yếu tố điều hòa khí mùa đã có sẵn ở tầng sâu nhưng ẩn bên trong, cần thời gian và môi trường đúng để phát huy."
+    viec_nen_lam: "Kiên trì tích lũy chuyên môn và chủ động tìm môi trường cho phép bạn bộc lộ năng lực thật."
+    net_rieng: "Bên ngoài bạn trông trầm lặng và kín kẽ, nhưng bên trong lại có sức bền và cách gỡ rối rất thực tế."
+    khong_phai: "người mờ nhạt hay thiếu năng lực, chỉ là cần đúng đất dụng võ mới lộ rõ bản lĩnh."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Yếu tố điều hòa khí mùa trong lá số đã có mặt sẵn nhưng nằm kín ở tầng bên trong, nên người mới gặp dễ đánh giá thấp khả năng thật của bạn. Bạn không phải kiểu thích phô trương sớm, mà thường lặng lẽ quan sát, tích lũy rồi mới ra tay vào thời điểm quyết định. Khó khăn nằm ở chỗ nếu giữ quá kín tiếng, người xung quanh đôi khi không nhận ra phần đóng góp của mình. Chủ động chia sẻ rõ kết quả vào đúng lúc sẽ giúp bạn mở rộng nhiều cơ hội hơn."
+      - "Sức cân bằng của bạn giống như nguồn dự trữ nằm sâu, không ồn ào ngay từ đầu nhưng càng về lâu dài càng lộ rõ giá trị. Khi gặp tình huống khó, bạn ít phản ứng bộc phát mà thường cần một khoảng lặng để suy xét rồi mới đưa ra phương án chắc chắn. Vì tính thận trọng ấy, đôi khi bạn bỏ qua một vài dịp cần quyết nhanh. Tập trao đổi cởi mở hơn với người đáng tin cậy sẽ giúp những suy nghĩ chín chắn của bạn sớm đi vào thực tế."
+      - "Bề ngoài bạn có vẻ điềm tĩnh và kín đáo, nhưng thực ra bên trong vẫn có nguồn lực tự điều chỉnh khá bền bỉ. Bạn quen tự giải quyết khó khăn theo cách chắc chắn, từng bước một thay vì gây chú ý ồn ào. Càng gặp đúng môi trường tôn trọng sự trầm ổn, giá trị thật của bạn càng hiện rõ và được ghi nhận lâu dài."
+
+  - id: "BT.TH.DH.THIEU_LANH"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Điều hòa khí mùa và sắc thái nổi bật"
+    chu_de: "dieu_hau"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+    ly: "Khí mùa sinh thiên lạnh và thiếu yếu tố sưởi ấm rõ rệt, khiến bạn sâu sắc nhưng dễ dè dặt khi mở lòng."
+    viec_nen_lam: "Gắn bó với môi trường năng động, cởi mở và duy trì thói quen vận động đều đặn để giữ tinh thần phấn chấn."
+    net_rieng: "Bạn chín chắn, nghĩ sâu và biết giữ chừng mực, nhưng khi thiếu người đồng cảm lại dễ khép mình."
+    khong_phai: "người lạnh lùng hay vô tâm, chỉ là bạn cần sự tin cậy thật sự mới chịu bộc lộ hết lòng mình."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Sinh vào tiết trời thiên lạnh mà chưa có yếu tố sưởi ấm nổi bật khiến bạn mang vẻ điềm tĩnh, suy nghĩ cẩn trọng và ít khi bốc đồng. Bạn giỏi nhìn ra rủi ro trước khi bắt tay vào làm, nhưng cũng chính vì vậy mà đôi lúc hay chần chừ hoặc tự thu mình khi gặp môi trường quá khô khan. Sự chủ động kết nối với những người cởi mở, tích cực sẽ giúp tinh thần bạn nhẹ nhõm hơn nhiều. Ở đời sống hằng ngày, một lịch vận động ngoài trời đều đặn luôn giúp đầu óc sáng sủa và dồi dào sức sống hơn."
+      - "Nét nổi bật của bạn là sự trầm ổn và thói quen cân nhắc kỹ lưỡng trước mọi lời hứa. Bạn không dễ bị cuốn theo đám đông, nhưng khi phải tự gánh nhiều lo toan trong im lặng, tâm trạng rất dễ chùng xuống và thiếu hứng khởi. Cách giữ phong độ tốt nhất với bạn là tránh làm việc quá khép kín một mình trong thời gian dài. Chia sẻ bớt kế hoạch với người bạn tin cậy sẽ giúp những dự định ấp ủ sớm chuyển thành hành động cụ thể."
+
+  - id: "BT.TH.DH.THIEU_NONG"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Điều hòa khí mùa và sắc thái nổi bật"
+    chu_de: "dieu_hau"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+    ly: "Khí mùa sinh thiên nóng khô và thiếu yếu tố làm dịu rõ rệt, nên bạn nhiệt huyết nhưng dễ sốt ruột khi việc chậm."
+    viec_nen_lam: "Tập giãn nhịp khi cảm thấy căng thẳng và kiểm tra kỹ lại phương án trước lúc chốt những quyết định lớn."
+    net_rieng: "Bạn làm việc nhanh nhạy, giàu nhiệt huyết và không ngại va chạm, nhưng dễ mệt nếu chạy hết tốc lực quá lâu."
+    khong_phai: "người nông nổi hay làm việc qua loa, chỉ là bạn hay sốt ruột khi thấy mọi thứ chậm hơn kỳ vọng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Sinh vào mùa khí hậu thiên nóng và khô mà yếu tố làm dịu còn mỏng, bạn thường làm việc với cường độ cao và muốn thấy kết quả rõ ràng trong thời gian ngắn. Ưu điểm là sự quyết liệt và tinh thần xông pha, hiếm khi chùn bước trước việc khó. Tuy nhiên, khi gặp người làm việc chậm rãi hoặc kế hoạch bị kéo dài, bạn rất dễ sốt ruột và nói thẳng quá mức cần thiết. Tạo cho mình một khoảng nghỉ ngắn trước khi phản hồi những chuyện gây bức xúc sẽ giúp bạn giữ trọn cả hiệu quả lẫn hòa khí."
+      - "Sự sôi nổi và tinh thần chủ động là điểm dễ nhận ra nhất ở bạn, nhất là lúc cần thúc đẩy một công việc đang bị trì trệ. Nhưng khi dồn sức quá dày mà thiếu khoảng lặng để hồi phục, đầu óc bạn dễ căng và quyết định có phần vội vàng hơn bình thường. Bạn làm tốt nhất khi bên cạnh có một người điềm tĩnh giúp rà soát lại các chi tiết. Biết dừng lại đúng lúc không làm bạn chậm đi, mà giúp chặng đường dài bớt hẳn những sai sót đáng tiếc."
+
+  - id: "BT.TH.DH.THIEU_CAN_BANG"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Điều hòa khí mùa và sắc thái nổi bật"
+    chu_de: "dieu_hau"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+    ly: "Khí mùa tương đối ôn hòa nhưng chữ điều hòa chủ đạo chưa hiện rõ, nên bạn thường trưởng thành qua trải nghiệm thực tế."
+    viec_nen_lam: "Thử sức có chọn lọc và rút kinh nghiệm từng giai đoạn thay vì chờ điều kiện hoàn hảo mới bắt đầu."
+    net_rieng: "Bạn tự mày mò và rút ra bài học rất chắc từ thực tế, càng trải qua thử thách càng biết rõ mình hợp điều gì."
+    khong_phai: "người thiếu định hướng, chỉ là con đường phù hợp với bạn thường lộ rõ sau vài lần cọ xát thật sự."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Khí hậu tháng sinh không quá khắc nghiệt, nhưng yếu tố cân bằng chủ đạo chưa hiện rõ ngay trong bốn trụ nên bạn thường phải tự thử sức khá nhiều trước khi định hình phong cách riêng. Giai đoạn đầu bạn có thể đi hơi vòng hoặc đổi cách làm vài lần để tìm ra môi trường thật sự vừa vặn. Đổi lại, chính những trải nghiệm tự thân ấy giúp bạn hiểu việc đến tận gốc và không dễ bị lung lay về sau. Cứ chọn một hướng rõ ràng để đào sâu thay vì ôm cùng lúc nhiều dự định dang dở."
+      - "Bạn không phải mẫu người có sẵn lộ trình trải thảm từ sớm, mà trưởng thành vững vàng nhờ tự tay giải quyết từng bài toán thực tế. Khi chưa gặp hoàn cảnh thúc đẩy, bạn đôi lúc thấy mình làm việc hơi đều đều và thiếu lực bứt phá. Nhưng hễ có mục tiêu cụ thể và người đồng hành đáng tin, năng lực xoay xở của bạn lại bật lên rất rõ. Rút gọn danh sách ưu tiên mỗi quý sẽ giúp bạn dồn sức đúng chỗ hơn."
+
+  - id: "BT.TH.DH.XUNG_DOT_CACH"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Điều hòa khí mùa và sắc thái nổi bật"
+    chu_de: "can_bang_hai_chieu"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám và Tử Bình Chân Thuyên - Xét song song Điều Hậu và Cách cục"
+    ly: "Thế cục có hai yêu cầu đi song song giữa cân bằng khí mùa và phát huy sở trường nghề nghiệp, cần giữ chừng mực."
+    viec_nen_lam: "Phân tách rõ giữa lúc tập trung đẩy mạnh năng lực chuyên môn với lúc cần hạ nhịp để chăm lo sức khỏe và gia đình."
+    net_rieng: "Bạn vừa có sở trường rõ nét để tạo ra thành quả vừa luôn cần sự tỉnh táo để không bị lệch quá xa về một phía."
+    khong_phai: "người mâu thuẫn hay thiếu nhất quán, mà là người sở hữu thế cục đa chiều cần cách điều tiết khéo léo."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Điểm đáng chú ý nhất trong lá số là sự tồn tại song song của hai nhu cầu khác nhau giữa cách phát huy sở trường nghề nghiệp và sự cân bằng khí hậu theo mùa sinh. Khi dồn toàn lực theo thế mạnh sẵn có, bạn tạo ra kết quả rất nhanh nhưng lại dễ thấy mệt mỏi hoặc căng thẳng kéo dài nếu bỏ quên việc nghỉ ngơi. Ngược lại, nếu chỉ chọn lối đi quá an toàn, bạn lại thấy thiếu đất để chứng tỏ năng lực thật. Cốt lõi nằm ở việc luân phiên hợp lý giữa giai đoạn tăng tốc và giai đoạn hồi sức."
+      - "Hai sắc thái song hành rõ rệt trong bạn khiến không thể đánh giá một chiều là hoàn toàn thuận lợi hay hoàn toàn khó khăn. Một mặt bạn có đủ điều kiện để bật lên nhờ chuyên môn và sự sắc bén; mặt khác nếu đẩy mọi thứ đi quá cực đoan, chính điểm mạnh ấy lại tạo ra áp lực ngược lên tinh thần và các mối quan hệ. Biết lắng nghe phản hồi từ những người hiểu việc xung quanh sẽ giúp bạn giữ được sự hài hòa lâu dài."
+
+  - id: "BT.TH.DH.NHIET_TAO_SK"
+    loai: "to_hop_dong"
+    chuong: 7
+    muc_ten: "Sắc thái khí mùa và thói quen dưỡng sức"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Khí hậu nóng táo và điều tiết sinh hoạt"
+    ly: "Khí mùa thiên nóng táo khiến cơ thể dễ mất sức khi thức khuya, ăn đồ cay nóng hoặc dồn căng thẳng kéo dài."
+    viec_nen_lam: "Uống đủ nước ấm, ngủ sớm hơn vào những đợt việc dày và tránh để căng thẳng đầu óc kéo sang giờ nghỉ."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Nhịp khí hậu nóng khô dễ làm cơ thể bạn nhanh thấy bức bối, khô cổ hoặc khó ngủ sâu mỗi khi công việc dồn dập nhiều ngày liền. Bạn thường có thói quen cố làm cho xong việc ngay trong đêm, đến khi xong rồi đầu óc vẫn căng và khó thả lỏng. Cách chăm sóc thiết thực nhất là hạ nhịp trước giờ ngủ ít nhất nửa tiếng, ăn uống thanh đạm hơn và giữ thói quen uống nước đều trong ngày."
+      - "Khi sinh hoạt dồn dập trong không gian bí bức hoặc thiếu ngủ kéo dài, bạn dễ gặp tình trạng nóng trong, mỏi mắt và hụt sức. Thể lực của bạn hồi phục khá nhanh nếu chịu ngắt quãng nghỉ ngơi đúng giờ thay vì gắng gượng liên tục. Giảm bớt đồ uống kích thích vào buổi chiều và dành thời gian đi bộ nhẹ nhàng sẽ giúp giấc ngủ êm hơn rõ rệt."
+
+  - id: "BT.TH.DH.HAN_THAP_SK"
+    loai: "to_hop_dong"
+    chuong: 7
+    muc_ten: "Sắc thái khí mùa và thói quen dưỡng sức"
+    chu_de: "suc_khoe"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Cùng Thông Bảo Giám - Khí hậu hàn thấp và điều tiết sinh hoạt"
+    ly: "Khí mùa thiên lạnh ẩm nên cơ thể cần giữ ấm, ăn đồ ấm nóng và vận động đều để tránh cảm giác uể oải kéo dài."
+    viec_nen_lam: "Giữ ấm vùng cổ, lưng và bàn chân khi thời tiết chuyển mùa; ưu tiên bữa ăn ấm và tập thể dục nhẹ buổi sáng."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Sắc thái khí mùa thiên lạnh khiến sức bền của bạn nhạy hơn với thời tiết ẩm lạnh, phòng máy lạnh quá sâu hoặc thói quen ăn uống thất thường. Những đợt thiếu ngủ và ít vận động rất dễ kéo theo cảm giác nặng nề, lạnh tay chân hoặc mệt mỏi dai dẳng. Bạn nên ưu tiên bữa ăn nóng, giữ ấm vùng lưng và duy trì thói quen vận động nhẹ vào buổi sáng để cơ thể luôn ấm áp và linh hoạt."
+      - "Thể trạng của bạn không hợp việc tắm khuya, ăn đồ lạnh kéo dài hay ngồi yên một chỗ quá nhiều giờ liền. Chỉ cần duy trì thói quen vận động đều đặn và đón nắng sớm vài lần mỗi tuần, tinh thần lẫn sức đề kháng của bạn đã cải thiện rất rõ. Đừng đợi đến khi quá mệt mới nghỉ, mà nên chia nhỏ thời gian thư giãn ngay trong tuần."
+
+  # =========================================================================
+  # NHÓM B: 16 TỔ HỢP THẬP THẦN CHÉO (Ch.1, Ch.3, Ch.4, Ch.9)
+  # =========================================================================
+  - id: "BT.TH.TT.THUC_SINH_TAI_VUONG"
+    loai: "to_hop_dong"
+    chuong: 4
+    muc_ten: "Cách tạo dòng tiền và tích lũy"
+    chu_de: "tai_chinh"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Thực Thương sinh Tài phối thân cường"
+    ly: "Bạn có thực lực chuyên môn lẫn sức bền để tự tạo ra nguồn thu vững vàng từ tay nghề hoặc kinh doanh."
+    viec_nen_lam: "Biến thế mạnh chuyên môn thành sản phẩm hoặc dịch vụ ổn định và giữ kỷ luật tách bạch khoản dự phòng."
+    net_rieng: "Bạn kiếm tiền bằng tay nghề và năng lực thật, càng chịu khó làm bài bản càng dễ tạo ra nguồn thu bền vững."
+    khong_phai: "người trông chờ vào may mắn hay kiếm tiền ngắn hạn rồi tiêu hết mà không tính đường dài."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Tài chính của bạn đi lên trực tiếp từ năng lực chuyên môn và khả năng biến ý tưởng thành giá trị cụ thể. Nhờ sức tự chủ tốt, bạn đủ bền bỉ để theo đuổi những nguồn thu cần thời gian gây dựng uy tín thay vì chạy theo lối làm ăn chụp giật. Bước sang tuổi trung niên, nếu biết giữ khoản tích lũy gọn gàng và tránh chi tiêu phóng tay lúc thu nhập tăng nhanh, bạn rất dễ có của ăn của để. Điều cần tránh duy nhất là tự tin quá mức mà rót tiền vào lĩnh vực ngoài tầm hiểu biết."
+      - "Bạn thuộc mẫu người càng làm việc thực chất càng nhìn rõ cách tạo ra tiền bạc ổn định. Khi khách hàng hoặc đối tác đã tin vào tay nghề của bạn, nguồn thu thường đều đặn và có đà mở rộng theo năm tháng. Khó khăn đôi khi lại đến từ sự hào phóng hoặc thói quen đầu tư cùng lúc nhiều nhánh khi đang có dư. Gom nguồn lực về những mảng mình nắm rõ nhất sẽ giúp tài sản tích lũy chắc chắn hơn nhiều."
+
+  - id: "BT.TH.TT.THUC_SINH_TAI_NHUOC"
+    loai: "to_hop_dong"
+    chuong: 4
+    muc_ten: "Cách tạo dòng tiền và tích lũy"
+    chu_de: "tai_chinh"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Thực Thương sinh Tài gặp thân nhược"
+    ly: "Ý tưởng và cơ hội làm ăn khá nhiều nhưng sức tự gánh có hạn, dễ hao sức nếu ôm đồm mọi khâu một mình."
+    viec_nen_lam: "Chọn dự án vừa tầm, hợp tác với cộng sự đáng tin cậy và luôn giữ một quỹ dự phòng an toàn."
+    net_rieng: "Bạn nhạy bén với nhu cầu thị trường và nhiều sáng kiến, nhưng cần chia bớt phần thực thi để giữ sức bền."
+    khong_phai: "người thiếu nhạy bén kiếm tiền, mà là người dễ mệt vì tự gánh quá nhiều khâu cùng lúc."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Bạn không thiếu ý tưởng làm ăn cũng như cơ hội tăng thu nhập, thậm chí hay nhìn ra nhu cầu thực tế nhanh hơn nhiều người xung quanh. Vấn đề nằm ở chỗ sức gánh vác có giới hạn, nên nếu bạn tự mình lo từ khâu nghĩ hướng đến khâu triển khai và thu chi, cơ thể và tinh thần rất dễ quá tải. Tiền bạc với bạn bền nhất khi biết chọn lọc vài việc có biên độ an toàn cao và phối hợp cùng người giỏi vận hành. Đừng vay mượn quá sức chỉ vì sợ bỏ lỡ một cơ hội trước mắt."
+      - "Nhạy bén với cơ hội tài chính là điểm mạnh rõ rệt của bạn, nhưng cách quản lý sức lực mới là thứ quyết định bạn giữ lại được bao nhiêu. Khi thấy nhiều hướng kiếm tiền cùng lúc, bạn dễ dàn trải công sức lẫn thời gian rồi cuối cùng thành quả không tương xứng. Làm gọn từng đầu việc thật chắc chắn trước khi mở rộng thêm luôn là lựa chọn khôn ngoan hơn. Có thêm cộng sự chia sẻ trách nhiệm rõ ràng sẽ giúp bạn tiến xa mà không bị kiệt sức."
+
+  - id: "BT.TH.TT.THUONG_QUAN_CHE_SAT"
+    loai: "to_hop_dong"
+    chuong: 3
+    muc_ten: "Năng lực giải quyết việc khó và vị thế"
+    chu_de: "nghe_nghiep"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tam Mệnh Thông Hội và Tử Bình Chân Thuyên - Thương Quan chế Sát"
+    ly: "Bạn sắc sảo, phản ứng nhanh và đặc biệt nổi bật khi cần gỡ rối những bài toán khó hoặc tình huống nhiều áp lực."
+    viec_nen_lam: "Nhận những phần việc cần tư duy phản biện và kỹ năng giải quyết sự cố, đồng thời giữ lời nói chừng mực khi tranh luận."
+    net_rieng: "Bạn càng vào tình huống khó càng tỉnh táo, dám chỉ thẳng chỗ bất hợp lý và tìm cách xử lý dứt điểm."
+    khong_phai: "người thích làm việc lặp đi lặp lại theo khuôn mẫu cũ hay ngại đối mặt với áp lực."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Trong công việc, bạn thường tỏa sáng rõ nhất vào lúc mọi người đang lúng túng trước một bài toán hóc búa. Bạn có tư duy sắc bén, dám nghĩ khác và không ngại trực tiếp tháo gỡ những nút thắt mà người khác thường né tránh. Tuy nhiên, lối nói thẳng và thái độ sốt ruột trước sự chậm chạp đôi lúc dễ làm mất lòng đồng nghiệp hoặc cấp trên bảo thủ. Chỉ cần diễn đạt phương án một cách mềm mỏng và có dẫn chứng cụ thể, vị thế chuyên môn của bạn sẽ rất khó thay thế."
+      - "Sự nghiệp của bạn hợp với những môi trường đòi hỏi năng lực xử lý thực tế cao hơn là hình thức bề ngoài. Bạn không chịu được cảnh làm việc rườm rà thiếu hiệu quả, nên thường tự tìm cách cải tiến quy trình hoặc đứng ra gánh khâu khó nhất. Điểm cần lưu tâm là phân biệt rõ giữa việc góp ý xây dựng với việc tranh thắng thua nhất thời. Khi biết kết hợp sự sắc sảo với thái độ tôn trọng tập thể, bạn dễ được giao những trọng trách lớn."
+
+  - id: "BT.TH.TT.THUC_THAN_CHE_SAT"
+    loai: "to_hop_dong"
+    chuong: 3
+    muc_ten: "Năng lực giải quyết việc khó và vị thế"
+    chu_de: "nghe_nghiep"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Thực Thần chế Sát"
+    ly: "Bạn tháo gỡ áp lực lớn bằng sự điềm tĩnh, tay nghề chắc chắn và cách thuyết phục mềm dẻo mà hiệu quả."
+    viec_nen_lam: "Phát triển sâu kỹ năng chuyên môn và đảm nhận vai trò điều phối những khâu quan trọng cần sự bình tĩnh."
+    net_rieng: "Bạn giải quyết việc căng thẳng rất êm, không cần to tiếng mà vẫn đưa mọi thứ vào đúng trật tự."
+    khong_phai: "người né tránh áp lực hay yếu mềm khi gặp việc lớn, mà là người dùng trí và tay nghề để khuất phục khó khăn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Điểm rất đáng quý trong cách làm việc của bạn là khả năng giữ cái đầu lạnh giữa lúc áp lực bủa vây. Thay vì căng thẳng đối đầu, bạn thường dùng tay nghề vững vàng và lời giải thích mạch lạc để từng bước tháo gỡ vấn đề. Đồng nghiệp và đối tác dễ cảm thấy yên tâm khi giao cho bạn những việc quan trọng cần độ tin cậy cao. Càng tích lũy kinh nghiệm lâu năm, uy tín và vị thế của bạn càng bền vững mà không cần phô trương ồn ào."
+      - "Bạn có khả năng biến thử thách thành đất diễn cho năng lực chuyên môn của mình. Khi gặp yêu cầu khắt khe, bạn ít kêu ca mà nhanh chóng chia nhỏ đầu việc để xử lý gọn gàng từng bước một. Sự khéo léo kết hợp với thực lực giúp bạn vừa được nể trọng ở chuyên môn vừa giữ được thiện cảm trong giao tiếp. Đừng ngại đứng ra nhận vai trò dẫn dắt nhóm nhỏ khi cơ hội đến, vì bạn có đủ độ điềm tĩnh để giữ tập thể ổn định."
+
+  - id: "BT.TH.TT.SAT_AN_TUONG_SINH"
+    loai: "to_hop_dong"
+    chuong: 3
+    muc_ten: "Năng lực giải quyết việc khó và vị thế"
+    chu_de: "nghe_nghiep"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Sát Ấn tương sinh"
+    ly: "Áp lực công việc trở thành lò rèn bản lĩnh và uy tín; càng vào môi trường có kỷ luật bạn càng chín chắn và có thực quyền."
+    viec_nen_lam: "Kết hợp học hỏi bài bản với việc dám nhận trách nhiệm thực tế để nâng dần vị thế lâu dài."
+    net_rieng: "Bạn chín chắn sớm, có chí vươn lên và càng làm việc nặng càng bền bỉ, không dễ chùn bước."
+    khong_phai: "người bị áp lực đè bẹp, mà là người càng qua thử thách càng trưởng thành và đáng tin cậy."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Bạn chín chắn sớm, có chí vươn lên và càng làm việc nặng càng bền bỉ, không dễ chùn bước. Khi gặp áp lực từ trách nhiệm hoặc tiêu chuẩn cao, bạn thường không than vãn lâu mà chuyển sang tìm hiểu, rà lại phương pháp và hoàn thiện năng lực của mình. Chính sự kết hợp giữa tinh thần chịu trách nhiệm và nền tảng hiểu biết chắc chắn giúp bạn có tiếng nói đáng tin cậy trong tập thể. Môi trường có quy củ rõ ràng và sự tôn trọng năng lực thực tế là nơi bạn phát huy bản lĩnh tốt nhất."
+      - "Con đường sự nghiệp của bạn ít khi đi bằng lối tắt mà lớn lên từng nấc nhờ uy tín tích lũy qua những lần gánh việc khó. Bạn nhận được thành quả xứng đáng với công sức bỏ ra cho công việc, đồng thời giữ được sự nể trọng từ cả cấp trên lẫn người cộng tác. Điều cần giữ là đừng tự đặt tiêu chuẩn quá khắt khe khiến bản thân luôn sống trong cảm giác phải gồng mình. Cho phép mình nghỉ ngơi đúng lúc sẽ giúp sức bền đi đường dài càng chắc chắn."
+
+  - id: "BT.TH.TT.QUAN_AN_TUONG_SINH"
+    loai: "to_hop_dong"
+    chuong: 3
+    muc_ten: "Vị thế nghề nghiệp và môi trường phù hợp"
+    chu_de: "nghe_nghiep"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Quan Ấn tương sinh"
+    ly: "Bạn hợp môi trường chuẩn mực, giữ chữ tín và gây dựng vị thế vững vàng nhờ chuyên môn bài bản cùng sự tin cậy."
+    viec_nen_lam: "Đầu tư vào bằng cấp, chuyên môn chuẩn mực và giữ lời hứa trong mọi cam kết nghề nghiệp."
+    net_rieng: "Bạn làm việc ngăn nắp, tôn trọng quy tắc và xây dựng uy tín lâu dài bằng sự đáng tin cậy."
+    khong_phai: "người thích mạo hiểm liều lĩnh hay làm việc tùy hứng không có kế hoạch."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Sự ngay ngắn, giữ chữ tín và lối làm việc bài bản là tài sản lớn nhất trên con đường nghề nghiệp của bạn. Bạn phù hợp với những môi trường có quy trình minh bạch, đánh giá theo đóng góp thực tế và đề cao tinh thần trách nhiệm. Thay vì tìm kiếm bước nhảy vọt đầy rủi ro, bạn thường tiến chắc từng bậc và càng làm lâu càng được tin tưởng giao trọng trách. Điểm cần lưu ý là tập linh hoạt hơn khi hoàn cảnh thay đổi nhanh, tránh bám quá cứng vào quy trình cũ."
+      - "Bạn dễ tạo thiện cảm với những người có kinh nghiệm hoặc cấp quản lý nhờ thái độ nghiêm túc và cầu thị. Khi đã nhận việc, bạn hiếm khi làm qua loa cho xong mà luôn muốn kết quả đạt chuẩn mực rõ ràng. Lợi thế này giúp công việc của bạn ổn định và ít gặp sóng gió bất ngờ. Nếu mạnh dạn đề xuất thêm ý kiến cải tiến thay vì chỉ làm tròn phận sự, bước tiến của bạn sẽ còn rõ rệt hơn nữa."
+
+  - id: "BT.TH.TT.THUONG_QUAN_PHOI_AN"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Sắc thái tư duy và cách biểu đạt"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Thương Quan phối Ấn"
+    ly: "Bạn vừa có óc sáng tạo, sắc bén trong diễn đạt vừa có chiều sâu học thuật và sự điềm đạm biết dừng đúng mực."
+    viec_nen_lam: "Kết hợp nghiên cứu chuyên sâu với việc viết lách, giảng dạy, tư vấn hoặc thiết kế giải pháp có chiều sâu."
+    net_rieng: "Bạn sắc sảo nhưng không nông nổi, nói chuyện có lý lẽ rõ ràng và biết cân nhắc chừng mực."
+    khong_phai: "người chỉ giỏi nói lý thuyết suông hay bốc đồng phát ngôn thiếu suy nghĩ."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Tư duy của bạn có sự kết hợp rất hài hòa giữa sức sáng tạo nhạy bén và nền tảng kiến thức sâu sắc. Khi phân tích một vấn đề, bạn không chỉ nhìn thấy góc mới lạ mà còn đủ bình tĩnh để kiểm chứng xem ý tưởng đó có đứng vững trong thực tế hay không. Trong giao tiếp, bạn biết cách trình bày thuyết phục mà vẫn giữ được sự tôn trọng người nghe. Điểm cần tránh là suy nghĩ quá cầu toàn khiến một ý tưởng hay bị giữ lại quá lâu chưa đưa ra thực hành."
+      - "Bạn vừa có cá tính riêng vừa biết tự điều chỉnh lời nói và hành động cho hợp hoàn cảnh. Người khác thường ấn tượng bởi khả năng diễn giải những nội dung phức tạp thành lời lẽ dễ hiểu, giàu sức thuyết phục. Khi được học sâu về một lĩnh vực mình yêu thích, bạn dễ đạt trình độ chuyên môn nổi bật và được nhiều người tìm đến hỏi ý kiến. Đừng ngại chia sẻ kinh nghiệm của mình nhiều hơn, vì đó cũng là cách mở rộng uy tín tự nhiên nhất."
+
+  - id: "BT.TH.TT.THUONG_QUAN_KIEN_QUAN"
+    loai: "to_hop_dong"
+    chuong: 9
+    muc_ten: "Nguyên tắc ứng xử, cam kết và giới hạn"
+    chu_de: "nguyen_tac"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Thương Quan kiến Quan"
+    ly: "Bạn thẳng tính và không chịu sự áp đặt vô lý, nên dễ va chạm với quy định cứng nhắc hoặc cấp trên nếu thiếu khéo léo."
+    viec_nen_lam: "Đọc kỹ điều khoản trước khi ký kết và chọn cách góp ý dựa trên số liệu, quy định rõ ràng thay vì phản ứng nóng."
+    net_rieng: "Bạn trọng lẽ phải, dám nói thẳng điều chưa hợp lý và không chịu uốn mình trước sự bất công."
+    khong_phai: "người cố tình gây rối, mà là người có tiêu chuẩn cao nên dễ phản ứng mạnh khi thấy sự áp đặt vô lý."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Tính cách thẳng thắn và tinh thần độc lập khiến bạn rất khó chấp nhận những quy định rườm rà hay sự áp đặt thiếu thuyết phục. Khi thấy điều chưa hợp lý, phản xạ đầu tiên của bạn thường là bày tỏ sự phản biện ngay, dù điều đó đôi lúc khiến bầu không khí trở nên căng thẳng. Trong chuyện giấy tờ, hợp đồng hay làm việc với cơ quan quản lý, sự mềm dẻo đúng lúc sẽ bảo vệ quyền lợi của bạn tốt hơn nhiều so với đối đầu trực diện. Cứ chuẩn bị đầy đủ chứng cứ và trình bày điềm tĩnh, lời nói của bạn sẽ có trọng lượng hơn hẳn."
+      - "Bạn có chính kiến mạnh và không quen nịnh nọt để lấy lòng người có quyền hạn. Ưu điểm là giữ được sự tự trọng và lòng tin của đồng nghiệp, nhưng nhược điểm là dễ vướng hiểu lầm hoặc rắc rối thủ tục nếu lời nói quá sắc cạnh. Trước khi ký cam kết hoặc chốt thỏa thuận quan trọng, bạn nên rà soát thật kỹ từng điều khoản trách nhiệm thay vì tin vào thỏa thuận miệng. Giữ cái đầu lạnh trong lúc bất đồng luôn giúp bạn tránh được nhiều phiền toái không đáng có."
+
+  - id: "BT.TH.TT.TAI_VUONG_THAN_NHUOC"
+    loai: "to_hop_dong"
+    chuong: 4
+    muc_ten: "Quản lý dòng tiền và sức gánh tài chính"
+    chu_de: "tai_chinh"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Tài vượng thân nhược"
+    ly: "Cơ hội kiếm tiền và nhu cầu vật chất xung quanh khá lớn, nhưng bạn cần lượng sức để tránh áp lực nợ nần hoặc kiệt sức."
+    viec_nen_lam: "Ưu tiên nguồn thu đều đặn, giữ quỹ dự phòng tiền mặt và hạn chế đứng ra vay mượn hay bảo lãnh vượt sức."
+    net_rieng: "Bạn rất nhạy với chuyện tiền bạc và cơ hội làm ăn, nhưng chỉ thực sự giữ được của khi biết làm vừa sức."
+    khong_phai: "người kém duyên với tiền bạc, mà là người dễ hao tâm tổn sức nếu ôm quá nhiều tham vọng cùng lúc."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Xung quanh bạn thường có không ít cơ hội tiếp xúc với tiền bạc và chuyện làm ăn, nhưng áp lực giữ tiền và xoay xở tài chính cũng dễ làm bạn mệt mỏi hơn người khác. Mỗi khi ôm đồm quá nhiều khoản đầu tư hoặc vay mượn lớn vượt tầm kiểm soát, giấc ngủ và tinh thần của bạn bị ảnh hưởng ngay lập tức. Với lá số này, sự vững vàng về tài chính luôn đến từ cách làm chắc từng bước, tích lũy đều và chia sẻ trách nhiệm với người đồng hành đáng tin. Càng giữ tài chính gọn gàng minh bạch, bạn càng dễ tích cóp bền vững."
+      - "Bạn nhìn thấy khá rõ nhiều hướng xoay xở tài chính, nhưng không phải cơ hội nào cũng hợp để tự mình gánh hết rủi ro. Nếu cố ôm đồm quy mô lớn trong khi sức tự gánh có hạn, bạn rất dễ rơi vào cảnh lo toan nhiều mà phần giữ lại chẳng bao nhiêu. Lựa chọn chắc chắn nhất là tách riêng khoản tiền an toàn cho gia đình và chỉ dùng phần dư vừa sức cho những dự định phụ. Đi chậm mà chắc luôn mang lại sự yên tâm và kết quả bền vững hơn."
+
+  - id: "BT.TH.TT.TAI_VUONG_THAN_CUONG"
+    loai: "to_hop_dong"
+    chuong: 4
+    muc_ten: "Quản lý dòng tiền và sức gánh tài chính"
+    chu_de: "tai_chinh"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Thân cường Tài vượng"
+    ly: "Bạn đủ bản lĩnh và thực lực để nắm bắt cơ hội tài chính lớn, tích lũy tài sản vững vàng nếu giữ kỷ luật chi tiêu."
+    viec_nen_lam: "Lập kế hoạch tích lũy dài hạn và đa dạng hóa tài sản an toàn song song với công việc kinh doanh chính."
+    net_rieng: "Bạn thực tế, dám nắm cơ hội và đủ sức gánh vác những kế hoạch tài chính đường dài."
+    khong_phai: "người do dự bỏ lỡ thời cơ hay dễ nao núng trước biến động ngắn hạn về tiền bạc."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Bạn có nền tảng rất thuận lợi để chủ động gánh vác chuyện kinh tế và gây dựng tài sản lâu dài. Khi nhìn thấy cơ hội rõ ràng, bạn vừa đủ tỉnh táo để tính toán thiệt hơn vừa đủ quyết đoán để bắt tay vào làm đến nơi đến chốn. Bước sang giai đoạn chín muồi, khoản tích lũy thường tăng lên đáng kể nhờ bạn biết kết hợp giữa nguồn thu chính và đầu tư bài bản. Điều duy nhất cần giữ là không chủ quan khi mọi thứ đang thuận buồm xuôi gió, luôn chừa một phần dự phòng chắc chắn."
+      - "Năng lực xoay xở và nắm bắt thời cơ về tiền bạc của bạn khá rõ nét. Bạn không dễ hoảng loạn khi thị trường lên xuống mà biết cách giữ bình tĩnh để tính đường dài. Khi đã có nền tảng tài chính vững vàng, bạn nên chú trọng giữ cân bằng giữa công việc kiếm tiền với sức khỏe và đời sống gia đình. Biết phân bổ tài sản hợp lý giữa kênh an toàn và kênh tăng trưởng sẽ giúp thành quả bền lâu."
+
+  - id: "BT.TH.TT.TY_KIEP_DOAT_TAI"
+    loai: "to_hop_dong"
+    chuong: 4
+    muc_ten: "Giữ tiền và phân chia rõ ràng khi hợp tác"
+    chu_de: "hop_tac_tai_chinh"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Tỷ Kiếp tranh Tài"
+    ly: "Tiền bạc dễ thất thoát vì cả nể, cho vay mượn hoặc góp vốn làm ăn chung thiếu sự rạch ròi ngay từ đầu."
+    viec_nen_lam: "Tách bạch rõ chuyện tình cảm bạn bè với tiền bạc; mọi khoản góp vốn đều ghi chép minh bạch trên giấy tờ."
+    net_rieng: "Bạn rộng rãi, trọng nghĩa tình với anh em bạn bè, nhưng cũng vì cả nể mà hay chịu thiệt về tiền bạc."
+    khong_phai: "người tính toán hẹp hòi, ngược lại bạn cần học cách từ chối khéo để bảo vệ phần tích lũy của mình."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Trong chuyện tiền bạc, chỗ dễ hao hụt nhất của bạn hiếm khi đến từ việc không biết kiếm tiền, mà thường xuất phát từ sự rộng rãi quá mức hoặc góp vốn chung thiếu sự rạch ròi và phân chia rõ ràng. Khi bạn bè hay người quen rủ rê làm ăn hoặc hỏi vay lúc khó khăn, bạn hay nể tình mà nhận lời trước khi tính kỹ khả năng thu hồi. Để giữ được tài sản lâu dài, mọi thỏa thuận góp vốn hay chia lợi ích đều cần viết rõ bằng văn bản ngay từ đầu. Tách bạch sòng phẳng ngay từ ngày đầu thực ra lại là cách tốt nhất để giữ trọn tình nghĩa về sau."
+      - "Bạn có tinh thần nghĩa hiệp, sẵn lòng san sẻ khi người thân hoặc bạn bè gặp chuyện, nhưng cũng dễ rơi vào cảnh tiền vừa vào tay chưa ấm chỗ đã có việc phải chi ra. Những lời rủ rê góp tiền theo phong trào hoặc hứa miệng thiếu rõ ràng tiềm ẩn rất nhiều rủi ro tranh chấp. Tách riêng một phần khoản tiết kiệm cố định, hạn chế rút chi tùy hứng là cách rất hiệu quả giúp bạn giữ chắc thành quả của mình."
+
+  - id: "BT.TH.TT.TAI_PHA_AN"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Cân bằng giữa thực tế và chiều sâu tinh thần"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Tài tinh phá Ấn"
+    ly: "Bạn thường phải dung hòa giữa áp lực thực tế về tiền bạc, công việc với nhu cầu học sâu và giữ sự yên tĩnh tinh thần."
+    viec_nen_lam: "Dành ra khoảng thời gian cố định cho việc học hỏi và nghỉ ngơi, không để áp lực ngắn hạn làm mất nguyên tắc sống."
+    net_rieng: "Bạn vừa thực tế, hiểu rõ giá trị vật chất vừa cần sự bình an và nền tảng tri thức để thấy lòng vững vàng."
+    khong_phai: "người chỉ chạy theo tiền bạc mà quên giá trị tinh thần, hay ngược lại chỉ biết lý thuyết xa rời thực tế."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Trong cuộc sống, bạn thường đứng giữa hai lực kéo khá rõ là nhu cầu lo toan thực tế hằng ngày và mong muốn có thời gian học sâu, sống đúng nguyên tắc của mình. Có những giai đoạn vì mải chạy theo công việc và thu nhập, bạn cảm thấy tâm trí cạn kiệt, mất đi sự tĩnh tại quen thuộc. Ngược lại, nếu chỉ tập trung vào nghiên cứu hay lý tưởng mà xem nhẹ bài toán kinh tế, bạn lại thấy bất an. Sắp xếp rạch ròi thời gian cho cả hai phía sẽ giúp bạn vừa đủ đầy vật chất vừa giữ được chiều sâu tinh thần."
+      - "Bạn là người tỉnh táo trước lợi ích thực tế nhưng bên trong vẫn giữ một bộ tiêu chuẩn khá rõ về danh dự và lẽ phải. Khi lợi ích trước mắt xung đột với nguyên tắc cá nhân, bạn thường trăn trở nhiều hơn người khác. Cách xử lý nhẹ lòng nhất là chọn những công việc tạo ra giá trị thật và phù hợp với lương tâm của mình ngay từ đầu. Đừng vì áp lực tài chính nhất thời mà đánh đổi sự bình yên và uy tín bạn đã dày công gây dựng."
+
+  - id: "BT.TH.TT.QUAN_SAT_HON_TAP"
+    loai: "to_hop_dong"
+    chuong: 3
+    muc_ten: "Chọn trọng tâm công việc và tránh phân tán"
+    chu_de: "nghe_nghiep"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Quan Sát hỗn tạp"
+    ly: "Bạn thường nhận nhiều đầu việc và kỳ vọng trái chiều cùng lúc, dễ mệt nếu không chọn rõ một hướng chính."
+    viec_nen_lam: "Chốt rõ một mục tiêu nghề nghiệp ưu tiên trong từng giai đoạn và thẳng thắn từ chối phần việc ngoài phạm vi."
+    net_rieng: "Bạn đảm đang và xoay xở được nhiều vai trò khác nhau, nhưng càng gom nhiều việc lại càng dễ tự tạo áp lực."
+    khong_phai: "người thiếu trách nhiệm, mà là người quá dễ nhận lời gánh thêm kỳ vọng của nhiều phía cùng lúc."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Trên đường công việc, bạn rất dễ rơi vào cảnh vừa phải đáp ứng tiêu chuẩn quy củ của tập thể vừa phải xử lý những nhiệm vụ phát sinh đầy áp lực. Vì có tinh thần trách nhiệm cao, bạn thường cố làm hài lòng nhiều phía cùng lúc dẫn đến phân tán sức lực và lúc nào cũng thấy thiếu thời gian. Càng làm rõ vai trò chính của mình và biết nói không đúng lúc với những đầu việc ngoài lề, hiệu quả công việc của bạn càng bật lên rõ rệt. Tập trung sâu vào một mũi chuyên môn luôn giúp bạn tiến nhanh hơn ôm đồm nhiều vai."
+      - "Bạn có khả năng thích ứng với nhiều kiểu yêu cầu khác nhau, nhưng sự phân tâm giữa các lựa chọn song song lại là trở ngại lớn nhất. Đôi lúc bạn phân vân giữa việc bám theo lộ trình ổn định với việc bứt ra làm một hướng nhiều thử thách hơn. Thay vì đứng giữa hai dòng nước quá lâu, hãy đặt một mốc thời gian rõ ràng để kiểm chứng đâu là con đường mang lại kết quả xứng đáng nhất. Khi đã chọn được một hướng chính, năng lực gánh vác của bạn sẽ phát huy trọn vẹn."
+
+  - id: "BT.TH.TT.KIEU_AN_DOAT_THUC"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Sắc thái tư duy và cân bằng cảm xúc"
+    chu_de: "tinh_cach"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Kiêu Ấn đoạt Thực"
+    ly: "Trực giác sắc và hay nhìn xa vào rủi ro giúp bạn thận trọng, nhưng dễ tự làm mình lo âu hoặc chần chừ quá lâu."
+    viec_nen_lam: "Kiểm chứng nỗi lo bằng hành động nhỏ trong thực tế thay vì suy diễn quá nhiều trong đầu."
+    net_rieng: "Bạn tinh ý, đọc vị tình huống nhanh và thích tìm hiểu bản chất vấn đề, nhưng đôi khi tự giữ quá nhiều lo nghĩ."
+    khong_phai: "người bi quan hay thiếu năng lực, chỉ là đầu óc bạn quen dự phòng rủi ro trước khi cho phép mình yên tâm."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Bạn có trực giác khá nhạy và thói quen suy nghĩ sâu vào hậu quả trước khi làm bất kỳ việc gì. Điều này giúp bạn tránh được nhiều cái bẫy rõ ràng, nhưng mặt trái là bạn dễ suy diễn xa quá mức cần thiết rồi tự đánh mất niềm vui trong hiện tại. Nhiều ý tưởng hay của bạn bị trì hoãn chỉ vì bạn còn băn khoăn những tình huống xấu chưa hề xảy ra. Tập bắt đầu bằng những bước thử nghiệm nhỏ và chia sẻ bớt suy nghĩ với người tin cậy sẽ giúp tâm trí bạn nhẹ nhàng hơn rất nhiều."
+      - "Bên trong vẻ ngoài điềm tĩnh, đầu óc bạn thường xoay chuyển rất nhiều kịch bản khác nhau cho cùng một sự việc. Sự cẩn mật ấy rất có ích khi làm công việc nghiên cứu, phân tích hay đánh giá rủi ro, nhưng trong đời sống thường ngày lại dễ khiến bạn thấy cô đơn hoặc khó hài lòng. Khi phát hiện mình đang nghĩ vòng quanh quá lâu về một chuyện cũ, hãy chuyển ngay sang một việc cụ thể có kết quả nhìn thấy được. Hành động thực tế luôn là liều thuốc tốt nhất để giải tỏa sự băn khoăn kéo dài."
+
+  - id: "BT.TH.TT.DUONG_NHAN_GIA_SAT"
+    loai: "to_hop_dong"
+    chuong: 3
+    muc_ten: "Bản lĩnh đối mặt thử thách và quyền quyết định"
+    chu_de: "nghe_nghiep"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tam Mệnh Thông Hội và Tử Bình Chân Thuyên - Dương Nhận giá Sát"
+    ly: "Bạn quyết đoán, gan dạ và chịu áp lực cực tốt; càng vào việc lớn cần người cầm trịch bạn càng tỏ rõ bản lĩnh."
+    viec_nen_lam: "Đặt sự quyết liệt vào mục tiêu rõ ràng có kỷ luật chung và lắng nghe thêm ý kiến phản biện trước khi chốt việc lớn."
+    net_rieng: "Bạn dứt khoát, không ngại va chạm và sẵn sàng đứng mũi chịu sào khi tập thể cần người quyết định."
+    khong_phai: "người nóng nảy thiếu kiểm soát, miễn là bạn có mục tiêu lớn đủ xứng tầm để dồn hết tâm sức."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Bạn sở hữu bản lĩnh rất rõ nét mỗi khi công việc bước vào giai đoạn căng thẳng cần sự dứt khoát. Trong khi nhiều người còn do dự sợ sai, bạn dám đứng ra nhận phần việc khó nhất và đẩy tiến độ đi tới đích. Năng lực này cực kỳ phù hợp với vai trò điều hành, quản lý dự án phức tạp hoặc lĩnh vực đòi hỏi tinh thần kỷ luật cao. Điều duy nhất cần tiết chế là đừng để sự quyết liệt biến thành nóng vội hay áp đặt người cộng tác; lắng nghe thêm một nhịp sẽ giúp quyết định của bạn vừa mạnh vừa chắc."
+      - "Sức chịu áp lực và tinh thần cạnh tranh lành mạnh giúp bạn dễ tạo ra những dấu ấn nổi bật trong sự nghiệp. Bạn không hợp những chỗ làm quá nhàn nhã thiếu thử thách, vì khi thiếu mục tiêu lớn bạn dễ thấy chán nản và nóng tính vô cớ. Càng đặt mình vào môi trường chuyên nghiệp có tiêu chuẩn rõ ràng, sự mạnh mẽ của bạn càng phát huy đúng chỗ và mang lại uy tín lớn."
+
+  - id: "BT.TH.TT.THUC_THUONG_VUONG_KHONG_TAI"
+    loai: "to_hop_dong"
+    chuong: 3
+    muc_ten: "Chuyên môn sáng tạo và cách định giá công sức"
+    chu_de: "nghe_nghiep"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Thực Thương vượng mà thiếu Tài dẫn"
+    ly: "Bạn giàu ý tưởng, có tay nghề và tâm huyết, nhưng cần học cách định giá đúng công sức để tránh làm nhiều hưởng ít."
+    viec_nen_lam: "Thỏa thuận rõ thù lao, phạm vi sản phẩm ngay từ đầu hoặc kết hợp với người giỏi kinh doanh để thương mại hóa tay nghề."
+    net_rieng: "Bạn làm việc bằng đam mê và tiêu chuẩn tay nghề cao, ít khi chịu cho ra sản phẩm qua loa."
+    khong_phai: "người không có năng lực tạo giá trị, chỉ là bạn hay để cảm hứng lấn át phần tính toán quyền lợi của mình."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Bạn có năng lực sáng tạo và tay nghề tốt, thường đặt nhiều tâm huyết để tạo ra sản phẩm hoặc lời giải thật sự chỉn chu. Tuy nhiên, điểm dễ thiệt thòi là bạn hay tập trung quá sâu vào chuyên môn mà xem nhẹ khâu thỏa thuận quyền lợi và chi phí thực tế. Nhiều lúc bạn bỏ công rất nhiều để hỗ trợ người khác nhưng thành quả vật chất nhận về lại chưa tương xứng. Học cách định giá rõ công sức của mình hoặc cộng tác với người mạnh về kinh doanh sẽ giúp tài năng của bạn tạo ra thu nhập xứng đáng hơn."
+      - "Sự cầu toàn về chất lượng công việc giúp bạn được đồng nghiệp và khách hàng quý mến, nhưng đừng để sự nhiệt tình biến thành thói quen làm thêm miễn phí quá nhiều. Khi bắt tay vào một dự án mới, bạn nên viết rõ phạm vi công việc, thời hạn và mức thù lao tương ứng ngay từ đầu. Giữ rạch ròi giữa đam mê sáng tạo với bài toán kinh tế sẽ giúp bạn theo nghề lâu dài mà không bị hụt hơi."
+
+  # =========================================================================
+  # NHÓM C: 8 TỔ HỢP CUNG VỊ VÀ TỐ CÔNG (Ch.1, Ch.3, Ch.4, Ch.5, Ch.8)
+  # =========================================================================
+  - id: "BT.TH.CV.PHAN_NGAM_TRU"
+    loai: "to_hop_dong"
+    chuong: 8
+    muc_ten: "Biến động chỗ ở và những bước ngoặt hoàn cảnh"
+    chu_de: "di_chuyen"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tam Mệnh Thông Hội - Phản ngâm thiên khắc địa xung trong nguyên cục"
+    ly: "Hoàn cảnh sống, chỗ ở hoặc hướng công việc dễ trải qua một vài bước ngoặt lớn, khó đứng yên mãi một chỗ."
+    viec_nen_lam: "Chủ động chuẩn bị phương án dự phòng mỗi khi đổi nơi ở hoặc chuyển hướng công việc, tránh quyết định vội lúc đang căng."
+    net_rieng: "Bạn từng trải và thích nghi tốt với những bước ngoặt lớn của hoàn cảnh, ít khi chịu bó chân ở nơi chật hẹp."
+    khong_phai: "người thích xáo trộn vô cớ, mà là hoàn cảnh sống thường đặt bạn trước những khúc cua cần dám bước sang trang mới."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Nhịp sống của bạn hiếm khi đi một đường thẳng phẳng lặng từ đầu đến cuối mà thường có một vài dấu mốc đổi hướng khá rõ. Bạn dễ trải qua những lần thay đổi chỗ ở, chuyển môi trường sinh hoạt hoặc rẽ sang một không gian mới hẳn so với xuất phát điểm ban đầu. Những bước chuyển này lúc mới xảy ra có thể gây cảm giác xáo trộn và tốn công thu xếp lại. Nhưng nhìn dài hạn, chính sự dịch chuyển chủ động lại mở ra góc nhìn rộng hơn và rèn bản lĩnh thích nghi vững vàng."
+      - "Môi trường sống và công việc của bạn thường gắn liền với những nhịp thay đổi rõ rệt theo từng giai đoạn tuổi. Nếu cứ cố bám giữ một vị trí hay thói quen đã không còn phù hợp, bạn sẽ càng cảm thấy bí bách và phát sinh căng thẳng. Chủ động lên kế hoạch đổi mới từng bước, giữ sẵn khoản dự phòng và trao đổi kỹ với người thân trước khi chuyển chỗ ở sẽ giúp mọi bước ngoặt diễn ra êm thấm hơn nhiều."
+      - "Hoàn cảnh sống có xu hướng xoay chuyển mạnh vào một vài thời điểm then chốt, buộc bạn phải sắp xếp lại lịch sinh hoạt hoặc nơi ăn chốn ở. Thay vì chống cự với sự thay đổi đã tới, chuẩn bị sẵn tinh thần linh hoạt và giữ gọn giấy tờ, đồ đạc thiết yếu sẽ giúp bạn thích nghi nhanh chóng mà vẫn giữ được sự yên ổn bên trong."
+
+  - id: "BT.TH.CV.THIEN_HOP_DIA_XUNG"
+    loai: "to_hop_dong"
+    chuong: 5
+    muc_ten: "Sức hút ban đầu và cách dung hòa lâu dài"
+    chu_de: "hon_nhan"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Uyên Hải Tử Bình - Thiên hợp Địa xung"
+    ly: "Bên ngoài dễ tạo thiện cảm và nhanh tìm thấy điểm chung, nhưng gắn bó lâu lại cần học cách dung hòa khác biệt sinh hoạt."
+    viec_nen_lam: "Trao đổi thẳng thắn về thói quen sinh hoạt, tiền bạc và ranh giới gia đình ngay khi bước vào gắn bó lâu dài."
+    net_rieng: "Bạn dễ tạo sự gần gũi ngay từ lần gặp đầu, nhưng luôn cần sự thấu hiểu thật sự ở đời sống thường ngày."
+    khong_phai: "người thay lòng đổi dạ, mà là người dễ hụt hẫng nếu kỳ vọng đẹp ban đầu va phải những khác biệt nhỏ không được nói rõ."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Trong chuyện tình cảm lẫn các mối quan hệ thân thiết, bạn có sức hút tự nhiên nên ban đầu thường rất dễ bắt sóng và nhanh thấy hợp ý. Tuy nhiên, khi bước vào đời sống chung hằng ngày, những khác biệt về thói quen sinh hoạt, cách tiêu tiền hay cách nhìn nhận việc gia đình lại lộ ra khá rõ. Nếu cả hai chỉ giữ vẻ hòa nhã bên ngoài mà né tránh nói thẳng điều chưa hài lòng, sự ấm ức nhỏ dễ tích tụ dần. Trò chuyện cởi mở và tôn trọng khoảng riêng của nhau sẽ giúp tình cảm đi đường dài bền chặt."
+      - "Nét đặc trưng ở bạn là sự hòa hợp nhanh ở bề nổi nhưng lại dễ gặp thử thách ở chiều sâu thực tế. Lúc mới quen hay mới hợp tác, mọi thứ thường diễn ra rất thuận lợi, nhưng càng gần nhau lại càng thấy hai bên có những tiêu chuẩn sống khác biệt. Đừng vội thất vọng khi phát hiện điểm không giống nhau, vì sự gắn bó bền vững vốn được xây từ việc biết lắng nghe và điều chỉnh cùng nhau. Cứ thống nhất rõ những nguyên tắc cốt lõi trong nhà, những chuyện nhỏ khác sẽ nhẹ nhàng hơn nhiều."
+
+  - id: "BT.TH.CV.XUNG_MO_KHO"
+    loai: "to_hop_dong"
+    chuong: 4
+    muc_ten: "Tích lũy tài sản và những bước ngoặt tài chính"
+    chu_de: "tai_chinh"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Uyên Hải Tử Bình - Tứ khố tương xung cần xét điều kiện mở khố"
+    ly: "Tài sản và tích lũy thường tăng qua các bước ngoặt hơn là đều tăm tắp, cần xét kỹ điều kiện thời vận khi dùng vốn lớn."
+    viec_nen_lam: "Kiên nhẫn tích lũy nền tảng tài chính an toàn và chỉ giải ngân khoản lớn khi đã kiểm tra kỹ pháp lý lẫn dòng tiền."
+    net_rieng: "Bạn có duyên với tích lũy tài sản dài hạn, đặc biệt là những bước nhảy về nhà cửa hoặc vốn liếng đúng thời điểm."
+    khong_phai: "người nên đánh cược tất tay vào một thương vụ, vì xung khố vừa mở cơ hội lớn vừa dễ gây hao hụt nếu tính sai."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Tài sản của bạn thường tăng mạnh qua các bước ngoặt hơn là đều tăm tắp mỗi tháng, nhưng cũng dễ thất thoát nhanh nếu góp vốn chung thiếu sự rạch ròi và phân chia rõ ràng. Trong lá số có thế tương xung giữa các kho tích lũy nên chuyện nhà cửa, đất đai hoặc vốn làm ăn thường có lúc biến động lớn. Mở ra cơ hội hay phát sinh hao hụt phụ thuộc rất lớn vào sự chuẩn bị và tỉnh táo của bạn ở từng thời điểm. Luôn giữ một lớp tài sản an toàn tách biệt với vốn kinh doanh sẽ giúp bạn đứng vững trước mọi biến động."
+      - "Dòng tiền của bạn không đi theo đường thẳng chậm rãi mà hay có những đợt gom tích kéo dài rồi bật lên rõ rệt khi gặp đúng thời cơ. Mặt trái là khi thị trường hoặc hoàn cảnh gia đình có biến động bất ngờ, khoản chi đột xuất cũng có thể lớn hơn dự tính. Trước khi quyết định mua bán tài sản giá trị cao hay đầu tư dài hạn, bạn nên kiểm tra thật kỹ giấy tờ và tính sẵn phương án dự phòng. Sự thận trọng đúng lúc sẽ biến những bước ngoặt tài chính thành thành quả bền vững."
+
+  - id: "BT.TH.CV.HU_THAU_VO_CAN"
+    loai: "to_hop_dong"
+    chuong: 3
+    muc_ten: "Xây nền thực lực và giữ uy tín lâu dài"
+    chu_de: "nghe_nghiep"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Thiên can hư thấu vô căn"
+    ly: "Hình ảnh và lời nói bên ngoài dễ tạo ấn tượng tốt, nhưng cần bồi đắp thực lực và kết quả cụ thể để giữ uy tín bền lâu."
+    viec_nen_lam: "Tập trung hoàn thiện tay nghề cốt lõi và chỉ nhận lời hứa trong phạm vi nguồn lực mình thực sự kiểm soát được."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Bạn có khả năng tạo thiện cảm tốt ở vòng giao tiếp đầu tiên và thường nắm bắt ý tưởng mới rất nhanh. Tuy nhiên, vì có một phần năng lượng nổi rõ trên bề mặt nhưng chưa có gốc sâu bên dưới, bạn cần đặc biệt chú ý khâu bám sát thực tế khi triển khai công việc. Nếu chỉ dừng ở kế hoạch đẹp trên giấy hoặc hứa hẹn vượt quá nguồn lực sẵn có, uy tín sẽ dễ bị giảm sút khi vào việc thật. Cứ làm chắc từng đầu việc nhỏ để lấy kết quả thực tế chứng minh, chỗ đứng của bạn sẽ ngày càng vững vàng."
+      - "Người ngoài dễ thấy bạn linh hoạt và có nhiều sáng kiến, nhưng chính bạn đôi khi lại cảm thấy áp lực phải chứng minh năng lực lâu dài. Cách hiệu quả nhất để củng cố vị thế là chọn một mảng chuyên môn cụ thể rồi kiên trì đào sâu đến mức thành thạo. Khi lời nói đi đôi với sản phẩm thực chất, những cơ hội trước đây tưởng chừng thoáng qua sẽ trở thành bước đệm rất chắc chắn."
+
+  - id: "BT.TH.CV.THONG_CAN_VUNG"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Nội lực vững vàng và bản lĩnh tự chủ"
+    chu_de: "tinh_cach"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Trích Thiên Tủy - Nhật chủ thông căn đắc địa"
+    ly: "Bạn có nền tảng nội lực vững vàng, giữ được lập trường riêng và biết tự đứng dậy sau những giai đoạn khó khăn."
+    viec_nen_lam: "Giữ tinh thần cầu thị trước lời góp ý chân thành để bản lĩnh cá nhân không trở thành sự cố chấp."
+    net_rieng: "Bạn có lập trường vững vàng, ít bị tác động bởi lời bàn tán xung quanh và rất bền bỉ khi đã chốt mục tiêu."
+    khong_phai: "người bảo thủ khép kín, miễn là bạn vẫn lắng nghe thêm góc nhìn mới khi hoàn cảnh thay đổi."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Điểm tựa lớn nhất của bạn nằm ngay ở nền tảng nội lực vững vàng và khả năng tự cân bằng sau mỗi lần va vấp. Dù hoàn cảnh bên ngoài thay đổi hay có nhiều ý kiến trái chiều, bạn vẫn giữ được chính kiến và ít khi hoảng loạn đánh mất phương hướng. Sự kiên định ấy giúp bạn theo đuổi được những kế hoạch dài hơi mà nhiều người khác dễ bỏ cuộc giữa chừng. Chỉ cần mở lòng lắng nghe thêm góc nhìn của người có kinh nghiệm ở các bước ngoặt lớn, lựa chọn của bạn sẽ càng sáng suốt hơn."
+      - "Bạn không phải kiểu người dễ bị cuốn theo trào lưu ngắn hạn hay phụ thuộc hoàn toàn vào sự nâng đỡ của hoàn cảnh. Khi gặp trở ngại, bạn có xu hướng bình tĩnh rà lại nguyên nhân rồi tự tay sửa từng phần cho đến khi ổn thỏa. Tính tự lập mạnh mẽ này là lợi thế rất lớn, song đôi khi cũng khiến bạn ngại nhờ vả ngay cả lúc đang quá tải. Biết chia sẻ công việc đúng người sẽ giúp sức bền của bạn còn đi xa hơn nữa."
+
+  - id: "BT.TH.CV.KHONG_VONG_DA_GIAI"
+    loai: "to_hop_dong"
+    chuong: 8
+    muc_ten: "Môi trường sống và cách vượt qua cảm giác chững lại"
+    chu_de: "khong_vong"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tam Mệnh Thông Hội - Không Vong gặp xung hoặc hợp giải không"
+    ly: "Một vài kế hoạch ban đầu dễ có cảm giác chững lại, nhưng nhờ có yếu tố tháo gỡ nên càng về sau càng xoay chuyển tốt."
+    viec_nen_lam: "Kiên trì đi qua giai đoạn khởi đầu chậm rãi và tận dụng những thay đổi môi trường để mở nút thắt."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Ở một vài kế hoạch quan trọng, giai đoạn khởi đầu thường diễn tiến hơi chậm hoặc thiếu người dẫn đường sẵn có. May mắn là càng về sau bạn lại dễ gặp bước chuyển môi trường hoặc gặp đúng người đồng hành giúp tháo gỡ phần chững lại này. Bài học lớn nhất với bạn là đừng vội nản lòng nếu nửa đầu chưa thấy kết quả ngay. Cứ giữ đều nhịp chuẩn bị, cơ hội gỡ nút sẽ xuất hiện đúng lúc."
+      - "Bạn dễ trải qua cảm giác phải tự xoay xở nhiều hơn người khác trong giai đoạn đầu, nhưng lại không rơi vào bế tắc kéo dài. Mỗi lần thay đổi cách tiếp cận hoặc chuyển sang môi trường năng động hơn, những vướng mắc cũ thường tự động mở ra hướng đi mới. Càng đi xa và tiếp xúc rộng, bạn càng thấy rõ mình không hề đơn độc trên hành trình của mình."
+      - "Nhiều việc lúc mới bắt tay làm thường có cảm giác hơi trống trải hoặc chưa định hình rõ ràng ngay lập tức. Thế nhưng khi có sự tương tác mới từ bên ngoài hoặc bạn chủ động đổi không gian sinh hoạt, mọi thứ lại dần khớp nhịp và chuyển động sáng sủa hơn hẳn."
+
+  - id: "BT.TH.CV.KHONG_VONG_CHUA_GIAI"
+    loai: "to_hop_dong"
+    chuong: 8
+    muc_ten: "Môi trường sống và tính tự lập"
+    chu_de: "khong_vong"
+    cuc: "hai_mat"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tam Mệnh Thông Hội - Không Vong tại nguyên cục"
+    ly: "Có một khoảng trống nhất định về chỗ dựa sẵn có, khiến bạn sớm tự lập và có góc nhìn sâu sắc, ít lệ thuộc hình thức."
+    viec_nen_lam: "Chủ động gây dựng nguồn lực và mối quan hệ tin cậy cho riêng mình thay vì kỳ vọng quá nhiều vào người khác."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Bạn sớm nhận ra rằng ở một số việc quan trọng, tự mình đứng ra thu xếp luôn chắc chắn hơn là chờ đợi sự giúp đỡ sẵn có từ xung quanh. Cảm giác hơi tách biệt hoặc ít người thật sự hiểu hết suy nghĩ của mình đôi lúc xuất hiện, nhất là trong những giai đoạn phải tự quyết chuyện lớn. Đổi lại, điều này rèn cho bạn sự tỉnh táo, không dễ ảo tưởng và biết trân trọng những giá trị thật sự bền lâu. Chủ động kết nối với vài người bạn tâm giao chất lượng sẽ giúp đời sống tinh thần ấm áp hơn nhiều."
+      - "Lá số có dấu hiệu nhắc bạn nên đặt kỳ vọng thực tế vào các lời hứa xã giao bên ngoài và ưu tiên tự chủ ở những việc cốt lõi. Dù ban đầu có phần vất vả hơn vì phải tự gây dựng từ đầu, thành quả bạn làm ra lại hoàn toàn thuộc về mình và rất khó bị lung lay. Giữ tâm thế nhẹ nhàng, không quá chấp nệ chuyện hơn thua cũng là thế mạnh tinh thần rất đáng quý của bạn."
+
+  - id: "BT.TH.CV.TAM_HOP_HOI_CUC"
+    loai: "to_hop_dong"
+    chuong: 1
+    muc_ten: "Sức tập trung và bản sắc nổi bật"
+    chu_de: "to_hop_cuc"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Uyên Hải Tử Bình - Tam hợp cục và Tam hội phương"
+    ly: "Năng lực và khí chất tập trung rất mạnh về một hướng chủ đạo, giúp tạo dấu ấn đậm nét nhưng cần tránh thiên lệch."
+    viec_nen_lam: "Dồn thế mạnh vào lĩnh vực chuyên môn trọng tâm của mình, đồng thời chủ động bồi đắp thêm khía cạnh còn thiếu để cân bằng."
+    net_rieng: "Bạn có màu sắc cá nhân rất rõ rệt, hễ đã dồn tâm sức vào việc gì thường làm rất sâu và tạo dấu ấn mạnh."
+    khong_phai: "người dàn trải nhạt nhòa, nhưng cũng vì tập trung mạnh một hướng nên cần tránh cực đoan khi nhìn nhận vấn đề."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Năng lượng trong lá số quy tụ rất rõ về một hướng chủ đạo, tạo nên màu sắc cá nhân đậm nét và khả năng tập trung sâu hiếm có. Khi chọn đúng nghề nghiệp và môi trường cộng hưởng với thế mạnh này, bạn phát triển rất nhanh và sớm tạo được uy tín riêng. Mặt trái của sự tập trung mạnh là bạn dễ nghiêng hẳn về một góc nhìn quen thuộc, đôi khi hơi thiếu kiên nhẫn với những mảng việc trái tính. Phối hợp với cộng sự có thế mạnh bổ sung sẽ giúp bức tranh công việc và đời sống của bạn hài hòa hơn nhiều."
+      - "Bạn thuộc mẫu người làm việc có trọng tâm rõ ràng, hiếm khi thích làm mọi thứ nửa vời. Chính lực hội tụ mạnh trong bốn trụ giúp bạn dễ kết nối được với những người cùng chí hướng để làm nên việc lớn. Tuy vậy, trong những giai đoạn vận trình khuấy động thêm chính hướng đang quá trội, cảm xúc và nhịp sinh hoạt của bạn dễ bị đẩy lên quá căng. Giữ thói quen cân bằng thời gian nghỉ ngơi và lắng nghe góp ý trái chiều là cách giữ phong độ bền vững nhất."
+
+  # =========================================================================
+  # NHÓM D: 6 TỔ HỢP LỤC THÂN VÀ PHỐI NGẪU (Ch.2, Ch.5)
+  # =========================================================================
+  - id: "BT.TH.LT.PHOI_NGAU_XUNG_CUNG"
+    loai: "to_hop_dong"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và cách giữ hòa khí"
+    chu_de: "hon_nhan"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Cung phối ngẫu chịu xung hoặc hình hại"
+    ly: "Đời sống tình cảm dễ nảy sinh va chạm từ khác biệt tính cách hoặc áp lực bên ngoài; cần giữ bình tĩnh khi tranh luận."
+    viec_nen_lam: "Thống nhất cách chia sẻ việc nhà, tài chính và tránh mang bức xúc công việc trút lên người bạn đời."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Đời sống tình cảm của bạn thường có những đợt thử thách rõ rệt về cách giao tiếp và không gian riêng giữa hai người. Phần lớn bất đồng không đến từ chuyện thiếu thương yêu, mà từ việc cả hai cùng bận rộn, giữ kín suy nghĩ rồi đến lúc mệt mỏi lại nói ra những lời hơi nặng. Với lá số này, giữ một khoảng lặng hạ hỏa trước khi bàn chuyện căng thẳng luôn hiệu quả hơn cố tranh đúng sai ngay tại chỗ. Khi đôi bên biết tôn trọng nhịp sống của nhau và chia sẻ thẳng thắn việc chung, gia đình sẽ yên ấm hơn nhiều."
+      - "Bạn là người coi trọng sự chân thành trong chuyện tình cảm, nhưng hoàn cảnh sống hoặc khác biệt thói quen dễ tạo ra những lúc trục trặc nhỏ kéo dài. Nếu để gia đình hai bên hoặc áp lực bên ngoài xen quá sâu vào quyết định riêng của hai người, căng thẳng sẽ càng tăng lên. Cùng nhau thống nhất giới hạn rõ ràng và duy trì thói quen trò chuyện nhẹ nhàng mỗi tuần là cách giữ hòa khí thực tế và bền vững nhất."
+      - "Trong mối quan hệ thân thiết, sự khác biệt về nhịp sống và cách nhìn nhận vấn đề đôi lúc tạo ra những va chạm khó tránh khỏi. Thay vì giữ ấm ức trong lòng rồi nói ra lúc đang mệt, hai người nên chọn lúc thư thả để trao đổi thẳng thắn trên tinh thần tôn trọng nhau. Khi đôi bên chịu lắng nghe và điều chỉnh từng chút một, sự gắn bó sẽ ngày càng bền chắc."
+
+  - id: "BT.TH.LT.PHOI_NGAU_HOP_CUNG"
+    loai: "to_hop_dong"
+    chuong: 5
+    muc_ten: "Đời sống tình cảm và sự gắn bó lâu dài"
+    chu_de: "hon_nhan"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Cung phối ngẫu hữu tình, hợp hóa thuận"
+    ly: "Tình cảm gia đình riêng có nền tảng gắn kết tốt, càng cùng nhau chăm lo đời sống thực tế càng hiểu và thương nhau hơn."
+    viec_nen_lam: "Duy trì sự quan tâm từ những việc nhỏ hằng ngày và cùng nhau lên kế hoạch chung cho gia đình."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Nền tảng tình cảm lứa đôi và gia đình riêng của bạn có sự gắn kết tự nhiên cùng khả năng sẻ chia khá tốt trong đời sống thường ngày. Hai người thường dễ tìm được tiếng nói chung khi bàn chuyện sinh hoạt hay kế hoạch lâu dài, từ đó tạo cảm giác yên tâm cho nhau. Dù vậy, sự quen thuộc kéo dài đôi khi khiến cả hai bớt nói lời trân trọng nhau như thuở ban đầu. Giữ đều những buổi trò chuyện riêng và lắng nghe cảm xúc của đối phương sẽ giúp tình cảm càng thêm bền chặt."
+      - "Bạn có xu hướng coi gia đình là chỗ dựa tinh thần quan trọng và sẵn lòng vun vén bằng hành động thực tế. Khi chọn được người bạn đời biết lắng nghe và cùng chia sẻ trách nhiệm, hôn nhân của bạn thường êm ấm và hỗ trợ ngược lại rất tốt cho công việc. Điều nhỏ cần tránh là vì quá gần gũi mà bỏ qua không gian riêng cần thiết của mỗi người."
+
+  - id: "BT.TH.LT.SAO_TRANH_HOP"
+    loai: "to_hop_dong"
+    chuong: 5
+    muc_ten: "Giữ lòng tin và sự minh bạch trong tình cảm"
+    chu_de: "hon_nhan"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Sao phối ngẫu gặp tranh hợp (HN-07)"
+    ly: "Chuyện tình cảm dễ bị tác động bởi người xung quanh hoặc sự so sánh bên ngoài; cần sự minh bạch và lòng tin rõ ràng."
+    viec_nen_lam: "Giữ giới hạn rõ ràng trong giao tiếp xã hội và giải quyết hiểu lầm trực tiếp giữa hai người thay vì nghe lời đồn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Trong chuyện tình cảm, bạn dễ gặp những tình huống có sự xen vào của người ngoài, lời bàn tán hoặc sự so sánh vô tình làm sứt mẻ lòng tin giữa hai người. Đôi khi bản thân bạn hoặc người thương có giao tiếp xã hội khá rộng nên nếu không giữ sự minh bạch rõ ràng, đối phương rất dễ sinh tâm lý bất an. Cách bảo vệ hạnh phúc tốt nhất là luôn thẳng thắn chia sẻ các mối quan hệ xung quanh và giải quyết mọi băn khoăn trực tiếp với nhau. Khi lòng tin đủ chắc, những tác động từ bên ngoài sẽ không còn chỗ len vào."
+      - "Duyên tình cảm của bạn dễ có giai đoạn thử thách bởi sự cạnh tranh hoặc phân tâm từ môi trường bên ngoài. Thay vì ghen tuông âm thầm hay giữ sự nghi ngờ trong lòng, bạn nên nói rõ mong muốn của mình một cách bình tĩnh và tôn trọng. Giữ giới hạn rõ ràng với các mối giao tiếp xã giao luôn là biểu hiện thiết thực nhất của sự trân trọng dành cho người đồng hành."
+
+  - id: "BT.TH.LT.SAO_PHOI_NGAU_HON_TAP"
+    loai: "to_hop_dong"
+    chuong: 5
+    muc_ten: "Lựa chọn nhân duyên và sự rõ ràng trong tình cảm"
+    chu_de: "hon_nhan"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tử Bình Chân Thuyên - Sao phối ngẫu hỗn tạp (HN-01)"
+    ly: "Bạn có sức hút và dễ gặp nhiều mối nhân duyên, nhưng cần xác định rõ tiêu chuẩn cốt lõi để tránh phân vân kéo dài."
+    viec_nen_lam: "Hiểu rõ giá trị sống mình cần ở bạn đời và dứt khoát chấm dứt những mối quan hệ mập mờ."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Đường tình cảm của bạn thường khá phong phú, dễ gặp gỡ và được nhiều kiểu người khác nhau chú ý. Nhưng cũng chính vì có nhiều lựa chọn hoặc nhiều sắc thái cảm xúc đan xen, bạn đôi lúc rơi vào trạng thái phân vân giữa người hợp cảm xúc với người hợp đời sống gia đình bền vững. Sự rõ ràng với chính bản thân về điều mình thực sự cần ở một người bạn đời sẽ giúp bạn tránh được những vòng lặp tình cảm tốn nhiều tâm sức. Khi đã chọn gắn bó, giữ trọn sự chuyên tâm và dứt khoát với các mối mập mờ bên ngoài là điều tối quan trọng."
+      - "Bạn không thiếu cơ hội tìm hiểu và gắn kết trong chuyện tình cảm, nhưng độ chín chắn trong lựa chọn mới quyết định sự bình yên về sau. Thời trẻ bạn có thể trải qua một vài lần tìm hiểu chưa trọn vẹn trước khi nhận ra kiểu người thật sự phù hợp với nhịp sống của mình. Đừng vội bước vào cam kết lớn khi lòng còn nhiều băn khoăn; dành thời gian tìm hiểu kỹ cách ứng xử đời thường của đối phương sẽ mang lại sự yên tâm lâu dài."
+
+  - id: "BT.TH.LT.NAM_THANG_HOA_THUAN"
+    loai: "to_hop_dong"
+    chuong: 2
+    muc_ten: "Nền nếp gia đình và mối quan hệ cha mẹ anh em"
+    chu_de: "gia_dinh"
+    cuc: "tot"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Uyên Hải Tử Bình - Trụ Năm và Trụ Tháng tương hợp hòa thuận"
+    ly: "Gia đình cha mẹ và anh chị em có nền tảng gắn kết khá tốt, giúp bạn sớm hình thành nếp sống biết nghĩ cho người thân."
+    viec_nen_lam: "Giữ đều sự thăm hỏi, lắng nghe cha mẹ và phân định rõ ràng khi hỗ trợ nhau về tài chính."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Nền tảng gia đình thuở nhỏ để lại cho bạn nhiều ảnh hưởng tích cực về cách đối nhân xử thế và tinh thần trách nhiệm với người thân. Giữa bạn với cha mẹ hoặc anh chị em thường có sự quan tâm thực chất, sẵn sàng hỏi han và nâng đỡ nhau mỗi khi gia đình có việc. Tuy vậy, chính vì thương nhà nên đôi lúc bạn hay ôm thêm nỗi lo của người thân vào lòng. Giữ lòng hiếu nghĩa đi cùng sự tỉnh táo trong việc giúp đỡ sẽ giúp tình cảm gia đình luôn ấm áp và nhẹ nhàng."
+      - "Mối quan hệ giữa các thế hệ trong gia đình nhìn chung khá êm đềm, ít xảy ra rạn nứt lớn khó hàn gắn. Bạn học được khá nhiều kinh nghiệm sống thực tế từ người lớn trong nhà và thường biết giữ chừng mực khi bày tỏ ý kiến khác biệt. Dù công việc bận rộn đến đâu, duy trì những bữa cơm sum họp và cuộc trò chuyện chân thành vẫn là nguồn tiếp sức tinh thần rất lớn cho bạn."
+
+  - id: "BT.TH.LT.NAM_THANG_XUNG_KHAC"
+    loai: "to_hop_dong"
+    chuong: 2
+    muc_ten: "Tự lập sớm và dung hòa khoảng cách thế hệ"
+    chu_de: "gia_dinh"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói kèm điều kiện"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Uyên Hải Tử Bình - Trụ Năm và Trụ Tháng tương xung hoặc hình hại"
+    ly: "Bạn sớm có suy nghĩ độc lập khác với kỳ vọng của gia đình; tự lập sớm thường giúp tình cảm cha mẹ con cái nhẹ nhàng hơn."
+    viec_nen_lam: "Giữ khoảng cách sinh hoạt hợp lý, thăm hỏi đều đặn và tránh tranh luận gay gắt về khác biệt quan điểm sống."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Từ sớm bạn đã có chính kiến riêng và cách nhìn cuộc sống khá khác với thói quen hay kỳ vọng của thế hệ đi trước trong gia đình. Khi ở chung quá sát hoặc cùng quyết định mọi việc lớn nhỏ, hai bên dễ nảy sinh bất đồng dù trong lòng vẫn thương nhau. Nhiều người mang nét tính cách độc lập này thường giữ trọn hòa khí với cha mẹ và anh em hơn khi chủ động ra ở riêng sớm. Một khoảng cách vừa đủ sẽ biến sự va chạm hằng ngày thành sự tôn trọng lẫn nhau."
+      - "Hành trình trưởng thành của bạn gắn liền với việc tự bước ra khỏi vùng quen thuộc của gia đình để tự gây dựng con đường riêng. Đôi lúc bạn cảm thấy cha mẹ hoặc anh chị em chưa hiểu hết lựa chọn của mình, khiến bản thân phải tự gánh nhiều trăn trở. Thay vì cố thuyết phục bằng tranh luận căng thẳng, hãy để cuộc sống ổn định và kết quả thực tế của bạn tự chứng minh. Càng trưởng thành, khoảng cách thế hệ sẽ càng dịu lại và chuyển thành sự cảm thông sâu sắc hơn."
+
+  # =========================================================================
+  # NHÓM E: 2 TỔ HỢP DỊCH MÃ VÀ MÔI TRƯỜNG SỐNG (Ch.8)
+  # =========================================================================
+  - id: "BT.TH.TS.DICH_MA_KEP"
+    loai: "to_hop_dong"
+    chuong: 8
+    muc_ten: "Nhịp di chuyển và sự thay đổi môi trường sống"
+    chu_de: "di_chuyen"
+    cuc: "hai_mat"
+    muc: 3
+    do_chac: "nói thẳng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Tam Mệnh Thông Hội - Dịch Mã kép hoặc Dịch Mã gặp xung"
+    ly: "Cuộc sống và sinh hoạt gắn liền với việc đi lại, mở rộng kết nối hoặc thay đổi môi trường; ở yên một chỗ quá lâu dễ thấy bí."
+    viec_nen_lam: "Tận dụng lợi thế linh hoạt khi di chuyển hoặc kết nối bên ngoài, đồng thời giữ lịch nghỉ ngơi bù sức sau mỗi chuyến đi."
+    net_rieng: "Bạn linh hoạt, ham trải nghiệm thực tế và thường thấy sáng ý hơn khi bước ra khỏi không gian quen thuộc."
+    khong_phai: "người đứng núi này trông núi nọ, mà là người càng đi rộng càng thêm trải nghiệm và mở mang góc nhìn."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Dấu hiệu dịch chuyển trong lá số hiện lên rất rõ, nên nhịp sống của bạn hiếm khi bó gọn trong một không gian cố định quá lâu. Bạn thường đón nhận nhiều trải nghiệm giá trị hơn khi có dịp đi xa, thay đổi môi trường sinh hoạt hoặc kết nối với người quen ở nhiều vùng khác nhau. Tuy nhiên, lịch trình di chuyển dày đặc cũng dễ kéo theo tình trạng ăn ngủ thất thường và mệt mỏi tích tụ nếu bạn không biết tự sắp xếp lại. Cứ coi việc đi lại là lợi thế để mở rộng tầm nhìn, nhưng luôn giữ một chốn đi về gọn gàng để nạp lại sức lực."
+      - "Bạn có xu hướng thấy tỉnh táo và nhiều cảm hứng hơn khi được bước ra ngoài, gặp gỡ bạn bè mới hoặc thay đổi khung cảnh sinh hoạt. Nếu phải ngồi yên một chỗ trong không gian quá đơn điệu nhiều năm liền, tinh thần bạn rất dễ thấy tù túng. Sắp xếp các hoạt động có yếu tố đi lại, giao lưu hoặc thay đổi môi trường vừa sức sẽ giúp bạn luôn giữ được sự hứng khởi và tinh thần tươi mới."
+
+  - id: "BT.TH.TS.TRAC_DIA_ON_DINH"
+    loai: "to_hop_dong"
+    chuong: 8
+    muc_ten: "Môi trường sống yên ổn và giá trị của sự gắn bó lâu dài"
+    chu_de: "di_chuyen"
+    cuc: "tot"
+    muc: 2
+    do_chac: "xu hướng"
+    xung_ho: "ban"
+    nguon_can_cu:
+      - "Uyên Hải Tử Bình - Tứ trụ an tĩnh, không Dịch Mã xung động"
+    ly: "Bạn chuộng nếp sống ổn định, gắn bó lâu dài với một nơi ở và môi trường quen thuộc để bồi đắp thành quả bền bỉ."
+    viec_nen_lam: "Tập trung gây dựng chỗ đứng chắc chắn tại địa bàn quen thuộc và chỉ thay đổi nơi ở khi đã chuẩn bị kỹ mọi mặt."
+    soat:
+      trung_thanh: "dat"
+      tu_nhien: 5
+      nguoi_soat: "antigravity-pha3"
+      ngay: "2026-12-14"
+    loi:
+      - "Khác với những người thích nay đây mai đó, bạn phát huy khả năng tốt nhất khi có một nơi ở yên ổn và môi trường làm việc quen thuộc. Sự gắn bó lâu dài tại một địa bàn giúp bạn tích lũy dần uy tín, mối quan hệ tin cậy và hiểu rõ từng ngóc ngách công việc. Những thay đổi chỗ ở quá đột ngột thường khiến bạn mất nhiều thời gian để lấy lại cảm giác an tâm. Cứ kiên trì bồi đắp gốc rễ ở nơi mình đã chọn, thành quả tích lũy theo năm tháng sẽ rất vững vàng."
+      - "Bạn coi trọng cảm giác an cư và sự gọn gàng trong nếp sinh hoạt hằng ngày hơn là chạy theo sự mới mẻ liên tục. Khi không gian sống yên tĩnh và ổn định, đầu óc bạn mới đủ thảnh thơi để làm tốt những công việc đòi hỏi chiều sâu. Nếu có dịp phải di chuyển hoặc đổi môi trường, cứ chuẩn bị trước lịch trình và nơi ăn chốn ở chu đáo để giảm bớt cảm giác xáo trộn."

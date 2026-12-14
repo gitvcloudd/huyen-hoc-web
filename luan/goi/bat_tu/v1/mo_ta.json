@@ -2,15 +2,15 @@
   "mon": "bat_tu",
   "phien_ban": "v1",
   "hop_dong": "1.0",
-  "ngay_xuat": "2026-12-11",
-  "so_y_luan": 334,
+  "ngay_xuat": "2026-12-14",
+  "so_y_luan": 374,
   "so_doan_loi": 120,
-  "so_cau_bo_sung": 214,
+  "so_cau_bo_sung": 254,
   "so_the_can_cu": 145,
   "sha256": {
-    "y_luan.json": "0928233b035545e2f1a6a426aee9e171ccfd6a8a1dcb95f28ee01a72b09a2044",
-    "loi.json": "b5cf62fad5add04b3bbc70a6ee56f2636172ef083e1fce4393dfaf8ecdee4798",
+    "y_luan.json": "f9fcd896c0d01cfbf20e9baf2c5fdcba399a3474bdff150508163f12e7bfb972",
+    "loi.json": "e283396f46cb4a2dc7f345b13782e0bf6e831a4dc9bd1f56685999f69dd40dd8",
     "can_cu.json": "28e0a4e07fc079d008b75dd8f5a351bc50f10d0faac0beffb35a632f93c2d168",
-    "kiem/vector.json": "970065d2cdee2d28fffb1cca93a0f941ae82a41ad7c21c0f1ea17f07437805fb"
+    "kiem/vector.json": "0dc7279275f299b75b3096ba8dc3c71752e848a710303a68d4da3fa91d0897ec"
   }
 }

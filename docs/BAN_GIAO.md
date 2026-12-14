@@ -19,7 +19,9 @@ Website v1 (`docs/chuyen_giao/01_TAM_NHIN_V1_VA_LO_TRINH.md`): nhập ngày gi�
 
 ## 3. Hiện trạng theo mảng (04/12/2026)
 
-### Bản Lam Ngọc đã hoàn thiện và gộp vào `main` (11/12/2026)
+### Bản Lam Ngọc & Đại tu Bát Tự `R12.6`
+
+**Đại tu Lý pháp & Giọng văn Bát Tự (Pha 1–3, Xem ngay Pattern-First + Luận sâu `R12.6`) · 14/12/2026 21:11 +07:00 · ĐÃ LÊN `main`:** Hoàn tất đại tu trọn vẹn Bát Tự cả hai chế độ trước khi sang Tử Vi: khóa bảng `120/120` Điều Hậu `TEXT_VERIFIED`, vá 7 lỗi tính toán và 8 prompt/cổng kiểm AI thành gói chính thức **`LUAN_BAT_TU_R12.6_2026-12-14.zip`** (`86` tệp, SHA-256 `094F08A5...`, đồng bộ sang `goi_bat_tu/1_skill_R12.6/`, `engine/bat_tu/`, `web/bo-tinh/bat_tu/`); thiết lập [CHUAN_GIONG_VAN_BAT_TU.md](chuyen_giao/CHUAN_GIONG_VAN_BAT_TU.md) và đại tu hoàn toàn bộ **Xem ngay** sang kiến trúc **Pattern-First + Signal Bag** (`40` tổ hợp động `to_hop.yaml`, tổng `374` mục, `to_hop.py` ↔ `to-hop.ts` 1:1, lọc Điều Hậu theo nhiệt/hàn thực tế, Lộ Can/Nguyệt Lệnh vi trọng, khóa cực tính & lọc độ tuổi `<22` / `22–59` / `>=60`). Đạt `cham.py` **12/12 tiêu chí trên 50/50 lá số** (`SWAP_OK=True`, trùng lặp chéo `14,09%`, chip sáng `>= 94,48%`), khớp Python ↔ TypeScript **50/50 từng byte** (`8,44 ms` TB, `mo_ta.json` SHA-256 `F74C52FE...`), `kiem_khop.mjs` `4/4`, Playwright Bát Tự `79/79`, `tsc`/`eslint`/`build 26/26`, `0` lộ PII và rà soát mù độc lập V3 đạt **4,57–4,77/5** (`0` lỗi nặng); cổng 3100 trống.
 
 **Rà soát tổng thể hậu R16 & vá 9 lỗi phát sinh · 13/12/2026 15:51 +07:00 · ĐÃ LÊN `main`:** Đã kiểm định toàn bộ 9 tuyến, các lớp phủ/hộp thoại (`#menuS`, `#zoom`, `.cc-drawer`, `#tv-sao-pop`, `.tai-m`), mobile `390 px` và bản xem ngoại tuyến (`81/81` tiêu chí tự động, `34/34` ảnh Sáng/Tối, `kiem_la_so_tu_vi` `70/70`, bộ tính `4/4`, khớp luận `50/50` cả hai môn, tương phản `178/178` tĩnh + `64/64` động, `kiem_r16` `11/11`, `kiem_r14` `14/14` + bổ sung `4/4`, ngoại tuyến `4/4` Chromium & WebKit) và vá triệt để 9 lỗi phát hiện (`position: relative` cho `.bt-nh`/`.bt-tv`, nền đục + viền vàng `#tv-sao-pop`, kính mờ nổi cho `.tv-th-box`, giữ viền đỏ son thẻ `Tuổi Ngọ` Sáng, đồng bộ kính mờ cho form/pill/subtabs, thu gọn khe `/ho-so`, đệm kính `.alt-cal-legend` & `.bt-cb`, căn giữa `.tv-xem-chips`, ẩn `.vtc-demo-bar` khi mở menu/hộp thoại ngoại tuyến). HTML ngoại tuyến mới [alt_thien_ban_standalone.html](thiet_ke/phuong_an/alt_thien_ban_standalone.html) `4.112.313` byte, SHA-256 `00349841...`; cổng 3100 trống.
 
@@ -59,11 +61,11 @@ Nhánh `redesign-lam-ngoc` có hai chế độ Sáng và Tối, dùng chung hai 
 - **Để sang v1.1 (có chủ đích):** 9 sách Nam phái bổ trợ (Đợt B), các phái Trung Châu / Phi Tinh (Đợt C, theo `D7`), kho bài web (Pha 3B, theo `D6`), vận hạn Đại hạn / Lưu niên (1.534 luật hạn đã có trong DB), và lượt rà gọt diễn đạt câu chữ cuối.
 - **Bộ lập lá số Tử Vi:** `@nhatnguyet/ziwei`, kiểm trên 3.014 lá số, lịch Việt 0 lệch (`docs/BAO_CAO_BO_LAP_LA_SO_VA_TU_VUNG_DIEU_KIEN.md`).
 
-### 3.3 Bát Tự: skill R12.2, chuẩn bị R12.3 và bài nền v1
+### 3.3 Bát Tự: skill `R12.6` và bài Xem ngay Pattern-First (`v1`)
 
 - Bản gốc skill và tri thức ở `D:\AI AGENTS\Antigravity\Bat-tu\BAT_TU_WORKSPACE`. Kho này chỉ giữ bản chép: `goi_bat_tu/` (`goi_bat_tu/DANH_MUC.md`) và `engine/bat_tu/` (`NGUON.md` ghi phiên bản và SHA-256). **Không sửa hai thư mục này trực tiếp từ đây.**
-- **Đã xong (`WP12 Nhóm B` + `WP9`, 06/12/2026):** Đóng gói và phát hành `R12.5` tách bước cho Gemini API miễn phí (`D5`, `$0`) kèm ẩn danh 2 tầng B4, đo 3 ca giả đạt `3/3` qua cổng `kiem_phieu`/`kiem_bai` `0` lỗi (`146,98s` TB, chip sáng `>= 98,9%`) và nối vào `web/` (`BAO_CAO_WP9.md`).
-- Bát Tự nền v1 đã hoàn tất trọn vẹn (`WP12` / `R12.3` → `R12.4` dọn sạch tiếng Việt → `WP8` gồm `120` đoạn Nhật chủ × Nguyệt lệnh + `194` mục bổ trợ trong `6` kho YAML + bộ ghép Python/TypeScript khớp `50/50` vector từng byte + bỏ hẳn trạng thái "chưa có bài"); báo cáo tại `docs/chuyen_giao/BAO_CAO_WP8.md`.
+- **Đã xong (14/12/2026):** Đóng gói và phát hành **`R12.6`** (`LUAN_BAT_TU_R12.6_2026-12-14.zip`, `86` tệp, SHA-256 đầu `094F08A5`) với bảng `120/120` Điều Hậu `TEXT_VERIFIED`, 7 lỗi tính toán lý pháp đã vá, 8 prompt + cổng kiểm nâng cấp (`chay_tach_buoc.py` `R12-api 1.1` sửa lỗi bỏ trống Điều Hậu trong `an_danh_phieu()`, giữ ẩn danh B4 `0` PII).
+- **Xem ngay `v1` (Pattern-First + Signal Bag, 14/12/2026):** `374` mục (`120` lõi Nhật chủ × Nguyệt lệnh + `254` bổ sung gồm `40` tổ hợp động `to_hop.yaml`), bộ ghép Python ↔ TypeScript khớp `50/50` vector từng byte (`8,44 ms` TB, `mo_ta.json` SHA-256 đầu `F74C52FE`), đạt `12/12` tiêu chí tự động (`SWAP_OK=True`, `14,09%`) và rà soát mù độc lập `4,57–4,77/5` (`0` lỗi nặng). Chuẩn giọng văn khóa tại `docs/chuyen_giao/CHUAN_GIONG_VAN_BAT_TU.md`.
 - Các quy tắc nội dung viết trong skill R12 **chỉ là giới hạn của skill**, không tự động áp cho Tử Vi hay bài nền website.
 
 ## 4. Ai cầm gì
@@ -188,3 +190,5 @@ Người dùng đã xem đối chiếu với `ouranic.cn` và chọn **Hướng 
 | 04/12 | Tinh gọn bộ bàn giao về chế độ một tác tử duy nhất (Antigravity), cập nhật `AGENTS.md`, `CLAUDE.md`, `BAN_GIAO.md`, `00`, `02`, `PLAN.md`. |
 | 04/12 | Chốt phương án giao diện thay thế `alt-thien-ban` (Mức 3, viết mã gốc 100%, đặc tả `YEU_CAU_ALT_THIEN_BAN.md`), chặn `Van thien cac demo2.html` trong `.gitignore`, đẩy `main` và mở nhánh `origin/alt-thien-ban`. |
 | 07/12 | Đóng băng bản PA4 / Ouranic cũ sang nhánh lưu trữ **`origin-archived`** (`9f33e9b`); đưa **`alt-thien-ban`** lên làm nhánh **`main`** chính thức của Vấn Thiên Các trên Vercel (`https://vanthiencac.vercel.app`) và gỡ worktree phụ, sẵn sàng cho đợt Re-design mới. |
+| 11–13/12 | Hoàn tất đợt thiết kế Lam Ngọc (`R11–R16` liền mạch sơn thủy + hậu kiểm 9 lỗi phát sinh) và gộp sạch lên `main`. |
+| 14/12 | Hoàn tất đại tu lý pháp & giọng văn **Bát Tự** (Pha 1–3): phát hành **`R12.6`** (`094F08A5`), dựng bộ Xem ngay Pattern-First + Signal Bag (`374` mục, `12/12` tiêu chí, `50/50` từng byte, rà soát mù `4,57–4,77/5`). |

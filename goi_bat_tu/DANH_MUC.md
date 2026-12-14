@@ -2,7 +2,13 @@
 
 Chép từ `BAT_TU_WORKSPACE\08_R11_CLAUDE\` (bản gốc vẫn ở đó; sửa skill và tri thức thì sửa ở bản gốc rồi chép lại sang đây). Đọc kèm `..\docs\BAN_GIAO.md`.
 
-## 1_skill_R12.5/ — skill luận bản hiện hành (từ 06/12/2026)
+## 1_skill_R12.6/ — skill luận bản hiện hành (từ 14/12/2026)
+
+| Tệp | Dùng làm gì |
+| --- | --- |
+| `LUAN_BAT_TU_R12.6_2026-12-14.zip` (SHA-256 bắt đầu `094f08a500cafdb4`) | gói hiện hành cho Antigravity và đường AI tách bước (`R12.6`, hợp đồng `1.0`, `86` tệp). Khóa sạch bảng `120/120` Điều Hậu `TEXT_VERIFIED` (0 dòng `SOURCE_PENDING`, 0 dụng phụ lẫn kỵ), vá 7 lỗi tính toán lý pháp (`bazi_calc.py` `R11-calc 1.5`, `phieu_may.py` `R12-may 1.4`, `r12/{cach,luc_than,huu_tinh,dac_trung,kiem_nen,mien_khac}.py`), nâng cấp toàn bộ 8 prompt và cổng kiểm (`chay_tach_buoc.py` `R12-api 1.1`, `kiem_phieu.py` `2.4`, `kiem_bai.py` `2.4`, `MANIFEST_BUOC.json` tăng `thinking_level`, sửa lỗi `an_danh_phieu()` bỏ trống Điều Hậu, bỏ cấm từ công sở, khóa cụm dịch máy và chuẩn giọng văn tiếng Việt tự nhiên). |
+
+## 1_skill_R12.5/ — bản tiền nhiệm (06/12/2026)
 
 | Tệp | Dùng làm gì |
 | --- | --- |

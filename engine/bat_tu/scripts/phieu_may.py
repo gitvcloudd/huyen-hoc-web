@@ -20,7 +20,7 @@ except Exception:
 H = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, os.path.join(H, 'r12'))
 from dac_trung import CAN, CHI, HANH_CAN, TANG, SINH, parse, khop, tinh
 from huu_tinh import tt_hoa
-from cach import ung_vien, TEN
+from cach import ung_vien, TEN, cach_ban_khi
 from van_bang import V
 from van_tra import tra
 from luc_than import hon_nhan, nam_tinh_cam
@@ -28,7 +28,7 @@ from mien_khac import dich_ma, khong_vong
 from kiem_nen import kiem as kiem_nen
 from to_cong import tt_can
 
-VERSION = 'R12-may 1.3'
+VERSION = 'R12-may 1.4'
 HOP_DONG = '1.0'
 HANH = ['Mộc', 'Hỏa', 'Thổ', 'Kim', 'Thủy']
 PREFIX = {'Chính Quan': 'CQ', 'Tài': 'TA', 'Ấn': 'AN', 'Thực Thần': 'TH', 'Thất Sát': 'SA', 'Thương Quan': 'TG', 'Dương Nhận': 'DN', 'Lộc Kiếp': 'LK'}
@@ -37,23 +37,27 @@ DB = json.load(open(os.path.join(H, '..', 'knowledge', 'co_so_the.json'), encodi
 DO_CHAC = {c['ma']: c['do_chac'] for c in DB['the']}
 
 
-def chon_van(uv, cach, toi_da=3):
+def chon_van(uv, cach, toi_da=3, de_xuat=None):
+    if de_xuat:
+        out = [m for m in de_xuat if m in MA_VAN]
+        if out:
+            return out[:toi_da]
     nhom = [(m, t) for m, t, d, n in V if m.startswith(PREFIX.get(cach, '??') + '-')]
     out = []
     for u in uv:
         u0 = u.split(' (')[0].lower()
         hit = [m for m, t in nhom if t.lower().startswith(u0) or u0.startswith(t.lower())]
-        if not hit:
-            g = difflib.get_close_matches(u0, [t.lower() for m, t in nhom], n=1, cutoff=0.4)
-            hit = [m for m, t in nhom if g and t.lower() == g[0]]
         out += [m for m in hit if m not in out]
     return out[:toi_da]
 
 
 def phu_uc(tru, can_chi):
-    """Hướng phù ức đơn giản: thân cường thì vận tiết, khắc, hao thân là thuận; thân nhược thì vận sinh, trợ là thuận."""
+    """Hướng phù ức 3 trạng thái: thân cường (>=0.45), thân vừa (0.35..0.45 trả 0 trung tính), thân nhược (<0.35)."""
     f = tinh(tru); nh = f['nhat']; me = [h for h in SINH if SINH[h] == nh][0]
-    cuong = f['tl'][nh] + f['tl'][me] >= 0.45
+    than = f['tl'][nh] + f['tl'][me]
+    if 0.35 <= than < 0.45:
+        return 0, 'thân vừa'
+    cuong = than >= 0.45
     c, z = can_chi.split()
     hs = [HANH_CAN[CAN.index(c)], HANH_CAN[CAN.index(TANG[z][0])]]
     return sum((1 if (h not in (nh, me)) == cuong else -1) for h in hs), ('thân cường' if cuong else 'thân nhược')
@@ -74,17 +78,22 @@ def chay(P, nen=None):
     gioi = 'nữ' if P['dau_vao']['gioi_tinh'] in ('nu', 'nữ') else 'nam'
     nc = tru[2][0]
     f, tt = khop(tru); hoa, f14, _ = tt_hoa(tru)
-    cu = ung_vien(tru); ma_van = chon_van(cu['ung_vien'], cu['cach'])
-    bk = TEN[tt_can(nc, TANG[tru[1][1]][0])]
+    cu = ung_vien(tru); ma_van = chon_van(cu['ung_vien'], cu['cach'], de_xuat=cu.get('ma_van_de_xuat'))
+    bk = cach_ban_khi(tru)
     ma_bk = [m for m, t, d, n in V if bk != cu['cach'] and m.startswith(PREFIX.get(bk, '??') + '-')]
     hn = hon_nhan(tru, gioi)
+    kv_giai = khong_vong(tru)['chi_tiet']
     R = {'script': {'phien_ban': VERSION, 'hop_dong': HOP_DONG}, 'tu_tru': [c + ' ' + z for c, z in tru], 'gioi': gioi,
          'luc_ngu_hanh': {h: round(v, 3) for h, v in f['tl'].items()},
          'the_tinh_cach_may': sorted(set(tt + hoa)), 'f14': f14,
-         'cach_may': {'cach': cu['cach'], 'chu': cu['chu'], 'cach_lay': cu['cach_lay'], 'than': cu['than'],
+         'cach_may': {'cach': cu['cach'], 'chu': cu['chu'], 'cach_lay': cu['cach_lay'], 'chi_tiet_chinh_thien': cu['chi_tiet_chinh_thien'], 'than': cu['than'],
                       'ung_vien': cu['ung_vien'], 'ma_van': ma_van, 'ban_khi': bk if bk != cu['cach'] else None, 'ma_van_ban_khi': ma_bk},
-         'luc_than': {k: hn[k] for k in ('sao', 'ly_do_sao', 'cung', 'cung_thap_than', 'sao_vi_tri', 'goi_y')},
+         'luc_than': {
+             **{k: hn[k] for k in ('sao', 'ly_do_sao', 'cung', 'cung_thap_than', 'sao_vi_tri', 'goi_y')},
+             'cau_truc_phoi_ngau': {k: hn[k] for k in ('sao_trong_cung', 'cung_bi_pha', 'cung_bi_hop', 'sao_hop_cung', 'sao_hop_nhat_chu', 'sao_bi_hop_khac', 'tranh', 'sao_chi_tang', 'chinh_thien_tai')},
+         },
          'dich_ma_tu_binh': P.get('dich_ma'), 'dich_ma_manh_phai': dich_ma(tru), 'khong_vong': P.get('khong_vong'),
+         'khong_vong_giai': kv_giai,
          'dai_van': [], 'luu_nien': [], 'nen': None, 'kiem_nen': None}
     if nen:
         R['nen'] = nen
@@ -113,7 +122,7 @@ def in_md(R):
     w('- Lực ngũ hành: ' + ', '.join(f'{h} {v:.0%}' for h, v in sorted(R['luc_ngu_hanh'].items(), key=lambda x: -x[1])))
     w('- Thẻ tính cách máy khớp: ' + (', '.join(f'{m} ({DO_CHAC.get(m, "?")})' for m in R['the_tinh_cach_may']) or 'không') + f'; F14 (độ hữu tình) = {R["f14"]}')
     w('\n## Ứng viên cách\n')
-    w(f"- Theo thấu: {c['cach']} (chữ {c['chu']}, lấy theo {c['cach_lay']}); {c['than']}")
+    w(f"- Theo thấu: {c['cach']} (chữ {c['chu']} · {c.get('chi_tiet_chinh_thien', c['cach'])}, lấy theo {c['cach_lay']}); {c['than']}")
     w('- Loại cách: ' + '; '.join(c['ung_vien']) + ' → bảng vận: ' + (', '.join(f'{m} ({MA_VAN[m][0]})' for m in c['ma_van']) or 'chưa ghép được'))
     if c['ban_khi']:
         w(f"- Theo bản khí chi tháng: {c['ban_khi']} → nhóm bảng vận: {', '.join(c['ma_van_ban_khi'][:6])}. Hai cách lấy khác nhau: NEN phải ghi cả hai và lý do chọn.")
@@ -129,6 +138,8 @@ def in_md(R):
     kv = R['khong_vong'] or {}
     for k, ten in (('theo_tru_ngay', 'trụ ngày'), ('theo_tru_nam', 'trụ năm')):
         if kv.get(k): w(f"- Không vong theo {ten} (tuần {kv[k]['tuan']}): {', '.join(kv[k]['chi'])}; chi nguyên cục rơi vào: {', '.join(kv[k]['chi_nguyen_cuc_roi_vao']) or 'không'}")
+    if R.get('khong_vong_giai'):
+        w('- Trạng thái giải không (theo trụ ngày): ' + '; '.join(f"trụ {x['tru']} ({x['chi']}): {x['trang_thai']}" + (f" [{'; '.join(x['giai_khong'])}]" if x['giai_khong'] else '') for x in R['khong_vong_giai']))
     if R['kiem_nen']:
         k = R['kiem_nen']; n = R['nen']
         w('\n## Theo NỀN đã chọn\n')

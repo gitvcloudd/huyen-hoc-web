@@ -33,6 +33,6 @@ P1 | <1 câu nét chân dung riêng hoàn chỉnh> | không phải: <nét trái 
    - `<Can/Chi> năm|tháng|ngày|giờ` (ví dụ `Canh ngày`, `Thân tháng`, `Đinh trong Ngọ ngày`, hoặc `Ngọ ngày (HN-16)`)
    - Chuỗi quan hệ **nguyên văn** có thật trong `Quan hệ nguyên cục` (ví dụ `Tuất Ngọ bán tam hợp`, `Thân Thìn củng hợp`; KHÔNG rút gọn thành `Tuất hợp Ngọ` hay `Thân hợp Thìn`)
    - `<Can Chi> (đại vận YYYY–YYYY)` hoặc `<Can Chi> (lưu niên YYYY)`
-3. **Danh sách cụm ĐẠI TRÀ bị cấm tuyệt đối** trong `DG` và `P1..P7`:
-   `ý chí vững vàng`, `tư duy thực tế`, `đầu óc thực tế`, `tinh thần tự chủ`, `bản lĩnh vững vàng`, `đứng mũi chịu sào`, `chính kiến rõ ràng`, `coi trọng gia đình`, `có trách nhiệm`, `sống tình cảm`, `cân bằng công việc`, `nỗ lực không ngừng`, `thành công`, `may mắn`, `quý nhân giúp đỡ`, `cơ hội và thách thức`.
-4. Chưa cần viết dòng `KN` (script sẽ chạy `phieu_may.py` bước 2 ngay sau bước này).
+3. **Danh sách cụm ĐẠI TRÀ bị cấm** trong `DG` và `P1..P7`:
+   `ý chí vững vàng`, `tư duy thực tế`, `đầu óc thực tế`, `tinh thần tự chủ`, `bản lĩnh vững vàng`, `đứng mũi chịu sào`, `chính kiến rõ ràng`, `coi trọng gia đình`, `sống tình cảm`, `cân bằng công việc`, `nỗ lực không ngừng`, `thành công rực rỡ`, `may mắn bất ngờ`, `quý nhân giúp đỡ`, `cơ hội và thách thức`.
+4. Chưa cần viết dòng `KN` (script sẽ chạy `phieu_may.py` bước 2 ngay sau bước này). Đọc kỹ dòng Điều Hậu đã xác minh `TEXT_VERIFIED` trong Phiếu lá số khi chốt trường `điều hậu:` và `hỉ kỵ:`.

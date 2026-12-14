@@ -2521,6 +2521,942 @@
         "ngay": "2026-12-11"
       }
     },
+    "BT.TH.DH.THAU_DU": {
+      "id": "BT.TH.DH.THAU_DU",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Điều hòa khí mùa và sắc thái nổi bật",
+      "chu_de": "dieu_hau",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Khí mùa sinh đã có yếu tố điều hòa hiện rõ ngay bên ngoài nên bạn giữ được phong độ ổn định.",
+      "viec_nen_lam": "Tận dụng thế cân bằng sẵn có để theo đuổi mục tiêu dài hạn thay vì thay đổi hướng đi quá sớm.",
+      "net_rieng": "Bạn dễ thích nghi với hoàn cảnh mới và giữ được sự tỉnh táo ngay cả khi công việc nhiều áp lực.",
+      "khong_phai": "người phụ thuộc hoàn toàn vào may rủi hay phải chờ người khác mở đường mới dám bước tới."
+    },
+    "BT.TH.DH.TANG_CHI": {
+      "id": "BT.TH.DH.TANG_CHI",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Điều hòa khí mùa và sắc thái nổi bật",
+      "chu_de": "dieu_hau",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Yếu tố điều hòa khí mùa đã có sẵn ở tầng sâu nhưng ẩn bên trong, cần thời gian và môi trường đúng để phát huy.",
+      "viec_nen_lam": "Kiên trì tích lũy chuyên môn và chủ động tìm môi trường cho phép bạn bộc lộ năng lực thật.",
+      "net_rieng": "Bên ngoài bạn trông trầm lặng và kín kẽ, nhưng bên trong lại có sức bền và cách gỡ rối rất thực tế.",
+      "khong_phai": "người mờ nhạt hay thiếu năng lực, chỉ là cần đúng đất dụng võ mới lộ rõ bản lĩnh."
+    },
+    "BT.TH.DH.THIEU_LANH": {
+      "id": "BT.TH.DH.THIEU_LANH",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Điều hòa khí mùa và sắc thái nổi bật",
+      "chu_de": "dieu_hau",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Khí mùa sinh thiên lạnh và thiếu yếu tố sưởi ấm rõ rệt, khiến bạn sâu sắc nhưng dễ dè dặt khi mở lòng.",
+      "viec_nen_lam": "Gắn bó với môi trường năng động, cởi mở và duy trì thói quen vận động đều đặn để giữ tinh thần phấn chấn.",
+      "net_rieng": "Bạn chín chắn, nghĩ sâu và biết giữ chừng mực, nhưng khi thiếu người đồng cảm lại dễ khép mình.",
+      "khong_phai": "người lạnh lùng hay vô tâm, chỉ là bạn cần sự tin cậy thật sự mới chịu bộc lộ hết lòng mình."
+    },
+    "BT.TH.DH.THIEU_NONG": {
+      "id": "BT.TH.DH.THIEU_NONG",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Điều hòa khí mùa và sắc thái nổi bật",
+      "chu_de": "dieu_hau",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Khí mùa sinh thiên nóng khô và thiếu yếu tố làm dịu rõ rệt, nên bạn nhiệt huyết nhưng dễ sốt ruột khi việc chậm.",
+      "viec_nen_lam": "Tập giãn nhịp khi cảm thấy căng thẳng và kiểm tra kỹ lại phương án trước lúc chốt những quyết định lớn.",
+      "net_rieng": "Bạn làm việc nhanh nhạy, giàu nhiệt huyết và không ngại va chạm, nhưng dễ mệt nếu chạy hết tốc lực quá lâu.",
+      "khong_phai": "người nông nổi hay làm việc qua loa, chỉ là bạn hay sốt ruột khi thấy mọi thứ chậm hơn kỳ vọng."
+    },
+    "BT.TH.DH.THIEU_CAN_BANG": {
+      "id": "BT.TH.DH.THIEU_CAN_BANG",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Điều hòa khí mùa và sắc thái nổi bật",
+      "chu_de": "dieu_hau",
+      "cuc": "hai_mat",
+      "muc": 2,
+      "do_chac": "xu hướng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Cùng Thông Bảo Giám - Điều Hậu 120 tháng Can"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Khí mùa tương đối ôn hòa nhưng chữ điều hòa chủ đạo chưa hiện rõ, nên bạn thường trưởng thành qua trải nghiệm thực tế.",
+      "viec_nen_lam": "Thử sức có chọn lọc và rút kinh nghiệm từng giai đoạn thay vì chờ điều kiện hoàn hảo mới bắt đầu.",
+      "net_rieng": "Bạn tự mày mò và rút ra bài học rất chắc từ thực tế, càng trải qua thử thách càng biết rõ mình hợp điều gì.",
+      "khong_phai": "người thiếu định hướng, chỉ là con đường phù hợp với bạn thường lộ rõ sau vài lần cọ xát thật sự."
+    },
+    "BT.TH.DH.XUNG_DOT_CACH": {
+      "id": "BT.TH.DH.XUNG_DOT_CACH",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Điều hòa khí mùa và sắc thái nổi bật",
+      "chu_de": "can_bang_hai_chieu",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Cùng Thông Bảo Giám và Tử Bình Chân Thuyên - Xét song song Điều Hậu và Cách cục"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Thế cục có hai yêu cầu đi song song giữa cân bằng khí mùa và phát huy sở trường nghề nghiệp, cần giữ chừng mực.",
+      "viec_nen_lam": "Phân tách rõ giữa lúc tập trung đẩy mạnh năng lực chuyên môn với lúc cần hạ nhịp để chăm lo sức khỏe và gia đình.",
+      "net_rieng": "Bạn vừa có sở trường rõ nét để tạo ra thành quả vừa luôn cần sự tỉnh táo để không bị lệch quá xa về một phía.",
+      "khong_phai": "người mâu thuẫn hay thiếu nhất quán, mà là người sở hữu thế cục đa chiều cần cách điều tiết khéo léo."
+    },
+    "BT.TH.DH.NHIET_TAO_SK": {
+      "id": "BT.TH.DH.NHIET_TAO_SK",
+      "loai": "to_hop_dong",
+      "chuong": 7,
+      "muc_ten": "Sắc thái khí mùa và thói quen dưỡng sức",
+      "chu_de": "suc_khoe",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "xu hướng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Cùng Thông Bảo Giám - Khí hậu nóng táo và điều tiết sinh hoạt"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Khí mùa thiên nóng táo khiến cơ thể dễ mất sức khi thức khuya, ăn đồ cay nóng hoặc dồn căng thẳng kéo dài.",
+      "viec_nen_lam": "Uống đủ nước ấm, ngủ sớm hơn vào những đợt việc dày và tránh để căng thẳng đầu óc kéo sang giờ nghỉ."
+    },
+    "BT.TH.DH.HAN_THAP_SK": {
+      "id": "BT.TH.DH.HAN_THAP_SK",
+      "loai": "to_hop_dong",
+      "chuong": 7,
+      "muc_ten": "Sắc thái khí mùa và thói quen dưỡng sức",
+      "chu_de": "suc_khoe",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "xu hướng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Cùng Thông Bảo Giám - Khí hậu hàn thấp và điều tiết sinh hoạt"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Khí mùa thiên lạnh ẩm nên cơ thể cần giữ ấm, ăn đồ ấm nóng và vận động đều để tránh cảm giác uể oải kéo dài.",
+      "viec_nen_lam": "Giữ ấm vùng cổ, lưng và bàn chân khi thời tiết chuyển mùa; ưu tiên bữa ăn ấm và tập thể dục nhẹ buổi sáng."
+    },
+    "BT.TH.TT.THUC_SINH_TAI_VUONG": {
+      "id": "BT.TH.TT.THUC_SINH_TAI_VUONG",
+      "loai": "to_hop_dong",
+      "chuong": 4,
+      "muc_ten": "Cách tạo dòng tiền và tích lũy",
+      "chu_de": "tai_chinh",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Thực Thương sinh Tài phối thân cường"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn có thực lực chuyên môn lẫn sức bền để tự tạo ra nguồn thu vững vàng từ tay nghề hoặc kinh doanh.",
+      "viec_nen_lam": "Biến thế mạnh chuyên môn thành sản phẩm hoặc dịch vụ ổn định và giữ kỷ luật tách bạch khoản dự phòng.",
+      "net_rieng": "Bạn kiếm tiền bằng tay nghề và năng lực thật, càng chịu khó làm bài bản càng dễ tạo ra nguồn thu bền vững.",
+      "khong_phai": "người trông chờ vào may mắn hay kiếm tiền ngắn hạn rồi tiêu hết mà không tính đường dài."
+    },
+    "BT.TH.TT.THUC_SINH_TAI_NHUOC": {
+      "id": "BT.TH.TT.THUC_SINH_TAI_NHUOC",
+      "loai": "to_hop_dong",
+      "chuong": 4,
+      "muc_ten": "Cách tạo dòng tiền và tích lũy",
+      "chu_de": "tai_chinh",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Thực Thương sinh Tài gặp thân nhược"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Ý tưởng và cơ hội làm ăn khá nhiều nhưng sức tự gánh có hạn, dễ hao sức nếu ôm đồm mọi khâu một mình.",
+      "viec_nen_lam": "Chọn dự án vừa tầm, hợp tác với cộng sự đáng tin cậy và luôn giữ một quỹ dự phòng an toàn.",
+      "net_rieng": "Bạn nhạy bén với nhu cầu thị trường và nhiều sáng kiến, nhưng cần chia bớt phần thực thi để giữ sức bền.",
+      "khong_phai": "người thiếu nhạy bén kiếm tiền, mà là người dễ mệt vì tự gánh quá nhiều khâu cùng lúc."
+    },
+    "BT.TH.TT.THUONG_QUAN_CHE_SAT": {
+      "id": "BT.TH.TT.THUONG_QUAN_CHE_SAT",
+      "loai": "to_hop_dong",
+      "chuong": 3,
+      "muc_ten": "Năng lực giải quyết việc khó và vị thế",
+      "chu_de": "nghe_nghiep",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tam Mệnh Thông Hội và Tử Bình Chân Thuyên - Thương Quan chế Sát"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn sắc sảo, phản ứng nhanh và đặc biệt nổi bật khi cần gỡ rối những bài toán khó hoặc tình huống nhiều áp lực.",
+      "viec_nen_lam": "Nhận những phần việc cần tư duy phản biện và kỹ năng giải quyết sự cố, đồng thời giữ lời nói chừng mực khi tranh luận.",
+      "net_rieng": "Bạn càng vào tình huống khó càng tỉnh táo, dám chỉ thẳng chỗ bất hợp lý và tìm cách xử lý dứt điểm.",
+      "khong_phai": "người thích làm việc lặp đi lặp lại theo khuôn mẫu cũ hay ngại đối mặt với áp lực."
+    },
+    "BT.TH.TT.THUC_THAN_CHE_SAT": {
+      "id": "BT.TH.TT.THUC_THAN_CHE_SAT",
+      "loai": "to_hop_dong",
+      "chuong": 3,
+      "muc_ten": "Năng lực giải quyết việc khó và vị thế",
+      "chu_de": "nghe_nghiep",
+      "cuc": "tot",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Thực Thần chế Sát"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn tháo gỡ áp lực lớn bằng sự điềm tĩnh, tay nghề chắc chắn và cách thuyết phục mềm dẻo mà hiệu quả.",
+      "viec_nen_lam": "Phát triển sâu kỹ năng chuyên môn và đảm nhận vai trò điều phối những khâu quan trọng cần sự bình tĩnh.",
+      "net_rieng": "Bạn giải quyết việc căng thẳng rất êm, không cần to tiếng mà vẫn đưa mọi thứ vào đúng trật tự.",
+      "khong_phai": "người né tránh áp lực hay yếu mềm khi gặp việc lớn, mà là người dùng trí và tay nghề để khuất phục khó khăn."
+    },
+    "BT.TH.TT.SAT_AN_TUONG_SINH": {
+      "id": "BT.TH.TT.SAT_AN_TUONG_SINH",
+      "loai": "to_hop_dong",
+      "chuong": 3,
+      "muc_ten": "Năng lực giải quyết việc khó và vị thế",
+      "chu_de": "nghe_nghiep",
+      "cuc": "tot",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Sát Ấn tương sinh"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Áp lực công việc trở thành lò rèn bản lĩnh và uy tín; càng vào môi trường có kỷ luật bạn càng chín chắn và có thực quyền.",
+      "viec_nen_lam": "Kết hợp học hỏi bài bản với việc dám nhận trách nhiệm thực tế để nâng dần vị thế lâu dài.",
+      "net_rieng": "Bạn chín chắn sớm, có chí vươn lên và càng làm việc nặng càng bền bỉ, không dễ chùn bước.",
+      "khong_phai": "người bị áp lực đè bẹp, mà là người càng qua thử thách càng trưởng thành và đáng tin cậy."
+    },
+    "BT.TH.TT.QUAN_AN_TUONG_SINH": {
+      "id": "BT.TH.TT.QUAN_AN_TUONG_SINH",
+      "loai": "to_hop_dong",
+      "chuong": 3,
+      "muc_ten": "Vị thế nghề nghiệp và môi trường phù hợp",
+      "chu_de": "nghe_nghiep",
+      "cuc": "tot",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Quan Ấn tương sinh"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn hợp môi trường chuẩn mực, giữ chữ tín và gây dựng vị thế vững vàng nhờ chuyên môn bài bản cùng sự tin cậy.",
+      "viec_nen_lam": "Đầu tư vào bằng cấp, chuyên môn chuẩn mực và giữ lời hứa trong mọi cam kết nghề nghiệp.",
+      "net_rieng": "Bạn làm việc ngăn nắp, tôn trọng quy tắc và xây dựng uy tín lâu dài bằng sự đáng tin cậy.",
+      "khong_phai": "người thích mạo hiểm liều lĩnh hay làm việc tùy hứng không có kế hoạch."
+    },
+    "BT.TH.TT.THUONG_QUAN_PHOI_AN": {
+      "id": "BT.TH.TT.THUONG_QUAN_PHOI_AN",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Sắc thái tư duy và cách biểu đạt",
+      "chu_de": "tinh_cach",
+      "cuc": "tot",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Thương Quan phối Ấn"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn vừa có óc sáng tạo, sắc bén trong diễn đạt vừa có chiều sâu học thuật và sự điềm đạm biết dừng đúng mực.",
+      "viec_nen_lam": "Kết hợp nghiên cứu chuyên sâu với việc viết lách, giảng dạy, tư vấn hoặc thiết kế giải pháp có chiều sâu.",
+      "net_rieng": "Bạn sắc sảo nhưng không nông nổi, nói chuyện có lý lẽ rõ ràng và biết cân nhắc chừng mực.",
+      "khong_phai": "người chỉ giỏi nói lý thuyết suông hay bốc đồng phát ngôn thiếu suy nghĩ."
+    },
+    "BT.TH.TT.THUONG_QUAN_KIEN_QUAN": {
+      "id": "BT.TH.TT.THUONG_QUAN_KIEN_QUAN",
+      "loai": "to_hop_dong",
+      "chuong": 9,
+      "muc_ten": "Nguyên tắc ứng xử, cam kết và giới hạn",
+      "chu_de": "nguyen_tac",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Thương Quan kiến Quan"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn thẳng tính và không chịu sự áp đặt vô lý, nên dễ va chạm với quy định cứng nhắc hoặc cấp trên nếu thiếu khéo léo.",
+      "viec_nen_lam": "Đọc kỹ điều khoản trước khi ký kết và chọn cách góp ý dựa trên số liệu, quy định rõ ràng thay vì phản ứng nóng.",
+      "net_rieng": "Bạn trọng lẽ phải, dám nói thẳng điều chưa hợp lý và không chịu uốn mình trước sự bất công.",
+      "khong_phai": "người cố tình gây rối, mà là người có tiêu chuẩn cao nên dễ phản ứng mạnh khi thấy sự áp đặt vô lý."
+    },
+    "BT.TH.TT.TAI_VUONG_THAN_NHUOC": {
+      "id": "BT.TH.TT.TAI_VUONG_THAN_NHUOC",
+      "loai": "to_hop_dong",
+      "chuong": 4,
+      "muc_ten": "Quản lý dòng tiền và sức gánh tài chính",
+      "chu_de": "tai_chinh",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Trích Thiên Tủy - Tài vượng thân nhược"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Cơ hội kiếm tiền và nhu cầu vật chất xung quanh khá lớn, nhưng bạn cần lượng sức để tránh áp lực nợ nần hoặc kiệt sức.",
+      "viec_nen_lam": "Ưu tiên nguồn thu đều đặn, giữ quỹ dự phòng tiền mặt và hạn chế đứng ra vay mượn hay bảo lãnh vượt sức.",
+      "net_rieng": "Bạn rất nhạy với chuyện tiền bạc và cơ hội làm ăn, nhưng chỉ thực sự giữ được của khi biết làm vừa sức.",
+      "khong_phai": "người kém duyên với tiền bạc, mà là người dễ hao tâm tổn sức nếu ôm quá nhiều tham vọng cùng lúc."
+    },
+    "BT.TH.TT.TAI_VUONG_THAN_CUONG": {
+      "id": "BT.TH.TT.TAI_VUONG_THAN_CUONG",
+      "loai": "to_hop_dong",
+      "chuong": 4,
+      "muc_ten": "Quản lý dòng tiền và sức gánh tài chính",
+      "chu_de": "tai_chinh",
+      "cuc": "tot",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Trích Thiên Tủy - Thân cường Tài vượng"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn đủ bản lĩnh và thực lực để nắm bắt cơ hội tài chính lớn, tích lũy tài sản vững vàng nếu giữ kỷ luật chi tiêu.",
+      "viec_nen_lam": "Lập kế hoạch tích lũy dài hạn và đa dạng hóa tài sản an toàn song song với công việc kinh doanh chính.",
+      "net_rieng": "Bạn thực tế, dám nắm cơ hội và đủ sức gánh vác những kế hoạch tài chính đường dài.",
+      "khong_phai": "người do dự bỏ lỡ thời cơ hay dễ nao núng trước biến động ngắn hạn về tiền bạc."
+    },
+    "BT.TH.TT.TY_KIEP_DOAT_TAI": {
+      "id": "BT.TH.TT.TY_KIEP_DOAT_TAI",
+      "loai": "to_hop_dong",
+      "chuong": 4,
+      "muc_ten": "Giữ tiền và phân chia rõ ràng khi hợp tác",
+      "chu_de": "hop_tac_tai_chinh",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Tỷ Kiếp tranh Tài"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Tiền bạc dễ thất thoát vì cả nể, cho vay mượn hoặc góp vốn làm ăn chung thiếu sự rạch ròi ngay từ đầu.",
+      "viec_nen_lam": "Tách bạch rõ chuyện tình cảm bạn bè với tiền bạc; mọi khoản góp vốn đều ghi chép minh bạch trên giấy tờ.",
+      "net_rieng": "Bạn rộng rãi, trọng nghĩa tình với anh em bạn bè, nhưng cũng vì cả nể mà hay chịu thiệt về tiền bạc.",
+      "khong_phai": "người tính toán hẹp hòi, ngược lại bạn cần học cách từ chối khéo để bảo vệ phần tích lũy của mình."
+    },
+    "BT.TH.TT.TAI_PHA_AN": {
+      "id": "BT.TH.TT.TAI_PHA_AN",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Cân bằng giữa thực tế và chiều sâu tinh thần",
+      "chu_de": "tinh_cach",
+      "cuc": "hai_mat",
+      "muc": 2,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Tài tinh phá Ấn"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn thường phải dung hòa giữa áp lực thực tế về tiền bạc, công việc với nhu cầu học sâu và giữ sự yên tĩnh tinh thần.",
+      "viec_nen_lam": "Dành ra khoảng thời gian cố định cho việc học hỏi và nghỉ ngơi, không để áp lực ngắn hạn làm mất nguyên tắc sống.",
+      "net_rieng": "Bạn vừa thực tế, hiểu rõ giá trị vật chất vừa cần sự bình an và nền tảng tri thức để thấy lòng vững vàng.",
+      "khong_phai": "người chỉ chạy theo tiền bạc mà quên giá trị tinh thần, hay ngược lại chỉ biết lý thuyết xa rời thực tế."
+    },
+    "BT.TH.TT.QUAN_SAT_HON_TAP": {
+      "id": "BT.TH.TT.QUAN_SAT_HON_TAP",
+      "loai": "to_hop_dong",
+      "chuong": 3,
+      "muc_ten": "Chọn trọng tâm công việc và tránh phân tán",
+      "chu_de": "nghe_nghiep",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Quan Sát hỗn tạp"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn thường nhận nhiều đầu việc và kỳ vọng trái chiều cùng lúc, dễ mệt nếu không chọn rõ một hướng chính.",
+      "viec_nen_lam": "Chốt rõ một mục tiêu nghề nghiệp ưu tiên trong từng giai đoạn và thẳng thắn từ chối phần việc ngoài phạm vi.",
+      "net_rieng": "Bạn đảm đang và xoay xở được nhiều vai trò khác nhau, nhưng càng gom nhiều việc lại càng dễ tự tạo áp lực.",
+      "khong_phai": "người thiếu trách nhiệm, mà là người quá dễ nhận lời gánh thêm kỳ vọng của nhiều phía cùng lúc."
+    },
+    "BT.TH.TT.KIEU_AN_DOAT_THUC": {
+      "id": "BT.TH.TT.KIEU_AN_DOAT_THUC",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Sắc thái tư duy và cân bằng cảm xúc",
+      "chu_de": "tinh_cach",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Kiêu Ấn đoạt Thực"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Trực giác sắc và hay nhìn xa vào rủi ro giúp bạn thận trọng, nhưng dễ tự làm mình lo âu hoặc chần chừ quá lâu.",
+      "viec_nen_lam": "Kiểm chứng nỗi lo bằng hành động nhỏ trong thực tế thay vì suy diễn quá nhiều trong đầu.",
+      "net_rieng": "Bạn tinh ý, đọc vị tình huống nhanh và thích tìm hiểu bản chất vấn đề, nhưng đôi khi tự giữ quá nhiều lo nghĩ.",
+      "khong_phai": "người bi quan hay thiếu năng lực, chỉ là đầu óc bạn quen dự phòng rủi ro trước khi cho phép mình yên tâm."
+    },
+    "BT.TH.TT.DUONG_NHAN_GIA_SAT": {
+      "id": "BT.TH.TT.DUONG_NHAN_GIA_SAT",
+      "loai": "to_hop_dong",
+      "chuong": 3,
+      "muc_ten": "Bản lĩnh đối mặt thử thách và quyền quyết định",
+      "chu_de": "nghe_nghiep",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tam Mệnh Thông Hội và Tử Bình Chân Thuyên - Dương Nhận giá Sát"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn quyết đoán, gan dạ và chịu áp lực cực tốt; càng vào việc lớn cần người cầm trịch bạn càng tỏ rõ bản lĩnh.",
+      "viec_nen_lam": "Đặt sự quyết liệt vào mục tiêu rõ ràng có kỷ luật chung và lắng nghe thêm ý kiến phản biện trước khi chốt việc lớn.",
+      "net_rieng": "Bạn dứt khoát, không ngại va chạm và sẵn sàng đứng mũi chịu sào khi tập thể cần người quyết định.",
+      "khong_phai": "người nóng nảy thiếu kiểm soát, miễn là bạn có mục tiêu lớn đủ xứng tầm để dồn hết tâm sức."
+    },
+    "BT.TH.TT.THUC_THUONG_VUONG_KHONG_TAI": {
+      "id": "BT.TH.TT.THUC_THUONG_VUONG_KHONG_TAI",
+      "loai": "to_hop_dong",
+      "chuong": 3,
+      "muc_ten": "Chuyên môn sáng tạo và cách định giá công sức",
+      "chu_de": "nghe_nghiep",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Thực Thương vượng mà thiếu Tài dẫn"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn giàu ý tưởng, có tay nghề và tâm huyết, nhưng cần học cách định giá đúng công sức để tránh làm nhiều hưởng ít.",
+      "viec_nen_lam": "Thỏa thuận rõ thù lao, phạm vi sản phẩm ngay từ đầu hoặc kết hợp với người giỏi kinh doanh để thương mại hóa tay nghề.",
+      "net_rieng": "Bạn làm việc bằng đam mê và tiêu chuẩn tay nghề cao, ít khi chịu cho ra sản phẩm qua loa.",
+      "khong_phai": "người không có năng lực tạo giá trị, chỉ là bạn hay để cảm hứng lấn át phần tính toán quyền lợi của mình."
+    },
+    "BT.TH.CV.PHAN_NGAM_TRU": {
+      "id": "BT.TH.CV.PHAN_NGAM_TRU",
+      "loai": "to_hop_dong",
+      "chuong": 8,
+      "muc_ten": "Biến động chỗ ở và những bước ngoặt hoàn cảnh",
+      "chu_de": "di_chuyen",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tam Mệnh Thông Hội - Phản ngâm thiên khắc địa xung trong nguyên cục"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Hoàn cảnh sống, chỗ ở hoặc hướng công việc dễ trải qua một vài bước ngoặt lớn, khó đứng yên mãi một chỗ.",
+      "viec_nen_lam": "Chủ động chuẩn bị phương án dự phòng mỗi khi đổi nơi ở hoặc chuyển hướng công việc, tránh quyết định vội lúc đang căng.",
+      "net_rieng": "Bạn từng trải và thích nghi tốt với những bước ngoặt lớn của hoàn cảnh, ít khi chịu bó chân ở nơi chật hẹp.",
+      "khong_phai": "người thích xáo trộn vô cớ, mà là hoàn cảnh sống thường đặt bạn trước những khúc cua cần dám bước sang trang mới."
+    },
+    "BT.TH.CV.THIEN_HOP_DIA_XUNG": {
+      "id": "BT.TH.CV.THIEN_HOP_DIA_XUNG",
+      "loai": "to_hop_dong",
+      "chuong": 5,
+      "muc_ten": "Sức hút ban đầu và cách dung hòa lâu dài",
+      "chu_de": "hon_nhan",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Uyên Hải Tử Bình - Thiên hợp Địa xung"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bên ngoài dễ tạo thiện cảm và nhanh tìm thấy điểm chung, nhưng gắn bó lâu lại cần học cách dung hòa khác biệt sinh hoạt.",
+      "viec_nen_lam": "Trao đổi thẳng thắn về thói quen sinh hoạt, tiền bạc và ranh giới gia đình ngay khi bước vào gắn bó lâu dài.",
+      "net_rieng": "Bạn dễ tạo sự gần gũi ngay từ lần gặp đầu, nhưng luôn cần sự thấu hiểu thật sự ở đời sống thường ngày.",
+      "khong_phai": "người thay lòng đổi dạ, mà là người dễ hụt hẫng nếu kỳ vọng đẹp ban đầu va phải những khác biệt nhỏ không được nói rõ."
+    },
+    "BT.TH.CV.XUNG_MO_KHO": {
+      "id": "BT.TH.CV.XUNG_MO_KHO",
+      "loai": "to_hop_dong",
+      "chuong": 4,
+      "muc_ten": "Tích lũy tài sản và những bước ngoặt tài chính",
+      "chu_de": "tai_chinh",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Uyên Hải Tử Bình - Tứ khố tương xung cần xét điều kiện mở khố"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Tài sản và tích lũy thường tăng qua các bước ngoặt hơn là đều tăm tắp, cần xét kỹ điều kiện thời vận khi dùng vốn lớn.",
+      "viec_nen_lam": "Kiên nhẫn tích lũy nền tảng tài chính an toàn và chỉ giải ngân khoản lớn khi đã kiểm tra kỹ pháp lý lẫn dòng tiền.",
+      "net_rieng": "Bạn có duyên với tích lũy tài sản dài hạn, đặc biệt là những bước nhảy về nhà cửa hoặc vốn liếng đúng thời điểm.",
+      "khong_phai": "người nên đánh cược tất tay vào một thương vụ, vì xung khố vừa mở cơ hội lớn vừa dễ gây hao hụt nếu tính sai."
+    },
+    "BT.TH.CV.HU_THAU_VO_CAN": {
+      "id": "BT.TH.CV.HU_THAU_VO_CAN",
+      "loai": "to_hop_dong",
+      "chuong": 3,
+      "muc_ten": "Xây nền thực lực và giữ uy tín lâu dài",
+      "chu_de": "nghe_nghiep",
+      "cuc": "hai_mat",
+      "muc": 2,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Trích Thiên Tủy - Thiên can hư thấu vô căn"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Hình ảnh và lời nói bên ngoài dễ tạo ấn tượng tốt, nhưng cần bồi đắp thực lực và kết quả cụ thể để giữ uy tín bền lâu.",
+      "viec_nen_lam": "Tập trung hoàn thiện tay nghề cốt lõi và chỉ nhận lời hứa trong phạm vi nguồn lực mình thực sự kiểm soát được."
+    },
+    "BT.TH.CV.THONG_CAN_VUNG": {
+      "id": "BT.TH.CV.THONG_CAN_VUNG",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Nội lực vững vàng và bản lĩnh tự chủ",
+      "chu_de": "tinh_cach",
+      "cuc": "tot",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Trích Thiên Tủy - Nhật chủ thông căn đắc địa"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn có nền tảng nội lực vững vàng, giữ được lập trường riêng và biết tự đứng dậy sau những giai đoạn khó khăn.",
+      "viec_nen_lam": "Giữ tinh thần cầu thị trước lời góp ý chân thành để bản lĩnh cá nhân không trở thành sự cố chấp.",
+      "net_rieng": "Bạn có lập trường vững vàng, ít bị tác động bởi lời bàn tán xung quanh và rất bền bỉ khi đã chốt mục tiêu.",
+      "khong_phai": "người bảo thủ khép kín, miễn là bạn vẫn lắng nghe thêm góc nhìn mới khi hoàn cảnh thay đổi."
+    },
+    "BT.TH.CV.KHONG_VONG_DA_GIAI": {
+      "id": "BT.TH.CV.KHONG_VONG_DA_GIAI",
+      "loai": "to_hop_dong",
+      "chuong": 8,
+      "muc_ten": "Môi trường sống và cách vượt qua cảm giác chững lại",
+      "chu_de": "khong_vong",
+      "cuc": "hai_mat",
+      "muc": 2,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tam Mệnh Thông Hội - Không Vong gặp xung hoặc hợp giải không"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Một vài kế hoạch ban đầu dễ có cảm giác chững lại, nhưng nhờ có yếu tố tháo gỡ nên càng về sau càng xoay chuyển tốt.",
+      "viec_nen_lam": "Kiên trì đi qua giai đoạn khởi đầu chậm rãi và tận dụng những thay đổi môi trường để mở nút thắt."
+    },
+    "BT.TH.CV.KHONG_VONG_CHUA_GIAI": {
+      "id": "BT.TH.CV.KHONG_VONG_CHUA_GIAI",
+      "loai": "to_hop_dong",
+      "chuong": 8,
+      "muc_ten": "Môi trường sống và tính tự lập",
+      "chu_de": "khong_vong",
+      "cuc": "hai_mat",
+      "muc": 2,
+      "do_chac": "xu hướng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tam Mệnh Thông Hội - Không Vong tại nguyên cục"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Có một khoảng trống nhất định về chỗ dựa sẵn có, khiến bạn sớm tự lập và có góc nhìn sâu sắc, ít lệ thuộc hình thức.",
+      "viec_nen_lam": "Chủ động gây dựng nguồn lực và mối quan hệ tin cậy cho riêng mình thay vì kỳ vọng quá nhiều vào người khác."
+    },
+    "BT.TH.CV.TAM_HOP_HOI_CUC": {
+      "id": "BT.TH.CV.TAM_HOP_HOI_CUC",
+      "loai": "to_hop_dong",
+      "chuong": 1,
+      "muc_ten": "Sức tập trung và bản sắc nổi bật",
+      "chu_de": "to_hop_cuc",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Uyên Hải Tử Bình - Tam hợp cục và Tam hội phương"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Năng lực và khí chất tập trung rất mạnh về một hướng chủ đạo, giúp tạo dấu ấn đậm nét nhưng cần tránh thiên lệch.",
+      "viec_nen_lam": "Dồn thế mạnh vào lĩnh vực chuyên môn trọng tâm của mình, đồng thời chủ động bồi đắp thêm khía cạnh còn thiếu để cân bằng.",
+      "net_rieng": "Bạn có màu sắc cá nhân rất rõ rệt, hễ đã dồn tâm sức vào việc gì thường làm rất sâu và tạo dấu ấn mạnh.",
+      "khong_phai": "người dàn trải nhạt nhòa, nhưng cũng vì tập trung mạnh một hướng nên cần tránh cực đoan khi nhìn nhận vấn đề."
+    },
+    "BT.TH.LT.PHOI_NGAU_XUNG_CUNG": {
+      "id": "BT.TH.LT.PHOI_NGAU_XUNG_CUNG",
+      "loai": "to_hop_dong",
+      "chuong": 5,
+      "muc_ten": "Đời sống tình cảm và cách giữ hòa khí",
+      "chu_de": "hon_nhan",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Cung phối ngẫu chịu xung hoặc hình hại"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Đời sống tình cảm dễ nảy sinh va chạm từ khác biệt tính cách hoặc áp lực bên ngoài; cần giữ bình tĩnh khi tranh luận.",
+      "viec_nen_lam": "Thống nhất cách chia sẻ việc nhà, tài chính và tránh mang bức xúc công việc trút lên người bạn đời."
+    },
+    "BT.TH.LT.PHOI_NGAU_HOP_CUNG": {
+      "id": "BT.TH.LT.PHOI_NGAU_HOP_CUNG",
+      "loai": "to_hop_dong",
+      "chuong": 5,
+      "muc_ten": "Đời sống tình cảm và sự gắn bó lâu dài",
+      "chu_de": "hon_nhan",
+      "cuc": "tot",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Cung phối ngẫu hữu tình, hợp hóa thuận"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Tình cảm gia đình riêng có nền tảng gắn kết tốt, càng cùng nhau chăm lo đời sống thực tế càng hiểu và thương nhau hơn.",
+      "viec_nen_lam": "Duy trì sự quan tâm từ những việc nhỏ hằng ngày và cùng nhau lên kế hoạch chung cho gia đình."
+    },
+    "BT.TH.LT.SAO_TRANH_HOP": {
+      "id": "BT.TH.LT.SAO_TRANH_HOP",
+      "loai": "to_hop_dong",
+      "chuong": 5,
+      "muc_ten": "Giữ lòng tin và sự minh bạch trong tình cảm",
+      "chu_de": "hon_nhan",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Sao phối ngẫu gặp tranh hợp (HN-07)"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Chuyện tình cảm dễ bị tác động bởi người xung quanh hoặc sự so sánh bên ngoài; cần sự minh bạch và lòng tin rõ ràng.",
+      "viec_nen_lam": "Giữ giới hạn rõ ràng trong giao tiếp xã hội và giải quyết hiểu lầm trực tiếp giữa hai người thay vì nghe lời đồn."
+    },
+    "BT.TH.LT.SAO_PHOI_NGAU_HON_TAP": {
+      "id": "BT.TH.LT.SAO_PHOI_NGAU_HON_TAP",
+      "loai": "to_hop_dong",
+      "chuong": 5,
+      "muc_ten": "Lựa chọn nhân duyên và sự rõ ràng trong tình cảm",
+      "chu_de": "hon_nhan",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tử Bình Chân Thuyên - Sao phối ngẫu hỗn tạp (HN-01)"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn có sức hút và dễ gặp nhiều mối nhân duyên, nhưng cần xác định rõ tiêu chuẩn cốt lõi để tránh phân vân kéo dài.",
+      "viec_nen_lam": "Hiểu rõ giá trị sống mình cần ở bạn đời và dứt khoát chấm dứt những mối quan hệ mập mờ."
+    },
+    "BT.TH.LT.NAM_THANG_HOA_THUAN": {
+      "id": "BT.TH.LT.NAM_THANG_HOA_THUAN",
+      "loai": "to_hop_dong",
+      "chuong": 2,
+      "muc_ten": "Nền nếp gia đình và mối quan hệ cha mẹ anh em",
+      "chu_de": "gia_dinh",
+      "cuc": "tot",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Uyên Hải Tử Bình - Trụ Năm và Trụ Tháng tương hợp hòa thuận"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Gia đình cha mẹ và anh chị em có nền tảng gắn kết khá tốt, giúp bạn sớm hình thành nếp sống biết nghĩ cho người thân.",
+      "viec_nen_lam": "Giữ đều sự thăm hỏi, lắng nghe cha mẹ và phân định rõ ràng khi hỗ trợ nhau về tài chính."
+    },
+    "BT.TH.LT.NAM_THANG_XUNG_KHAC": {
+      "id": "BT.TH.LT.NAM_THANG_XUNG_KHAC",
+      "loai": "to_hop_dong",
+      "chuong": 2,
+      "muc_ten": "Tự lập sớm và dung hòa khoảng cách thế hệ",
+      "chu_de": "gia_dinh",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói kèm điều kiện",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Uyên Hải Tử Bình - Trụ Năm và Trụ Tháng tương xung hoặc hình hại"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn sớm có suy nghĩ độc lập khác với kỳ vọng của gia đình; tự lập sớm thường giúp tình cảm cha mẹ con cái nhẹ nhàng hơn.",
+      "viec_nen_lam": "Giữ khoảng cách sinh hoạt hợp lý, thăm hỏi đều đặn và tránh tranh luận gay gắt về khác biệt quan điểm sống."
+    },
+    "BT.TH.TS.DICH_MA_KEP": {
+      "id": "BT.TH.TS.DICH_MA_KEP",
+      "loai": "to_hop_dong",
+      "chuong": 8,
+      "muc_ten": "Nhịp di chuyển và sự thay đổi môi trường sống",
+      "chu_de": "di_chuyen",
+      "cuc": "hai_mat",
+      "muc": 3,
+      "do_chac": "nói thẳng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Tam Mệnh Thông Hội - Dịch Mã kép hoặc Dịch Mã gặp xung"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Cuộc sống và sinh hoạt gắn liền với việc đi lại, mở rộng kết nối hoặc thay đổi môi trường; ở yên một chỗ quá lâu dễ thấy bí.",
+      "viec_nen_lam": "Tận dụng lợi thế linh hoạt khi di chuyển hoặc kết nối bên ngoài, đồng thời giữ lịch nghỉ ngơi bù sức sau mỗi chuyến đi.",
+      "net_rieng": "Bạn linh hoạt, ham trải nghiệm thực tế và thường thấy sáng ý hơn khi bước ra khỏi không gian quen thuộc.",
+      "khong_phai": "người đứng núi này trông núi nọ, mà là người càng đi rộng càng thêm trải nghiệm và mở mang góc nhìn."
+    },
+    "BT.TH.TS.TRAC_DIA_ON_DINH": {
+      "id": "BT.TH.TS.TRAC_DIA_ON_DINH",
+      "loai": "to_hop_dong",
+      "chuong": 8,
+      "muc_ten": "Môi trường sống yên ổn và giá trị của sự gắn bó lâu dài",
+      "chu_de": "di_chuyen",
+      "cuc": "tot",
+      "muc": 2,
+      "do_chac": "xu hướng",
+      "xung_ho": "ban",
+      "nguon_can_cu": [
+        "Uyên Hải Tử Bình - Tứ trụ an tĩnh, không Dịch Mã xung động"
+      ],
+      "soat": {
+        "trung_thanh": "dat",
+        "tu_nhien": 5,
+        "nguoi_soat": "antigravity-pha3",
+        "ngay": "2026-12-14"
+      },
+      "ly": "Bạn chuộng nếp sống ổn định, gắn bó lâu dài với một nơi ở và môi trường quen thuộc để bồi đắp thành quả bền bỉ.",
+      "viec_nen_lam": "Tập trung gây dựng chỗ đứng chắc chắn tại địa bàn quen thuộc và chỉ thay đổi nơi ở khi đã chuẩn bị kỹ mọi mặt."
+    },
     "BT.MANH.THAN.0": {
       "id": "BT.MANH.THAN.0",
       "loai": "cau_bo_sung",
@@ -2695,7 +3631,7 @@
         "ngay": "2026-12-11"
       },
       "ly": "Tỷ lệ Thổ chiếm ưu thế trong lá số, gắn với tính chắc chắn, trọng chữ tín và nhịp đi từng bước.",
-      "viec_nen_lam": "Chủ động thử nghiệm thay đổi nhỏ định kỳ để tránh giữ nếp cũ quá lâu."
+      "viec_nen_lam": "Chủ động thử nghiệm thay đổi nhỏ định kỳ để tránh giữ thói quen cũ quá lâu."
     },
     "BT.MANH.TROI.KIM": {
       "id": "BT.MANH.TROI.KIM",
@@ -3235,7 +4171,7 @@
         "nguoi_soat": "codex-r15",
         "ngay": "2026-12-11"
       },
-      "ly": "Thương Quan lộ ở trụ Năm khiến cá tính bộc lộ sớm từ nhỏ và đôi lúc hay phản biện với nếp cũ gia đình.",
+      "ly": "Thương Quan lộ ở trụ Năm khiến cá tính bộc lộ sớm từ nhỏ và đôi lúc hay phản biện với thói quen cũ trong gia đình.",
       "viec_nen_lam": "Chọn cách trao đổi nhẹ nhàng, kiên nhẫn giải thích cho người lớn hiểu ý tưởng mới của mình."
     },
     "BT.TT.LO.NAM.THIEN_TAI": {
@@ -3456,7 +4392,7 @@
         "ngay": "2026-12-11"
       },
       "ly": "Thương Quan lộ trụ Tháng tạo sắc bén về ý tưởng đổi mới và kỹ thuật cao, nhưng dễ cọ xát với quy chế cứng.",
-      "viec_nen_lam": "Chọn vai trò sáng tạo chuyên sâu hoặc tự chủ sản phẩm và chú ý cách góp ý chừng mực với người cùng làm."
+      "viec_nen_lam": "Chọn vai trò sáng tạo chuyên sâu hoặc tự chủ sản phẩm và chú ý cách góp ý chừng mực với đồng nghiệp."
     },
     "BT.TT.LO.THANG.THIEN_TAI": {
       "id": "BT.TT.LO.THANG.THIEN_TAI",
@@ -3478,7 +4414,7 @@
         "ngay": "2026-12-11"
       },
       "ly": "Sao Tài linh hoạt lộ trụ Tháng gắn với đầu óc thị trường nhanh nhạy, giỏi kết nối nguồn lực và giao dịch.",
-      "viec_nen_lam": "Gắn sự linh hoạt thương mại với quy trình quản trị rủi ro rõ ràng trước khi mở rộng quy mô."
+      "viec_nen_lam": "Gắn sự linh hoạt thương mại với nguyên tắc phòng tránh rủi ro rõ ràng trước khi mở rộng quy mô."
     },
     "BT.TT.LO.THANG.CHINH_TAI": {
       "id": "BT.TT.LO.THANG.CHINH_TAI",
@@ -3594,7 +4530,7 @@
       "id": "BT.TT.LO.GIO.TY_KIEN",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "hai_mat",
       "muc": 2,
@@ -3616,7 +4552,7 @@
       "id": "BT.TT.LO.GIO.KIEP_TAI",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "hai_mat",
       "muc": 2,
@@ -3638,7 +4574,7 @@
       "id": "BT.TT.LO.GIO.THUC_THAN",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "tot",
       "muc": 2,
@@ -3660,7 +4596,7 @@
       "id": "BT.TT.LO.GIO.THUONG_QUAN",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "hai_mat",
       "muc": 2,
@@ -3675,14 +4611,14 @@
         "nguoi_soat": "codex-r15",
         "ngay": "2026-12-11"
       },
-      "ly": "Thương Quan lộ trụ Giờ duy trì sự sắc sảo, sáng tạo nhưng nhắc cần giữ thái độ ôn hòa với người gần gũi.",
+      "ly": "Thương Quan lộ trụ Giờ duy trì sự sắc sảo, sáng tạo nhưng nhắc cần giữ thái độ ôn hòa với người thân thiết.",
       "viec_nen_lam": "Dành năng lượng sáng tạo cho sản phẩm chuyên môn thay vì tranh thắng thua câu chữ trong nhà."
     },
     "BT.TT.LO.GIO.THIEN_TAI": {
       "id": "BT.TT.LO.GIO.THIEN_TAI",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "tot",
       "muc": 2,
@@ -3704,7 +4640,7 @@
       "id": "BT.TT.LO.GIO.CHINH_TAI",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "tot",
       "muc": 2,
@@ -3726,7 +4662,7 @@
       "id": "BT.TT.LO.GIO.THAT_SAT",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "hai_mat",
       "muc": 2,
@@ -3748,7 +4684,7 @@
       "id": "BT.TT.LO.GIO.CHINH_QUAN",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "tot",
       "muc": 2,
@@ -3770,7 +4706,7 @@
       "id": "BT.TT.LO.GIO.THIEN_AN",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "hai_mat",
       "muc": 2,
@@ -3792,7 +4728,7 @@
       "id": "BT.TT.LO.GIO.CHINH_AN",
       "loai": "cau_bo_sung",
       "chuong": 1,
-      "muc_ten": "Động lực riêng và xu hướng chặng sau",
+      "muc_ten": "Động lực riêng và xu hướng về sau",
       "chu_de": "tinh_cach",
       "cuc": "tot",
       "muc": 2,
@@ -3955,7 +4891,7 @@
         "ngay": "2026-12-11"
       },
       "ma_the": "TT-05",
-      "ly": "Thế mạnh tập trung nhưng có đường chuyển hóa thông suốt, tạo sự mềm mỏng bề ngoài và kiên định bên trong.",
+      "ly": "Thế mạnh tập trung và có hướng phát triển thông suốt, tạo sự mềm mỏng bề ngoài và kiên định bên trong.",
       "viec_nen_lam": "Tận dụng khả năng xoay xở nhiều đầu việc nhưng vẫn chốt kỹ giới hạn để tránh quá tải.",
       "net_rieng": "Bạn nhanh ý và linh hoạt, bề ngoài mềm mỏng nhưng khá kiên định với điều đã suy xét kỹ.",
       "khong_phai": "yếu đuối hoặc dễ đổi lập trường chỉ vì nói năng mềm mỏng."
@@ -4498,7 +5434,7 @@
         "ngay": "2026-12-11"
       },
       "ma_the": "TI-06",
-      "ly": "Tài không lộ rõ trên thiên can mà ẩn sâu trong địa chi gợi ra dòng tích lũy kín đáo, bền hơn về sau.",
+      "ly": "Tài không lộ rõ trên thiên can mà ẩn sâu trong địa chi gắn với dòng tích lũy kín đáo, bền vững hơn về sau.",
       "viec_nen_lam": "Ưu tiên tích lũy âm thầm qua các kênh an toàn dài hạn thay vì phô trương quy mô vốn."
     },
     "BT.TT.TI.TAI_PHA_AN_CHI": {
@@ -4613,7 +5549,7 @@
       },
       "ma_the": "PL-02",
       "ly": "Sự hiện diện của Tỷ Kiếp đối diện Tài đòi hỏi mọi cam kết quyền lợi phải thành văn bản để tránh nhớ khác lời.",
-      "viec_nen_lam": "Gửi tin nhắn hoặc biên bản xác nhận phạm vi việc, mức phí và tỷ lệ chia sau mỗi buổi trao đổi."
+      "viec_nen_lam": "Gửi tin nhắn hoặc biên bản xác nhận phạm vi việc, mức phí và tỷ lệ chia sau mỗi lần bàn bạc."
     },
     "BT.TT.NT.THUC_THUONG_TRACH_NHIEM": {
       "id": "BT.TT.NT.THUC_THUONG_TRACH_NHIEM",
@@ -4796,7 +5732,7 @@
       "id": "BT.QH.CAN.XUNG.THANG_NGAY",
       "loai": "cau_bo_sung",
       "chuong": 3,
-      "muc_ten": "Môi trường làm việc và những điểm vướng",
+      "muc_ten": "Môi trường làm việc và những khó khăn thường gặp",
       "chu_de": "cong_viec",
       "cuc": "hai_mat",
       "muc": 2,
@@ -4987,7 +5923,7 @@
         "nguoi_soat": "codex-r15",
         "ngay": "2026-12-11"
       },
-      "ly": "Chi Ngày hợp với chi Năm gợi ra mối liên hệ gắn kết giữa đời sống riêng của bạn với gia đình bên cha mẹ.",
+      "ly": "Chi Ngày hợp với chi Năm gắn với mối liên hệ gắn kết giữa đời sống riêng của bạn với gia đình bên cha mẹ.",
       "viec_nen_lam": "Cân bằng thời gian và tài chính giữa gia đình riêng và gia đình hai bên."
     },
     "BT.QH.CHI.XUNG.NAM_NGAY": {
@@ -5010,7 +5946,7 @@
         "ngay": "2026-12-11"
       },
       "ly": "Chi Năm xung chi Ngày tạo ra sự khác biệt rõ giữa nếp sinh hoạt gia đình cũ và tổ ấm riêng bạn chọn.",
-      "viec_nen_lam": "Giữ không gian riêng cho vợ chồng trẻ và chủ động làm cầu nối khéo với cha mẹ hai bên."
+      "viec_nen_lam": "Giữ không gian riêng hợp lý cho tổ ấm và chủ động làm cầu nối khéo léo với gia đình hai bên."
     },
     "BT.QH.CHI.HHP.NAM_NGAY": {
       "id": "BT.QH.CHI.HHP.NAM_NGAY",
@@ -5126,7 +6062,7 @@
       "id": "BT.QH.CHI.XUNG.THANG_NGAY",
       "loai": "cau_bo_sung",
       "chuong": 3,
-      "muc_ten": "Môi trường làm việc và những điểm vướng",
+      "muc_ten": "Môi trường làm việc và những khó khăn thường gặp",
       "chu_de": "cong_viec",
       "cuc": "hai_mat",
       "muc": 2,
@@ -5148,7 +6084,7 @@
       "id": "BT.QH.CHI.HHP.THANG_NGAY",
       "loai": "cau_bo_sung",
       "chuong": 3,
-      "muc_ten": "Môi trường làm việc và những điểm vướng",
+      "muc_ten": "Môi trường làm việc và những khó khăn thường gặp",
       "chu_de": "cong_viec",
       "cuc": "hai_mat",
       "muc": 1,
@@ -5251,7 +6187,7 @@
         "nguoi_soat": "codex-r15",
         "ngay": "2026-12-11"
       },
-      "ly": "Chi Ngày hợp chi Giờ tạo sự gắn kết êm ấm giữa vợ chồng, con cái và đời sống gia đình riêng.",
+      "ly": "Chi Ngày hợp chi Giờ tạo sự gắn kết êm ấm giữa tình cảm lứa đôi, con cái và đời sống gia đình riêng.",
       "viec_nen_lam": "Dành thời gian chăm lo tổ ấm và thống nhất mục tiêu chung cho tương lai gia đình."
     },
     "BT.QH.CHI.XUNG.NGAY_GIO": {
@@ -5273,7 +6209,7 @@
         "nguoi_soat": "codex-r15",
         "ngay": "2026-12-11"
       },
-      "ly": "Chi Ngày xung chi Giờ dễ tạo khác biệt nhịp sinh hoạt giữa đời sống vợ chồng và công việc bên ngoài hay lớp trẻ.",
+      "ly": "Chi Ngày xung chi Giờ dễ tạo khác biệt nhịp sinh hoạt giữa đời sống tình cảm riêng tư với công việc bên ngoài hay lớp trẻ.",
       "viec_nen_lam": "Giữ thói quen trò chuyện thẳng thắn, tôn trọng khoảng riêng và lịch sinh hoạt của từng thành viên."
     },
     "BT.QH.CHI.HHP.NGAY_GIO": {
@@ -5339,7 +6275,7 @@
         "nguoi_soat": "codex-r15",
         "ngay": "2026-12-11"
       },
-      "ly": "Hai trụ lặp y nguyên cả can lẫn chi gợi lên thói quen suy nghĩ lặp lại sâu hoặc sự kiên trì bám một nếp cũ.",
+      "ly": "Hai trụ lặp y nguyên cả can lẫn chi gắn với thói quen suy nghĩ lặp lại sâu hoặc sự kiên trì bám một thói quen cũ.",
       "viec_nen_lam": "Nhận diện sớm khi mình đang nghĩ quẩn một chuyện và chủ động đổi góc nhìn mới."
     },
     "BT.QH.TAM_HOP": {
@@ -5603,7 +6539,7 @@
         "nguoi_soat": "codex-r15",
         "ngay": "2026-12-11"
       },
-      "ly": "Bản khí cung ngày là Chính Quan gợi ra việc bạn đề cao sự đứng đắn, trách nhiệm và chữ tín trong hôn nhân.",
+      "ly": "Bản khí cung ngày là Chính Quan gắn với việc bạn đề cao sự đứng đắn, trách nhiệm và chữ tín trong hôn nhân.",
       "viec_nen_lam": "Giữ thái độ tôn trọng thẳng thắn nhưng vẫn chừa nét mềm mại trong đời sống riêng."
     },
     "BT.LT.CUNG.THIEN_AN": {
@@ -5692,7 +6628,7 @@
         "ngay": "2026-12-11"
       },
       "ma_the": "TY-10",
-      "ly": "Dấu hiệu phối ngẫu hiện diện ở trụ Năm hoặc Tháng gợi ra khả năng nhân duyên nảy nở qua học tập, công việc hoặc môi trường quen biết.",
+      "ly": "Dấu hiệu phối ngẫu hiện diện ở trụ Năm hoặc Tháng gắn với khả năng nhân duyên nảy nở qua học tập, công việc hoặc môi trường quen biết.",
       "viec_nen_lam": "Mở lòng kết nối qua các hoạt động nghề nghiệp, hội nhóm chuyên môn hoặc người thân giới thiệu."
     },
     "BT.LT.SAO.LO_GIO": {
@@ -5715,7 +6651,7 @@
         "ngay": "2026-12-11"
       },
       "ma_the": "TY-10",
-      "ly": "Dấu hiệu sao phối ngẫu nghiêng về trụ Giờ gợi ra xu hướng chín chắn chậm rãi trước khi cam kết lâu dài.",
+      "ly": "Dấu hiệu sao phối ngẫu nghiêng về trụ Giờ gắn với xu hướng chín chắn chậm rãi trước khi cam kết lâu dài.",
       "viec_nen_lam": "Giữ tiêu chuẩn rõ ràng nhưng cho đôi bên cơ hội tìm hiểu thực tế qua thời gian."
     },
     "BT.LT.SAO.AN": {
@@ -5806,7 +6742,7 @@
         "ngay": "2026-12-11"
       },
       "ma_the": "HN-07",
-      "ly": "Trong lá số có thế Tỷ Kiếp đứng kề hoặc hợp với dấu hiệu phối ngẫu, dễ phát sinh cạnh tranh hoặc thiếu ranh giới.",
+      "ly": "Trong lá số có thế Tỷ Kiếp đứng kề hoặc hợp với dấu hiệu phối ngẫu, dễ phát sinh cạnh tranh hoặc thiếu sự rạch ròi.",
       "viec_nen_lam": "Giữ ranh giới rõ ràng trong quan hệ bạn bè khác giới và minh bạch thời gian cho gia đình."
     },
     "BT.LT.THE.HN-08": {
@@ -6059,7 +6995,7 @@
         "ngay": "2026-12-11"
       },
       "ma_the": "CC2-02",
-      "ly": "Trụ Giờ mang Quan Sát gợi ra kỳ vọng nề nếp cao dành cho thế hệ sau, dễ nghiêm khắc khi hướng dẫn.",
+      "ly": "Trụ Giờ mang Quan Sát gắn với kỳ vọng nề nếp cao dành cho thế hệ sau, dễ nghiêm khắc khi hướng dẫn.",
       "viec_nen_lam": "Ghi nhận nỗ lực nhỏ của trẻ trước khi góp ý chỉnh sửa lỗi sai."
     },
     "BT.LT.CC.AN": {
@@ -6105,7 +7041,7 @@
         "ngay": "2026-12-11"
       },
       "ma_the": "CC2-01",
-      "ly": "Trụ Giờ mang Tài gợi ý ý thức chuẩn bị nền tảng vật chất thực tế và sự độc lập tài chính cho chặng sau.",
+      "ly": "Trụ Giờ mang Tài gợi ý ý thức chuẩn bị nền tảng vật chất thực tế và sự độc lập tài chính cho tuổi về sau.",
       "viec_nen_lam": "Dạy thế hệ sau thói quen quản lý chi tiêu sớm và giữ quỹ an toàn đứng tên riêng."
     },
     "BT.LT.CC.TY_KIEP": {
@@ -6311,7 +7247,7 @@
       },
       "ma_the": "MT-03",
       "ly": "Mùa sinh hoặc cục thế thiên mát lạnh, hợp căn nhà đón nắng sớm, khô ráo và ấm áp.",
-      "viec_nen_lam": "Chọn phòng có cửa sổ đón nắng, tránh khu vực ẩm thấp thiếu ánh sáng mặt trời."
+      "viec_nen_lam": "Chọn phòng thông thoáng đón nắng, tránh khu vực ẩm thấp thiếu ánh sáng mặt trời."
     },
     "BT.TS.MT.CAN": {
       "id": "BT.TS.MT.CAN",
@@ -6507,7 +7443,7 @@
         "nguoi_soat": "codex-r15",
         "ngay": "2026-12-11"
       },
-      "ly": "Tay nghề và những việc tự làm được là chỗ dựa của chặng này."
+      "ly": "Tay nghề và những việc tự làm được là chỗ dựa lớn của giai đoạn này."
     },
     "BT.VAN.DV.THUONG_QUAN": {
       "id": "BT.VAN.DV.THUONG_QUAN",

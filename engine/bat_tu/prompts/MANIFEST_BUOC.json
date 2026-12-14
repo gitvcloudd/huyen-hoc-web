@@ -1,6 +1,6 @@
 {
-  "phien_ban": "1.0",
-  "goi": "R12.5",
+  "phien_ban": "1.1",
+  "goi": "R12.6",
   "endpoint": "https://generativelanguage.googleapis.com/v1beta/interactions",
   "models_mac_dinh": [
     "gemini-3.8-flash",
@@ -28,7 +28,7 @@
     "b1a": {
       "ten": "Định cục, Cơ chế và Chân dung riêng",
       "prompt": "b1a_nen_chan_dung.md",
-      "thinking_level": "medium",
+      "thinking_level": "high",
       "max_output_tokens": 32768,
       "tri_thuc": [
         "engine/02_LUAN_VA_PHIEU_LUAN.md",
@@ -73,7 +73,7 @@
       "chuong": 1,
       "ten": "Bản thể, tính cách và con đường học tập",
       "prompt": "b2_viet_chuong.md",
-      "thinking_level": "low",
+      "thinking_level": "medium",
       "max_output_tokens": 32768,
       "tri_thuc": [
         "engine/06_KHUNG_BAI_LUAN.md",
@@ -101,7 +101,7 @@
       "chuong": 3,
       "ten": "Sự nghiệp, vị thế và cách tạo ra giá trị",
       "prompt": "b2_viet_chuong.md",
-      "thinking_level": "low",
+      "thinking_level": "medium",
       "max_output_tokens": 32768,
       "tri_thuc": [
         "engine/06_KHUNG_BAI_LUAN.md",
@@ -115,7 +115,7 @@
       "chuong": 4,
       "ten": "Tài chính, thu nhập và tích lũy",
       "prompt": "b2_viet_chuong.md",
-      "thinking_level": "low",
+      "thinking_level": "medium",
       "max_output_tokens": 32768,
       "tri_thuc": [
         "engine/06_KHUNG_BAI_LUAN.md",
@@ -129,7 +129,7 @@
       "chuong": 5,
       "ten": "Tình cảm, bạn đời và gia đình riêng",
       "prompt": "b2_viet_chuong.md",
-      "thinking_level": "low",
+      "thinking_level": "medium",
       "max_output_tokens": 32768,
       "tri_thuc": [
         "engine/06_KHUNG_BAI_LUAN.md",
@@ -200,7 +200,7 @@
       "chuong": 10,
       "ten": "Đại vận, lưu niên và tổng kết",
       "prompt": "b2_chuong_10.md",
-      "thinking_level": "low",
+      "thinking_level": "medium",
       "max_output_tokens": 32768,
       "tri_thuc": [
         "engine/03_THOI_VAN.md",
@@ -212,7 +212,7 @@
     "b3": {
       "ten": "Tóm tắt tổng quan",
       "prompt": "b3_tom_tat.md",
-      "thinking_level": "low",
+      "thinking_level": "medium",
       "max_output_tokens": 16384,
       "tri_thuc": [
         "engine/06_KHUNG_BAI_LUAN.md",
