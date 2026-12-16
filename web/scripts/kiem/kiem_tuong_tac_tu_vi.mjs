@@ -179,7 +179,7 @@ console.log("\n== Trang chủ Lam Ngọc và Trang nhập 3 bước (1440)");
   await p.locator(".cg-card", { hasText: "Tuổi Ngọ" }).locator(".cg-flip-btn").click(); await p.waitForTimeout(200);
   ok(await p.locator(".cg-card.is-lat").count() === 1 && /Thái Tuế/.test(await p.locator(".cg-card.is-lat .cg-sau").innerText()), "lật thẻ 3D Tuổi Ngọ hiện Thái Tuế / Tam Tai thật");
 
-  await p.locator('.book-card a[href="/bat-tu"]').click(); await p.waitForURL(/\/bat-tu$/); await p.waitForTimeout(400);
+  await p.locator('.book-card a[href="/bat-tu"]').click(); await p.waitForURL(/\/bat-tu$/); await p.waitForLoadState("networkidle"); await p.waitForTimeout(400);
   ok((await p.locator(".bt-phieu").count()) === 1 && (await p.locator(".mon-chon").count()) === 0 && (await p.locator(".alt-hb-bt").count()) === 1, "lối tắt Bát Tự mở thẳng trang riêng /bat-tu với Lá mẫu Bốn trụ & khung nhập riêng");
   await den(p, "/tu-vi");
   ok((await p.locator(".tv-phieu-row").count()) === 3 && (await p.locator(".alt-hb-tv").count()) === 1, "trang riêng /tu-vi có Lá mẫu 12 cung & đủ 3 phân khu 壹 貳 參");

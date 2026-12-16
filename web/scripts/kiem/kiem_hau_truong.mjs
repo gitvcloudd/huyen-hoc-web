@@ -1,6 +1,7 @@
 // Kiểm phần hậu trường (docs/thiet_ke/YEU_CAU_HAU_TRUONG.md mục 5, YEU_CAU_VIEC2B.md) trên bản dựng ở cổng 3100.
 //   node scripts/kiem/kiem_hau_truong.mjs [nhóm,...]      nhóm: a1–a7, b1–b4, b6–b9, tn, ma, chep (mặc định: tất cả)
 // Mọi lá số ở đây là lá số giả.
+import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { spawn } from "node:child_process";
@@ -473,7 +474,10 @@ if (lam("chep")) {
   console.log("== Bản chép bộ tính trong web/bo-tinh & API Hỏi AI");
   const r = await fetch(BASE + "/api/bat-tu", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ lich: "duong", d: "1994-08-12", gio: "07:20", gt: "nu", nam_xem: 2026 }) });
   const j = await r.json();
-  ok(r.ok && j.phien_ban?.nguon === "ban-chep" && j.phien_ban?.goi === "R12.5" && j.phien_ban?.sha256 === "d1f91353", "bản dựng gọi bộ tính trong bản chép web/bo-tinh/bat_tu", JSON.stringify(j.phien_ban));
+  const nguonMd = fs.readFileSync(path.join(process.cwd(), "..", "engine", "bat_tu", "NGUON.md"), "utf8");
+  const goiKyVong = nguonMd.match(/\*\*Phiên bản gói:\*\*\s*([^\s(]+)/)?.[1];
+  const shaKyVong = nguonMd.match(/\*\*SHA-256:\*\*\s*`?([0-9A-Fa-f]{8})/)?.[1]?.toLowerCase();
+  ok(r.ok && j.phien_ban?.nguon === "ban-chep" && j.phien_ban?.goi === goiKyVong && j.phien_ban?.sha256 === shaKyVong, "bản dựng gọi bộ tính trong bản chép web/bo-tinh/bat_tu", JSON.stringify(j.phien_ban));
   const rBad = await fetch(BASE + "/api/hoi-ai", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ cau: "   " }) });
   ok(rBad.status === 400, "POST /api/hoi-ai rỗng trả 400", String(rBad.status));
   const rAi = await fetch(BASE + "/api/hoi-ai", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ cau: "Tổng quan lá số này nổi bật điểm gì?", mon: "bat-tu", ngu_canh: "Nhật chủ Canh Kim sinh tháng Thân." }) });

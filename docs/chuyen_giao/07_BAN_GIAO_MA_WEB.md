@@ -278,9 +278,9 @@ Tìm `TODO|FIXME|giả lập|mock` trong `web/src`: "giả lập" ở route bài
 
 ## Phần 10. Việc kế tiếp cho bên nhận
 
-**Các bước triển khai bản xem trước (D8 — mã nguồn đã dựng sẵn Step-Tick Serverless `$0` trên cả `main` và `alt-thien-ban`; hướng dẫn từng bước tại `docs/chuyen_giao/HUONG_DAN_VERCEL_D8.md`):**
+**Các bước triển khai bản xem trước (D8 — mã nguồn đã dựng sẵn Step-Tick Serverless `$0` trên nhánh `main` duy nhất, đã xóa bỏ nhánh `alt-thien-ban` từ 16/12/2026; hướng dẫn từng bước tại `docs/chuyen_giao/HUONG_DAN_VERCEL_D8.md`):**
 1. Kho GitHub riêng tư `gitvcloudd/huyen-hoc-web` nối với dự án Vercel; thư mục gốc dự án đặt là `web/` và bật **Include source files outside of the Root Directory**.
-2. Lệnh dựng: `npm run build` (chạy `chep_bo_tinh.mjs` và `chep_goi_luan.mjs` trước). Kiểm dòng `87 tệp, bộ tính R12.5` trong nhật ký dựng.
+2. Lệnh dựng: `npm run build` (chạy `chep_bo_tinh.mjs` và `chep_goi_luan.mjs` trước). Kiểm dòng `87 tệp, bộ tính R12.6 (094f08a5)` trong nhật ký dựng.
 3. **Hàm Python & đường AI tách bước trên Vercel Hobby (`$0`, không cần cơ sở dữ liệu ngoài):**
    - `web/vercel.json` khai báo hàm `api/bat_tu.py` (`maxDuration: 60`, `includeFiles: "bo-tinh/bat_tu/**"`).
    - `web/src/lib/bat-tu/chay-py.ts` tự động dùng cầu nối nội bộ tới `/api/bat_tu` khi `VERCEL === "1"` (kèm cookie mã vào trang và `x-vercel-protection-bypass`), còn ở máy nhà vẫn chạy `spawn` Python trực tiếp.

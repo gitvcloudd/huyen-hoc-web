@@ -8,7 +8,9 @@ Trí nhớ chung của dự án. Ai làm xong việc gì thì cập nhật tệp
 - Ở kho này chỉ giữ bản chép chỉ đọc của skill Bát Tự (`goi_bat_tu/`, `engine/bat_tu/`).
 - Ngày giờ sinh và bài luận của người thật chỉ nằm trong kho riêng tư `huyen-hoc-web`.
 
-## Trạng thái (14/12/2026)
+## Trạng thái (16/12/2026)
+
+- **Chốt giao diện mới trên GitHub & Vercel, xóa nhánh thiên bàn cũ · 16/12/2026 18:27 +07:00 · ĐÃ LÊN `main`:** Đã xóa bỏ hoàn toàn nhánh thiên bàn cũ `alt-thien-ban` trên GitHub và cục bộ, chốt làm việc duy nhất với giao diện mới Lam Ngọc R16 trên `main` và Vercel (`https://vanthiencac.vercel.app`), đồng bộ kiểm thử CI `R12.6` (`kiem_hau_truong.mjs`, `chung.mjs`, `kiem_tuong_tac_tu_vi.mjs`).
 
 - **Đại tu Lý pháp & Giọng văn Bát Tự (Pha 1–3, `R12.6` + Xem ngay Pattern-First) · 14/12/2026 21:11 +07:00 · ĐÃ LÊN `main`:** Hoàn tất đại tu toàn diện cả hai nhánh Bát Tự trước khi sang Tử Vi:
   - **Pha 1 (Lý pháp & Bộ tính `R12.6` tại `BAT_TU_WORKSPACE`):** Khóa bảng `120/120` Điều Hậu `TEXT_VERIFIED` (`0` dòng `SOURCE_PENDING`, `0` dụng phụ lẫn cột kỵ); vá đủ 7 lỗi tính toán (`bazi_calc.py` `R11-calc 1.5`, `phieu_may.py` `R12-may 1.4`, `r12/{cach,luc_than,huu_tinh,dac_trung,kiem_nen,mien_khac}.py`; tự kiểm `22/22` + `--tu-kiem` đạt).
@@ -35,7 +37,7 @@ Trí nhớ chung của dự án. Ai làm xong việc gì thì cập nhật tệp
 
 - **Đã xong trọn WP0–WP13 (`WP8`, `WP9`, `WP12 Nhóm B` `R12.5`), Việc 1 và Mục 9.2:** Website "Vấn Thiên Các" chạy bộ luận nền Tử Vi 13 chương + Bát Tự 10 chương tại chỗ trên trình duyệt, đồng thời nối xong đường AI chuyên sâu Bát Tự tách bước (`R12.5`, SHA-256 đầu `d1f91353`) và **Hỏi AI** thật cho cả hai môn dùng Gemini API miễn phí (`D5`, `$0`) kèm ẩn danh 2 tầng B4.
 - **Bàn giao tổng thể mới nhất:** [docs/BAN_GIAO.md](docs/BAN_GIAO.md), [docs/chuyen_giao/BAO_CAO_WP8.md](docs/chuyen_giao/BAO_CAO_WP8.md) và [docs/chuyen_giao/BAO_CAO_WP9.md](docs/chuyen_giao/BAO_CAO_WP9.md). Quy tắc & bất biến: [docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md](docs/chuyen_giao/02_QUY_TAC_VAN_HANH.md).
-- **Việc kế tiếp:** Người dùng trải nghiệm thử `alt_thien_ban_standalone.html` (hoặc bật dự án Vercel theo `docs/chuyen_giao/HUONG_DAN_VERCEL_D8.md`) để chốt giao diện chính trước khi sang v1.1.
+- **Việc kế tiếp:** Làm việc hoàn toàn trên giao diện mới Lam Ngọc tại `main` (`https://vanthiencac.vercel.app`); việc tiếp theo là đại tu lý pháp và giọng văn **Tử Vi**.
 
 ## Đã làm
 

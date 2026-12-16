@@ -1,6 +1,6 @@
 # Hướng dẫn triển khai bản xem trước trên Vercel (D8 · $0)
 
-Tài liệu này tóm tắt kiến trúc đã dựng sẵn trong mã nguồn cho cả hai nhánh **`main`** và **`alt-thien-ban`**, cùng 4 bước kết nối kho GitHub riêng tư lên gói **Vercel Hobby (`$0`)**.
+> **Cập nhật 16/12/2026:** Nhánh thiên bàn cũ `alt-thien-ban` (`2e67894`) đã xóa bỏ hoàn toàn; kho GitHub và dự án Vercel (`https://vanthiencac.vercel.app`) chỉ vận hành một giao diện mới duy nhất (**Lam Ngọc R16** — *Trường Quyển Sương Ngọc* & *Tinh Hà Sơn Lam*) trên nhánh `main` (nhật ký dựng `87 tệp, bộ tính R12.6 (094f08a5)`).
 
 ---
 
@@ -19,7 +19,7 @@ Tài liệu này tóm tắt kiến trúc đã dựng sẵn trong mã nguồn cho
 
 ---
 
-## 2. Bốn bước bật bản xem trước cho cả `main` và `alt-thien-ban`
+## 2. Bốn bước nối kho lên Vercel (nhánh `main` duy nhất)
 
 1. **Chọn kho nguồn:**
    - Mở bảng điều khiển Vercel → **Add New… → Project** → chọn kho GitHub riêng tư **`gitvcloudd/huyen-hoc-web`**.
@@ -31,11 +31,9 @@ Tài liệu này tóm tắt kiến trúc đã dựng sẵn trong mã nguồn cho
      - `MA_VAO_TRANG` — mật khẩu vào trang do bạn tự đặt để gửi riêng cho bạn bè.
      - `GEMINI_API_KEYS` *(hoặc `GEMINI_API_KEY`)* — một hoặc nhiều khóa Gemini API bản miễn phí ngăn cách bằng dấu phẩy (theo quyết định `D5`).
    - **Tuyệt đối không đặt** biến `BAT_TU_CA_MAU` trên Vercel để 3 ca người thật không bao giờ được nạp trên môi trường mạng.
-4. **Triển khai và mở song song hai giao diện:**
-   - Bấm **Deploy**. Kiểm tra nhật ký dựng có dòng `87 tệp, bộ tính R12.5 (d1f91353)`.
-   - Sau khi dựng xong, bạn có ngay **hai đường dẫn hoạt động độc lập** trên cùng một dự án:
-     - **Nhánh `main`** (giao diện hiện đại PA4 / Ouranic): đường dẫn chính thức trong mục **Domains / Production**.
-     - **Nhánh `alt-thien-ban`** (giao diện Á Đông cổ điển Vòng 3.5c): vào tab **Deployments** (hoặc **Git → Branches**), mở bản dựng của nhánh `alt-thien-ban` để lấy đường dẫn xem trước riêng trên điện thoại và máy tính.
+4. **Triển khai chính thức:**
+   - Bấm **Deploy**. Kiểm tra nhật ký dựng có dòng `87 tệp, bộ tính R12.6 (094f08a5)`.
+   - Bản chính thức của **Vấn Thiên Các** (giao diện mới Lam Ngọc R16) chạy trực tiếp trên nhánh **`main`** tại `https://vanthiencac.vercel.app`.
 
 *(Lưu ý nếu dùng Vercel CLI tại máy: phiên đăng nhập lưu sẵn trong máy hiện đã hết hạn `login_required`. Nếu muốn triển khai bằng lệnh thay vì giao diện web, chỉ cần chạy `npx.cmd vercel login` rồi `npx.cmd vercel`.)*
 

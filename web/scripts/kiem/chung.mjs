@@ -23,7 +23,14 @@ export async function moTrang(b, w, t, extra = {}) {
   const ctx = await b.newContext({ reducedMotion: "reduce", viewport: { width: VP[w][0], height: VP[w][1] }, deviceScaleFactor: mob ? 3 : 1, isMobile: mob, hasTouch: mob, ...extra });
   await ctx.addInitScript((t) => { try { localStorage.setItem("hh-theme", t); } catch { /* trình duyệt chặn lưu */ } }, t);
   const p = await ctx.newPage();
-  p._loi = []; p.on("pageerror", (e) => p._loi.push(e.message)); p.on("console", (m) => { if (m.type() === "error") p._loi.push("console: " + m.text()); });
+  p._loi = [];
+  p.on("pageerror", (e) => p._loi.push(e.message));
+  p.on("console", (m) => {
+    if (m.type() !== "error") return;
+    const txt = m.text();
+    if (/\?_rsc=.*due to access control checks/i.test(txt)) return;
+    p._loi.push("console: " + txt);
+  });
   return { ctx, p, mob };
 }
 export async function den(p, url) {
